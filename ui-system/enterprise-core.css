@@ -1,0 +1,133 @@
+@charset "UTF-8";
+/* ==========================================================================
+ * DẤU CHÂN LỊCH SỬ — ENTERPRISE HERITAGE DESIGN SYSTEM (MASTER ENTRYPOINT)
+ * Tệp: ui-system/enterprise-core.css
+ * Phụ trách: Chuyên gia Giao diện A10 (Mục Chính 1 · Quản lý bởi LEAD-01)
+ * Gói công việc: T0190–T0210
+ * Cách nhúng duy nhất trên mọi trang HTML:
+ *   - Trang thư mục gốc (./):
+ *     <link rel="stylesheet" href="ui-system/enterprise-core.css">
+ *   - Trang thư mục con (vd: game-bach-dang-938/index.html):
+ *     <link rel="stylesheet" href="../ui-system/enterprise-core.css">
+ *
+ * THỨ TỰ NẠP CHUẨN BẮT BUỘC (CASCADE ARCHITECTURE):
+ *   01. tokens.css          (A01–A02: Hệ biến Sơn Mài Hoàng Kim / Trúc Thư & Cầu nối Legacy)
+ *   02. typography.css      (A03: Hệ chữ Playfair / Noto Serif / Be Vietnam Pro / Tabular Nums)
+ *   03. surfaces.css        (A04: Bề mặt Sơn Mài, Giấy Điệp, Kính Mờ & Độ nổi Elevation)
+ *   04. components.css      (A05–A06: Nút, Huy hiệu, Thẻ bài, Biểu mẫu, Bảng dữ liệu)
+ *   05. overlays.css        (A07: Hộp thoại <dialog>, Modal cổ thư, Ngăn kéo Drawer, Toast)
+ *   06. app-shell.css       (A08: Thanh điều hướng chuẩn, Sub-navbar, Thanh đáy Mobile)
+ *   07. motion.css          (A09: Chuyển động GPU Compositor & Bảo vệ Reduced Motion)
+ *   08. layout-grid.css     (A10: Bento Grid 12 cột, Container Queries, Scroll-margin 84px, 320px)
+ *   09. performance-cwv.css (A48 - Mục Chính 5: Tối ưu Core Web Vitals LCP / INP / CLS)
+ *   10. a11y-wcag.css       (A48/A49 - Mục Chính 5: Tiếp cận WCAG 2.2 AA, Focus Ring, Skip Link)
+ *   11. audio-pill.css      (A47 - Mục Chính 5: Viên thuốc Nhạc Nền xuyên trang & Trạng thái âm)
+ *
+ * GHI CHÚ LIÊN KẾT MỤC CHÍNH 5 (A45 / A47 / A48):
+ *   - Tất cả đường dẫn @import dưới đây dùng đường dẫn tương đối cùng thư mục `./`
+ *     nên trình duyệt luôn phân giải chính xác từ `ui-system/` bất kể độ sâu trang HTML.
+ *   - Các tệp của A47 (`./audio-pill.css`) và A48 (`./performance-cwv.css`, `./a11y-wcag.css`)
+ *     đã được khai báo sẵn ở cuối chuỗi thác đổ để ghi đè tinh chỉnh CWV/WCAG mượt mà.
+ *   - Với A45 (Sử Quan AI Copilot): giao diện hiện hành nạp qua `su-quan-ao.css` và trình
+ *     khởi chạy `ui-system/su-quan-copilot.js` (nạp bởi `enterprise-core.js`). Nếu pha tích
+ *     hợp bổ sung `ui-system/su-quan-copilot.css`, chỉ cần mở chú thích dòng móc nối ngay sau
+ *     `./audio-pill.css` bên dưới (trước mọi quy tắc CSS thường).
+ * ========================================================================== */
+
+@import url("./tokens.css");
+@import url("./typography.css");
+@import url("./surfaces.css");
+@import url("./components.css");
+@import url("./overlays.css");
+@import url("./app-shell.css");
+@import url("./motion.css");
+@import url("./layout-grid.css");
+@import url("./performance-cwv.css");
+@import url("./a11y-wcag.css");
+@import url("./audio-pill.css");
+/* [Móc nối dự phòng A45]: @import url("./su-quan-copilot.css"); */
+
+/* --------------------------------------------------------------------------
+ * LỚP BẢO HIỂM TỔNG HỢP (ZERO-SPECIFICITY SAFETY GUARDRAILS — A10)
+ * Giữ giao diện ổn định ngay cả khi từng phân hệ con đang nạp hoặc chạy độc lập,
+ * đồng thời tuân thủ nghiêm ngặt quy chuẩn Modern Web Guidance & LEAD-01.
+ * -------------------------------------------------------------------------- */
+
+:where(:root, :root[data-theme="dark"], body.theme-muc-co) {
+  --dcls-enterprise-core-css: 1;
+  color-scheme: dark;
+}
+
+:where(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) {
+  --dcls-enterprise-core-css: 1;
+  color-scheme: light;
+}
+
+/* Quy chuẩn khóa cuộn lan truyền trên <dialog> bản địa — cấm gán position: fixed lên html/body */
+:where(dialog:modal) {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Quy chuẩn chữ số đồng rộng cho các thẻ đầu ra số liệu, thời gian, bộ đếm */
+:where(output, time, [data-tabular], .dcls-tabular) {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Quy chuẩn tương tác cảm ứng & vòng nét tiêu điểm rõ ràng */
+:where(button, [role="button"], summary, a[href], select, input[type="button"], input[type="submit"], input[type="reset"]) {
+  touch-action: manipulation;
+}
+
+:where(button, [role="button"], summary, a[href], input, select, textarea):focus-visible {
+  outline: 2px solid var(--dcls-gold, #D4AF37);
+  outline-offset: 2px;
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu)
+  :where(button, [role="button"], summary, a[href], input, select, textarea):focus-visible {
+  outline-color: var(--dcls-vermilion, #8B2500);
+}
+
+@media (pointer: coarse) {
+  :where(.btn-theme-toggle, .dcls-btn, .navbar__btn, .home-btn) {
+    min-height: 44px;
+  }
+}
+
+/* Bảo vệ tuyệt đối các vùng vẽ <canvas> 2D/WebGL 3D và <model-viewer> khỏi bị ép nền đục */
+:where(
+  #webgl-canvas,
+  #gameCanvas,
+  #bg-canvas,
+  #particle-canvas,
+  #avatarCanvas,
+  #minimap-canvas,
+  #relic-3d-canvas,
+  .splash__animated-canvas,
+  model-viewer
+) {
+  background-color: transparent;
+}
+
+/* Thanh cuộn dự phòng cho trình duyệt cũ chưa hỗ trợ chuẩn scrollbar-color (không bao giờ animate) */
+@supports not (scrollbar-color: auto) {
+  :where(body)::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  :where(body)::-webkit-scrollbar-track {
+    background-color: var(--dcls-bg-canvas, #120C09);
+  }
+
+  :where(body)::-webkit-scrollbar-thumb {
+    background-color: var(--dcls-border-gold, rgba(212, 175, 55, 0.36));
+    border-radius: var(--radius-pill, 9999px);
+    border: 2px solid var(--dcls-bg-canvas, #120C09);
+  }
+}

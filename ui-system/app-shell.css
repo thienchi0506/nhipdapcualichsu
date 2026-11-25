@@ -1,0 +1,1052 @@
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — ENTERPRISE HERITAGE APP SHELL STYLESHEET
+   Agent ID   : A07 (Chuyên gia Thiết kế & Kỹ sư Phần mềm Giao diện)
+   Mục Chính  : 1 (Quản lý bởi Tổng Công Trình Sư LEAD-01)
+   Task Range : T0127-T0147
+   Phạm vi    : Global Command Palette (<dialog class="dcls-cmd-palette">),
+                Nút Tìm kiếm nhanh (.dcls-cmd-trigger),
+                Thanh tiến độ đọc 2.5px ánh vàng (.dcls-reading-progress),
+                Nút Back-to-Top kèm vòng tròn tiến trình (.dcls-back-to-top),
+                Liên kết khả năng tiếp cận Skip-to-Content (.dcls-skip-link).
+   Tuân thủ   : Design Tokens --dcls-*, Sơn Mài Hoàng Kim (dark) &
+                Trúc Thư Giấy Điệp (truc-thu), WCAG 2.2 AA, Modern Web Guidance.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. CẦU NỐI BIẾN CỤC BỘ CHO APP SHELL (CÓ FALLBACK AN TOÀN ĐỘC LẬP)
+   -------------------------------------------------------------------------- */
+:root,
+:root[data-theme="dark"],
+body.theme-muc-co {
+  --shell-bg-panel: var(--dcls-surface-1, #18120E);
+  --shell-bg-header: var(--dcls-surface-2, #221914);
+  --shell-bg-item-hover: var(--dcls-surface-3, #2C211A);
+  --shell-bg-item-active: var(--dcls-gold-soft, rgba(212, 175, 55, 0.16));
+  --shell-bg-chip: var(--dcls-surface-2, rgba(255, 248, 232, 0.06));
+  --shell-bg-kbd: var(--dcls-surface-3, rgba(255, 248, 232, 0.08));
+  --shell-bg-glass: var(--dcls-surface-glass, rgba(24, 18, 14, 0.86));
+  --shell-backdrop: var(--dcls-backdrop, rgba(8, 5, 3, 0.78));
+
+  --shell-text-primary: var(--dcls-text-primary, #F7EFE1);
+  --shell-text-secondary: var(--dcls-text-secondary, #D6C5AA);
+  --shell-text-muted: var(--dcls-text-muted, #A38E73);
+  --shell-text-accent: var(--dcls-gold-bright, #F5D77F);
+  --shell-text-on-accent: var(--dcls-text-on-gold, #1C110A);
+
+  --shell-gold: var(--dcls-gold, #D4AF37);
+  --shell-gold-bright: var(--dcls-gold-bright, #F5D77F);
+  --shell-vermilion: var(--dcls-vermilion, #8E2424);
+  --shell-jade: var(--dcls-jade, #1F7A6B);
+
+  --shell-border-subtle: var(--dcls-border-subtle, rgba(212, 175, 55, 0.16));
+  --shell-border-default: var(--dcls-border-default, rgba(212, 175, 55, 0.28));
+  --shell-border-gold: var(--dcls-border-gold, rgba(212, 175, 55, 0.55));
+  --shell-focus-ring: var(--dcls-gold, #D4AF37);
+
+  --shell-shadow-lg: var(--dcls-shadow-lg, 0 24px 64px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(212, 175, 55, 0.24));
+  --shell-shadow-sm: var(--dcls-shadow-sm, 0 4px 14px rgba(0, 0, 0, 0.42));
+}
+
+:root[data-theme="truc-thu"],
+:root[data-theme="light"],
+body.theme-truc-thu {
+  --shell-bg-panel: var(--dcls-surface-elevated, #FCF7EC);
+  --shell-bg-header: var(--dcls-surface-2, #F4EBDA);
+  --shell-bg-item-hover: var(--dcls-surface-3, rgba(154, 116, 18, 0.1));
+  --shell-bg-item-active: rgba(139, 37, 0, 0.1);
+  --shell-bg-chip: var(--dcls-surface-1, rgba(44, 30, 24, 0.05));
+  --shell-bg-kbd: rgba(44, 30, 24, 0.08);
+  --shell-bg-glass: var(--dcls-surface-glass, rgba(250, 244, 230, 0.92));
+  --shell-backdrop: rgba(34, 22, 14, 0.52);
+
+  --shell-text-primary: var(--dcls-text-primary, #241710);
+  --shell-text-secondary: var(--dcls-text-secondary, #533C2E);
+  --shell-text-muted: var(--dcls-text-muted, #7A604E);
+  --shell-text-accent: var(--dcls-vermilion, #8B2500);
+  --shell-text-on-accent: var(--dcls-text-on-vermilion, #FFFDF9);
+
+  --shell-gold: var(--dcls-gold, #9A7412);
+  --shell-gold-bright: var(--dcls-gold-bright, #B88917);
+  --shell-vermilion: var(--dcls-vermilion, #8B2500);
+  --shell-jade: var(--dcls-jade, #196F3D);
+
+  --shell-border-subtle: var(--dcls-border-subtle, rgba(139, 98, 32, 0.18));
+  --shell-border-default: var(--dcls-border-default, rgba(139, 98, 32, 0.3));
+  --shell-border-gold: var(--dcls-border-gold, rgba(154, 116, 18, 0.58));
+  --shell-focus-ring: var(--dcls-vermilion, #8B2500);
+
+  --shell-shadow-lg: var(--dcls-shadow-lg, 0 22px 56px rgba(44, 30, 24, 0.26), 0 0 0 1px rgba(154, 116, 18, 0.28));
+  --shell-shadow-sm: var(--dcls-shadow-sm, 0 4px 14px rgba(44, 30, 24, 0.15));
+}
+
+/* Tiện ích ẩn trực quan chuẩn Screen Reader (WCAG) */
+.dcls-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Đảm bảo phần tử đích Skip-to-Content khi nhận focus lập trình không sinh viền thừa */
+[data-dcls-skip-target="-1"]:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* --------------------------------------------------------------------------
+   2. LIÊN KẾT SKIP-TO-CONTENT CHUẨN KHẢ NĂNG TIẾP CẬN (T0127-T0130)
+   -------------------------------------------------------------------------- */
+.dcls-skip-link {
+  position: fixed;
+  top: var(--space-3, 12px);
+  left: var(--space-3, 12px);
+  z-index: var(--z-critical, 3200);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  min-height: 44px;
+  padding: var(--space-2, 8px) var(--space-4, 16px);
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--shell-vermilion);
+  color: #FFFDF9;
+  border: 2px solid var(--shell-gold-bright);
+  box-shadow: var(--shell-shadow-lg);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  touch-action: manipulation;
+  transform: translateY(-160%);
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.dcls-skip-link:focus,
+.dcls-skip-link:focus-visible {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+  outline: 2px solid var(--shell-gold-bright);
+  outline-offset: 3px;
+}
+
+/* --------------------------------------------------------------------------
+   3. THANH CHỈ BÁO TIẾN ĐỘ ĐỌC MẢNH 2.5PX ÁNH VÀNG (T0131-T0134)
+   -------------------------------------------------------------------------- */
+.dcls-reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2.5px;
+  z-index: calc(var(--z-popover, 1200) - 10);
+  background-color: transparent;
+  pointer-events: none;
+  opacity: 0;
+  font-variant-numeric: tabular-nums;
+  transition: opacity 0.22s ease;
+}
+
+.dcls-reading-progress.is-active {
+  opacity: 1;
+}
+
+.dcls-reading-progress.is-hidden-canvas {
+  display: none !important;
+}
+
+.dcls-reading-progress__bar {
+  width: 100%;
+  height: 100%;
+  transform-origin: 0 50%;
+  transform: scaleX(var(--dcls-scroll-ratio, 0));
+  background: linear-gradient(
+    90deg,
+    var(--shell-vermilion) 0%,
+    var(--shell-gold) 52%,
+    var(--shell-gold-bright) 100%
+  );
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.55);
+  will-change: transform;
+}
+
+:root[data-theme="truc-thu"] .dcls-reading-progress__bar,
+:root[data-theme="light"] .dcls-reading-progress__bar,
+body.theme-truc-thu .dcls-reading-progress__bar {
+  background: linear-gradient(
+    90deg,
+    var(--shell-vermilion) 0%,
+    var(--shell-gold) 65%,
+    var(--shell-gold-bright) 100%
+  );
+  box-shadow: 0 0 6px rgba(154, 116, 18, 0.35);
+}
+
+/* --------------------------------------------------------------------------
+   4. NÚT BACK-TO-TOP KÈM VÒNG TRÒN TIẾN TRÌNH CUỘN (T0135-T0138)
+   -------------------------------------------------------------------------- */
+/* Ẩn nút cuộn đơn giản cũ (nếu có trên trang) để tránh chồng lấp kép mà vẫn bảo toàn DOM ID */
+body.dcls-shell-ready .scroll-top-btn:not(.dcls-back-to-top) {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+.dcls-back-to-top {
+  position: fixed;
+  right: 24px;
+  bottom: max(22px, env(safe-area-inset-bottom, 22px));
+  z-index: calc(var(--z-navbar, 800) - 10);
+  width: 46px;
+  height: 46px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: none;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--shell-bg-glass);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: var(--shell-text-accent);
+  box-shadow: var(--shell-shadow-sm);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  font-variant-numeric: tabular-nums;
+  touch-action: manipulation;
+  user-select: none;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(14px) scale(0.92);
+  transition:
+    transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.22s ease,
+    background-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.dcls-back-to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0) scale(1);
+}
+
+.dcls-back-to-top.is-hidden-canvas {
+  display: none !important;
+}
+
+.dcls-back-to-top:hover {
+  transform: translateY(-3px) scale(1.04);
+  background-color: var(--shell-bg-panel);
+  color: var(--shell-gold-bright);
+  box-shadow: var(--dcls-shadow-gold, 0 8px 24px rgba(212, 175, 55, 0.32));
+}
+
+:root[data-theme="truc-thu"] .dcls-back-to-top:hover,
+:root[data-theme="light"] .dcls-back-to-top:hover,
+body.theme-truc-thu .dcls-back-to-top:hover {
+  color: var(--shell-vermilion);
+}
+
+.dcls-back-to-top:active {
+  transform: translateY(0) scale(0.96);
+}
+
+.dcls-back-to-top:focus-visible {
+  outline: 2px solid var(--shell-focus-ring);
+  outline-offset: 3px;
+}
+
+/* Tránh đè lên nút nổi #site-music-toggle hoặc thanh đề thi di động / nút FAB diễn đàn */
+body.dcls-has-floating-music .dcls-back-to-top {
+  bottom: max(66px, calc(env(safe-area-inset-bottom, 0px) + 66px));
+}
+
+body:has(#screen-exam.active) .dcls-back-to-top {
+  bottom: calc(68px + env(safe-area-inset-bottom, 0px));
+}
+
+@media (max-width: 900px) {
+  body:has(.forum-mobile-fab) .dcls-back-to-top {
+    right: auto;
+    left: 20px;
+  }
+}
+
+.dcls-back-to-top__ring {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+  pointer-events: none;
+}
+
+.dcls-back-to-top__track {
+  fill: none;
+  stroke: var(--shell-border-default);
+  stroke-width: 2.5;
+}
+
+.dcls-back-to-top__progress {
+  fill: none;
+  stroke: var(--shell-gold);
+  stroke-width: 2.75;
+  stroke-linecap: round;
+  stroke-dasharray: 125.664;
+  stroke-dashoffset: 125.664;
+  transition: stroke 0.2s ease;
+}
+
+.dcls-back-to-top__arrow {
+  position: relative;
+  z-index: 1;
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  stroke-width: 2.25;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+
+/* --------------------------------------------------------------------------
+   5. NÚT KÍCH HOẠT TÌM KIẾM NHANH (.dcls-cmd-trigger) (T0139-T0141)
+   -------------------------------------------------------------------------- */
+.dcls-cmd-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2, 8px);
+  min-height: 36px;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--shell-border-gold);
+  background-color: var(--shell-bg-chip);
+  color: var(--shell-text-primary);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+  transition:
+    transform 0.18s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.dcls-cmd-trigger:hover {
+  background-color: var(--shell-bg-item-hover);
+  border-color: var(--shell-gold);
+  color: var(--shell-text-accent);
+  box-shadow: var(--shell-shadow-sm);
+  transform: translateY(-1px);
+}
+
+.dcls-cmd-trigger:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.dcls-cmd-trigger:focus-visible {
+  outline: 2px solid var(--shell-focus-ring);
+  outline-offset: 2px;
+}
+
+.dcls-cmd-trigger__icon {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  fill: none;
+}
+
+.dcls-cmd-trigger__kbd {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 6px;
+  border-radius: var(--radius-xs, 6px);
+  background-color: var(--shell-bg-kbd);
+  border: 1px solid var(--shell-border-subtle);
+  color: var(--shell-text-secondary);
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Biến thể nổi gọn trên các trang không có thanh Header chuẩn (như index.html, dang-nhap.html) */
+.dcls-cmd-trigger--floating {
+  position: fixed;
+  top: max(14px, env(safe-area-inset-top, 14px));
+  right: max(16px, env(safe-area-inset-right, 16px));
+  z-index: var(--z-navbar, 800);
+  background-color: var(--shell-bg-glass);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: var(--shell-shadow-sm);
+}
+
+/* Biến thể thu gọn hòa nhập thanh công cụ Quần Anh Hội hoặc màn hình hẹp */
+.dcls-cmd-trigger--compact .dcls-cmd-trigger__label {
+  display: none;
+}
+
+@media (max-width: 1120px) {
+  .dcls-cmd-trigger__kbd {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .dcls-cmd-trigger:not(.dcls-cmd-trigger--floating) .dcls-cmd-trigger__label {
+    display: none;
+  }
+  .dcls-cmd-trigger:not(.dcls-cmd-trigger--floating) {
+    padding: 6px 10px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   6. GLOBAL COMMAND PALETTE (<dialog class="dcls-cmd-palette">) (T0142-T0147)
+   -------------------------------------------------------------------------- */
+dialog.dcls-cmd-palette {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-critical, 3200);
+  width: min(680px, calc(100vw - 24px));
+  max-width: 680px;
+  max-height: min(620px, calc(100dvh - 32px));
+  margin: clamp(28px, 8vh, 84px) auto auto;
+  padding: 0;
+  border: 1.5px solid var(--shell-border-gold);
+  border-radius: var(--radius-lg, 20px);
+  background-color: var(--shell-bg-panel);
+  color: var(--shell-text-primary);
+  box-shadow: var(--shell-shadow-lg);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+dialog.dcls-cmd-palette:not([open]) {
+  display: none;
+}
+
+dialog.dcls-cmd-palette:modal {
+  display: flex;
+  flex-direction: column;
+  overscroll-behavior: contain;
+  animation: dclsCmdDialogEnter 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+dialog.dcls-cmd-palette[open]:not(:modal) {
+  display: flex;
+  flex-direction: column;
+  overscroll-behavior: contain;
+}
+
+dialog.dcls-cmd-palette::backdrop {
+  background-color: var(--shell-backdrop);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+  animation: dclsCmdBackdropEnter 0.18s ease;
+}
+
+@keyframes dclsCmdDialogEnter {
+  from {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.975);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes dclsCmdBackdropEnter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.dcls-cmd-palette__panel {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-height: inherit;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* Đường viền mạ vàng mảnh trang trí đỉnh hộp thoại */
+.dcls-cmd-palette__panel::before {
+  content: "";
+  display: block;
+  height: 2px;
+  flex-shrink: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--shell-vermilion) 20%,
+    var(--shell-gold-bright) 50%,
+    var(--shell-vermilion) 80%,
+    transparent 100%
+  );
+}
+
+/* --- Thanh ô nhập tìm kiếm --- */
+.dcls-cmd-palette__search-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3, 12px);
+  padding: var(--space-3, 12px) var(--space-4, 16px);
+  background-color: var(--shell-bg-header);
+  border-bottom: 1px solid var(--shell-border-subtle);
+  flex-shrink: 0;
+}
+
+.dcls-cmd-palette__search-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  color: var(--shell-gold);
+  stroke: currentColor;
+  stroke-width: 2.2;
+  fill: none;
+}
+
+.dcls-cmd-palette__input {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 40px;
+  padding: 0 var(--space-1, 4px);
+  border: none;
+  background: transparent;
+  color: var(--shell-text-primary);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.dcls-cmd-palette__input::placeholder {
+  color: var(--shell-text-muted);
+}
+
+.dcls-cmd-palette__input:focus {
+  outline: none;
+}
+
+/* Ẩn nút xóa mặc định của trình duyệt WebKit để dùng nút xóa đồng bộ */
+.dcls-cmd-palette__input::-webkit-search-cancel-button,
+.dcls-cmd-palette__input::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.dcls-cmd-clear,
+.dcls-cmd-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  min-height: 34px;
+  padding: 4px 10px;
+  border-radius: var(--radius-xs, 6px);
+  border: 1px solid var(--shell-border-subtle);
+  background-color: var(--shell-bg-chip);
+  color: var(--shell-text-secondary);
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color 0.16s ease,
+    border-color 0.16s ease,
+    color 0.16s ease,
+    transform 0.16s ease;
+}
+
+.dcls-cmd-clear[hidden] {
+  display: none;
+}
+
+.dcls-cmd-clear:hover,
+.dcls-cmd-close:hover {
+  background-color: var(--shell-bg-item-hover);
+  border-color: var(--shell-gold);
+  color: var(--shell-text-primary);
+}
+
+.dcls-cmd-clear:focus-visible,
+.dcls-cmd-close:focus-visible {
+  outline: 2px solid var(--shell-focus-ring);
+  outline-offset: 2px;
+}
+
+/* --- Thanh lọc danh mục (Category Chips) --- */
+.dcls-cmd-palette__filters {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  padding: var(--space-2, 8px) var(--space-4, 16px);
+  background-color: var(--shell-bg-panel);
+  border-bottom: 1px solid var(--shell-border-subtle);
+  overflow-x: auto;
+  flex-shrink: 0;
+  scrollbar-width: none;
+}
+
+@supports not (scrollbar-color: auto) {
+  .dcls-cmd-palette__filters::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.dcls-cmd-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 5px 11px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--shell-border-subtle);
+  background-color: var(--shell-bg-chip);
+  color: var(--shell-text-secondary);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color 0.16s ease,
+    border-color 0.16s ease,
+    color 0.16s ease;
+}
+
+.dcls-cmd-filter:hover {
+  background-color: var(--shell-bg-item-hover);
+  color: var(--shell-text-primary);
+}
+
+.dcls-cmd-filter[aria-pressed="true"] {
+  background-color: var(--shell-vermilion);
+  border-color: var(--shell-gold);
+  color: #FFFDF9;
+}
+
+.dcls-cmd-filter:focus-visible {
+  outline: 2px solid var(--shell-focus-ring);
+  outline-offset: 2px;
+}
+
+.dcls-cmd-filter__count {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-size: 0.7rem;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.86;
+}
+
+/* --- Thân danh sách kết quả (Listbox) --- */
+.dcls-cmd-palette__body {
+  flex: 1 1 auto;
+  min-height: 180px;
+  max-height: 410px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: var(--space-2, 8px) var(--space-3, 12px) var(--space-3, 12px);
+  scrollbar-width: thin;
+  scrollbar-color: var(--shell-gold) transparent;
+}
+
+@supports not (scrollbar-color: auto) {
+  .dcls-cmd-palette__body::-webkit-scrollbar {
+    width: 7px;
+  }
+  .dcls-cmd-palette__body::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .dcls-cmd-palette__body::-webkit-scrollbar-thumb {
+    background-color: rgba(212, 175, 55, 0.4);
+    border-radius: 9999px;
+  }
+}
+
+.dcls-cmd-group {
+  margin-bottom: var(--space-2, 8px);
+}
+
+.dcls-cmd-group:last-child {
+  margin-bottom: 0;
+}
+
+.dcls-cmd-group__heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px 5px;
+  color: var(--shell-text-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.dcls-cmd-group__count {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-variant-numeric: tabular-nums;
+}
+
+.dcls-cmd-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3, 12px);
+  min-height: 50px;
+  padding: 9px 12px;
+  margin-bottom: 2px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm, 10px);
+  background-color: transparent;
+  color: var(--shell-text-primary);
+  text-align: left;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color 0.14s ease,
+    border-color 0.14s ease,
+    color 0.14s ease,
+    transform 0.14s ease;
+}
+
+.dcls-cmd-item:hover {
+  background-color: var(--shell-bg-item-hover);
+}
+
+.dcls-cmd-item[aria-selected="true"] {
+  background-color: var(--shell-bg-item-active);
+  border-color: var(--shell-border-gold);
+}
+
+.dcls-cmd-item:focus-visible {
+  outline: 2px solid var(--shell-focus-ring);
+  outline-offset: -2px;
+}
+
+.dcls-cmd-item__icon {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-xs, 6px);
+  background-color: var(--shell-bg-chip);
+  border: 1px solid var(--shell-border-subtle);
+  font-size: 1.15rem;
+}
+
+.dcls-cmd-item[aria-selected="true"] .dcls-cmd-item__icon {
+  border-color: var(--shell-gold);
+}
+
+.dcls-cmd-item__content {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.dcls-cmd-item__title-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  flex-wrap: wrap;
+}
+
+.dcls-cmd-item__title {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--shell-text-primary);
+  line-height: 1.3;
+}
+
+.dcls-cmd-item__mark {
+  background-color: rgba(212, 175, 55, 0.28);
+  color: inherit;
+  padding: 0 2px;
+  border-radius: 3px;
+}
+
+:root[data-theme="truc-thu"] .dcls-cmd-item__mark,
+:root[data-theme="light"] .dcls-cmd-item__mark,
+body.theme-truc-thu .dcls-cmd-item__mark {
+  background-color: rgba(184, 137, 23, 0.24);
+}
+
+.dcls-cmd-item__subtitle {
+  font-size: 0.79rem;
+  color: var(--shell-text-secondary);
+  line-height: 1.35;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dcls-cmd-item__meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.dcls-cmd-item__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--shell-bg-chip);
+  border: 1px solid var(--shell-border-subtle);
+  color: var(--shell-text-secondary);
+  font-size: 0.7rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.dcls-cmd-item__badge--current {
+  background-color: rgba(31, 122, 107, 0.2);
+  border-color: var(--shell-jade);
+  color: #6CE5CF;
+}
+
+:root[data-theme="truc-thu"] .dcls-cmd-item__badge--current,
+:root[data-theme="light"] .dcls-cmd-item__badge--current,
+body.theme-truc-thu .dcls-cmd-item__badge--current {
+  background-color: rgba(25, 111, 61, 0.12);
+  color: var(--shell-jade);
+}
+
+.dcls-cmd-item__enter {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-size: 0.75rem;
+  color: var(--shell-text-accent);
+  opacity: 0;
+  transform: translateX(-4px);
+  transition:
+    opacity 0.14s ease,
+    transform 0.14s ease;
+}
+
+.dcls-cmd-item[aria-selected="true"] .dcls-cmd-item__enter {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Trạng thái rỗng khi không khớp từ khóa */
+.dcls-cmd-empty {
+  padding: var(--space-8, 32px) var(--space-4, 16px);
+  text-align: center;
+  color: var(--shell-text-secondary);
+}
+
+.dcls-cmd-empty__icon {
+  font-size: 2rem;
+  margin-bottom: var(--space-2, 8px);
+}
+
+.dcls-cmd-empty__title {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--shell-text-primary);
+  margin: 0 0 6px;
+}
+
+.dcls-cmd-empty__desc {
+  font-size: 0.84rem;
+  color: var(--shell-text-muted);
+  margin: 0 0 var(--space-4, 16px);
+}
+
+.dcls-cmd-empty__su-quan-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  min-height: 40px;
+  padding: 8px 16px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1.5px solid var(--shell-gold);
+  background-color: var(--shell-vermilion);
+  color: #FFFDF9;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    transform 0.16s ease,
+    background-color 0.16s ease,
+    box-shadow 0.16s ease;
+}
+
+.dcls-cmd-empty__su-quan-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shell-shadow-sm);
+}
+
+.dcls-cmd-empty__su-quan-btn:focus-visible {
+  outline: 2px solid var(--shell-focus-ring);
+  outline-offset: 2px;
+}
+
+/* --- Chân hộp thoại (Keyboard Shortcuts & Live Counter) --- */
+.dcls-cmd-palette__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3, 12px);
+  flex-wrap: wrap;
+  padding: 9px var(--space-4, 16px);
+  background-color: var(--shell-bg-header);
+  border-top: 1px solid var(--shell-border-subtle);
+  color: var(--shell-text-muted);
+  font-size: 0.74rem;
+  flex-shrink: 0;
+}
+
+.dcls-cmd-palette__hints {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3, 12px);
+  flex-wrap: wrap;
+}
+
+.dcls-cmd-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dcls-cmd-kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background-color: var(--shell-bg-kbd);
+  border: 1px solid var(--shell-border-subtle);
+  color: var(--shell-text-secondary);
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-size: 0.68rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.dcls-cmd-palette__count {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  color: var(--shell-text-secondary);
+}
+
+/* Hiệu ứng nhấn mạnh nhẹ thẻ thời kỳ khi điều hướng từ Command Palette */
+.dcls-shell-pulse-highlight {
+  box-shadow: 0 0 0 3px var(--shell-gold), var(--shell-shadow-sm) !important;
+  transition: box-shadow 0.45s ease;
+}
+
+/* --------------------------------------------------------------------------
+   7. CHUẨN CẢM ỨNG COARSE POINTER >= 44PX & REDUCED MOTION (WCAG 2.2)
+   -------------------------------------------------------------------------- */
+@media (pointer: coarse) {
+  .dcls-skip-link,
+  .dcls-cmd-trigger,
+  .dcls-cmd-clear,
+  .dcls-cmd-close,
+  .dcls-cmd-filter,
+  .dcls-cmd-item,
+  .dcls-cmd-empty__su-quan-btn,
+  .dcls-back-to-top {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  .dcls-cmd-palette__hints {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  dialog.dcls-cmd-palette {
+    width: calc(100vw - 16px);
+    max-height: calc(100dvh - 20px);
+    margin-top: max(10px, env(safe-area-inset-top, 10px));
+    border-radius: var(--radius-md, 14px);
+  }
+
+  .dcls-cmd-item__subtitle {
+    white-space: normal;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+
+  .dcls-cmd-item__badge:not(.dcls-cmd-item__badge--current) {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dcls-skip-link,
+  .dcls-reading-progress,
+  .dcls-reading-progress__bar,
+  .dcls-back-to-top,
+  .dcls-back-to-top__progress,
+  .dcls-cmd-trigger,
+  .dcls-cmd-clear,
+  .dcls-cmd-close,
+  .dcls-cmd-filter,
+  .dcls-cmd-item,
+  .dcls-cmd-item__enter,
+  .dcls-cmd-empty__su-quan-btn,
+  .dcls-shell-pulse-highlight,
+  dialog.dcls-cmd-palette:modal,
+  dialog.dcls-cmd-palette::backdrop {
+    animation: none !important;
+    transition: none !important;
+  }
+}

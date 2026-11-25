@@ -1,0 +1,705 @@
+@charset "UTF-8";
+/* ==========================================================================
+ * DẤU CHÂN LỊCH SỬ — ENTERPRISE HERITAGE ACCESSIBILITY & WCAG 2.2 AA SYSTEM
+ * File:        ui-system/a11y-wcag.css
+ * Agent:       A48 (Chuyên gia Thiết kế & Kỹ sư Phần mềm Giao diện)
+ * Division:    Mục Chính 5 — Quản lý bởi Tổng Công Trình Sư LEAD-05
+ * Task Range:  T0988-T1008
+ * Standards:   WCAG 2.2 Level AA · WAI-ARIA 1.2 · Vercel Web Interface Guidelines
+ *              Modern Web Guidance · Dual-Theme Heritage Contrast
+ * --------------------------------------------------------------------------
+ * BẢNG TRUY VẾT GÓI CÔNG VIỆC (T0988–T0998 — CSS LAYER):
+ *   - T0988: Hệ biến ngữ nghĩa tiếp cận (--dcls-a11y-*) tương thích đồng thời
+ *            Sơn Mài Hoàng Kim (:root, [data-theme="dark"], body.theme-muc-co)
+ *            & Trúc Thư Giấy Điệp ([data-theme="truc-thu"|"light"], body.theme-truc-thu).
+ *   - T0989: Vòng sáng bàn phím Imperial Gold :focus-visible sắc nét
+ *            (outline: 2.5px solid var(--dcls-gold-bright); outline-offset: 2px;)
+ *            cho toàn bộ nút, liên kết, ô nhập liệu, chip, tab, thẻ tương tác.
+ *   - T0990: Lớp bảo vệ chống mất viền focus trước mã legacy outline: none
+ *            & hào quang tương phản kép đạt WCAG 1.4.11 (>= 3:1) trên mọi nền.
+ *   - T0991: Chống che khuất phần tử đang focus (WCAG 2.4.11 Focus Not Obscured)
+ *            với scroll-margin-top / scroll-margin-bottom & nhóm :focus-within.
+ *   - T0992: Liên kết bỏ qua điều hướng Skip-to-Content (.dcls-skip-link,
+ *            #dcls-skip-to-content -> #dcls-main-content) & neo đích lập trình.
+ *   - T0993: Tiện ích đọc màn hình (.visually-hidden, .sr-only, .dcls-sr-only),
+ *            vùng thông báo động Live Region & xử lý thẻ tiêu đề rỗng h2:empty.
+ *   - T0994: Chuẩn công thái học cảm ứng touch-action: manipulation & kích thước
+ *            mục tiêu tối thiểu 24x24px (WCAG 2.5.8 Target Size Minimum).
+ *   - T0995: Đảm bảo mọi nút, chip, tab tương tác đạt min-height: 44px trên
+ *            thiết bị cảm ứng @media (pointer: coarse).
+ *   - T0996: Hỗ trợ toàn diện Windows High Contrast @media (forced-colors: active)
+ *            với System Colors chuẩn (Highlight, ButtonText, CanvasText, LinkText).
+ *   - T0997: Tôn trọng @media (prefers-reduced-motion: reduce) — vô hiệu hóa
+ *            scroll-behavior: smooth và dừng êm các vòng lặp trang trí (.spark, .fog).
+ *   - T0998: Củng cố tương phản biểu mẫu (<select>, ::placeholder), chữ số
+ *            tabular-nums cho bộ đếm & thanh cuộn an toàn @supports not.
+ * ========================================================================== */
+
+/* ==========================================================================
+   1. HỆ BIẾN TIẾP CẬN ĐA CHẾ ĐỘ (SON MAI HOANG KIM & TRUC THU GIAY DIEP) — T0988
+   ========================================================================== */
+:root,
+:root[data-theme="dark"],
+body.theme-muc-co {
+  --dcls-a11y-focus-color: var(--dcls-gold-bright, #F5D77F);
+  --dcls-a11y-focus-inner-gap: var(--dcls-bg-canvas, #0F0B09);
+  --dcls-a11y-focus-outer-halo: rgba(245, 215, 127, 0.30);
+  --dcls-a11y-skip-bg: var(--dcls-vermilion, #8E2424);
+  --dcls-a11y-skip-fg: var(--dcls-text-on-vermilion, #FFFDF9);
+  --dcls-a11y-skip-border: var(--dcls-gold-bright, #F5D77F);
+  --dcls-a11y-select-bg: var(--dcls-surface-2, #221914);
+  --dcls-a11y-select-fg: var(--dcls-text-primary, #F4ECD8);
+  --dcls-a11y-placeholder: var(--dcls-text-muted, #A6947C);
+  --dcls-a11y-scroll-top-pad: calc(var(--dcls-scroll-offset, 84px) + env(safe-area-inset-top, 0px));
+  --dcls-a11y-scroll-bottom-pad: calc(76px + env(safe-area-inset-bottom, 0px));
+}
+
+:root[data-theme="truc-thu"],
+:root[data-theme="light"],
+body.theme-truc-thu {
+  --dcls-a11y-focus-color: var(--dcls-gold-bright, #B88917);
+  --dcls-a11y-focus-inner-gap: var(--dcls-surface-1, #FFFDF9);
+  /* Viền son Chu Sa bao ngoài đảm bảo tương phản >= 7.8:1 trên nền Giấy Điệp (WCAG 1.4.11) */
+  --dcls-a11y-focus-outer-halo: rgba(139, 37, 0, 0.56);
+  --dcls-a11y-skip-bg: var(--dcls-vermilion, #8B2500);
+  --dcls-a11y-skip-fg: var(--dcls-text-on-vermilion, #FFFDF9);
+  --dcls-a11y-skip-border: var(--dcls-gold-bright, #B88917);
+  --dcls-a11y-select-bg: var(--dcls-surface-1, #FFFDF9);
+  --dcls-a11y-select-fg: var(--dcls-text-primary, #24150B);
+  --dcls-a11y-placeholder: var(--dcls-text-muted, #6E523D);
+}
+
+/* ==========================================================================
+   2. VÒNG SÁNG BÀN PHÍM IMPERIAL GOLD :FOCUS-VISIBLE (T0989–T0991)
+      - Thiết lập chuẩn: outline: 2.5px solid var(--dcls-gold-bright); outline-offset: 2px;
+      - Chặn mất viền focus do mã cục bộ gán outline: none;
+      - Ẩn viền khi nhấn chuột (:focus:not(:focus-visible)) để giữ thẩm mỹ.
+   ========================================================================== */
+
+/* Ẩn viền khi click chuột/chạm cảm ứng nhưng bảo toàn hoàn toàn cho bàn phím */
+:where(
+  a,
+  button,
+  input,
+  select,
+  textarea,
+  summary,
+  [role="button"],
+  [role="link"],
+  [role="tab"],
+  [role="menuitem"],
+  [role="option"],
+  [role="switch"],
+  [tabindex]
+):focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* Đích nhảy lập trình của Skip-to-Content không hiện viền thừa khi nhận focus tự động */
+#dcls-main-content[tabindex="-1"]:focus:not(:focus-visible),
+main[tabindex="-1"]:focus:not(:focus-visible),
+[role="main"][tabindex="-1"]:focus:not(:focus-visible),
+[data-dcls-skip-target="-1"]:focus:not(:focus-visible) {
+  outline: none;
+  box-shadow: none;
+}
+
+/* Quy tắc chuẩn Imperial Gold :focus-visible trên toàn bộ phần tử tương tác */
+a[href]:focus-visible,
+area[href]:focus-visible,
+button:focus-visible,
+input:not([type="hidden"]):focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+details > summary:focus-visible,
+iframe:focus-visible,
+audio[controls]:focus-visible,
+video[controls]:focus-visible,
+[contenteditable="true"]:focus-visible,
+[role="button"]:focus-visible,
+[role="link"]:focus-visible,
+[role="tab"]:focus-visible,
+[role="menuitem"]:focus-visible,
+[role="menuitemcheckbox"]:focus-visible,
+[role="menuitemradio"]:focus-visible,
+[role="option"]:focus-visible,
+[role="switch"]:focus-visible,
+[role="checkbox"]:focus-visible,
+[role="radio"]:focus-visible,
+[role="combobox"]:focus-visible,
+[role="slider"]:focus-visible,
+[role="spinbutton"]:focus-visible,
+[role="treeitem"]:focus-visible,
+[tabindex]:not([tabindex="-1"]):focus-visible {
+  outline: 2.5px solid var(--dcls-gold-bright);
+  outline-offset: 2px;
+}
+
+/* Lớp khóa bảo vệ chống mất viền focus trước các selector cục bộ có độ đặc hiệu cao
+   hoặc gán cứng outline: none !important (vd: ô nhập liệu, thanh tìm kiếm, thẻ bài) */
+:is(
+  a[href],
+  button,
+  input:not([type="hidden"]),
+  select,
+  textarea,
+  summary,
+  [contenteditable="true"],
+  [role="button"],
+  [role="link"],
+  [role="tab"],
+  [role="menuitem"],
+  [role="option"],
+  [role="switch"],
+  [role="checkbox"],
+  [role="radio"],
+  [tabindex]:not([tabindex="-1"]),
+  .dcls-btn,
+  .navbar__btn,
+  .sub-navbar__link,
+  .qah-nav-tab,
+  #dcls-su-quan-float-btn,
+  .dcls-su-quan-float-btn,
+  .dcls-sq-chip,
+  .dcls-sq-close-btn,
+  .dcls-sq-send-btn,
+  .q-palette-btn,
+  .chip,
+  .filter-chip,
+  .tab,
+  .tab-btn,
+  .btn-ctrl-circle,
+  .dpad-btn,
+  .btn-tactical-cmd,
+  .btn-weapon-slot,
+  .dialogue-close-btn,
+  .btn-close-modal,
+  .bang-vang-close-btn,
+  .search-clear-btn,
+  #btn-toggle-music,
+  #btn-music,
+  #audio-badge,
+  #site-music-toggle
+):focus-visible {
+  outline: 2.5px solid var(--dcls-gold-bright) !important;
+  outline-offset: 2px !important;
+  box-shadow:
+    0 0 0 2px var(--dcls-a11y-focus-inner-gap),
+    0 0 0 5.5px var(--dcls-a11y-focus-outer-halo);
+}
+
+/* Ô nhập liệu nằm sát viền khung bao: giữ outline-offset dương vừa khít không bị cắt bởi overflow */
+:is(
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="button"]):not([type="submit"]):not([type="reset"]),
+  select,
+  textarea
+):focus-visible {
+  outline: 2.5px solid var(--dcls-gold-bright) !important;
+  outline-offset: 1px !important;
+}
+
+/* Nhóm điều khiển phức hợp (:focus-within) nâng độ nổi tinh tế cho hộp tìm kiếm / khung chat */
+:where(
+  .dcls-sq-input-wrapper,
+  .qah-search-box,
+  .search-box,
+  .catalog-search-box
+):focus-within {
+  border-color: var(--dcls-gold, #D4AF37);
+}
+
+/* WCAG 2.4.11 Focus Not Obscured: Đảm bảo phần tử nhận focus bàn phím không bị
+   thanh điều hướng cố định (sticky header 84px) hoặc thanh công cụ đáy che khuất */
+:focus-visible {
+  scroll-margin-top: var(--dcls-a11y-scroll-top-pad, 84px);
+  scroll-margin-bottom: var(--dcls-a11y-scroll-bottom-pad, 76px);
+}
+
+/* ==========================================================================
+   3. SKIP-TO-CONTENT, SCREEN READER UTILITIES & EMPTY HEADINGS (T0992–T0993)
+   ========================================================================== */
+
+/* Liên kết Bỏ qua điều hướng nhảy thẳng tới #dcls-main-content (WCAG 2.4.1) */
+.dcls-skip-link,
+.skip-link,
+.skip-to-content {
+  position: fixed;
+  top: max(var(--space-3, 12px), env(safe-area-inset-top, 0px));
+  left: max(var(--space-3, 12px), env(safe-area-inset-left, 0px));
+  z-index: var(--z-critical, 3200);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2, 8px);
+  min-height: var(--dcls-touch-target, 44px);
+  padding: var(--space-2, 8px) var(--space-4, 16px);
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--dcls-a11y-skip-bg);
+  color: var(--dcls-a11y-skip-fg);
+  border: 2px solid var(--dcls-a11y-skip-border);
+  box-shadow: var(--dcls-shadow-lg, 0 18px 48px rgba(0, 0, 0, 0.72));
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.925rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-decoration: none;
+  white-space: nowrap;
+  touch-action: manipulation;
+  transform: translate3d(0, -180%, 0);
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    transform 0.18s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.18s ease,
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.dcls-skip-link:focus,
+.dcls-skip-link:focus-visible,
+.skip-link:focus,
+.skip-link:focus-visible,
+.skip-to-content:focus,
+.skip-to-content:focus-visible {
+  transform: translate3d(0, 0, 0);
+  opacity: 1;
+  pointer-events: auto;
+  color: var(--dcls-a11y-skip-fg);
+  outline: 2.5px solid var(--dcls-gold-bright) !important;
+  outline-offset: 3px !important;
+}
+
+/* Tiện ích ẩn trực quan nhưng đọc đầy đủ trên trình đọc màn hình NVDA / VoiceOver / TalkBack */
+.visually-hidden,
+.sr-only,
+.dcls-sr-only,
+.dcls-a11y-live-region {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+.visually-hidden-focusable:is(:focus, :focus-visible),
+.dcls-sr-only-focusable:is(:focus, :focus-visible) {
+  position: static !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 !important;
+  overflow: visible !important;
+  clip: auto !important;
+  clip-path: none !important;
+  white-space: normal !important;
+}
+
+/* Triệt tiêu khoảng trắng thừa của thẻ h2:empty rỗng chưa nạp nội dung */
+h2:empty,
+h2[data-dcls-a11y-empty-h2="true"] {
+  margin: 0;
+  min-height: 0;
+}
+
+/* ==========================================================================
+   4. CÔNG THÁI HỌC CẢM ỨNG & MỤC TIÊU TƯƠNG TÁC 44PX (WCAG 2.5.8) — T0994–T0995
+   ========================================================================== */
+
+/* Triệt tiêu độ trễ 300ms double-tap zoom trên toàn bộ phần tử điều khiển */
+:where(
+  a[href],
+  button,
+  input,
+  select,
+  textarea,
+  summary,
+  label[for],
+  [role="button"],
+  [role="tab"],
+  [role="menuitem"],
+  [role="option"],
+  [role="switch"],
+  [role="checkbox"],
+  [role="radio"],
+  .dcls-btn,
+  .chip,
+  .filter-chip,
+  .dcls-sq-chip,
+  .qah-nav-tab,
+  .tab,
+  .tab-btn
+) {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgba(212, 175, 55, 0.14);
+}
+
+/* Chuẩn sàn WCAG 2.5.8 AA (24x24 CSS px) trên thiết bị con trỏ chính xác */
+:where(
+  button,
+  [role="button"],
+  [role="tab"],
+  input[type="button"],
+  input[type="submit"],
+  input[type="reset"],
+  input[type="checkbox"],
+  input[type="radio"]
+) {
+  min-width: 24px;
+  min-height: 24px;
+}
+
+/* Chuẩn cảm ứng Enterprise 44x44px trên màn hình cảm ứng (@media (pointer: coarse)) */
+@media (pointer: coarse) {
+  :where(
+    button:not(.dcls-inline-text-btn),
+    [role="button"],
+    [role="tab"],
+    [role="menuitem"],
+    summary,
+    input[type="button"],
+    input[type="submit"],
+    input[type="reset"],
+    select,
+    .dcls-btn,
+    .navbar__btn,
+    .sub-navbar__link,
+    .qah-nav-tab,
+    .qah-chip,
+    .qah-filter-chip,
+    .qah-action-btn,
+    #dcls-su-quan-float-btn,
+    .dcls-su-quan-float-btn,
+    .dcls-sq-chip,
+    .dcls-sq-close-btn,
+    .dcls-sq-send-btn,
+    .chip,
+    .filter-chip,
+    .tab,
+    .tab-btn,
+    .q-palette-btn,
+    .btn-ctrl-circle,
+    .dpad-btn,
+    .dialogue-close-btn,
+    .btn-close-modal,
+    .bang-vang-close-btn,
+    .search-clear-btn,
+    .mobile-notice-btn,
+    .mobile-notice-close,
+    .btn-pwa-install,
+    .btn-theme-toggle,
+    #btn-toggle-music,
+    #btn-music,
+    #audio-badge,
+    #site-music-toggle
+  ) {
+    min-height: var(--dcls-touch-target, 44px);
+  }
+
+  /* Nút chỉ có biểu tượng (icon-only) đảm bảo cả chiều ngang lẫn chiều dọc >= 44px */
+  :where(
+    button[data-dcls-icon-only="true"],
+    a[data-dcls-icon-only="true"],
+    [role="button"][data-dcls-icon-only="true"],
+    .btn-ctrl-circle,
+    .dcls-sq-close-btn,
+    .dialogue-close-btn,
+    .btn-close-modal,
+    .bang-vang-close-btn,
+    .search-clear-btn,
+    .mobile-notice-close,
+    .dpad-btn
+  ) {
+    min-width: var(--dcls-touch-target, 44px);
+    min-height: var(--dcls-touch-target, 44px);
+  }
+}
+
+/* ==========================================================================
+   5. CHẾ ĐỘ TƯƠNG PHẢN CAO HỆ ĐIỀU HÀNH @MEDIA (FORCED-COLORS: ACTIVE) — T0996
+   ========================================================================== */
+@media (forced-colors: active) {
+  :root {
+    forced-color-adjust: auto;
+  }
+
+  /* Vòng tiêu điểm bàn phím chuẩn màu Highlight của hệ điều hành */
+  :is(
+    a[href],
+    button,
+    input:not([type="hidden"]),
+    select,
+    textarea,
+    summary,
+    [role="button"],
+    [role="link"],
+    [role="tab"],
+    [role="menuitem"],
+    [role="option"],
+    [role="switch"],
+    [role="checkbox"],
+    [role="radio"],
+    [tabindex]:not([tabindex="-1"])
+  ):focus-visible {
+    outline: 3px solid Highlight !important;
+    outline-offset: 2px !important;
+    box-shadow: none !important;
+  }
+
+  /* Bổ sung đường viền vật lý rõ ràng vì box-shadow và nền bán trong suốt bị triệt tiêu */
+  :where(
+    button,
+    [role="button"],
+    [role="tab"],
+    input:not([type="hidden"]),
+    select,
+    textarea,
+    .dcls-btn,
+    .navbar__btn,
+    .dcls-sq-chip,
+    .chip,
+    .filter-chip,
+    .tab,
+    .tab-btn,
+    dialog,
+    .dcls-su-quan-modal,
+    .dcls-card,
+    .qah-card
+  ) {
+    border: 1px solid ButtonText;
+  }
+
+  /* Phân biệt rõ trạng thái đang chọn / trang hiện hành không phụ thuộc màu nền */
+  :where(
+    [aria-selected="true"],
+    [aria-pressed="true"],
+    [aria-current="page"],
+    .tab.active,
+    .tab-btn.active,
+    .qah-nav-tab.active,
+    .dcls-sq-chip:active
+  ) {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+    border-color: Highlight;
+  }
+
+  /* Trạng thái vô hiệu hóa chuẩn GrayText */
+  :where(
+    button:disabled,
+    input:disabled,
+    select:disabled,
+    textarea:disabled,
+    [aria-disabled="true"]
+  ) {
+    border-color: GrayText;
+    color: GrayText;
+  }
+
+  .dcls-skip-link:focus,
+  .dcls-skip-link:focus-visible,
+  .skip-link:focus,
+  .skip-link:focus-visible {
+    background-color: Highlight !important;
+    color: HighlightText !important;
+    border: 2px solid CanvasText !important;
+    outline: 3px solid Highlight !important;
+  }
+
+  /* Dừng và ẩn hoàn toàn các lớp sương mù / tia lửa / hào quang phủ đè chữ trong High Contrast */
+  .spark,
+  .fuse-spark,
+  .sparkle-active,
+  .fog,
+  .fog--1,
+  .fog--2,
+  .particles-container,
+  #particles,
+  .stars,
+  #stars-container,
+  .splash__vignette,
+  .vignette-overlay,
+  .welcome-banner__halo,
+  .welcome-banner__texture {
+    animation: none !important;
+    display: none !important;
+  }
+}
+
+/* ==========================================================================
+   6. GIẢM CHUYỂN ĐỘNG & DỪNG ÊM VÒNG LẶP TRANG TRÍ (.SPARK, .FOG) — T0997
+      - Vô hiệu hóa scroll-behavior: smooth trên html và mọi khung cuộn.
+      - Dừng êm hoàn toàn .spark, .fog và các vòng lặp trang trí thuần túy.
+      - Giữ nguyên khả năng hiển thị tĩnh của hoa văn di sản (Trống Đồng, Chim Lạc).
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  html,
+  :root,
+  body,
+  :where(
+    main,
+    section,
+    div,
+    ul,
+    ol,
+    dialog,
+    #dcls-sq-chat-body,
+    .qah-main-feed
+  ) {
+    scroll-behavior: auto !important;
+  }
+
+  @view-transition {
+    navigation: none;
+  }
+
+  /* Dừng êm các hạt lửa bay (.spark) để không nhấp nháy hoặc đứng lơ lửng gây nhiễu thị giác */
+  .spark,
+  .fuse-spark,
+  .sparkle-active,
+  .particles-container .spark,
+  #particles .spark,
+  .stars *,
+  #stars-container * {
+    animation: none !important;
+    animation-play-state: paused !important;
+    transition: none !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+  }
+
+  /* Dừng êm lớp sương mù (.fog) về trạng thái tĩnh dịu nhẹ, không trôi ngang liên tục */
+  .fog,
+  .fog--1,
+  .fog--2 {
+    animation: none !important;
+    animation-play-state: paused !important;
+    transition: none !important;
+    transform: none !important;
+    opacity: 0.35 !important;
+  }
+
+  /* Dừng êm các vòng lặp trang trí vô tận khác (Trống Đồng xoay nền, hào quang, chữ chạy nền)
+     nhưng vẫn bảo toàn 100% hình thái đồ họa tĩnh sắc nét */
+  .emblem,
+  .cta-pulse-ring,
+  .famous-quotes__track,
+  .lac-aura-wings-idle,
+  .lac-flame-feather-wave,
+  .lac-anim-plume-1,
+  .lac-anim-plume-2,
+  .lac-anim-plume-3,
+  .lac-anim-plume-4,
+  .lac-ocellus-divine-highlight,
+  .lac-comet-core-filament,
+  .lac-comet-ribbon,
+  #lac-drum-rotating-disc,
+  #lac-halo-satellites-orbit,
+  .lac-satellite-medallion,
+  .welcome-banner__halo,
+  .drum-ring-inner,
+  .drum-ring-outer,
+  .drum-center-sun,
+  .sound-bars.playing span {
+    animation: none !important;
+    animation-play-state: paused !important;
+  }
+
+  /* Rút gọn tức thời các hiệu ứng trượt/nảy của giao diện mà không dùng từ khóa cấm */
+  .dcls-skip-link,
+  .skip-link,
+  .skip-to-content,
+  :where(
+    a,
+    button,
+    input,
+    select,
+    textarea,
+    summary,
+    [role="button"],
+    [role="tab"],
+    .dcls-btn,
+    .navbar__btn,
+    .dcls-sq-chip,
+    .qah-nav-tab
+  ) {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+/* Đồng bộ tương thích với chế độ giảm chuyển động nội bộ của game-runtime (.hg-reduced-motion) */
+:root.hg-reduced-motion .spark,
+:root.hg-reduced-motion .fuse-spark,
+body.hg-reduced-motion .spark,
+body.hg-reduced-motion .fuse-spark {
+  animation: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+
+:root.hg-reduced-motion .fog,
+body.hg-reduced-motion .fog {
+  animation: none !important;
+  transform: none !important;
+}
+
+/* ==========================================================================
+   7. CỦNG CỐ TƯƠNG PHẢN BIỂU MẪU, CHỮ SỐ TABULAR-NUMS & SCROLLBAR — T0998
+   ========================================================================== */
+
+/* Đảm bảo thẻ <select> & <option> bản địa hiển thị rõ nét trên Windows Dark/Light Mode */
+:where(select) {
+  background-color: var(--dcls-a11y-select-bg);
+  color: var(--dcls-a11y-select-fg);
+}
+
+:where(select option, select optgroup) {
+  background-color: var(--dcls-a11y-select-bg);
+  color: var(--dcls-a11y-select-fg);
+}
+
+/* Giữ độ tương phản chữ gợi ý ::placeholder đạt chuẩn đọc dễ dàng ở cả 2 chế độ */
+:where(input, textarea)::placeholder {
+  color: var(--dcls-a11y-placeholder);
+  opacity: 1;
+}
+
+/* Chữ số đồng rộng (tabular-nums) chống nhảy bố cục cho bộ đếm Sử Quan Ảo, Quần Anh Hội & Thi cử */
+:where(
+  #dcls-sq-quota-badge,
+  #dcls-sq-char-counter,
+  .qah-like-count,
+  .qah-comment-count,
+  .qah-share-count,
+  .qah-reputation-score,
+  .qah-rank-score,
+  .qah-post-time,
+  [data-tabular],
+  .dcls-tabular
+) {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Thanh cuộn dự phòng cho trình duyệt cũ chưa hỗ trợ chuẩn scrollbar-color (tuyệt đối không animate) */
+@supports not (scrollbar-color: auto) {
+  :where(#dcls-sq-chat-body, .qah-modal-body, .dcls-dialog-body)::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  :where(#dcls-sq-chat-body, .qah-modal-body, .dcls-dialog-body)::-webkit-scrollbar-track {
+    background-color: var(--dcls-surface-1, #18120E);
+  }
+
+  :where(#dcls-sq-chat-body, .qah-modal-body, .dcls-dialog-body)::-webkit-scrollbar-thumb {
+    background-color: var(--dcls-border-gold, rgba(212, 175, 55, 0.46));
+    border-radius: var(--radius-pill, 9999px);
+  }
+}

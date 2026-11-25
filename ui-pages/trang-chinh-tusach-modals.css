@@ -1,0 +1,1302 @@
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — ENTERPRISE HERITAGE DESIGN SYSTEM
+   File:        ui-pages/trang-chinh-tusach-modals.css
+   Agent:       A19 (Chuyên gia Thiết kế & Kỹ sư Phần mềm Giao diện)
+   Division:    Mục Chính 2 — Quản lý bởi LEAD-02
+   Task Range:  T0379-T0399 (Phân hệ T0379–T0391: Tủ Sách Sử Việt & Modal Danh Nhân)
+   Scope:
+     - T0379–T0382: Chuẩn hóa khung hộp thoại #antique-modal-overlay theo thang
+                    --z-modal (2000), overscroll-behavior: contain, khử chuyển động
+                    tràn thuộc tính, tương phản chuẩn WCAG 2.2 AA/AAA cho cả
+                    Sơn Mài Hoàng Kim (dark) và Trúc Thư Giấy Điệp (truc-thu).
+     - T0383–T0386: Tủ Sách Lịch Sử Kinh Điển Đại Việt — hiệu ứng gáy sách nổi 3D
+                    khâu chỉ vàng cổ truyền (Book Spine Depth), tỉ lệ khung 3:4
+                    chống giật bố cục (CLS = 0), lưới 2 cột cân đối trên mobile,
+                    đồng bộ bảng tra cứu và 7 chuyên khảo nguyên tác Hán - Việt.
+     - T0387–T0391: Cửa sổ Bách khoa & Tiểu sử Danh nhân (#grid-nhan-vat,
+                    .character-cards-grid, .character-detail-view) trang trọng
+                    trên cả hai chế độ Sáng/Tối, chân dung tỉ lệ 3:4, chỉ số
+                    chiến thuật tabular-nums, mục lục neo mượt và chạm >= 44px.
+   ========================================================================== */
+
+/* ==========================================================================
+   1. HỆ BIẾN NGỮ NGHĨA CỤC BỘ CHO MODAL CỔ TRANG & TỦ SÁCH (T0379–T0380)
+   Tự động thích ứng Sơn Mài Hoàng Kim (Dark) & Trúc Thư Giấy Điệp (Light)
+   ========================================================================== */
+:root,
+:root[data-theme="dark"],
+body.theme-muc-co {
+  --dcls-am-scrim: var(--dcls-backdrop, rgba(8, 5, 3, 0.84));
+  --dcls-am-bg: var(--dcls-surface-1, #18120E);
+  --dcls-am-surface: var(--dcls-surface-2, #221914);
+  --dcls-am-elevated: var(--dcls-surface-3, #2C211A);
+  --dcls-am-inset: var(--dcls-surface-inset, #130E0B);
+  --dcls-am-header-bg: linear-gradient(135deg, #4E1412 0%, #2B0D0B 56%, #190F0B 100%);
+  --dcls-am-tabs-bg: rgba(24, 18, 14, 0.95);
+
+  --dcls-am-text: var(--dcls-text-primary, #F4ECD8);
+  --dcls-am-text-sub: var(--dcls-text-secondary, #C8B89E);
+  --dcls-am-text-muted: var(--dcls-text-muted, #A6947C);
+  --dcls-am-heading: var(--dcls-text-accent, #F5D77F);
+  --dcls-am-accent: var(--dcls-gold, #D4AF37);
+  --dcls-am-accent-bright: var(--dcls-gold-bright, #F5D77F);
+  --dcls-am-accent-soft: var(--dcls-gold-soft, rgba(212, 175, 55, 0.14));
+  --dcls-am-vermilion: var(--dcls-vermilion, #8E2424);
+  --dcls-am-vermilion-hover: var(--dcls-vermilion-hover, #A93226);
+
+  --dcls-am-border: var(--dcls-border-gold, rgba(212, 175, 55, 0.46));
+  --dcls-am-border-subtle: var(--dcls-border-default, rgba(212, 175, 55, 0.22));
+  --dcls-am-rim-light: inset 0 1px 0 rgba(245, 215, 127, 0.16);
+  --dcls-am-shadow:
+    var(--dcls-shadow-lg, 0 22px 56px rgba(0, 0, 0, 0.76)),
+    0 0 0 1px rgba(212, 175, 55, 0.28);
+
+  /* Biến chất liệu Kệ Sách Kinh Điển & Gáy Sách 3D (Sơn Mài Hoàng Kim) */
+  --dcls-book-cover-bg: linear-gradient(155deg, #2D2018 0%, #1E1510 64%, #150F0B 100%);
+  --dcls-book-cover-hover-bg: linear-gradient(155deg, #36271D 0%, #241913 64%, #18110D 100%);
+  --dcls-book-spine-color: #6E1D1B;
+  --dcls-book-spine-shade: #2B0908;
+  --dcls-book-spine-stitch: rgba(245, 215, 127, 0.68);
+  --dcls-book-page-light: #D8C7A8;
+  --dcls-book-page-dark: #7A634B;
+  --dcls-book-shelf-shadow:
+    3px 3px 0 var(--dcls-book-page-light),
+    4px 4px 0 var(--dcls-book-page-dark),
+    6px 6px 0 var(--dcls-book-page-light),
+    7px 7px 0 var(--dcls-book-page-dark),
+    0 14px 28px rgba(0, 0, 0, 0.58);
+  --dcls-book-shelf-shadow-hover:
+    4px 5px 0 var(--dcls-book-page-light),
+    5px 6px 0 var(--dcls-book-page-dark),
+    8px 9px 0 var(--dcls-book-page-light),
+    9px 10px 0 var(--dcls-book-page-dark),
+    0 20px 38px rgba(0, 0, 0, 0.72),
+    0 0 18px rgba(212, 175, 55, 0.22);
+}
+
+:root[data-theme="truc-thu"],
+:root[data-theme="light"],
+body.theme-truc-thu {
+  --dcls-am-scrim: var(--dcls-backdrop, rgba(36, 21, 11, 0.58));
+  --dcls-am-bg: var(--dcls-bg-canvas, #F6F1E5);
+  --dcls-am-surface: var(--dcls-surface-1, #FFFDF9);
+  --dcls-am-elevated: var(--dcls-surface-elevated, #FFFFFF);
+  --dcls-am-inset: var(--dcls-surface-2, #EFE7D4);
+  --dcls-am-header-bg: linear-gradient(135deg, #7B1E1E 0%, #541212 100%);
+  --dcls-am-tabs-bg: rgba(246, 241, 229, 0.96);
+
+  --dcls-am-text: var(--dcls-text-primary, #24150B);
+  --dcls-am-text-sub: var(--dcls-text-secondary, #58402E);
+  --dcls-am-text-muted: var(--dcls-text-muted, #6E523D);
+  --dcls-am-heading: var(--dcls-vermilion, #8B2500);
+  --dcls-am-accent: var(--dcls-gold, #9A7412);
+  --dcls-am-accent-bright: var(--dcls-vermilion, #8B2500);
+  --dcls-am-accent-soft: var(--dcls-gold-soft, rgba(154, 116, 18, 0.12));
+  --dcls-am-vermilion: var(--dcls-vermilion, #8B2500);
+  --dcls-am-vermilion-hover: var(--dcls-vermilion-hover, #A93226);
+
+  --dcls-am-border: var(--dcls-border-gold, #C4A466);
+  --dcls-am-border-subtle: var(--dcls-border-default, #D8C7A8);
+  --dcls-am-rim-light: inset 0 1px 0 rgba(255, 255, 255, 0.78);
+  --dcls-am-shadow:
+    var(--dcls-shadow-lg, 0 18px 44px rgba(60, 32, 14, 0.20)),
+    0 0 0 1px rgba(154, 116, 18, 0.25);
+
+  /* Biến chất liệu Kệ Sách Kinh Điển & Gáy Sách 3D (Trúc Thư Giấy Điệp) */
+  --dcls-book-cover-bg: linear-gradient(155deg, #FFFDF9 0%, #FAF2E1 64%, #F1E4CA 100%);
+  --dcls-book-cover-hover-bg: linear-gradient(155deg, #FFFFFF 0%, #FDF6E7 64%, #F5E9D0 100%);
+  --dcls-book-spine-color: #7B1E1E;
+  --dcls-book-spine-shade: #460E0E;
+  --dcls-book-spine-stitch: rgba(255, 238, 179, 0.85);
+  --dcls-book-page-light: #FFFDF9;
+  --dcls-book-page-dark: #CBB693;
+  --dcls-book-shelf-shadow:
+    3px 3px 0 var(--dcls-book-page-light),
+    4px 4px 0 var(--dcls-book-page-dark),
+    6px 6px 0 var(--dcls-book-page-light),
+    7px 7px 0 var(--dcls-book-page-dark),
+    0 10px 24px rgba(60, 32, 14, 0.14);
+  --dcls-book-shelf-shadow-hover:
+    4px 5px 0 var(--dcls-book-page-light),
+    5px 6px 0 var(--dcls-book-page-dark),
+    8px 9px 0 var(--dcls-book-page-light),
+    9px 10px 0 var(--dcls-book-page-dark),
+    0 16px 32px rgba(60, 32, 14, 0.22),
+    0 2px 12px rgba(139, 37, 0, 0.12);
+}
+
+/* ==========================================================================
+   2. KHUNG HỘP THOẠI CỔ TRANG #antique-modal-overlay (T0381–T0382)
+   Chuẩn thang --z-modal (2000), overscroll-behavior: contain, không khóa body
+   ========================================================================== */
+#antique-modal-overlay.antique-modal-overlay {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  height: 100dvh !important;
+  z-index: var(--z-modal, 2000) !important;
+  background: var(--dcls-am-scrim) !important;
+  backdrop-filter: blur(var(--blur-sm, 8px)) !important;
+  -webkit-backdrop-filter: blur(var(--blur-sm, 8px)) !important;
+  overscroll-behavior: contain;
+  transition-property: opacity, visibility;
+  transition-duration: var(--duration-normal, 250ms);
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1));
+}
+
+#antique-modal-overlay .antique-modal-box {
+  background: var(--dcls-am-bg) !important;
+  color: var(--dcls-am-text);
+  border: 1.5px solid var(--dcls-am-border) !important;
+  border-radius: var(--radius-lg, 20px) !important;
+  width: min(94vw, 1040px) !important;
+  height: min(88dvh, 880px) !important;
+  max-height: 88dvh !important;
+  box-shadow: var(--dcls-am-shadow), var(--dcls-am-rim-light) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  overscroll-behavior: contain;
+}
+
+#antique-modal-overlay .antique-modal-header {
+  background: var(--dcls-am-header-bg) !important;
+  border-bottom: 2px solid var(--dcls-gold, #D4AF37) !important;
+  padding: var(--space-4, 16px) var(--space-6, 24px);
+  gap: var(--space-3, 12px);
+  box-shadow: inset 0 1px 0 rgba(245, 215, 127, 0.22);
+}
+
+#antique-modal-overlay .antique-modal-title {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif) !important;
+  font-size: clamp(1.15rem, 2.4vw + 0.35rem, 1.68rem) !important;
+  font-weight: var(--weight-bold, 700) !important;
+  line-height: 1.3 !important;
+  letter-spacing: 0.02em;
+  color: #FFF8E7 !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+  text-wrap: balance;
+  margin: 0;
+  min-width: 0;
+}
+
+#antique-modal-overlay .antique-modal-close {
+  width: 44px !important;
+  height: 44px !important;
+  min-width: 44px !important;
+  min-height: 44px !important;
+  flex-shrink: 0;
+  border-radius: var(--radius-pill, 9999px) !important;
+  border: 1.5px solid rgba(245, 215, 127, 0.68) !important;
+  background-color: rgba(255, 248, 231, 0.10) !important;
+  color: #FFF8E7 !important;
+  font-size: 1.15rem !important;
+  line-height: 1;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition-property: transform, background-color, border-color, color, box-shadow !important;
+  transition-duration: var(--duration-fast, 150ms) !important;
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1)) !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #antique-modal-overlay .antique-modal-close:hover {
+    background-color: var(--dcls-gold, #D4AF37) !important;
+    border-color: var(--dcls-gold-bright, #F5D77F) !important;
+    color: #1A1109 !important;
+    transform: rotate(90deg);
+    box-shadow: 0 0 14px rgba(212, 175, 55, 0.42);
+  }
+}
+
+#antique-modal-overlay .antique-modal-close:active {
+  transform: scale(0.93) !important;
+}
+
+#antique-modal-overlay .antique-modal-close:focus-visible {
+  outline: 2px solid var(--dcls-gold-bright, #F5D77F);
+  outline-offset: 2px;
+}
+
+#antique-modal-overlay .antique-modal-body,
+#antique-modal-overlay #modal-body-content {
+  background: var(--dcls-am-bg) !important;
+  color: var(--dcls-am-text);
+  padding: var(--space-6, 24px);
+  overscroll-behavior: contain !important;
+  scrollbar-width: thin;
+  scrollbar-color: var(--dcls-am-accent) transparent;
+}
+
+@supports not (scrollbar-color: auto) {
+  #antique-modal-overlay .antique-modal-body::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  #antique-modal-overlay .antique-modal-body::-webkit-scrollbar-thumb {
+    background-color: var(--dcls-am-accent);
+    border-radius: 9999px;
+  }
+  #antique-modal-overlay .antique-modal-body::-webkit-scrollbar-track {
+    background-color: transparent;
+  }
+}
+
+/* Thanh chuyển đổi chuyên mục (Tabs) bên trong #antique-modal-overlay */
+#antique-modal-overlay .modal-tabs {
+  background: var(--dcls-am-tabs-bg) !important;
+  border-bottom: 1px solid var(--dcls-am-border) !important;
+  padding: var(--space-2, 8px) var(--space-1, 4px) var(--space-3, 12px);
+  margin-bottom: var(--space-5, 20px);
+  gap: var(--space-2, 8px);
+  scrollbar-width: none;
+}
+
+@supports not (scrollbar-color: auto) {
+  #antique-modal-overlay .modal-tabs::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+#antique-modal-overlay .modal-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1-5, 6px);
+  padding: 8px 16px !important;
+  border-radius: var(--radius-pill, 9999px) !important;
+  border: 1px solid var(--dcls-am-border-subtle) !important;
+  background-color: var(--dcls-am-surface) !important;
+  color: var(--dcls-am-text) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif) !important;
+  font-size: var(--text-sm, 0.875rem) !important;
+  font-weight: var(--weight-semibold, 600) !important;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.3;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition-property: transform, opacity, background-color, border-color, color, box-shadow !important;
+  transition-duration: var(--duration-fast, 150ms) !important;
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1)) !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #antique-modal-overlay .modal-tab-btn:hover {
+    border-color: var(--dcls-am-accent) !important;
+    background-color: var(--dcls-am-elevated) !important;
+    color: var(--dcls-am-heading) !important;
+  }
+}
+
+#antique-modal-overlay .modal-tab-btn.active {
+  background: linear-gradient(135deg, var(--dcls-am-vermilion) 0%, #541212 100%) !important;
+  color: #FFFDF9 !important;
+  border-color: var(--dcls-gold, #D4AF37) !important;
+  box-shadow: 0 3px 12px rgba(139, 37, 0, 0.34) !important;
+}
+
+#antique-modal-overlay .modal-tab-btn:focus-visible {
+  outline: 2px solid var(--dcls-am-accent);
+  outline-offset: 2px;
+}
+
+@media (pointer: coarse) {
+  #antique-modal-overlay .modal-tab-btn {
+    min-height: 44px !important;
+  }
+}
+
+/* Nền tảng tương thích Sáng/Tối nhẹ nhàng (:where) cho các .modal-card chung */
+:where(#antique-modal-overlay .modal-card) {
+  background-color: var(--dcls-am-surface);
+  border-color: var(--dcls-am-border-subtle);
+  color: var(--dcls-am-text);
+  transition-property: transform, box-shadow, border-color, background-color;
+  transition-duration: var(--duration-normal, 250ms);
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1));
+}
+
+:where(#antique-modal-overlay .modal-card__title) {
+  color: var(--dcls-am-heading);
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+}
+
+:where(#antique-modal-overlay .modal-card__desc) {
+  color: var(--dcls-am-text-sub);
+}
+
+/* Đảm bảo nút bên trong mọi .modal-card không bị ép nowrap làm tràn khung hẹp */
+#antique-modal-overlay .modal-card .modal-tab-btn {
+  white-space: normal !important;
+  width: 100%;
+  min-width: 0;
+  text-align: center;
+  border-radius: var(--radius-sm, 10px) !important;
+}
+
+/* ==========================================================================
+   3. TỦ SÁCH SỬ VIỆT — KỆ SÁCH KINH ĐIỂN & GÁY SÁCH NỔI 3D (T0383–T0386)
+   Book Spine Depth + Tỉ lệ khung 3:4 chống CLS + Lưới 2 cột trên Mobile
+   ========================================================================== */
+
+/* 3.1 Lưới Kệ Sách Kinh Điển (Áp dụng cho cả #pane-sach-tongquan & class kệ sách) */
+#antique-modal-overlay #pane-sach-tongquan .modal-cards-grid,
+#pane-sach-tongquan .modal-cards-grid,
+.tusach-grid,
+.tu-sach-grid,
+.bookshelf-grid,
+.dcls-bookshelf-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: var(--space-6, 24px) var(--space-5, 20px) !important;
+  align-items: stretch;
+  padding: var(--space-2, 8px) var(--space-1, 4px) var(--space-4, 16px);
+}
+
+/* 3.2 Thẻ Sách Kinh Điển — Gáy Sách Đóng Chỉ Vàng Nổi 3D & Tỉ Lệ 3:4 Chuẩn Thư Tịch */
+#antique-modal-overlay #pane-sach-tongquan .modal-cards-grid > .modal-card,
+#pane-sach-tongquan .modal-cards-grid > .modal-card,
+.tusach-card,
+.tu-sach-card,
+.book-card,
+.dcls-book-card {
+  position: relative;
+  box-sizing: border-box;
+  min-width: 0;
+  /* Tỉ lệ khung 3:4 chuẩn bìa thư tịch cổ chống nhảy bố cục (CLS = 0),
+     kết hợp height: auto để tự giãn an toàn khi người dùng phóng chữ 200% */
+  aspect-ratio: 3 / 4;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-5, 20px) var(--space-4, 16px) var(--space-4, 16px) 28px !important;
+  background: var(--dcls-book-cover-bg) !important;
+  color: var(--dcls-am-text) !important;
+  border: 1.5px solid var(--dcls-am-border) !important;
+  border-left-width: 0 !important;
+  border-radius: 4px 12px 12px 4px !important;
+  box-shadow: var(--dcls-book-shelf-shadow), var(--dcls-am-rim-light) !important;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition-property: transform, box-shadow, border-color, background-color !important;
+  transition-duration: var(--duration-normal, 250ms) !important;
+  transition-timing-function: var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)) !important;
+}
+
+/* Khung ảnh bìa độc lập (nếu sử dụng cấu trúc thẻ bìa riêng trên trang) */
+.tusach-card__cover,
+.tu-sach-card__cover,
+.book-card__cover,
+.dcls-book-cover {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-radius: 3px 10px 10px 3px;
+  background-color: var(--dcls-am-inset);
+}
+
+.tusach-card__cover img,
+.tu-sach-card__cover img,
+.book-card__cover img,
+.dcls-book-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Gáy sách nổi 3D (Book Spine Depth) + 4 đường khâu chỉ vàng cổ truyền phương Đông */
+#antique-modal-overlay #pane-sach-tongquan .modal-cards-grid > .modal-card::before,
+#pane-sach-tongquan .modal-cards-grid > .modal-card::before,
+.tusach-card::before,
+.tu-sach-card::before,
+.book-card::before,
+.dcls-book-card::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  bottom: -1px;
+  left: 0;
+  width: 16px;
+  border-radius: 4px 0 0 4px;
+  background-image:
+    /* 4 nút khâu chỉ tơ vàng ngang gáy sách cổ */
+    linear-gradient(
+      180deg,
+      transparent 0%,
+      transparent 16%,
+      var(--dcls-book-spine-stitch) 16%,
+      var(--dcls-book-spine-stitch) 17.2%,
+      transparent 17.2%,
+      transparent 38%,
+      var(--dcls-book-spine-stitch) 38%,
+      var(--dcls-book-spine-stitch) 39.2%,
+      transparent 39.2%,
+      transparent 61%,
+      var(--dcls-book-spine-stitch) 61%,
+      var(--dcls-book-spine-stitch) 62.2%,
+      transparent 62.2%,
+      transparent 83%,
+      var(--dcls-book-spine-stitch) 83%,
+      var(--dcls-book-spine-stitch) 84.2%,
+      transparent 84.2%,
+      transparent 100%
+    ),
+    /* Khối trụ nổi 3D và rãnh gập bản lề gáy sách */
+    linear-gradient(
+      90deg,
+      var(--dcls-book-spine-shade) 0%,
+      var(--dcls-book-spine-color) 28%,
+      color-mix(in srgb, var(--dcls-book-spine-color) 76%, #ffffff 24%) 54%,
+      var(--dcls-book-spine-color) 78%,
+      var(--dcls-book-spine-shade) 91%,
+      rgba(212, 175, 55, 0.55) 96%,
+      rgba(0, 0, 0, 0.45) 100%
+    );
+  box-shadow: inset 0 1px 0 rgba(255, 248, 220, 0.25);
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Viền chỉ vàng trang nhã đóng khung bìa sách */
+#antique-modal-overlay #pane-sach-tongquan .modal-cards-grid > .modal-card::after,
+#pane-sach-tongquan .modal-cards-grid > .modal-card::after,
+.tusach-card::after,
+.tu-sach-card::after,
+.book-card::after,
+.dcls-book-card::after {
+  content: "";
+  position: absolute;
+  inset: 6px 7px 6px 21px;
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  border-radius: 2px 8px 8px 2px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Sắc độ gáy sách phân biệt 6 bộ Quốc sử / Binh thư / Thi phẩm kinh điển */
+#pane-sach-tongquan .modal-cards-grid > .modal-card:nth-child(1) {
+  --dcls-book-spine-color: #8E2424;
+  --dcls-book-spine-shade: #420B0B;
+}
+#pane-sach-tongquan .modal-cards-grid > .modal-card:nth-child(2) {
+  --dcls-book-spine-color: #1A5276;
+  --dcls-book-spine-shade: #0B2538;
+}
+#pane-sach-tongquan .modal-cards-grid > .modal-card:nth-child(3) {
+  --dcls-book-spine-color: #196F3D;
+  --dcls-book-spine-shade: #0A331B;
+}
+#pane-sach-tongquan .modal-cards-grid > .modal-card:nth-child(4) {
+  --dcls-book-spine-color: #8B3109;
+  --dcls-book-spine-shade: #3D1303;
+}
+#pane-sach-tongquan .modal-cards-grid > .modal-card:nth-child(5) {
+  --dcls-book-spine-color: #7D1945;
+  --dcls-book-spine-shade: #38081D;
+}
+#pane-sach-tongquan .modal-cards-grid > .modal-card:nth-child(6) {
+  --dcls-book-spine-color: #A92424;
+  --dcls-book-spine-shade: #4A0B0B;
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  #antique-modal-overlay #pane-sach-tongquan .modal-cards-grid > .modal-card:hover,
+  #pane-sach-tongquan .modal-cards-grid > .modal-card:hover,
+  .tusach-card:hover,
+  .tu-sach-card:hover,
+  .book-card:hover,
+  .dcls-book-card:hover {
+    background: var(--dcls-book-cover-hover-bg) !important;
+    border-color: var(--dcls-gold, #D4AF37) !important;
+    transform: perspective(960px) translateY(-6px) rotateY(-4deg) !important;
+    box-shadow: var(--dcls-book-shelf-shadow-hover) !important;
+  }
+}
+
+#pane-sach-tongquan .modal-cards-grid > .modal-card:focus-within,
+.tusach-card:focus-within,
+.book-card:focus-within,
+.dcls-book-card:focus-within {
+  outline: 2px solid var(--dcls-am-accent);
+  outline-offset: 3px;
+}
+
+/* Nội dung bên trong từng cuốn sách kinh điển */
+#pane-sach-tongquan .modal-card > * {
+  position: relative;
+  z-index: 2;
+}
+
+#pane-sach-tongquan .modal-card .modal-card__icon {
+  font-size: 1.75rem;
+  line-height: 1.1;
+  margin-bottom: var(--space-2, 8px);
+}
+
+#pane-sach-tongquan .modal-card .modal-card__tag {
+  align-self: flex-start;
+  background: var(--dcls-am-accent-soft) !important;
+  color: var(--dcls-am-accent-bright) !important;
+  border: 1px solid var(--dcls-am-border-subtle);
+  padding: 3px 9px !important;
+  border-radius: var(--radius-xs, 6px) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: var(--text-2xs, 0.6875rem) !important;
+  font-weight: var(--weight-bold, 700);
+  letter-spacing: 0.04em;
+  margin-bottom: var(--space-2, 8px);
+}
+
+#pane-sach-tongquan .modal-card .modal-card__title {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif) !important;
+  font-size: clamp(1rem, 1.3vw + 0.55rem, 1.18rem) !important;
+  font-weight: var(--weight-extrabold, 800) !important;
+  line-height: 1.3;
+  color: var(--dcls-am-heading) !important;
+  margin: 0 0 var(--space-2, 8px) 0;
+  text-wrap: balance;
+}
+
+#pane-sach-tongquan .modal-card .modal-card__desc {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: var(--text-sm, 0.875rem);
+  line-height: 1.6;
+  color: var(--dcls-am-text-sub) !important;
+  margin: 0 0 var(--space-3, 12px) 0;
+  flex: 1 1 auto;
+  text-wrap: pretty;
+}
+
+#pane-sach-tongquan .modal-card .modal-tab-btn.active {
+  margin-top: auto !important;
+  padding: 8px 12px !important;
+  font-size: var(--text-xs, 0.75rem) !important;
+  font-weight: var(--weight-bold, 700) !important;
+  letter-spacing: 0.01em;
+}
+
+/* 3.3 Khung đọc chuyên khảo 6 Tác Phẩm & Bảng Tổng Hợp (#pane-sach-*) */
+/* Hình minh họa lịch sử giữ tỉ lệ gốc 1264:848 chống CLS khi tải mạng chậm */
+#antique-modal-overlay .sach-tab-pane figure img[src*="images/tu-sach/"] {
+  width: 100%;
+  max-width: 760px !important;
+  aspect-ratio: 1264 / 848;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  margin-inline: auto;
+  border-radius: var(--radius-md, 14px) !important;
+  border: 2px solid var(--dcls-am-border) !important;
+  background-color: var(--dcls-am-inset);
+}
+
+/* Chữ số đẳng cách (tabular-nums) cho cột STT & Niên đại bảng tra cứu Tủ Sách */
+#antique-modal-overlay #pane-sach-tongquan table td:nth-child(1),
+#antique-modal-overlay #pane-sach-tongquan table td:nth-child(4) {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Khử vi phạm transition trên các nút điều hướng cuối chuyên khảo Tủ Sách */
+#antique-modal-overlay .sach-tab-pane button[onclick*="chuyenTabSach"] {
+  min-height: 44px;
+  touch-action: manipulation;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  transition-property: transform, opacity, background-color, border-color, color, box-shadow !important;
+  transition-duration: var(--duration-fast, 150ms) !important;
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1)) !important;
+}
+
+#antique-modal-overlay .sach-tab-pane button[onclick*="chuyenTabSach"]:focus-visible {
+  outline: 2px solid var(--dcls-am-accent);
+  outline-offset: 2px;
+}
+
+/* Đồng bộ tương phản tuyệt đối cho Tủ Sách ở chế độ Sơn Mài Hoàng Kim (Dark)
+   (Ghi đè an toàn các inline style nền sáng #FFFDF8 / chữ tối #2C1E18 của HTML gốc) */
+:root:not([data-theme="truc-thu"]):not([data-theme="light"]) body:not(.theme-truc-thu) #antique-modal-overlay .sach-tab-pane {
+  background: transparent !important;
+  color: var(--dcls-am-text) !important;
+}
+
+:root:not([data-theme="truc-thu"]):not([data-theme="light"]) body:not(.theme-truc-thu) #antique-modal-overlay #pane-sach-tongquan > div:nth-child(2),
+:root:not([data-theme="truc-thu"]):not([data-theme="light"]) body:not(.theme-truc-thu) #antique-modal-overlay .sach-tab-pane .tu-lieu-reader-box {
+  background: var(--dcls-am-surface) !important;
+  color: var(--dcls-am-text) !important;
+  border-color: var(--dcls-am-border) !important;
+  box-shadow: var(--dcls-shadow-md, 0 8px 24px rgba(0, 0, 0, 0.56)), var(--dcls-am-rim-light) !important;
+}
+
+:root:not([data-theme="truc-thu"]):not([data-theme="light"]) body:not(.theme-truc-thu) #antique-modal-overlay #pane-sach-tongquan > div:nth-child(2) h4,
+:root:not([data-theme="truc-thu"]):not([data-theme="light"]) body:not(.theme-truc-thu) #antique-modal-overlay .sach-tab-pane .tu-lieu-reader-box h3,
+:root:not([data-theme="truc-thu"]):not([data-theme="light"]) body:not(.theme-truc-thu) #antique-modal-overlay .sach-tab-pane .tu-lieu-reader-box h4 {
+  color: var(--dcls-gold-bright, #F5D77F) !important;
+  border-left-color: var(--dcls-gold, #D4AF37) !important;
+}
+
+:root:not([data-theme="truc-thu"]):not([data-theme="light"]) body:not(.theme-truc-thu) #antique-modal-overlay .sach-tab-pane .tu-lieu-reader-box > div:first-child {
+  border-bottom-color: var(--dcls-am-border) !important;
+}
+
+:root:not([data-theme="truc-thu"]):not([data-theme="light"]) body:not(.theme-truc-thu) #antique-modal-overlay .sach-tab-pane .tu-lieu-reader-box > div:first-child > span {
+  background: var(--dcls-gold-soft, rgba(212, 175, 55, 0.14)) !important;
+  color: var(--dcls-gold-bright, #F5D77F) !important;
+  border-color: var(--dcls-am-border) !important;
+}
+
+:root:not([data-theme="truc-thu"]):not([data-theme="light"]) body:not(.theme-truc-thu) #antique-modal-overlay .sach-tab-pane .tu-lieu-reader-box :is(p, li, ol, ul, div) {
+  color: var(--dcls-am-text) !important;
+}
+
+:root:not([data-theme="truc-thu"]):not([data-theme="light"]) body:not(.theme-truc-thu) #antique-modal-overlay .sach-tab-pane .tu-lieu-reader-box figcaption {
+  color: var(--dcls-am-text-sub) !important;
+}
+
+:root:not([data-theme="truc-thu"]):not([data-theme="light"]) body:not(.theme-truc-thu) #antique-modal-overlay .sach-tab-pane .tu-lieu-reader-box :is(strong, a) {
+  color: var(--dcls-gold-bright, #F5D77F) !important;
+}
+
+:root:not([data-theme="truc-thu"]):not([data-theme="light"]) body:not(.theme-truc-thu) #antique-modal-overlay .sach-tab-pane .tu-lieu-reader-box div[style*="rgba"],
+:root:not([data-theme="truc-thu"]):not([data-theme="light"]) body:not(.theme-truc-thu) #antique-modal-overlay #pane-sach-tongket .tu-lieu-reader-box div[style*="#F9F3E5"] {
+  background: var(--dcls-am-inset) !important;
+  border-color: var(--dcls-am-border) !important;
+}
+
+:root:not([data-theme="truc-thu"]):not([data-theme="light"]) body:not(.theme-truc-thu) #antique-modal-overlay #pane-sach-tongquan table {
+  background: var(--dcls-am-inset) !important;
+  border-color: var(--dcls-am-border) !important;
+}
+
+:root:not([data-theme="truc-thu"]):not([data-theme="light"]) body:not(.theme-truc-thu) #antique-modal-overlay #pane-sach-tongquan table tbody tr:nth-child(odd) {
+  background: rgba(255, 253, 245, 0.02) !important;
+}
+
+:root:not([data-theme="truc-thu"]):not([data-theme="light"]) body:not(.theme-truc-thu) #antique-modal-overlay #pane-sach-tongquan table tbody tr:nth-child(even) {
+  background: rgba(212, 175, 55, 0.06) !important;
+}
+
+:root:not([data-theme="truc-thu"]):not([data-theme="light"]) body:not(.theme-truc-thu) #antique-modal-overlay #pane-sach-tongquan table tbody td {
+  color: var(--dcls-am-text) !important;
+  border-color: var(--dcls-am-border-subtle) !important;
+}
+
+:root:not([data-theme="truc-thu"]):not([data-theme="light"]) body:not(.theme-truc-thu) #antique-modal-overlay #pane-sach-tongquan table tbody td:nth-child(1),
+:root:not([data-theme="truc-thu"]):not([data-theme="light"]) body:not(.theme-truc-thu) #antique-modal-overlay #pane-sach-tongquan table tbody td:nth-child(2) {
+  color: var(--dcls-gold-bright, #F5D77F) !important;
+}
+
+:root:not([data-theme="truc-thu"]):not([data-theme="light"]) body:not(.theme-truc-thu) #antique-modal-overlay #pane-sach-tongquan table tbody td span {
+  color: var(--dcls-am-text-sub) !important;
+}
+
+/* Tinh chỉnh Tủ Sách ở chế độ Trúc Thư Giấy Điệp (Light) */
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) #antique-modal-overlay .sach-tab-pane {
+  background: transparent !important;
+  color: var(--dcls-am-text) !important;
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) #antique-modal-overlay #pane-sach-tongquan > div:first-child {
+  background: linear-gradient(135deg, #FFFDF8 0%, #F4E8CF 100%) !important;
+  border-color: var(--dcls-vermilion, #8B2500) !important;
+  color: var(--dcls-am-text) !important;
+  box-shadow: var(--dcls-shadow-sm, 0 4px 16px rgba(60, 32, 14, 0.08)) !important;
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) #antique-modal-overlay #pane-sach-tongquan > div:first-child h3 {
+  color: var(--dcls-vermilion, #8B2500) !important;
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) #antique-modal-overlay #pane-sach-tongquan > div:first-child h4 {
+  color: var(--dcls-am-text) !important;
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) #antique-modal-overlay #pane-sach-tongquan > div:first-child p {
+  color: var(--dcls-am-text-sub) !important;
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) #antique-modal-overlay .sach-tab-pane .tu-lieu-reader-box {
+  background: var(--dcls-am-surface) !important;
+  color: var(--dcls-am-text) !important;
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(60, 32, 14, 0.06)) !important;
+}
+
+/* ==========================================================================
+   4. CỬA SỔ DANH NHÂN & HỒ SƠ TIỂU SỬ ANH HÙNG (T0387–T0391)
+   Trang trọng trên cả Sơn Mài Hoàng Kim (Dark) & Trúc Thư Giấy Điệp (Light)
+   ========================================================================== */
+
+/* 4.1 Lưới Danh Thiếp Nhân Vật (#grid-nhan-vat / .character-cards-grid) */
+#antique-modal-overlay .character-cards-grid,
+#antique-modal-overlay #grid-nhan-vat {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(244px, 1fr));
+  gap: var(--space-5, 20px);
+  margin-top: var(--space-3, 12px);
+}
+
+#antique-modal-overlay .character-card {
+  background: linear-gradient(165deg, var(--dcls-am-elevated) 0%, var(--dcls-am-surface) 100%) !important;
+  border: 1.5px solid var(--dcls-am-border) !important;
+  border-radius: var(--radius-md, 14px) !important;
+  color: var(--dcls-am-text);
+  box-shadow: var(--dcls-shadow-sm, 0 4px 14px rgba(0, 0, 0, 0.16)), var(--dcls-am-rim-light) !important;
+  touch-action: manipulation;
+  transition-property: transform, box-shadow, border-color, background-color !important;
+  transition-duration: var(--duration-normal, 250ms) !important;
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1)) !important;
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  #antique-modal-overlay .character-card:hover {
+    transform: translateY(-5px) !important;
+    border-color: var(--dcls-gold, #D4AF37) !important;
+    box-shadow: var(--dcls-shadow-gold, 0 10px 26px rgba(212, 175, 55, 0.22)) !important;
+  }
+}
+
+/* Khung chân dung thẻ nhân vật chuẩn tỉ lệ 3:4 chống giật CLS */
+#antique-modal-overlay .character-card__portrait-frame {
+  width: 100%;
+  aspect-ratio: 3 / 4 !important;
+  height: auto !important;
+  border-radius: var(--radius-sm, 10px) !important;
+  border: 1.5px solid var(--dcls-am-border) !important;
+  background-color: #1A110B;
+}
+
+#antique-modal-overlay .character-card__badge {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-variant-numeric: tabular-nums;
+  background: linear-gradient(135deg, rgba(123, 30, 30, 0.95) 0%, rgba(58, 12, 12, 0.98) 100%);
+  color: #FCE09B;
+  border: 1px solid rgba(212, 175, 55, 0.72);
+}
+
+#antique-modal-overlay .character-card__title-tag {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  color: var(--dcls-am-accent-bright) !important;
+  letter-spacing: 0.05em;
+}
+
+#antique-modal-overlay .character-card__name {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  color: var(--dcls-am-text) !important;
+  text-wrap: balance;
+}
+
+#antique-modal-overlay .character-card__desc {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  color: var(--dcls-am-text-sub) !important;
+  line-height: 1.58;
+  text-wrap: pretty;
+}
+
+#antique-modal-overlay .character-card__btn {
+  min-height: 44px;
+  background: linear-gradient(135deg, var(--dcls-am-vermilion) 0%, #521212 100%) !important;
+  color: #FFFDF9 !important;
+  border: 1px solid var(--dcls-gold, #D4AF37) !important;
+  border-radius: var(--radius-sm, 10px) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-weight: var(--weight-bold, 700);
+  touch-action: manipulation;
+  transition-property: transform, opacity, background-color, border-color, color, box-shadow !important;
+  transition-duration: var(--duration-fast, 150ms) !important;
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1)) !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #antique-modal-overlay .character-card__btn:hover {
+    background: linear-gradient(135deg, var(--dcls-am-vermilion-hover) 0%, var(--dcls-am-vermilion) 100%) !important;
+    border-color: var(--dcls-gold-bright, #F5D77F) !important;
+    box-shadow: 0 4px 14px rgba(139, 37, 0, 0.36);
+  }
+}
+
+#antique-modal-overlay .character-card__btn:focus-visible {
+  outline: 2px solid var(--dcls-am-accent);
+  outline-offset: 2px;
+}
+
+/* 4.2 Thanh Điều Hướng Đầu Trang Hồ Sơ Danh Nhân (.character-nav-toolbar) */
+#antique-modal-overlay .character-nav-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2, 8px);
+  padding: 0 0 var(--space-4, 16px) 0;
+  margin-bottom: var(--space-5, 20px);
+  border-bottom: 1px dashed var(--dcls-am-border);
+}
+
+#antique-modal-overlay .character-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1-5, 6px);
+  min-height: 40px;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm, 10px);
+  border: 1px solid var(--dcls-am-border-subtle);
+  background-color: var(--dcls-am-surface);
+  color: var(--dcls-am-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  font-weight: var(--weight-semibold, 600);
+  cursor: pointer;
+  touch-action: manipulation;
+  transition-property: transform, opacity, background-color, border-color, color, box-shadow !important;
+  transition-duration: var(--duration-fast, 150ms) !important;
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1)) !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #antique-modal-overlay .character-nav-btn:hover {
+    background-color: var(--dcls-am-elevated);
+    border-color: var(--dcls-am-accent);
+    color: var(--dcls-am-heading);
+  }
+}
+
+#antique-modal-overlay .character-nav-btn--primary {
+  background: linear-gradient(135deg, var(--dcls-am-vermilion) 0%, #541212 100%);
+  color: #FFFDF9;
+  border-color: var(--dcls-gold, #D4AF37);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #antique-modal-overlay .character-nav-btn--primary:hover {
+    background: linear-gradient(135deg, var(--dcls-am-vermilion-hover) 0%, var(--dcls-am-vermilion) 100%);
+    color: #FFFFFF;
+    border-color: var(--dcls-gold-bright, #F5D77F);
+  }
+}
+
+#antique-modal-overlay .character-nav-btn:focus-visible {
+  outline: 2px solid var(--dcls-am-accent);
+  outline-offset: 2px;
+}
+
+@media (pointer: coarse) {
+  #antique-modal-overlay .character-nav-btn {
+    min-height: 44px;
+  }
+}
+
+/* 4.3 Bố Cục Hồ Sơ Tiểu Sử Danh Nhân 2 Cột (.character-detail-view) */
+#antique-modal-overlay .character-detail-view {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-7, 28px);
+}
+
+@media (min-width: 860px) {
+  #antique-modal-overlay .character-detail__left {
+    position: sticky;
+    top: 0;
+    flex: 0 0 288px;
+  }
+}
+
+/* Chân dung chính của Danh nhân: tỉ lệ 3:4 chuẩn khung tranh cung đình */
+#antique-modal-overlay .character-detail__portrait-wrap {
+  width: 100%;
+  max-width: 280px;
+  aspect-ratio: 3 / 4 !important;
+  height: auto !important;
+  border-radius: var(--radius-md, 14px);
+  border: 2.5px solid var(--dcls-gold, #D4AF37);
+  background-color: #1A110B;
+  box-shadow:
+    var(--dcls-shadow-md, 0 8px 24px rgba(0, 0, 0, 0.42)),
+    0 0 0 1px rgba(212, 175, 55, 0.25);
+}
+
+#antique-modal-overlay .character-badge-tag {
+  background-color: var(--dcls-am-surface);
+  border: 1px solid var(--dcls-am-border-subtle);
+  color: var(--dcls-am-text-sub);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-variant-numeric: tabular-nums;
+}
+
+#antique-modal-overlay .character-badge-tag--gold {
+  background-color: var(--dcls-am-accent-soft);
+  border-color: var(--dcls-am-border);
+  color: var(--dcls-am-heading);
+}
+
+/* Bảng chỉ số chiến thuật: áp dụng bắt buộc tabular-nums */
+#antique-modal-overlay .character-stats-box {
+  background-color: var(--dcls-am-surface);
+  border: 1.5px solid var(--dcls-am-border);
+  border-radius: var(--radius-md, 14px);
+  padding: var(--space-4, 16px);
+  box-shadow: var(--dcls-am-rim-light);
+}
+
+#antique-modal-overlay .character-stats-title {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  color: var(--dcls-am-heading);
+  letter-spacing: 0.06em;
+}
+
+#antique-modal-overlay .character-stat-row {
+  color: var(--dcls-am-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-variant-numeric: tabular-nums;
+  gap: var(--space-2, 8px);
+}
+
+#antique-modal-overlay .character-stat-row > span:last-child {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-size: var(--text-xs, 0.75rem);
+  font-variant-numeric: tabular-nums;
+  color: var(--dcls-am-accent-bright);
+}
+
+#antique-modal-overlay .character-stat-bar-bg {
+  flex: 1 1 auto;
+  width: auto;
+  min-width: 72px;
+  height: 8px;
+  background-color: var(--dcls-am-inset);
+  border: 1px solid var(--dcls-am-border-subtle);
+  border-radius: var(--radius-pill, 9999px);
+}
+
+#antique-modal-overlay .character-stat-bar-fill {
+  background: linear-gradient(90deg, var(--dcls-gold, #D4AF37) 0%, var(--dcls-am-vermilion) 100%);
+  border-radius: var(--radius-pill, 9999px);
+}
+
+/* Cột Phải: Danh vị, Mục lục nhanh, Các chương tiểu sử & Danh ngôn */
+#antique-modal-overlay .character-detail__right {
+  min-width: 0;
+  gap: var(--space-4, 16px);
+}
+
+#antique-modal-overlay .character-detail__header-title {
+  border-bottom: 1.5px solid var(--dcls-am-border);
+  padding-bottom: var(--space-3, 12px);
+}
+
+#antique-modal-overlay .character-detail__subtag {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  color: var(--dcls-am-accent-bright);
+  letter-spacing: 0.08em;
+}
+
+#antique-modal-overlay .character-detail__mainname {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: clamp(1.55rem, 2.8vw + 0.4rem, 2.1rem);
+  color: var(--dcls-am-text);
+  text-wrap: balance;
+  margin: 6px 0 4px 0;
+}
+
+#antique-modal-overlay .character-detail__era {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  color: var(--dcls-am-text-sub);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Mục lục chuyên khảo nhanh (.character-quick-nav) */
+#antique-modal-overlay .character-quick-nav {
+  background-color: var(--dcls-am-surface);
+  border: 1px dashed var(--dcls-am-border);
+  border-radius: var(--radius-md, 14px);
+  padding: var(--space-3, 12px) var(--space-4, 16px);
+}
+
+#antique-modal-overlay .character-quick-nav > span {
+  color: var(--dcls-am-heading) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+}
+
+#antique-modal-overlay .character-quick-nav a {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--dcls-am-border-subtle);
+  background-color: var(--dcls-am-elevated);
+  color: var(--dcls-am-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-semibold, 600);
+  font-variant-numeric: tabular-nums;
+  touch-action: manipulation;
+  transition-property: transform, background-color, border-color, color, box-shadow !important;
+  transition-duration: var(--duration-fast, 150ms) !important;
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1)) !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #antique-modal-overlay .character-quick-nav a:hover {
+    background-color: var(--dcls-am-vermilion);
+    border-color: var(--dcls-gold, #D4AF37);
+    color: #FFFDF9;
+  }
+}
+
+#antique-modal-overlay .character-quick-nav a:focus-visible {
+  outline: 2px solid var(--dcls-am-accent);
+  outline-offset: 2px;
+}
+
+@media (pointer: coarse) {
+  #antique-modal-overlay .character-quick-nav a {
+    min-height: 44px;
+  }
+}
+
+/* Khối nội dung từng chương tiểu sử (.character-section-box) */
+#antique-modal-overlay .character-section-box {
+  scroll-margin-top: 76px;
+  background-color: var(--dcls-am-surface) !important;
+  border: 1px solid var(--dcls-am-border-subtle) !important;
+  border-left: 4px solid var(--dcls-am-accent) !important;
+  border-radius: var(--radius-md, 14px) !important;
+  padding: var(--space-4, 16px) var(--space-5, 20px) !important;
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.08)), var(--dcls-am-rim-light);
+}
+
+#antique-modal-overlay #sec-quan-su.character-section-box {
+  border-left-color: var(--dcls-am-vermilion) !important;
+}
+
+#antique-modal-overlay .character-section-box__title {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: clamp(1rem, 1.4vw + 0.5rem, 1.14rem) !important;
+  line-height: 1.38 !important;
+  color: var(--dcls-am-heading) !important;
+  margin-bottom: var(--space-2, 8px);
+  text-wrap: balance;
+}
+
+#antique-modal-overlay .character-section-box__text {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: var(--text-base, 1rem);
+  line-height: 1.8;
+  color: var(--dcls-am-text) !important;
+  max-inline-size: 72ch;
+}
+
+#antique-modal-overlay .character-section-box__text strong {
+  color: var(--dcls-am-heading) !important;
+  font-weight: var(--weight-bold, 700);
+}
+
+#antique-modal-overlay .character-section-box__text em {
+  color: var(--dcls-am-text-sub) !important;
+}
+
+/* Hộp câu nói bất hủ lưu truyền thiên thu (.character-quote-box) */
+#antique-modal-overlay .character-quote-box {
+  background: linear-gradient(
+    135deg,
+    var(--dcls-am-accent-soft) 0%,
+    var(--dcls-am-surface) 100%
+  );
+  border: 1.5px solid var(--dcls-am-border);
+  border-left: 5px solid var(--dcls-am-vermilion);
+  border-radius: var(--radius-md, 14px);
+  padding: var(--space-4, 16px) var(--space-5, 20px);
+  box-shadow: var(--dcls-am-rim-light);
+}
+
+#antique-modal-overlay .character-quote-box__title {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  color: var(--dcls-am-heading);
+  letter-spacing: 0.06em;
+}
+
+#antique-modal-overlay .character-quote-box__quote {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: clamp(0.98rem, 1.3vw + 0.5rem, 1.12rem);
+  line-height: 1.72;
+  color: var(--dcls-am-text);
+  text-wrap: pretty;
+}
+
+/* ==========================================================================
+   5. RESPONSIVE DI ĐỘNG: LƯỚI KỆ SÁCH 2 CỘT & FULL-SCREEN MODAL (<= 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+  #antique-modal-overlay.antique-modal-overlay {
+    background: var(--dcls-am-bg) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    padding: 0 !important;
+  }
+
+  #antique-modal-overlay .antique-modal-box {
+    width: 100vw !important;
+    max-width: 100vw !important;
+    height: 100vh !important;
+    height: 100dvh !important;
+    max-height: 100dvh !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+
+  #antique-modal-overlay .antique-modal-header {
+    padding: max(14px, var(--sat, env(safe-area-inset-top, 0px))) 16px 14px 16px !important;
+  }
+
+  #antique-modal-overlay .antique-modal-body,
+  #antique-modal-overlay #modal-body-content {
+    padding: 16px 14px max(24px, var(--sab, env(safe-area-inset-bottom, 0px))) 14px !important;
+  }
+
+  #antique-modal-overlay .modal-tabs {
+    margin: -16px -14px 16px -14px !important;
+    padding: 10px 14px !important;
+    top: -16px !important;
+  }
+
+  /* LƯỚI KỆ SÁCH 2 CỘT GỌN ĐẸP TRÊN DI ĐỘNG (Ghi đè quy tắc 1fr cũ) */
+  #antique-modal-overlay #pane-sach-tongquan .modal-cards-grid,
+  #pane-sach-tongquan .modal-cards-grid,
+  .tusach-grid,
+  .tu-sach-grid,
+  .bookshelf-grid,
+  .dcls-bookshelf-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: var(--space-3, 12px) !important;
+    padding: 4px 0 12px;
+  }
+
+  #antique-modal-overlay #pane-sach-tongquan .modal-cards-grid > .modal-card,
+  #pane-sach-tongquan .modal-cards-grid > .modal-card,
+  .tusach-card,
+  .tu-sach-card,
+  .book-card,
+  .dcls-book-card {
+    padding: 12px 10px 12px 19px !important;
+    border-radius: 3px 10px 10px 3px !important;
+    box-shadow:
+      2px 2px 0 var(--dcls-book-page-light),
+      3px 3px 0 var(--dcls-book-page-dark),
+      4px 4px 0 var(--dcls-book-page-light),
+      5px 5px 0 var(--dcls-book-page-dark),
+      0 6px 16px rgba(0, 0, 0, 0.24) !important;
+  }
+
+  #antique-modal-overlay #pane-sach-tongquan .modal-cards-grid > .modal-card::before,
+  #pane-sach-tongquan .modal-cards-grid > .modal-card::before,
+  .tusach-card::before,
+  .tu-sach-card::before,
+  .book-card::before,
+  .dcls-book-card::before {
+    width: 11px;
+  }
+
+  #antique-modal-overlay #pane-sach-tongquan .modal-cards-grid > .modal-card::after,
+  #pane-sach-tongquan .modal-cards-grid > .modal-card::after,
+  .tusach-card::after,
+  .tu-sach-card::after,
+  .book-card::after,
+  .dcls-book-card::after {
+    inset: 4px 5px 4px 14px;
+  }
+
+  #pane-sach-tongquan .modal-card .modal-card__icon {
+    font-size: 1.35rem;
+    margin-bottom: 4px;
+  }
+
+  #pane-sach-tongquan .modal-card .modal-card__tag {
+    font-size: 0.625rem !important;
+    padding: 2px 6px !important;
+    margin-bottom: 6px;
+  }
+
+  #pane-sach-tongquan .modal-card .modal-card__title {
+    font-size: 0.92rem !important;
+    line-height: 1.28;
+    margin-bottom: 6px;
+  }
+
+  #pane-sach-tongquan .modal-card .modal-card__desc {
+    font-size: 0.78rem;
+    line-height: 1.46;
+    margin-bottom: 10px;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  #pane-sach-tongquan .modal-card .modal-tab-btn.active {
+    padding: 6px 8px !important;
+    font-size: 0.72rem !important;
+    line-height: 1.25;
+  }
+
+  /* Lưới nhân vật giữ 2 cột gọn gàng trên điện thoại thông thường */
+  #antique-modal-overlay .character-cards-grid,
+  #antique-modal-overlay #grid-nhan-vat {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: var(--space-3, 12px) !important;
+  }
+
+  #antique-modal-overlay .character-detail-view {
+    flex-direction: column;
+    gap: var(--space-5, 20px);
+  }
+
+  #antique-modal-overlay .character-detail__portrait-wrap {
+    max-width: 220px;
+    margin-inline: auto;
+  }
+
+  #antique-modal-overlay .character-section-box {
+    padding: 14px !important;
+  }
+}
+
+/* Bảo hiểm chống tràn cho thiết bị siêu hẹp (<= 340px) */
+@media (max-width: 340px) {
+  #antique-modal-overlay #pane-sach-tongquan .modal-cards-grid,
+  #pane-sach-tongquan .modal-cards-grid,
+  .tusach-grid,
+  .tu-sach-grid,
+  .bookshelf-grid,
+  .dcls-bookshelf-grid,
+  #antique-modal-overlay .character-cards-grid,
+  #antique-modal-overlay #grid-nhan-vat {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
+
+/* ==========================================================================
+   6. TÔN TRỌNG TÙY CHỌN GIẢM CHUYỂN ĐỘNG (prefers-reduced-motion: reduce)
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  #antique-modal-overlay.antique-modal-overlay,
+  #antique-modal-overlay .antique-modal-close,
+  #antique-modal-overlay .modal-tab-btn,
+  #antique-modal-overlay .modal-card,
+  #antique-modal-overlay .character-card,
+  #antique-modal-overlay .character-card__img,
+  #antique-modal-overlay .character-card__btn,
+  #antique-modal-overlay .character-nav-btn,
+  #antique-modal-overlay .character-quick-nav a,
+  #antique-modal-overlay .character-stat-bar-fill,
+  #antique-modal-overlay .character-detail-view,
+  #antique-modal-overlay .sach-tab-pane button[onclick*="chuyenTabSach"],
+  .tusach-card,
+  .tu-sach-card,
+  .book-card,
+  .dcls-book-card {
+    animation: none !important;
+    transition-duration: 0.01ms !important;
+  }
+}

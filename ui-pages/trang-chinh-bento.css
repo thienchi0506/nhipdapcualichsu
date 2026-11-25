@@ -1,0 +1,824 @@
+@charset "UTF-8";
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — ENTERPRISE HERITAGE DESIGN SYSTEM
+   File:        ui-pages/trang-chinh-bento.css
+   Agent:       A14 (Chuyên gia Thiết kế & Kỹ sư Phần mềm Giao diện)
+   Division:    Mục Chính 2 — Quản lý bởi Tổng Công Trình Sư LEAD-02
+   Task Range:  T0274-T0294
+   Scope:       Độc quyền nâng cấp khu vực #khu-vuc ("Chọn Hành Trình Của Bạn")
+                trên trang-chinh.html theo chuẩn Enterprise Bento Cards:
+                - Viền ánh đồng tinh tế + viền sáng nội bộ (inner specular bevel)
+                - Hệ bóng đổ đa lớp thích ứng kép Sơn Mài Hoàng Kim (Dark) &
+                  Trúc Thư Giấy Điệp (Light) — đảm bảo tương phản WCAG 2.2 AA/AAA
+                - Lưới đồng cao (grid-auto-rows: 1fr) + căn đáy CTA tuyệt đối
+                  (margin-top: auto) giữa cả 3 thẻ hành trình
+                - Huy hiệu tiến độ học tập trực tiếp (.bento-progress) chuẩn
+                  font-variant-numeric: tabular-nums, không chặn sự kiện click
+                - Hiệu ứng hover nâng nhẹ -4px CHỈ trong
+                  @media (hover: hover) and (pointer: fine)
+                - Triệt tiêu 100% transition: all, bảo đảm touch target >= 44px
+                  và tôn trọng @media (prefers-reduced-motion: reduce)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   [T0274 & T0278] BIẾN CỤC BỘ KHU VỰC BENTO (#khu-vuc) — TƯƠNG THÍCH 2 THEME
+   Mặc định & [data-theme="dark"] / body.theme-muc-co: Sơn Mài Hoàng Kim (Dark)
+   -------------------------------------------------------------------------- */
+#khu-vuc,
+:root[data-theme="dark"] #khu-vuc,
+body.theme-muc-co #khu-vuc {
+  --bento-card-radius: var(--radius-lg, 20px);
+  --bento-body-radius: var(--radius-md, 14px);
+  --bento-card-bg: var(--dcls-surface-1, #18120E);
+  --bento-card-border: var(--dcls-border-gold, rgba(212, 175, 55, 0.46));
+  --bento-card-border-hover: var(--dcls-gold-bright, #F5D77F);
+  --bento-card-bevel: inset 0 1px 0 rgba(245, 215, 127, 0.24),
+                      inset 0 0 0 1px rgba(212, 175, 55, 0.10);
+  --bento-card-shadow:
+    0 2px 6px rgba(0, 0, 0, 0.34),
+    0 10px 26px rgba(0, 0, 0, 0.48),
+    0 20px 44px rgba(8, 5, 3, 0.42);
+  --bento-card-shadow-hover:
+    0 8px 18px rgba(0, 0, 0, 0.46),
+    0 20px 44px rgba(0, 0, 0, 0.64),
+    0 0 28px rgba(212, 175, 55, 0.22);
+
+  /* Mảng kính mờ thân thẻ — Cặp nền/chữ khóa chặt chống lỗi chữ tối trên nền tối */
+  --bento-body-bg: linear-gradient(
+    165deg,
+    rgba(34, 25, 20, 0.92) 0%,
+    rgba(20, 14, 11, 0.96) 100%
+  );
+  --bento-body-bg-hover: linear-gradient(
+    165deg,
+    rgba(42, 31, 24, 0.95) 0%,
+    rgba(24, 17, 13, 0.98) 100%
+  );
+  --bento-body-border: rgba(212, 175, 55, 0.30);
+  --bento-body-border-hover: rgba(245, 215, 127, 0.56);
+  --bento-body-shadow:
+    inset 0 1px 0 rgba(245, 215, 127, 0.14),
+    0 8px 22px rgba(0, 0, 0, 0.42);
+
+  --bento-title-color: var(--dcls-gold-bright, #F5D77F);
+  --bento-desc-color: var(--dcls-text-secondary, #DECBB3);
+
+  /* Cụm huy hiệu đầu thẻ */
+  --bento-icon-bg: rgba(20, 14, 11, 0.86);
+  --bento-icon-border: rgba(212, 175, 55, 0.62);
+  --bento-tag-bg: rgba(110, 24, 24, 0.90);
+  --bento-tag-color: var(--dcls-gold-bright, #F5D77F);
+  --bento-tag-border: rgba(212, 175, 55, 0.54);
+
+  /* Cụm tiến độ học tập trực tiếp (.bento-progress) */
+  --bento-prog-bg: rgba(15, 11, 9, 0.72);
+  --bento-prog-border: rgba(212, 175, 55, 0.28);
+  --bento-prog-text: var(--dcls-text-primary, #F4ECD8);
+  --bento-prog-metric: var(--dcls-gold-bright, #F5D77F);
+  --bento-prog-track: rgba(212, 175, 55, 0.18);
+  --bento-prog-fill: linear-gradient(90deg, #D4AF37 0%, #F5D77F 60%, #3BA984 100%);
+  --bento-prog-dot: #3BA984;
+  --bento-prog-dot-glow: rgba(59, 169, 132, 0.45);
+
+  /* Nút hành động chính & phụ */
+  --bento-cta-bg: linear-gradient(135deg, var(--dcls-vermilion, #8E2424) 0%, #5E1414 100%);
+  --bento-cta-bg-hover: linear-gradient(135deg, #F5D77F 0%, #D4AF37 100%);
+  --bento-cta-color: var(--dcls-text-on-vermilion, #FFFDF9);
+  --bento-cta-color-hover: var(--dcls-text-on-gold, #1A1109);
+  --bento-cta-border: rgba(245, 215, 127, 0.62);
+  --bento-cta-shadow: 0 4px 14px rgba(0, 0, 0, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+
+  /* Nút chiến dịch khóa tạm (#bd938-entry) */
+  --bento-locked-bg: linear-gradient(135deg, rgba(38, 26, 20, 0.94) 0%, rgba(18, 12, 8, 0.97) 100%);
+  --bento-locked-border: rgba(212, 175, 55, 0.48);
+  --bento-locked-title: #EFE2CC;
+  --bento-locked-sub: #F5D77F;
+
+  --bento-focus-ring: var(--dcls-focus-ring, var(--dcls-gold, #D4AF37));
+}
+
+/* Chế độ Sáng: Trúc Thư Giấy Điệp — Tương phản Mực Nho & Chu Sa trên Giấy Điệp */
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) #khu-vuc {
+  --bento-card-bg: var(--dcls-surface-1, #FFFDF9);
+  --bento-card-border: var(--dcls-border-gold, #C4A466);
+  --bento-card-border-hover: var(--dcls-gold-strong, var(--dcls-border-strong, #9A7412));
+  --bento-card-bevel: inset 0 1px 0 rgba(255, 255, 255, 0.88),
+                      inset 0 0 0 1px rgba(154, 116, 18, 0.14);
+  --bento-card-shadow:
+    0 2px 6px rgba(60, 32, 14, 0.07),
+    0 10px 24px rgba(60, 32, 14, 0.11),
+    0 18px 38px rgba(36, 21, 11, 0.08);
+  --bento-card-shadow-hover:
+    0 8px 18px rgba(60, 32, 14, 0.11),
+    0 20px 42px rgba(60, 32, 14, 0.16),
+    0 0 22px rgba(154, 116, 18, 0.16);
+
+  --bento-body-bg: linear-gradient(
+    165deg,
+    rgba(255, 253, 249, 0.95) 0%,
+    rgba(246, 239, 224, 0.97) 100%
+  );
+  --bento-body-bg-hover: linear-gradient(
+    165deg,
+    rgba(255, 254, 251, 0.98) 0%,
+    rgba(250, 244, 232, 0.99) 100%
+  );
+  --bento-body-border: rgba(154, 116, 18, 0.34);
+  --bento-body-border-hover: rgba(139, 37, 0, 0.52);
+  --bento-body-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.92),
+    0 6px 18px rgba(60, 32, 14, 0.12);
+
+  --bento-title-color: var(--dcls-vermilion, #8B2500);
+  --bento-desc-color: var(--dcls-text-secondary, #4A3525);
+
+  --bento-icon-bg: rgba(255, 253, 249, 0.92);
+  --bento-icon-border: rgba(154, 116, 18, 0.65);
+  --bento-tag-bg: rgba(139, 37, 0, 0.92);
+  --bento-tag-color: #FFFDF9;
+  --bento-tag-border: rgba(245, 215, 127, 0.65);
+
+  --bento-prog-bg: rgba(239, 231, 212, 0.82);
+  --bento-prog-border: rgba(154, 116, 18, 0.32);
+  --bento-prog-text: var(--dcls-text-primary, #24150B);
+  --bento-prog-metric: var(--dcls-vermilion, #8B2500);
+  --bento-prog-track: rgba(154, 116, 18, 0.20);
+  --bento-prog-fill: linear-gradient(90deg, #9A7412 0%, #B88917 55%, #196F3D 100%);
+  --bento-prog-dot: #196F3D;
+  --bento-prog-dot-glow: rgba(25, 111, 61, 0.30);
+
+  --bento-cta-bg: linear-gradient(135deg, var(--dcls-vermilion, #8B2500) 0%, #681A00 100%);
+  --bento-cta-bg-hover: linear-gradient(135deg, #B88917 0%, #9A7412 100%);
+  --bento-cta-color: #FFFDF9;
+  --bento-cta-color-hover: #FFFDF9;
+  --bento-cta-border: rgba(154, 116, 18, 0.58);
+  --bento-cta-shadow: 0 4px 12px rgba(139, 37, 0, 0.20), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+
+  --bento-locked-bg: linear-gradient(135deg, rgba(239, 231, 212, 0.96) 0%, rgba(229, 217, 191, 0.98) 100%);
+  --bento-locked-border: rgba(154, 116, 18, 0.56);
+  --bento-locked-title: #24150B;
+  --bento-locked-sub: #8B2500;
+
+  --bento-focus-ring: var(--dcls-focus-ring, var(--dcls-vermilion, #8B2500));
+}
+
+/* --------------------------------------------------------------------------
+   [T0274 & T0275 & T0276] BỐ CỤC KHUNG #khu-vuc & LƯỚI BENTO ĐỒNG CAO
+   -------------------------------------------------------------------------- */
+#khu-vuc {
+  position: relative;
+  max-width: var(--container-xl, 1280px);
+  margin-inline: auto;
+  padding-block: var(--space-3, 12px) var(--space-12, 48px);
+  scroll-margin-top: calc(84px + env(safe-area-inset-top, 0px));
+}
+
+#khu-vuc .cards-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-auto-rows: auto;
+  align-items: stretch;
+  gap: var(--space-5, 20px);
+  max-width: 1180px;
+  margin-inline: auto;
+  padding-block: var(--space-6, 24px) var(--space-4, 16px);
+  padding-left: max(var(--space-4, 16px), env(safe-area-inset-left, 0px));
+  padding-right: max(var(--space-4, 16px), env(safe-area-inset-right, 0px));
+  perspective: none;
+  box-sizing: border-box;
+}
+
+/* Tablet (769px – 1024px): Lưới Bento bất đối xứng 2 + 1 đồng cao */
+@media (min-width: 769px) and (max-width: 1024px) {
+  #khu-vuc .cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
+    gap: var(--space-5, 20px);
+    padding-block: var(--space-8, 32px) var(--space-6, 24px);
+  }
+
+  #khu-vuc .card--sa-ban {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Desktop (>= 1025px): Lưới Bento 3 cột chuẩn mực, đồng cao 1fr tuyệt đối */
+@media (min-width: 1025px) {
+  #khu-vuc .cards-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
+    gap: var(--space-7, 28px);
+    padding-block: var(--space-8, 32px) var(--space-6, 24px);
+  }
+}
+
+/* Mobile (<= 768px): Ghi đè sạch các !important cũ trong trang-chinh.html */
+@media (max-width: 768px) {
+  #khu-vuc {
+    padding-block: var(--space-2, 8px) var(--space-8, 32px);
+  }
+
+  #khu-vuc .cards-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-auto-rows: auto;
+    gap: var(--space-4, 16px) !important;
+    padding-top: var(--space-3, 12px) !important;
+    padding-bottom: var(--space-2, 8px) !important;
+    padding-left: max(var(--space-4, 16px), env(safe-area-inset-left, 0px)) !important;
+    padding-right: max(var(--space-4, 16px), env(safe-area-inset-right, 0px)) !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   [T0277 & T0278] VỎ THẺ ENTERPRISE BENTO CARD (#khu-vuc .card)
+   - Viền ánh đồng 1.5px + lớp tráng men viền sáng nội bộ (::before)
+   - Container query inline-size độc lập cho từng thẻ
+   - Triệt tiêu transition: all và vô hiệu hóa nghiêng 3D gây nhòe chữ
+   -------------------------------------------------------------------------- */
+#khu-vuc .card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  inline-size: 100%;
+  min-inline-size: 0;
+  height: 100%;
+  min-height: 452px;
+  padding: 0 !important;
+  border-radius: var(--bento-card-radius);
+  background-color: var(--bento-card-bg);
+  border: 1.5px solid var(--bento-card-border);
+  box-shadow: var(--bento-card-shadow) !important;
+  overflow: hidden;
+  overflow: clip;
+  isolation: isolate;
+  container: bento-journey-card / inline-size;
+  transform: translate3d(0, 0, 0) !important;
+  transform-style: flat;
+  will-change: transform, box-shadow;
+  transition:
+    transform var(--duration-normal, 250ms) var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)),
+    box-shadow var(--duration-normal, 250ms) ease,
+    border-color var(--duration-fast, 150ms) ease,
+    background-color var(--duration-fast, 150ms) ease !important;
+}
+
+/* Lớp viền ánh kim nội bộ (Inner Specular Bronze Bevel) */
+#khu-vuc .card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 5;
+  box-shadow: var(--bento-card-bevel);
+  transition: opacity var(--duration-normal, 250ms) ease;
+}
+
+/* Dấu nhấn viền đồng khi thẻ có dữ liệu tiến độ hoạt động */
+#khu-vuc .card[data-bento-progress="active"],
+#khu-vuc .card[data-bento-progress="complete"] {
+  border-color: var(--dcls-gold, #D4AF37);
+}
+
+/* Nhận diện tiêu điểm bàn phím ở cấp thẻ (Modern Web Guidance `card`) */
+#khu-vuc .card:has(:focus-visible) {
+  border-color: var(--bento-focus-ring);
+  box-shadow:
+    0 0 0 2px var(--bento-focus-ring),
+    var(--bento-card-shadow-hover) !important;
+}
+
+@media (max-width: 768px) {
+  #khu-vuc .card {
+    min-height: 360px !important;
+    border-radius: var(--radius-lg, 20px);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   [T0279] LỚP ẢNH NỀN NGHỆ THUẬT, LỚP PHỦ CHUYỂN SẮC & ÁNH KIM QUÉT
+   -------------------------------------------------------------------------- */
+#khu-vuc .card__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-size: cover;
+  background-position: center 22%;
+  background-repeat: no-repeat;
+  transform: scale(1.001);
+  transition: transform var(--duration-slow, 380ms) var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1));
+}
+
+#khu-vuc .card__overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(110% 75% at 50% 0%, rgba(245, 215, 127, 0.14) 0%, transparent 62%),
+    linear-gradient(
+      180deg,
+      rgba(15, 11, 9, 0.28) 0%,
+      rgba(15, 11, 9, 0.18) 34%,
+      rgba(15, 11, 9, 0.78) 100%
+    );
+  transition: opacity var(--duration-normal, 250ms) ease;
+}
+
+#khu-vuc .card__sheen {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  mix-blend-mode: soft-light;
+  background: radial-gradient(
+    circle 240px at var(--mouse-x, 50%) var(--mouse-y, 28%),
+    rgba(255, 243, 214, 0.42) 0%,
+    rgba(212, 175, 55, 0.16) 46%,
+    transparent 78%
+  );
+  transition: opacity var(--duration-normal, 250ms) ease;
+}
+
+/* Khóa triệt để hiệu ứng zoom/translateZ thừa trên thiết bị cảm ứng không có chuột */
+#khu-vuc .card:hover .card__bg,
+#khu-vuc .card:hover .card__icon,
+#khu-vuc .card:hover .card__top,
+#khu-vuc .card:hover .card__title,
+#khu-vuc .card:hover .card__desc,
+#khu-vuc .card:hover .card__btn {
+  transform: none;
+}
+
+#khu-vuc .card:hover .card__sheen {
+  opacity: 0;
+}
+
+/* --------------------------------------------------------------------------
+   [T0280] CỤM HUY HIỆU ĐẦU THẺ (.card__top, .card__icon, .card__tag)
+   -------------------------------------------------------------------------- */
+#khu-vuc .card__top {
+  position: relative;
+  z-index: 3;
+  flex: 0 0 auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3, 12px);
+  min-height: 148px;
+  padding: var(--space-5, 20px) var(--space-5, 20px) var(--space-3, 12px);
+  transform: none;
+  transition: transform var(--duration-normal, 250ms) ease;
+}
+
+#khu-vuc .card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  flex: 0 0 52px;
+  border-radius: var(--radius-md, 14px);
+  background: var(--bento-icon-bg);
+  border: 1.5px solid var(--bento-icon-border);
+  box-shadow:
+    0 6px 16px rgba(0, 0, 0, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  font-size: 1.75rem;
+  line-height: 1;
+  transition:
+    transform var(--duration-normal, 250ms) var(--ease-spring, cubic-bezier(0.22, 1, 0.36, 1)),
+    border-color var(--duration-fast, 150ms) ease,
+    box-shadow var(--duration-normal, 250ms) ease;
+}
+
+#khu-vuc .card__tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill, 9999px);
+  background: var(--bento-tag-bg);
+  color: var(--bento-tag-color);
+  border: 1px solid var(--bento-tag-border);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  #khu-vuc .card__top {
+    min-height: 112px;
+    padding: var(--space-4, 16px) var(--space-4, 16px) var(--space-2, 8px);
+  }
+
+  #khu-vuc .card__icon {
+    width: 48px !important;
+    height: 48px !important;
+    min-width: 48px !important;
+    min-height: 48px !important;
+    font-size: 1.55rem !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   [T0281 & T0282] THÂN THẺ BENTO (.card__body, .card__title, .card__desc)
+   - flex: 1 1 auto + flex-direction: column để đẩy chân thẻ xuống đáy đồng nhất
+   -------------------------------------------------------------------------- */
+#khu-vuc .card__body {
+  position: relative;
+  z-index: 3;
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-inline-size: 0;
+  margin: 0 var(--space-3, 12px) var(--space-3, 12px);
+  padding: var(--space-5, 20px);
+  border-radius: var(--bento-body-radius);
+  background: var(--bento-body-bg);
+  border: 1px solid var(--bento-body-border);
+  box-shadow: var(--bento-body-shadow);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  text-align: start;
+  transition:
+    background-color var(--duration-normal, 250ms) ease,
+    border-color var(--duration-normal, 250ms) ease,
+    box-shadow var(--duration-normal, 250ms) ease;
+}
+
+#khu-vuc .card__title {
+  margin: 0 0 var(--space-2, 8px);
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: clamp(1.22rem, 1.4vw + 0.75rem, 1.48rem);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+  color: var(--bento-title-color);
+  text-shadow: none;
+  text-wrap: balance;
+  transform: none;
+  transition: color var(--duration-fast, 150ms) ease;
+}
+
+#khu-vuc .card__desc {
+  margin: 0 0 var(--space-4, 16px);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: clamp(0.88rem, 0.35vw + 0.8rem, 0.96rem);
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--bento-desc-color);
+  text-wrap: pretty;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+  overflow: clip;
+  min-height: 0;
+  max-height: none;
+  transform: none;
+}
+
+@media (max-width: 768px) {
+  #khu-vuc .card__body {
+    margin: 0 var(--space-3, 12px) var(--space-3, 12px);
+    padding: var(--space-4, 16px);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   [T0288] HUY HIỆU TIẾN ĐỘ SỐNG ĐỘNG (.bento-progress)
+   - Bắt buộc font-variant-numeric: tabular-nums cho mọi chỉ số tiến độ/điểm số
+   - pointer-events: none để tuyệt đối không can thiệp sự kiện click gốc
+   -------------------------------------------------------------------------- */
+#khu-vuc .bento-progress {
+  margin-top: auto;
+  margin-bottom: var(--space-3, 12px);
+  padding: 9px 12px 10px;
+  border-radius: var(--radius-sm, 10px);
+  background: var(--bento-prog-bg);
+  border: 1px solid var(--bento-prog-border);
+  pointer-events: none;
+  user-select: none;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-inline-size: 0;
+}
+
+#khu-vuc .bento-progress__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2, 8px);
+  min-inline-size: 0;
+}
+
+#khu-vuc .bento-progress__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-inline-size: 0;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--bento-prog-text);
+}
+
+#khu-vuc .bento-progress__label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+#khu-vuc .bento-progress__dot {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 8px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--bento-prog-dot);
+  box-shadow: 0 0 0 3px var(--bento-prog-dot-glow);
+}
+
+#khu-vuc .bento-progress[data-tone="gold"] .bento-progress__dot {
+  background-color: var(--dcls-gold, #D4AF37);
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.32);
+}
+
+#khu-vuc .bento-progress__metric {
+  flex: 0 0 auto;
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--bento-prog-metric);
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
+  white-space: nowrap;
+}
+
+#khu-vuc .bento-progress__track {
+  position: relative;
+  inline-size: 100%;
+  height: 5px;
+  border-radius: var(--radius-pill, 9999px);
+  background: var(--bento-prog-track);
+  overflow: hidden;
+  overflow: clip;
+}
+
+#khu-vuc .bento-progress__fill {
+  height: 100%;
+  border-radius: inherit;
+  background: var(--bento-prog-fill);
+  transform-origin: left center;
+  transition: width var(--duration-slow, 380ms) var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1));
+}
+
+/* --------------------------------------------------------------------------
+   [T0283 & T0284 & T0286] CHÂN THẺ CTA THẲNG HÀNG TUYỆT ĐỐI & CHUẨN CẢM ỨNG 44PX
+   -------------------------------------------------------------------------- */
+/* Khi thẻ KHÔNG có .bento-progress, cụm CTA đầu tiên tự động nhận margin-top: auto */
+#khu-vuc .card:not(.card--sa-ban) .card__body > .card__btn {
+  margin-top: auto;
+}
+
+#khu-vuc .card--sa-ban .card__body > div:not(.bento-progress) {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2, 8px) !important;
+  inline-size: 100%;
+}
+
+/* Khi thẻ CÓ .bento-progress (đã mang margin-top: auto), cụm CTA nối tiếp sát bên dưới */
+#khu-vuc .card .card__body > .bento-progress + .card__btn,
+#khu-vuc .card--sa-ban .card__body > .bento-progress + div:not(.bento-progress) {
+  margin-top: 0;
+}
+
+#khu-vuc .card__btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2, 8px);
+  inline-size: 100%;
+  min-height: 44px;
+  padding: 11px 18px;
+  border-radius: var(--radius-pill, 9999px);
+  background: var(--bento-cta-bg);
+  color: var(--bento-cta-color);
+  border: 1.5px solid var(--bento-cta-border);
+  box-shadow: var(--bento-cta-shadow);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  box-sizing: border-box;
+  transform: translate3d(0, 0, 0);
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-spring, cubic-bezier(0.22, 1, 0.36, 1)),
+    background-color var(--duration-fast, 150ms) ease,
+    border-color var(--duration-fast, 150ms) ease,
+    color var(--duration-fast, 150ms) ease,
+    box-shadow var(--duration-fast, 150ms) ease,
+    opacity var(--duration-fast, 150ms) ease;
+}
+
+/* Cặp nút đôi Sa Bàn 2D / Sa Bàn 3D: luôn giữ độ tương phản cao trên cả 2 theme */
+#khu-vuc .card--sa-ban .card__body > div:not(.bento-progress) > .card__btn {
+  flex: 1 1 116px !important;
+  min-height: 44px;
+  padding: 10px 10px !important;
+  font-size: 0.82rem !important;
+  border-radius: var(--radius-pill, 9999px) !important;
+}
+
+#khu-vuc .card__btn.card__btn--3d {
+  color: #F5D77F;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.34), inset 0 1px 0 rgba(245, 215, 127, 0.16);
+}
+
+/* Nút Bạch Đằng 938 (#bd938-entry): khôi phục flex-direction: column trên mọi màn hình
+   và đồng bộ màu sắc theo theme nhưng bảo toàn 100% sự kiện click mở hộp thoại thông báo */
+#khu-vuc #bd938-entry.card__btn--locked {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 3px !important;
+  margin-top: 10px !important;
+  min-height: 50px !important;
+  padding: 8px 14px !important;
+  border-radius: var(--radius-md, 14px) !important;
+  background: var(--bento-locked-bg) !important;
+  border: 1.5px dashed var(--bento-locked-border) !important;
+  box-shadow: none !important;
+  white-space: normal !important;
+  line-height: 1.32 !important;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+#khu-vuc #bd938-entry.card__btn--locked > span:first-child {
+  color: var(--bento-locked-title) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.80rem;
+  font-weight: 700;
+}
+
+#khu-vuc #bd938-entry.card__btn--locked > span:last-child {
+  color: var(--bento-locked-sub) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.72rem !important;
+  font-weight: 600;
+}
+
+/* Focus-visible chuẩn WCAG 2.2 (>= 3:1 contrast) */
+#khu-vuc .card__btn:focus-visible,
+#khu-vuc #bd938-entry:focus-visible {
+  outline: 2px solid var(--bento-focus-ring);
+  outline-offset: 3px;
+}
+
+/* Phản hồi nhấn vật lý tức thì (:active) */
+#khu-vuc .card__btn:active {
+  transform: scale(0.98);
+}
+
+/* Đảm bảo mục tiêu cảm ứng tối thiểu >= 44px trên thiết bị trỏ thô */
+@media (pointer: coarse) {
+  #khu-vuc .card__btn,
+  #khu-vuc .card--sa-ban .card__body > div:not(.bento-progress) > .card__btn,
+  #khu-vuc #bd938-entry.card__btn--locked {
+    min-height: 46px !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   [T0285] HIỆU ỨNG HOVER NÂNG NHẸ -4PX ĐỘC QUYỀN TRÊN THIẾT BỊ CÓ CHUỘT CHÍNH XÁC
+   TUYỆT ĐỐI chỉ kích hoạt trong @media (hover: hover) and (pointer: fine)
+   -------------------------------------------------------------------------- */
+@media (hover: hover) and (pointer: fine) {
+  #khu-vuc .card:hover {
+    transform: translateY(-4px) !important;
+    border-color: var(--bento-card-border-hover);
+    box-shadow: var(--bento-card-shadow-hover) !important;
+  }
+
+  #khu-vuc .card:hover .card__bg {
+    transform: scale(1.045);
+  }
+
+  #khu-vuc .card:hover .card__sheen {
+    opacity: 0.85;
+  }
+
+  #khu-vuc .card:hover .card__icon {
+    transform: translateY(-2px) scale(1.05);
+    border-color: var(--dcls-gold-bright, #F5D77F);
+    box-shadow:
+      0 8px 18px rgba(0, 0, 0, 0.38),
+      0 0 16px rgba(212, 175, 55, 0.36);
+  }
+
+  #khu-vuc .card:hover .card__body {
+    background: var(--bento-body-bg-hover);
+    border-color: var(--bento-body-border-hover);
+  }
+
+  #khu-vuc .card__btn:not(.card__btn--locked):hover {
+    transform: translateY(-1px);
+    background: var(--bento-cta-bg-hover) !important;
+    color: var(--bento-cta-color-hover) !important;
+    border-color: var(--dcls-gold-bright, #F5D77F) !important;
+    box-shadow: var(--dcls-shadow-gold, 0 6px 20px rgba(212, 175, 55, 0.34));
+  }
+
+  #khu-vuc #bd938-entry.card__btn--locked:hover {
+    border-color: var(--dcls-gold, #D4AF37) !important;
+    transform: translateY(-1px);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   [T0287] CONTAINER QUERIES — THÍCH ỨNG THEO ĐỘ RỘNG THỰC TẾ CỦA TỪNG THẺ BENTO
+   -------------------------------------------------------------------------- */
+/* Màn hình siêu hẹp (ví dụ viewport 320px -> card ~288px): xếp dọc 2 nút Sa Bàn gọn gàng */
+@container bento-journey-card (inline-size < 285px) {
+  #khu-vuc .card__top {
+    flex-wrap: wrap;
+  }
+
+  #khu-vuc .card--sa-ban .card__body > div:not(.bento-progress) > .card__btn {
+    flex: 1 1 100% !important;
+  }
+}
+
+/* Khi thẻ Sa Bàn mở rộng 2 cột trên Tablet (> 540px): bố cục Bento rộng thoáng */
+@container bento-journey-card (inline-size > 540px) {
+  #khu-vuc .card__body {
+    padding: var(--space-6, 24px);
+  }
+
+  #khu-vuc .card__desc {
+    max-width: 62ch;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   [T0286] TÔN TRỌNG TUYỆT ĐỐI @media (prefers-reduced-motion: reduce)
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  #khu-vuc .card,
+  #khu-vuc .card::before,
+  #khu-vuc .card__bg,
+  #khu-vuc .card__overlay,
+  #khu-vuc .card__sheen,
+  #khu-vuc .card__top,
+  #khu-vuc .card__icon,
+  #khu-vuc .card__body,
+  #khu-vuc .card__title,
+  #khu-vuc .card__btn,
+  #khu-vuc .bento-progress__fill {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  #khu-vuc .card,
+  #khu-vuc .card:hover,
+  #khu-vuc .card:active,
+  #khu-vuc .card:hover .card__bg,
+  #khu-vuc .card:hover .card__icon,
+  #khu-vuc .card__btn:hover,
+  #khu-vuc .card__btn:active,
+  #khu-vuc #bd938-entry.card__btn--locked:hover {
+    transform: none !important;
+  }
+
+  #khu-vuc .card:hover .card__sheen {
+    opacity: 0 !important;
+  }
+}

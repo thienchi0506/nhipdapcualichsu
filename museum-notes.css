@@ -1,88 +1,561 @@
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — ENTERPRISE HERITAGE DESIGN SYSTEM
+   File:        museum-notes.css
+   Agent:       A19 (Chuyên gia Thiết kế & Kỹ sư Phần mềm Giao diện)
+   Division:    Mục Chính 2 — Quản lý bởi LEAD-02
+   Task Range:  T0379-T0399 (Phân hệ T0392–T0399: Sổ Ghi Chú Bảo Tàng & Hộp Ấn Tín)
+   Scope:
+     - T0392–T0394: Chuẩn hóa <dialog:modal> overscroll-behavior: contain và
+                    dialog::backdrop { overflow: hidden; overscroll-behavior: contain; }
+                    chống cuộn xuyên nền tuyệt đối mà không khóa cứng html/body;
+                    đồng bộ thang --z-modal (2000) và thanh cuộn chuẩn @supports.
+     - T0395–T0397: Thiết kế khung mã khóa .museum-notes__lock tinh tế như
+                    Hộp Ấn Tín Cung Đình (viền kép son vàng, góc chiện Đông Sơn,
+                    nhãn chu sa, ô mật mã tabular-nums chuẩn cảm ứng >= 48px).
+     - T0398–T0399: Kiểu chữ dễ đọc (--font-display, --font-editorial, --font-ui,
+                    --font-mono) và tương thích trọn vẹn cả Sơn Mài Hoàng Kim
+                    (:root, :root[data-theme="dark"], body.theme-muc-co) lẫn
+                    Trúc Thư Giấy Điệp (:root[data-theme="truc-thu"], body.theme-truc-thu).
+   ========================================================================== */
+
+/* ==========================================================================
+   1. HỆ BIẾN NGỮ NGHĨA SỔ GHI CHÚ BẢO TÀNG (SƠN MÀI DARK & TRÚC THƯ LIGHT)
+   ========================================================================== */
+:root,
+:root[data-theme="dark"],
+body.theme-muc-co {
+  --mn-backdrop: var(--dcls-backdrop, rgba(8, 5, 3, 0.80));
+  --mn-bg: var(--dcls-surface-1, #18120E);
+  --mn-surface: var(--dcls-surface-2, #221914);
+  --mn-elevated: var(--dcls-surface-3, #2C211A);
+  --mn-inset: var(--dcls-surface-inset, #130E0B);
+
+  --mn-header-bg: linear-gradient(135deg, #541412 0%, #2C0C0A 60%, #1A0F0B 100%);
+  --mn-header-text: #FFF8E7;
+  --mn-status-bg: rgba(212, 175, 55, 0.14);
+  --mn-status-border: rgba(212, 175, 55, 0.36);
+  --mn-status-text: var(--dcls-gold-bright, #F5D77F);
+
+  --mn-text: var(--dcls-text-primary, #F4ECD8);
+  --mn-text-secondary: var(--dcls-text-secondary, #C8B89E);
+  --mn-text-muted: var(--dcls-text-muted, #A6947C);
+  --mn-heading: var(--dcls-text-accent, #F5D77F);
+  --mn-accent: var(--dcls-gold, #D4AF37);
+  --mn-accent-bright: var(--dcls-gold-bright, #F5D77F);
+  --mn-vermilion: var(--dcls-vermilion, #8E2424);
+  --mn-vermilion-hover: var(--dcls-vermilion-hover, #A93226);
+  --mn-focus: var(--dcls-gold-bright, #F5D77F);
+  --mn-focus-halo: rgba(212, 175, 55, 0.18);
+  --mn-danger: #E57368;
+
+  --mn-border: var(--dcls-border-gold, rgba(212, 175, 55, 0.48));
+  --mn-border-subtle: var(--dcls-border-default, rgba(212, 175, 55, 0.22));
+  --mn-shadow:
+    var(--dcls-shadow-lg, 0 22px 56px rgba(0, 0, 0, 0.76)),
+    0 0 0 1px rgba(212, 175, 55, 0.24);
+
+  /* Hộp Ấn Tín (.museum-notes__lock) — Sơn Mài Khảm Vàng */
+  --mn-seal-bg: linear-gradient(160deg, #271C15 0%, #1A120E 65%, #140E0A 100%);
+  --mn-seal-inner-gap: #18120E;
+  --mn-seal-inner-line: rgba(212, 175, 55, 0.28);
+  --mn-seal-corner: rgba(245, 215, 127, 0.72);
+  --mn-seal-stamp-bg: rgba(142, 36, 36, 0.28);
+  --mn-seal-stamp-border: rgba(212, 175, 55, 0.65);
+  --mn-seal-stamp-text: #F5D77F;
+  --mn-input-bg: #120D0A;
+  --mn-code-bg: #120E0B;
+  --mn-code-text: #F4ECD8;
+  --mn-scrollbar-thumb: var(--dcls-gold, #D4AF37);
+  --mn-scrollbar-track: #140E0B;
+}
+
+:root[data-theme="truc-thu"],
+:root[data-theme="light"],
+body.theme-truc-thu {
+  --mn-backdrop: var(--dcls-backdrop, rgba(36, 21, 11, 0.56));
+  --mn-bg: var(--dcls-bg-canvas, #F6F1E5);
+  --mn-surface: var(--dcls-surface-1, #FFFDF9);
+  --mn-elevated: var(--dcls-surface-elevated, #FFFFFF);
+  --mn-inset: var(--dcls-surface-2, #EFE7D4);
+
+  --mn-header-bg: linear-gradient(135deg, #7B1E1E 0%, #541212 100%);
+  --mn-header-text: #FFFDF9;
+  --mn-status-bg: rgba(255, 248, 225, 0.16);
+  --mn-status-border: rgba(245, 215, 127, 0.45);
+  --mn-status-text: #FFF3D6;
+
+  --mn-text: var(--dcls-text-primary, #24150B);
+  --mn-text-secondary: var(--dcls-text-secondary, #58402E);
+  --mn-text-muted: var(--dcls-text-muted, #6E523D);
+  --mn-heading: var(--dcls-vermilion, #8B2500);
+  --mn-accent: var(--dcls-gold, #9A7412);
+  --mn-accent-bright: var(--dcls-vermilion, #8B2500);
+  --mn-vermilion: var(--dcls-vermilion, #8B2500);
+  --mn-vermilion-hover: var(--dcls-vermilion-hover, #A93226);
+  --mn-focus: var(--dcls-vermilion, #8B2500);
+  --mn-focus-halo: rgba(139, 37, 0, 0.14);
+  --mn-danger: #B8372B;
+
+  --mn-border: var(--dcls-border-gold, #C4A466);
+  --mn-border-subtle: var(--dcls-border-default, #D8C7A8);
+  --mn-shadow:
+    var(--dcls-shadow-lg, 0 18px 44px rgba(60, 32, 14, 0.18)),
+    0 0 0 1px rgba(154, 116, 18, 0.22);
+
+  /* Hộp Ấn Tín (.museum-notes__lock) — Trúc Thư Chu Sa */
+  --mn-seal-bg: linear-gradient(160deg, #FFFDF9 0%, #FAF1DF 68%, #F2E5CC 100%);
+  --mn-seal-inner-gap: #FAF4E6;
+  --mn-seal-inner-line: rgba(139, 37, 0, 0.24);
+  --mn-seal-corner: #8B2500;
+  --mn-seal-stamp-bg: rgba(139, 37, 0, 0.08);
+  --mn-seal-stamp-border: #8B2500;
+  --mn-seal-stamp-text: #8B2500;
+  --mn-input-bg: #FFFFFF;
+  --mn-code-bg: #F3EADB;
+  --mn-code-text: #24150B;
+  --mn-scrollbar-thumb: #8B6843;
+  --mn-scrollbar-track: #EAE0CD;
+}
+
+/* ==========================================================================
+   2. CHUẨN DIALOG CONTAINMENT & CHỐNG CUỘN XUYÊN NỀN (T0392–T0394)
+   Tuân thủ tuyệt đối: dialog:modal & dialog::backdrop (không khóa html/body)
+   ========================================================================== */
+dialog:modal,
+.museum-notes:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop,
+.museum-notes::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.museum-notes::backdrop {
+  background-color: var(--mn-backdrop);
+  backdrop-filter: blur(var(--blur-xs, 4px));
+  -webkit-backdrop-filter: blur(var(--blur-xs, 4px));
+}
+
 .museum-notes {
-    box-sizing: border-box;
-    width: min(1100px, calc(100% - 24px));
-    max-width: calc(100% - 24px);
-    max-height: 90vh;
-    max-height: 90dvh;
-    margin: auto;
-    padding: 0;
-    overflow: auto;
-    color: #382414;
-    background: #fff9ed;
-    border: 2px solid #c6a326;
-    border-radius: 16px;
-    box-shadow: 0 20px 70px #0008;
+  box-sizing: border-box;
+  z-index: var(--z-modal, 2000);
+  width: min(1040px, calc(100vw - 24px));
+  max-width: calc(100vw - 24px);
+  max-height: 90vh;
+  max-height: 90dvh;
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  color: var(--mn-text);
+  background-color: var(--mn-bg);
+  border: 1.5px solid var(--mn-border);
+  border-radius: var(--radius-lg, 20px);
+  box-shadow: var(--mn-shadow);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: var(--text-base, 1rem);
+  line-height: 1.6;
+  scrollbar-width: thin;
+  scrollbar-color: var(--mn-scrollbar-thumb) var(--mn-scrollbar-track);
 }
-.museum-notes::backdrop { background: #140c08b8; }
+
+/* Chỉ kích hoạt bố cục cột linh hoạt khi hộp thoại thực sự [open] */
+.museum-notes[open] {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+@supports not (scrollbar-color: auto) {
+  .museum-notes ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  .museum-notes ::-webkit-scrollbar-thumb {
+    background-color: var(--mn-scrollbar-thumb);
+    border-radius: 9999px;
+  }
+  .museum-notes ::-webkit-scrollbar-track {
+    background-color: var(--mn-scrollbar-track);
+  }
+}
+
+/* ==========================================================================
+   3. TIÊU ĐỀ CUNG ĐÌNH & THANH TRẠNG THÁI (HEADER & LIVE STATUS)
+   ========================================================================== */
 .museum-notes__header {
-    position: sticky;
-    top: 0;
-    z-index: 1;
-    display: grid;
-    grid-template-columns: 1fr auto;
-    align-items: center;
-    gap: 4px 16px;
-    padding: 12px 20px;
-    background: #711c1c;
-    color: #ffedb0;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  flex-shrink: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-2, 8px) var(--space-4, 16px);
+  padding: var(--space-4, 16px) clamp(16px, 3vw, 24px);
+  background: var(--mn-header-bg);
+  color: var(--mn-header-text);
+  border-bottom: 2px solid var(--dcls-gold, #D4AF37);
+  box-shadow: inset 0 1px 0 rgba(245, 215, 127, 0.22);
 }
-.museum-notes__header h2 { margin: 0; font-size: clamp(21px, 4vw, 30px); }
-.museum-notes__status { grid-column: 1 / -1; margin: 0; font-size: 15px; }
-.museum-notes__status:empty { display: none; }
-.museum-notes__body { padding: 16px clamp(12px, 3vw, 24px) 24px; }
-.museum-notes__body section + section { margin-top: 28px; }
-.museum-notes__toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
-.museum-notes__toolbar h3 { margin: 0; font-size: 22px; }
-.museum-notes__actions { display: flex; flex-wrap: wrap; gap: 8px; }
-.museum-notes pre[hidden] { display: none !important; }
+
+.museum-notes__header h2 {
+  margin: 0;
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: clamp(1.25rem, 2.8vw + 0.3rem, 1.75rem);
+  font-weight: var(--weight-bold, 700);
+  line-height: 1.28;
+  letter-spacing: 0.02em;
+  color: var(--mn-header-text);
+  text-wrap: balance;
+}
+
+.museum-notes__status {
+  grid-column: 1 / -1;
+  margin: var(--space-1, 4px) 0 0;
+  padding: 6px 12px;
+  border-radius: var(--radius-xs, 6px);
+  border: 1px solid var(--mn-status-border);
+  background-color: var(--mn-status-bg);
+  color: var(--mn-status-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  font-weight: var(--weight-medium, 500);
+  line-height: 1.45;
+}
+
+.museum-notes__status:empty {
+  display: none;
+}
+
+/* ==========================================================================
+   4. THÂN HỘP THOẠI & HỆ NÚT TƯƠNG TÁC CHUẨN 44PX
+   ========================================================================== */
+.museum-notes__body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: clamp(18px, 3vw, 28px) clamp(14px, 3vw, 28px)
+    max(24px, env(safe-area-inset-bottom, 0px));
+}
+
+.museum-notes__body section {
+  background-color: var(--mn-surface);
+  border: 1px solid var(--mn-border-subtle);
+  border-radius: var(--radius-md, 14px);
+  padding: var(--space-4, 16px) clamp(14px, 2.4vw, 22px);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.museum-notes__body section + section {
+  margin-top: var(--space-5, 20px);
+}
+
+.museum-notes__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3, 12px);
+}
+
+.museum-notes__toolbar h3 {
+  margin: 0;
+  min-width: 0;
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: clamp(1.08rem, 2vw + 0.25rem, 1.32rem);
+  font-weight: var(--weight-bold, 700);
+  line-height: 1.38;
+  color: var(--mn-heading);
+  text-wrap: balance;
+}
+
+.museum-notes__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2, 8px);
+}
+
+.museum-notes pre[hidden] {
+  display: none !important;
+}
+
 .museum-notes button {
-    min-height: 44px;
-    padding: 8px 16px;
-    border: 1px solid #b98d21;
-    border-radius: 8px;
-    background: #711c1c;
-    color: #fff4cc;
-    font: inherit;
-    font-weight: bold;
-    cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1-5, 6px);
+  min-height: 44px;
+  min-width: 44px;
+  padding: 9px 18px;
+  border: 1px solid var(--dcls-gold, #D4AF37);
+  border-radius: var(--radius-sm, 10px);
+  background: linear-gradient(135deg, var(--mn-vermilion) 0%, #541212 100%);
+  color: #FFFDF9;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  font-weight: var(--weight-bold, 700);
+  line-height: 1.25;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition-property: transform, opacity, background-color, border-color, color, box-shadow;
+  transition-duration: var(--duration-fast, 150ms);
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1));
 }
-.museum-notes button:active { background: #4e1212; }
-.museum-notes button:disabled { opacity: .65; cursor: wait; }
-.museum-notes .museum-notes__close { width: 48px; min-width: 48px; padding: 0; font-size: 34px; line-height: 1; }
+
+@media (hover: hover) and (pointer: fine) {
+  .museum-notes button:hover:not(:disabled) {
+    background: linear-gradient(135deg, var(--mn-vermilion-hover) 0%, var(--mn-vermilion) 100%);
+    border-color: var(--dcls-gold-bright, #F5D77F);
+    box-shadow: 0 4px 14px rgba(139, 37, 0, 0.32);
+  }
+}
+
+.museum-notes button:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.museum-notes button:disabled {
+  opacity: 0.62;
+  cursor: wait;
+}
+
+/* Nút phụ mở/thu gọn nội dung (.museum-notes__toggle) phân cấp rõ với nút Sao chép */
+.museum-notes .museum-notes__toggle {
+  background: var(--mn-elevated);
+  color: var(--mn-text);
+  border-color: var(--mn-border);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .museum-notes .museum-notes__toggle:hover:not(:disabled) {
+    background: var(--mn-inset);
+    color: var(--mn-heading);
+    border-color: var(--mn-accent);
+    box-shadow: none;
+  }
+}
+
+.museum-notes .museum-notes__toggle[aria-expanded="true"] {
+  border-color: var(--mn-accent);
+  color: var(--mn-heading);
+}
+
+/* Nút đóng góc phải tiêu đề (.museum-notes__close) */
+.museum-notes .museum-notes__close {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1.5px solid rgba(245, 215, 127, 0.65);
+  background: rgba(255, 248, 231, 0.10);
+  color: #FFF8E7;
+  font-size: 1.6rem;
+  font-weight: var(--weight-regular, 400);
+  line-height: 1;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .museum-notes .museum-notes__close:hover:not(:disabled) {
+    background: var(--dcls-gold, #D4AF37);
+    border-color: var(--dcls-gold-bright, #F5D77F);
+    color: #1A1109;
+    transform: rotate(90deg);
+  }
+}
+
+/* ==========================================================================
+   5. KHUNG VĂN BẢN LƯU TRỮ (PRE) & TIÊU ĐIỂM BÀN PHÍM (:focus-visible)
+   ========================================================================== */
 .museum-notes pre {
-    box-sizing: border-box;
-    max-width: 100%;
-    margin: 12px 0 0;
-    padding: 16px;
-    overflow-x: auto;
-    white-space: pre;
-    overflow-wrap: normal;
-    word-break: normal;
-    tab-size: 4;
-    user-select: text;
-    background: #f3eadb;
-    color: #251b14;
-    border: 1px solid #d8c7a9;
-    border-radius: 8px;
-    font: 14px/1.65 Consolas, 'Courier New', monospace;
+  box-sizing: border-box;
+  max-width: 100%;
+  margin: var(--space-3, 12px) 0 0;
+  padding: var(--space-4, 16px) var(--space-5, 20px);
+  overflow-x: auto;
+  white-space: pre;
+  overflow-wrap: normal;
+  word-break: normal;
+  tab-size: 4;
+  user-select: text;
+  background-color: var(--mn-code-bg);
+  color: var(--mn-code-text);
+  border: 1px solid var(--mn-border-subtle);
+  border-left: 3px solid var(--mn-accent);
+  border-radius: var(--radius-sm, 10px);
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-size: clamp(0.84rem, 1.3vw, 0.92rem);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.7;
+  scrollbar-width: thin;
+  scrollbar-color: var(--mn-scrollbar-thumb) var(--mn-scrollbar-track);
 }
-.museum-notes :focus-visible { outline: 3px solid #2392ba; outline-offset: 2px; }
-.museum-notes__copy-buffer { position: fixed; width: 1px; height: 1px; opacity: 0; }
-.museum-notes__lock { display: grid; gap: 14px; max-width: 420px; margin: 12px auto; }
-.museum-notes__lock p { margin: 0; }
-.museum-notes__lock label { font-weight: bold; }
+
+.museum-notes :focus-visible {
+  outline: 2px solid var(--mn-focus);
+  outline-offset: 2px;
+}
+
+.museum-notes__header :focus-visible {
+  outline-color: var(--dcls-gold-bright, #F5D77F);
+}
+
+.museum-notes__copy-buffer {
+  position: fixed;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   6. KHUNG MÃ KHÓA .museum-notes__lock — HỘP ẤN TÍN CUNG ĐÌNH (T0395–T0397)
+   ========================================================================== */
+.museum-notes__lock {
+  position: relative;
+  box-sizing: border-box;
+  display: grid;
+  gap: var(--space-3, 12px);
+  max-width: 440px;
+  margin: var(--space-4, 16px) auto;
+  padding: var(--space-7, 28px) clamp(20px, 4vw, 32px) var(--space-6, 24px);
+  border: 1.5px solid var(--mn-border);
+  border-radius: var(--radius-md, 14px);
+  background:
+    /* 4 góc chiện chữ L mạ đồng Đông Sơn ở 4 góc hộp ấn tín */
+    linear-gradient(var(--mn-seal-corner), var(--mn-seal-corner)) top 10px left 10px / 14px 2px no-repeat,
+    linear-gradient(var(--mn-seal-corner), var(--mn-seal-corner)) top 10px left 10px / 2px 14px no-repeat,
+    linear-gradient(var(--mn-seal-corner), var(--mn-seal-corner)) top 10px right 10px / 14px 2px no-repeat,
+    linear-gradient(var(--mn-seal-corner), var(--mn-seal-corner)) top 10px right 10px / 2px 14px no-repeat,
+    linear-gradient(var(--mn-seal-corner), var(--mn-seal-corner)) bottom 10px left 10px / 14px 2px no-repeat,
+    linear-gradient(var(--mn-seal-corner), var(--mn-seal-corner)) bottom 10px left 10px / 2px 14px no-repeat,
+    linear-gradient(var(--mn-seal-corner), var(--mn-seal-corner)) bottom 10px right 10px / 14px 2px no-repeat,
+    linear-gradient(var(--mn-seal-corner), var(--mn-seal-corner)) bottom 10px right 10px / 2px 14px no-repeat,
+    var(--mn-seal-bg);
+  box-shadow:
+    inset 0 0 0 5px var(--mn-seal-inner-gap),
+    inset 0 0 0 6px var(--mn-seal-inner-line),
+    var(--dcls-shadow-md, 0 10px 28px rgba(0, 0, 0, 0.24));
+}
+
+/* Triện son "ẤN TÍN BẢO TÀNG" đính trang trọng trên đỉnh hộp khóa */
+.museum-notes__lock::before {
+  content: "ẤN TÍN BẢO TÀNG";
+  justify-self: center;
+  display: inline-block;
+  margin-bottom: var(--space-1, 4px);
+  padding: 4px 14px;
+  border: 1.5px solid var(--mn-seal-stamp-border);
+  border-radius: var(--radius-xs, 6px);
+  background-color: var(--mn-seal-stamp-bg);
+  color: var(--mn-seal-stamp-text);
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: var(--text-2xs, 0.6875rem);
+  font-weight: var(--weight-extrabold, 800);
+  letter-spacing: 0.14em;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.museum-notes__lock p {
+  margin: 0 0 var(--space-1, 4px);
+  text-align: center;
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: var(--text-base, 1rem);
+  line-height: 1.6;
+  color: var(--mn-text-secondary);
+  text-wrap: pretty;
+}
+
+.museum-notes__lock label {
+  display: block;
+  margin-top: var(--space-1, 4px);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-bold, 700);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--mn-heading);
+}
+
 .museum-notes__lock input {
-    box-sizing: border-box;
-    width: 100%;
-    min-width: 0;
-    min-height: 48px;
-    padding: 10px 12px;
-    border: 1px solid #b98d21;
-    border-radius: 8px;
-    background: #fff;
-    color: #251b14;
-    font: 18px sans-serif;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 10px 16px;
+  border: 1.5px solid var(--mn-border);
+  border-radius: var(--radius-sm, 10px);
+  background-color: var(--mn-input-bg);
+  color: var(--mn-text);
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-size: 1.125rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.18em;
+  text-align: center;
+  touch-action: manipulation;
+  transition-property: border-color, box-shadow, background-color, color;
+  transition-duration: var(--duration-fast, 150ms);
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1));
 }
-.museum-notes__lock input[aria-invalid='true'] { border-color: #bd2828; }
-:root[data-theme='dark'] .museum-notes { background: #241b15; color: #f5e7cc; }
-:root[data-theme='dark'] .museum-notes pre { background: #171310; color: #f5e7cc; border-color: #796342; }
+
+.museum-notes__lock input:focus-visible {
+  outline: 2px solid var(--mn-focus);
+  outline-offset: 2px;
+  border-color: var(--mn-accent);
+  box-shadow: 0 0 0 4px var(--mn-focus-halo);
+}
+
+.museum-notes__lock input[aria-invalid="true"] {
+  border-color: var(--mn-danger);
+  box-shadow: 0 0 0 3px rgba(217, 68, 54, 0.20);
+}
+
+.museum-notes__lock button[type="submit"] {
+  width: 100%;
+  min-height: 48px;
+  margin-top: var(--space-1, 4px);
+  font-size: var(--text-base, 1rem);
+  letter-spacing: 0.03em;
+}
+
+/* ==========================================================================
+   7. RESPONSIVE TRÊN MÀN HÌNH NHỎ & GIẢM CHUYỂN ĐỘNG (A11Y / MOTION)
+   ========================================================================== */
+@media (max-width: 600px) {
+  .museum-notes {
+    width: 100vw;
+    max-width: 100vw;
+    max-height: 94dvh;
+    margin-bottom: 0;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+
+  .museum-notes__toolbar {
+    align-items: flex-start;
+  }
+
+  .museum-notes__actions {
+    width: 100%;
+  }
+
+  .museum-notes__actions button {
+    flex: 1 1 auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .museum-notes,
+  .museum-notes button,
+  .museum-notes__lock input {
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,1798 @@
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — ENTERPRISE HERITAGE DESIGN SYSTEM
+   File:        ui-pages/quan-anh-hoi-sidebars-admin.css
+   Agent:       A43 (Chuyên gia Thiết kế & Kỹ sư Phần mềm Giao diện)
+   Division:    Mục Chính 5 — Quản lý bởi Tổng Công Trình Sư LEAD-05
+   Task Range:  T0883-T0903
+   Scope:
+     - T0883–T0886: Chuẩn hóa 2 cột Sticky Sidebar (#qah-sidebar-left,
+                    #qah-sidebar-right), thẻ Hồ sơ Sĩ tử, Mời đăng nhập,
+                    Danh mục Chủ đề (#qah-topics-menu), Thảo luận sôi nổi
+                    (#qah-trending-list), Quy tắc Đàm đạo & Tài nguyên Sử học
+                    theo hệ token Sơn Mài Hoàng Kim (dark) & Trúc Thư Giấy Điệp.
+     - T0887–T0888: Tinh chỉnh Dải Chủ Đề Đang Được Quan Tâm (#qah-highlight-topics,
+                    .qah-topic-strip-card) — khung viền đồng thau, nút điều hướng
+                    đạt chuẩn chạm 44px, tabular-nums, thanh cuộn chuẩn hóa.
+     - T0889–T0890: Nâng cấp Trình phóng ảnh (#qah-image-lightbox) — căn giữa
+                    khung <dialog:modal>, overscroll-behavior: contain, nền rạp
+                    chiếu tư liệu sắc sảo, nút đóng >= 44px.
+     - T0891–T0892: Chuẩn hóa Hộp thoại Báo cáo (#forum-report-dialog) — gỡ bỏ
+                    hoàn toàn bảng màu phẳng #242526/#F0F2F5, đồng bộ chất liệu
+                    Án thư Ngự Sử Đài, focus-visible rõ nét và tương phản WCAG AA+.
+     - T0893–T0895: Nâng cấp Bảng Kiểm duyệt Quản trị viên (#admin-reports-panel,
+                    #admin-trash-panel, .admin-report-card, .admin-trash-card) —
+                    thẻ xét duyệt rõ ràng, huy hiệu trạng thái, nút Khôi phục
+                    Ngọc Bích & Đưa vào thùng rác Chu Sa chuẩn 44px.
+     - T0896–T0903: Giao diện Thanh lọc nhanh Chủ đề Di động (#qah-mobile-topic-bar)
+                    & Ngăn kéo chuyên mục toàn phần (#qah-mobile-topics-dialog)
+                    hiển thị tự động khi 2 cột Sidebar ẩn trên màn hình <= 768px.
+   Compliance:  WCAG 2.2 AA/AAA · Zero transition:all · WebKit Scrollbar Guard
+                tabular-nums · 44px Touch Targets · Reduced Motion Safe
+   ========================================================================== */
+
+/* ==========================================================================
+   1. HỆ BIẾN NGỮ NGHĨA CỤC BỘ (SƠN MÀI HOÀNG KIM & TRÚC THƯ GIẤY ĐIỆP)
+   Tương thích đồng thời:
+     - Dark : :root, :root[data-theme="dark"], body.theme-muc-co
+     - Light: :root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu
+   ========================================================================== */
+:root,
+:root[data-theme="dark"],
+body.theme-muc-co {
+  --qah-sb-card-bg:         var(--dcls-surface-1, #18120E);
+  --qah-sb-card-elevated:   var(--dcls-surface-2, #221914);
+  --qah-sb-card-hover:      var(--dcls-surface-3, #2C211A);
+  --qah-sb-inset-bg:        var(--dcls-surface-inset, #130E0B);
+  --qah-sb-glass-bg:        var(--dcls-surface-glass, rgba(24, 18, 14, 0.88));
+  --qah-sb-header-sheen:    linear-gradient(180deg, rgba(212, 175, 55, 0.08) 0%, rgba(212, 175, 55, 0) 100%);
+  --qah-sb-rim-light:       inset 0 1px 0 rgba(245, 215, 127, 0.12);
+
+  --qah-sb-text-primary:    var(--dcls-text-primary, #F4ECD8);
+  --qah-sb-text-secondary:  var(--dcls-text-secondary, #C8B89E);
+  --qah-sb-text-muted:      var(--dcls-text-muted, #A6947C);
+  --qah-sb-text-accent:     var(--dcls-text-accent, #F5D77F);
+
+  --qah-sb-border:          var(--dcls-border-default, rgba(212, 175, 55, 0.22));
+  --qah-sb-border-subtle:   var(--dcls-border-subtle, rgba(212, 175, 55, 0.14));
+  --qah-sb-border-gold:     var(--dcls-border-gold, rgba(212, 175, 55, 0.46));
+  --qah-sb-border-strong:   var(--dcls-border-strong, rgba(212, 175, 55, 0.72));
+
+  --qah-sb-active-bg:       rgba(212, 175, 55, 0.16);
+  --qah-sb-hover-bg:        rgba(212, 175, 55, 0.10);
+  --qah-sb-badge-bg:        rgba(212, 175, 55, 0.18);
+  --qah-sb-badge-text:      var(--dcls-gold-bright, #F5D77F);
+
+  --qah-sb-cta-gradient:    linear-gradient(135deg, #8E2424 0%, #6D1919 100%);
+  --qah-sb-cta-hover:       linear-gradient(135deg, #A93226 0%, #8E2424 100%);
+  --qah-sb-jade-btn:        #1F7A6B;
+  --qah-sb-jade-btn-hover:  #269278;
+
+  --qah-sb-rank-quansu-txt: #FCA5A5;
+  --qah-sb-rank-quansu-bg:  rgba(184, 55, 43, 0.22);
+  --qah-sb-rank-quansu-bdr: rgba(242, 184, 178, 0.48);
+  --qah-sb-rank-hanlam-txt: #6EC8A0;
+  --qah-sb-rank-hanlam-bg:  rgba(31, 122, 107, 0.22);
+  --qah-sb-rank-hanlam-bdr: rgba(110, 200, 160, 0.45);
+
+  --qah-dlg-scrim:          var(--dcls-backdrop, rgba(8, 5, 3, 0.80));
+  --qah-lb-scrim:           rgba(7, 5, 4, 0.92);
+  --qah-select-opt-bg:      #18120E;
+  --qah-select-opt-txt:     #F4ECD8;
+}
+
+:root[data-theme="truc-thu"],
+:root[data-theme="light"],
+body.theme-truc-thu {
+  --qah-sb-card-bg:         var(--dcls-surface-1, #FFFDF9);
+  --qah-sb-card-elevated:   var(--dcls-surface-2, #EFE7D4);
+  --qah-sb-card-hover:      var(--dcls-surface-3, #E5D9BF);
+  --qah-sb-inset-bg:        var(--dcls-surface-inset, #F2EAD8);
+  --qah-sb-glass-bg:        var(--dcls-surface-glass, rgba(246, 241, 229, 0.92));
+  --qah-sb-header-sheen:    linear-gradient(180deg, rgba(154, 116, 18, 0.07) 0%, rgba(154, 116, 18, 0) 100%);
+  --qah-sb-rim-light:       inset 0 1px 0 rgba(255, 255, 255, 0.72);
+
+  --qah-sb-text-primary:    var(--dcls-text-primary, #24150B);
+  --qah-sb-text-secondary:  var(--dcls-text-secondary, #58402E);
+  --qah-sb-text-muted:      var(--dcls-text-muted, #6E523D);
+  --qah-sb-text-accent:     var(--dcls-text-accent, #8B2500);
+
+  --qah-sb-border:          var(--dcls-border-default, #D8C7A8);
+  --qah-sb-border-subtle:   var(--dcls-border-subtle, #E6DAC3);
+  --qah-sb-border-gold:     var(--dcls-border-gold, #C4A466);
+  --qah-sb-border-strong:   var(--dcls-border-strong, #9A7412);
+
+  --qah-sb-active-bg:       rgba(139, 37, 0, 0.09);
+  --qah-sb-hover-bg:        rgba(154, 116, 18, 0.10);
+  --qah-sb-badge-bg:        rgba(139, 37, 0, 0.10);
+  --qah-sb-badge-text:      var(--dcls-vermilion, #8B2500);
+
+  --qah-sb-cta-gradient:    linear-gradient(135deg, #8B2500 0%, #6E1C00 100%);
+  --qah-sb-cta-hover:       linear-gradient(135deg, #A93226 0%, #8B2500 100%);
+  --qah-sb-jade-btn:        #196F3D;
+  --qah-sb-jade-btn-hover:  #1F7A6B;
+
+  --qah-sb-rank-quansu-txt: #7B1E1E;
+  --qah-sb-rank-quansu-bg:  rgba(139, 37, 0, 0.10);
+  --qah-sb-rank-quansu-bdr: rgba(139, 37, 0, 0.36);
+  --qah-sb-rank-hanlam-txt: #145332;
+  --qah-sb-rank-hanlam-bg:  rgba(25, 111, 61, 0.11);
+  --qah-sb-rank-hanlam-bdr: rgba(25, 111, 61, 0.36);
+
+  --qah-dlg-scrim:          var(--dcls-backdrop, rgba(36, 21, 11, 0.58));
+  --qah-lb-scrim:           rgba(15, 11, 9, 0.90);
+  --qah-select-opt-bg:      #FFFDF9;
+  --qah-select-opt-txt:     #24150B;
+}
+
+/* ==========================================================================
+   2. KHUNG STICKY SIDEBAR TRÁI & PHẢI (#qah-sidebar-left, #qah-sidebar-right)
+   Task: T0883–T0886
+   ========================================================================== */
+#qah-sidebar-left.qah-sidebar,
+#qah-sidebar-right.qah-sidebar {
+  position: sticky;
+  top: var(--qah-sticky-sidebar-top, 78px);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4, 16px);
+  max-height: calc(100vh - 94px);
+  max-height: calc(100dvh - 94px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--qah-sb-border-gold) transparent;
+  padding-bottom: var(--space-2, 8px);
+}
+
+@supports not (scrollbar-color: auto) {
+  #qah-sidebar-left.qah-sidebar::-webkit-scrollbar,
+  #qah-sidebar-right.qah-sidebar::-webkit-scrollbar {
+    width: 4px;
+  }
+  #qah-sidebar-left.qah-sidebar::-webkit-scrollbar-track,
+  #qah-sidebar-right.qah-sidebar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  #qah-sidebar-left.qah-sidebar::-webkit-scrollbar-thumb,
+  #qah-sidebar-right.qah-sidebar::-webkit-scrollbar-thumb {
+    background-color: var(--qah-sb-border-gold);
+    border-radius: var(--radius-pill, 9999px);
+  }
+}
+
+/* Thẻ khung cổ điển bên trong 2 cột Sidebar */
+#qah-sidebar-left .qah-side-card,
+#qah-sidebar-right .qah-side-card {
+  position: relative;
+  background-color: var(--qah-sb-card-bg);
+  background-image: var(--qah-sb-header-sheen);
+  border: 1px solid var(--qah-sb-border);
+  border-radius: var(--radius-md, 14px);
+  box-shadow: var(--dcls-shadow-sm), var(--qah-sb-rim-light);
+  padding: var(--space-4, 16px) var(--space-4, 16px);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3, 12px);
+  color: var(--qah-sb-text-primary);
+  transition:
+    background-color var(--duration-normal, 250ms) var(--ease-standard),
+    border-color var(--duration-normal, 250ms) var(--ease-standard),
+    box-shadow var(--duration-normal, 250ms) var(--ease-standard);
+}
+
+#qah-sidebar-left .qah-side-card:hover,
+#qah-sidebar-right .qah-side-card:hover {
+  border-color: var(--qah-sb-border-gold);
+  box-shadow: var(--dcls-shadow-md), var(--qah-sb-rim-light);
+}
+
+#qah-sidebar-left .qah-side-card__header,
+#qah-sidebar-right .qah-side-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2, 8px);
+  border-bottom: 1px solid var(--qah-sb-border-subtle);
+  padding-bottom: var(--space-2, 8px);
+  margin-bottom: 2px;
+}
+
+#qah-sidebar-left .qah-side-card__title,
+#qah-sidebar-right .qah-side-card__title {
+  font-family: var(--font-display, 'Playfair Display', Georgia, serif);
+  font-size: var(--text-sm, 0.875rem);
+  font-weight: var(--weight-bold, 700);
+  color: var(--qah-sb-text-accent);
+  letter-spacing: var(--tracking-wide, 0.04em);
+  line-height: var(--leading-snug, 1.375);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1-5, 6px);
+}
+
+/* --------------------------------------------------------------------------
+   2.1 Thẻ Hồ Sơ Sĩ Tử & Lối Tắt Tiện Ích (#qah-user-profile-box)
+   -------------------------------------------------------------------------- */
+#qah-sidebar-left .qah-profile-card {
+  text-align: center;
+  align-items: center;
+  padding: var(--space-5, 20px) var(--space-4, 16px);
+}
+
+#qah-sidebar-left .qah-profile-avatar-wrap {
+  width: 72px;
+  height: 72px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 2px solid var(--dcls-gold, #D4AF37);
+  padding: 3px;
+  background: linear-gradient(145deg, #7B1E1E 0%, #2E0808 100%);
+  box-shadow: var(--dcls-shadow-gold);
+  margin-bottom: var(--space-1, 4px);
+}
+
+#qah-sidebar-left .qah-profile-name {
+  font-family: var(--font-display, 'Playfair Display', Georgia, serif);
+  font-size: var(--text-lg, 1.125rem);
+  font-weight: var(--weight-bold, 700);
+  color: var(--qah-sb-text-primary);
+  line-height: var(--leading-tight, 1.25);
+  margin-top: var(--space-1, 4px);
+}
+
+#qah-sidebar-left .qah-profile-rank {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-bold, 700);
+  letter-spacing: 0.02em;
+  padding: 3px 12px;
+  border-radius: var(--radius-pill, 9999px);
+  margin-top: var(--space-1, 4px);
+  font-variant-numeric: tabular-nums;
+}
+
+#qah-sidebar-left .qah-profile-rank.rank-hien-si,
+#qah-sidebar-left .qah-profile-rank.rank-tuong-soai {
+  color: var(--qah-sb-text-accent);
+  background-color: var(--dcls-gold-soft);
+  border: 1px solid var(--qah-sb-border-gold);
+}
+
+#qah-sidebar-left .qah-profile-rank.rank-quan-su {
+  color: var(--qah-sb-rank-quansu-txt);
+  background-color: var(--qah-sb-rank-quansu-bg);
+  border: 1px solid var(--qah-sb-rank-quansu-bdr);
+}
+
+#qah-sidebar-left .qah-profile-rank.rank-han-lam {
+  color: var(--qah-sb-rank-hanlam-txt);
+  background-color: var(--qah-sb-rank-hanlam-bg);
+  border: 1px solid var(--qah-sb-rank-hanlam-bdr);
+}
+
+#qah-sidebar-left .qah-shortcuts-list {
+  margin-top: var(--space-2, 8px);
+  padding-top: var(--space-2, 8px);
+  border-top: 1px dashed var(--qah-sb-border-subtle);
+  gap: var(--space-1, 4px);
+}
+
+#qah-sidebar-left .qah-shortcut-item a {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  min-height: 38px;
+  padding: var(--space-2, 8px) var(--space-3, 12px);
+  border-radius: var(--radius-sm, 10px);
+  border: 1px solid transparent;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  font-weight: var(--weight-semibold, 600);
+  color: var(--qah-sb-text-primary);
+  touch-action: manipulation;
+  transition:
+    background-color var(--duration-fast, 150ms) var(--ease-standard),
+    border-color var(--duration-fast, 150ms) var(--ease-standard),
+    color var(--duration-fast, 150ms) var(--ease-standard),
+    transform var(--duration-fast, 150ms) var(--ease-standard);
+}
+
+#qah-sidebar-left .qah-shortcut-item a:hover {
+  background-color: var(--qah-sb-hover-bg);
+  border-color: var(--qah-sb-border-gold);
+  color: var(--qah-sb-text-accent);
+  transform: translateX(3px);
+}
+
+#qah-sidebar-left .qah-shortcut-item a:focus-visible {
+  outline: var(--dcls-focus-ring-width, 2px) solid var(--dcls-focus-ring, var(--dcls-gold));
+  outline-offset: var(--dcls-focus-ring-offset, 2px);
+}
+
+/* --------------------------------------------------------------------------
+   2.2 Thẻ Mời Đăng Nhập Khách (#qah-guest-box)
+   -------------------------------------------------------------------------- */
+#qah-sidebar-left .qah-guest-invitation {
+  text-align: center;
+  padding: var(--space-4, 16px);
+}
+
+#qah-sidebar-left .qah-guest-invitation .qah-side-card__header {
+  justify-content: center;
+}
+
+#qah-sidebar-left .qah-guest-invitation p {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: var(--text-sm, 0.875rem);
+  color: var(--qah-sb-text-secondary);
+  line-height: var(--leading-normal, 1.6);
+  margin: var(--space-1, 4px) 0 var(--space-3, 12px);
+}
+
+#qah-sidebar-left .qah-btn-login-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2, 8px);
+  width: 100%;
+  min-height: var(--dcls-touch-target, 44px);
+  padding: 10px var(--space-4, 16px);
+  background-color: var(--dcls-vermilion, #8E2424);
+  background-image: var(--qah-sb-cta-gradient);
+  border: 1.5px solid var(--dcls-gold, #D4AF37);
+  border-radius: var(--radius-sm, 10px);
+  color: var(--dcls-text-on-vermilion, #FFFDF9);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  font-weight: var(--weight-bold, 700);
+  letter-spacing: 0.02em;
+  box-shadow: var(--dcls-shadow-sm);
+  touch-action: manipulation;
+  transition:
+    background-color var(--duration-fast, 150ms) var(--ease-standard),
+    border-color var(--duration-fast, 150ms) var(--ease-standard),
+    color var(--duration-fast, 150ms) var(--ease-standard),
+    transform var(--duration-fast, 150ms) var(--ease-standard),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard);
+}
+
+#qah-sidebar-left .qah-btn-login-cta:hover {
+  background-image: var(--qah-sb-cta-hover);
+  border-color: var(--dcls-gold-bright, #F5D77F);
+  color: #FFFFFF;
+  transform: translateY(-1px);
+  box-shadow: var(--dcls-shadow-gold);
+}
+
+#qah-sidebar-left .qah-btn-login-cta:focus-visible {
+  outline: var(--dcls-focus-ring-width, 2px) solid var(--dcls-focus-ring, var(--dcls-gold));
+  outline-offset: var(--dcls-focus-ring-offset, 2px);
+}
+
+/* --------------------------------------------------------------------------
+   2.3 Danh Sách Chủ Đề Đàm Luận (#qah-topics-card, #qah-topics-menu)
+   -------------------------------------------------------------------------- */
+#qah-sidebar-left #qah-topics-menu.qah-topics-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  max-height: 400px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-right: 2px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--qah-sb-border-gold) transparent;
+}
+
+@supports not (scrollbar-color: auto) {
+  #qah-sidebar-left #qah-topics-menu.qah-topics-menu::-webkit-scrollbar {
+    width: 4px;
+  }
+  #qah-sidebar-left #qah-topics-menu.qah-topics-menu::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  #qah-sidebar-left #qah-topics-menu.qah-topics-menu::-webkit-scrollbar-thumb {
+    background-color: var(--qah-sb-border-gold);
+    border-radius: var(--radius-pill, 9999px);
+  }
+}
+
+#qah-sidebar-left .qah-topic-btn {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  width: 100%;
+  min-height: 38px;
+  padding: 8px 11px;
+  border-radius: var(--radius-sm, 10px);
+  background-color: transparent;
+  border: 1px solid transparent;
+  color: var(--qah-sb-text-primary);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.84rem;
+  font-weight: var(--weight-medium, 500);
+  line-height: 1.35;
+  text-align: left;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color var(--duration-fast, 150ms) var(--ease-standard),
+    border-color var(--duration-fast, 150ms) var(--ease-standard),
+    color var(--duration-fast, 150ms) var(--ease-standard),
+    transform var(--duration-fast, 150ms) var(--ease-standard),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard);
+}
+
+#qah-sidebar-left .qah-topic-btn:hover {
+  background-color: var(--qah-sb-hover-bg);
+  border-color: var(--qah-sb-border-gold);
+  color: var(--qah-sb-text-accent);
+  transform: translateX(3px);
+}
+
+#qah-sidebar-left .qah-topic-btn.active {
+  background-color: var(--qah-sb-active-bg);
+  border-color: var(--qah-sb-border-strong);
+  color: var(--qah-sb-text-accent);
+  font-weight: var(--weight-bold, 700);
+  box-shadow: inset 3px 0 0 var(--dcls-gold, #D4AF37);
+}
+
+#qah-sidebar-left .qah-topic-btn:focus-visible {
+  outline: var(--dcls-focus-ring-width, 2px) solid var(--dcls-focus-ring, var(--dcls-gold));
+  outline-offset: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   2.4 Sidebar Phải: Thảo Luận Sôi Nổi, Quy Tắc & Tài Nguyên (#qah-sidebar-right)
+   -------------------------------------------------------------------------- */
+#qah-sidebar-right #qah-trending-list.qah-trending-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2, 8px);
+}
+
+#qah-sidebar-right .qah-trending-item {
+  padding: 10px 12px;
+  border-radius: var(--radius-sm, 10px);
+  background-color: var(--qah-sb-card-elevated);
+  border: 1px solid var(--qah-sb-border-subtle);
+  color: var(--qah-sb-text-secondary) !important;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color var(--duration-fast, 150ms) var(--ease-standard),
+    border-color var(--duration-fast, 150ms) var(--ease-standard),
+    transform var(--duration-fast, 150ms) var(--ease-standard),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard);
+}
+
+#qah-sidebar-right .qah-trending-item:hover {
+  background-color: var(--qah-sb-hover-bg);
+  border-color: var(--qah-sb-border-gold);
+  transform: translateX(-2px);
+  box-shadow: var(--dcls-shadow-sm);
+}
+
+#qah-sidebar-right .qah-trending-item:focus-visible {
+  outline: var(--dcls-focus-ring-width, 2px) solid var(--dcls-focus-ring, var(--dcls-gold));
+  outline-offset: 2px;
+}
+
+#qah-sidebar-right .qah-trending-topic {
+  font-family: var(--font-display, 'Playfair Display', Georgia, serif);
+  font-weight: var(--weight-bold, 700);
+  font-size: 0.875rem;
+  color: var(--qah-sb-text-accent);
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+}
+
+#qah-sidebar-right .qah-trending-stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  margin-top: 4px;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-medium, 500);
+  color: var(--qah-sb-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Quy tắc Đàm đạo */
+#qah-sidebar-right .qah-guidelines-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2, 8px);
+  color: var(--qah-sb-text-secondary);
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: 0.84rem;
+  line-height: 1.58;
+}
+
+#qah-sidebar-right .qah-guideline-item {
+  padding-left: var(--space-3, 12px);
+  border-left: 2px solid var(--qah-sb-border-gold);
+}
+
+#qah-sidebar-right .qah-guideline-item strong {
+  color: var(--qah-sb-text-accent);
+  font-family: var(--font-display, 'Playfair Display', Georgia, serif);
+  font-weight: var(--weight-bold, 700);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tài nguyên Sử học */
+#qah-sidebar-right .qah-help-links {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+#qah-sidebar-right .qah-help-link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  min-height: 38px;
+  padding: 7px 10px;
+  border-radius: var(--radius-xs, 6px);
+  border: 1px solid transparent;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.84rem;
+  font-weight: var(--weight-medium, 500);
+  color: var(--qah-sb-text-secondary);
+  touch-action: manipulation;
+  transition:
+    background-color var(--duration-fast, 150ms) var(--ease-standard),
+    border-color var(--duration-fast, 150ms) var(--ease-standard),
+    color var(--duration-fast, 150ms) var(--ease-standard),
+    transform var(--duration-fast, 150ms) var(--ease-standard);
+}
+
+#qah-sidebar-right .qah-help-link:hover {
+  background-color: var(--qah-sb-hover-bg);
+  border-color: var(--qah-sb-border-subtle);
+  color: var(--qah-sb-text-accent);
+  transform: translateX(2px);
+}
+
+#qah-sidebar-right .qah-help-link:focus-visible {
+  outline: var(--dcls-focus-ring-width, 2px) solid var(--dcls-focus-ring, var(--dcls-gold));
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   3. DẢI CHỦ ĐỀ ĐANG ĐƯỢC QUAN TÂM (#qah-highlight-topics)
+   Task: T0887–T0888
+   ========================================================================== */
+#qah-highlight-topics.qah-highlight-topics {
+  margin-bottom: var(--space-5, 20px);
+}
+
+#qah-highlight-topics .qah-highlight-topics__heading {
+  font-family: var(--font-display, 'Playfair Display', Georgia, serif);
+  font-size: var(--text-lg, 1.125rem);
+  font-weight: var(--weight-bold, 700);
+  color: var(--qah-sb-text-accent);
+  letter-spacing: 0.02em;
+}
+
+#qah-highlight-topics .qah-strip-scroll-btn {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  min-height: 36px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--qah-sb-border-gold);
+  background-color: var(--qah-sb-card-bg);
+  color: var(--qah-sb-text-primary);
+  box-shadow: var(--dcls-shadow-sm);
+  touch-action: manipulation;
+  transition:
+    background-color var(--duration-fast, 150ms) var(--ease-standard),
+    border-color var(--duration-fast, 150ms) var(--ease-standard),
+    color var(--duration-fast, 150ms) var(--ease-standard),
+    transform var(--duration-fast, 150ms) var(--ease-standard),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard);
+}
+
+#qah-highlight-topics .qah-strip-scroll-btn:hover {
+  background-color: var(--dcls-gold, #D4AF37);
+  border-color: var(--dcls-gold-bright, #F5D77F);
+  color: var(--dcls-text-on-gold, #1A1109);
+  transform: translateY(-1px);
+  box-shadow: var(--dcls-shadow-gold);
+}
+
+#qah-highlight-topics .qah-strip-scroll-btn:focus-visible {
+  outline: var(--dcls-focus-ring-width, 2px) solid var(--dcls-focus-ring, var(--dcls-gold));
+  outline-offset: 2px;
+}
+
+#qah-highlight-topics #qah-highlight-topics-track.qah-highlight-topics__track {
+  scrollbar-width: thin;
+  scrollbar-color: var(--qah-sb-border-gold) transparent;
+  padding: 4px 4px 12px;
+}
+
+@supports not (scrollbar-color: auto) {
+  #qah-highlight-topics #qah-highlight-topics-track.qah-highlight-topics__track::-webkit-scrollbar {
+    height: 5px;
+  }
+  #qah-highlight-topics #qah-highlight-topics-track.qah-highlight-topics__track::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  #qah-highlight-topics #qah-highlight-topics-track.qah-highlight-topics__track::-webkit-scrollbar-thumb {
+    background-color: var(--qah-sb-border-gold);
+    border-radius: var(--radius-pill, 9999px);
+  }
+}
+
+#qah-highlight-topics .qah-topic-strip-card {
+  border-radius: var(--radius-md, 14px);
+  border: 1.5px solid rgba(212, 175, 55, 0.36);
+  box-shadow: var(--dcls-shadow-sm);
+  touch-action: manipulation;
+  transition:
+    transform var(--duration-normal, 250ms) var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)),
+    border-color var(--duration-normal, 250ms) var(--ease-standard),
+    box-shadow var(--duration-normal, 250ms) var(--ease-standard);
+}
+
+#qah-highlight-topics .qah-topic-strip-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--dcls-gold-bright, #F5D77F);
+  box-shadow: var(--dcls-shadow-gold);
+}
+
+#qah-highlight-topics .qah-topic-strip-card.active {
+  border: 2px solid var(--dcls-gold-bright, #F5D77F);
+  box-shadow:
+    var(--dcls-shadow-gold),
+    inset 0 0 0 1px rgba(245, 215, 127, 0.45);
+}
+
+#qah-highlight-topics .qah-topic-strip-card:focus-visible {
+  outline: 2px solid var(--dcls-gold-bright, #F5D77F);
+  outline-offset: 3px;
+}
+
+#qah-highlight-topics .qah-topic-strip-stat {
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+   4. TRÌNH PHÓNG ẢNH TƯ LIỆU (#qah-image-lightbox)
+   Task: T0889–T0890
+   Khắc phục triệt để lỗi reset * { margin: 0 } làm lệch góc trên trái <dialog>
+   ========================================================================== */
+#qah-image-lightbox.qah-image-lightbox {
+  margin: auto;
+  padding: var(--space-5, 20px);
+  border: none;
+  background: transparent;
+  max-width: min(96vw, 1280px);
+  max-height: min(94vh, 94dvh);
+  overflow: visible;
+  overscroll-behavior: contain;
+  z-index: var(--z-modal, 2000);
+}
+
+#qah-image-lightbox.qah-image-lightbox::backdrop {
+  background-color: var(--qah-lb-scrim);
+  backdrop-filter: blur(var(--blur-sm, 8px));
+  -webkit-backdrop-filter: blur(var(--blur-sm, 8px));
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+#qah-image-lightbox .qah-lightbox-content {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+#qah-image-lightbox #qah-lightbox-img {
+  display: block;
+  max-width: min(90vw, 1200px);
+  max-height: min(84vh, 84dvh);
+  border-radius: var(--radius-md, 14px);
+  border: 2px solid var(--dcls-gold, #D4AF37);
+  background-color: var(--lacquer-950, #0F0B09);
+  box-shadow:
+    0 24px 64px rgba(0, 0, 0, 0.82),
+    0 0 0 1px rgba(245, 215, 127, 0.24);
+  object-fit: contain;
+}
+
+#qah-image-lightbox .qah-lightbox-close {
+  position: absolute;
+  top: -14px;
+  right: -14px;
+  z-index: 2;
+  width: var(--dcls-touch-target, 44px);
+  height: var(--dcls-touch-target, 44px);
+  min-width: var(--dcls-touch-target, 44px);
+  min-height: var(--dcls-touch-target, 44px);
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--dcls-vermilion, #8E2424);
+  color: var(--dcls-text-on-vermilion, #FFFDF9);
+  border: 2px solid var(--dcls-gold-bright, #F5D77F);
+  font-family: var(--font-ui, sans-serif);
+  font-size: 1.4rem;
+  font-weight: var(--weight-bold, 700);
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  touch-action: manipulation;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.65);
+  transition:
+    background-color var(--duration-fast, 150ms) var(--ease-standard),
+    border-color var(--duration-fast, 150ms) var(--ease-standard),
+    transform var(--duration-fast, 150ms) var(--ease-standard),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard);
+}
+
+#qah-image-lightbox .qah-lightbox-close:hover {
+  background-color: var(--dcls-vermilion-hover, #A93226);
+  transform: scale(1.06);
+  box-shadow: var(--dcls-shadow-gold);
+}
+
+#qah-image-lightbox .qah-lightbox-close:focus-visible {
+  outline: 2px solid #FFFFFF;
+  outline-offset: 3px;
+}
+
+/* ==========================================================================
+   5. HỘP THOẠI BÁO CÁO BÀI VIẾT / BÌNH LUẬN (#forum-report-dialog)
+   Task: T0891–T0892
+   Gỡ bỏ hoàn toàn màu phẳng Facebook (#242526 / #3A3B3C / #F0F2F5)
+   ========================================================================== */
+#forum-report-dialog.forum-report-dialog {
+  margin: auto;
+  width: min(520px, calc(100vw - 24px));
+  max-height: min(86vh, 720px);
+  max-height: min(86dvh, 720px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0;
+  background-color: var(--qah-sb-card-bg);
+  background-image: var(--qah-sb-header-sheen);
+  color: var(--qah-sb-text-primary);
+  border: 1.5px solid var(--qah-sb-border-gold);
+  border-radius: var(--radius-lg, 20px);
+  box-shadow: var(--dcls-shadow-lg), var(--dcls-shadow-gold);
+  z-index: var(--z-modal, 2000);
+}
+
+#forum-report-dialog.forum-report-dialog::backdrop {
+  background-color: var(--qah-dlg-scrim);
+  backdrop-filter: blur(var(--blur-xs, 4px));
+  -webkit-backdrop-filter: blur(var(--blur-xs, 4px));
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+#forum-report-dialog .report-dialog-form {
+  padding: var(--space-6, 24px);
+}
+
+#forum-report-dialog .report-dialog-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3, 12px);
+  padding-bottom: var(--space-3, 12px);
+  margin-bottom: var(--space-4, 16px);
+  border-bottom: 1px solid var(--qah-sb-border-subtle);
+}
+
+#forum-report-dialog .report-dialog-heading h3 {
+  margin: 0;
+  font-family: var(--font-display, 'Playfair Display', Georgia, serif);
+  font-size: var(--text-xl, 1.25rem);
+  font-weight: var(--weight-bold, 700);
+  color: var(--qah-sb-text-accent);
+  line-height: var(--leading-tight, 1.25);
+}
+
+#forum-report-dialog .report-dialog-heading button {
+  width: var(--dcls-touch-target, 44px);
+  height: var(--dcls-touch-target, 44px);
+  min-width: var(--dcls-touch-target, 44px);
+  min-height: var(--dcls-touch-target, 44px);
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--qah-sb-border-gold);
+  background-color: var(--qah-sb-card-elevated);
+  color: var(--qah-sb-text-primary);
+  font-family: var(--font-ui, sans-serif);
+  font-size: 1.35rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color var(--duration-fast, 150ms) var(--ease-standard),
+    border-color var(--duration-fast, 150ms) var(--ease-standard),
+    color var(--duration-fast, 150ms) var(--ease-standard),
+    transform var(--duration-fast, 150ms) var(--ease-standard);
+}
+
+#forum-report-dialog .report-dialog-heading button:hover {
+  background-color: var(--dcls-vermilion, #8E2424);
+  border-color: var(--dcls-gold, #D4AF37);
+  color: var(--dcls-text-on-vermilion, #FFFDF9);
+  transform: rotate(90deg);
+}
+
+#forum-report-dialog .report-dialog-heading button:focus-visible {
+  outline: var(--dcls-focus-ring-width, 2px) solid var(--dcls-focus-ring, var(--dcls-gold));
+  outline-offset: 2px;
+}
+
+#forum-report-dialog .report-dialog-form label {
+  display: block;
+  margin: var(--space-3, 12px) 0 var(--space-1-5, 6px);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  font-weight: var(--weight-semibold, 600);
+  color: var(--qah-sb-text-primary);
+}
+
+#forum-report-dialog .report-dialog-form select,
+#forum-report-dialog .report-dialog-form textarea {
+  width: 100%;
+  min-height: var(--dcls-touch-target, 44px);
+  padding: 10px 14px;
+  border: 1px solid var(--qah-sb-border);
+  border-radius: var(--radius-sm, 10px);
+  background-color: var(--qah-sb-inset-bg);
+  color: var(--qah-sb-text-primary);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  line-height: 1.5;
+  transition:
+    border-color var(--duration-fast, 150ms) var(--ease-standard),
+    background-color var(--duration-fast, 150ms) var(--ease-standard),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard);
+}
+
+#forum-report-dialog .report-dialog-form select option {
+  background-color: var(--qah-select-opt-bg);
+  color: var(--qah-select-opt-txt);
+}
+
+#forum-report-dialog .report-dialog-form textarea {
+  min-height: 116px;
+  resize: vertical;
+}
+
+#forum-report-dialog .report-dialog-form textarea::placeholder {
+  color: var(--qah-sb-text-muted);
+}
+
+#forum-report-dialog .report-dialog-form select:focus,
+#forum-report-dialog .report-dialog-form textarea:focus {
+  outline: none;
+  border-color: var(--dcls-gold, #D4AF37);
+  box-shadow: 0 0 0 3px var(--dcls-gold-soft);
+}
+
+#forum-report-dialog .report-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: var(--space-2, 8px);
+  margin-top: var(--space-5, 20px);
+  padding-top: var(--space-3, 12px);
+  border-top: 1px dashed var(--qah-sb-border-subtle);
+}
+
+#forum-report-dialog .report-dialog-actions button {
+  min-height: var(--dcls-touch-target, 44px);
+  padding: 10px 18px;
+  border: 1px solid var(--qah-sb-border);
+  border-radius: var(--radius-sm, 10px);
+  background-color: var(--qah-sb-card-elevated);
+  color: var(--qah-sb-text-primary);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  font-weight: var(--weight-semibold, 600);
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color var(--duration-fast, 150ms) var(--ease-standard),
+    border-color var(--duration-fast, 150ms) var(--ease-standard),
+    color var(--duration-fast, 150ms) var(--ease-standard),
+    transform var(--duration-fast, 150ms) var(--ease-standard),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard);
+}
+
+#forum-report-dialog .report-dialog-actions button:hover {
+  background-color: var(--qah-sb-hover-bg);
+  border-color: var(--qah-sb-border-gold);
+}
+
+#forum-report-dialog .report-dialog-actions .report-submit {
+  background-color: var(--dcls-vermilion, #8E2424);
+  background-image: var(--qah-sb-cta-gradient);
+  border-color: var(--dcls-gold, #D4AF37);
+  color: var(--dcls-text-on-vermilion, #FFFDF9);
+  font-weight: var(--weight-bold, 700);
+  box-shadow: var(--dcls-shadow-sm);
+}
+
+#forum-report-dialog .report-dialog-actions .report-submit:hover {
+  background-image: var(--qah-sb-cta-hover);
+  border-color: var(--dcls-gold-bright, #F5D77F);
+  color: #FFFFFF;
+  transform: translateY(-1px);
+  box-shadow: var(--dcls-shadow-gold);
+}
+
+#forum-report-dialog .report-dialog-actions button:focus-visible {
+  outline: var(--dcls-focus-ring-width, 2px) solid var(--dcls-focus-ring, var(--dcls-gold));
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   6. BẢNG KIỂM DUYỆT QUẢN TRỊ VIÊN (#admin-reports-panel & #admin-trash-panel)
+   Task: T0893–T0895
+   ========================================================================== */
+#admin-reports-panel[hidden],
+#admin-trash-panel[hidden],
+#btn-admin-reports[hidden] {
+  display: none !important;
+}
+
+#btn-admin-reports:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1-5, 6px);
+  min-height: var(--dcls-touch-target, 44px);
+  padding: 8px 14px;
+  border-radius: var(--radius-sm, 10px);
+  border: 1px solid var(--qah-sb-border-gold);
+  background-color: var(--qah-sb-badge-bg);
+  color: var(--qah-sb-text-accent);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  font-weight: var(--weight-bold, 700);
+  touch-action: manipulation;
+  transition:
+    background-color var(--duration-fast, 150ms) var(--ease-standard),
+    border-color var(--duration-fast, 150ms) var(--ease-standard),
+    color var(--duration-fast, 150ms) var(--ease-standard),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard);
+}
+
+#btn-admin-reports:not([hidden]):hover {
+  background-color: var(--dcls-vermilion, #8E2424);
+  border-color: var(--dcls-gold, #D4AF37);
+  color: var(--dcls-text-on-vermilion, #FFFDF9);
+  box-shadow: var(--dcls-shadow-sm);
+}
+
+#admin-reports-panel.admin-reports-panel:not([hidden]) {
+  margin: var(--space-4, 16px) 0 var(--space-5, 20px);
+  padding: var(--space-5, 20px);
+  background-color: var(--qah-sb-card-bg);
+  background-image: var(--qah-sb-header-sheen);
+  color: var(--qah-sb-text-primary);
+  border: 1.5px solid var(--qah-sb-border-gold);
+  border-radius: var(--radius-lg, 20px);
+  box-shadow: var(--dcls-shadow-md), var(--qah-sb-rim-light);
+}
+
+#admin-reports-panel .admin-reports-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3, 12px);
+  padding-bottom: var(--space-3, 12px);
+  margin-bottom: var(--space-4, 16px);
+  border-bottom: 1px solid var(--qah-sb-border-subtle);
+}
+
+#admin-reports-panel .admin-reports-heading h4 {
+  margin: 0;
+  font-family: var(--font-display, 'Playfair Display', Georgia, serif);
+  font-size: var(--text-lg, 1.125rem);
+  font-weight: var(--weight-bold, 700);
+  color: var(--qah-sb-text-accent);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+}
+
+#admin-reports-panel #admin-trash-count {
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-variant-numeric: tabular-nums;
+  font-weight: var(--weight-bold, 700);
+}
+
+#admin-reports-panel .admin-reports-list {
+  display: grid;
+  gap: var(--space-3, 12px);
+}
+
+#admin-reports-panel .admin-report-card {
+  padding: var(--space-4, 16px);
+  background-color: var(--qah-sb-card-elevated);
+  color: var(--qah-sb-text-primary);
+  border: 1px solid var(--qah-sb-border);
+  border-left: 3px solid var(--dcls-amber, #D9822B);
+  border-radius: var(--radius-md, 14px);
+  box-shadow: var(--dcls-shadow-sm);
+  transition:
+    border-color var(--duration-fast, 150ms) var(--ease-standard),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard);
+}
+
+#admin-reports-panel .admin-report-card:hover {
+  border-color: var(--qah-sb-border-gold);
+  border-left-color: var(--dcls-gold, #D4AF37);
+}
+
+#admin-reports-panel .admin-report-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2, 8px);
+  margin-bottom: var(--space-1-5, 6px);
+}
+
+#admin-reports-panel .admin-report-heading strong {
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.94rem;
+  font-weight: var(--weight-bold, 700);
+  color: var(--qah-sb-text-primary);
+}
+
+#admin-reports-panel .admin-report-heading .admin-report-meta {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--qah-sb-badge-bg);
+  border: 1px solid var(--qah-sb-border-gold);
+  color: var(--qah-sb-badge-text);
+  font-weight: var(--weight-semibold, 600);
+  font-size: var(--text-xs, 0.75rem);
+}
+
+#admin-reports-panel .admin-report-card p {
+  margin: 6px 0;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  line-height: 1.55;
+  color: var(--qah-sb-text-primary);
+  overflow-wrap: anywhere;
+}
+
+#admin-reports-panel .admin-report-meta {
+  color: var(--qah-sb-text-muted);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-variant-numeric: tabular-nums;
+}
+
+#admin-reports-panel .admin-report-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2, 8px);
+  margin-top: var(--space-3, 12px);
+}
+
+#admin-reports-panel .admin-reports-heading .admin-report-controls {
+  margin-top: 0;
+}
+
+#admin-reports-panel .admin-report-controls label {
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-semibold, 600);
+  color: var(--qah-sb-text-secondary);
+}
+
+#admin-reports-panel .admin-report-controls select,
+#admin-reports-panel .admin-report-controls button,
+#admin-reports-panel .admin-reports-heading button {
+  min-height: var(--dcls-touch-target, 44px);
+  padding: 8px 14px;
+  border: 1px solid var(--qah-sb-border);
+  border-radius: var(--radius-sm, 10px);
+  background-color: var(--qah-sb-card-bg);
+  color: var(--qah-sb-text-primary);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  font-weight: var(--weight-semibold, 600);
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color var(--duration-fast, 150ms) var(--ease-standard),
+    border-color var(--duration-fast, 150ms) var(--ease-standard),
+    color var(--duration-fast, 150ms) var(--ease-standard),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard);
+}
+
+#admin-reports-panel .admin-report-controls select option {
+  background-color: var(--qah-select-opt-bg);
+  color: var(--qah-select-opt-txt);
+}
+
+#admin-reports-panel .admin-report-controls select:hover,
+#admin-reports-panel .admin-report-controls button:hover:not(:disabled),
+#admin-reports-panel .admin-reports-heading button:hover:not(:disabled) {
+  background-color: var(--qah-sb-hover-bg);
+  border-color: var(--qah-sb-border-gold);
+  color: var(--qah-sb-text-accent);
+}
+
+#admin-reports-panel .admin-report-controls button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#admin-reports-panel .admin-report-controls select:focus-visible,
+#admin-reports-panel .admin-report-controls button:focus-visible,
+#admin-reports-panel .admin-reports-heading button:focus-visible {
+  outline: var(--dcls-focus-ring-width, 2px) solid var(--dcls-focus-ring, var(--dcls-gold));
+  outline-offset: 2px;
+}
+
+/* Nút Đưa vào thùng rác (Chu Sa) — tương thích cả trên Feed lẫn Admin Panel */
+:is(:root, :root[data-theme="dark"], :root[data-theme="light"], :root[data-theme="truc-thu"], body.theme-muc-co, body.theme-truc-thu) .btn-admin-trash-post,
+#admin-reports-panel .admin-report-trash-post {
+  min-height: var(--dcls-touch-target, 44px);
+  padding: 8px 14px;
+  border: 1px solid var(--dcls-gold, #D4AF37) !important;
+  border-radius: var(--radius-sm, 10px);
+  background-color: var(--dcls-vermilion, #8E2424) !important;
+  color: var(--dcls-text-on-vermilion, #FFFDF9) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  font-weight: var(--weight-bold, 700);
+  touch-action: manipulation;
+  transition:
+    background-color var(--duration-fast, 150ms) var(--ease-standard),
+    border-color var(--duration-fast, 150ms) var(--ease-standard),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard);
+}
+
+:is(:root, :root[data-theme="dark"], :root[data-theme="light"], :root[data-theme="truc-thu"], body.theme-muc-co, body.theme-truc-thu) .btn-admin-trash-post:hover:not(:disabled),
+#admin-reports-panel .admin-report-trash-post:hover:not(:disabled) {
+  background-color: var(--dcls-vermilion-hover, #A93226) !important;
+  border-color: var(--dcls-gold-bright, #F5D77F) !important;
+  box-shadow: var(--dcls-shadow-sm);
+}
+
+/* Bảng Thùng Rác Bài Viết (#admin-trash-panel) */
+#admin-trash-panel.admin-trash-panel:not([hidden]) {
+  margin-top: var(--space-4, 16px);
+  padding: var(--space-4, 16px);
+  background-color: var(--qah-sb-inset-bg);
+  color: var(--qah-sb-text-primary);
+  border: 1.5px dashed var(--qah-sb-border-gold);
+  border-radius: var(--radius-md, 14px);
+}
+
+#admin-trash-panel h4 {
+  margin: 0 0 var(--space-1, 4px);
+  font-family: var(--font-display, 'Playfair Display', Georgia, serif);
+  font-size: var(--text-base, 1rem);
+  font-weight: var(--weight-bold, 700);
+  color: var(--qah-sb-text-accent);
+}
+
+#admin-trash-panel .admin-trash-list {
+  display: grid;
+  gap: var(--space-2, 8px);
+  margin-top: var(--space-3, 12px);
+}
+
+#admin-trash-panel .admin-trash-card {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4, 16px);
+  padding: var(--space-3, 12px) var(--space-4, 16px);
+  background-color: var(--qah-sb-card-bg);
+  color: var(--qah-sb-text-primary);
+  border: 1px solid var(--qah-sb-border);
+  border-radius: var(--radius-sm, 10px);
+  box-shadow: var(--dcls-shadow-sm);
+}
+
+#admin-trash-panel .admin-trash-card strong {
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.9rem;
+  font-weight: var(--weight-bold, 700);
+  color: var(--qah-sb-text-primary);
+}
+
+#admin-trash-panel .admin-trash-card p {
+  margin: 4px 0;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  color: var(--qah-sb-text-secondary);
+  overflow-wrap: anywhere;
+}
+
+#admin-trash-panel .admin-trash-card__meta {
+  color: var(--qah-sb-text-muted);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-variant-numeric: tabular-nums;
+}
+
+#admin-trash-panel .admin-trash-restore {
+  flex: 0 0 auto;
+  min-height: var(--dcls-touch-target, 44px);
+  padding: 8px 16px;
+  border: 1px solid rgba(110, 200, 160, 0.55);
+  border-radius: var(--radius-sm, 10px);
+  background-color: var(--qah-sb-jade-btn);
+  color: #FFFDF9;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  font-weight: var(--weight-bold, 700);
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color var(--duration-fast, 150ms) var(--ease-standard),
+    border-color var(--duration-fast, 150ms) var(--ease-standard),
+    transform var(--duration-fast, 150ms) var(--ease-standard),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard);
+}
+
+#admin-trash-panel .admin-trash-restore:hover:not(:disabled) {
+  background-color: var(--qah-sb-jade-btn-hover);
+  transform: translateY(-1px);
+  box-shadow: var(--dcls-shadow-sm);
+}
+
+#admin-trash-panel .admin-trash-restore:focus-visible {
+  outline: var(--dcls-focus-ring-width, 2px) solid var(--dcls-focus-ring, var(--dcls-gold));
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   7. THANH LỌC NHANH CHỦ ĐỀ DI ĐỘNG & NGĂN KÉO CHUYÊN MỤC (T0896–T0903)
+   Khởi tạo tự động bởi ui-pages/quan-anh-hoi-mobile.js khi 2 Sidebar ẩn đi
+   ========================================================================== */
+.qah-mobile-topic-bar {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  #qah-mobile-topic-bar.qah-mobile-topic-bar {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    position: sticky;
+    top: var(--qah-mobile-sticky-top, 56px);
+    z-index: var(--z-sticky, 400);
+    width: 100%;
+    padding: 10px 12px;
+    margin: 0 0 4px;
+    background-color: var(--qah-sb-glass-bg);
+    backdrop-filter: blur(var(--blur-md, 12px));
+    -webkit-backdrop-filter: blur(var(--blur-md, 12px));
+    border: 1px solid var(--qah-sb-border-gold);
+    border-radius: var(--radius-md, 14px);
+    box-shadow: var(--dcls-shadow-sm), var(--qah-sb-rim-light);
+  }
+
+  .qah-mobile-topic-bar__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    min-width: 0;
+  }
+
+  .qah-mobile-topic-bar__label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+    font-family: var(--font-display, 'Playfair Display', Georgia, serif);
+    font-size: 0.84rem;
+    font-weight: var(--weight-bold, 700);
+    color: var(--qah-sb-text-accent);
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .qah-mobile-topic-bar__actions {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  .qah-mobile-topic-reset {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 36px;
+    padding: 4px 10px;
+    border-radius: var(--radius-pill, 9999px);
+    border: 1px solid var(--qah-sb-border);
+    background-color: var(--qah-sb-card-elevated);
+    color: var(--qah-sb-text-secondary);
+    font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+    font-size: var(--text-xs, 0.75rem);
+    font-weight: var(--weight-semibold, 600);
+    cursor: pointer;
+    touch-action: manipulation;
+    transition:
+      background-color var(--duration-fast, 150ms) var(--ease-standard),
+      border-color var(--duration-fast, 150ms) var(--ease-standard),
+      color var(--duration-fast, 150ms) var(--ease-standard);
+  }
+
+  .qah-mobile-topic-reset[hidden] {
+    display: none !important;
+  }
+
+  .qah-mobile-topic-sheet-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    min-height: var(--dcls-touch-target, 44px);
+    padding: 6px 12px;
+    border-radius: var(--radius-pill, 9999px);
+    border: 1px solid var(--qah-sb-border-gold);
+    background-color: var(--qah-sb-badge-bg);
+    color: var(--qah-sb-text-accent);
+    font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+    font-size: var(--text-xs, 0.75rem);
+    font-weight: var(--weight-bold, 700);
+    white-space: nowrap;
+    cursor: pointer;
+    touch-action: manipulation;
+    font-variant-numeric: tabular-nums;
+    transition:
+      background-color var(--duration-fast, 150ms) var(--ease-standard),
+      border-color var(--duration-fast, 150ms) var(--ease-standard),
+      color var(--duration-fast, 150ms) var(--ease-standard);
+  }
+
+  .qah-mobile-topic-track {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x proximity;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding: 2px 2px 4px;
+  }
+
+  @supports not (scrollbar-color: auto) {
+    .qah-mobile-topic-track::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  .qah-mobile-chip {
+    scroll-snap-align: center;
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: var(--dcls-touch-target, 44px);
+    padding: 8px 14px;
+    border-radius: var(--radius-pill, 9999px);
+    border: 1px solid var(--qah-sb-border);
+    background-color: var(--qah-sb-card-bg);
+    color: var(--qah-sb-text-primary);
+    font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+    font-size: 0.82rem;
+    font-weight: var(--weight-semibold, 600);
+    line-height: 1.2;
+    white-space: nowrap;
+    cursor: pointer;
+    touch-action: manipulation;
+    transition:
+      background-color var(--duration-fast, 150ms) var(--ease-standard),
+      border-color var(--duration-fast, 150ms) var(--ease-standard),
+      color var(--duration-fast, 150ms) var(--ease-standard),
+      box-shadow var(--duration-fast, 150ms) var(--ease-standard);
+  }
+
+  .qah-mobile-chip.is-active {
+    background-color: var(--dcls-vermilion, #8E2424);
+    background-image: var(--qah-sb-cta-gradient);
+    border-color: var(--dcls-gold, #D4AF37);
+    color: var(--dcls-text-on-vermilion, #FFFDF9);
+    font-weight: var(--weight-bold, 700);
+    box-shadow: var(--dcls-shadow-sm);
+  }
+
+  .qah-mobile-chip:focus-visible,
+  .qah-mobile-topic-sheet-btn:focus-visible,
+  .qah-mobile-topic-reset:focus-visible {
+    outline: var(--dcls-focus-ring-width, 2px) solid var(--dcls-focus-ring, var(--dcls-gold));
+    outline-offset: 2px;
+  }
+
+  .qah-mobile-chip__count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 20px;
+    height: 20px;
+    padding: 0 6px;
+    border-radius: var(--radius-pill, 9999px);
+    background-color: var(--qah-sb-badge-bg);
+    color: var(--qah-sb-badge-text);
+    font-family: var(--font-mono, 'JetBrains Mono', monospace);
+    font-size: 0.6875rem;
+    font-weight: var(--weight-bold, 700);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .qah-mobile-chip.is-active .qah-mobile-chip__count {
+    background-color: rgba(255, 253, 249, 0.22);
+    color: #FFFDF9;
+  }
+}
+
+/* Ngăn kéo <dialog> Toàn bộ Chuyên mục & Thảo luận sôi nổi trên Mobile */
+#qah-mobile-topics-dialog.qah-mobile-topics-dialog {
+  margin: auto auto 0 auto;
+  width: 100%;
+  max-width: 100vw;
+  max-height: min(86vh, 720px);
+  max-height: min(86dvh, 720px);
+  padding: 0;
+  border: none;
+  border-top: 2px solid var(--dcls-gold, #D4AF37);
+  border-radius: var(--radius-xl, 28px) var(--radius-xl, 28px) 0 0;
+  background-color: var(--qah-sb-card-bg);
+  color: var(--qah-sb-text-primary);
+  box-shadow: var(--dcls-shadow-lg);
+  overflow: hidden;
+  overscroll-behavior: contain;
+  z-index: var(--z-modal, 2000);
+}
+
+#qah-mobile-topics-dialog.qah-mobile-topics-dialog::backdrop {
+  background-color: var(--qah-dlg-scrim);
+  backdrop-filter: blur(var(--blur-xs, 4px));
+  -webkit-backdrop-filter: blur(var(--blur-xs, 4px));
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.qah-mobile-sheet {
+  display: flex;
+  flex-direction: column;
+  max-height: min(86vh, 720px);
+  max-height: min(86dvh, 720px);
+  padding-bottom: var(--sab, env(safe-area-inset-bottom, 0px));
+}
+
+.qah-mobile-sheet__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3, 12px);
+  padding: 16px 18px 12px;
+  border-bottom: 1px solid var(--qah-sb-border-subtle);
+  background-image: var(--qah-sb-header-sheen);
+}
+
+.qah-mobile-sheet__title {
+  margin: 0;
+  font-family: var(--font-display, 'Playfair Display', Georgia, serif);
+  font-size: 1.08rem;
+  font-weight: var(--weight-bold, 700);
+  color: var(--qah-sb-text-accent);
+}
+
+.qah-mobile-sheet__close {
+  width: var(--dcls-touch-target, 44px);
+  height: var(--dcls-touch-target, 44px);
+  min-width: var(--dcls-touch-target, 44px);
+  min-height: var(--dcls-touch-target, 44px);
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--qah-sb-border-gold);
+  background-color: var(--qah-sb-card-elevated);
+  color: var(--qah-sb-text-primary);
+  font-size: 1.35rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color var(--duration-fast, 150ms) var(--ease-standard),
+    border-color var(--duration-fast, 150ms) var(--ease-standard),
+    color var(--duration-fast, 150ms) var(--ease-standard);
+}
+
+.qah-mobile-sheet__close:hover {
+  background-color: var(--dcls-vermilion, #8E2424);
+  color: var(--dcls-text-on-vermilion, #FFFDF9);
+}
+
+.qah-mobile-sheet__search-wrap {
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--qah-sb-border-subtle);
+}
+
+.qah-mobile-sheet__search {
+  width: 100%;
+  min-height: var(--dcls-touch-target, 44px);
+  padding: 10px 14px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--qah-sb-border);
+  background-color: var(--qah-sb-inset-bg);
+  color: var(--qah-sb-text-primary);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  transition:
+    border-color var(--duration-fast, 150ms) var(--ease-standard),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard);
+}
+
+.qah-mobile-sheet__search::placeholder {
+  color: var(--qah-sb-text-muted);
+}
+
+.qah-mobile-sheet__search:focus {
+  outline: none;
+  border-color: var(--dcls-gold, #D4AF37);
+  box-shadow: 0 0 0 3px var(--dcls-gold-soft);
+}
+
+.qah-mobile-sheet__body {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 14px 18px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.qah-mobile-sheet__section-label {
+  margin: 0 0 8px;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-bold, 700);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--qah-sb-text-muted);
+}
+
+.qah-mobile-sheet__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+@media (max-width: 380px) {
+  .qah-mobile-sheet__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.qah-mobile-sheet__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: var(--dcls-touch-target, 44px);
+  padding: 10px 12px;
+  border-radius: var(--radius-sm, 10px);
+  border: 1px solid var(--qah-sb-border);
+  background-color: var(--qah-sb-card-elevated);
+  color: var(--qah-sb-text-primary);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.82rem;
+  font-weight: var(--weight-semibold, 600);
+  text-align: left;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color var(--duration-fast, 150ms) var(--ease-standard),
+    border-color var(--duration-fast, 150ms) var(--ease-standard),
+    color var(--duration-fast, 150ms) var(--ease-standard);
+}
+
+.qah-mobile-sheet__item.is-active {
+  background-color: var(--qah-sb-active-bg);
+  border-color: var(--dcls-gold, #D4AF37);
+  color: var(--qah-sb-text-accent);
+  font-weight: var(--weight-bold, 700);
+  box-shadow: inset 3px 0 0 var(--dcls-gold, #D4AF37);
+}
+
+.qah-mobile-sheet__item-main {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.qah-mobile-sheet__item-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  line-height: 1.3;
+}
+
+.qah-mobile-sheet__item-count {
+  flex-shrink: 0;
+  padding: 2px 7px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--qah-sb-badge-bg);
+  color: var(--qah-sb-badge-text);
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: 0.6875rem;
+  font-weight: var(--weight-bold, 700);
+  font-variant-numeric: tabular-nums;
+}
+
+.qah-mobile-sheet__trending {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.qah-mobile-sheet__trending-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  min-height: var(--dcls-touch-target, 44px);
+  padding: 9px 12px;
+  border-radius: var(--radius-sm, 10px);
+  border: 1px solid var(--qah-sb-border-gold);
+  background-color: var(--qah-sb-hover-bg);
+  color: var(--qah-sb-text-primary);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.82rem;
+  font-weight: var(--weight-semibold, 600);
+  text-align: left;
+  cursor: pointer;
+  touch-action: manipulation;
+  font-variant-numeric: tabular-nums;
+}
+
+.qah-mobile-sheet__trending-meta {
+  flex-shrink: 0;
+  color: var(--qah-sb-text-muted);
+  font-size: var(--text-xs, 0.75rem);
+  font-variant-numeric: tabular-nums;
+}
+
+.qah-mobile-sheet__empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 18px 12px;
+  color: var(--qah-sb-text-muted);
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-style: italic;
+  font-size: var(--text-sm, 0.875rem);
+}
+
+/* ==========================================================================
+   8. THÍCH ỨNG CẢM ỨNG (>= 44PX), MÀN HÌNH NHỎ & REDUCED MOTION
+   ========================================================================== */
+@media (pointer: coarse) {
+  #qah-sidebar-left .qah-shortcut-item a,
+  #qah-sidebar-left .qah-topic-btn,
+  #qah-sidebar-right .qah-trending-item,
+  #qah-sidebar-right .qah-help-link,
+  #qah-highlight-topics .qah-strip-scroll-btn,
+  #forum-report-dialog .report-dialog-heading button,
+  #forum-report-dialog .report-dialog-actions button,
+  #admin-reports-panel .admin-report-controls select,
+  #admin-reports-panel .admin-report-controls button,
+  #admin-reports-panel .admin-reports-heading button,
+  #admin-trash-panel .admin-trash-restore,
+  .qah-mobile-topic-reset {
+    min-height: var(--dcls-touch-target, 44px);
+    touch-action: manipulation;
+  }
+
+  #qah-highlight-topics .qah-strip-scroll-btn {
+    min-width: var(--dcls-touch-target, 44px);
+  }
+}
+
+@media (max-width: 620px) {
+  #admin-reports-panel.admin-reports-panel:not([hidden]) {
+    padding: var(--space-4, 16px) var(--space-3, 12px);
+  }
+
+  #admin-trash-panel .admin-trash-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  #admin-trash-panel .admin-trash-restore {
+    width: 100%;
+    justify-content: center;
+  }
+
+  #forum-report-dialog .report-dialog-form {
+    padding: var(--space-4, 16px);
+  }
+
+  #forum-report-dialog .report-dialog-actions button {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+
+  #qah-image-lightbox.qah-image-lightbox {
+    padding: var(--space-3, 12px);
+  }
+
+  #qah-image-lightbox .qah-lightbox-close {
+    top: 4px;
+    right: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #qah-highlight-topics #qah-highlight-topics-track.qah-highlight-topics__track,
+  .qah-mobile-topic-track {
+    scroll-behavior: auto !important;
+  }
+
+  #qah-sidebar-left .qah-side-card,
+  #qah-sidebar-right .qah-side-card,
+  #qah-sidebar-left .qah-shortcut-item a,
+  #qah-sidebar-left .qah-btn-login-cta,
+  #qah-sidebar-left .qah-topic-btn,
+  #qah-sidebar-right .qah-trending-item,
+  #qah-sidebar-right .qah-help-link,
+  #qah-highlight-topics .qah-strip-scroll-btn,
+  #qah-highlight-topics .qah-topic-strip-card,
+  #qah-image-lightbox .qah-lightbox-close,
+  #forum-report-dialog .report-dialog-heading button,
+  #forum-report-dialog .report-dialog-actions button,
+  #admin-reports-panel .admin-report-card,
+  #admin-reports-panel .admin-report-controls select,
+  #admin-reports-panel .admin-report-controls button,
+  #admin-trash-panel .admin-trash-restore,
+  .qah-mobile-chip,
+  .qah-mobile-topic-sheet-btn,
+  .qah-mobile-topic-reset {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    transform: none !important;
+  }
+}

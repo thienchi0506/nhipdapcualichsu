@@ -1,0 +1,1582 @@
+@charset "UTF-8";
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — TÀNG THƯ CÁC LOBBY & ENTERPRISE TOPBAR STYLESHEET
+   File        : ui-pages/tang-thu-cac-lobby.css
+   Agent ID    : A21 (Chuyên gia Thiết kế & Kỹ sư Phần mềm Giao diện)
+   Mục Chính   : 3 (Quản lý bởi Tổng Công Trình Sư LEAD-03)
+   Task Range  : T0421-T0441
+   Mô tả       :
+     - [T0421-T0422] Nạp Google Fonts chuẩn (Playfair Display, Be Vietnam Pro,
+       JetBrains Mono song hành Noto Serif) & cầu nối biến an toàn --dcls-*.
+     - [T0423-T0426] Chế độ kép hoàn mỹ: Sơn Mài Hoàng Kim Tối (:root[data-theme="dark"]
+       dịu mắt, sang trọng) & Trúc Thư Giấy Điệp Sáng (:root[data-theme="truc-thu"] /
+       body.theme-truc-thu tinh khôi, triệt tiêu hoàn toàn chấm nhiễu nền).
+     - [T0427-T0430] Header Tàng Thư Các chuẩn Enterprise Topbar (tích hợp nút
+       Đổi giao diện .btn-theme-toggle, Tìm kiếm nhanh Ctrl+K .dcls-cmd-trigger,
+       Nhạc nền #btn-music & Huy hiệu tiến độ #progress tabular-nums).
+     - [T0431-T0434] Thanh tìm kiếm thông minh (.search-wrap / #search) hỗ trợ
+       phím tắt `/`, nút xóa nhanh `×` (.ttc-search-clear) & tô sáng từ khóa.
+     - [T0435-T0437] Nâng cấp 3 thẻ Khối Lớp .grade-tabs (Lớp 10 · 11 · 12) với
+       thanh tiến độ lĩnh hội từng khối & điều hướng bàn phím chuẩn WAI-ARIA.
+     - [T0438-T0439] Thanh công cụ .toolbar & Bộ lọc trạng thái bài học 3 chế độ
+       (Tất cả / Chưa học / Đã lĩnh hội) kèm bộ đếm số học đồng rộng.
+     - [T0440-T0441] Thẻ chuyên đề .topic, danh mục bài học .lesson & Huy hiệu
+       hoàn thành Ngọc Bích sắc nét (.ttc-jade-badge), chuẩn cảm ứng >= 44px,
+       Zero transition:all & tôn trọng prefers-reduced-motion.
+   ========================================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap");
+
+/* ==========================================================================
+   0. CẦU NỐI DESIGN TOKENS AN TOÀN (--ttc-* <- --dcls-*) [T0421-T0426]
+   Đảm bảo giao diện hiển thị trọn vẹn kể cả khi chạy độc lập chưa nạp tokens.css
+   ========================================================================== */
+:root,
+:root[data-theme="dark"],
+body.theme-muc-co {
+  --ttc-font-display: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  --ttc-font-editorial: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  --ttc-font-ui: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  --ttc-font-mono: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+
+  /* Bề mặt Sơn Mài Hoàng Kim Tối — sâu, dịu mắt khi đọc lâu */
+  --ttc-bg-canvas: var(--dcls-bg-canvas, #0F0B09);
+  --ttc-bg-ambient:
+    radial-gradient(110% 52% at 50% 0%, rgba(142, 36, 36, 0.16) 0%, rgba(212, 175, 55, 0.05) 42%, transparent 76%),
+    linear-gradient(180deg, #130D0A 0%, #0F0B09 100%);
+  --ttc-surface-1: var(--dcls-surface-1, #18120E);
+  --ttc-surface-2: var(--dcls-surface-2, #221914);
+  --ttc-surface-3: var(--dcls-surface-3, #2C211A);
+  --ttc-surface-elevated: var(--dcls-surface-elevated, #362820);
+  --ttc-surface-glass: var(--dcls-surface-glass, rgba(24, 18, 14, 0.86));
+  --ttc-surface-hover: rgba(212, 175, 55, 0.06);
+
+  /* Header Sơn Mài Cung Đình */
+  --ttc-header-bg:
+    radial-gradient(90% 110% at 50% 0%, rgba(169, 50, 38, 0.28) 0%, transparent 68%),
+    linear-gradient(180deg, #1E0D09 0%, #27100B 52%, #170C09 100%);
+  --ttc-topbar-bg: rgba(15, 10, 8, 0.62);
+  --ttc-topbar-border: rgba(212, 175, 55, 0.24);
+  --ttc-pill-bg: rgba(28, 19, 14, 0.78);
+  --ttc-pill-bg-hover: rgba(212, 175, 55, 0.18);
+  --ttc-pill-border: rgba(212, 175, 55, 0.42);
+  --ttc-pill-text: var(--dcls-text-primary, #F4ECD8);
+
+  /* Chữ Ngà Vàng Đạt Chuẩn Tương Phản WCAG AAA/AA */
+  --ttc-text-primary: var(--dcls-text-primary, #F4ECD8);
+  --ttc-text-secondary: var(--dcls-text-secondary, #C8B89E);
+  --ttc-text-muted: var(--dcls-text-muted, #A6947C);
+  --ttc-text-accent: var(--dcls-text-accent, #F5D77F);
+  --ttc-text-on-gold: var(--dcls-text-on-gold, #1A1109);
+  --ttc-text-on-vermilion: var(--dcls-text-on-vermilion, #FFFDF9);
+
+  /* Nhấn Hoàng Kim, Chu Sa & Ngọc Bích */
+  --ttc-gold: var(--dcls-gold, #D4AF37);
+  --ttc-gold-bright: var(--dcls-gold-bright, #F5D77F);
+  --ttc-gold-soft: var(--dcls-gold-soft, rgba(212, 175, 55, 0.14));
+  --ttc-vermilion: var(--dcls-vermilion, #8E2424);
+  --ttc-vermilion-hover: var(--dcls-vermilion-hover, #A93226);
+  --ttc-vermilion-soft: rgba(142, 36, 36, 0.24);
+
+  /* Ngọc Bích Hoàn Thành (Sơn Mài Tối) */
+  --ttc-jade: var(--dcls-jade, #1F7A6B);
+  --ttc-jade-strong: #39B98E;
+  --ttc-jade-bg: rgba(31, 122, 107, 0.22);
+  --ttc-jade-border: rgba(72, 201, 153, 0.48);
+  --ttc-jade-text: #82E6BE;
+  --ttc-jade-row-bg: linear-gradient(90deg, rgba(31, 122, 107, 0.11) 0%, rgba(31, 122, 107, 0.02) 65%, transparent 100%);
+
+  /* Viền, Đổ Bóng & Thanh Cuộn */
+  --ttc-border-subtle: var(--dcls-border-subtle, rgba(212, 175, 55, 0.14));
+  --ttc-border-default: var(--dcls-border-default, rgba(212, 175, 55, 0.24));
+  --ttc-border-gold: var(--dcls-border-gold, rgba(212, 175, 55, 0.48));
+  --ttc-border-strong: var(--dcls-border-strong, rgba(212, 175, 55, 0.72));
+  --ttc-rim-light: inset 0 1px 0 rgba(245, 215, 127, 0.12);
+  --ttc-shadow-sm: var(--dcls-shadow-sm, 0 2px 10px rgba(0, 0, 0, 0.42));
+  --ttc-shadow-md: var(--dcls-shadow-md, 0 8px 26px rgba(0, 0, 0, 0.54));
+  --ttc-shadow-gold: var(--dcls-shadow-gold, 0 8px 26px rgba(212, 175, 55, 0.20));
+  --ttc-focus-ring: var(--dcls-gold, #D4AF37);
+  --ttc-mark-bg: rgba(212, 175, 55, 0.28);
+  --ttc-mark-text: #FFF6D6;
+
+  --ttc-scrollbar-thumb: rgba(212, 175, 55, 0.42);
+  --ttc-scrollbar-track: #120C09;
+}
+
+/* Chế độ Sáng: Trúc Thư Giấy Điệp Tinh Khôi — Không chấm nhiễu! */
+:root[data-theme="truc-thu"],
+:root[data-theme="light"],
+body.theme-truc-thu {
+  --ttc-bg-canvas: var(--dcls-bg-canvas, #F6F1E5);
+  --ttc-bg-ambient: none;
+  --ttc-surface-1: var(--dcls-surface-1, #FFFDF9);
+  --ttc-surface-2: var(--dcls-surface-2, #EFE7D4);
+  --ttc-surface-3: var(--dcls-surface-3, #E5D9BF);
+  --ttc-surface-elevated: var(--dcls-surface-elevated, #FFFFFF);
+  --ttc-surface-glass: var(--dcls-surface-glass, rgba(250, 245, 234, 0.92));
+  --ttc-surface-hover: rgba(139, 37, 0, 0.04);
+
+  /* Header Trúc Thư Giấy Điệp Tinh Khôi */
+  --ttc-header-bg:
+    radial-gradient(95% 120% at 50% 0%, rgba(184, 137, 23, 0.11) 0%, transparent 70%),
+    linear-gradient(180deg, #EFE5D0 0%, #F7F2E7 100%);
+  --ttc-topbar-bg: rgba(255, 253, 249, 0.82);
+  --ttc-topbar-border: rgba(154, 116, 18, 0.24);
+  --ttc-pill-bg: #FFFDF9;
+  --ttc-pill-bg-hover: rgba(139, 37, 0, 0.08);
+  --ttc-pill-border: rgba(139, 37, 0, 0.32);
+  --ttc-pill-text: #24150B;
+
+  --ttc-text-primary: var(--dcls-text-primary, #24150B);
+  --ttc-text-secondary: var(--dcls-text-secondary, #58402E);
+  --ttc-text-muted: var(--dcls-text-muted, #6E523D);
+  --ttc-text-accent: var(--dcls-text-accent, #8B2500);
+  --ttc-text-on-gold: var(--dcls-text-on-gold, #120A04);
+  --ttc-text-on-vermilion: var(--dcls-text-on-vermilion, #FFFDF9);
+
+  --ttc-gold: var(--dcls-gold, #9A7412);
+  --ttc-gold-bright: var(--dcls-gold-bright, #B88917);
+  --ttc-gold-soft: var(--dcls-gold-soft, rgba(154, 116, 18, 0.12));
+  --ttc-vermilion: var(--dcls-vermilion, #8B2500);
+  --ttc-vermilion-hover: var(--dcls-vermilion-hover, #A93226);
+  --ttc-vermilion-soft: rgba(139, 37, 0, 0.08);
+
+  /* Ngọc Bích Hoàn Thành (Trúc Thư Sáng) */
+  --ttc-jade: var(--dcls-jade, #196F3D);
+  --ttc-jade-strong: #196F3D;
+  --ttc-jade-bg: #EAF7F0;
+  --ttc-jade-border: rgba(25, 111, 61, 0.36);
+  --ttc-jade-text: #145A32;
+  --ttc-jade-row-bg: linear-gradient(90deg, rgba(25, 111, 61, 0.07) 0%, rgba(25, 111, 61, 0.015) 65%, transparent 100%);
+
+  --ttc-border-subtle: var(--dcls-border-subtle, #E6DAC3);
+  --ttc-border-default: var(--dcls-border-default, #D8C7A8);
+  --ttc-border-gold: var(--dcls-border-gold, #C4A466);
+  --ttc-border-strong: var(--dcls-border-strong, #9A7412);
+  --ttc-rim-light: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  --ttc-shadow-sm: var(--dcls-shadow-sm, 0 2px 8px rgba(60, 32, 14, 0.06));
+  --ttc-shadow-md: var(--dcls-shadow-md, 0 8px 22px rgba(60, 32, 14, 0.10));
+  --ttc-shadow-gold: var(--dcls-shadow-gold, 0 6px 20px rgba(139, 37, 0, 0.14));
+  --ttc-focus-ring: var(--dcls-vermilion, #8B2500);
+  --ttc-mark-bg: rgba(245, 196, 66, 0.38);
+  --ttc-mark-text: #24150B;
+
+  --ttc-scrollbar-thumb: rgba(139, 37, 0, 0.38);
+  --ttc-scrollbar-track: #EAE0CD;
+}
+
+/* ==========================================================================
+   1. NỀN TRANG SƠN MÀI TỐI & TRÚC THƯ SÁNG (KHÔNG CHẤM NHIỄU) [T0423-T0426]
+   ========================================================================== */
+
+/* Thanh cuộn chuẩn Modern Web Guidance — tuyệt đối KHÔNG transition scrollbar-color */
+:is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) {
+  scrollbar-color: var(--ttc-scrollbar-thumb) var(--ttc-scrollbar-track);
+}
+
+@supports not (scrollbar-color: auto) {
+  :is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  :is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) ::-webkit-scrollbar-track {
+    background-color: var(--ttc-scrollbar-track);
+  }
+  :is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) ::-webkit-scrollbar-thumb {
+    background-color: var(--ttc-scrollbar-thumb);
+    border-radius: var(--radius-pill, 9999px);
+    border: 2px solid var(--ttc-scrollbar-track);
+  }
+}
+
+/* Chế độ Sơn Mài Tối (dịu mắt, triệt tiêu lưới chấm bi cũ) */
+:is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)):is([data-theme="dark"], :not([data-theme="truc-thu"]):not([data-theme="light"])) body:not(.theme-truc-thu) {
+  background-color: var(--ttc-bg-canvas) !important;
+  background-image: var(--ttc-bg-ambient) !important;
+  background-size: 100% 100% !important;
+  background-attachment: scroll !important;
+  color: var(--ttc-text-primary) !important;
+  font-family: var(--ttc-font-editorial);
+}
+
+/* Chế độ Trúc Thư Sáng tinh khôi — không chấm nhiễu radial-gradient! */
+:is(
+  html[data-dcls-page="tang-thu-cac"][data-theme="truc-thu"] body,
+  html[data-dcls-page="tang-thu-cac"][data-theme="light"] body,
+  :root[data-theme="truc-thu"]:has(#topics) body,
+  :root[data-theme="light"]:has(#topics) body,
+  html[data-dcls-page="tang-thu-cac"] body.theme-truc-thu,
+  :root:has(#topics) body.theme-truc-thu
+) {
+  background-color: var(--ttc-bg-canvas) !important;
+  background-image: none !important;
+  color: var(--ttc-text-primary) !important;
+  font-family: var(--ttc-font-editorial);
+}
+
+/* Triệt tiêu toàn bộ transition: all (L88, L147, L227, L579, L648) */
+.btn-back,
+.progress,
+.btn-music,
+.btn-theme-toggle,
+.dcls-cmd-trigger,
+.tab,
+.toggle-all,
+.study,
+.modal-tool-btn,
+.node,
+.btn-fc-nav,
+.close {
+  transition-property: transform, opacity, background-color, border-color, color, box-shadow !important;
+  transition-duration: var(--duration-fast, 180ms);
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1));
+}
+
+/* Quy chuẩn chữ số đẳng cách (Tabular Numerals) cho bộ đếm & tiến độ */
+#progress,
+#fc-current-idx,
+#fc-total-count,
+.fc-counter,
+.ttc-tabular,
+.ttc-progress-nums,
+.ttc-tab-count,
+.ttc-tab-done,
+.ttc-filter-count,
+.ttc-topic-progress,
+.ttc-lesson-index {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* Khung chính cân đối chuẩn Enterprise */
+:is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) main {
+  max-width: 1120px;
+  width: 100%;
+  margin-inline: auto;
+  padding: var(--space-7, 28px) max(var(--space-4, 16px), var(--sal, 0px)) calc(var(--space-14, 56px) + var(--sab, 0px)) max(var(--space-4, 16px), var(--sar, 0px));
+}
+
+/* ==========================================================================
+   2. ENTERPRISE TOPBAR & IMPERIAL HERO HEADER [T0427-T0430]
+   ========================================================================== */
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .header {
+  position: relative;
+  z-index: var(--z-navbar, 800);
+  background: var(--ttc-header-bg) !important;
+  color: var(--ttc-text-primary) !important;
+  border-bottom: 1px solid var(--ttc-border-gold) !important;
+  box-shadow: var(--ttc-shadow-md) !important;
+  padding: calc(var(--space-3, 12px) + var(--sat, 0px)) max(var(--space-4, 16px), var(--sar, 0px)) var(--space-8, 32px) max(var(--space-4, 16px), var(--sal, 0px)) !important;
+}
+
+/* Đường viền kim tuyến hoàng gia mảnh phía dưới Header */
+:is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) body .header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 3px;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--ttc-border-gold) 18%,
+    var(--ttc-gold) 50%,
+    var(--ttc-border-gold) 82%,
+    transparent 100%
+  );
+  opacity: 0.65;
+  pointer-events: none;
+}
+
+/* Thanh điều hướng Enterprise Topbar trên cùng */
+:is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) body .header-top {
+  max-width: 1120px;
+  margin: 0 auto var(--space-6, 24px) !important;
+  padding: var(--space-2, 8px) var(--space-3, 12px);
+  border-radius: var(--radius-lg, 20px);
+  background-color: var(--ttc-topbar-bg);
+  border: 1px solid var(--ttc-topbar-border);
+  box-shadow: var(--ttc-rim-light), var(--ttc-shadow-sm);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3, 12px) !important;
+  flex-wrap: wrap;
+}
+
+:is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) body .header-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-2, 8px) !important;
+  flex-wrap: wrap;
+}
+
+/* Đồng bộ chuẩn nút bấm trên Enterprise Topbar */
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body :is(.btn-back, .btn-music, .header-right .btn-theme-toggle, .header-right .dcls-cmd-trigger) {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 7px;
+  min-height: 38px;
+  padding: 7px 14px !important;
+  border-radius: var(--radius-pill, 9999px) !important;
+  border: 1px solid var(--ttc-pill-border) !important;
+  background: var(--ttc-pill-bg) !important;
+  color: var(--ttc-pill-text) !important;
+  font-family: var(--ttc-font-ui) !important;
+  font-size: 0.825rem !important;
+  font-weight: 600 !important;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+  box-shadow: var(--ttc-rim-light);
+}
+
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body :is(.btn-back, .btn-music, .header-right .btn-theme-toggle, .header-right .dcls-cmd-trigger):hover {
+  background: var(--ttc-pill-bg-hover) !important;
+  border-color: var(--ttc-gold) !important;
+  color: var(--ttc-text-accent) !important;
+  transform: translateY(-1px);
+  box-shadow: var(--ttc-shadow-sm);
+}
+
+:is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) body :is(.btn-back, .btn-music, .header-right .btn-theme-toggle, .header-right .dcls-cmd-trigger):active {
+  transform: translateY(0) scale(0.98);
+}
+
+/* Phím tắt KBD bên trong nút Ctrl+K trên Topbar */
+.header-right .dcls-cmd-trigger__icon,
+.ttc-inline-svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.header-right .dcls-cmd-trigger__kbd {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 6px;
+  border-radius: var(--radius-xs, 6px);
+  background-color: var(--ttc-gold-soft);
+  border: 1px solid var(--ttc-border-subtle);
+  color: var(--ttc-text-secondary);
+  font-family: var(--ttc-font-mono);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+/* Huy hiệu tiến độ lĩnh hội (#progress) tích hợp thanh chỉ báo mảnh */
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body #progress.progress {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex !important;
+  align-items: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 7px 15px !important;
+  border-radius: var(--radius-pill, 9999px) !important;
+  border: 1px solid var(--ttc-border-gold) !important;
+  background: var(--ttc-surface-1) !important;
+  color: var(--ttc-text-accent) !important;
+  font-family: var(--ttc-font-ui) !important;
+  font-size: 0.825rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.01em;
+  cursor: default;
+  box-shadow: var(--ttc-rim-light);
+}
+
+#progress.progress::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2.5px;
+  width: var(--ttc-progress-pct, 0%);
+  background: linear-gradient(90deg, var(--ttc-jade) 0%, var(--ttc-gold) 100%);
+  transition: width var(--duration-normal, 250ms) var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1));
+  pointer-events: none;
+}
+
+.ttc-progress-pct-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 7px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--ttc-jade-bg);
+  border: 1px solid var(--ttc-jade-border);
+  color: var(--ttc-jade-text);
+  font-family: var(--ttc-font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+/* Khu vực Tiêu đề Trung tâm Tàng Thư Các (.header-center) */
+:is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) body .header-center {
+  max-width: 820px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.ttc-hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: var(--space-2, 8px);
+  padding: 4px 14px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--ttc-gold-soft);
+  border: 1px solid var(--ttc-border-gold);
+  color: var(--ttc-text-accent);
+  font-family: var(--ttc-font-ui);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .header h1 {
+  font-family: var(--ttc-font-display) !important;
+  font-size: clamp(1.5rem, 2.8vw + 0.55rem, 2.35rem) !important;
+  font-weight: 800;
+  line-height: 1.22;
+  letter-spacing: 0.02em !important;
+  color: var(--ttc-text-accent) !important;
+  text-wrap: balance;
+  margin: 0 auto var(--space-2, 8px);
+}
+
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .header p {
+  max-width: 64ch;
+  margin: 0 auto var(--space-5, 20px) !important;
+  font-family: var(--ttc-font-ui);
+  font-size: clamp(0.88rem, 0.45vw + 0.78rem, 1rem) !important;
+  line-height: 1.6 !important;
+  color: var(--ttc-text-secondary) !important;
+  text-wrap: pretty;
+}
+
+/* ==========================================================================
+   3. THANH TÌM KIẾM THÔNG MINH (PHÍM `/` & NÚT XÓA NHANH `×`) [T0431-T0434]
+   ========================================================================== */
+:is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) body .search-wrap {
+  position: relative;
+  max-width: 680px;
+  margin: 0 auto !important;
+  display: flex;
+  align-items: center;
+}
+
+/* Ẩn nút xóa mặc định của WebKit để không trùng với nút `×` chuẩn hóa */
+:is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) body input.search::-webkit-search-cancel-button,
+:is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) body input.search::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+  display: none;
+}
+
+.ttc-search-icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  color: var(--ttc-gold);
+  pointer-events: none;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) .ttc-search-icon {
+  color: var(--ttc-vermilion);
+}
+
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .search-wrap .search {
+  width: 100%;
+  min-height: 50px !important;
+  height: 50px !important;
+  padding: 0 92px 0 46px !important;
+  border-radius: var(--radius-pill, 9999px) !important;
+  border: 1.5px solid var(--ttc-border-gold) !important;
+  background-color: var(--ttc-surface-1) !important;
+  color: var(--ttc-text-primary) !important;
+  font-family: var(--ttc-font-ui) !important;
+  font-size: 0.95rem !important;
+  font-weight: 500;
+  box-shadow: var(--ttc-rim-light), var(--ttc-shadow-sm) !important;
+  transition:
+    border-color var(--duration-fast, 150ms) ease,
+    background-color var(--duration-fast, 150ms) ease,
+    box-shadow var(--duration-fast, 150ms) ease !important;
+}
+
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .search-wrap .search::placeholder {
+  color: var(--ttc-text-muted) !important;
+  opacity: 1;
+}
+
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .search-wrap .search:focus,
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics)
+) body .search-wrap.is-spotlight-pulse .search {
+  outline: none !important;
+  border-color: var(--ttc-focus-ring) !important;
+  background-color: var(--ttc-surface-elevated) !important;
+  box-shadow:
+    0 0 0 3px var(--ttc-gold-soft),
+    var(--ttc-shadow-gold) !important;
+}
+
+.ttc-search-actions {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  z-index: 2;
+}
+
+.ttc-search-kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 26px;
+  height: 26px;
+  padding: 0 8px;
+  border-radius: var(--radius-xs, 6px);
+  background-color: var(--ttc-surface-2);
+  border: 1px solid var(--ttc-border-default);
+  color: var(--ttc-text-muted);
+  font-family: var(--ttc-font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+}
+
+.ttc-search-kbd[hidden] {
+  display: none !important;
+}
+
+.ttc-search-clear {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--ttc-border-default);
+  background-color: var(--ttc-surface-2);
+  color: var(--ttc-text-primary);
+  font-family: var(--ttc-font-ui);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    transform var(--duration-fast, 150ms) ease,
+    background-color var(--duration-fast, 150ms) ease,
+    border-color var(--duration-fast, 150ms) ease,
+    color var(--duration-fast, 150ms) ease;
+}
+
+.ttc-search-clear[hidden] {
+  display: none !important;
+}
+
+.ttc-search-clear:hover {
+  background-color: var(--ttc-vermilion);
+  border-color: var(--ttc-gold);
+  color: var(--ttc-text-on-vermilion);
+  transform: scale(1.05);
+}
+
+.ttc-search-clear:active {
+  transform: scale(0.94);
+}
+
+/* ==========================================================================
+   4. NÂNG CẤP 3 THẺ KHỐI LỚP (.grade-tabs: LỚP 10 · 11 · 12) [T0435-T0437]
+   ========================================================================== */
+:is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) body .grade-tabs {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4, 16px) !important;
+  margin-bottom: var(--space-6, 24px) !important;
+}
+
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .grade-tabs .tab {
+  position: relative;
+  overflow: hidden;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: space-between !important;
+  gap: 8px;
+  min-height: 92px !important;
+  height: auto !important;
+  padding: 14px 18px 12px !important;
+  border-radius: var(--radius-md, 14px) !important;
+  border: 1.5px solid var(--ttc-border-default) !important;
+  background: var(--ttc-surface-1) !important;
+  color: var(--ttc-text-primary) !important;
+  text-align: left !important;
+  box-shadow: var(--ttc-rim-light), var(--ttc-shadow-sm) !important;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .grade-tabs .tab:not(.active):hover {
+  background: var(--ttc-surface-2) !important;
+  border-color: var(--ttc-gold) !important;
+  transform: translateY(-2px);
+  box-shadow: var(--ttc-rim-light), var(--ttc-shadow-md) !important;
+}
+
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .grade-tabs .tab.active {
+  background: linear-gradient(135deg, #8E2424 0%, #631616 100%) !important;
+  border-color: var(--dcls-gold, #D4AF37) !important;
+  color: #FFFDF9 !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 238, 186, 0.28),
+    var(--ttc-shadow-gold) !important;
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) .grade-tabs .tab.active {
+  background: linear-gradient(135deg, #8B2500 0%, #A93226 100%) !important;
+}
+
+/* Bố cục nội bộ thẻ Lớp 10 · 11 · 12 */
+.grade-tabs .tab > span {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: var(--ttc-font-display);
+  font-size: 1.08rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  line-height: 1.25;
+}
+
+.ttc-tab-title-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ttc-tab-seal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: var(--radius-xs, 6px);
+  background-color: var(--ttc-gold-soft);
+  border: 1px solid var(--ttc-border-gold);
+  color: var(--ttc-text-accent);
+  font-family: var(--ttc-font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.grade-tabs .tab.active .ttc-tab-seal {
+  background-color: rgba(255, 244, 204, 0.18);
+  border-color: rgba(255, 230, 165, 0.55);
+  color: #FFE6A5;
+}
+
+.ttc-tab-done {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--ttc-surface-2);
+  border: 1px solid var(--ttc-border-subtle);
+  color: var(--ttc-text-secondary);
+  font-family: var(--ttc-font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.ttc-tab-done.is-complete {
+  background-color: var(--ttc-jade-bg);
+  border-color: var(--ttc-jade-border);
+  color: var(--ttc-jade-text);
+}
+
+.grade-tabs .tab.active .ttc-tab-done {
+  background-color: rgba(20, 10, 6, 0.28);
+  border-color: rgba(255, 230, 165, 0.42);
+  color: #FFE6A5;
+}
+
+.grade-tabs .tab > small {
+  display: block;
+  font-family: var(--ttc-font-ui);
+  font-size: 0.79rem !important;
+  font-weight: 500 !important;
+  line-height: 1.4;
+  color: var(--ttc-text-secondary);
+  white-space: normal;
+}
+
+.ttc-tab-era {
+  display: block;
+  margin-bottom: 2px;
+  font-weight: 600;
+  color: var(--ttc-text-primary);
+}
+
+.grade-tabs .tab.active .ttc-tab-era {
+  color: #FFFDF9 !important;
+}
+
+.ttc-tab-meta {
+  display: block;
+  opacity: 0.92;
+}
+
+/* Thanh đo tiến độ lĩnh hội ở đáy mỗi thẻ Khối Lớp */
+.ttc-tab-meter {
+  display: block;
+  width: 100%;
+  height: 4px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: rgba(154, 130, 107, 0.22);
+  overflow: hidden;
+  margin-top: 2px;
+}
+
+.grade-tabs .tab.active .ttc-tab-meter {
+  background-color: rgba(255, 253, 249, 0.22);
+}
+
+.ttc-tab-meter__fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--ttc-jade-strong) 0%, var(--ttc-gold) 100%);
+  transition: width var(--duration-normal, 250ms) var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1));
+}
+
+.grade-tabs .tab.active .ttc-tab-meter__fill {
+  background: linear-gradient(90deg, #7AE2B8 0%, #FFE6A5 100%);
+}
+
+/* ==========================================================================
+   5. THANH CÔNG CỤ & BỘ LỌC TRẠNG THÁI BÀI HỌC [T0438-T0439]
+   (Tất cả / Chưa học / Đã lĩnh hội)
+   ========================================================================== */
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3, 12px);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-5, 20px) !important;
+  padding: 12px 16px;
+  border-radius: var(--radius-md, 14px);
+  background-color: var(--ttc-surface-1);
+  border: 1px solid var(--ttc-border-default);
+  box-shadow: var(--ttc-rim-light), var(--ttc-shadow-sm);
+  color: var(--ttc-text-accent) !important;
+}
+
+#view-title {
+  font-family: var(--ttc-font-display);
+  font-size: clamp(0.98rem, 0.6vw + 0.85rem, 1.15rem);
+  font-weight: 700;
+  color: var(--ttc-text-accent);
+  line-height: 1.35;
+}
+
+.ttc-toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  flex-wrap: wrap;
+}
+
+/* Cụm nút lọc trạng thái: Tất cả / Chưa học / Đã lĩnh hội */
+.ttc-status-filters {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--ttc-surface-2);
+  border: 1px solid var(--ttc-border-subtle);
+}
+
+.ttc-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid transparent;
+  background-color: transparent;
+  color: var(--ttc-text-secondary);
+  font-family: var(--ttc-font-ui);
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    transform var(--duration-fast, 150ms) ease,
+    background-color var(--duration-fast, 150ms) ease,
+    border-color var(--duration-fast, 150ms) ease,
+    color var(--duration-fast, 150ms) ease,
+    box-shadow var(--duration-fast, 150ms) ease;
+}
+
+.ttc-filter-btn:hover:not(.is-active) {
+  color: var(--ttc-text-primary);
+  background-color: var(--ttc-surface-hover);
+}
+
+.ttc-filter-btn.is-active {
+  background-color: var(--ttc-vermilion);
+  border-color: var(--ttc-border-gold);
+  color: var(--ttc-text-on-vermilion);
+  box-shadow: var(--ttc-shadow-sm);
+}
+
+/* Khi chọn bộ lọc "Đã lĩnh hội" — bật sắc Ngọc Bích tôn vinh thành quả */
+.ttc-filter-btn[data-status-filter="done"].is-active {
+  background-color: var(--ttc-jade);
+  border-color: var(--ttc-jade-border);
+  color: #FFFDF9;
+}
+
+.ttc-filter-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 19px;
+  padding: 0 6px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: rgba(128, 108, 86, 0.18);
+  color: inherit;
+  font-family: var(--ttc-font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.ttc-filter-btn.is-active .ttc-filter-count {
+  background-color: rgba(255, 253, 249, 0.22);
+  color: #FFFDF9;
+}
+
+/* Nút Mở rộng / Thu gọn tất cả (#toggle-all) */
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .toggle-all {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 38px;
+  padding: 7px 14px !important;
+  border-radius: var(--radius-pill, 9999px) !important;
+  border: 1px solid var(--ttc-border-gold) !important;
+  background-color: var(--ttc-surface-2) !important;
+  color: var(--ttc-text-primary) !important;
+  font-family: var(--ttc-font-ui) !important;
+  font-size: 0.8125rem !important;
+  font-weight: 600 !important;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .toggle-all:hover {
+  background-color: var(--ttc-vermilion) !important;
+  border-color: var(--ttc-gold) !important;
+  color: var(--ttc-text-on-vermilion) !important;
+  transform: translateY(-1px);
+}
+
+/* ==========================================================================
+   6. CHỦ ĐỀ (.topic), BÀI HỌC (.lesson) & HUY HIỆU NGỌC BÍCH [T0440-T0441]
+   ========================================================================== */
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .topic {
+  background-color: var(--ttc-surface-1) !important;
+  border: 1px solid var(--ttc-border-default) !important;
+  border-radius: var(--radius-md, 14px) !important;
+  margin-bottom: var(--space-4, 16px) !important;
+  box-shadow: var(--ttc-rim-light), var(--ttc-shadow-sm) !important;
+  overflow: hidden;
+  transition:
+    border-color var(--duration-fast, 150ms) ease,
+    box-shadow var(--duration-fast, 150ms) ease;
+}
+
+:is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) body .topic.open {
+  border-color: var(--ttc-border-gold) !important;
+}
+
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .topic-head {
+  width: 100%;
+  min-height: 54px;
+  padding: 14px 18px !important;
+  border: 0;
+  background: linear-gradient(
+    90deg,
+    var(--ttc-vermilion-soft) 0%,
+    var(--ttc-gold-soft) 55%,
+    transparent 100%
+  ) !important;
+  color: var(--ttc-text-accent) !important;
+  font-family: var(--ttc-font-ui);
+  font-size: 0.96rem;
+  font-weight: 700;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3, 12px);
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background-color var(--duration-fast, 150ms) ease, color var(--duration-fast, 150ms) ease;
+}
+
+.topic-head:hover {
+  background-color: var(--ttc-surface-hover) !important;
+}
+
+.ttc-topic-head-main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  min-width: 0;
+  flex: 1;
+}
+
+.ttc-topic-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 9px;
+  border-radius: var(--radius-xs, 6px);
+  background-color: var(--ttc-surface-1);
+  border: 1px solid var(--ttc-border-gold);
+  color: var(--ttc-text-accent);
+  font-family: var(--ttc-font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.ttc-topic-grade-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--ttc-vermilion);
+  color: #FFFDF9;
+  font-family: var(--ttc-font-ui);
+  font-size: 0.7rem;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.ttc-topic-title-text {
+  font-family: var(--ttc-font-editorial);
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--ttc-text-primary);
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) .ttc-topic-title-text {
+  color: var(--ttc-vermilion);
+}
+
+.ttc-topic-head-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.ttc-topic-progress {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--ttc-surface-2);
+  border: 1px solid var(--ttc-border-subtle);
+  color: var(--ttc-text-secondary);
+  font-family: var(--ttc-font-mono);
+  font-size: 0.73rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ttc-topic-progress.is-complete {
+  background-color: var(--ttc-jade-bg);
+  border-color: var(--ttc-jade-border);
+  color: var(--ttc-jade-text);
+}
+
+.ttc-topic-chevron {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: var(--radius-pill, 9999px);
+  color: var(--ttc-text-muted);
+  transition: transform var(--duration-fast, 180ms) var(--ease-standard, cubic-bezier(0.2, 0, 0, 1));
+}
+
+.topic.open .ttc-topic-chevron {
+  transform: rotate(180deg);
+  color: var(--ttc-gold);
+}
+
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .topic-list {
+  border-top: 1px solid var(--ttc-border-subtle) !important;
+  margin: 0;
+  padding: 0;
+}
+
+/* Từng dòng Bài học (.lesson) */
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .lesson {
+  position: relative;
+  padding: 14px 18px !important;
+  border-bottom: 1px solid var(--ttc-border-subtle) !important;
+  background-color: transparent;
+  color: var(--ttc-text-primary) !important;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4, 16px);
+  transition: background-color var(--duration-fast, 150ms) ease;
+}
+
+:is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) body .lesson:last-child {
+  border-bottom: 0 !important;
+}
+
+:is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) body .lesson:hover {
+  background-color: var(--ttc-surface-hover);
+}
+
+/* Trạng thái Bài học Đã Lĩnh Hội (.lesson.done) — Viền Ngọc Bích & Ánh nền dịu */
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .lesson.done {
+  background-image: var(--ttc-jade-row-bg);
+  box-shadow: inset 3.5px 0 0 var(--ttc-jade-strong);
+}
+
+.ttc-lesson-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+  flex: 1;
+}
+
+.ttc-lesson-index {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 56px;
+  padding: 3px 8px;
+  margin-top: 2px;
+  border-radius: var(--radius-xs, 6px);
+  background-color: var(--ttc-surface-2);
+  border: 1px solid var(--ttc-border-subtle);
+  color: var(--ttc-text-secondary);
+  font-family: var(--ttc-font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.lesson.done .ttc-lesson-index {
+  background-color: var(--ttc-jade-bg);
+  border-color: var(--ttc-jade-border);
+  color: var(--ttc-jade-text);
+}
+
+.ttc-lesson-text-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  min-width: 0;
+}
+
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .lesson .lesson-name,
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics)
+) body .lesson .lesson-title {
+  font-family: var(--ttc-font-editorial);
+  font-size: 0.98rem;
+  font-weight: 500;
+  line-height: 1.52;
+  color: var(--ttc-text-primary) !important;
+}
+
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .lesson.done .lesson-name {
+  font-weight: 700;
+  color: var(--ttc-text-primary) !important;
+}
+
+/* HUY HIỆU HOÀN THÀNH NGỌC BÍCH SẮC NÉT (.ttc-jade-badge) [T0441] */
+.ttc-jade-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2.5px 10px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--ttc-jade-bg);
+  border: 1px solid var(--ttc-jade-border);
+  color: var(--ttc-jade-text);
+  font-family: var(--ttc-font-ui);
+  font-size: 0.725rem;
+  font-weight: 700;
+  letter-spacing: 0.015em;
+  line-height: 1.35;
+  white-space: nowrap;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.ttc-jade-badge__icon {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+
+/* Tô sáng từ khóa khớp tìm kiếm */
+mark.ttc-highlight {
+  background-color: var(--ttc-mark-bg);
+  color: var(--ttc-mark-text);
+  padding: 0 3px;
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+/* Nút hành động vào bài học (.study) */
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .study {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px;
+  min-height: 38px;
+  padding: 8px 16px !important;
+  border-radius: var(--radius-sm, 10px) !important;
+  border: 1px solid var(--dcls-gold, #D4AF37) !important;
+  background: linear-gradient(135deg, var(--ttc-vermilion) 0%, #631616 100%) !important;
+  color: #FFFDF9 !important;
+  font-family: var(--ttc-font-ui) !important;
+  font-size: 0.84rem !important;
+  font-weight: 700 !important;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+  touch-action: manipulation;
+  box-shadow: var(--ttc-shadow-sm) !important;
+}
+
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .study:hover {
+  background: linear-gradient(135deg, var(--ttc-vermilion-hover) 0%, var(--ttc-vermilion) 100%) !important;
+  border-color: var(--ttc-gold-bright) !important;
+  color: #FFE6A5 !important;
+  transform: translateY(-1.5px) !important;
+  box-shadow: var(--ttc-shadow-md) !important;
+}
+
+/* Nút Ôn lại khi bài học đã lĩnh hội */
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .lesson.done .study {
+  background: var(--ttc-surface-2) !important;
+  border-color: var(--ttc-jade-border) !important;
+  color: var(--ttc-jade-text) !important;
+  box-shadow: none !important;
+}
+
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .lesson.done .study:hover {
+  background: var(--ttc-jade) !important;
+  border-color: var(--ttc-jade-strong) !important;
+  color: #FFFDF9 !important;
+}
+
+/* Trạng thái trống thông minh (.empty) */
+:is(
+  html[data-dcls-page="tang-thu-cac"],
+  :root:has(#topics),
+  :root[data-theme="truc-thu"]:has(#topics),
+  :root[data-theme="dark"]:has(#topics)
+) body .empty {
+  padding: var(--space-10, 40px) var(--space-6, 24px) !important;
+  border-radius: var(--radius-lg, 20px) !important;
+  border: 1.5px dashed var(--ttc-border-gold) !important;
+  background-color: var(--ttc-surface-1) !important;
+  color: var(--ttc-text-secondary) !important;
+  text-align: center;
+  font-family: var(--ttc-font-ui);
+}
+
+.ttc-empty-title {
+  display: block;
+  margin-bottom: 6px;
+  font-family: var(--ttc-font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--ttc-text-accent);
+}
+
+.ttc-empty-desc {
+  max-width: 52ch;
+  margin: 0 auto var(--space-4, 16px);
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--ttc-text-secondary);
+}
+
+.ttc-reset-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 8px 18px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--ttc-border-gold);
+  background-color: var(--ttc-vermilion);
+  color: #FFFDF9;
+  font-family: var(--ttc-font-ui);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    transform var(--duration-fast, 150ms) ease,
+    background-color var(--duration-fast, 150ms) ease,
+    border-color var(--duration-fast, 150ms) ease;
+}
+
+.ttc-reset-filter-btn:hover {
+  background-color: var(--ttc-vermilion-hover);
+  transform: translateY(-1px);
+}
+
+/* Chân trang đồng bộ Sáng / Tối */
+:is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) body .footer {
+  background-color: var(--ttc-surface-1) !important;
+  color: var(--ttc-text-secondary) !important;
+  border-top: 1px solid var(--ttc-border-gold) !important;
+  font-family: var(--ttc-font-ui);
+  font-size: 0.85rem;
+}
+
+:is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) body .footer strong {
+  color: var(--ttc-text-accent);
+}
+
+/* ==========================================================================
+   7. ĐÁP ỨNG DI ĐỘNG, CHUẨN CẢM ỨNG >= 44PX & FOCUS-VISIBLE [WCAG 2.2 AA]
+   ========================================================================== */
+:is(
+  .btn-back,
+  .btn-music,
+  .btn-theme-toggle,
+  .dcls-cmd-trigger,
+  .ttc-search-clear,
+  .tab,
+  .ttc-filter-btn,
+  .toggle-all,
+  .topic-head,
+  .study,
+  .ttc-reset-filter-btn,
+  .modal-tool-btn,
+  .btn-fc-nav,
+  .close
+):focus-visible {
+  outline: 2px solid var(--ttc-focus-ring) !important;
+  outline-offset: 2px !important;
+}
+
+@media (max-width: 900px) {
+  :is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) body .grade-tabs {
+    grid-template-columns: 1fr !important;
+    gap: 10px !important;
+  }
+
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch !important;
+  }
+
+  .ttc-toolbar-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 768px) {
+  :is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) body .header-top {
+    padding: 8px 10px;
+    border-radius: var(--radius-md, 14px);
+  }
+
+  .header-right .dcls-cmd-trigger__kbd {
+    display: none;
+  }
+
+  /* Giữ font-size 16px ngăn iOS tự zoom & giữ khoảng đệm cho icon tìm kiếm + nút xóa */
+  :is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) body .search-wrap .search {
+    font-size: 16px !important;
+    min-height: 48px !important;
+    height: 48px !important;
+    padding: 0 54px 0 44px !important;
+  }
+
+  .ttc-search-kbd {
+    display: none !important;
+  }
+
+  /* Ghi đè height: 48px !important cũ trên mobile để thẻ Lớp 10·11·12 không bị cắt chữ */
+  :is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) body .grade-tabs {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(175px, 1fr)) !important;
+    overflow-x: auto !important;
+    padding: 2px 2px 10px !important;
+  }
+
+  :is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) body .grade-tabs .tab {
+    min-height: 82px !important;
+    height: auto !important;
+    padding: 12px 14px 10px !important;
+  }
+
+  .ttc-status-filters {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .ttc-filter-btn {
+    flex: 1 1 0;
+    padding-inline: 8px;
+  }
+
+  :is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) body .toggle-all {
+    width: 100%;
+  }
+
+  :is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) body .lesson {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 12px !important;
+  }
+}
+
+/* Chuẩn mục tiêu cảm ứng tối thiểu 44x44px trên thiết bị màn hình chạm */
+@media (pointer: coarse) {
+  :is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) body :is(
+    .btn-back,
+    .btn-music,
+    .btn-theme-toggle,
+    .dcls-cmd-trigger,
+    .tab,
+    .toggle-all,
+    .ttc-filter-btn,
+    .topic-head,
+    .study,
+    .modal-tool-btn,
+    .btn-fc-nav,
+    .close,
+    .ttc-reset-filter-btn
+  ) {
+    min-height: 44px !important;
+    height: auto !important;
+  }
+
+  .ttc-search-clear,
+  .modal-box .close {
+    min-width: 44px !important;
+    min-height: 44px !important;
+  }
+}
+
+/* Tôn trọng tuyệt đối người dùng bật Giảm chuyển động (prefers-reduced-motion: reduce) */
+@media (prefers-reduced-motion: reduce) {
+  :is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) *,
+  :is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) *::before,
+  :is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,1222 @@
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — ENTERPRISE HERITAGE UI DESIGN SYSTEM
+   Module: Overlays, Modals, Drawers, Toasts & Floating Dock Coordinator
+   File: ui-system/overlays.css
+   Agent: A06 | Mục Chính: 1 | Quản lý: LEAD-01
+   Task Range: T0106–T0126
+   --------------------------------------------------------------------------
+   Bảng truy vết phân rã công việc (T0106–T0126):
+   - T0106–T0108: Chuẩn hóa <dialog:modal>, ::backdrop & chặn cuộn nền bằng CSS
+                  thuần (overscroll-behavior: contain; không khóa html/body).
+   - T0109–T0110: Chuyển động Top-Layer (@starting-style, allow-discrete, overlay)
+                  & đồng bộ các lớp phủ modal di sản hiện hữu.
+   - T0111–T0115: Hệ thống Ngăn kéo / Sheet (.dcls-drawer: trái, phải, đáy) &
+                  tương thích ngăn kéo bảng câu hỏi Thao Trường / bình luận.
+   - T0116–T0120: Hệ thống thông báo sang trọng DclsToast (.dcls-toast-viewport,
+                  role="status", aria-live="polite", đa sắc thái Sơn Mài/Trúc Thư).
+   - T0121–T0126: Bộ điều phối góc phải dưới (Floating Dock Coordinator) chống
+                  chồng lấp tuyệt đối cho .dcls-su-quan-float-btn, Back-to-top,
+                  .forum-mobile-fab, #hg-controls, .mobile-exam-bottom-bar &
+                  bàn phím ảo di động (window.visualViewport).
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   0. BIẾN CỤC BỘ HỆ OVERLAY & DOCK (TƯƠNG THÍCH 100% HỢP ĐỒNG TOKENS.CSS)
+   -------------------------------------------------------------------------- */
+:root,
+:root[data-theme="dark"] {
+  --dcls-overlay-scrim: rgba(8, 5, 3, 0.78);
+  --dcls-overlay-scrim-strong: rgba(6, 3, 2, 0.88);
+  --dcls-overlay-surface: var(--dcls-surface-elevated, #241710);
+  --dcls-overlay-surface-header: linear-gradient(
+    135deg,
+    rgba(92, 22, 14, 0.94) 0%,
+    rgba(42, 16, 10, 0.98) 100%
+  );
+  --dcls-overlay-surface-footer: var(--dcls-surface-1, #18100B);
+  --dcls-overlay-text: var(--dcls-text-primary, #F8EFE0);
+  --dcls-overlay-text-sub: var(--dcls-text-secondary, #DFCBB0);
+  --dcls-overlay-text-muted: var(--dcls-text-muted, #A99278);
+  --dcls-overlay-border: var(--dcls-border-gold, rgba(212, 175, 55, 0.48));
+  --dcls-overlay-border-subtle: var(--dcls-border-subtle, rgba(212, 175, 55, 0.22));
+  --dcls-overlay-focus-ring: var(--dcls-gold-bright, #F5D77F);
+  --dcls-overlay-shadow: var(
+    --dcls-shadow-lg,
+    0 20px 56px rgba(0, 0, 0, 0.72),
+    0 0 28px rgba(212, 175, 55, 0.16)
+  );
+
+  /* Biến điều phối vị trí động do ui-system/overlays.js cập nhật */
+  --dcls-vvk-offset: 0px;
+  --dcls-bottom-bar-offset: 0px;
+  --dcls-dock-gap: var(--space-3, 12px);
+  --dcls-dock-edge-right: max(var(--space-5, 20px), env(safe-area-inset-right, 0px));
+  --dcls-dock-edge-bottom: max(var(--space-5, 20px), env(safe-area-inset-bottom, 0px));
+  --dcls-hg-controls-bottom: max(var(--space-3, 12px), env(safe-area-inset-bottom, 0px));
+  --dcls-back-to-top-bottom: calc(var(--dcls-dock-edge-bottom) + var(--dcls-bottom-bar-offset) + var(--dcls-vvk-offset));
+  --dcls-forum-fab-bottom: calc(var(--dcls-dock-edge-bottom) + var(--dcls-bottom-bar-offset) + var(--dcls-vvk-offset));
+  --dcls-su-quan-bottom: calc(84px + env(safe-area-inset-bottom, 0px) + var(--dcls-bottom-bar-offset) + var(--dcls-vvk-offset));
+  --dcls-toast-bottom: calc(var(--space-6, 24px) + env(safe-area-inset-bottom, 0px) + var(--dcls-bottom-bar-offset) + var(--dcls-vvk-offset));
+}
+
+:root[data-theme="truc-thu"],
+:root[data-theme="light"],
+body.theme-truc-thu {
+  --dcls-overlay-scrim: rgba(32, 18, 10, 0.56);
+  --dcls-overlay-scrim-strong: rgba(26, 14, 8, 0.72);
+  --dcls-overlay-surface: var(--dcls-surface-elevated, #FFFDF9);
+  --dcls-overlay-surface-header: linear-gradient(
+    135deg,
+    #F3E7D0 0%,
+    #FAF3E4 100%
+  );
+  --dcls-overlay-surface-footer: var(--dcls-surface-1, #F5EFE0);
+  --dcls-overlay-text: var(--dcls-text-primary, #26160C);
+  --dcls-overlay-text-sub: var(--dcls-text-secondary, #4A3222);
+  --dcls-overlay-text-muted: var(--dcls-text-muted, #73543F);
+  --dcls-overlay-border: var(--dcls-vermilion, #8B2500);
+  --dcls-overlay-border-subtle: var(--dcls-border-default, #D5C2A5);
+  --dcls-overlay-focus-ring: var(--dcls-vermilion, #8B2500);
+  --dcls-overlay-shadow: var(
+    --dcls-shadow-lg,
+    0 18px 48px rgba(58, 30, 14, 0.22),
+    0 2px 10px rgba(139, 37, 0, 0.08)
+  );
+}
+
+@media (max-width: 640px) {
+  :root {
+    --dcls-dock-edge-right: max(var(--space-4, 16px), env(safe-area-inset-right, 0px));
+    --dcls-dock-edge-bottom: max(var(--space-4, 16px), env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* --------------------------------------------------------------------------
+   1. NATIVE <DIALOG> & CHỐNG CUỘN NỀN (T0106–T0109)
+   Tuân thủ tuyệt đối modern-web-guidance: prevent-page-scroll-under-modal-dialog
+   KHÔNG gán overflow: hidden hoặc position: fixed lên html/body!
+   -------------------------------------------------------------------------- */
+dialog:modal {
+  /* Bắt buộc: Ngăn thao tác cuộn bên trong hộp thoại (kể cả khi nội dung ngắn
+     không tràn) lan truyền xuống trang nền phía dưới. */
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  /* Bắt buộc: ::backdrop mặc định là overflow: visible (không phải scroll
+     container nên bỏ qua overscroll-behavior). Đặt overflow: hidden để biến
+     ::backdrop thành non-scrollable scroll container giữ chặt cuộn nền. */
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background-color: rgba(8, 5, 3, 0);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  transition-property: background-color, opacity, display, overlay;
+  transition-duration: 0.24s;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  transition-behavior: allow-discrete;
+}
+
+/* Hoạt ảnh vào/ra Top-Layer cho mọi <dialog> theo chuẩn @starting-style */
+dialog {
+  opacity: 0;
+  transition-property: opacity, transform, display, overlay;
+  transition-duration: 0.24s;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  transition-behavior: allow-discrete;
+}
+
+:is(dialog[open]):where(:not([data-closing])) {
+  opacity: 1;
+}
+
+@starting-style {
+  :is(dialog[open]):where(:not([data-closing])) {
+    opacity: 0;
+  }
+}
+
+:is(dialog[open]):where(:not([data-closing]))::backdrop {
+  background-color: var(--dcls-overlay-scrim, rgba(8, 5, 3, 0.78));
+}
+
+@starting-style {
+  :is(dialog[open]):where(:not([data-closing]))::backdrop {
+    background-color: rgba(8, 5, 3, 0);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2. COMPONENT HỘP THOẠI CHUẨN DOANH NGHIỆP (.dcls-dialog & .dcls-modal)
+   -------------------------------------------------------------------------- */
+.dcls-dialog {
+  box-sizing: border-box;
+  width: min(600px, calc(100vw - 24px));
+  max-width: calc(100vw - 24px);
+  max-height: min(88dvh, 840px);
+  margin: auto;
+  padding: 0;
+  border: 1.5px solid var(--dcls-overlay-border);
+  border-radius: var(--radius-lg, 20px);
+  background-color: var(--dcls-overlay-surface);
+  color: var(--dcls-overlay-text);
+  box-shadow: var(--dcls-overlay-shadow);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+/* Chỉ gán display: flex khi dialog thực sự [open] để không phá trạng thái ẩn UA */
+.dcls-dialog[open] {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dcls-dialog {
+    transform: translateY(10px) scale(0.96);
+  }
+
+  .dcls-dialog[open]:where(:not([data-closing])) {
+    transform: translateY(0) scale(1);
+  }
+
+  @starting-style {
+    .dcls-dialog[open]:where(:not([data-closing])) {
+      transform: translateY(10px) scale(0.96);
+    }
+  }
+}
+
+.dcls-dialog--sm {
+  width: min(440px, calc(100vw - 24px));
+}
+
+.dcls-dialog--lg {
+  width: min(840px, calc(100vw - 24px));
+}
+
+.dcls-dialog--xl {
+  width: min(1080px, calc(100vw - 24px));
+}
+
+.dcls-dialog__header,
+.dcls-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3, 12px);
+  padding: var(--space-4, 16px) var(--space-5, 20px);
+  background: var(--dcls-overlay-surface-header);
+  border-bottom: 1px solid var(--dcls-overlay-border-subtle);
+  flex-shrink: 0;
+}
+
+.dcls-dialog__titles,
+.dcls-modal__titles {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.dcls-dialog__eyebrow,
+.dcls-modal__eyebrow {
+  display: block;
+  margin-bottom: var(--space-1, 4px);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--dcls-gold, #D4AF37);
+}
+
+:root[data-theme="truc-thu"] .dcls-dialog__eyebrow,
+:root[data-theme="truc-thu"] .dcls-modal__eyebrow,
+body.theme-truc-thu .dcls-dialog__eyebrow,
+body.theme-truc-thu .dcls-modal__eyebrow {
+  color: var(--dcls-vermilion, #8B2500);
+}
+
+.dcls-dialog__title,
+.dcls-modal__title {
+  margin: 0;
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: clamp(1.1rem, 2.4vw, 1.35rem);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--dcls-text-accent, #F5D77F);
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+
+:root[data-theme="truc-thu"] .dcls-dialog__title,
+:root[data-theme="truc-thu"] .dcls-modal__title,
+body.theme-truc-thu .dcls-dialog__title,
+body.theme-truc-thu .dcls-modal__title {
+  color: var(--dcls-vermilion, #8B2500);
+}
+
+.dcls-dialog__subtitle,
+.dcls-modal__subtitle {
+  margin: 2px 0 0;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--dcls-overlay-text-sub);
+}
+
+.dcls-dialog__close,
+.dcls-modal__close,
+.dcls-drawer__close {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  min-height: 40px;
+  padding: 0;
+  flex-shrink: 0;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--dcls-overlay-border-subtle);
+  background-color: rgba(212, 175, 55, 0.08);
+  color: var(--dcls-overlay-text);
+  font-size: 1.2rem;
+  line-height: 1;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition-property: transform, background-color, border-color, color, box-shadow;
+  transition-duration: 0.18s;
+  transition-timing-function: ease-out;
+}
+
+.dcls-dialog__close:hover,
+.dcls-modal__close:hover,
+.dcls-drawer__close:hover {
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.18));
+  border-color: var(--dcls-overlay-border);
+  transform: scale(1.04);
+}
+
+.dcls-dialog__close:active,
+.dcls-modal__close:active,
+.dcls-drawer__close:active {
+  transform: scale(0.95);
+}
+
+.dcls-dialog__body,
+.dcls-modal__body,
+.dcls-drawer__body {
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: var(--space-5, 20px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--dcls-gold, #D4AF37) transparent;
+  line-height: 1.65;
+  overflow-wrap: break-word;
+}
+
+.dcls-dialog__body p,
+.dcls-modal__body p,
+.dcls-drawer__body p {
+  text-wrap: pretty;
+}
+
+.dcls-dialog__footer,
+.dcls-modal__footer,
+.dcls-drawer__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-3, 12px);
+  padding: var(--space-3, 12px) var(--space-5, 20px)
+    max(var(--space-4, 16px), env(safe-area-inset-bottom, 0px));
+  background-color: var(--dcls-overlay-surface-footer);
+  border-top: 1px solid var(--dcls-overlay-border-subtle);
+  flex-shrink: 0;
+}
+
+/* Lớp phủ Modal truyền thống (.dcls-modal-overlay & đồng bộ các overlay di sản) */
+.dcls-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal, 2000);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4, 16px);
+  background-color: var(--dcls-overlay-scrim);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  overscroll-behavior: contain;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition-property: opacity, visibility;
+  transition-duration: 0.22s;
+  transition-timing-function: ease-out;
+}
+
+.dcls-modal-overlay:is(.open, .active, [data-open="true"]) {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.dcls-modal {
+  box-sizing: border-box;
+  width: min(600px, calc(100vw - 24px));
+  max-height: min(88dvh, 840px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1.5px solid var(--dcls-overlay-border);
+  border-radius: var(--radius-lg, 20px);
+  background-color: var(--dcls-overlay-surface);
+  color: var(--dcls-overlay-text);
+  box-shadow: var(--dcls-overlay-shadow);
+  transition-property: transform, opacity;
+  transition-duration: 0.22s;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dcls-modal {
+    transform: translateY(10px) scale(0.96);
+  }
+  .dcls-modal-overlay:is(.open, .active, [data-open="true"]) .dcls-modal {
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Bảo vệ chống cuộn lan truyền (scroll chaining) cho các modal/overlay hiện hữu */
+:where(
+  .modal-overlay,
+  .antique-modal-overlay,
+  .cert-modal-overlay,
+  .bang-vang-overlay,
+  .dcls-su-quan-overlay,
+  .web-feedback-overlay,
+  .dmr-lightbox,
+  .mobile-notice-overlay,
+  .modal,
+  .dcls-sq-body,
+  .cert-modal-body,
+  .antique-modal-body,
+  .modal-audit-box
+) {
+  overscroll-behavior: contain;
+}
+
+@media (max-width: 600px) {
+  .dcls-dialog:not(.dcls-dialog--center-mobile),
+  .dcls-modal:not(.dcls-modal--center-mobile) {
+    width: 100vw;
+    max-width: 100vw;
+    max-height: 92dvh;
+    margin-bottom: 0;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+
+  .dcls-modal-overlay {
+    padding: 0;
+    align-items: flex-end;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   3. HỆ THỐNG NGĂN KÉO / SHEET (.dcls-drawer) (T0111–T0115)
+   Hỗ trợ cả <dialog class="dcls-drawer"> và ngăn kéo trượt trái / phải / đáy
+   -------------------------------------------------------------------------- */
+.dcls-drawer {
+  --dcls-drawer-width: min(24rem, 86dvw, calc(100dvw - 24px));
+  box-sizing: border-box;
+  position: fixed;
+  inset: 0;
+  width: auto;
+  height: auto;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--dcls-overlay-text);
+  z-index: var(--z-drawer, 1600);
+  overscroll-behavior: contain;
+}
+
+dialog.dcls-drawer:not([open]),
+.dcls-drawer:not(dialog):not(.open):not(.drawer-open):not([data-open="true"]) {
+  pointer-events: none;
+}
+
+.dcls-drawer:not(dialog) {
+  display: flex;
+  visibility: hidden;
+  opacity: 0;
+  transition-property: opacity, visibility;
+  transition-duration: 0.25s;
+  transition-timing-function: ease-out;
+}
+
+.dcls-drawer:not(dialog):is(.open, .drawer-open, [data-open="true"]) {
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+dialog.dcls-drawer[open] {
+  display: flex;
+}
+
+.dcls-drawer,
+.dcls-drawer--right {
+  justify-content: flex-end;
+  align-items: stretch;
+}
+
+.dcls-drawer--left {
+  justify-content: flex-start;
+  align-items: stretch;
+}
+
+.dcls-drawer--bottom {
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.dcls-drawer__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: calc(var(--z-drawer, 1600) - 1);
+  background-color: var(--dcls-overlay-scrim);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition-property: opacity, visibility;
+  transition-duration: 0.24s;
+  transition-timing-function: ease-out;
+}
+
+.dcls-drawer__backdrop:is(.open, .active, [data-open="true"]) {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.dcls-drawer__sheet {
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  width: var(--dcls-drawer-width);
+  /* Dùng svh để chiều cao ngăn kéo không bị giật khi thanh địa chỉ di động co giãn */
+  height: 100svh;
+  max-height: 100dvh;
+  background-color: var(--dcls-overlay-surface);
+  color: var(--dcls-overlay-text);
+  border-left: 1.5px solid var(--dcls-overlay-border);
+  box-shadow: var(--dcls-overlay-shadow);
+  overflow: hidden;
+  overscroll-behavior: contain;
+  padding-top: env(safe-area-inset-top, 0px);
+  transition-property: transform, opacity;
+  transition-duration: 0.28s;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dcls-drawer--left .dcls-drawer__sheet {
+  border-left: 0;
+  border-right: 1.5px solid var(--dcls-overlay-border);
+}
+
+.dcls-drawer--bottom .dcls-drawer__sheet {
+  width: min(680px, 100vw);
+  height: auto;
+  max-height: min(86svh, 760px);
+  padding-top: 0;
+  border-left: 1.5px solid var(--dcls-overlay-border);
+  border-right: 1.5px solid var(--dcls-overlay-border);
+  border-top: 2px solid var(--dcls-overlay-border);
+  border-bottom: 0;
+  border-radius: var(--radius-lg, 20px) var(--radius-lg, 20px) 0 0;
+}
+
+.dcls-drawer__handle {
+  width: 44px;
+  height: 5px;
+  margin: var(--space-2, 8px) auto var(--space-1, 4px);
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--dcls-overlay-border-subtle);
+  flex-shrink: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dcls-drawer:not(dialog):not(.open):not(.drawer-open):not([data-open="true"]) .dcls-drawer__sheet,
+  dialog.dcls-drawer[data-closing] .dcls-drawer__sheet {
+    transform: translateX(100%);
+  }
+
+  .dcls-drawer--left:not(dialog):not(.open):not(.drawer-open):not([data-open="true"]) .dcls-drawer__sheet,
+  dialog.dcls-drawer.dcls-drawer--left[data-closing] .dcls-drawer__sheet {
+    transform: translateX(-100%);
+  }
+
+  .dcls-drawer--bottom:not(dialog):not(.open):not(.drawer-open):not([data-open="true"]) .dcls-drawer__sheet,
+  dialog.dcls-drawer.dcls-drawer--bottom[data-closing] .dcls-drawer__sheet {
+    transform: translateY(100%);
+  }
+
+  dialog.dcls-drawer[open]:where(:not([data-closing])) .dcls-drawer__sheet {
+    transform: translate3d(0, 0, 0);
+  }
+
+  @starting-style {
+    dialog.dcls-drawer[open]:where(:not([data-closing])) .dcls-drawer__sheet {
+      transform: translateX(100%);
+    }
+    dialog.dcls-drawer.dcls-drawer--left[open]:where(:not([data-closing])) .dcls-drawer__sheet {
+      transform: translateX(-100%);
+    }
+    dialog.dcls-drawer.dcls-drawer--bottom[open]:where(:not([data-closing])) .dcls-drawer__sheet {
+      transform: translateY(100%);
+    }
+  }
+}
+
+.dcls-drawer__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3, 12px);
+  padding: var(--space-4, 16px) var(--space-5, 20px);
+  background: var(--dcls-overlay-surface-header);
+  border-bottom: 1px solid var(--dcls-overlay-border-subtle);
+  flex-shrink: 0;
+}
+
+.dcls-drawer__title {
+  margin: 0;
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--dcls-text-accent, #F5D77F);
+  text-wrap: balance;
+}
+
+:root[data-theme="truc-thu"] .dcls-drawer__title,
+body.theme-truc-thu .dcls-drawer__title {
+  color: var(--dcls-vermilion, #8B2500);
+}
+
+/* Bổ trợ chống cuộn nền cho ngăn kéo bảng câu hỏi Thao Trường */
+.mobile-drawer-backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* --------------------------------------------------------------------------
+   4. HỆ THỐNG THÔNG BÁO TOAST SANG TRỌNG — DCLS TOAST (T0116–T0120)
+   role="status" & aria-live="polite" chuẩn WCAG 2.2 + Top-Layer Popover Manual
+   -------------------------------------------------------------------------- */
+.dcls-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.dcls-toast-viewport {
+  box-sizing: border-box;
+  position: fixed;
+  inset: auto;
+  top: auto;
+  left: auto;
+  right: var(--dcls-dock-edge-right);
+  bottom: var(--dcls-toast-bottom);
+  z-index: var(--z-toast, 2800);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--space-2, 8px);
+  width: min(400px, calc(100vw - 24px));
+  max-width: calc(100vw - 24px);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  overflow: visible;
+  pointer-events: none;
+  transition-property: bottom, transform, opacity;
+  transition-duration: 0.22s;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Tương thích Popover API Top-Layer & Polyfill (không bị UA reset về giữa màn hình) */
+.dcls-toast-viewport[popover] {
+  inset: auto;
+  top: auto;
+  left: auto;
+  right: var(--dcls-dock-edge-right);
+  bottom: var(--dcls-toast-bottom);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.dcls-toast-viewport[popover]:is(:popover-open, .\:popover-open) {
+  display: flex;
+}
+
+@supports not selector(:popover-open) {
+  .dcls-toast-viewport[popover]:not(.\:popover-open):not(.is-active) {
+    display: none;
+  }
+}
+
+.dcls-toast-viewport:empty {
+  display: none;
+}
+
+.dcls-toast {
+  --dcls-toast-accent: var(--dcls-gold, #D4AF37);
+  --dcls-toast-badge-bg: rgba(212, 175, 55, 0.16);
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: flex-start;
+  gap: var(--space-3, 12px);
+  padding: var(--space-3, 12px) var(--space-4, 16px);
+  border-radius: var(--radius-md, 14px);
+  border: 1px solid var(--dcls-overlay-border);
+  border-left: 4px solid var(--dcls-toast-accent);
+  background: var(
+    --dcls-surface-glass,
+    linear-gradient(145deg, rgba(34, 20, 13, 0.96) 0%, rgba(20, 12, 8, 0.98) 100%)
+  );
+  background-color: var(--dcls-overlay-surface);
+  color: var(--dcls-overlay-text);
+  box-shadow: var(--dcls-overlay-shadow);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  pointer-events: auto;
+  overflow: hidden;
+  opacity: 1;
+  transition-property: transform, opacity, background-color, border-color, box-shadow;
+  transition-duration: 0.24s;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root[data-theme="truc-thu"] .dcls-toast,
+:root[data-theme="light"] .dcls-toast,
+body.theme-truc-thu .dcls-toast {
+  background: rgba(255, 253, 248, 0.97);
+  color: var(--dcls-text-primary, #26160C);
+  border-color: var(--dcls-border-default, #D5C2A5);
+  border-left-color: var(--dcls-toast-accent);
+  box-shadow: 0 12px 32px rgba(58, 30, 14, 0.18), 0 2px 6px rgba(139, 37, 0, 0.08);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dcls-toast[data-entering="true"] {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+  }
+
+  @starting-style {
+    .dcls-toast {
+      opacity: 0;
+      transform: translateY(14px) scale(0.97);
+    }
+  }
+
+  .dcls-toast[data-closing="true"] {
+    opacity: 0;
+    transform: translateX(18px) scale(0.97);
+    pointer-events: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dcls-toast[data-entering="true"],
+  .dcls-toast[data-closing="true"] {
+    opacity: 0;
+  }
+}
+
+/* Sắc thái ngữ nghĩa di sản: info, success, warning, error, gold */
+.dcls-toast--info {
+  --dcls-toast-accent: var(--dcls-cobalt, #3B82C4);
+  --dcls-toast-badge-bg: rgba(59, 130, 196, 0.16);
+}
+
+.dcls-toast--success {
+  --dcls-toast-accent: var(--dcls-jade, #1F7A6B);
+  --dcls-toast-badge-bg: rgba(31, 122, 107, 0.18);
+}
+
+.dcls-toast--warning {
+  --dcls-toast-accent: var(--dcls-amber, #D9822B);
+  --dcls-toast-badge-bg: rgba(217, 130, 43, 0.18);
+}
+
+.dcls-toast--error {
+  --dcls-toast-accent: var(--dcls-vermilion, #C0392B);
+  --dcls-toast-badge-bg: rgba(192, 57, 43, 0.18);
+}
+
+.dcls-toast--gold {
+  --dcls-toast-accent: var(--dcls-gold, #D4AF37);
+  --dcls-toast-badge-bg: rgba(212, 175, 55, 0.2);
+}
+
+:root[data-theme="truc-thu"] .dcls-toast--info,
+body.theme-truc-thu .dcls-toast--info {
+  --dcls-toast-accent: var(--dcls-cobalt, #1F4E79);
+}
+
+:root[data-theme="truc-thu"] .dcls-toast--success,
+body.theme-truc-thu .dcls-toast--success {
+  --dcls-toast-accent: var(--dcls-jade, #196F3D);
+}
+
+:root[data-theme="truc-thu"] .dcls-toast--warning,
+body.theme-truc-thu .dcls-toast--warning {
+  --dcls-toast-accent: var(--dcls-amber, #B45309);
+}
+
+:root[data-theme="truc-thu"] .dcls-toast--error,
+body.theme-truc-thu .dcls-toast--error {
+  --dcls-toast-accent: var(--dcls-vermilion, #8B2500);
+}
+
+:root[data-theme="truc-thu"] .dcls-toast--gold,
+body.theme-truc-thu .dcls-toast--gold {
+  --dcls-toast-accent: var(--dcls-gold, #9A7412);
+}
+
+.dcls-toast__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  margin-top: 1px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--dcls-toast-badge-bg);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  font-size: 0.98rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.dcls-toast__content {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1, 4px);
+}
+
+.dcls-toast__title {
+  margin: 0;
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--dcls-text-accent, #F5D77F);
+  overflow-wrap: break-word;
+}
+
+:root[data-theme="truc-thu"] .dcls-toast__title,
+body.theme-truc-thu .dcls-toast__title {
+  color: var(--dcls-vermilion, #8B2500);
+}
+
+.dcls-toast__message {
+  margin: 0;
+  color: inherit;
+  font-weight: 500;
+  overflow-wrap: break-word;
+  font-variant-numeric: tabular-nums;
+}
+
+.dcls-toast__count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: var(--space-2, 8px);
+  padding: 1px 7px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--dcls-toast-badge-bg);
+  border: 1px solid var(--dcls-overlay-border-subtle);
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-size: 0.74rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.dcls-toast__actions {
+  margin-top: var(--space-2, 8px);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2, 8px);
+}
+
+.dcls-toast__action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 34px;
+  padding: 5px 12px;
+  border-radius: var(--radius-xs, 6px);
+  border: 1px solid var(--dcls-toast-accent);
+  background-color: var(--dcls-toast-badge-bg);
+  color: inherit;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition-property: background-color, border-color, color, transform;
+  transition-duration: 0.16s;
+  transition-timing-function: ease-out;
+}
+
+.dcls-toast__action-btn:hover {
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.28));
+}
+
+.dcls-toast__close {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  min-width: 30px;
+  min-height: 30px;
+  margin: -2px -4px 0 0;
+  padding: 0;
+  border-radius: var(--radius-xs, 6px);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--dcls-overlay-text-muted);
+  font-size: 0.95rem;
+  line-height: 1;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition-property: background-color, border-color, color, opacity;
+  transition-duration: 0.16s;
+  transition-timing-function: ease-out;
+}
+
+/* Mở rộng vùng chạm cảm ứng chuẩn WCAG 2.5.5 (44x44px) mà vẫn giữ bố cục thanh thoát */
+.dcls-toast__close::after {
+  content: "";
+  position: absolute;
+  inset: -7px;
+}
+
+.dcls-toast__close:hover {
+  background-color: rgba(212, 175, 55, 0.14);
+  border-color: var(--dcls-overlay-border-subtle);
+  color: var(--dcls-overlay-text);
+}
+
+.dcls-toast__progress {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2.5px;
+  background-color: var(--dcls-toast-accent);
+  opacity: 0.72;
+  transform-origin: left center;
+  transform: scaleX(var(--dcls-toast-progress, 1));
+  transition-property: transform;
+  transition-duration: 0.1s;
+  transition-timing-function: linear;
+  pointer-events: none;
+}
+
+@media (max-width: 640px) {
+  .dcls-toast-viewport,
+  .dcls-toast-viewport[popover] {
+    left: max(var(--space-3, 12px), env(safe-area-inset-left, 0px));
+    right: max(var(--space-3, 12px), env(safe-area-inset-right, 0px));
+    width: auto;
+    max-width: none;
+    align-items: stretch;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   5. BỘ ĐIỀU PHỐI NÚT NỔI GÓC PHẢI DƯỚI — FLOATING DOCK COORDINATOR (T0121–T0126)
+   Đảm bảo 100% KHÔNG BAO GIỜ chồng lấp giữa:
+   - .dcls-su-quan-float-btn (#dcls-su-quan-float-btn)
+   - Nút Back-to-top (#scroll-top-btn, .scroll-top-btn, .back-to-top, .dcls-back-to-top)
+   - Nút Khai Bút (.forum-mobile-fab)
+   - #hg-controls (Sa Bàn Runtime)
+   - .mobile-exam-bottom-bar (#screen-exam.active) & bàn phím ảo (visualViewport)
+   -------------------------------------------------------------------------- */
+
+/* 5.1 Nút Cuộn Lên Đầu Trang chuẩn hệ thống & đồng bộ #scroll-top-btn hiện hữu */
+.dcls-back-to-top,
+#scroll-top-btn.scroll-top-btn,
+.back-to-top {
+  box-sizing: border-box;
+  position: fixed;
+  right: var(--dcls-dock-edge-right);
+  bottom: var(--dcls-back-to-top-bottom);
+  z-index: calc(var(--z-popover, 1200) - 20);
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 2px solid var(--dcls-gold, #D4AF37);
+  background-color: var(--dcls-vermilion, #8E2424);
+  color: var(--dcls-gold-bright, #F5D77F);
+  box-shadow: var(--dcls-shadow-md, 0 6px 20px rgba(0, 0, 0, 0.42));
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  touch-action: manipulation;
+  /* Khắc phục vi phạm transition trên .scroll-top-btn sang danh sách thuộc tính tường minh */
+  transition-property: opacity, transform, bottom, background-color, border-color, color, box-shadow;
+  transition-duration: 0.24s;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dcls-back-to-top:not(.show):not(.is-visible) {
+  opacity: 0;
+  transform: translateY(16px);
+  pointer-events: none;
+}
+
+.dcls-back-to-top:is(.show, .is-visible) {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+:root[data-theme="truc-thu"] .dcls-back-to-top,
+:root[data-theme="truc-thu"] #scroll-top-btn.scroll-top-btn,
+body.theme-truc-thu .dcls-back-to-top,
+body.theme-truc-thu #scroll-top-btn.scroll-top-btn {
+  background-color: var(--dcls-vermilion, #8B2500);
+  border-color: var(--dcls-gold, #9A7412);
+  color: var(--dcls-text-on-vermilion, #FFFDF8);
+}
+
+/* 5.2 Điều phối vị trí Sử Quan Ảo (.dcls-su-quan-float-btn) */
+:root #dcls-su-quan-float-btn.dcls-su-quan-float-btn[data-dcls-dock-ready="true"],
+:root .dcls-su-quan-float-btn[data-dcls-dock-ready="true"] {
+  right: var(--dcls-dock-edge-right);
+  bottom: var(--dcls-su-quan-bottom);
+  touch-action: manipulation;
+  transition-property: transform, bottom, opacity, box-shadow, border-color;
+  transition-duration: 0.24s;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* 5.3 Điều phối vị trí #hg-controls khi neo ở cạnh dưới (tôn trọng chế độ top-anchor ở sa-ban-3d) */
+:root #hg-controls[data-dcls-dock-slot="bottom"] {
+  top: auto;
+  bottom: var(--dcls-hg-controls-bottom);
+  font-variant-numeric: tabular-nums;
+  transition-property: bottom, opacity, transform;
+  transition-duration: 0.22s;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root #hg-controls #hg-meter {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 5.4 Điều phối nút Khai Bút nổi (.forum-mobile-fab) trên Quần Anh Hội */
+:root #forum-mobile-fab.forum-mobile-fab[data-dcls-dock-ready="true"] {
+  right: var(--dcls-dock-edge-right);
+  bottom: var(--dcls-forum-fab-bottom);
+  touch-action: manipulation;
+  transition-property: opacity, transform, bottom, background-color, border-color, box-shadow;
+  transition-duration: 0.24s;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* 5.5 Đồng bộ các Toast rời (.dcls-pwa-update-toast, #forum-toast, .achievement-unlock-toast)
+   để luôn nổi phía trên cụm nút góc phải và thanh thao tác đáy */
+:root .dcls-pwa-update-toast[data-dcls-dock-ready="true"],
+:root #forum-toast.toast-box[data-dcls-dock-ready="true"],
+:root .achievement-unlock-toast[data-dcls-dock-ready="true"] {
+  bottom: var(--dcls-toast-bottom);
+}
+
+/* 5.6 Nâng thanh thao tác thi di động khi bàn phím ảo xuất hiện hoặc tự thu gọn an toàn */
+:root[data-dcls-keyboard-open="true"] #screen-exam.active .mobile-exam-bottom-bar {
+  bottom: var(--dcls-vvk-offset, 0px);
+}
+
+/* Khi hộp thoại modal hoặc ngăn kéo toàn màn hình đang mở, ẩn nhẹ các nút nổi nền
+   để không đè lên nút Đóng / Nộp bài của hộp thoại */
+:root[data-dcls-modal-active="true"] #dcls-su-quan-float-btn.dcls-su-quan-float-btn,
+:root[data-dcls-modal-active="true"] #scroll-top-btn.scroll-top-btn,
+:root[data-dcls-modal-active="true"] .dcls-back-to-top,
+:root[data-dcls-modal-active="true"] #forum-mobile-fab.forum-mobile-fab {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Khi bàn phím ảo chiếm phần lớn màn hình nhỏ (<340px chiều cao còn lại),
+   tạm thu gọn các nút nổi phụ để nhường 100% tầm nhìn cho ô nhập liệu */
+:root[data-dcls-compact-dock="true"] #scroll-top-btn.scroll-top-btn,
+:root[data-dcls-compact-dock="true"] .dcls-back-to-top,
+:root[data-dcls-compact-dock="true"] #forum-mobile-fab.forum-mobile-fab,
+:root[data-dcls-compact-dock="true"] #dcls-su-quan-float-btn.dcls-su-quan-float-btn {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* --------------------------------------------------------------------------
+   6. CHUẨN TIẾP CẬN WCAG 2.2: FOCUS-VISIBLE, CẢM ỨNG 44PX, SCROLLBAR & GIẢM CHUYỂN ĐỘNG
+   -------------------------------------------------------------------------- */
+:where(
+  .dcls-dialog__close,
+  .dcls-modal__close,
+  .dcls-drawer__close,
+  .dcls-toast__close,
+  .dcls-toast__action-btn,
+  .dcls-back-to-top,
+  #scroll-top-btn,
+  #dcls-su-quan-float-btn,
+  #forum-mobile-fab
+):focus-visible {
+  outline: 2px solid var(--dcls-overlay-focus-ring, #F5D77F);
+  outline-offset: 2px;
+}
+
+/* Các bộ đếm số liệu trong overlay / modal luôn thẳng hàng cột số */
+:where(
+  #dcls-sq-quota-badge,
+  #dcls-sq-char-counter,
+  #modal-time-left,
+  .dcls-overlay-numeric
+) {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Đảm bảo kích thước vùng chạm tối thiểu 44x44px trên thiết bị cảm ứng */
+@media (pointer: coarse) {
+  :where(
+    .dcls-dialog__close,
+    .dcls-modal__close,
+    .dcls-drawer__close,
+    .dcls-toast__action-btn,
+    .dcls-back-to-top,
+    #scroll-top-btn,
+    #dcls-su-quan-float-btn,
+    .btn-close-mobile-drawer
+  ) {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .dcls-toast__close {
+    min-width: 36px;
+    min-height: 36px;
+  }
+}
+
+/* Bọc thanh cuộn tùy chỉnh của WebKit bên trong @supports not (scrollbar-color: auto)
+   và tuyệt đối không bao giờ chuyển động thuộc tính màu thanh cuộn */
+@supports not (scrollbar-color: auto) {
+  .dcls-dialog__body::-webkit-scrollbar,
+  .dcls-modal__body::-webkit-scrollbar,
+  .dcls-drawer__body::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  .dcls-dialog__body::-webkit-scrollbar-track,
+  .dcls-modal__body::-webkit-scrollbar-track,
+  .dcls-drawer__body::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .dcls-dialog__body::-webkit-scrollbar-thumb,
+  .dcls-modal__body::-webkit-scrollbar-thumb,
+  .dcls-drawer__body::-webkit-scrollbar-thumb {
+    background-color: rgba(212, 175, 55, 0.42);
+    border-radius: 9999px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+
+  .dcls-dialog__body::-webkit-scrollbar-thumb:hover,
+  .dcls-modal__body::-webkit-scrollbar-thumb:hover,
+  .dcls-drawer__body::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(212, 175, 55, 0.72);
+  }
+}
+
+/* Tôn trọng tuyệt đối tùy chọn giảm chuyển động của hệ điều hành & Sa Bàn Runtime */
+@media (prefers-reduced-motion: reduce) {
+  dialog,
+  dialog::backdrop,
+  .dcls-dialog,
+  .dcls-modal-overlay,
+  .dcls-modal,
+  .dcls-drawer,
+  .dcls-drawer__backdrop,
+  .dcls-drawer__sheet,
+  .dcls-toast-viewport,
+  .dcls-toast,
+  .dcls-dialog__close,
+  .dcls-modal__close,
+  .dcls-drawer__close,
+  .dcls-toast__close,
+  .dcls-toast__action-btn,
+  .dcls-back-to-top,
+  #scroll-top-btn.scroll-top-btn,
+  :root #dcls-su-quan-float-btn.dcls-su-quan-float-btn[data-dcls-dock-ready="true"],
+  :root #hg-controls[data-dcls-dock-slot="bottom"],
+  :root #forum-mobile-fab.forum-mobile-fab[data-dcls-dock-ready="true"] {
+    transition-duration: 0.08s;
+  }
+
+  .dcls-toast__progress {
+    display: none;
+  }
+}
+
+:root.hg-reduced-motion dialog,
+:root.hg-reduced-motion .dcls-dialog,
+:root.hg-reduced-motion .dcls-modal,
+:root.hg-reduced-motion .dcls-drawer__sheet,
+:root.hg-reduced-motion .dcls-toast {
+  transition-duration: 0.01s;
+}

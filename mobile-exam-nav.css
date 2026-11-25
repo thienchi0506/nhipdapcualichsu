@@ -1,135 +1,359 @@
-/* =========================================================================
-   THANH THAO TÁC THUẬN TAY CÁI & VUỐT CHUYỂN CÂU MOBILE (PROMPT 9)
-   Chỉ kích hoạt trong phòng thi (#screen-exam) trên thiết bị di động
-   ========================================================================= */
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — MOBILE EXAM THUMB BAR & FLOATING DOCK GUARD
+   File:        mobile-exam-nav.css
+   Agent:       A26 (Chuyên gia Thiết kế & Kỹ sư Phần mềm Giao diện)
+   Division:    Mục Chính 3 — Quản lý bởi Tổng Công Trình Sư LEAD-03
+   Task Range:  T0526-T0546 (Phân hệ Điều Hướng Thi Di Động: T0537-T0546)
+   --------------------------------------------------------------------------
+   Bảng truy vết công việc (T0537–T0546):
+   - T0537: Bảo toàn 100% selector kích hoạt của `mobile-exam-nav.js`
+            (`#screen-exam.active .mobile-exam-bottom-bar`, `.mobile-bottom-btn`,
+            `--prev`, `--next`, `--palette`, `.swipe-highlight-flash`).
+   - T0538: Nâng cấp thanh đáy `.mobile-exam-bottom-bar` chất liệu kính mờ cao cấp
+            (Frosted Lacquer / Frosted Parchment) đồng bộ Dark & Light (`truc-thu`).
+   - T0539: Chuẩn hóa `z-index: var(--z-sticky, 400)` (thay cho `99`), đảm bảo
+            luôn nằm dưới ngăn kéo `#exam-sticky-sidebar` (`var(--z-drawer, 1600)`)
+            và các hộp thoại modal (`var(--z-modal, 2000)`).
+   - T0540: Khắc phục triệt để lỗi bó cứng `height: 56px` ăn lẹm vùng Home Indicator;
+            dùng `min-height` linh hoạt tích hợp hoàn hảo `env(safe-area-inset-bottom)`
+            và `scroll-padding-bottom` chuẩn WCAG 2.4.11 (Focus Not Obscured).
+   - T0541: Chuẩn hóa vùng chạm cảm ứng `>= 44x44px` (`touch-action: manipulation`)
+            và chữ số đẳng cách `tabular-nums` cho bộ đếm câu hỏi / đồng hồ mobile.
+   - T0542: Loại bỏ hoàn toàn `transition: all`, chỉ định tường minh các thuộc tính
+            compositor & màu sắc (`transform`, `background-color`, `border-color`,
+            `color`, `box-shadow`, `opacity`).
+   - T0543–T0545: Tự động đẩy `.dcls-su-quan-float-btn` (`#dcls-su-quan-float-btn`)
+            lên cao khi `#screen-exam.active` đang mở trên di động (tương thích song
+            song `su-quan-ao.css` độc lập và `ui-system/overlays.js` `DclsDock`) để
+            KHÔNG BAO GIỜ che khuất nút « Tiếp ▶ »; tự ẩn nhẹ khi mở Drawer câu hỏi.
+   - T0546: Bổ sung `:focus-visible` sắc nét và `@media (prefers-reduced-motion: reduce)`
+            tắt hoạt ảnh `dclsCardPulse` / `dclsCardPulseLight` chuẩn WCAG 2.3.3.
+   ========================================================================== */
 
-/* 1. Thanh Thao Tác Đáy Màn Hình (Mobile Bottom Action Bar) */
+/* --------------------------------------------------------------------------
+   1. MẶC ĐỊNH TRÊN DESKTOP & ĐỒNG BỘ TABULAR NUMS CHO BỘ ĐẾM MOBILE
+   -------------------------------------------------------------------------- */
 .mobile-exam-bottom-bar {
-  display: none; /* Mặc định ẩn trên Desktop */
+  display: none;
 }
 
+#mobile-bottom-bar-label,
+#mobile-timer-countdown,
+#mobile-palette-summary,
+.mobile-bottom-btn--palette {
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
+}
+
+/* --------------------------------------------------------------------------
+   2. GIAO DIỆN PHÒNG THI TRÊN DI ĐỘNG (<= 768PX)
+   -------------------------------------------------------------------------- */
 @media (max-width: 768px) {
-  /* Hiển thị thanh thao tác đáy khi phòng thi đang mở */
+  /* Biến cục bộ cho thanh đáy kính mờ (Dark: Sơn Mài Hoàng Kim) */
   #screen-exam.active .mobile-exam-bottom-bar {
+    --mnav-bg: linear-gradient(
+      180deg,
+      rgba(30, 20, 14, 0.88) 0%,
+      rgba(15, 11, 9, 0.96) 100%
+    );
+    --mnav-bg-fallback: var(--dcls-surface-glass, rgba(24, 18, 14, 0.92));
+    --mnav-border-top: var(--dcls-border-gold, rgba(212, 175, 55, 0.48));
+    --mnav-shadow:
+      0 -8px 28px rgba(0, 0, 0, 0.56),
+      inset 0 1px 0 rgba(245, 215, 127, 0.14);
+
+    --mnav-btn-bg: rgba(255, 250, 240, 0.07);
+    --mnav-btn-bg-active: rgba(212, 175, 55, 0.24);
+    --mnav-btn-border: rgba(212, 175, 55, 0.36);
+    --mnav-btn-text: var(--dcls-gold-bright, #F5D77F);
+
+    --mnav-palette-bg: rgba(212, 175, 55, 0.13);
+    --mnav-palette-border: rgba(212, 175, 55, 0.46);
+    --mnav-palette-text: var(--dcls-text-primary, #FFF4D6);
+
+    --mnav-next-bg: linear-gradient(135deg, #9E2A1F 0%, #7B1E1E 100%);
+    --mnav-next-bg-active: linear-gradient(135deg, #B8372B 0%, #8E2424 100%);
+    --mnav-next-border: var(--dcls-gold, #D4AF37);
+    --mnav-next-text: var(--dcls-text-on-vermilion, #FFFDF9);
+    --mnav-next-shadow: 0 4px 12px rgba(142, 36, 36, 0.42);
+
+    --mnav-focus-ring: var(--dcls-focus-ring, var(--dcls-gold-bright, #F5D77F));
+
+    box-sizing: border-box;
     display: flex;
     position: fixed;
-    bottom: 0;
     left: 0;
     right: 0;
-    z-index: 99;
-    height: 56px;
-    padding: 6px max(12px, env(safe-area-inset-right, 0px)) max(6px, env(safe-area-inset-bottom, 0px)) max(12px, env(safe-area-inset-left, 0px));
-    background: rgba(20, 12, 8, 0.96);
-    border-top: 1.5px solid rgba(197, 155, 39, 0.4);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.45);
+    bottom: 0;
+    z-index: var(--z-sticky, 400);
+    /* Dùng min-height + height: auto thay cho height: 56px cứng để nút 44px
+       không bao giờ bị bóp nghẹt hoặc tràn xuống vùng Home Indicator trên iOS */
+    height: auto;
+    min-height: calc(
+      var(--dcls-touch-target, 44px) +
+      var(--space-4, 16px) +
+      env(safe-area-inset-bottom, 0px)
+    );
+    padding-top: var(--space-2, 8px);
+    padding-right: max(var(--space-3, 12px), env(safe-area-inset-right, 0px));
+    padding-bottom: max(var(--space-2, 8px), env(safe-area-inset-bottom, 0px));
+    padding-left: max(var(--space-3, 12px), env(safe-area-inset-left, 0px));
     align-items: center;
     justify-content: space-between;
-    gap: 8px;
+    gap: var(--space-2, 8px);
+    background-color: var(--mnav-bg-fallback);
+    background-image: var(--mnav-bg);
+    border-top: 1px solid var(--mnav-border-top);
+    box-shadow: var(--mnav-shadow);
+    backdrop-filter: blur(var(--blur-lg, 18px)) saturate(145%);
+    -webkit-backdrop-filter: blur(var(--blur-lg, 18px)) saturate(145%);
     user-select: none;
     -webkit-user-select: none;
   }
 
-  /* Đệm thêm khoảng trống đáy để thanh thao tác không che mất nội dung/nút nộp bài */
+  /* Chế độ Sáng Trúc Thư Giấy Điệp (hỗ trợ song song data-theme & body.theme-truc-thu) */
+  :is(
+    :root[data-theme="truc-thu"],
+    :root[data-theme="light"],
+    body.theme-truc-thu
+  ) #screen-exam.active .mobile-exam-bottom-bar {
+    --mnav-bg: linear-gradient(
+      180deg,
+      rgba(255, 253, 249, 0.90) 0%,
+      rgba(246, 241, 229, 0.96) 100%
+    );
+    --mnav-bg-fallback: rgba(246, 241, 229, 0.94);
+    --mnav-border-top: var(--dcls-border-gold, #C4A466);
+    --mnav-shadow:
+      0 -6px 24px rgba(60, 32, 14, 0.12),
+      inset 0 1px 0 rgba(255, 255, 255, 0.78);
+
+    --mnav-btn-bg: rgba(139, 37, 0, 0.06);
+    --mnav-btn-bg-active: rgba(139, 37, 0, 0.14);
+    --mnav-btn-border: var(--dcls-border-default, #D5C2A5);
+    --mnav-btn-text: var(--dcls-text-primary, #24150B);
+
+    --mnav-palette-bg: var(--dcls-surface-1, #FFFDF9);
+    --mnav-palette-border: var(--dcls-border-gold, #C4A466);
+    --mnav-palette-text: var(--dcls-vermilion, #8B2500);
+
+    --mnav-next-bg: linear-gradient(135deg, #9B2C20 0%, #8B2500 100%);
+    --mnav-next-bg-active: linear-gradient(135deg, #B8372B 0%, #8B2500 100%);
+    --mnav-next-border: #6E1A00;
+    --mnav-next-text: var(--dcls-text-on-vermilion, #FFFDF9);
+    --mnav-next-shadow: 0 4px 12px rgba(139, 37, 0, 0.24);
+
+    --mnav-focus-ring: var(--dcls-focus-ring, var(--dcls-vermilion, #8B2500));
+
+    background-color: var(--mnav-bg-fallback) !important;
+    background-image: var(--mnav-bg) !important;
+    border-top: 1px solid var(--mnav-border-top) !important;
+    box-shadow: var(--mnav-shadow) !important;
+  }
+
+  /* Đệm khoảng trống đáy & scroll-padding-bottom (WCAG 2.4.11 Focus Not Obscured) */
   #screen-exam.active .exam-scroll-layout {
-    padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)) !important;
+    padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)) !important;
   }
 
-  /* Theme Trúc Thư (Sáng) */
-  body.theme-truc-thu #screen-exam.active .mobile-exam-bottom-bar {
-    background: rgba(245, 238, 223, 0.96) !important;
-    border-top: 1.5px solid #D5C2A5 !important;
-    box-shadow: 0 -4px 16px rgba(139, 37, 0, 0.08) !important;
+  :root:has(#screen-exam.active) {
+    scroll-padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px));
   }
 
-  /* 2. Các Nút Bấm Thuận Tay Cái (Thumb-Friendly Controls) */
+  /* ------------------------------------------------------------------------
+     3. CÁC NÚT BẤM THUẬN TAY CÁI (THUMB-FRIENDLY CONTROLS >= 44PX)
+     ------------------------------------------------------------------------ */
   .mobile-bottom-btn {
-    min-height: 44px;
-    border-radius: 10px;
-    font-size: 0.88rem;
+    box-sizing: border-box;
+    min-width: var(--dcls-touch-target, 44px);
+    min-height: var(--dcls-touch-target, 44px);
+    padding: 0 var(--space-3, 12px);
+    border-radius: var(--radius-sm, 10px);
+    border: 1px solid var(--mnav-btn-border);
+    background-color: var(--mnav-btn-bg);
+    color: var(--mnav-btn-text);
+    font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+    font-size: var(--text-sm, 0.875rem);
     font-weight: 700;
-    cursor: pointer;
-    display: flex;
+    line-height: 1.2;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 6px;
-    transition: all 0.2s ease;
+    cursor: pointer;
     touch-action: manipulation;
-    font-family: inherit;
-    border: 1px solid rgba(197, 155, 39, 0.35);
-    background: rgba(255, 255, 255, 0.08);
-    color: #FFEAA7;
-    padding: 0 14px;
+    -webkit-tap-highlight-color: transparent;
+    /* Thay thế hoàn toàn transition: all 0.2s ease bằng danh sách thuộc tính tường minh */
+    transition:
+      transform 0.18s cubic-bezier(0.2, 0, 0, 1),
+      background-color 0.2s ease,
+      border-color 0.2s ease,
+      color 0.2s ease,
+      box-shadow 0.2s ease,
+      opacity 0.2s ease;
+  }
+
+  .mobile-bottom-btn:focus-visible {
+    outline: var(--dcls-focus-ring-width, 2px) solid var(--mnav-focus-ring);
+    outline-offset: var(--dcls-focus-ring-offset, 2px);
   }
 
   .mobile-bottom-btn:active:not(:disabled) {
     transform: scale(0.96);
-    background: rgba(197, 155, 39, 0.25);
+    background-color: var(--mnav-btn-bg-active);
   }
 
   .mobile-bottom-btn:disabled {
-    opacity: 0.35;
+    opacity: 0.36;
     cursor: not-allowed;
-    border-color: rgba(255, 255, 255, 0.1);
-    color: rgba(255, 255, 255, 0.3);
+    box-shadow: none;
   }
 
   .mobile-bottom-btn--prev {
     flex: 0 0 auto;
-    min-width: 82px;
+    min-width: 84px;
+  }
+
+  .mobile-bottom-btn--palette {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 0 var(--space-2, 8px);
+    background-color: var(--mnav-palette-bg);
+    border-color: var(--mnav-palette-border);
+    color: var(--mnav-palette-text);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
 
   .mobile-bottom-btn--next {
     flex: 0 0 auto;
-    min-width: 82px;
-    background: linear-gradient(135deg, rgba(139, 37, 0, 0.8), rgba(178, 34, 34, 0.9));
-    border-color: var(--gold, #D4AF37);
-    color: #FFFDF8;
+    min-width: 84px;
+    background-image: var(--mnav-next-bg);
+    background-color: var(--dcls-vermilion, #8E2424);
+    border-color: var(--mnav-next-border);
+    color: var(--mnav-next-text);
+    box-shadow: var(--mnav-next-shadow);
   }
 
-  .mobile-bottom-btn--palette {
-    flex: 1;
-    min-width: 0;
-    background: rgba(197, 155, 39, 0.12);
-    border-color: rgba(197, 155, 39, 0.4);
-    color: #FFF2C6;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-    padding: 0 8px;
+  .mobile-bottom-btn--next:active:not(:disabled) {
+    background-image: var(--mnav-next-bg-active);
   }
 
-  /* Màu nút trong Theme Trúc Thư */
-  body.theme-truc-thu .mobile-bottom-btn {
-    border-color: #D5C2A5 !important;
-    background: rgba(139, 37, 0, 0.06) !important;
-    color: #26160C !important;
-  }
-  body.theme-truc-thu .mobile-bottom-btn--next {
-    background: #8B2500 !important;
-    color: #FFFDF8 !important;
-    border-color: #8B2500 !important;
-  }
-  body.theme-truc-thu .mobile-bottom-btn--palette {
-    background: #FFFDF9 !important;
-    border-color: #D5C2A5 !important;
-    color: #8B2500 !important;
-  }
-  body.theme-truc-thu .mobile-bottom-btn:disabled {
-    opacity: 0.3 !important;
-    color: #8C7E75 !important;
+  /* Tương thích ngược với các khai báo `!important` trong `theme-truc-thu.css` */
+  :is(
+    :root[data-theme="truc-thu"],
+    :root[data-theme="light"],
+    body.theme-truc-thu
+  ) #screen-exam.active .mobile-bottom-btn {
+    border-color: var(--mnav-btn-border) !important;
+    background-color: var(--mnav-btn-bg) !important;
+    color: var(--mnav-btn-text) !important;
   }
 
-  /* 3. Hiệu Ứng Chớp Nhẹ Xác Nhận Chuyển Câu (Focus Flash) */
+  :is(
+    :root[data-theme="truc-thu"],
+    :root[data-theme="light"],
+    body.theme-truc-thu
+  ) #screen-exam.active .mobile-bottom-btn--palette {
+    background-color: var(--mnav-palette-bg) !important;
+    border-color: var(--mnav-palette-border) !important;
+    color: var(--mnav-palette-text) !important;
+  }
+
+  :is(
+    :root[data-theme="truc-thu"],
+    :root[data-theme="light"],
+    body.theme-truc-thu
+  ) #screen-exam.active .mobile-bottom-btn--next {
+    background-image: var(--mnav-next-bg) !important;
+    background-color: var(--dcls-vermilion, #8B2500) !important;
+    border-color: var(--mnav-next-border) !important;
+    color: var(--mnav-next-text) !important;
+  }
+
+  :is(
+    :root[data-theme="truc-thu"],
+    :root[data-theme="light"],
+    body.theme-truc-thu
+  ) #screen-exam.active .mobile-bottom-btn:disabled {
+    opacity: 0.34 !important;
+    color: var(--dcls-text-muted, #6E523D) !important;
+  }
+
+  /* Tối ưu màn hình cực hẹp (320px–360px): giữ nguyên vùng chạm >= 44px không tràn ngang */
+  @media (max-width: 360px) {
+    #screen-exam.active .mobile-exam-bottom-bar {
+      gap: 6px;
+      padding-left: max(8px, env(safe-area-inset-left, 0px));
+      padding-right: max(8px, env(safe-area-inset-right, 0px));
+    }
+
+    .mobile-bottom-btn--prev,
+    .mobile-bottom-btn--next {
+      min-width: 72px;
+      padding: 0 10px;
+      font-size: 0.8125rem;
+    }
+  }
+
+  /* ------------------------------------------------------------------------
+     4. ĐIỀU PHỐI NÚT NỔI SỬ QUAN ẢO KHI ĐANG TRONG PHÒNG THI (T0543–T0545)
+     Tự động đẩy `.dcls-su-quan-float-btn` lên cao vượt khỏi `.mobile-exam-bottom-bar`
+     (kể cả trên iPhone có `safe-area-inset-bottom: 34px` và khi nạp độc lập trước
+     `su-quan-ao.css`), đảm bảo KHÔNG BAO GIỜ che khuất nút « Tiếp ▶ »!
+     Đồng thời dùng `max(var(--dcls-su-quan-bottom, 0px), ...)` để hiệp đồng mượt
+     với `DclsDock` (`ui-system/overlays.js`) khi có thêm nút Back-to-top / bàn phím ảo.
+     ------------------------------------------------------------------------ */
+  :root:has(#screen-exam.active) #dcls-su-quan-float-btn.dcls-su-quan-float-btn,
+  :root:has(#screen-exam.active) .dcls-su-quan-float-btn,
+  body:has(#screen-exam.active) .dcls-su-quan-float-btn,
+  main:has(> #screen-exam.active) ~ .dcls-su-quan-float-btn {
+    bottom: max(
+      var(--dcls-su-quan-bottom, 0px),
+      calc(80px + env(safe-area-inset-bottom, 0px) + var(--dcls-vvk-offset, 0px))
+    );
+    right: max(var(--space-4, 16px), env(safe-area-inset-right, 0px));
+    z-index: var(--z-popover, 1200);
+    min-width: var(--dcls-touch-target, 44px);
+    min-height: var(--dcls-touch-target, 44px);
+    touch-action: manipulation;
+    transition:
+      transform 0.24s cubic-bezier(0.2, 0, 0, 1),
+      bottom 0.24s cubic-bezier(0.2, 0, 0, 1),
+      opacity 0.2s ease,
+      box-shadow 0.24s ease,
+      border-color 0.2s ease;
+  }
+
+  /* Khi ngăn kéo Bảng chỉ mục câu hỏi đang mở, tạm ẩn nút nổi để không đè lên bảng */
+  :root:has(#screen-exam.active #exam-sticky-sidebar.drawer-open) #dcls-su-quan-float-btn.dcls-su-quan-float-btn,
+  body:has(#screen-exam.active #exam-sticky-sidebar.drawer-open) .dcls-su-quan-float-btn {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  /* Fallback an toàn cho trình duyệt rất cũ chưa hỗ trợ `:has()` */
+  @supports not selector(:has(*)) {
+    body.is-exam-active .dcls-su-quan-float-btn,
+    #screen-exam.active ~ .dcls-su-quan-float-btn {
+      bottom: calc(80px + env(safe-area-inset-bottom, 0px));
+      right: max(16px, env(safe-area-inset-right, 0px));
+      z-index: 1200;
+    }
+  }
+
+  /* ------------------------------------------------------------------------
+     5. HIỆU ỨNG NHẤN MẠNH THẺ CÂU HỎI KHI CHUYỂN CÂU (.swipe-highlight-flash)
+     ------------------------------------------------------------------------ */
   .swipe-highlight-flash {
-    animation: dclsCardPulse 0.4s ease-out;
+    animation: dclsCardPulse 0.38s cubic-bezier(0.2, 0, 0, 1);
   }
 
   @keyframes dclsCardPulse {
     0% {
-      box-shadow: 0 0 0 3px rgba(197, 155, 39, 0.6);
-      transform: scale(1.008);
+      box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.62);
+      transform: scale(1.006);
     }
     100% {
       box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
@@ -137,19 +361,69 @@
     }
   }
 
-  body.theme-truc-thu .swipe-highlight-flash {
-    animation: dclsCardPulseLight 0.4s ease-out;
+  :is(
+    :root[data-theme="truc-thu"],
+    :root[data-theme="light"],
+    body.theme-truc-thu
+  ) .swipe-highlight-flash {
+    animation: dclsCardPulseLight 0.38s cubic-bezier(0.2, 0, 0, 1);
   }
 
   @keyframes dclsCardPulseLight {
     0% {
-      box-shadow: 0 0 0 3px rgba(139, 37, 0, 0.5);
-      transform: scale(1.008);
+      box-shadow: 0 0 0 3px rgba(139, 37, 0, 0.48);
+      transform: scale(1.006);
     }
     100% {
       box-shadow: 0 4px 14px rgba(139, 37, 0, 0.05);
       transform: scale(1);
     }
   }
+
+  /* ------------------------------------------------------------------------
+     6. TÔN TRỌNG TÙY CHỌN GIẢM CHUYỂN ĐỘNG (WCAG 2.3.3 — T0546)
+     Tắt hoàn toàn hoạt ảnh dclsCardPulse / dclsCardPulseLight và chuyển động
+     co giãn không gian, giữ phản hồi viền sáng tĩnh êm mắt.
+     ------------------------------------------------------------------------ */
+  @media (prefers-reduced-motion: reduce) {
+    .swipe-highlight-flash,
+    :is(
+      :root[data-theme="truc-thu"],
+      :root[data-theme="light"],
+      body.theme-truc-thu
+    ) .swipe-highlight-flash {
+      animation: none !important;
+      box-shadow: 0 0 0 2px var(--dcls-gold, #D4AF37);
+    }
+
+    :is(
+      :root[data-theme="truc-thu"],
+      :root[data-theme="light"],
+      body.theme-truc-thu
+    ) .swipe-highlight-flash {
+      box-shadow: 0 0 0 2px var(--dcls-vermilion, #8B2500);
+    }
+
+    .mobile-bottom-btn,
+    :root:has(#screen-exam.active) #dcls-su-quan-float-btn.dcls-su-quan-float-btn,
+    :root:has(#screen-exam.active) .dcls-su-quan-float-btn,
+    body:has(#screen-exam.active) .dcls-su-quan-float-btn {
+      transition:
+        background-color 0.15s ease,
+        border-color 0.15s ease,
+        color 0.15s ease,
+        opacity 0.15s ease;
+    }
+
+    .mobile-bottom-btn:active:not(:disabled) {
+      transform: none;
+    }
+  }
 }
 
+/* Ẩn thanh thao tác di động khi in ấn */
+@media print {
+  .mobile-exam-bottom-bar {
+    display: none !important;
+  }
+}

@@ -1,0 +1,2030 @@
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — ENTERPRISE HERITAGE UI REDESIGN
+   File:        ui-pages/trang-chinh-footer-feedback.css
+   Agent ID:    A20 (Chuyên gia Thiết kế & Kỹ sư Phần mềm Giao diện)
+   Division:    Mục Chính 2 — Quản lý bởi Tổng Công Trình Sư LEAD-02
+   Task Range:  T0400-T0420
+   --------------------------------------------------------------------------
+   Phân rã nhiệm vụ (T0400–T0420):
+   - T0400–T0405: Nâng cấp phân khu "Về Dự Án" (.gioi-thieu / #ve-du-an) đạt
+                  chuẩn giới thiệu Tập đoàn Giáo dục – Di sản Số (Bento KPI,
+                  3 trụ cột học thuật – công nghệ – cộng đồng, ấn chương).
+   - T0406–T0413: Tái thiết kế hộp thoại Góp ý (#web-feedback-overlay) &
+                  Bảng quản trị (#web-feedback-admin-panel) chuẩn Enterprise
+                  Admin Dashboard (KPI thời gian thực, lọc/tìm kiếm, bảng dữ
+                  liệu sticky header + @container mobile stack, tương phản cao
+                  cả Sơn Mài Hoàng Kim & Trúc Thư Giấy Điệp).
+   - T0414–T0417: Dải hoa văn Trống đồng Đông Sơn kết thúc trang
+                  (.dcls-dongson-frieze) & Enterprise Footer đa cột sang trọng
+                  (.footer) khắc phục triệt để bẫy tương phản gradient cũ.
+   - T0418–T0420: Thanh chấm định vị nhanh bên lề phải (.dcls-quick-rail) trên
+                  màn hình lớn (>= 1280px) theo chuẩn CSS scroll-target-group
+                  & :is(:target-current, .target-current).
+   ========================================================================== */
+
+/* ==========================================================================
+   0. BIẾN NGỮ NGHĨA CỤC BỘ & BẢO HIỂM TƯƠNG PHẢN KÉP (DARK / TRÚC THƯ)
+   ========================================================================== */
+:root,
+:root[data-theme="dark"],
+body.theme-muc-co {
+  /* Về Dự Án */
+  --a20-about-canvas: var(--dcls-bg-canvas, #0F0B09);
+  --a20-about-card-bg: linear-gradient(
+    165deg,
+    rgba(34, 25, 20, 0.96) 0%,
+    rgba(24, 18, 14, 0.98) 100%
+  );
+  --a20-about-pillar-bg: var(--dcls-surface-2, #221914);
+  --a20-about-pillar-hover: var(--dcls-surface-3, #2C211A);
+  --a20-about-stat-bg: rgba(15, 11, 9, 0.62);
+  --a20-about-rim: inset 0 1px 0 rgba(245, 215, 127, 0.16);
+
+  /* Hộp thoại Góp ý & Enterprise Admin Dashboard */
+  --a20-fb-scrim: var(--dcls-backdrop, rgba(8, 5, 3, 0.80));
+  --a20-fb-surface: var(--dcls-surface-1, #18120E);
+  --a20-fb-surface-elevated: var(--dcls-surface-2, #221914);
+  --a20-fb-surface-card: var(--dcls-surface-3, #2C211A);
+  --a20-fb-surface-input: var(--dcls-surface-inset, #130E0B);
+  --a20-fb-header-bg: linear-gradient(
+    135deg,
+    rgba(84, 18, 18, 0.88) 0%,
+    rgba(28, 19, 14, 0.96) 100%
+  );
+  --a20-fb-text: var(--dcls-text-primary, #F4ECD8);
+  --a20-fb-text-sub: var(--dcls-text-secondary, #C8B89E);
+  --a20-fb-text-muted: var(--dcls-text-muted, #A6947C);
+  --a20-fb-accent: var(--dcls-gold-bright, #F5D77F);
+  --a20-fb-gold: var(--dcls-gold, #D4AF37);
+  --a20-fb-vermilion: var(--dcls-vermilion, #8E2424);
+  --a20-fb-vermilion-hover: var(--dcls-vermilion-hover, #A93226);
+  --a20-fb-border: var(--dcls-border-default, rgba(212, 175, 55, 0.24));
+  --a20-fb-border-strong: var(--dcls-border-gold, rgba(212, 175, 55, 0.50));
+  --a20-fb-scrollbar-thumb: #9A7B2C;
+  --a20-fb-scrollbar-track: #16100C;
+
+  /* Trạng thái ngữ nghĩa Admin Dashboard (WCAG AA trên nền tối) */
+  --a20-status-new-bg: rgba(184, 55, 43, 0.22);
+  --a20-status-new-fg: #FADBD8;
+  --a20-status-new-bd: rgba(229, 136, 126, 0.48);
+
+  --a20-status-review-bg: rgba(217, 130, 43, 0.20);
+  --a20-status-review-fg: #FDE68A;
+  --a20-status-review-bd: rgba(252, 211, 77, 0.45);
+
+  --a20-status-resolved-bg: rgba(31, 122, 107, 0.24);
+  --a20-status-resolved-fg: #A7DFC3;
+  --a20-status-resolved-bd: rgba(110, 200, 160, 0.45);
+
+  --a20-status-dismissed-bg: rgba(154, 130, 107, 0.18);
+  --a20-status-dismissed-fg: #D5C6B3;
+  --a20-status-dismissed-bd: rgba(184, 165, 144, 0.36);
+
+  /* Enterprise Footer & Dải Đông Sơn */
+  --a20-footer-bg: #120D0A;
+  --a20-footer-bg-top: #1A130E;
+  --a20-footer-card: rgba(34, 25, 20, 0.72);
+  --a20-footer-text: var(--dcls-text-primary, #F4ECD8);
+  --a20-footer-sub: var(--dcls-text-secondary, #C8B89E);
+  --a20-footer-muted: var(--dcls-text-muted, #A6947C);
+  --a20-footer-heading: var(--dcls-gold-bright, #F5D77F);
+  --a20-footer-border: rgba(212, 175, 55, 0.24);
+  --a20-frieze-stroke: rgba(212, 175, 55, 0.56);
+  --a20-frieze-bg: linear-gradient(180deg, rgba(24, 18, 14, 0.92) 0%, #140E0B 100%);
+
+  /* Quick Dot Rail (>= 1280px) */
+  --a20-rail-bg: rgba(24, 18, 14, 0.84);
+  --a20-rail-border: rgba(212, 175, 55, 0.34);
+  --a20-rail-dot: rgba(200, 184, 158, 0.48);
+  --a20-rail-dot-active: var(--dcls-gold-bright, #F5D77F);
+  --a20-rail-ring-active: rgba(245, 215, 127, 0.28);
+  --a20-rail-tooltip-bg: #1E1611;
+  --a20-rail-tooltip-fg: #F4ECD8;
+}
+
+:root[data-theme="truc-thu"],
+:root[data-theme="light"],
+body.theme-truc-thu {
+  /* Về Dự Án — Trúc Thư Giấy Điệp Sáng Rõ */
+  --a20-about-canvas: var(--dcls-bg-canvas, #F6F1E5);
+  --a20-about-card-bg: linear-gradient(
+    165deg,
+    #FFFDF9 0%,
+    #F8F1E1 100%
+  );
+  --a20-about-pillar-bg: #FFFDF9;
+  --a20-about-pillar-hover: #F5ECDA;
+  --a20-about-stat-bg: #F4EBDA;
+  --a20-about-rim: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+
+  /* Hộp thoại Góp ý & Enterprise Admin Dashboard — Tương phản Mực Nho / Giấy Điệp */
+  --a20-fb-scrim: var(--dcls-backdrop, rgba(36, 21, 11, 0.58));
+  --a20-fb-surface: var(--dcls-surface-1, #FFFDF9);
+  --a20-fb-surface-elevated: var(--dcls-surface-2, #EFE7D4);
+  --a20-fb-surface-card: #FFFFFF;
+  --a20-fb-surface-input: #FFFFFF;
+  --a20-fb-header-bg: linear-gradient(
+    135deg,
+    #F4E8D1 0%,
+    #FFFDF8 100%
+  );
+  --a20-fb-text: var(--dcls-text-primary, #24150B);
+  --a20-fb-text-sub: var(--dcls-text-secondary, #58402E);
+  --a20-fb-text-muted: var(--dcls-text-muted, #6E523D);
+  --a20-fb-accent: var(--dcls-vermilion, #8B2500);
+  --a20-fb-gold: var(--dcls-gold, #9A7412);
+  --a20-fb-vermilion: var(--dcls-vermilion, #8B2500);
+  --a20-fb-vermilion-hover: var(--dcls-vermilion-hover, #A93226);
+  --a20-fb-border: var(--dcls-border-default, #D8C7A8);
+  --a20-fb-border-strong: var(--dcls-border-gold, #C4A466);
+  --a20-fb-scrollbar-thumb: #8B6843;
+  --a20-fb-scrollbar-track: #EAE0CD;
+
+  /* Trạng thái ngữ nghĩa Admin Dashboard (WCAG AA trên nền sáng) */
+  --a20-status-new-bg: #FDF2F0;
+  --a20-status-new-fg: #7B1E1E;
+  --a20-status-new-bd: #E5887E;
+
+  --a20-status-review-bg: #FFFBEB;
+  --a20-status-review-fg: #78350F;
+  --a20-status-review-bd: #F59E0B;
+
+  --a20-status-resolved-bg: #EDF9F5;
+  --a20-status-resolved-fg: #145332;
+  --a20-status-resolved-bd: #6EC8A0;
+
+  --a20-status-dismissed-bg: #F3ECE0;
+  --a20-status-dismissed-fg: #4E3D2C;
+  --a20-status-dismissed-bd: #C4B299;
+
+  /* Enterprise Footer & Dải Đông Sơn (Nền Giấy Điệp Trầm Trang Trọng, Chữ Mực Nho Đậm) */
+  --a20-footer-bg: #EAE0CC;
+  --a20-footer-bg-top: #F2E9D8;
+  --a20-footer-card: rgba(255, 253, 249, 0.82);
+  --a20-footer-text: #24150B;
+  --a20-footer-sub: #4A3525;
+  --a20-footer-muted: #634B37;
+  --a20-footer-heading: #8B2500;
+  --a20-footer-border: #CBB894;
+  --a20-frieze-stroke: rgba(139, 37, 0, 0.52);
+  --a20-frieze-bg: linear-gradient(180deg, #F6F1E5 0%, #EAE0CC 100%);
+
+  /* Quick Dot Rail (>= 1280px) */
+  --a20-rail-bg: rgba(255, 253, 249, 0.90);
+  --a20-rail-border: rgba(154, 116, 18, 0.42);
+  --a20-rail-dot: rgba(99, 80, 56, 0.42);
+  --a20-rail-dot-active: var(--dcls-vermilion, #8B2500);
+  --a20-rail-ring-active: rgba(139, 37, 0, 0.18);
+  --a20-rail-tooltip-bg: #FFFDF9;
+  --a20-rail-tooltip-fg: #24150B;
+}
+
+/* Bảo vệ cuộn nền chuẩn Modern Web Guidance cho mọi <dialog> liên đới */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Tắt outline khi section đích nhận focus lập trình qua thanh định vị */
+.gioi-thieu:focus:not(:focus-visible),
+.footer:focus:not(:focus-visible),
+#welcome-banner-3d:focus:not(:focus-visible),
+#khu-vuc:focus:not(:focus-visible),
+#interactive-timeline:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* ==========================================================================
+   1. PHÂN KHU "VỀ DỰ ÁN" (.gioi-thieu / #ve-du-an) — T0400–T0405
+   Chuẩn giới thiệu Tập đoàn Giáo dục – Di sản Số (Enterprise EdTech Showcase)
+   ========================================================================== */
+.gioi-thieu {
+  position: relative;
+  padding: clamp(56px, 7vw, 88px) max(var(--space-5, 20px), env(safe-area-inset-left, 0px))
+    clamp(64px, 8vw, 96px) max(var(--space-5, 20px), env(safe-area-inset-right, 0px));
+  background:
+    radial-gradient(ellipse 75% 55% at 50% 0%, var(--dcls-gold-soft, rgba(212, 175, 55, 0.12)) 0%, transparent 70%),
+    var(--a20-about-canvas);
+  color: var(--a20-fb-text);
+  text-align: center;
+  scroll-margin-top: 84px;
+}
+
+.gioi-thieu__inner {
+  position: relative;
+  box-sizing: border-box;
+  width: min(1140px, 100%);
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: clamp(28px, 4.5vw, 52px) clamp(20px, 4vw, 48px);
+  background: var(--a20-about-card-bg);
+  border: 1.5px solid var(--a20-fb-border-strong);
+  border-radius: var(--radius-xl, 28px);
+  box-shadow: var(--dcls-shadow-lg, 0 18px 48px rgba(0, 0, 0, 0.36)), var(--a20-about-rim);
+  container: dcls-about-card / inline-size;
+  overflow: hidden;
+}
+
+/* Đường viền kim loại ánh vàng mảnh trên đỉnh khung giới thiệu */
+.gioi-thieu__inner::before {
+  content: "";
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline: 12%;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--a20-fb-gold) 35%,
+    var(--a20-fb-accent) 50%,
+    var(--a20-fb-gold) 65%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+.dcls-about-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2, 8px);
+  margin: 0 auto var(--space-3, 12px);
+  padding: 6px 16px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--a20-fb-border-strong);
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.12));
+  color: var(--a20-fb-accent);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.gioi-thieu__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  margin: 0 auto var(--space-3, 12px);
+  border-radius: var(--radius-lg, 20px);
+  border: 1.5px solid var(--a20-fb-border-strong);
+  background: radial-gradient(
+    circle at 50% 35%,
+    var(--dcls-gold-soft, rgba(212, 175, 55, 0.18)),
+    transparent 72%
+  );
+  color: var(--a20-fb-gold);
+  font-size: 1.85rem;
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.2));
+}
+
+.gioi-thieu__icon svg {
+  width: 32px;
+  height: 32px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.gioi-thieu__title {
+  margin: 0 auto var(--space-4, 16px);
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: clamp(1.65rem, 3.2vw, 2.35rem);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--a20-fb-accent);
+  text-wrap: balance;
+}
+
+.gioi-thieu__text {
+  max-inline-size: 68ch;
+  margin: 0 auto;
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: clamp(0.98rem, 1.3vw, 1.08rem);
+  line-height: 1.85;
+  color: var(--a20-fb-text-sub);
+  text-wrap: pretty;
+  overflow-wrap: break-word;
+}
+
+.gioi-thieu__text strong {
+  color: var(--a20-fb-text);
+  font-weight: 700;
+}
+
+:root[data-theme="truc-thu"] .gioi-thieu__text strong,
+:root[data-theme="light"] .gioi-thieu__text strong,
+body.theme-truc-thu .gioi-thieu__text strong {
+  color: var(--a20-fb-vermilion);
+}
+
+/* Lưới 4 chỉ số KPI Học thuật & Di sản (Tabular Numerals) */
+.dcls-about-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-4, 16px);
+  margin-block-start: clamp(24px, 3.5vw, 36px);
+  padding-block-start: clamp(22px, 3vw, 32px);
+  border-top: 1px solid var(--a20-fb-border);
+  text-align: left;
+}
+
+.dcls-about-stat {
+  min-inline-size: 0;
+  padding: var(--space-4, 16px) var(--space-4, 16px);
+  border-radius: var(--radius-md, 14px);
+  border: 1px solid var(--a20-fb-border);
+  background-color: var(--a20-about-stat-bg);
+  transition:
+    transform 0.22s cubic-bezier(0.2, 0, 0, 1),
+    border-color 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dcls-about-stat:hover {
+    transform: translateY(-2px);
+    border-color: var(--a20-fb-border-strong);
+    box-shadow: var(--dcls-shadow-sm, 0 4px 12px rgba(0, 0, 0, 0.22));
+  }
+}
+
+.dcls-about-stat__value {
+  display: block;
+  margin-bottom: 4px;
+  font-family: var(--font-display, 'Playfair Display', Georgia, serif);
+  font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--a20-fb-accent);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.dcls-about-stat__label {
+  display: block;
+  margin-bottom: 4px;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  font-weight: 700;
+  color: var(--a20-fb-text);
+}
+
+.dcls-about-stat__desc {
+  margin: 0;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  line-height: 1.5;
+  color: var(--a20-fb-text-muted);
+  text-wrap: pretty;
+}
+
+/* Lưới 3 Trụ cột Tập đoàn Giáo dục – Di sản Số */
+.dcls-about-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4, 16px);
+  margin-block-start: var(--space-5, 20px);
+  text-align: left;
+}
+
+.dcls-about-pillar {
+  min-inline-size: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2, 8px);
+  padding: var(--space-5, 20px);
+  border-radius: var(--radius-md, 14px);
+  border: 1px solid var(--a20-fb-border);
+  background-color: var(--a20-about-pillar-bg);
+  transition:
+    transform 0.24s cubic-bezier(0.2, 0, 0, 1),
+    background-color 0.24s ease,
+    border-color 0.24s ease,
+    box-shadow 0.24s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dcls-about-pillar:hover {
+    transform: translateY(-3px);
+    background-color: var(--a20-about-pillar-hover);
+    border-color: var(--a20-fb-border-strong);
+    box-shadow: var(--dcls-shadow-md, 0 8px 24px rgba(0, 0, 0, 0.26));
+  }
+}
+
+.dcls-about-pillar__head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3, 12px);
+}
+
+.dcls-about-pillar__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm, 10px);
+  border: 1px solid var(--a20-fb-border-strong);
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.14));
+  color: var(--a20-fb-gold);
+}
+
+.dcls-about-pillar__badge svg {
+  width: 20px;
+  height: 20px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.dcls-about-pillar__title {
+  margin: 0;
+  font-family: var(--font-display, 'Playfair Display', Georgia, serif);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--a20-fb-text);
+  text-wrap: balance;
+}
+
+.dcls-about-pillar__body {
+  margin: 0;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.86rem;
+  line-height: 1.62;
+  color: var(--a20-fb-text-sub);
+  text-wrap: pretty;
+}
+
+.dcls-about-pillar__meta {
+  margin-top: auto;
+  padding-top: var(--space-2, 8px);
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--a20-fb-gold);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Thanh hành động nhanh dưới Về Dự Án */
+.dcls-about-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3, 12px);
+  margin-block-start: clamp(22px, 3vw, 30px);
+}
+
+.dcls-about-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2, 8px);
+  min-height: 44px;
+  padding: 10px 20px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1.5px solid var(--a20-fb-border-strong);
+  background-color: var(--a20-about-pillar-bg);
+  color: var(--a20-fb-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.dcls-about-btn svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.5;
+}
+
+.dcls-about-btn--primary {
+  background-color: var(--a20-fb-vermilion);
+  border-color: var(--a20-fb-gold);
+  color: var(--dcls-text-on-vermilion, #FFFDF9);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dcls-about-btn:hover {
+    transform: translateY(-2px);
+    border-color: var(--a20-fb-accent);
+    box-shadow: var(--dcls-shadow-sm, 0 4px 14px rgba(0, 0, 0, 0.24));
+  }
+
+  .dcls-about-btn--primary:hover {
+    background-color: var(--a20-fb-vermilion-hover);
+    color: #FFFDF9;
+  }
+}
+
+.dcls-about-btn:focus-visible {
+  outline: 2px solid var(--dcls-focus-ring, var(--a20-fb-gold));
+  outline-offset: 2px;
+}
+
+@container dcls-about-card (inline-size < 900px) {
+  .dcls-about-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .dcls-about-pillars {
+    grid-template-columns: 1fr;
+  }
+}
+
+@container dcls-about-card (inline-size < 480px) {
+  .dcls-about-stats {
+    grid-template-columns: 1fr;
+  }
+  .dcls-about-actions .dcls-about-btn {
+    width: 100%;
+  }
+}
+
+/* ==========================================================================
+   2. HỘP THOẠI GÓP Ý (#web-feedback-overlay) & ENTERPRISE ADMIN DASHBOARD
+      (#web-feedback-admin-panel) — T0406–T0413
+   ========================================================================== */
+:root #web-feedback-overlay.web-feedback-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal, 2000);
+  display: none;
+  place-items: center;
+  padding:
+    max(16px, env(safe-area-inset-top, 0px))
+    max(16px, env(safe-area-inset-right, 0px))
+    max(16px, env(safe-area-inset-bottom, 0px))
+    max(16px, env(safe-area-inset-left, 0px));
+  background-color: var(--a20-fb-scrim);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+:root #web-feedback-overlay.web-feedback-overlay.open {
+  display: grid;
+}
+
+:root #web-feedback-overlay .web-feedback-dialog {
+  box-sizing: border-box;
+  width: min(760px, 100%);
+  max-height: min(90dvh, 920px);
+  margin: auto;
+  padding: clamp(18px, 3vw, 30px);
+  border: 1.5px solid var(--a20-fb-border-strong);
+  border-radius: var(--radius-lg, 20px);
+  background-color: var(--a20-fb-surface);
+  color: var(--a20-fb-text);
+  box-shadow: var(--dcls-shadow-lg, 0 24px 64px rgba(0, 0, 0, 0.56));
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--a20-fb-scrollbar-thumb) var(--a20-fb-scrollbar-track);
+  transition:
+    transform 0.22s cubic-bezier(0.2, 0, 0, 1),
+    opacity 0.22s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+/* Tự động mở rộng bề ngang sang chuẩn Admin Dashboard khi bảng quản trị mở */
+:root #web-feedback-overlay .web-feedback-dialog.is-admin-expanded,
+:root #web-feedback-overlay .web-feedback-dialog:has(#web-feedback-admin-panel:not([hidden])) {
+  width: min(1060px, 100%);
+}
+
+/* Fallback WebKit scrollbar chuẩn customize-scrollbar-color-and-thickness (không animate scrollbar-color) */
+@supports not (scrollbar-color: auto) {
+  :root #web-feedback-overlay .web-feedback-dialog,
+  :root #web-feedback-overlay .dcls-fb-table-wrap {
+    scrollbar-width: auto;
+  }
+
+  :root #web-feedback-overlay .web-feedback-dialog::-webkit-scrollbar,
+  :root #web-feedback-overlay .dcls-fb-table-wrap::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  :root #web-feedback-overlay .web-feedback-dialog::-webkit-scrollbar-thumb,
+  :root #web-feedback-overlay .dcls-fb-table-wrap::-webkit-scrollbar-thumb {
+    background-color: var(--a20-fb-scrollbar-thumb);
+    border-radius: 9999px;
+  }
+
+  :root #web-feedback-overlay .web-feedback-dialog::-webkit-scrollbar-track,
+  :root #web-feedback-overlay .dcls-fb-table-wrap::-webkit-scrollbar-track {
+    background-color: var(--a20-fb-scrollbar-track);
+  }
+}
+
+/* Header hộp thoại */
+:root #web-feedback-overlay .web-feedback-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3, 12px);
+  margin: calc(-1 * clamp(18px, 3vw, 30px));
+  margin-bottom: var(--space-4, 16px);
+  padding: clamp(16px, 2.4vw, 22px) clamp(18px, 3vw, 30px);
+  background: var(--a20-fb-header-bg);
+  border-bottom: 1px solid var(--a20-fb-border);
+}
+
+.dcls-fb-head-titles {
+  min-inline-size: 0;
+  flex: 1 1 auto;
+}
+
+.dcls-fb-eyebrow {
+  display: inline-block;
+  margin-bottom: 4px;
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--a20-fb-gold);
+}
+
+:root #web-feedback-overlay .web-feedback-head h2 {
+  margin: 0;
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: clamp(1.2rem, 2.4vw, 1.5rem);
+  font-weight: 800;
+  line-height: 1.3;
+  color: var(--a20-fb-accent);
+  text-wrap: balance;
+}
+
+:root #web-feedback-overlay .web-feedback-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  flex: 0 0 44px;
+  padding: 0;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1.5px solid var(--a20-fb-border-strong);
+  background-color: var(--a20-fb-vermilion);
+  color: #FFFDF9;
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    transform 0.18s ease,
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  :root #web-feedback-overlay .web-feedback-close:hover {
+    background-color: var(--a20-fb-vermilion-hover);
+    border-color: var(--a20-fb-accent);
+    transform: scale(1.05);
+  }
+}
+
+:root #web-feedback-overlay .web-feedback-close:focus-visible {
+  outline: 2px solid var(--dcls-focus-ring, var(--a20-fb-gold));
+  outline-offset: 2px;
+}
+
+:root #web-feedback-overlay .web-feedback-intro {
+  margin: 0 0 var(--space-3, 12px);
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--a20-fb-text-sub);
+  text-wrap: pretty;
+}
+
+/* Trạng thái xác thực Firebase (#web-feedback-auth-status) */
+:root #web-feedback-overlay #web-feedback-auth-status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 var(--space-4, 16px);
+  padding: 10px 14px;
+  border-radius: var(--radius-sm, 10px);
+  border: 1px solid var(--a20-fb-border);
+  background-color: var(--a20-fb-surface-elevated);
+  color: var(--a20-fb-text);
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+
+:root #web-feedback-overlay #web-feedback-auth-status a {
+  color: var(--a20-fb-accent);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Biểu mẫu Góp ý (#web-feedback-form) */
+:root #web-feedback-overlay .web-feedback-form label {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 14px 0 6px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--a20-fb-text);
+}
+
+.dcls-fb-char-count {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--a20-fb-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.dcls-fb-char-count.is-near-limit {
+  color: var(--dcls-amber, #D9822B);
+  font-weight: 700;
+}
+
+:root #web-feedback-overlay .web-feedback-form input:not([type="file"]),
+:root #web-feedback-overlay .web-feedback-form select,
+:root #web-feedback-overlay .web-feedback-form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 14px;
+  border: 1.5px solid var(--a20-fb-border);
+  border-radius: var(--radius-sm, 10px);
+  background-color: var(--a20-fb-surface-input);
+  color: var(--a20-fb-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.94rem;
+  line-height: 1.5;
+  transition:
+    border-color 0.18s ease,
+    box-shadow 0.18s ease,
+    background-color 0.18s ease;
+}
+
+/* Chống lỗi chữ trắng trên nền trắng Windows Dark Mode cho <select> & <option> */
+:root #web-feedback-overlay select option {
+  background-color: var(--a20-fb-surface);
+  color: var(--a20-fb-text);
+}
+
+:root #web-feedback-overlay .web-feedback-form textarea {
+  min-height: 132px;
+  resize: vertical;
+}
+
+:root #web-feedback-overlay .web-feedback-form input:focus-visible,
+:root #web-feedback-overlay .web-feedback-form select:focus-visible,
+:root #web-feedback-overlay .web-feedback-form textarea:focus-visible {
+  outline: 2px solid var(--dcls-focus-ring, var(--a20-fb-gold));
+  outline-offset: 1px;
+  border-color: var(--a20-fb-border-strong);
+}
+
+/* Vùng chọn tệp đính kèm Cloudinary (#web-feedback-media) */
+:root #web-feedback-overlay .web-feedback-form input[type="file"] {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 12px;
+  border: 1.5px dashed var(--a20-fb-border-strong);
+  border-radius: var(--radius-sm, 10px);
+  background-color: var(--a20-fb-surface-elevated);
+  color: var(--a20-fb-text-sub);
+  font-size: 0.86rem;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+:root #web-feedback-overlay .web-feedback-form input[type="file"]::file-selector-button {
+  min-height: 34px;
+  margin-inline-end: 12px;
+  padding: 6px 14px;
+  border-radius: var(--radius-xs, 6px);
+  border: 1px solid var(--a20-fb-border-strong);
+  background-color: var(--a20-fb-surface-card);
+  color: var(--a20-fb-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Danh sách chip xem trước tệp đính kèm */
+.dcls-fb-file-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.dcls-fb-file-chips:empty {
+  display: none;
+}
+
+.dcls-fb-file-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+  padding: 5px 10px;
+  border-radius: var(--radius-xs, 6px);
+  border: 1px solid var(--a20-fb-border);
+  background-color: var(--a20-fb-surface-elevated);
+  color: var(--a20-fb-text);
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.dcls-fb-file-chip--warn {
+  border-color: var(--a20-status-new-bd);
+  background-color: var(--a20-status-new-bg);
+  color: var(--a20-status-new-fg);
+}
+
+.dcls-fb-file-chip__name {
+  max-width: 210px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dcls-fb-file-chip__size {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  color: var(--a20-fb-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+:root #web-feedback-overlay .web-feedback-hint,
+:root #web-feedback-overlay .web-feedback-status {
+  margin: 8px 0 0;
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: var(--a20-fb-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+:root #web-feedback-overlay #web-feedback-upload-status:not(:empty) {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm, 10px);
+  border: 1px solid var(--a20-fb-border-strong);
+  background-color: var(--a20-fb-surface-elevated);
+  color: var(--a20-fb-text);
+  font-weight: 600;
+}
+
+/* Thanh tiến trình tải tệp Cloudinary (Compositor GPU scaleX) */
+.dcls-fb-upload-bar {
+  height: 6px;
+  margin-top: 8px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--a20-fb-surface-input);
+  overflow: hidden;
+}
+
+.dcls-fb-upload-bar[hidden] {
+  display: none;
+}
+
+.dcls-fb-upload-bar__fill {
+  width: 100%;
+  height: 100%;
+  transform-origin: 0 50%;
+  transform: scaleX(var(--fb-upload-ratio, 0));
+  background: linear-gradient(90deg, var(--a20-fb-vermilion), var(--a20-fb-gold));
+  transition: transform 0.16s ease-out;
+}
+
+/* Nhóm nút hành động gửi/đóng */
+:root #web-feedback-overlay .web-feedback-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+:root #web-feedback-overlay .web-feedback-actions button,
+:root #web-feedback-overlay .web-feedback-admin-toggle,
+:root #web-feedback-overlay .web-feedback-item button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: var(--radius-sm, 10px);
+  border: 1.5px solid var(--a20-fb-border-strong);
+  background-color: var(--a20-fb-surface-elevated);
+  color: var(--a20-fb-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    transform 0.18s ease,
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+:root #web-feedback-overlay .web-feedback-actions .primary {
+  background-color: var(--a20-fb-vermilion);
+  border-color: var(--a20-fb-gold);
+  color: #FFFDF9;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  :root #web-feedback-overlay .web-feedback-actions button:not(:disabled):hover,
+  :root #web-feedback-overlay .web-feedback-admin-toggle:hover {
+    transform: translateY(-1px);
+    border-color: var(--a20-fb-accent);
+    box-shadow: var(--dcls-shadow-sm, 0 4px 12px rgba(0, 0, 0, 0.24));
+  }
+
+  :root #web-feedback-overlay .web-feedback-actions .primary:not(:disabled):hover {
+    background-color: var(--a20-fb-vermilion-hover);
+    color: #FFFDF9;
+  }
+}
+
+:root #web-feedback-overlay .web-feedback-actions button:focus-visible,
+:root #web-feedback-overlay .web-feedback-admin-toggle:focus-visible {
+  outline: 2px solid var(--dcls-focus-ring, var(--a20-fb-gold));
+  outline-offset: 2px;
+}
+
+:root #web-feedback-overlay .web-feedback-actions button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* --------------------------------------------------------------------------
+   2.2 ENTERPRISE ADMIN DASHBOARD (#web-feedback-admin-area & #web-feedback-admin-panel)
+   -------------------------------------------------------------------------- */
+:root #web-feedback-overlay .web-feedback-admin {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1.5px solid var(--a20-fb-border);
+}
+
+:root #web-feedback-overlay .web-feedback-admin[hidden],
+:root #web-feedback-overlay #web-feedback-admin-panel[hidden] {
+  display: none !important;
+}
+
+:root #web-feedback-overlay .web-feedback-admin-toggle {
+  width: 100%;
+  justify-content: space-between;
+  padding: 12px 18px;
+  background-color: var(--a20-fb-surface-elevated);
+}
+
+.dcls-fb-admin-toggle-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--a20-fb-border-strong);
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.15));
+  color: var(--a20-fb-accent);
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  font-size: 0.76rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+:root #web-feedback-overlay #web-feedback-admin-panel {
+  margin-top: 16px;
+  padding: clamp(14px, 2.2vw, 22px);
+  border-radius: var(--radius-md, 14px);
+  border: 1px solid var(--a20-fb-border);
+  background-color: var(--a20-fb-surface-elevated);
+}
+
+:root #web-feedback-overlay #web-feedback-admin-panel > h3 {
+  margin: 0 0 14px;
+  font-family: var(--font-display, 'Playfair Display', Georgia, serif);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--a20-fb-accent);
+  text-wrap: balance;
+}
+
+/* Dải 4 thẻ KPI thời gian thực (Tabular Numerals) */
+.dcls-fb-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.dcls-fb-kpi-card {
+  min-inline-size: 0;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm, 10px);
+  border: 1px solid var(--a20-fb-border);
+  background-color: var(--a20-fb-surface);
+}
+
+.dcls-fb-kpi-card__label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--a20-fb-text-muted);
+}
+
+.dcls-fb-kpi-card__val {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--a20-fb-text);
+  font-variant-numeric: tabular-nums;
+}
+
+.dcls-fb-kpi-card--new .dcls-fb-kpi-card__val {
+  color: var(--a20-status-new-fg);
+}
+
+.dcls-fb-kpi-card--review .dcls-fb-kpi-card__val {
+  color: var(--a20-status-review-fg);
+}
+
+.dcls-fb-kpi-card--resolved .dcls-fb-kpi-card__val {
+  color: var(--a20-status-resolved-fg);
+}
+
+/* Thanh công cụ Lọc · Tìm kiếm · Chuyển chế độ Bảng/Thẻ · Xuất CSV */
+.dcls-fb-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--a20-fb-border);
+}
+
+.dcls-fb-toolbar__search {
+  flex: 1 1 220px;
+  min-inline-size: 0;
+  min-height: 40px;
+  padding: 8px 12px;
+  border-radius: var(--radius-xs, 6px);
+  border: 1px solid var(--a20-fb-border);
+  background-color: var(--a20-fb-surface-input);
+  color: var(--a20-fb-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.85rem;
+}
+
+.dcls-fb-toolbar__select {
+  min-height: 40px;
+  padding: 8px 12px;
+  border-radius: var(--radius-xs, 6px);
+  border: 1px solid var(--a20-fb-border);
+  background-color: var(--a20-fb-surface-input);
+  color: var(--a20-fb-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.dcls-fb-toolbar__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 8px 12px;
+  border-radius: var(--radius-xs, 6px);
+  border: 1px solid var(--a20-fb-border-strong);
+  background-color: var(--a20-fb-surface);
+  color: var(--a20-fb-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    color 0.18s ease;
+}
+
+.dcls-fb-toolbar__btn[aria-pressed="true"] {
+  background-color: var(--a20-fb-vermilion);
+  border-color: var(--a20-fb-gold);
+  color: #FFFDF9;
+}
+
+.dcls-fb-toolbar__search:focus-visible,
+.dcls-fb-toolbar__select:focus-visible,
+.dcls-fb-toolbar__btn:focus-visible {
+  outline: 2px solid var(--dcls-focus-ring, var(--a20-fb-gold));
+  outline-offset: 2px;
+}
+
+.dcls-fb-filter-summary {
+  margin: 0 0 10px;
+  font-size: 0.8rem;
+  color: var(--a20-fb-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Chế độ Thẻ chi tiết (#web-feedback-admin-list) */
+:root #web-feedback-overlay .web-feedback-admin-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+:root #web-feedback-overlay #web-feedback-admin-panel[data-view-mode="table"] .web-feedback-admin-list {
+  display: none;
+}
+
+:root #web-feedback-overlay .web-feedback-item {
+  position: relative;
+  padding: 16px 18px;
+  border-radius: var(--radius-sm, 10px);
+  border: 1px solid var(--a20-fb-border);
+  border-inline-start: 4px solid var(--a20-fb-gold);
+  background-color: var(--a20-fb-surface-card);
+  color: var(--a20-fb-text);
+  overflow-wrap: break-word;
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.12));
+}
+
+:root #web-feedback-overlay .web-feedback-item[hidden] {
+  display: none !important;
+}
+
+:root #web-feedback-overlay .web-feedback-item[data-status="new"] {
+  border-inline-start-color: var(--a20-status-new-bd);
+}
+
+:root #web-feedback-overlay .web-feedback-item[data-status="reviewing"] {
+  border-inline-start-color: var(--a20-status-review-bd);
+}
+
+:root #web-feedback-overlay .web-feedback-item[data-status="resolved"] {
+  border-inline-start-color: var(--a20-status-resolved-bd);
+}
+
+:root #web-feedback-overlay .web-feedback-item[data-status="dismissed"] {
+  border-inline-start-color: var(--a20-status-dismissed-bd);
+}
+
+.dcls-fb-item-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+:root #web-feedback-overlay .web-feedback-item h3 {
+  margin: 0 0 6px;
+  font-family: var(--font-display, 'Playfair Display', Georgia, serif);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--a20-fb-accent);
+  overflow-wrap: break-word;
+}
+
+.dcls-fb-item-top h3 {
+  margin: 0;
+  flex: 1 1 220px;
+}
+
+/* Huy hiệu trạng thái ngữ nghĩa */
+.dcls-fb-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--a20-status-new-bd);
+  background-color: var(--a20-status-new-bg);
+  color: var(--a20-status-new-fg);
+  font-size: 0.74rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.dcls-fb-status-pill[data-status="reviewing"] {
+  border-color: var(--a20-status-review-bd);
+  background-color: var(--a20-status-review-bg);
+  color: var(--a20-status-review-fg);
+}
+
+.dcls-fb-status-pill[data-status="resolved"] {
+  border-color: var(--a20-status-resolved-bd);
+  background-color: var(--a20-status-resolved-bg);
+  color: var(--a20-status-resolved-fg);
+}
+
+.dcls-fb-status-pill[data-status="dismissed"] {
+  border-color: var(--a20-status-dismissed-bd);
+  background-color: var(--a20-status-dismissed-bg);
+  color: var(--a20-status-dismissed-fg);
+}
+
+:root #web-feedback-overlay .web-feedback-item p {
+  margin: 6px 0;
+  white-space: pre-wrap;
+  line-height: 1.6;
+  color: var(--a20-fb-text);
+  overflow-wrap: break-word;
+}
+
+:root #web-feedback-overlay .web-feedback-item p a {
+  overflow-wrap: anywhere;
+  color: var(--a20-fb-accent);
+}
+
+:root #web-feedback-overlay .web-feedback-item img,
+:root #web-feedback-overlay .web-feedback-item video {
+  display: block;
+  max-inline-size: min(100%, 420px);
+  max-height: 300px;
+  block-size: auto;
+  margin: 10px 0;
+  border-radius: var(--radius-xs, 6px);
+  border: 1px solid var(--a20-fb-border);
+}
+
+:root #web-feedback-overlay .web-feedback-item label {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--a20-fb-text-sub);
+}
+
+:root #web-feedback-overlay .web-feedback-item select {
+  min-height: 40px;
+  padding: 6px 12px;
+  border-radius: var(--radius-xs, 6px);
+  border: 1.5px solid var(--a20-fb-border-strong);
+  background-color: var(--a20-fb-surface-input);
+  color: var(--a20-fb-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+:root #web-feedback-overlay .web-feedback-item select:focus-visible {
+  outline: 2px solid var(--dcls-focus-ring, var(--a20-fb-gold));
+  outline-offset: 2px;
+}
+
+/* Chế độ Bảng Quản Trị Doanh Nghiệp (Modern Web Guidance responsive-table) */
+.dcls-fb-table-wrap {
+  display: none;
+  overflow: auto;
+  max-inline-size: 100%;
+  max-block-size: min(520px, 68dvh);
+  border-radius: var(--radius-sm, 10px);
+  border: 1px solid var(--a20-fb-border);
+  background-color: var(--a20-fb-surface);
+  container: fb-admin-table / inline-size;
+  scrollbar-width: thin;
+  scrollbar-color: var(--a20-fb-scrollbar-thumb) var(--a20-fb-scrollbar-track);
+}
+
+:root #web-feedback-overlay #web-feedback-admin-panel[data-view-mode="table"] .dcls-fb-table-wrap {
+  display: block;
+}
+
+.dcls-fb-table-wrap:focus-visible {
+  outline: 2px solid var(--dcls-focus-ring, var(--a20-fb-gold));
+  outline-offset: 2px;
+}
+
+.dcls-fb-admin-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.84rem;
+  color: var(--a20-fb-text);
+  --col-topic: "Chủ đề";
+  --col-reporter: "Người gửi";
+  --col-date: "Thời gian";
+  --col-status: "Trạng thái";
+}
+
+.dcls-fb-admin-table caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+.dcls-fb-admin-table thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 2;
+}
+
+.dcls-fb-admin-table thead th {
+  padding: 11px 14px;
+  text-align: left;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background-color: var(--a20-fb-surface-elevated);
+  color: var(--a20-fb-accent);
+  border-bottom: 1.5px solid var(--a20-fb-border-strong);
+  white-space: nowrap;
+}
+
+.dcls-fb-admin-table tbody th,
+.dcls-fb-admin-table tbody td {
+  padding: 12px 14px;
+  vertical-align: top;
+  border-bottom: 1px solid var(--a20-fb-border);
+  text-align: left;
+}
+
+.dcls-fb-admin-table tbody th {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 1;
+  min-inline-size: 200px;
+  max-inline-size: 320px;
+  background-color: var(--a20-fb-surface-card);
+  color: var(--a20-fb-text);
+  font-weight: 700;
+}
+
+.dcls-fb-admin-table tbody tr:hover th,
+.dcls-fb-admin-table tbody tr:hover td {
+  background-color: var(--a20-fb-surface-elevated);
+}
+
+.dcls-fb-table-excerpt {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.78rem;
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--a20-fb-text-sub);
+}
+
+.dcls-fb-table-date {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  font-size: 0.78rem;
+  white-space: nowrap;
+  color: var(--a20-fb-text-sub);
+  font-variant-numeric: tabular-nums;
+}
+
+.dcls-fb-table-select {
+  min-height: 38px;
+  padding: 6px 10px;
+  border-radius: var(--radius-xs, 6px);
+  border: 1px solid var(--a20-fb-border-strong);
+  background-color: var(--a20-fb-surface-input);
+  color: var(--a20-fb-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Chuyển hóa Bảng sang Thẻ Xếp Chồng trên Container hẹp (< 640px) */
+@container fb-admin-table (inline-size < 640px) {
+  .dcls-fb-admin-table,
+  .dcls-fb-admin-table thead,
+  .dcls-fb-admin-table tbody,
+  .dcls-fb-admin-table tr,
+  .dcls-fb-admin-table th,
+  .dcls-fb-admin-table td {
+    display: block;
+  }
+
+  .dcls-fb-admin-table thead {
+    display: none;
+  }
+
+  .dcls-fb-admin-table tbody tr {
+    margin: 10px;
+    border: 1px solid var(--a20-fb-border);
+    border-radius: var(--radius-xs, 6px);
+    overflow: hidden;
+  }
+
+  .dcls-fb-admin-table tbody th {
+    position: sticky;
+    inset-block-start: 0;
+    inset-inline-start: auto;
+    max-inline-size: none;
+    background-color: var(--a20-fb-surface-elevated);
+  }
+
+  .dcls-fb-admin-table tbody td::before {
+    font-weight: 700;
+    color: var(--a20-fb-text-muted);
+    margin-inline-end: 6px;
+  }
+
+  .dcls-fb-admin-table tbody td:nth-child(2)::before {
+    content: var(--col-topic) ": ";
+  }
+
+  .dcls-fb-admin-table tbody td:nth-child(3)::before {
+    content: var(--col-reporter) ": ";
+  }
+
+  .dcls-fb-admin-table tbody td:nth-child(4)::before {
+    content: var(--col-date) ": ";
+  }
+
+  .dcls-fb-admin-table tbody td:nth-child(5)::before {
+    content: var(--col-status) ": ";
+  }
+}
+
+/* ==========================================================================
+   3. DẢI HOA VĂN ĐÔNG SƠN KẾT THÚC TRANG & ENTERPRISE MULTI-COLUMN FOOTER
+      (.dcls-dongson-frieze & footer.footer) — T0414–T0417
+   ========================================================================== */
+:root footer.footer {
+  position: relative;
+  padding: 0;
+  border-top: 2px solid var(--a20-fb-border-strong);
+  background: linear-gradient(
+    180deg,
+    var(--a20-footer-bg-top) 0%,
+    var(--a20-footer-bg) 100%
+  );
+  color: var(--a20-footer-text);
+  text-align: left;
+  scroll-margin-top: 84px;
+}
+
+/* Dải hoa văn Trống Đồng Đông Sơn kết thúc trang */
+.dcls-dongson-frieze {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 18px max(20px, env(safe-area-inset-left, 0px)) 14px;
+  background: var(--a20-frieze-bg);
+  border-bottom: 1px solid var(--a20-footer-border);
+  overflow: hidden;
+}
+
+.dcls-dongson-frieze__band {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: min(1180px, 100%);
+  gap: var(--space-4, 16px);
+  color: var(--a20-fb-gold);
+}
+
+.dcls-dongson-frieze__wing {
+  flex: 1 1 auto;
+  height: 22px;
+  min-inline-size: 0;
+  opacity: 0.88;
+}
+
+.dcls-dongson-frieze__wing svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.dcls-dongson-frieze__medallion {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1.5px solid var(--a20-fb-border-strong);
+  background-color: var(--a20-footer-card);
+  color: var(--a20-fb-gold);
+  box-shadow: var(--dcls-shadow-sm, 0 2px 10px rgba(0, 0, 0, 0.2));
+}
+
+.dcls-dongson-frieze__medallion svg {
+  width: 28px;
+  height: 28px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.5;
+}
+
+.dcls-dongson-frieze__motto {
+  margin: 8px 0 0;
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--a20-footer-muted);
+  text-align: center;
+}
+
+/* Fallback khi chưa nâng cấp JS vẫn cân đối đẹp mắt */
+:root footer.footer:not([data-dcls-footer-upgraded="1"]) {
+  padding: 44px 20px;
+  text-align: center;
+}
+
+/* Bố cục Enterprise Multi-Column Footer */
+.dcls-footer-shell {
+  box-sizing: border-box;
+  width: min(1240px, 100%);
+  margin: 0 auto;
+  padding:
+    clamp(36px, 5vw, 56px)
+    max(var(--space-6, 24px), env(safe-area-inset-right, 0px))
+    clamp(28px, 4vw, 40px)
+    max(var(--space-6, 24px), env(safe-area-inset-left, 0px));
+}
+
+.dcls-footer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) repeat(3, minmax(0, 1fr));
+  gap: clamp(24px, 3.5vw, 40px);
+  align-items: start;
+}
+
+.dcls-footer-col {
+  min-inline-size: 0;
+}
+
+:root footer.footer .footer__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 12px;
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: 1.28rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--a20-footer-heading);
+}
+
+:root footer.footer .footer__text {
+  max-inline-size: 42ch;
+  margin: 0 0 14px;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.9rem;
+  line-height: 1.72;
+  color: var(--a20-footer-sub);
+  text-wrap: pretty;
+}
+
+:root footer.footer .footer__divider {
+  display: block;
+  width: 72px;
+  height: 2px;
+  margin: 0 0 16px;
+  background: linear-gradient(90deg, var(--a20-fb-gold), transparent);
+}
+
+.dcls-footer-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.dcls-footer-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--a20-footer-border);
+  background-color: var(--a20-footer-card);
+  color: var(--a20-footer-sub);
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  font-size: 0.72rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.dcls-footer-col__title {
+  margin: 0 0 14px;
+  font-family: var(--font-display, 'Playfair Display', Georgia, serif);
+  font-size: 0.98rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  color: var(--a20-footer-heading);
+}
+
+/* Cột liên kết gốc .footer__links chuyển thành danh sách dọc sang trọng */
+:root footer.footer[data-dcls-footer-upgraded="1"] .footer__links,
+.dcls-footer-nav-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+:root footer.footer .footer__link,
+.dcls-footer-action-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 34px;
+  padding: 4px 0;
+  border: none;
+  background: transparent;
+  color: var(--a20-footer-sub);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.88rem;
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: none;
+  text-align: left;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    color 0.18s ease,
+    transform 0.18s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  :root footer.footer .footer__link:hover,
+  .dcls-footer-action-link:hover {
+    color: var(--a20-footer-heading);
+    transform: translateX(3px);
+  }
+}
+
+:root footer.footer .footer__link:focus-visible,
+.dcls-footer-action-link:focus-visible {
+  outline: 2px solid var(--dcls-focus-ring, var(--a20-fb-gold));
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Nút Góp ý nổi bật trong cột Hỗ trợ của Footer */
+.dcls-footer-feedback-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  margin-bottom: 10px;
+  padding: 10px 16px;
+  border-radius: var(--radius-sm, 10px);
+  border: 1.5px solid var(--a20-fb-border-strong);
+  background-color: var(--a20-fb-vermilion);
+  color: #FFFDF9;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    transform 0.18s ease,
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dcls-footer-feedback-cta:hover {
+    background-color: var(--a20-fb-vermilion-hover);
+    transform: translateY(-1px);
+    box-shadow: var(--dcls-shadow-sm, 0 4px 12px rgba(0, 0, 0, 0.22));
+  }
+}
+
+.dcls-footer-feedback-cta:focus-visible {
+  outline: 2px solid var(--dcls-focus-ring, var(--a20-fb-gold));
+  outline-offset: 2px;
+}
+
+/* Thanh bản quyền & thông tin phiên bản đáy Footer */
+.dcls-footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: clamp(28px, 4vw, 40px);
+  padding:
+    18px
+    0
+    max(8px, env(safe-area-inset-bottom, 0px));
+  border-top: 1px solid var(--a20-footer-border);
+}
+
+:root footer.footer .footer__copy {
+  margin: 0;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--a20-footer-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.dcls-footer-meta {
+  margin: 0;
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  font-size: 0.74rem;
+  color: var(--a20-footer-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+   4. THANH CHẤM ĐỊNH VỊ NHANH BÊN LỀ PHẢI (.dcls-quick-rail) — T0418–T0420
+   Chỉ hiển thị trên màn hình lớn >= 1280px, tuân thủ CSS scroll-target-group
+   ========================================================================== */
+.dcls-quick-rail {
+  display: none;
+}
+
+@media (min-width: 1280px) {
+  .dcls-quick-rail {
+    position: fixed;
+    inset-inline-end: max(18px, env(safe-area-inset-right, 0px));
+    inset-block-start: 50%;
+    transform: translateY(-50%);
+    z-index: calc(var(--z-navbar, 800) - 20);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 7px;
+    border-radius: var(--radius-pill, 9999px);
+    border: 1px solid var(--a20-rail-border);
+    background-color: var(--a20-rail-bg);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: var(--dcls-shadow-md, 0 8px 24px rgba(0, 0, 0, 0.36));
+    /* Modern Web Guidance: scrollspy native CSS marker tracking */
+    scroll-target-group: auto;
+    transition:
+      opacity 0.22s ease,
+      border-color 0.22s ease,
+      background-color 0.22s ease;
+  }
+
+  /* Tự động ẩn thanh chấm khi có bất kỳ modal hoặc hộp thoại nào đang mở */
+  body:has(.antique-modal-overlay.open) .dcls-quick-rail,
+  body:has(.web-feedback-overlay.open) .dcls-quick-rail,
+  body:has(.mobile-notice-overlay.open) .dcls-quick-rail,
+  body:has(dialog[open]) .dcls-quick-rail {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .dcls-quick-rail__link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    min-height: 28px;
+    padding: 0;
+    border-radius: var(--radius-pill, 9999px);
+    text-decoration: none;
+    touch-action: manipulation;
+  }
+
+  .dcls-quick-rail__dot {
+    display: block;
+    width: 9px;
+    height: 9px;
+    border-radius: var(--radius-pill, 9999px);
+    border: 1.5px solid transparent;
+    background-color: var(--a20-rail-dot);
+    transition:
+      transform 0.22s cubic-bezier(0.2, 0, 0, 1),
+      background-color 0.22s ease,
+      border-color 0.22s ease,
+      box-shadow 0.22s ease;
+  }
+
+  /* Nhãn nổi bên trái khi hover hoặc focus bàn phím */
+  .dcls-quick-rail__label {
+    position: absolute;
+    inset-inline-end: calc(100% + 12px);
+    inset-block-start: 50%;
+    transform: translateY(-50%) translateX(6px);
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 12px;
+    border-radius: var(--radius-xs, 6px);
+    border: 1px solid var(--a20-rail-border);
+    background-color: var(--a20-rail-tooltip-bg);
+    color: var(--a20-rail-tooltip-fg);
+    box-shadow: var(--dcls-shadow-md, 0 6px 18px rgba(0, 0, 0, 0.3));
+    font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+    font-size: 0.78rem;
+    font-weight: 600;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition:
+      opacity 0.18s ease,
+      transform 0.18s cubic-bezier(0.2, 0, 0, 1);
+  }
+
+  .dcls-quick-rail__idx {
+    font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--a20-fb-gold);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .dcls-quick-rail__link:hover .dcls-quick-rail__label,
+  .dcls-quick-rail__link:focus-visible .dcls-quick-rail__label {
+    opacity: 1;
+    transform: translateY(-50%) translateX(0);
+  }
+
+  .dcls-quick-rail__link:hover .dcls-quick-rail__dot {
+    transform: scale(1.25);
+    background-color: var(--a20-rail-dot-active);
+  }
+
+  /* Bắt buộc dùng :is() gộp :target-current và .target-current để không gãy selector ở trình duyệt cũ */
+  .dcls-quick-rail__link:is(:target-current, .target-current) .dcls-quick-rail__dot {
+    background-color: var(--a20-rail-dot-active);
+    border-color: var(--a20-rail-tooltip-bg);
+    transform: scaleY(2.1) scaleX(1.15);
+    box-shadow: 0 0 0 4px var(--a20-rail-ring-active);
+  }
+
+  .dcls-quick-rail__link:is(:target-current, .target-current) .dcls-quick-rail__label {
+    font-weight: 700;
+    border-color: var(--a20-fb-border-strong);
+  }
+
+  .dcls-quick-rail__link:focus-visible {
+    outline: 2px solid var(--dcls-focus-ring, var(--a20-fb-gold));
+    outline-offset: 2px;
+  }
+}
+
+/* ==========================================================================
+   5. RESPONSIVE, TOUCH TARGET 44PX (POINTER: COARSE) & REDUCED MOTION
+   ========================================================================== */
+@media (max-width: 960px) {
+  .dcls-footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .dcls-fb-kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 580px) {
+  :root #web-feedback-overlay.web-feedback-overlay {
+    padding-inline: max(10px, env(safe-area-inset-left, 0px));
+  }
+
+  :root #web-feedback-overlay .web-feedback-dialog {
+    max-height: 92dvh;
+    border-radius: var(--radius-md, 14px);
+  }
+
+  :root #web-feedback-overlay .web-feedback-actions {
+    flex-direction: column-reverse;
+  }
+
+  :root #web-feedback-overlay .web-feedback-actions button {
+    width: 100%;
+  }
+
+  .dcls-fb-kpi-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .dcls-footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dcls-footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* Chuẩn WCAG 2.5.5 / Modern Web Guidance: Mục tiêu chạm tối thiểu 44px trên màn hình cảm ứng */
+@media (pointer: coarse) {
+  .dcls-about-btn,
+  :root #web-feedback-overlay .web-feedback-close,
+  :root #web-feedback-overlay .web-feedback-actions button,
+  :root #web-feedback-overlay .web-feedback-admin-toggle,
+  :root #web-feedback-overlay .web-feedback-item select,
+  :root #web-feedback-overlay .web-feedback-item button,
+  .dcls-fb-toolbar__search,
+  .dcls-fb-toolbar__select,
+  .dcls-fb-toolbar__btn,
+  .dcls-fb-table-select,
+  :root footer.footer .footer__link,
+  .dcls-footer-action-link,
+  .dcls-footer-feedback-cta,
+  .dcls-quick-rail__link {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* Tôn trọng tuyệt đối @media (prefers-reduced-motion: reduce) */
+@media (prefers-reduced-motion: reduce) {
+  .dcls-about-stat,
+  .dcls-about-pillar,
+  .dcls-about-btn,
+  :root #web-feedback-overlay .web-feedback-dialog,
+  :root #web-feedback-overlay .web-feedback-close,
+  :root #web-feedback-overlay .web-feedback-form input:not([type="file"]),
+  :root #web-feedback-overlay .web-feedback-form select,
+  :root #web-feedback-overlay .web-feedback-form textarea,
+  :root #web-feedback-overlay .web-feedback-actions button,
+  :root #web-feedback-overlay .web-feedback-admin-toggle,
+  .dcls-fb-upload-bar__fill,
+  .dcls-fb-toolbar__btn,
+  :root footer.footer .footer__link,
+  .dcls-footer-action-link,
+  .dcls-footer-feedback-cta,
+  .dcls-quick-rail,
+  .dcls-quick-rail__dot,
+  .dcls-quick-rail__label {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .dcls-quick-rail,
+  #web-feedback-overlay {
+    display: none !important;
+  }
+}

@@ -1,396 +1,1383 @@
-/* =========================================================================
-   GIAO DIỆN TRỢ LÝ LỊCH SỬ "SỬ QUAN ẢO" (PROMPT 7)
-   Phong cách Cung đình / Thư tịch cổ / Gấm nhung & Đồng cổ
-   ========================================================================= */
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — ENTERPRISE HERITAGE UI DESIGN SYSTEM
+   Module:      Trợ Lý Học Thuật "Sử Quan Ảo" & Side-Sheet Copilot
+   File:        su-quan-ao.css
+   Agent:       A44 (Chuyên gia Thiết kế & Kỹ sư Phần mềm Giao diện)
+   Division:    Mục Chính 5 — Quản lý bởi Tổng Công Trình Sư LEAD-05
+   Task Range:  T0904–T0924
+   --------------------------------------------------------------------------
+   Đặc tả kỹ thuật & Bảo toàn kiến trúc:
+   - Phông chữ chuẩn 4 vai trò: Be Vietnam Pro (--font-ui), Noto Serif
+     (--font-editorial), Playfair Display (--font-display), JetBrains Mono.
+   - Song hành 2 chế độ giao diện đạt chuẩn tương phản WCAG 2.2 AA/AAA:
+     1. Sơn Mài Hoàng Kim (:root, :root[data-theme="dark"], body.theme-muc-co)
+     2. Trúc Thư Giấy Điệp (:root[data-theme="truc-thu"], :root[data-theme="light"],
+        body.theme-truc-thu)
+   - Chế độ Side-Sheet Copilot (.dcls-su-quan-overlay.is-docked-right) neo gọn
+     mép phải màn hình Desktop giúp học sinh vừa đọc bài vừa đối chiếu lời giảng.
+   - Thang xếp lớp chuẩn: --z-copilot (2400) cho cửa sổ Sử Quan Ảo.
+   - Tuân thủ tuyệt đối Modern Web Guidance: 0 transition:all, 0 transition
+     scrollbar-color, bọc ::-webkit-scrollbar trong @supports not (scrollbar-color: auto),
+     overscroll-behavior: contain (không khóa html/body), tabular-nums, cảm ứng >=44px,
+     :focus-visible rõ nét và tôn trọng @media (prefers-reduced-motion: reduce).
+   ========================================================================== */
 
-/* 1. Nút nổi mở Sử Quan Ảo (Floating Action Button) */
+/* --------------------------------------------------------------------------
+   0. HỆ BIẾN CỤC BỘ SỬ QUAN ẢO (--sq-*) ĐỒNG BỘ HỢP ĐỒNG TOKENS (--dcls-*)
+   Mặc định: Sơn Mài Hoàng Kim (Dark Heritage)
+   -------------------------------------------------------------------------- */
+:root,
+:root[data-theme="dark"],
+body.theme-muc-co {
+  --sq-overlay-scrim: var(--dcls-backdrop, rgba(8, 5, 3, 0.78));
+  --sq-modal-bg: var(--dcls-surface-1, #18120E);
+  --sq-modal-bg-image:
+    radial-gradient(120% 65% at 50% 0%, rgba(142, 36, 36, 0.24) 0%, rgba(24, 18, 14, 0) 68%),
+    linear-gradient(180deg, #211610 0%, #150E0A 100%);
+  --sq-modal-border: var(--dcls-border-strong, rgba(212, 175, 55, 0.72));
+  --sq-modal-shadow:
+    0 20px 52px rgba(0, 0, 0, 0.76),
+    0 0 28px rgba(212, 175, 55, 0.16),
+    inset 0 1px 0 rgba(245, 215, 127, 0.18);
+  --sq-dock-shadow:
+    -16px 0 44px rgba(0, 0, 0, 0.64),
+    -1px 0 0 rgba(212, 175, 55, 0.36);
+
+  --sq-header-bg: linear-gradient(135deg, #43130A 0%, #5B180C 52%, #2E0D06 100%);
+  --sq-header-border: var(--dcls-border-gold, rgba(212, 175, 55, 0.42));
+  --sq-title-color: var(--dcls-gold-bright, #F5D77F);
+  --sq-subtitle-color: var(--dcls-text-secondary, #DECBB1);
+  --sq-avatar-bg: radial-gradient(circle at 35% 30%, #3A1208 0%, #180904 100%);
+  --sq-avatar-border: var(--dcls-gold, #D4AF37);
+  --sq-avatar-color: var(--dcls-gold-bright, #F5D77F);
+
+  --sq-ctrl-bg: rgba(24, 14, 9, 0.56);
+  --sq-ctrl-border: rgba(212, 175, 55, 0.38);
+  --sq-ctrl-color: var(--dcls-gold-bright, #F5D77F);
+  --sq-ctrl-hover-bg: rgba(212, 175, 55, 0.2);
+  --sq-ctrl-hover-border: var(--dcls-gold, #D4AF37);
+  --sq-ctrl-active-bg: rgba(212, 175, 55, 0.26);
+
+  --sq-notice-bg: rgba(142, 36, 36, 0.22);
+  --sq-notice-border: rgba(212, 175, 55, 0.22);
+  --sq-notice-text: var(--dcls-text-primary, #F4ECD8);
+  --sq-badge-bg: rgba(212, 175, 55, 0.14);
+  --sq-badge-border: rgba(212, 175, 55, 0.46);
+  --sq-badge-text: var(--dcls-gold-bright, #F5D77F);
+
+  --sq-chips-bar-bg: rgba(15, 10, 7, 0.72);
+  --sq-chips-bar-border: rgba(212, 175, 55, 0.24);
+  --sq-chip-bg: rgba(66, 24, 14, 0.54);
+  --sq-chip-border: rgba(212, 175, 55, 0.36);
+  --sq-chip-text: var(--dcls-text-primary, #F7EEDB);
+  --sq-chip-hover-bg: rgba(142, 36, 36, 0.74);
+  --sq-chip-hover-border: var(--dcls-gold-bright, #F5D77F);
+  --sq-chip-hover-text: #FFFDF9;
+  --sq-context-tag-bg: rgba(212, 175, 55, 0.14);
+  --sq-context-tag-border: rgba(212, 175, 55, 0.38);
+  --sq-context-tag-text: var(--dcls-gold-bright, #F5D77F);
+
+  --sq-body-bg: transparent;
+  --sq-assistant-bg: rgba(34, 23, 17, 0.94);
+  --sq-assistant-border: rgba(212, 175, 55, 0.28);
+  --sq-assistant-accent: var(--dcls-gold, #D4AF37);
+  --sq-assistant-text: var(--dcls-text-primary, #F4ECD8);
+  --sq-user-bg: linear-gradient(135deg, #8B2500 0%, #631606 100%);
+  --sq-user-border: rgba(245, 215, 127, 0.42);
+  --sq-user-text: var(--dcls-text-on-vermilion, #FFFDF9);
+  --sq-source-border: rgba(212, 175, 55, 0.24);
+  --sq-source-text: var(--dcls-gold-bright, #E8C86B);
+
+  --sq-action-btn-bg: rgba(212, 175, 55, 0.12);
+  --sq-action-btn-border: rgba(212, 175, 55, 0.44);
+  --sq-action-btn-text: var(--dcls-gold-bright, #F5D77F);
+  --sq-action-btn-hover-bg: rgba(212, 175, 55, 0.26);
+  --sq-action-btn-hover-text: #FFFDF9;
+
+  --sq-copied-bg: rgba(31, 122, 107, 0.24);
+  --sq-copied-border: #3BA984;
+  --sq-copied-text: #A7DFC3;
+  --sq-failed-bg: rgba(184, 55, 43, 0.24);
+  --sq-failed-border: #E5887E;
+  --sq-failed-text: #FADBD8;
+  --sq-tip-bg: #2C211A;
+  --sq-tip-border: rgba(212, 175, 55, 0.52);
+  --sq-tip-text: #FFFDF9;
+
+  --sq-footer-bg: var(--dcls-surface-inset, #130D0A);
+  --sq-footer-border: rgba(212, 175, 55, 0.28);
+  --sq-input-bg: #1E1510;
+  --sq-input-border: rgba(212, 175, 55, 0.4);
+  --sq-input-text: var(--dcls-text-primary, #F4ECD8);
+  --sq-input-placeholder: var(--dcls-text-muted, #A6947C);
+  --sq-input-focus-border: var(--dcls-gold-bright, #F5D77F);
+  --sq-input-focus-ring: rgba(212, 175, 55, 0.24);
+  --sq-select-option-bg: #1E1510;
+  --sq-select-option-text: #F4ECD8;
+
+  --sq-send-bg: linear-gradient(135deg, #9B281B 0%, #7A1B12 100%);
+  --sq-send-hover-bg: linear-gradient(135deg, #B23021 0%, #8E2424 100%);
+  --sq-send-border: var(--dcls-gold, #D4AF37);
+  --sq-send-text: #FFFDF9;
+
+  --sq-meta-text: var(--dcls-text-muted, #B8A590);
+  --sq-limit-text: #F28B82;
+  --sq-focus-ring: var(--dcls-gold-bright, #F5D77F);
+
+  --sq-scrollbar-thumb: rgba(212, 175, 55, 0.48);
+  --sq-scrollbar-track: rgba(18, 12, 8, 0.42);
+}
+
+/* --------------------------------------------------------------------------
+   CHẾ ĐỘ TRÚC THƯ SÁNG (GIẤY ĐIỆP NGÀ ẤM & MỰC NHO CHU SA — WCAG AA/AAA)
+   Hỗ trợ đồng thời :root[data-theme="truc-thu"], :root[data-theme="light"],
+   và body.theme-truc-thu
+   -------------------------------------------------------------------------- */
+:root[data-theme="truc-thu"],
+:root[data-theme="light"],
+body.theme-truc-thu {
+  --sq-overlay-scrim: var(--dcls-backdrop, rgba(36, 21, 11, 0.52));
+  --sq-modal-bg: var(--dcls-surface-1, #FFFDF9);
+  --sq-modal-bg-image:
+    radial-gradient(120% 60% at 50% 0%, rgba(154, 116, 18, 0.08) 0%, rgba(255, 253, 249, 0) 65%),
+    linear-gradient(180deg, #FFFDF9 0%, #F8F2E4 100%);
+  --sq-modal-border: var(--dcls-vermilion, #8B2500);
+  --sq-modal-shadow:
+    0 20px 48px rgba(60, 32, 14, 0.2),
+    0 2px 10px rgba(139, 37, 0, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  --sq-dock-shadow:
+    -14px 0 38px rgba(60, 32, 14, 0.16),
+    -1px 0 0 rgba(139, 37, 0, 0.25);
+
+  --sq-header-bg: linear-gradient(135deg, #F3E8D2 0%, #FAF4E6 52%, #EFE2C8 100%);
+  --sq-header-border: var(--dcls-border-gold, #C4A466);
+  --sq-title-color: var(--dcls-vermilion, #8B2500);
+  --sq-subtitle-color: var(--dcls-text-secondary, #58402E);
+  --sq-avatar-bg: radial-gradient(circle at 35% 30%, #FFFDF9 0%, #F2E6CE 100%);
+  --sq-avatar-border: var(--dcls-vermilion, #8B2500);
+  --sq-avatar-color: var(--dcls-vermilion, #8B2500);
+
+  --sq-ctrl-bg: #FFFDF9;
+  --sq-ctrl-border: #C4A466;
+  --sq-ctrl-color: #7A1F00;
+  --sq-ctrl-hover-bg: #8B2500;
+  --sq-ctrl-hover-border: #8B2500;
+  --sq-ctrl-active-bg: rgba(139, 37, 0, 0.12);
+
+  --sq-notice-bg: rgba(139, 37, 0, 0.07);
+  --sq-notice-border: var(--dcls-border-default, #D8C7A8);
+  --sq-notice-text: var(--dcls-text-secondary, #4A3222);
+  --sq-badge-bg: #FFFDF9;
+  --sq-badge-border: #C4A466;
+  --sq-badge-text: #8B2500;
+
+  --sq-chips-bar-bg: #F4EDE0;
+  --sq-chips-bar-border: #D8C7A8;
+  --sq-chip-bg: #FFFDF9;
+  --sq-chip-border: #C9B38C;
+  --sq-chip-text: var(--dcls-text-primary, #24150B);
+  --sq-chip-hover-bg: #8B2500;
+  --sq-chip-hover-border: #8B2500;
+  --sq-chip-hover-text: #FFFDF9;
+  --sq-context-tag-bg: rgba(139, 37, 0, 0.09);
+  --sq-context-tag-border: rgba(139, 37, 0, 0.28);
+  --sq-context-tag-text: #7A1F00;
+
+  --sq-body-bg: #FAF5EA;
+  --sq-assistant-bg: #FFFDF9;
+  --sq-assistant-border: #D8C7A8;
+  --sq-assistant-accent: #9A7412;
+  --sq-assistant-text: var(--dcls-text-primary, #24150B);
+  --sq-user-bg: linear-gradient(135deg, #8B2500 0%, #6E1B00 100%);
+  --sq-user-border: #7A1F00;
+  --sq-user-text: #FFFDF9;
+  --sq-source-border: #DFCFAE;
+  --sq-source-text: #7A1F00;
+
+  --sq-action-btn-bg: rgba(139, 37, 0, 0.07);
+  --sq-action-btn-border: rgba(139, 37, 0, 0.36);
+  --sq-action-btn-text: #7A1F00;
+  --sq-action-btn-hover-bg: #8B2500;
+  --sq-action-btn-hover-text: #FFFDF9;
+
+  --sq-copied-bg: #EDF9F5;
+  --sq-copied-border: #196F3D;
+  --sq-copied-text: #145332;
+  --sq-failed-bg: #FDF2F0;
+  --sq-failed-border: #A93226;
+  --sq-failed-text: #7B1E1E;
+  --sq-tip-bg: #24150B;
+  --sq-tip-border: #9A7412;
+  --sq-tip-text: #FFFDF9;
+
+  --sq-footer-bg: #F3ECE0;
+  --sq-footer-border: #D8C7A8;
+  --sq-input-bg: #FFFDF9;
+  --sq-input-border: #BEA67E;
+  --sq-input-text: var(--dcls-text-primary, #24150B);
+  --sq-input-placeholder: #785E49;
+  --sq-input-focus-border: #8B2500;
+  --sq-input-focus-ring: rgba(139, 37, 0, 0.16);
+  --sq-select-option-bg: #FFFDF9;
+  --sq-select-option-text: #24150B;
+
+  --sq-send-bg: linear-gradient(135deg, #8B2500 0%, #A93226 100%);
+  --sq-send-hover-bg: linear-gradient(135deg, #741E00 0%, #8E2424 100%);
+  --sq-send-border: #9A7412;
+  --sq-send-text: #FFFDF9;
+
+  --sq-meta-text: var(--dcls-text-muted, #634835);
+  --sq-limit-text: #A93226;
+  --sq-focus-ring: var(--dcls-vermilion, #8B2500);
+
+  --sq-scrollbar-thumb: #9E825E;
+  --sq-scrollbar-track: #ECE2CF;
+}
+
+/* ==========================================================================
+   1. NÚT NỔI MỞ SỬ QUAN ẢO — ẤN TRIỆN HOÀNG KIM (.dcls-su-quan-float-btn)
+   ========================================================================== */
 .dcls-su-quan-float-btn {
+  box-sizing: border-box;
   position: fixed;
-  bottom: 88px;
-  right: 24px;
-  z-index: 99998;
-  width: 54px;
-  height: 54px;
-  border-radius: 50%;
-  background: radial-gradient(circle at 35% 35%, #8B2500, #4A0E02, #240501);
-  border: 2px solid #D4AF37;
-  color: #FFEAA7;
-  display: flex;
+  bottom: var(--dcls-su-quan-bottom, 88px);
+  right: var(--dcls-dock-edge-right, 24px);
+  z-index: calc(var(--z-popover, 1200) - 10);
+  width: 56px;
+  height: 56px;
+  min-width: 48px;
+  min-height: 48px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: #6B1A0C;
+  background-image:
+    radial-gradient(circle at 32% 28%, rgba(245, 215, 127, 0.24) 0%, rgba(245, 215, 127, 0) 48%),
+    radial-gradient(circle at 38% 35%, #9B2816 0%, #581206 58%, #260602 100%);
+  border: 2px solid var(--dcls-gold, #D4AF37);
+  color: var(--dcls-gold-bright, #F5D77F);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.5rem;
+  font-size: 1.45rem;
+  line-height: 1;
   cursor: pointer;
-  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.5), 0 0 12px rgba(212, 175, 55, 0.4);
-  transition: transform 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.25s ease;
   user-select: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  box-shadow:
+    inset 0 1px 1px rgba(255, 248, 220, 0.32),
+    0 8px 22px rgba(0, 0, 0, 0.52),
+    0 0 16px rgba(212, 175, 55, 0.28);
+  transition-property: transform, opacity, bottom, background-color, border-color, color, box-shadow;
+  transition-duration: 0.24s;
+  transition-timing-function: var(--ease-spring, cubic-bezier(0.175, 0.885, 0.32, 1.275));
 }
+
+/* Vòng viền đồng Đông Sơn nội tâm tinh xảo */
+.dcls-su-quan-float-btn::before {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border-radius: inherit;
+  border: 1px dashed rgba(245, 215, 127, 0.36);
+  pointer-events: none;
+}
+
 .dcls-su-quan-float-btn:hover {
-  transform: scale(1.1) translateY(-2px);
-  box-shadow: 0 6px 24px rgba(212, 175, 55, 0.6);
+  transform: translateY(-3px) scale(1.06);
+  border-color: var(--dcls-gold-bright, #F5D77F);
+  box-shadow:
+    inset 0 1px 2px rgba(255, 248, 220, 0.45),
+    0 12px 28px rgba(0, 0, 0, 0.58),
+    0 0 22px rgba(212, 175, 55, 0.48);
 }
+
 .dcls-su-quan-float-btn:active {
-  transform: scale(0.95);
+  transform: translateY(0) scale(0.96);
 }
+
+/* Tự động ẩn nhẹ nút nổi khi cửa sổ Sử Quan Ảo đang mở để không che góc phải Side-Sheet */
+body:has(#dcls-su-quan-modal-overlay.open) .dcls-su-quan-float-btn {
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(0.88);
+}
+
 .dcls-su-quan-float-badge {
   position: absolute;
   top: -4px;
-  right: -4px;
-  background: #B22222;
-  color: #FFF;
-  font-size: 0.65rem;
-  font-weight: 800;
+  right: -5px;
+  background-color: #9E231B;
+  background-image: linear-gradient(135deg, #B83227 0%, #7F1912 100%);
+  color: #FFFDF9;
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: 0.68rem;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
   padding: 2px 6px;
-  border-radius: 10px;
-  border: 1px solid #D4AF37;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1.5px solid var(--dcls-gold, #D4AF37);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.42);
+  pointer-events: none;
 }
 
-/* 2. Modal Overlay */
+:root[data-theme="truc-thu"] .dcls-su-quan-float-btn,
+:root[data-theme="light"] .dcls-su-quan-float-btn,
+body.theme-truc-thu .dcls-su-quan-float-btn {
+  background-color: #8B2500;
+  background-image:
+    radial-gradient(circle at 32% 28%, rgba(255, 243, 214, 0.28) 0%, rgba(255, 243, 214, 0) 48%),
+    radial-gradient(circle at 38% 35%, #AE3526 0%, #8B2500 62%, #591400 100%);
+  border-color: #D4AF37;
+  color: #FFFDF9;
+  box-shadow:
+    inset 0 1px 1px rgba(255, 253, 249, 0.4),
+    0 8px 22px rgba(139, 37, 0, 0.32),
+    0 2px 8px rgba(60, 32, 14, 0.18);
+}
+
+:root[data-theme="truc-thu"] .dcls-su-quan-float-badge,
+:root[data-theme="light"] .dcls-su-quan-float-badge,
+body.theme-truc-thu .dcls-su-quan-float-badge {
+  background-color: #FFFDF9;
+  background-image: none;
+  color: #8B2500;
+  border-color: #9A7412;
+  box-shadow: 0 2px 6px rgba(60, 32, 14, 0.2);
+}
+
+/* ==========================================================================
+   2. LỚP PHỦ OVERLAY & KHUNG CỬA SỔ SỬ QUAN ẢO (--z-copilot: 2400)
+   ========================================================================== */
 .dcls-su-quan-overlay {
+  box-sizing: border-box;
   position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: rgba(8, 4, 2, 0.78);
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
-  z-index: 99999;
+  inset: 0;
+  background-color: var(--sq-overlay-scrim);
+  backdrop-filter: blur(var(--blur-sm, 8px));
+  -webkit-backdrop-filter: blur(var(--blur-sm, 8px));
+  z-index: var(--z-copilot, 2400);
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 16px;
+  padding: var(--space-4, 16px);
   opacity: 0;
   visibility: hidden;
-  transition: opacity 0.3s ease, visibility 0.3s ease;
+  pointer-events: none;
+  overscroll-behavior: contain;
+  transition-property: opacity, visibility, background-color;
+  transition-duration: 0.26s;
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1));
 }
+
 .dcls-su-quan-overlay.open {
   opacity: 1;
   visibility: visible;
+  pointer-events: auto;
 }
 
-/* 3. Modal Box */
 .dcls-su-quan-modal {
+  box-sizing: border-box;
   width: 100%;
-  max-width: 640px;
-  max-height: 86vh;
-  background: #140904;
-  background-image: radial-gradient(circle at 50% 0%, #2A1005 0%, #140904 70%);
-  border: 2px solid #D4AF37;
-  border-radius: 16px;
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.8), 0 0 30px rgba(212, 175, 55, 0.2);
+  max-width: 660px;
+  max-height: min(88vh, 840px);
+  max-height: min(88dvh, 840px);
+  background-color: var(--sq-modal-bg);
+  background-image: var(--sq-modal-bg-image);
+  border: 1.5px solid var(--sq-modal-border);
+  border-radius: var(--radius-lg, 20px);
+  box-shadow: var(--sq-modal-shadow);
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  animation: dclsModalZoom 0.25s ease-out;
-  color: #FFF8DC;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Serif", serif;
+  overscroll-behavior: contain;
+  color: var(--sq-assistant-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  transform: translateY(8px) scale(0.96);
+  transition-property: transform, opacity, background-color, border-color, box-shadow;
+  transition-duration: 0.26s;
+  transition-timing-function: var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1));
 }
 
-@keyframes dclsModalZoom {
-  from { transform: scale(0.92); opacity: 0; }
-  to { transform: scale(1); opacity: 1; }
+.dcls-su-quan-overlay.open .dcls-su-quan-modal {
+  transform: translateY(0) scale(1);
 }
 
-/* 4. Modal Header */
+/* Định nghĩa tường minh chế độ Trúc Thư Sáng cho .dcls-su-quan-modal
+   đảm bảo thanh nhã tuyệt đối dù nạp kèm hay độc lập với theme-truc-thu.css */
+:root[data-theme="truc-thu"] .dcls-su-quan-modal,
+:root[data-theme="light"] .dcls-su-quan-modal,
+body.theme-truc-thu .dcls-su-quan-modal {
+  background-color: var(--sq-modal-bg) !important;
+  background-image: var(--sq-modal-bg-image) !important;
+  border-color: var(--sq-modal-border) !important;
+  color: var(--sq-assistant-text) !important;
+  box-shadow: var(--sq-modal-shadow) !important;
+}
+
+/* ==========================================================================
+   3. CHẾ ĐỘ SIDE-SHEET COPILOT NEO MÉP PHẢI DESKTOP
+      (.dcls-su-quan-overlay.is-docked-right)
+   Không phủ mờ màn hình trái — cho phép học sinh cuộn đọc bài & đối chiếu song song
+   ========================================================================== */
+@media (min-width: 768px) {
+  :root .dcls-su-quan-overlay.is-docked-right,
+  :root[data-theme="truc-thu"] .dcls-su-quan-overlay.is-docked-right,
+  :root[data-theme="light"] .dcls-su-quan-overlay.is-docked-right,
+  body.theme-truc-thu .dcls-su-quan-overlay.is-docked-right {
+    background: transparent !important;
+    background-color: transparent !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    justify-content: flex-end;
+    align-items: stretch;
+    padding: 0;
+    pointer-events: none;
+    overscroll-behavior: auto;
+    transition-property: opacity, visibility;
+  }
+
+  .dcls-su-quan-overlay.is-docked-right .dcls-su-quan-modal {
+    width: min(440px, 40vw);
+    min-width: 360px;
+    max-width: 460px;
+    height: 100vh;
+    height: 100dvh;
+    max-height: 100vh;
+    max-height: 100dvh;
+    margin: 0;
+    border-radius: var(--radius-lg, 20px) 0 0 var(--radius-lg, 20px);
+    border-right-width: 0;
+    border-top-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 2px;
+    box-shadow: var(--sq-dock-shadow) !important;
+    pointer-events: none;
+    transform: translateX(104%);
+    transition-property: transform, opacity, background-color, border-color, box-shadow;
+    transition-duration: 0.28s;
+    transition-timing-function: var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1));
+  }
+
+  .dcls-su-quan-overlay.is-docked-right.open .dcls-su-quan-modal {
+    pointer-events: auto;
+    transform: translateX(0);
+  }
+
+  .dcls-su-quan-overlay.is-docked-right .dcls-sq-header {
+    padding: 12px 14px;
+  }
+
+  .dcls-su-quan-overlay.is-docked-right .dcls-sq-header h3 {
+    font-size: 1.04rem;
+  }
+
+  .dcls-su-quan-overlay.is-docked-right .dcls-sq-header-sub {
+    font-size: 0.72rem;
+  }
+
+  .dcls-su-quan-overlay.is-docked-right .dcls-sq-msg {
+    max-width: 93%;
+  }
+
+  .dcls-su-quan-overlay.is-docked-right .dcls-sq-model-controls {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .dcls-su-quan-overlay.is-docked-right .dcls-sq-footer {
+    padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* ==========================================================================
+   4. THANH TIÊU ĐỀ CUNG ĐÌNH & CỤM NÚT ĐIỀU KHIỂN COPILOT (.dcls-sq-header)
+   ========================================================================== */
 .dcls-sq-header {
   padding: 14px 18px;
-  background: linear-gradient(90deg, #3A1006, #5A1608, #3A1006);
-  border-bottom: 1.5px solid rgba(212, 175, 55, 0.4);
+  background-image: var(--sq-header-bg);
+  border-bottom: 1px solid var(--sq-header-border);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: var(--space-3, 12px);
+  flex-shrink: 0;
 }
+
 .dcls-sq-header-titles {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 11px;
+  min-width: 0;
+  flex: 1;
 }
+
 .dcls-sq-avatar {
   width: 40px;
   height: 40px;
-  border-radius: 50%;
-  background: #1A0802;
-  border: 1.5px solid #D4AF37;
-  display: flex;
+  border-radius: var(--radius-pill, 9999px);
+  background-image: var(--sq-avatar-bg);
+  border: 1.5px solid var(--sq-avatar-border);
+  color: var(--sq-avatar-color);
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.3rem;
-  box-shadow: 0 0 8px rgba(212, 175, 55, 0.3);
+  font-size: 1.25rem;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.22);
 }
+
 .dcls-sq-header h3 {
   margin: 0;
-  font-size: 1.15rem;
-  color: #FFEAA7;
-  font-family: 'Playfair Display', 'Noto Serif', Georgia, serif;
-  letter-spacing: 0.5px;
+  font-size: 1.12rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--sq-title-color);
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  letter-spacing: 0.015em;
+  text-wrap: balance;
 }
+
 .dcls-sq-header-sub {
   font-size: 0.76rem;
-  color: rgba(232, 213, 176, 0.8);
+  line-height: 1.38;
+  color: var(--sq-subtitle-color);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
   margin-top: 2px;
 }
-.dcls-sq-close-btn {
-  background: transparent;
-  border: 1px solid rgba(212, 175, 55, 0.3);
-  color: #FFEAA7;
-  font-size: 1.1rem;
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: all 0.2s ease;
-}
-.dcls-sq-close-btn:hover {
-  background: rgba(212, 175, 55, 0.2);
-  border-color: #D4AF37;
-  transform: rotate(90deg);
-}
 
-/* 5. Policy Notice Bar */
-.dcls-sq-notice {
-  background: rgba(139, 37, 0, 0.25);
-  border-bottom: 1px solid rgba(212, 175, 55, 0.2);
-  padding: 8px 16px;
-  font-size: 0.76rem;
-  color: #E8D5B0;
-  display: flex;
+.dcls-sq-header-actions {
+  display: inline-flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-}
-.dcls-sq-notice-badge {
-  background: rgba(212, 175, 55, 0.15);
-  border: 1px solid rgba(212, 175, 55, 0.4);
-  color: #FFEAA7;
-  padding: 2px 8px;
-  border-radius: 12px;
-  font-size: 0.7rem;
-  white-space: nowrap;
-}
-
-/* 6. Suggestions Chips */
-.dcls-sq-suggestions {
-  padding: 10px 16px;
-  background: rgba(10, 5, 2, 0.6);
-  border-bottom: 1px dashed rgba(212, 175, 55, 0.25);
-  display: flex;
-  gap: 8px;
-  overflow-x: auto;
-  white-space: nowrap;
-  scrollbar-width: thin;
-}
-.dcls-sq-chip {
-  background: rgba(74, 18, 8, 0.45);
-  border: 1px solid rgba(212, 175, 55, 0.35);
-  color: #FFEAA7;
-  font-size: 0.78rem;
-  padding: 5px 12px;
-  border-radius: 16px;
-  cursor: pointer;
-  transition: all 0.2s ease;
+  gap: var(--space-2, 8px);
   flex-shrink: 0;
 }
-.dcls-sq-chip:hover {
-  background: rgba(139, 37, 0, 0.6);
-  border-color: #D4AF37;
+
+/* Nút chuyển đổi chế độ « Neo cạnh bên ⇄ Giữa màn hình » */
+.dcls-sq-dock-btn {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 5px 11px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--sq-ctrl-bg);
+  border: 1px solid var(--sq-ctrl-border);
+  color: var(--sq-ctrl-color);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition-property: transform, background-color, border-color, color, box-shadow;
+  transition-duration: 0.18s;
+  transition-timing-function: ease-out;
+}
+
+.dcls-sq-dock-btn:hover {
+  background-color: var(--sq-ctrl-hover-bg);
+  border-color: var(--sq-ctrl-hover-border);
+  color: #FFFDF9;
   transform: translateY(-1px);
 }
 
-/* 7. Chat Message Log */
+.dcls-sq-dock-btn[aria-pressed="true"] {
+  background-color: var(--sq-ctrl-active-bg);
+  border-color: var(--sq-ctrl-hover-border);
+}
+
+:root[data-theme="truc-thu"] .dcls-sq-dock-btn[aria-pressed="true"],
+:root[data-theme="light"] .dcls-sq-dock-btn[aria-pressed="true"],
+body.theme-truc-thu .dcls-sq-dock-btn[aria-pressed="true"] {
+  color: #8B2500;
+}
+
+:root[data-theme="truc-thu"] .dcls-sq-dock-btn:hover,
+:root[data-theme="light"] .dcls-sq-dock-btn:hover,
+body.theme-truc-thu .dcls-sq-dock-btn:hover {
+  background-color: #8B2500;
+  border-color: #8B2500;
+  color: #FFFDF9;
+}
+
+.dcls-sq-dock-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  height: 15px;
+  flex: none;
+  pointer-events: none;
+}
+
+.dcls-sq-dock-icon svg {
+  width: 15px;
+  height: 15px;
+  display: block;
+}
+
+.dcls-sq-close-btn {
+  box-sizing: border-box;
+  position: relative;
+  background-color: var(--sq-ctrl-bg);
+  border: 1px solid var(--sq-ctrl-border);
+  color: var(--sq-ctrl-color);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 1rem;
+  line-height: 1;
+  width: 34px;
+  height: 34px;
+  min-width: 34px;
+  min-height: 34px;
+  border-radius: var(--radius-pill, 9999px);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition-property: transform, background-color, border-color, color, box-shadow;
+  transition-duration: 0.2s;
+  transition-timing-function: ease-out;
+}
+
+.dcls-sq-close-btn:hover {
+  background-color: var(--sq-ctrl-hover-bg);
+  border-color: var(--sq-ctrl-hover-border);
+  color: #FFFDF9;
+  transform: scale(1.06);
+}
+
+.dcls-sq-close-btn:active {
+  transform: scale(0.95);
+}
+
+/* ==========================================================================
+   5. THANH HIẾN CHƯƠNG HỌC THUẬT & BỘ ĐẾM LƯỢT HỎI (.dcls-sq-notice)
+   ========================================================================== */
+.dcls-sq-notice {
+  background-color: var(--sq-notice-bg);
+  border-bottom: 1px solid var(--sq-notice-border);
+  padding: 8px 16px;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.76rem;
+  line-height: 1.4;
+  color: var(--sq-notice-text);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2, 8px);
+  flex-shrink: 0;
+}
+
+.dcls-sq-notice-badge,
+#dcls-sq-quota-badge {
+  background-color: var(--sq-badge-bg);
+  border: 1px solid var(--sq-badge-border);
+  color: var(--sq-badge-text);
+  padding: 3px 9px;
+  border-radius: var(--radius-pill, 9999px);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.72rem;
+  font-weight: 600;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* ==========================================================================
+   6. DẢI CHIP GỢI Ý THÔNG MINH THEO NGỮ CẢNH (.dcls-sq-suggestions)
+   ========================================================================== */
+.dcls-sq-suggestions {
+  padding: 9px 16px;
+  background-color: var(--sq-chips-bar-bg);
+  border-bottom: 1px dashed var(--sq-chips-bar-border);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  overflow-x: auto;
+  white-space: nowrap;
+  flex-shrink: 0;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--sq-scrollbar-thumb) var(--sq-scrollbar-track);
+}
+
+/* Nhãn bối cảnh trang hiện tại (do su-quan-copilot.js chèn đầu thanh chip) */
+.dcls-sq-context-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 9px;
+  border-radius: var(--radius-xs, 6px);
+  background-color: var(--sq-context-tag-bg);
+  border: 1px solid var(--sq-context-tag-border);
+  color: var(--sq-context-tag-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  flex-shrink: 0;
+  user-select: none;
+}
+
+.dcls-sq-chip {
+  box-sizing: border-box;
+  background-color: var(--sq-chip-bg);
+  border: 1px solid var(--sq-chip-border);
+  color: var(--sq-chip-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.78rem;
+  font-weight: 500;
+  line-height: 1.3;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill, 9999px);
+  cursor: pointer;
+  flex-shrink: 0;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition-property: transform, background-color, border-color, color, box-shadow;
+  transition-duration: 0.18s;
+  transition-timing-function: ease-out;
+}
+
+.dcls-sq-chip:hover {
+  background-color: var(--sq-chip-hover-bg);
+  border-color: var(--sq-chip-hover-border);
+  color: var(--sq-chip-hover-text);
+  transform: translateY(-1px);
+}
+
+.dcls-sq-chip:active {
+  transform: translateY(0) scale(0.98);
+}
+
+/* ==========================================================================
+   7. LUỒNG ĐỐI THOẠI SỬ GIA & NÚT SAO CHÉP CÂU TRẢ LỜI (.dcls-sq-body)
+   ========================================================================== */
 .dcls-sq-body {
   flex: 1;
-  padding: 16px;
+  padding: var(--space-4, 16px);
+  background-color: var(--sq-body-bg);
   overflow-y: auto;
   display: flex;
   flex-direction: column;
   gap: 14px;
-  min-height: 240px;
+  min-height: 220px;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--sq-scrollbar-thumb) var(--sq-scrollbar-track);
 }
+
 .dcls-sq-msg {
   display: flex;
   gap: 10px;
-  max-width: 88%;
+  max-width: 89%;
 }
+
 .dcls-sq-msg.user {
   align-self: flex-end;
   flex-direction: row-reverse;
 }
+
 .dcls-sq-msg.assistant {
   align-self: flex-start;
 }
+
 .dcls-sq-msg-avatar {
   width: 32px;
   height: 32px;
-  border-radius: 50%;
-  background: #240702;
-  border: 1px solid #D4AF37;
-  display: flex;
+  border-radius: var(--radius-pill, 9999px);
+  background-image: var(--sq-avatar-bg);
+  border: 1px solid var(--sq-avatar-border);
+  color: var(--sq-avatar-color);
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 1rem;
+  font-size: 0.96rem;
   flex-shrink: 0;
 }
+
 .dcls-sq-msg-bubble {
-  padding: 10px 14px;
-  border-radius: 12px;
-  font-size: 0.88rem;
-  line-height: 1.55;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  padding: 11px 15px;
+  border-radius: var(--radius-md, 14px);
+  font-size: 0.9rem;
+  line-height: 1.65;
+  overflow-wrap: break-word;
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.18));
 }
+
 .dcls-sq-msg.user .dcls-sq-msg-bubble {
-  background: linear-gradient(135deg, #7B1E05, #5A1202);
-  color: #FFFDF8;
-  border: 1px solid rgba(212, 175, 55, 0.4);
-  border-top-right-radius: 2px;
+  background-image: var(--sq-user-bg);
+  color: var(--sq-user-text);
+  border: 1px solid var(--sq-user-border);
+  border-top-right-radius: 3px;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  line-height: 1.55;
 }
+
+/* Lời giảng học thuật của Sử Quan dùng Noto Serif chuẩn biên tập lịch sử */
 .dcls-sq-msg.assistant .dcls-sq-msg-bubble {
-  background: rgba(30, 14, 8, 0.9);
-  color: #FFF8DC;
-  border: 1px solid rgba(212, 175, 55, 0.3);
-  border-top-left-radius: 2px;
+  background-color: var(--sq-assistant-bg);
+  color: var(--sq-assistant-text);
+  border: 1px solid var(--sq-assistant-border);
+  border-left: 3px solid var(--sq-assistant-accent);
+  border-top-left-radius: 3px;
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  line-height: 1.68;
 }
+
 .dcls-sq-msg.assistant .dcls-sq-msg-bubble p {
   margin: 0 0 8px 0;
 }
+
 .dcls-sq-msg.assistant .dcls-sq-msg-bubble p:last-child {
   margin-bottom: 0;
 }
+
+.dcls-sq-prose p:last-child {
+  margin-bottom: 0;
+}
+
 .dcls-sq-msg-source {
-  margin-top: 8px;
-  padding-top: 6px;
-  border-top: 1px dashed rgba(212, 175, 55, 0.25);
-  font-size: 0.74rem;
-  color: #D4AF37;
+  margin-top: 9px;
+  padding-top: 7px;
+  border-top: 1px dashed var(--sq-source-border);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.75rem;
+  line-height: 1.42;
+  color: var(--sq-source-text);
   font-style: italic;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 6px;
 }
+
 .dcls-sq-actions-row {
-  margin-top: 8px;
+  margin-top: 9px;
   display: flex;
-  gap: 6px;
+  align-items: center;
+  gap: 7px;
   flex-wrap: wrap;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
 }
+
 .dcls-sq-link-btn {
-  background: rgba(212, 175, 55, 0.15);
-  border: 1px solid #D4AF37;
-  color: #FFEAA7;
-  font-size: 0.74rem;
-  padding: 3px 8px;
-  border-radius: 4px;
+  box-sizing: border-box;
+  background-color: var(--sq-action-btn-bg);
+  border: 1px solid var(--sq-action-btn-border);
+  color: var(--sq-action-btn-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.3;
+  min-inline-size: 28px;
+  min-block-size: 28px;
+  padding: 4px 10px;
+  border-radius: var(--radius-xs, 6px);
   cursor: pointer;
   text-decoration: none;
   display: inline-flex;
   align-items: center;
-  gap: 4px;
-  transition: background 0.2s;
-}
-.dcls-sq-link-btn:hover {
-  background: rgba(212, 175, 55, 0.35);
+  gap: 5px;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition-property: background-color, border-color, color, transform;
+  transition-duration: 0.18s;
+  transition-timing-function: ease-out;
 }
 
-/* Typing / Loading Animation */
+.dcls-sq-link-btn:hover {
+  background-color: var(--sq-action-btn-hover-bg);
+  color: var(--sq-action-btn-hover-text);
+  transform: translateY(-1px);
+}
+
+/* Nút « Sao chép câu trả lời » chuẩn modern-web-guidance: copy-button
+   Live region .dcls-sq-copy-tip đặt ngoài button, ẩn/hiện bằng opacity */
+.dcls-sq-copy-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  margin-inline-start: auto;
+}
+
+.dcls-sq-copy-btn {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-inline-size: 28px;
+  min-block-size: 28px;
+  padding: 4px 10px;
+  border-radius: var(--radius-xs, 6px);
+  background-color: var(--sq-action-btn-bg);
+  border: 1px solid var(--sq-action-btn-border);
+  color: var(--sq-action-btn-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.74rem;
+  font-weight: 600;
+  line-height: 1.3;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition-property: background-color, border-color, color, transform;
+  transition-duration: 0.18s;
+  transition-timing-function: ease-out;
+}
+
+.dcls-sq-copy-btn:hover {
+  background-color: var(--sq-action-btn-hover-bg);
+  color: var(--sq-action-btn-hover-text);
+  transform: translateY(-1px);
+}
+
+.dcls-sq-copy-btn:active {
+  transform: translateY(0) scale(0.97);
+}
+
+.dcls-sq-copy-btn[data-copied] {
+  background-color: var(--sq-copied-bg);
+  border-color: var(--sq-copied-border);
+  color: var(--sq-copied-text);
+}
+
+.dcls-sq-copy-btn[data-failed] {
+  background-color: var(--sq-failed-bg);
+  border-color: var(--sq-failed-border);
+  color: var(--sq-failed-text);
+}
+
+.dcls-sq-copy-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  flex: none;
+  pointer-events: none;
+}
+
+.dcls-sq-copy-icon svg {
+  width: 14px;
+  height: 14px;
+  display: block;
+}
+
+/* Bong bóng trạng thái role="status" (KHÔNG dùng display:none / visibility:hidden) */
+.dcls-sq-copy-tip {
+  position: absolute;
+  inset-block-end: calc(100% + 6px);
+  inset-inline-end: 0;
+  padding: 3px 8px;
+  border-radius: var(--radius-xs, 6px);
+  background-color: var(--sq-tip-bg);
+  border: 1px solid var(--sq-tip-border);
+  color: var(--sq-tip-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1.3;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
+  opacity: 0;
+  transform: translateY(3px);
+  pointer-events: none;
+  transition-property: opacity, transform;
+  transition-duration: 0.16s;
+  transition-timing-function: ease-out;
+}
+
+.dcls-sq-copy-btn[data-copied] + .dcls-sq-copy-tip,
+.dcls-sq-copy-btn[data-failed] + .dcls-sq-copy-tip {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Hoạt ảnh đang tra cứu thư tịch */
 .dcls-sq-typing {
   display: inline-flex;
-  gap: 4px;
+  gap: 5px;
   align-items: center;
   padding: 6px 10px;
 }
+
 .dcls-sq-typing-dot {
   width: 6px;
   height: 6px;
-  background: #D4AF37;
-  border-radius: 50%;
+  background-color: var(--sq-assistant-accent);
+  border-radius: var(--radius-pill, 9999px);
   animation: dclsTyping 1.4s infinite ease-in-out both;
 }
+
 .dcls-sq-typing-dot:nth-child(1) { animation-delay: -0.32s; }
 .dcls-sq-typing-dot:nth-child(2) { animation-delay: -0.16s; }
+
 @keyframes dclsTyping {
-  0%, 80%, 100% { transform: scale(0); opacity: 0.4; }
+  0%, 80%, 100% { transform: scale(0.35); opacity: 0.35; }
   40% { transform: scale(1); opacity: 1; }
 }
 
-/* 8. Input Area */
+/* ==========================================================================
+   8. KHU VỰC CHỌN MÔ HÌNH AI, Ô NHẬP LIỆU & BỘ ĐẾM (.dcls-sq-footer)
+   ========================================================================== */
 .dcls-sq-footer {
-  padding: 12px 16px;
-  background: #100602;
-  border-top: 1px solid rgba(212, 175, 55, 0.3);
+  padding: 12px 16px calc(12px + env(safe-area-inset-bottom, 0px));
+  background-color: var(--sq-footer-bg);
+  border-top: 1px solid var(--sq-footer-border);
   display: flex;
   flex-direction: column;
-  gap: 6px;
-}
-.dcls-sq-input-wrapper {
-  display: flex;
   gap: 8px;
-  align-items: center;
+  flex-shrink: 0;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
 }
-.dcls-sq-input {
-  flex: 1;
-  background: #1C0B05;
-  border: 1px solid rgba(212, 175, 55, 0.4);
-  color: #FFF8DC;
-  padding: 10px 14px;
-  border-radius: 8px;
-  font-size: 0.88rem;
-  outline: none;
-  transition: border-color 0.2s, box-shadow 0.2s;
-}
-.dcls-sq-input:focus {
-  border-color: #D4AF37;
-  box-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
-}
-.dcls-sq-send-btn {
-  background: linear-gradient(135deg, #8B2500, #B22222);
-  border: 1px solid #D4AF37;
-  color: #FFF8DC;
-  padding: 10px 18px;
-  border-radius: 8px;
-  font-weight: 700;
-  font-size: 0.88rem;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
+
+.dcls-sq-model-row {
+  display: grid;
   gap: 6px;
-  transition: all 0.2s;
+  min-width: 0;
+  color: var(--sq-subtitle-color);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
 }
-.dcls-sq-send-btn:hover:not(:disabled) {
-  transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.4);
+
+.dcls-sq-model-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 10px;
 }
-.dcls-sq-send-btn:disabled {
-  opacity: 0.5;
+
+.dcls-sq-model-controls > div {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+.dcls-sq-model-row label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--sq-subtitle-color);
+}
+
+/* Khai báo tường minh background-color & color trên cả select và option
+   chống lỗi chữ trắng nền trắng trên Windows Dark Mode */
+.dcls-sq-model-row select {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 40px;
+  padding: 7px 10px;
+  border: 1px solid var(--sq-input-border);
+  border-radius: var(--radius-xs, 6px);
+  background-color: var(--sq-input-bg);
+  color: var(--sq-input-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.85rem;
+  line-height: 1.35;
+  touch-action: manipulation;
+  transition-property: border-color, box-shadow, background-color, color;
+  transition-duration: 0.18s;
+  transition-timing-function: ease-out;
+}
+
+.dcls-sq-model-row select option {
+  background-color: var(--sq-select-option-bg);
+  color: var(--sq-select-option-text);
+}
+
+.dcls-sq-model-row select:disabled {
+  opacity: 0.65;
   cursor: not-allowed;
 }
+
+.dcls-sq-model-row small {
+  font-size: 0.72rem;
+  line-height: 1.4;
+  color: var(--sq-meta-text);
+}
+
+.dcls-sq-input-wrapper {
+  display: flex;
+  gap: var(--space-2, 8px);
+  align-items: stretch;
+}
+
+.dcls-sq-input {
+  box-sizing: border-box;
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  background-color: var(--sq-input-bg);
+  border: 1px solid var(--sq-input-border);
+  color: var(--sq-input-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  padding: 10px 14px;
+  border-radius: var(--radius-sm, 10px);
+  font-size: 0.9rem;
+  line-height: 1.4;
+  outline: none;
+  touch-action: manipulation;
+  transition-property: border-color, box-shadow, background-color, color;
+  transition-duration: 0.18s;
+  transition-timing-function: ease-out;
+}
+
+.dcls-sq-input::placeholder {
+  color: var(--sq-input-placeholder);
+  opacity: 1;
+}
+
+.dcls-sq-input:focus {
+  border-color: var(--sq-input-focus-border);
+  box-shadow: 0 0 0 3px var(--sq-input-focus-ring);
+}
+
+.dcls-sq-send-btn {
+  box-sizing: border-box;
+  min-height: 44px;
+  background-image: var(--sq-send-bg);
+  border: 1px solid var(--sq-send-border);
+  color: var(--sq-send-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  padding: 10px 18px;
+  border-radius: var(--radius-sm, 10px);
+  font-weight: 700;
+  font-size: 0.88rem;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex-shrink: 0;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition-property: transform, opacity, background-color, border-color, color, box-shadow;
+  transition-duration: 0.18s;
+  transition-timing-function: ease-out;
+}
+
+.dcls-sq-send-btn:hover:not(:disabled) {
+  background-image: var(--sq-send-hover-bg);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(139, 37, 0, 0.32);
+}
+
+.dcls-sq-send-btn:active:not(:disabled) {
+  transform: translateY(0) scale(0.98);
+}
+
+.dcls-sq-send-btn:disabled {
+  opacity: 0.52;
+  cursor: not-allowed;
+}
+
 .dcls-sq-meta-info {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 8px;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
   font-size: 0.72rem;
-  color: rgba(232, 213, 176, 0.6);
-  padding: 0 4px;
+  line-height: 1.35;
+  color: var(--sq-meta-text);
+  padding: 0 2px;
+  font-variant-numeric: tabular-nums lining-nums;
 }
 
-/* Mobile responsive */
-@media (max-width: 600px) {
-  .dcls-su-quan-modal {
-    max-height: 92vh;
-    border-radius: 14px 14px 0 0;
+#dcls-sq-char-counter {
+  font-variant-numeric: tabular-nums lining-nums;
+  color: var(--sq-meta-text);
+}
+
+#dcls-sq-char-counter[data-limit-reached] {
+  color: var(--sq-limit-text);
+  font-weight: 700;
+}
+
+/* Bảo vệ tương phản #dcls-sq-char-counter trên nền Trúc Thư kể cả khi
+   su-quan-ao.js gán inline style màu sáng mặc định */
+:root[data-theme="truc-thu"] #dcls-sq-char-counter:not([data-limit-reached]),
+:root[data-theme="light"] #dcls-sq-char-counter:not([data-limit-reached]),
+body.theme-truc-thu #dcls-sq-char-counter:not([data-limit-reached]) {
+  color: var(--sq-meta-text) !important;
+}
+
+:root[data-theme="truc-thu"] #dcls-sq-char-counter[data-limit-reached],
+:root[data-theme="light"] #dcls-sq-char-counter[data-limit-reached],
+body.theme-truc-thu #dcls-sq-char-counter[data-limit-reached] {
+  color: var(--sq-limit-text) !important;
+}
+
+/* ==========================================================================
+   9. CHUẨN TIẾP CẬN WCAG 2.2: FOCUS-VISIBLE, CẢM ỨNG 44PX & SCROLLBAR FALLBACK
+   ========================================================================== */
+:where(
+  .dcls-su-quan-float-btn,
+  .dcls-sq-dock-btn,
+  .dcls-sq-close-btn,
+  .dcls-sq-chip,
+  .dcls-sq-link-btn,
+  .dcls-sq-copy-btn,
+  .dcls-sq-send-btn,
+  .dcls-sq-model-row select
+):focus-visible {
+  outline: 2px solid var(--sq-focus-ring);
+  outline-offset: 2px;
+}
+
+.dcls-sq-input:focus-visible {
+  outline: 2px solid var(--sq-focus-ring);
+  outline-offset: 1px;
+}
+
+/* Đảm bảo kích thước vùng chạm >= 44x44px trên thiết bị cảm ứng (WCAG 2.5.5) */
+@media (pointer: coarse) {
+  .dcls-su-quan-float-btn {
+    min-width: 48px;
+    min-height: 48px;
   }
+
+  .dcls-sq-close-btn {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .dcls-sq-dock-btn,
+  .dcls-sq-chip,
+  .dcls-sq-link-btn,
+  .dcls-sq-copy-btn,
+  .dcls-sq-send-btn,
+  .dcls-sq-input,
+  .dcls-sq-model-row select {
+    min-height: 44px;
+  }
+
+  .dcls-sq-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 14px;
+  }
+
+  .dcls-sq-model-row select {
+    font-size: 16px; /* Ngăn iOS Safari tự phóng to khung nhìn khi chạm chọn */
+  }
+
+  .dcls-sq-input {
+    font-size: 16px;
+  }
+}
+
+/* Fallback thanh cuộn cho trình duyệt cũ chưa hỗ trợ scrollbar-color
+   (bắt buộc reset scrollbar-width: auto để không khóa ::-webkit-scrollbar) */
+@supports not (scrollbar-color: auto) {
+  .dcls-sq-body,
+  .dcls-sq-suggestions {
+    scrollbar-width: auto;
+  }
+
+  .dcls-sq-body::-webkit-scrollbar,
+  .dcls-sq-suggestions::-webkit-scrollbar {
+    width: 8px;
+    height: 6px;
+  }
+
+  .dcls-sq-body::-webkit-scrollbar-track,
+  .dcls-sq-suggestions::-webkit-scrollbar-track {
+    background-color: var(--sq-scrollbar-track);
+  }
+
+  .dcls-sq-body::-webkit-scrollbar-thumb,
+  .dcls-sq-suggestions::-webkit-scrollbar-thumb {
+    background-color: var(--sq-scrollbar-thumb);
+    border-radius: 9999px;
+  }
+}
+
+/* ==========================================================================
+   10. ĐÁP ỨNG MÀN HÌNH DI ĐỘNG (< 768PX) & TÔN TRỌNG GIẢM CHUYỂN ĐỘNG
+   ========================================================================== */
+@media (max-width: 767px) {
+  /* Ẩn nút Neo cạnh bên trên điện thoại dọc vì Bottom-Sheet chiếm trọn chiều ngang */
+  .dcls-sq-dock-btn {
+    display: none;
+  }
+
   .dcls-su-quan-overlay {
     padding: 0;
     align-items: flex-end;
   }
+
+  .dcls-su-quan-modal {
+    max-width: 100%;
+    max-height: 92vh;
+    max-height: 92dvh;
+    border-radius: var(--radius-lg, 20px) var(--radius-lg, 20px) 0 0;
+    border-bottom-width: 0;
+  }
+
+  .dcls-sq-model-controls {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+
   .dcls-su-quan-float-btn {
-    bottom: 78px;
-    right: 16px;
-    width: 48px;
-    height: 48px;
-    font-size: 1.3rem;
+    bottom: var(--dcls-su-quan-bottom, 78px);
+    right: var(--dcls-dock-edge-right, 16px);
+    width: 50px;
+    height: 50px;
+    font-size: 1.32rem;
   }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .dcls-sq-body,
+  .dcls-sq-suggestions {
+    scroll-behavior: auto;
+  }
+
+  .dcls-su-quan-float-btn,
+  .dcls-su-quan-overlay,
+  .dcls-su-quan-modal,
+  .dcls-sq-dock-btn,
+  .dcls-sq-close-btn,
+  .dcls-sq-chip,
+  .dcls-sq-link-btn,
+  .dcls-sq-copy-btn,
+  .dcls-sq-copy-tip,
+  .dcls-sq-send-btn,
+  .dcls-sq-input,
+  .dcls-sq-model-row select {
+    transition-duration: 0.08s;
+  }
+
+  .dcls-su-quan-float-btn:hover,
+  .dcls-su-quan-float-btn:active,
+  .dcls-su-quan-modal,
+  .dcls-su-quan-overlay.open .dcls-su-quan-modal,
+  .dcls-su-quan-overlay.is-docked-right .dcls-su-quan-modal,
+  .dcls-su-quan-overlay.is-docked-right.open .dcls-su-quan-modal,
+  .dcls-sq-dock-btn:hover,
+  .dcls-sq-close-btn:hover,
+  .dcls-sq-chip:hover,
+  .dcls-sq-link-btn:hover,
+  .dcls-sq-copy-btn:hover,
+  .dcls-sq-copy-tip,
+  .dcls-sq-send-btn:hover:not(:disabled) {
+    transform: none;
+  }
+
+  .dcls-sq-typing-dot {
+    animation: none;
+    opacity: 0.75;
+  }
+}

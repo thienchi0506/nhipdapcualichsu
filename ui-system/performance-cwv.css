@@ -1,0 +1,429 @@
+@charset "UTF-8";
+/* ==========================================================================
+ * DẤU CHÂN LỊCH SỬ — ENTERPRISE HERITAGE DESIGN SYSTEM
+ * Tệp:        ui-system/performance-cwv.css
+ * Phụ trách:  Chuyên gia Thiết kế & Kỹ sư Phần mềm Giao diện A47
+ * Phân khu:   Mục Chính 5 — Quản lý bởi Tổng Công Trình Sư LEAD-05
+ * Gói việc:   T0967-T0987
+ * Quy chuẩn:  - modern-web-guidance:
+ *               + defer-rendering-heavy-content (content-visibility + contain-intrinsic-size)
+ *               + interactions-in-complex-layouts (CSS containment boundaries)
+ *               + optimize-image-priority & performance
+ *             - core-web-vitals:
+ *               + LCP (bảo vệ tuyệt đối vùng Hero & khung nhìn đầu trang)
+ *               + CLS (giữ chỗ hình học khung phương tiện, chữ số đồng rộng tabular-nums)
+ *               + INP (cô lập phạm vi bố cục widget, phản hồi chạm tức thì)
+ *             - Hợp đồng Design Tokens (ui-system/tokens.css):
+ *               + Tương thích kép Sơn Mài Hoàng Kim (dark) & Trúc Thư Giấy Điệp (truc-thu)
+ *               + Chỉ chuyển tiếp thuộc tính compositor tường minh, không hoạt họa thanh cuộn
+ *               + Tôn trọng tuyệt đối @media (prefers-reduced-motion: reduce)
+ * ========================================================================== */
+
+/* --------------------------------------------------------------------------
+ * 1. HỆ BIẾN HIỆU NĂNG & KHUNG GIỮ CHỖ HÌNH HỌC (T0967–T0970)
+ *    Tự động đồng bộ giữa Sơn Mài Hoàng Kim (:root / [data-theme="dark"] /
+ *    body.theme-muc-co) và Trúc Thư Giấy Điệp ([data-theme="truc-thu"] /
+ *    [data-theme="light"] / body.theme-truc-thu).
+ * -------------------------------------------------------------------------- */
+:where(:root, :root[data-theme="dark"], body.theme-muc-co) {
+  --dcls-cwv-css: 1;
+  --dcls-cv-section-block: 640px;
+  --dcls-cv-footer-block: 360px;
+  --dcls-cv-card-block: 320px;
+
+  --dcls-cwv-skeleton-base: var(--dcls-surface-2, #221914);
+  --dcls-cwv-skeleton-sheen: var(--dcls-surface-3, #2C211A);
+  --dcls-cwv-skeleton-border: var(--dcls-border-subtle, rgba(212, 175, 55, 0.16));
+  --dcls-cwv-focus-ring: var(--dcls-gold, #D4AF37);
+}
+
+:where(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) {
+  --dcls-cwv-css: 1;
+  --dcls-cwv-skeleton-base: var(--dcls-surface-2, #EFE7D4);
+  --dcls-cwv-skeleton-sheen: var(--dcls-surface-1, #FFFDF9);
+  --dcls-cwv-skeleton-border: var(--dcls-border-subtle, #E5D9BF);
+  --dcls-cwv-focus-ring: var(--dcls-vermilion, #8B2500);
+}
+
+/* --------------------------------------------------------------------------
+ * 2. TRÌ HOÃN DỰNG HÌNH CÁC PHÂN KHU NẶNG DƯỚI MÀN HÌNH ĐẦU TIÊN (T0971–T0975)
+ *    Chuẩn modern-web-guidance `defer-rendering-heavy-content`:
+ *    - Áp dụng `content-visibility: auto; contain-intrinsic-size: auto none auto 640px;`
+ *      CHỈ cho các phân khu lớn nằm dưới màn hình đầu tiên (off-screen on initial load).
+ *    - Từ khóa `auto none` ngăn trình duyệt ép chiều ngang giả định ở lần dựng đầu,
+ *      `auto 640px` giữ chiều cao ước lượng 640px chống nhảy thanh cuộn (CLS = 0)
+ *      và ghi nhớ chiều cao thực tế sau khi phân khu đã được dựng.
+ *    - TUYỆT ĐỐI KHÔNG đặt lên vùng Hero đầu trang (.splash, #welcome-banner-3d,
+ *      .welcome-banner, #khu-vuc, .lobby-hero, .forum-hero, header)!
+ * -------------------------------------------------------------------------- */
+#interactive-timeline,
+.interactive-timeline-section,
+section.gioi-thieu,
+#ve-du-an,
+#related-section,
+.related-section,
+#ditich-tab-grid,
+#tu-lieu-tab-grid,
+.tu-lieu-reader-box,
+.ditich-reader-box,
+.ngay-nay-topic-block + .ngay-nay-topic-block,
+.dcls-cv-auto,
+.dcls-defer-section,
+[data-cwv-defer="section"],
+[data-cwv-defer="true"] {
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 640px;
+}
+
+/* Chân trang nằm sâu dưới khung nhìn đầu tiên trên các trang nội dung dài */
+body > footer.footer,
+body > footer.forum-footer,
+body > footer.site-footer,
+.dcls-cv-footer,
+[data-cwv-defer="footer"] {
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 360px;
+}
+
+/* Tiện ích tùy chọn cho khối thẻ phụ trợ dài nằm ngoài khung nhìn ban đầu */
+.dcls-cv-card,
+[data-cwv-defer="card"] {
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 320px;
+}
+
+/* Tiện ích giữ bộ nhớ đệm bố cục khi chuyển đổi chế độ xem (Scenario 2: Toggle State)
+ * Kèm fallback `display: none` bắt buộc cho trình duyệt chưa hỗ trợ `content-visibility: hidden` */
+.dcls-cv-hidden,
+[data-cwv-cached-hidden="true"] {
+  display: none;
+}
+
+@supports (content-visibility: hidden) {
+  .dcls-cv-hidden,
+  [data-cwv-cached-hidden="true"] {
+    display: block;
+    content-visibility: hidden;
+  }
+}
+
+/* Fallback cô lập phạm vi tính toán bố cục trên trình duyệt đời cũ (interactions-in-complex-layouts) */
+@supports not (content-visibility: auto) {
+  :where(
+    #interactive-timeline,
+    .interactive-timeline-section,
+    section.gioi-thieu,
+    #ve-du-an,
+    #related-section,
+    .related-section,
+    #ditich-tab-grid,
+    #tu-lieu-tab-grid,
+    .tu-lieu-reader-box,
+    .ditich-reader-box,
+    .dcls-cv-auto,
+    .dcls-defer-section,
+    [data-cwv-defer]
+  ) {
+    contain: layout style paint;
+  }
+}
+
+/* --------------------------------------------------------------------------
+ * 3. LỚP GIÁP BẢO VỆ VÙNG HERO ĐẦU TRANG, HEADER, CANVAS 2D/3D & BÀN PHÍM (T0976–T0978)
+ *    - Bảo đảm 100% vùng Hero LCP, Thanh điều hướng, Sa bàn 2D/3D và Sảnh chính
+ *      luôn dựng hình tức thì (eager render), không bao giờ bị trì hoãn bởi containment.
+ *    - Đảm bảo khả năng tiếp cận tuần tự bằng bàn phím (:focus-within), nhảy mục lục
+ *      nội trang (:target) và xuất bản in ấn (@media print) chính xác tuyệt đối.
+ * -------------------------------------------------------------------------- */
+:where(
+  .splash,
+  #welcome-banner-3d,
+  .welcome-banner,
+  #khu-vuc,
+  .lobby-hero,
+  .forum-hero,
+  #site-header-wrapper,
+  .site-header,
+  #qah-header,
+  .header,
+  .game-header,
+  .top-hud,
+  #bd938-root,
+  #bd938-setup,
+  #lobby-screen,
+  #game-stage,
+  #game-stage-wrapper,
+  #lobby-3d-modal
+) {
+  content-visibility: visible;
+}
+
+.dcls-cv-visible,
+[data-cwv-eager="true"] {
+  content-visibility: visible !important;
+  contain: none !important;
+}
+
+/* Mở khóa dựng hình tức thì khi người dùng nhảy neo (#hash) hoặc di chuyển tiêu điểm bàn phím vào phân khu */
+:where(
+  #interactive-timeline,
+  .interactive-timeline-section,
+  section.gioi-thieu,
+  #ve-du-an,
+  #related-section,
+  .related-section,
+  #ditich-tab-grid,
+  #tu-lieu-tab-grid,
+  .tu-lieu-reader-box,
+  .ditich-reader-box,
+  .ngay-nay-topic-block,
+  body > footer.footer,
+  body > footer.forum-footer,
+  body > footer.site-footer,
+  .dcls-cv-auto,
+  .dcls-defer-section,
+  .dcls-cv-card,
+  [data-cwv-defer]
+):is(:target, :focus-within) {
+  content-visibility: visible;
+}
+
+@media print {
+  #interactive-timeline,
+  .interactive-timeline-section,
+  section.gioi-thieu,
+  #ve-du-an,
+  #related-section,
+  .related-section,
+  #ditich-tab-grid,
+  #tu-lieu-tab-grid,
+  .tu-lieu-reader-box,
+  .ditich-reader-box,
+  .ngay-nay-topic-block,
+  body > footer.footer,
+  body > footer.forum-footer,
+  body > footer.site-footer,
+  .dcls-cv-auto,
+  .dcls-defer-section,
+  .dcls-cv-footer,
+  .dcls-cv-card,
+  [data-cwv-defer] {
+    content-visibility: visible !important;
+    contain: none !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+ * 4. CHỐNG DỊCH CHUYỂN BỐ CỤC TÍCH LŨY — CLS STABILIZATION (T0979–T0982)
+ *    - Khóa tỷ lệ khung hình chuẩn cho video nhúng, buồng trưng bày 3D và ảnh tư liệu.
+ *    - Áp dụng chữ số đồng rộng `tabular-nums` cho mọi bộ đếm, đồng hồ, hạn ngạch AI,
+ *      điểm uy danh và thống kê trực tiếp để không rung ngang khi số nhảy.
+ *    - Bảo vệ tuyệt đối nền trong suốt của <canvas> 2D/WebGL 3D & <model-viewer>.
+ * -------------------------------------------------------------------------- */
+:where(.video-frame, .dcls-aspect-16x9, [data-cwv-ratio="16:9"]) {
+  aspect-ratio: 16 / 9;
+}
+
+:where(.dcls-aspect-4x3, [data-cwv-ratio="4:3"]) {
+  aspect-ratio: 4 / 3;
+}
+
+:where(.dcls-aspect-3x4, [data-cwv-ratio="3:4"]) {
+  aspect-ratio: 3 / 4;
+}
+
+:where(.dcls-aspect-1x1, [data-cwv-ratio="1:1"]) {
+  aspect-ratio: 1 / 1;
+}
+
+:where(.video-frame > iframe, .video-frame > video) {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Giữ chỗ ổn định cho khung mô hình bảo vật 3D trước khi custom element nâng cấp */
+:where(.model-viewer-wrapper) {
+  min-height: 320px;
+  contain: layout style;
+}
+
+/* Bảo vệ lớp vẽ đồ họa 2D/3D không bao giờ bị chèn nền đục ngoài ý muốn */
+:where(
+  #webgl-canvas,
+  #gameCanvas,
+  #bg-canvas,
+  #particle-canvas,
+  #avatarCanvas,
+  #minimap-canvas,
+  #relic-3d-canvas,
+  .splash__animated-canvas,
+  model-viewer
+) {
+  background-color: transparent;
+}
+
+/* Khung xương tải tư liệu tùy chọn (chỉ hoạt họa độ mờ trên luồng GPU Compositor) */
+.dcls-cwv-skeleton,
+[data-cwv-skeleton="true"] {
+  background-color: var(--dcls-cwv-skeleton-base);
+  border: 1px solid var(--dcls-cwv-skeleton-border);
+  border-radius: var(--radius-md, 14px);
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  :root:not([data-page-hidden="true"]):not(.hg-reduced-motion)
+    :is(.dcls-cwv-skeleton, [data-cwv-skeleton="true"]) {
+    animation: dcls-cwv-pulse 1.8s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+  }
+}
+
+@keyframes dcls-cwv-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.68;
+  }
+}
+
+/* Chữ số đồng rộng chống nhảy chiều ngang trên toàn bộ đồng hồ, hạn ngạch & bảng điểm */
+:where(
+  output,
+  time,
+  .dcls-tabular,
+  [data-tabular],
+  #dcls-sq-quota-badge,
+  #dcls-sq-char-counter,
+  #viewer-feed-stats,
+  #admin-trash-count,
+  #fc-counter,
+  #fc-current-idx,
+  #fc-total-count,
+  #battle-timer-pill,
+  .tl-node__year,
+  .tl-content__period,
+  .bento-progress
+) {
+  font-variant-numeric: tabular-nums;
+}
+
+/* --------------------------------------------------------------------------
+ * 5. TỐI ƯU ĐỘ TRỄ TƯƠNG TÁC (INP), TIẾP CẬN CẢM ỨNG & GIẢM CHUYỂN ĐỘNG (T0983–T0987)
+ *    - Cô lập phạm vi bố cục cho các widget cập nhật tần suất cao (.dcls-contain-widget).
+ *    - Loại bỏ độ trễ chạm 300ms bằng `touch-action: manipulation` và đảm bảo vùng chạm
+ *      tối thiểu 44px trên thiết bị con trỏ thô (`pointer: coarse`).
+ *    - Giữ cuộn hộp thoại bản địa trong phạm vi (`overscroll-behavior: contain`) mà không
+ *      khóa cứng `position: fixed` lên html/body.
+ *    - Vô hiệu hóa cuộn mượt (`scroll-behavior: auto`) khi người dùng bật giảm chuyển động.
+ * -------------------------------------------------------------------------- */
+.dcls-contain-widget,
+[data-cwv-contain="widget"] {
+  contain: layout style paint;
+}
+
+.dcls-contain-layout,
+[data-cwv-contain="layout"] {
+  contain: layout style;
+}
+
+/* Chuẩn hóa hộp thoại & lớp phủ PWA/Toast không chặn tương tác nền và không nhảy vị trí cuộn */
+:where(dialog:modal) {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+:where(.dcls-pwa-update-toast, #dcls-pwa-toast) {
+  z-index: var(--z-toast, 2800);
+  pointer-events: none;
+}
+
+:where(.dcls-pwa-update-box, .dcls-pwa-update-toast button, #dcls-pwa-toast button) {
+  pointer-events: auto;
+}
+
+/* Phản hồi cảm ứng tức thì & vòng tiêu điểm bàn phím độ tương phản cao theo từng chế độ Sáng/Tối */
+:where(
+  button,
+  [role="button"],
+  summary,
+  a[href],
+  select,
+  input[type="button"],
+  input[type="submit"],
+  input[type="reset"],
+  .dcls-cwv-action
+) {
+  touch-action: manipulation;
+}
+
+.dcls-cwv-action {
+  transition:
+    transform var(--dur-fast, 160ms) var(--ease-out-quart, cubic-bezier(0.25, 1, 0.5, 1)),
+    opacity var(--dur-fast, 160ms) var(--ease-out-quart, cubic-bezier(0.25, 1, 0.5, 1)),
+    background-color var(--dur-fast, 160ms) ease,
+    border-color var(--dur-fast, 160ms) ease,
+    color var(--dur-fast, 160ms) ease,
+    box-shadow var(--dur-fast, 160ms) ease;
+}
+
+.dcls-cwv-action:focus-visible {
+  outline: 2px solid var(--dcls-cwv-focus-ring);
+  outline-offset: 2px;
+}
+
+@media (pointer: coarse) {
+  :where(
+    .dcls-cwv-action,
+    .btn-pwa-reload,
+    .btn-pwa-install,
+    .dcls-net-close-btn,
+    [data-cwv-touch="target"]
+  ) {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* Tạm dừng hoạt họa trang trí nền khi thẻ trình duyệt bị ẩn để giải phóng CPU/GPU */
+:root[data-page-hidden="true"] :where(.dcls-cwv-skeleton, [data-cwv-skeleton="true"]) {
+  animation-play-state: paused !important;
+}
+
+/* Tôn trọng tuyệt đối @media (prefers-reduced-motion: reduce) bao gồm hủy cuộn mượt */
+@media (prefers-reduced-motion: reduce) {
+  :where(html, body, :root, [data-cwv-scroll]) {
+    scroll-behavior: auto !important;
+  }
+
+  .dcls-cwv-action {
+    transition-duration: 0.01ms !important;
+  }
+
+  .dcls-cwv-skeleton,
+  [data-cwv-skeleton="true"] {
+    animation: none !important;
+  }
+}
+
+/* Thanh cuộn dự phòng chỉ áp dụng trên trình duyệt cũ chưa hỗ trợ chuẩn thanh cuộn bản địa */
+@supports not (scrollbar-color: auto) {
+  :where(.dcls-cwv-scroll-pane)::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  :where(.dcls-cwv-scroll-pane)::-webkit-scrollbar-track {
+    background-color: var(--dcls-surface-1, #18120E);
+  }
+
+  :where(.dcls-cwv-scroll-pane)::-webkit-scrollbar-thumb {
+    background-color: var(--dcls-border-gold, rgba(212, 175, 55, 0.42));
+    border-radius: var(--radius-pill, 9999px);
+  }
+}

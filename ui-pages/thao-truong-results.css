@@ -1,0 +1,1899 @@
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — THAO TRƯỜNG KHẢO THÍ: GIAO DIỆN KẾT QUẢ & ÔN TẬP HSG
+   File:        ui-pages/thao-truong-results.css
+   Agent:       A27 (Chuyên gia Thiết kế & Kỹ sư Phần mềm Giao diện)
+   Division:    Mục Chính 3 — Quản lý bởi LEAD-03
+   Task Range:  T0547-T0567
+   Scope:
+     1. Executive Score Scorecard (#result-summary-box) + Tabular Numerals
+     2. Quick Review Filter Bar (« Chỉ hiện câu làm sai / chưa tối đa điểm »)
+     3. Calm Heritage Correct/Wrong States (.option-btn / .opt-card / .statement-row)
+        & Pedagogical Explanations (.explain-box, .tang-thu-cac-widget)
+     4. Olympiad Essay & Marking Rubric (#section-essays-wrapper, .essay-card)
+     5. Academic Diagnostic & Study Roadmap (#roadmap-review-box)
+   Compliance:  100% Token Contract (--dcls-*) · Dual Light/Dark Selectors ·
+                Explicit Property Transitions · WCAG 2.2 AA/AAA · Coarse >=44px
+   ========================================================================== */
+
+/* ==========================================================================
+   0. COMPONENT SEMANTIC TOKENS — SƠN MÀI HOÀNG KIM (DARK DEFAULT) & TRÚC THƯ (LIGHT)
+   ========================================================================== */
+:root,
+:root[data-theme="dark"],
+body.theme-muc-co {
+  --dcls-res-surface-card:      var(--dcls-surface-1, #18120E);
+  --dcls-res-surface-elevated:  var(--dcls-surface-2, #221914);
+  --dcls-res-surface-higher:    var(--dcls-surface-3, #2C211A);
+  --dcls-res-surface-inset:     var(--dcls-surface-inset, #130E0B);
+  --dcls-res-text-primary:      var(--dcls-text-primary, #F4ECD8);
+  --dcls-res-text-secondary:    var(--dcls-text-secondary, #C8B89E);
+  --dcls-res-text-muted:        var(--dcls-text-muted, #A6947C);
+  --dcls-res-accent:            var(--dcls-gold, #D4AF37);
+  --dcls-res-accent-bright:     var(--dcls-gold-bright, #F5D77F);
+  --dcls-res-accent-soft:       var(--dcls-gold-soft, rgba(212, 175, 55, 0.14));
+  --dcls-res-border-subtle:     var(--dcls-border-subtle, rgba(212, 175, 55, 0.14));
+  --dcls-res-border-default:    var(--dcls-border-default, rgba(212, 175, 55, 0.24));
+  --dcls-res-border-strong:     var(--dcls-border-gold, rgba(212, 175, 55, 0.48));
+  --dcls-res-shadow-card:       var(--dcls-shadow-md, 0 8px 28px rgba(0, 0, 0, 0.56));
+  --dcls-res-shadow-accent:     var(--dcls-shadow-gold, 0 10px 32px rgba(212, 175, 55, 0.18));
+
+  /* Calm Imperial Jade — Correct State (Dark) */
+  --dcls-res-correct-bg:        linear-gradient(135deg, rgba(31, 122, 107, 0.22) 0%, rgba(20, 83, 50, 0.14) 100%);
+  --dcls-res-correct-bg-flat:   rgba(31, 122, 107, 0.18);
+  --dcls-res-correct-border:    rgba(110, 200, 160, 0.50);
+  --dcls-res-correct-bar:       #3BA984;
+  --dcls-res-correct-badge-bg:  #1F7A6B;
+  --dcls-res-correct-badge-fg:  #FFFDF9;
+  --dcls-res-correct-pill-bg:   rgba(31, 122, 107, 0.28);
+  --dcls-res-correct-pill-fg:   #B8EAD0;
+  --dcls-res-correct-pill-bd:   rgba(110, 200, 160, 0.46);
+
+  /* Calm Royal Cinnabar — Wrong State (Dark) */
+  --dcls-res-wrong-bg:          linear-gradient(135deg, rgba(142, 36, 36, 0.24) 0%, rgba(84, 18, 18, 0.15) 100%);
+  --dcls-res-wrong-bg-flat:     rgba(142, 36, 36, 0.20);
+  --dcls-res-wrong-border:      rgba(229, 136, 126, 0.50);
+  --dcls-res-wrong-bar:         #D1564A;
+  --dcls-res-wrong-badge-bg:    #9E2B25;
+  --dcls-res-wrong-badge-fg:    #FFFDF9;
+  --dcls-res-wrong-pill-bg:     rgba(142, 36, 36, 0.32);
+  --dcls-res-wrong-pill-fg:     #FADBD8;
+  --dcls-res-wrong-pill-bd:     rgba(229, 136, 126, 0.46);
+
+  /* Royal Amber — Partial / Unanswered State (Dark) */
+  --dcls-res-amber-pill-bg:     rgba(217, 130, 43, 0.24);
+  --dcls-res-amber-pill-fg:     #FDE68A;
+  --dcls-res-amber-pill-bd:     rgba(252, 211, 77, 0.42);
+
+  /* Keyword Highlight & Study Callouts (Dark) */
+  --dcls-res-mark-bg:           rgba(212, 175, 55, 0.28);
+  --dcls-res-mark-fg:           #FFF3D6;
+  --dcls-res-mark-bd:           #E8C84A;
+  --dcls-res-explain-bg:        linear-gradient(145deg, rgba(34, 25, 20, 0.96) 0%, rgba(24, 18, 14, 0.98) 100%);
+  --dcls-res-widget-bg:         linear-gradient(135deg, rgba(54, 38, 22, 0.78) 0%, rgba(36, 25, 16, 0.92) 100%);
+}
+
+:root[data-theme="truc-thu"],
+:root[data-theme="light"],
+body.theme-truc-thu {
+  --dcls-res-surface-card:      var(--dcls-surface-1, #FFFDF9);
+  --dcls-res-surface-elevated:  var(--dcls-surface-2, #F4ECE0);
+  --dcls-res-surface-higher:    var(--dcls-surface-3, #EAE0CD);
+  --dcls-res-surface-inset:     var(--dcls-surface-inset, #F6F0E2);
+  --dcls-res-text-primary:      var(--dcls-text-primary, #24150B);
+  --dcls-res-text-secondary:    var(--dcls-text-secondary, #58402E);
+  --dcls-res-text-muted:        var(--dcls-text-muted, #6E523D);
+  --dcls-res-accent:            var(--dcls-vermilion, #8B2500);
+  --dcls-res-accent-bright:     var(--dcls-gold, #9A7412);
+  --dcls-res-accent-soft:       rgba(139, 37, 0, 0.08);
+  --dcls-res-border-subtle:     var(--dcls-border-subtle, #E6DAC3);
+  --dcls-res-border-default:    var(--dcls-border-default, #D8C7A8);
+  --dcls-res-border-strong:     var(--dcls-border-gold, #B89655);
+  --dcls-res-shadow-card:       var(--dcls-shadow-md, 0 8px 24px rgba(60, 32, 14, 0.09));
+  --dcls-res-shadow-accent:     var(--dcls-shadow-gold, 0 8px 26px rgba(139, 37, 0, 0.12));
+
+  /* Calm Celadon Jade — Correct State (Light) */
+  --dcls-res-correct-bg:        linear-gradient(135deg, #F1FAF5 0%, #E5F5EC 100%);
+  --dcls-res-correct-bg-flat:   #ECF8F1;
+  --dcls-res-correct-border:    #7BC49D;
+  --dcls-res-correct-bar:       #196F3D;
+  --dcls-res-correct-badge-bg:  #196F3D;
+  --dcls-res-correct-badge-fg:  #FFFDF9;
+  --dcls-res-correct-pill-bg:   #D6F0E1;
+  --dcls-res-correct-pill-fg:   #124D2B;
+  --dcls-res-correct-pill-bd:   #7BC49D;
+
+  /* Calm Blush Cinnabar — Wrong State (Light) */
+  --dcls-res-wrong-bg:          linear-gradient(135deg, #FDF4F2 0%, #F9E7E4 100%);
+  --dcls-res-wrong-bg-flat:     #FCF0EE;
+  --dcls-res-wrong-border:      #DDA099;
+  --dcls-res-wrong-bar:         #9E2A22;
+  --dcls-res-wrong-badge-bg:    #9E2A22;
+  --dcls-res-wrong-badge-fg:    #FFFDF9;
+  --dcls-res-wrong-pill-bg:     #FADBD8;
+  --dcls-res-wrong-pill-fg:     #6E1813;
+  --dcls-res-wrong-pill-bd:     #DDA099;
+
+  /* Royal Amber — Partial / Unanswered State (Light) */
+  --dcls-res-amber-pill-bg:     #FEF3C7;
+  --dcls-res-amber-pill-fg:     #78350F;
+  --dcls-res-amber-pill-bd:     #F59E0B;
+
+  /* Keyword Highlight & Study Callouts (Light) */
+  --dcls-res-mark-bg:           #FDE68A;
+  --dcls-res-mark-fg:           #543C08;
+  --dcls-res-mark-bd:           #B88917;
+  --dcls-res-explain-bg:        linear-gradient(145deg, #FFFDF9 0%, #F8F1E3 100%);
+  --dcls-res-widget-bg:         linear-gradient(135deg, #FFFDF7 0%, #F6ECDA 100%);
+}
+
+/* ==========================================================================
+   1. TABULAR NUMERALS CONTRACT (TIMERS, SCORES, COUNTERS, STATS) — T0547
+   ========================================================================== */
+#timer-countdown,
+#mobile-timer-countdown,
+#battle-timer-text,
+#res-score,
+#res-score-you,
+#res-score-opp,
+#res-time-you,
+#res-time-opp,
+#arena-p1-score-num,
+#arena-p2-score-num,
+#arena-p1-progress-num,
+#arena-p2-progress-num,
+#progress-label,
+#mobile-palette-summary,
+#catalog-total-count,
+#mistakes-total-count,
+#res-mistakes-count,
+.stat-pill,
+[id^="stat-anl-"],
+[id^="stat-mistakes-"],
+.dcls-tabular,
+.dcls-q-score-pill,
+.dcls-filter-badge,
+.dcls-accuracy-chip,
+.dcls-rubric-pts,
+.dcls-essay-word-count,
+.dcls-roadmap-idx,
+.dcls-roadmap-stat-val {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+#commander-badge {
+  display: none !important;
+}
+
+/* ==========================================================================
+   2. EXECUTIVE SCORE SCORECARD (#result-summary-box) — T0548–T0552
+   ========================================================================== */
+#screen-exam .result-summary-box {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 14% 18%, rgba(212, 175, 55, 0.11) 0%, transparent 52%),
+    radial-gradient(circle at 88% 0%, rgba(142, 36, 36, 0.14) 0%, transparent 46%),
+    linear-gradient(160deg, var(--dcls-res-surface-elevated) 0%, var(--dcls-res-surface-card) 100%);
+  border: 1.5px solid var(--dcls-res-border-strong);
+  border-radius: var(--radius-lg, 20px);
+  padding: var(--space-7, 28px) var(--space-8, 32px);
+  margin-bottom: var(--space-5, 20px);
+  box-shadow: var(--dcls-res-shadow-card), var(--dcls-res-shadow-accent);
+  color: var(--dcls-res-text-primary);
+  text-align: left;
+}
+
+:root[data-theme="truc-thu"] #screen-exam .result-summary-box,
+:root[data-theme="light"] #screen-exam .result-summary-box,
+body.theme-truc-thu #screen-exam .result-summary-box {
+  background:
+    radial-gradient(circle at 12% 16%, rgba(154, 116, 18, 0.08) 0%, transparent 52%),
+    radial-gradient(circle at 90% 0%, rgba(139, 37, 0, 0.06) 0%, transparent 44%),
+    linear-gradient(160deg, #FFFDF9 0%, #F7EFE0 100%);
+  border-color: var(--dcls-border-gold, #C4A466);
+}
+
+/* Imperial Top Filigree Accent Line */
+#screen-exam .result-summary-box::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    var(--dcls-vermilion, #8E2424) 0%,
+    var(--dcls-gold, #D4AF37) 35%,
+    var(--dcls-gold-bright, #F5D77F) 50%,
+    var(--dcls-gold, #D4AF37) 65%,
+    var(--dcls-vermilion, #8E2424) 100%
+  );
+  pointer-events: none;
+}
+
+/* Tier-specific subtle top aura */
+#screen-exam .result-summary-box[data-score-tier="legend"]::before {
+  height: 5px;
+  background: linear-gradient(90deg, #B88917 0%, #F5D77F 50%, #B88917 100%);
+}
+#screen-exam .result-summary-box[data-score-tier="master"]::before {
+  background: linear-gradient(90deg, #1F7A6B 0%, #D4AF37 50%, #1F7A6B 100%);
+}
+
+/* Desktop Executive Grid Layout (Preserves Original DOM Hierarchy) */
+@media (min-width: 769px) {
+  #screen-exam .result-summary-box.dcls-exec-ready {
+    display: grid;
+    grid-template-columns: 168px minmax(0, 1fr);
+    grid-template-areas:
+      "eyebrow   eyebrow"
+      "medallion rank"
+      "medallion comment"
+      "medallion stats"
+      "actions   actions";
+    column-gap: var(--space-7, 28px);
+    row-gap: var(--space-3, 12px);
+    align-items: center;
+  }
+}
+
+/* Executive Top Eyebrow Bar */
+.dcls-exec-eyebrow {
+  grid-area: eyebrow;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3, 12px);
+  padding-bottom: var(--space-3, 12px);
+  margin-bottom: var(--space-2, 8px);
+  border-bottom: 1px solid var(--dcls-res-border-subtle);
+}
+
+.dcls-exec-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: 800;
+  letter-spacing: var(--tracking-royal, 0.1em);
+  text-transform: uppercase;
+  color: var(--dcls-res-accent-bright);
+}
+
+:root[data-theme="truc-thu"] .dcls-exec-kicker,
+:root[data-theme="light"] .dcls-exec-kicker,
+body.theme-truc-thu .dcls-exec-kicker {
+  color: var(--dcls-vermilion, #8B2500);
+}
+
+.dcls-exec-kicker-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--dcls-gold, #D4AF37);
+  box-shadow: 0 0 8px rgba(212, 175, 55, 0.6);
+}
+
+.dcls-exec-badges-cluster {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2, 8px);
+}
+
+/* Luxury Rank Tier Crest Badge */
+.dcls-tier-seal {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 13px;
+  border-radius: var(--radius-pill, 9999px);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.22) 0%, rgba(142, 36, 36, 0.24) 100%);
+  border: 1px solid var(--dcls-res-border-strong);
+  color: var(--dcls-res-accent-bright);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+.dcls-tier-seal[data-tier="legend"] {
+  background: linear-gradient(135deg, #D4AF37 0%, #F5D77F 52%, #B88917 100%);
+  color: #1A1109;
+  border-color: #FFF3D6;
+  box-shadow: 0 4px 14px rgba(212, 175, 55, 0.32);
+}
+
+.dcls-tier-seal[data-tier="master"] {
+  background: var(--dcls-res-correct-pill-bg);
+  color: var(--dcls-res-correct-pill-fg);
+  border-color: var(--dcls-res-correct-pill-bd);
+}
+
+.dcls-tier-seal[data-tier="vanguard"] {
+  background: rgba(46, 111, 163, 0.22);
+  color: #ADCFF0;
+  border-color: rgba(122, 178, 229, 0.48);
+}
+
+:root[data-theme="truc-thu"] .dcls-tier-seal:not([data-tier="legend"]):not([data-tier="master"]),
+:root[data-theme="light"] .dcls-tier-seal:not([data-tier="legend"]):not([data-tier="master"]),
+body.theme-truc-thu .dcls-tier-seal:not([data-tier="legend"]):not([data-tier="master"]) {
+  background: rgba(139, 37, 0, 0.09);
+  color: #8B2500;
+  border-color: #C4A466;
+}
+
+:root[data-theme="truc-thu"] .dcls-tier-seal[data-tier="vanguard"],
+:root[data-theme="light"] .dcls-tier-seal[data-tier="vanguard"],
+body.theme-truc-thu .dcls-tier-seal[data-tier="vanguard"] {
+  background: #D4E6F1;
+  color: #143E5A;
+  border-color: #7AB2E5;
+}
+
+.dcls-accuracy-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill, 9999px);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: 700;
+  background: var(--dcls-res-surface-inset);
+  border: 1px solid var(--dcls-res-border-default);
+  color: var(--dcls-res-text-secondary);
+}
+
+/* Medallion Dial (.grand-score-circle) */
+#screen-exam .grand-score-circle {
+  grid-area: medallion;
+  position: relative;
+  width: 152px;
+  height: 152px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 32% 28%, #34241B 0%, #17100C 74%, #100B08 100%);
+  border: 2px solid rgba(212, 175, 55, 0.55);
+  color: var(--dcls-gold-bright, #F5D77F);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  box-shadow:
+    0 12px 28px rgba(0, 0, 0, 0.5),
+    inset 0 2px 12px rgba(212, 175, 55, 0.16);
+  z-index: 1;
+}
+
+:root[data-theme="truc-thu"] #screen-exam .grand-score-circle,
+:root[data-theme="light"] #screen-exam .grand-score-circle,
+body.theme-truc-thu #screen-exam .grand-score-circle {
+  background: radial-gradient(circle at 32% 28%, #FFFDF9 0%, #F4E9D5 78%, #EADBC0 100%);
+  border-color: var(--dcls-vermilion, #8B2500);
+  color: var(--dcls-vermilion, #8B2500);
+  box-shadow:
+    0 10px 24px rgba(139, 37, 0, 0.14),
+    inset 0 2px 10px rgba(154, 116, 18, 0.14);
+}
+
+/* SVG Circular Gauge inside .grand-score-circle */
+.dcls-score-ring-svg {
+  position: absolute;
+  inset: -7px;
+  width: calc(100% + 14px);
+  height: calc(100% + 14px);
+  transform: rotate(-90deg);
+  pointer-events: none;
+}
+
+.dcls-score-ring-track {
+  fill: none;
+  stroke: rgba(212, 175, 55, 0.16);
+  stroke-width: 4.5;
+}
+
+:root[data-theme="truc-thu"] .dcls-score-ring-track,
+:root[data-theme="light"] .dcls-score-ring-track,
+body.theme-truc-thu .dcls-score-ring-track {
+  stroke: rgba(139, 37, 0, 0.14);
+}
+
+.dcls-score-ring-fill {
+  fill: none;
+  stroke: var(--dcls-gold, #D4AF37);
+  stroke-width: 4.5;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.75s cubic-bezier(0.16, 1, 0.3, 1), stroke 0.3s ease;
+}
+
+:root[data-theme="truc-thu"] .dcls-score-ring-fill,
+:root[data-theme="light"] .dcls-score-ring-fill,
+body.theme-truc-thu .dcls-score-ring-fill {
+  stroke: var(--dcls-vermilion, #8B2500);
+}
+
+#screen-exam .grand-score-circle strong {
+  position: relative;
+  z-index: 2;
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: 2.65rem;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums lining-nums;
+  color: inherit;
+}
+
+#screen-exam .grand-score-circle small {
+  position: relative;
+  z-index: 2;
+  margin-top: 6px;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--dcls-res-text-secondary);
+}
+
+/* Rank Headline & Pedagogical Comment */
+#screen-exam .result-rank-title {
+  grid-area: rank;
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: clamp(1.35rem, 2.1vw, 1.75rem);
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--dcls-res-accent-bright);
+  margin: 0;
+}
+
+:root[data-theme="truc-thu"] #screen-exam .result-rank-title,
+:root[data-theme="light"] #screen-exam .result-rank-title,
+body.theme-truc-thu #screen-exam .result-rank-title {
+  color: var(--dcls-vermilion, #8B2500);
+}
+
+#screen-exam .result-comment {
+  grid-area: comment;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  line-height: 1.65;
+  color: var(--dcls-res-text-secondary);
+  max-width: 72ch;
+  margin: 0;
+}
+
+/* Executive KPI Stats Bento Grid (.result-stats-row & .stat-pill) */
+#screen-exam .result-stats-row {
+  grid-area: stats;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+  gap: var(--space-2, 8px) var(--space-3, 12px);
+  margin: var(--space-1, 4px) 0 0;
+  width: 100%;
+}
+
+#screen-exam .result-stats-row .stat-pill {
+  background: var(--dcls-res-surface-inset);
+  border: 1px solid var(--dcls-res-border-default);
+  border-left: 3px solid var(--dcls-res-accent);
+  border-radius: var(--radius-sm, 10px);
+  padding: 10px 14px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--dcls-res-text-primary);
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03);
+}
+
+#screen-exam .result-stats-row .stat-pill strong {
+  color: var(--dcls-res-accent-bright);
+  font-weight: 800;
+}
+
+:root[data-theme="truc-thu"] #screen-exam .result-stats-row .stat-pill strong,
+:root[data-theme="light"] #screen-exam .result-stats-row .stat-pill strong,
+body.theme-truc-thu #screen-exam .result-stats-row .stat-pill strong {
+  color: var(--dcls-vermilion, #8B2500);
+}
+
+#screen-exam .result-stats-row #res-stat-bonus {
+  border-left-color: var(--dcls-jade, #1F7A6B);
+}
+
+/* Executive Actions Footer (.result-actions-row) */
+#screen-exam .result-actions-row {
+  grid-area: actions;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--space-2, 10px);
+  margin-top: var(--space-3, 12px);
+  padding-top: var(--space-4, 16px);
+  border-top: 1px solid var(--dcls-res-border-subtle);
+}
+
+#screen-exam .result-actions-row button,
+#screen-exam .result-actions-row a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 42px;
+  padding: 9px 18px !important;
+  border-radius: var(--radius-sm, 10px) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.84rem !important;
+  font-weight: 700 !important;
+  text-decoration: none;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    transform 0.18s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease,
+    opacity 0.2s ease;
+}
+
+/* Primary Retake Button */
+#screen-exam #btn-retake-exam {
+  background: linear-gradient(135deg, var(--dcls-vermilion, #8E2424) 0%, #A93226 100%) !important;
+  color: #FFFDF9 !important;
+  border: 1px solid rgba(245, 215, 127, 0.45) !important;
+  box-shadow: 0 4px 14px rgba(142, 36, 36, 0.35);
+}
+
+#screen-exam #btn-retake-exam:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(142, 36, 36, 0.48);
+}
+
+/* Secondary Action Buttons (Neutralize broken inline colors on Light/Dark) */
+#screen-exam #btn-back-to-catalog,
+#screen-exam #btn-res-view-mistakes,
+#screen-exam #btn-res-open-bang-vang,
+#screen-exam .result-actions-row a.home-btn {
+  background: var(--dcls-res-surface-higher) !important;
+  color: var(--dcls-res-text-primary) !important;
+  border: 1px solid var(--dcls-res-border-strong) !important;
+}
+
+#screen-exam #btn-res-view-mistakes {
+  background: var(--dcls-res-accent-soft) !important;
+  color: var(--dcls-res-accent-bright) !important;
+}
+
+:root[data-theme="truc-thu"] #screen-exam #btn-res-view-mistakes,
+:root[data-theme="light"] #screen-exam #btn-res-view-mistakes,
+body.theme-truc-thu #screen-exam #btn-res-view-mistakes {
+  background: rgba(139, 37, 0, 0.08) !important;
+  color: #8B2500 !important;
+  border-color: #8B2500 !important;
+}
+
+#screen-exam #btn-back-to-catalog:hover,
+#screen-exam #btn-res-view-mistakes:hover,
+#screen-exam #btn-res-open-bang-vang:hover,
+#screen-exam .result-actions-row a.home-btn:hover {
+  background: var(--dcls-res-accent) !important;
+  color: var(--dcls-text-on-gold, #1A1109) !important;
+  border-color: var(--dcls-res-accent) !important;
+  transform: translateY(-1px);
+}
+
+:root[data-theme="truc-thu"] #screen-exam #btn-back-to-catalog:hover,
+:root[data-theme="truc-thu"] #screen-exam #btn-res-view-mistakes:hover,
+:root[data-theme="truc-thu"] #screen-exam #btn-res-open-bang-vang:hover,
+:root[data-theme="truc-thu"] #screen-exam .result-actions-row a.home-btn:hover,
+body.theme-truc-thu #screen-exam #btn-back-to-catalog:hover,
+body.theme-truc-thu #screen-exam #btn-res-view-mistakes:hover,
+body.theme-truc-thu #screen-exam #btn-res-open-bang-vang:hover,
+body.theme-truc-thu #screen-exam .result-actions-row a.home-btn:hover {
+  background: #8B2500 !important;
+  color: #FFFDF9 !important;
+  border-color: #8B2500 !important;
+}
+
+/* Imperial Certificate CTA (>= 9.0) */
+#screen-exam #btn-create-certificate {
+  background: linear-gradient(135deg, #B88917 0%, #F5D77F 52%, #D4AF37 100%) !important;
+  color: #1A1109 !important;
+  border: 1.5px solid #FFF3D6 !important;
+  font-weight: 800 !important;
+  box-shadow: 0 4px 16px rgba(212, 175, 55, 0.35);
+}
+
+#screen-exam #btn-create-certificate:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 22px rgba(212, 175, 55, 0.5);
+}
+
+/* ==========================================================================
+   3. QUICK REVIEW FILTER BAR (« CHỈ HIỆN CÂU LÀM SAI / CHƯA TỐI ĐA ĐIỂM ») — T0553–T0556
+   ========================================================================== */
+.dcls-review-filter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3, 12px);
+  background: var(--dcls-res-surface-card);
+  border: 1.5px solid var(--dcls-res-border-strong);
+  border-radius: var(--radius-md, 14px);
+  padding: 12px 18px;
+  margin-bottom: var(--space-6, 24px);
+  box-shadow: var(--dcls-res-shadow-card);
+  position: sticky;
+  top: 66px;
+  z-index: calc(var(--z-sticky, 400) - 10);
+  backdrop-filter: blur(var(--blur-md, 12px));
+  -webkit-backdrop-filter: blur(var(--blur-md, 12px));
+}
+
+:root[data-theme="truc-thu"] .dcls-review-filter-bar,
+:root[data-theme="light"] .dcls-review-filter-bar,
+body.theme-truc-thu .dcls-review-filter-bar {
+  background: rgba(255, 253, 249, 0.95);
+  border-color: var(--dcls-border-gold, #C4A466);
+}
+
+.dcls-filter-info {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  min-width: 0;
+}
+
+.dcls-filter-label {
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: var(--dcls-res-text-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dcls-filter-summary {
+  font-size: 0.78rem;
+  color: var(--dcls-res-text-secondary);
+  font-weight: 600;
+}
+
+.dcls-filter-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.dcls-btn-filter-imperfect {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 8px 16px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1.5px solid var(--dcls-res-border-strong);
+  background: var(--dcls-res-surface-elevated);
+  color: var(--dcls-res-text-primary);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+  transition:
+    transform 0.16s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.dcls-btn-filter-imperfect:hover {
+  border-color: var(--dcls-res-accent-bright);
+  background: var(--dcls-res-accent-soft);
+}
+
+.dcls-btn-filter-imperfect[aria-pressed="true"],
+.dcls-btn-filter-imperfect.is-active {
+  background: linear-gradient(135deg, var(--dcls-vermilion, #8E2424) 0%, #A93226 100%);
+  border-color: var(--dcls-gold-bright, #F5D77F);
+  color: #FFFDF9;
+  box-shadow: 0 4px 14px rgba(142, 36, 36, 0.38);
+}
+
+:root[data-theme="truc-thu"] .dcls-btn-filter-imperfect[aria-pressed="true"],
+:root[data-theme="light"] .dcls-btn-filter-imperfect[aria-pressed="true"],
+body.theme-truc-thu .dcls-btn-filter-imperfect[aria-pressed="true"] {
+  background: #8B2500;
+  border-color: #5C1500;
+  color: #FFFDF9;
+}
+
+.dcls-filter-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 7px;
+  border-radius: var(--radius-pill, 9999px);
+  font-size: 0.74rem;
+  font-weight: 800;
+  background: var(--dcls-res-wrong-pill-bg);
+  color: var(--dcls-res-wrong-pill-fg);
+  border: 1px solid var(--dcls-res-wrong-pill-bd);
+}
+
+.dcls-btn-filter-imperfect[aria-pressed="true"] .dcls-filter-badge {
+  background: rgba(255, 253, 249, 0.2);
+  color: #FFFDF9;
+  border-color: rgba(255, 253, 249, 0.45);
+}
+
+.dcls-btn-jump-roadmap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 40px;
+  padding: 8px 13px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--dcls-res-border-default);
+  background: transparent;
+  color: var(--dcls-res-text-secondary);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.dcls-btn-jump-roadmap:hover {
+  background: var(--dcls-res-accent-soft);
+  border-color: var(--dcls-res-accent);
+  color: var(--dcls-res-text-primary);
+}
+
+/* Filtered Hidden States */
+.dcls-filter-hidden {
+  display: none !important;
+}
+
+/* Dim already-correct statements inside a partially-correct Part II passage when filtering */
+#screen-exam.dcls-filtering-imperfect .statement-row.correct-row {
+  opacity: 0.72;
+}
+
+#screen-exam.dcls-filtering-imperfect #exam-sticky-sidebar .palette-dot.dot-correct {
+  opacity: 0.34;
+}
+
+/* Perfect Score Celebration State when Filtering 0 Mistakes */
+.dcls-filter-perfect-banner {
+  background: var(--dcls-res-correct-bg);
+  border: 1.5px solid var(--dcls-res-correct-border);
+  border-left: 5px solid var(--dcls-res-correct-bar);
+  border-radius: var(--radius-md, 14px);
+  padding: var(--space-5, 20px) var(--space-6, 24px);
+  margin-bottom: var(--space-6, 24px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-4, 16px);
+  color: var(--dcls-res-text-primary);
+}
+
+.dcls-filter-perfect-banner h4 {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--dcls-res-correct-pill-fg);
+  margin: 0 0 4px;
+}
+
+.dcls-filter-perfect-banner p {
+  font-size: 0.875rem;
+  color: var(--dcls-res-text-secondary);
+  margin: 0;
+}
+
+/* ==========================================================================
+   4. CALM, LUXURIOUS CORRECT / WRONG STATES & EXPLANATIONS — T0557–T0560
+   Covers .option-btn.correct/.wrong, .opt-card.is-correct/.is-wrong,
+   .battle-opt-btn.correct/.wrong, .statement-row.correct-row/.wrong-row
+   ========================================================================== */
+
+/* Hide decorative military stamp seal after submit so it never overlaps .result-badge */
+#screen-exam .opt-card.locked .opt-stamp-seal {
+  opacity: 0.14;
+  right: 170px;
+}
+
+/* Per-Question Score Pill inside .question-meta (Beats #screen-exam .question-meta > span:last-child) */
+.dcls-q-score-pill,
+#screen-exam .question-meta > span.dcls-q-score-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill, 9999px);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+.dcls-q-score-pill--full,
+#screen-exam .question-meta > span.dcls-q-score-pill.dcls-q-score-pill--full {
+  background: var(--dcls-res-correct-pill-bg);
+  color: var(--dcls-res-correct-pill-fg);
+  border: 1px solid var(--dcls-res-correct-pill-bd);
+}
+
+.dcls-q-score-pill--partial,
+#screen-exam .question-meta > span.dcls-q-score-pill.dcls-q-score-pill--partial {
+  background: var(--dcls-res-amber-pill-bg);
+  color: var(--dcls-res-amber-pill-fg);
+  border: 1px solid var(--dcls-res-amber-pill-bd);
+}
+
+.dcls-q-score-pill--zero,
+#screen-exam .question-meta > span.dcls-q-score-pill.dcls-q-score-pill--zero {
+  background: var(--dcls-res-wrong-pill-bg);
+  color: var(--dcls-res-wrong-pill-fg);
+  border: 1px solid var(--dcls-res-wrong-pill-bd);
+}
+
+/* --- 4.1 CORRECT OPTION STATE (DARK & LIGHT — ZERO BORDER-WIDTH / TEXT SHIFT) --- */
+.option-btn.correct,
+.option-btn.is-correct,
+#screen-exam .option-btn.correct,
+#screen-exam .opt-card.is-correct,
+#screen-exam .opt-card.correct,
+#panel-battle-mode .battle-opt-btn.correct {
+  background: var(--dcls-res-correct-bg) !important;
+  border: 1.5px solid var(--dcls-res-correct-border) !important;
+  color: var(--dcls-res-text-primary) !important;
+  box-shadow: inset 3.5px 0 0 0 var(--dcls-res-correct-bar), 0 2px 10px rgba(25, 111, 61, 0.10) !important;
+}
+
+:root[data-theme="truc-thu"] .option-btn.correct,
+:root[data-theme="truc-thu"] #screen-exam .option-btn.correct,
+:root[data-theme="truc-thu"] #screen-exam .opt-card.is-correct,
+:root[data-theme="truc-thu"] #screen-exam .opt-card.correct,
+:root[data-theme="truc-thu"] #panel-battle-mode .battle-opt-btn.correct,
+:root[data-theme="light"] .option-btn.correct,
+:root[data-theme="light"] #screen-exam .opt-card.is-correct,
+body.theme-truc-thu .option-btn.correct,
+body.theme-truc-thu #screen-exam .option-btn.correct,
+body.theme-truc-thu #screen-exam .opt-card.is-correct,
+body.theme-truc-thu #screen-exam .opt-card.correct,
+body.theme-truc-thu #panel-battle-mode .battle-opt-btn.correct {
+  background: var(--dcls-res-correct-bg) !important;
+  border-color: var(--dcls-res-correct-border) !important;
+  color: var(--dcls-res-text-primary) !important;
+  box-shadow: inset 3.5px 0 0 0 var(--dcls-res-correct-bar), 0 2px 10px rgba(25, 111, 61, 0.08) !important;
+}
+
+#screen-exam .opt-card.is-correct .opt-text,
+#screen-exam .option-btn.correct .opt-text {
+  color: var(--dcls-res-text-primary) !important;
+  font-weight: 500 !important;
+}
+
+#screen-exam .opt-card.is-correct .opt-badge,
+.option-btn.correct .opt-badge {
+  background: var(--dcls-res-correct-badge-bg) !important;
+  color: var(--dcls-res-correct-badge-fg) !important;
+  border-color: var(--dcls-res-correct-border) !important;
+  box-shadow: none !important;
+}
+
+/* --- 4.2 WRONG OPTION STATE (DARK & LIGHT — ZERO BORDER-WIDTH / TEXT SHIFT) --- */
+.option-btn.wrong,
+.option-btn.is-wrong,
+#screen-exam .option-btn.wrong,
+#screen-exam .opt-card.is-wrong,
+#screen-exam .opt-card.wrong,
+#panel-battle-mode .battle-opt-btn.wrong {
+  background: var(--dcls-res-wrong-bg) !important;
+  border: 1.5px solid var(--dcls-res-wrong-border) !important;
+  color: var(--dcls-res-text-primary) !important;
+  box-shadow: inset 3.5px 0 0 0 var(--dcls-res-wrong-bar), 0 2px 10px rgba(142, 36, 36, 0.10) !important;
+}
+
+:root[data-theme="truc-thu"] .option-btn.wrong,
+:root[data-theme="truc-thu"] #screen-exam .option-btn.wrong,
+:root[data-theme="truc-thu"] #screen-exam .opt-card.is-wrong,
+:root[data-theme="truc-thu"] #screen-exam .opt-card.wrong,
+:root[data-theme="truc-thu"] #panel-battle-mode .battle-opt-btn.wrong,
+:root[data-theme="light"] .option-btn.wrong,
+:root[data-theme="light"] #screen-exam .opt-card.is-wrong,
+body.theme-truc-thu .option-btn.wrong,
+body.theme-truc-thu #screen-exam .option-btn.wrong,
+body.theme-truc-thu #screen-exam .opt-card.is-wrong,
+body.theme-truc-thu #screen-exam .opt-card.wrong,
+body.theme-truc-thu #panel-battle-mode .battle-opt-btn.wrong {
+  background: var(--dcls-res-wrong-bg) !important;
+  border-color: var(--dcls-res-wrong-border) !important;
+  color: var(--dcls-res-text-primary) !important;
+  box-shadow: inset 3.5px 0 0 0 var(--dcls-res-wrong-bar), 0 2px 10px rgba(142, 36, 36, 0.08) !important;
+}
+
+#screen-exam .opt-card.is-wrong .opt-text,
+#screen-exam .option-btn.wrong .opt-text {
+  color: var(--dcls-res-text-primary) !important;
+}
+
+#screen-exam .opt-card.is-wrong .opt-badge,
+.option-btn.wrong .opt-badge {
+  background: var(--dcls-res-wrong-badge-bg) !important;
+  color: var(--dcls-res-wrong-badge-fg) !important;
+  border-color: var(--dcls-res-wrong-border) !important;
+  box-shadow: none !important;
+}
+
+/* Status Badges on Options & Part II Statements */
+#screen-exam .result-badge.correct-badge,
+#screen-exam .status-pill.status-review-correct {
+  background: var(--dcls-res-correct-pill-bg) !important;
+  color: var(--dcls-res-correct-pill-fg) !important;
+  border: 1px solid var(--dcls-res-correct-pill-bd) !important;
+  font-weight: 700;
+}
+
+#screen-exam .result-badge.wrong-badge,
+#screen-exam .status-pill.status-review-wrong {
+  background: var(--dcls-res-wrong-pill-bg) !important;
+  color: var(--dcls-res-wrong-pill-fg) !important;
+  border: 1px solid var(--dcls-res-wrong-pill-bd) !important;
+  font-weight: 700;
+}
+
+/* Part II Statement Rows (Post-Submit) */
+#screen-exam .statement-row.correct-row {
+  background: var(--dcls-res-correct-bg) !important;
+  border: 1.5px solid var(--dcls-res-correct-border) !important;
+  border-left: 4px solid var(--dcls-res-correct-bar) !important;
+}
+
+#screen-exam .statement-row.wrong-row {
+  background: var(--dcls-res-wrong-bg) !important;
+  border: 1.5px solid var(--dcls-res-wrong-border) !important;
+  border-left: 4px solid var(--dcls-res-wrong-bar) !important;
+}
+
+#screen-exam .statement-row.correct-row .statement-text,
+#screen-exam .statement-row.wrong-row .statement-text {
+  color: var(--dcls-res-text-primary) !important;
+}
+
+/* --- 4.3 PEDAGOGICAL EXPLANATION BOXES (.explain-box & .tang-thu-cac-widget) --- */
+#screen-exam .explain-box {
+  background: var(--dcls-res-explain-bg) !important;
+  border: 1px solid var(--dcls-res-border-default) !important;
+  border-left: 4px solid var(--dcls-res-accent) !important;
+  border-radius: var(--radius-sm, 10px);
+  padding: 14px 18px;
+  margin-top: 14px;
+  font-size: calc(0.9rem * var(--dcls-exam-font-scale, 1));
+  color: var(--dcls-res-text-primary) !important;
+  line-height: 1.68;
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.08));
+}
+
+#screen-exam .explain-box.dcls-stmt-explain-correct {
+  background: var(--dcls-res-correct-bg-flat) !important;
+  border-color: var(--dcls-res-correct-border) !important;
+  border-left: 4px solid var(--dcls-res-correct-bar) !important;
+}
+
+#screen-exam .explain-box.dcls-stmt-explain-wrong {
+  background: var(--dcls-res-wrong-bg-flat) !important;
+  border-color: var(--dcls-res-wrong-border) !important;
+  border-left: 4px solid var(--dcls-res-wrong-bar) !important;
+}
+
+#screen-exam .explain-title {
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--dcls-res-accent-bright) !important;
+  margin-bottom: 8px;
+}
+
+:root[data-theme="truc-thu"] #screen-exam .explain-title,
+:root[data-theme="light"] #screen-exam .explain-title,
+body.theme-truc-thu #screen-exam .explain-title {
+  color: var(--dcls-vermilion, #8B2500) !important;
+}
+
+/* Answer key callout banner inside Part I .explain-box */
+#screen-exam .dcls-explain-answer-banner {
+  background: var(--dcls-res-correct-pill-bg) !important;
+  border: 1px solid var(--dcls-res-correct-pill-bd) !important;
+  color: var(--dcls-res-correct-pill-fg) !important;
+  border-radius: var(--radius-xs, 6px);
+  padding: 8px 12px;
+  margin-bottom: 10px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+#screen-exam .dcls-explain-answer-banner .dcls-user-miss-note {
+  color: var(--dcls-res-wrong-pill-fg) !important;
+  font-weight: 600;
+  font-size: 0.8rem;
+  margin-top: 4px;
+}
+
+#screen-exam .dcls-explain-answer-banner .dcls-user-skip-note {
+  color: var(--dcls-res-amber-pill-fg) !important;
+  font-weight: 600;
+  font-size: 0.8rem;
+  margin-top: 4px;
+}
+
+#screen-exam .dcls-stmt-verdict-true {
+  color: var(--dcls-res-correct-pill-fg) !important;
+}
+
+#screen-exam .dcls-stmt-verdict-false {
+  color: var(--dcls-res-wrong-pill-fg) !important;
+}
+
+/* In-Question Tàng Thư Các Study Callout (.tang-thu-cac-widget) */
+#screen-exam .tang-thu-cac-widget {
+  background: var(--dcls-res-widget-bg) !important;
+  border: 1px solid var(--dcls-res-border-strong) !important;
+  border-radius: var(--radius-sm, 10px);
+  padding: 13px 18px;
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+#screen-exam .tang-thu-cac-widget .widget-title {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  color: var(--dcls-res-text-primary) !important;
+}
+
+#screen-exam .tang-thu-cac-widget .dcls-widget-kicker {
+  color: var(--dcls-res-accent-bright) !important;
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+:root[data-theme="truc-thu"] #screen-exam .tang-thu-cac-widget .dcls-widget-kicker,
+body.theme-truc-thu #screen-exam .tang-thu-cac-widget .dcls-widget-kicker {
+  color: var(--dcls-vermilion, #8B2500) !important;
+}
+
+#screen-exam .tang-thu-cac-widget .widget-btn {
+  background: linear-gradient(135deg, var(--dcls-gold, #D4AF37) 0%, #B88917 100%);
+  color: #1A1109 !important;
+  border: 1px solid rgba(255, 243, 214, 0.5);
+  border-radius: var(--radius-xs, 6px);
+  padding: 8px 15px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-decoration: none;
+  touch-action: manipulation;
+  transition:
+    transform 0.18s ease,
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+:root[data-theme="truc-thu"] #screen-exam .tang-thu-cac-widget .widget-btn,
+:root[data-theme="light"] #screen-exam .tang-thu-cac-widget .widget-btn,
+body.theme-truc-thu #screen-exam .tang-thu-cac-widget .widget-btn {
+  background: #8B2500;
+  color: #FFFDF9 !important;
+  border-color: #5C1500;
+}
+
+#screen-exam .tang-thu-cac-widget .widget-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+}
+
+/* ==========================================================================
+   5. OLYMPIAD ESSAYS & MARKING RUBRIC (#section-essays-wrapper) — T0561–T0564
+   ========================================================================== */
+#section-essays-wrapper {
+  margin-top: var(--space-7, 28px);
+}
+
+#section-essays-wrapper #sec-header-p3 {
+  background: linear-gradient(135deg, var(--dcls-res-surface-elevated) 0%, var(--dcls-res-surface-card) 100%);
+  border: 1.5px solid var(--dcls-res-border-strong);
+  border-left: 5px solid var(--dcls-res-accent);
+  border-radius: var(--radius-md, 14px);
+  padding: 16px 22px;
+  margin-bottom: var(--space-4, 16px);
+}
+
+#section-essays-wrapper .essay-card {
+  position: relative;
+  background: var(--dcls-res-surface-card) !important;
+  border: 1.5px solid var(--dcls-res-border-default) !important;
+  border-top: 3px solid var(--dcls-res-accent) !important;
+  border-radius: var(--radius-md, 14px);
+  padding: var(--space-6, 24px) var(--space-7, 28px);
+  margin-bottom: var(--space-5, 20px);
+  box-shadow: var(--dcls-res-shadow-card);
+  color: var(--dcls-res-text-primary);
+}
+
+#section-essays-wrapper .essay-card .question-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+  border-bottom: 1px dashed var(--dcls-res-border-default);
+}
+
+.dcls-essay-badge-code {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--dcls-res-accent-bright);
+}
+
+:root[data-theme="truc-thu"] .dcls-essay-badge-code,
+:root[data-theme="light"] .dcls-essay-badge-code,
+body.theme-truc-thu .dcls-essay-badge-code {
+  color: var(--dcls-vermilion, #8B2500);
+}
+
+.dcls-essay-points-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill, 9999px);
+  font-size: 0.76rem;
+  font-weight: 800;
+  background: var(--dcls-res-accent-soft);
+  border: 1px solid var(--dcls-res-border-strong);
+  color: var(--dcls-res-accent-bright);
+}
+
+:root[data-theme="truc-thu"] .dcls-essay-points-chip,
+:root[data-theme="light"] .dcls-essay-points-chip,
+body.theme-truc-thu .dcls-essay-points-chip {
+  color: #8B2500;
+  border-color: #C4A466;
+}
+
+#section-essays-wrapper .essay-card .question-stem {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: calc(1.04rem * var(--dcls-exam-font-scale, 1)) !important;
+  line-height: 1.74 !important;
+  color: var(--dcls-res-text-primary) !important;
+  font-weight: 600;
+  white-space: pre-line;
+}
+
+#section-essays-wrapper .essay-textarea {
+  width: 100%;
+  min-height: 148px;
+  padding: 14px 16px;
+  margin-top: 14px;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 1rem;
+  line-height: 1.68;
+  background: var(--dcls-res-surface-inset) !important;
+  color: var(--dcls-res-text-primary) !important;
+  border: 1.5px solid var(--dcls-res-border-default) !important;
+  border-radius: var(--radius-sm, 10px);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#section-essays-wrapper .essay-textarea::placeholder {
+  color: var(--dcls-res-text-muted);
+}
+
+#section-essays-wrapper .essay-textarea:focus:not(:disabled) {
+  border-color: var(--dcls-res-accent) !important;
+  box-shadow: 0 0 0 3px var(--dcls-res-accent-soft) !important;
+  outline: none;
+}
+
+#section-essays-wrapper .essay-textarea:disabled {
+  opacity: 0.82;
+  cursor: default;
+}
+
+.dcls-essay-editor-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: 0.76rem;
+  color: var(--dcls-res-text-muted);
+}
+
+.dcls-essay-word-count {
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-weight: 600;
+  color: var(--dcls-res-text-secondary);
+}
+
+/* Post-Submit Essay Review & Marking Rubric */
+#section-essays-wrapper .essay-review-wrapper {
+  margin-top: var(--space-5, 20px);
+  padding-top: var(--space-4, 16px);
+  border-top: 1px solid var(--dcls-res-border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4, 16px);
+}
+
+#section-essays-wrapper .essay-user-review {
+  background: var(--dcls-res-surface-elevated) !important;
+  border: 1px solid var(--dcls-res-border-default) !important;
+  border-radius: var(--radius-sm, 10px);
+  padding: 16px 18px;
+}
+
+#section-essays-wrapper .essay-user-review strong {
+  color: var(--dcls-res-accent-bright) !important;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+:root[data-theme="truc-thu"] #section-essays-wrapper .essay-user-review strong,
+body.theme-truc-thu #section-essays-wrapper .essay-user-review strong {
+  color: #8B2500 !important;
+}
+
+#section-essays-wrapper .essay-user-text-display {
+  background: var(--dcls-res-surface-inset) !important;
+  border: 1px solid var(--dcls-res-border-subtle) !important;
+  color: var(--dcls-res-text-primary) !important;
+  border-radius: var(--radius-xs, 6px);
+  padding: 12px 15px;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+
+#section-essays-wrapper .essay-match-highlight {
+  background: var(--dcls-res-mark-bg) !important;
+  color: var(--dcls-res-mark-fg) !important;
+  border-bottom: 2px solid var(--dcls-res-mark-bd) !important;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+#section-essays-wrapper .essay-matched-box {
+  background: var(--dcls-res-correct-bg-flat) !important;
+  border: 1px solid var(--dcls-res-correct-border) !important;
+  border-radius: var(--radius-sm, 10px);
+  padding: 13px 16px;
+}
+
+#section-essays-wrapper .essay-matched-box.empty {
+  background: var(--dcls-res-amber-pill-bg) !important;
+  border-color: var(--dcls-res-amber-pill-bd) !important;
+}
+
+#section-essays-wrapper .essay-matched-title {
+  color: var(--dcls-res-correct-pill-fg) !important;
+  font-size: 0.82rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+#section-essays-wrapper .essay-matched-box.empty .essay-matched-title {
+  color: var(--dcls-res-amber-pill-fg) !important;
+  margin-bottom: 0;
+}
+
+#section-essays-wrapper .essay-pill {
+  background: var(--dcls-res-correct-pill-bg) !important;
+  color: var(--dcls-res-correct-pill-fg) !important;
+  border: 1px solid var(--dcls-res-correct-pill-bd) !important;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 4px 11px;
+  border-radius: var(--radius-pill, 9999px);
+}
+
+/* Official HSG Rubric Sheet (.essay-guide-box) */
+#section-essays-wrapper .essay-guide-box {
+  background: var(--dcls-res-explain-bg) !important;
+  border: 1.5px solid var(--dcls-res-border-strong) !important;
+  border-left: 5px solid var(--dcls-res-accent) !important;
+  border-radius: var(--radius-md, 14px) !important;
+  padding: 20px 22px !important;
+  color: var(--dcls-res-text-primary) !important;
+  box-shadow: var(--dcls-shadow-sm, 0 2px 10px rgba(0, 0, 0, 0.12));
+}
+
+.dcls-rubric-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--dcls-res-border-default);
+}
+
+.dcls-rubric-heading {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: var(--dcls-res-accent-bright);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+:root[data-theme="truc-thu"] .dcls-rubric-heading,
+body.theme-truc-thu .dcls-rubric-heading {
+  color: #8B2500;
+}
+
+.dcls-rubric-selfcheck-stat {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 4px 11px;
+  border-radius: var(--radius-pill, 9999px);
+  background: var(--dcls-res-surface-inset);
+  border: 1px solid var(--dcls-res-border-default);
+  color: var(--dcls-res-text-secondary);
+}
+
+.dcls-rubric-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dcls-rubric-section {
+  background: var(--dcls-res-surface-inset);
+  border: 1px solid var(--dcls-res-border-subtle);
+  border-radius: var(--radius-sm, 10px);
+  padding: 13px 16px;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.dcls-rubric-section.is-checked {
+  border-color: var(--dcls-res-correct-border);
+  background: var(--dcls-res-correct-bg-flat);
+}
+
+.dcls-rubric-sec-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.dcls-rubric-check-label {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 9px;
+  cursor: pointer;
+  font-weight: 800;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: var(--dcls-res-text-primary);
+  touch-action: manipulation;
+  flex: 1;
+}
+
+.dcls-rubric-checkbox {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  flex-shrink: 0;
+  accent-color: var(--dcls-jade, #1F7A6B);
+  cursor: pointer;
+}
+
+.dcls-rubric-pts {
+  flex-shrink: 0;
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: var(--radius-pill, 9999px);
+  background: var(--dcls-res-accent-soft);
+  border: 1px solid var(--dcls-res-border-strong);
+  color: var(--dcls-res-accent-bright);
+}
+
+:root[data-theme="truc-thu"] .dcls-rubric-pts,
+body.theme-truc-thu .dcls-rubric-pts {
+  color: #8B2500;
+}
+
+.dcls-rubric-points-ul {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dcls-rubric-points-ul li {
+  position: relative;
+  font-size: calc(0.89rem * var(--dcls-exam-font-scale, 1));
+  line-height: 1.68;
+  color: var(--dcls-res-text-primary);
+}
+
+.dcls-rubric-points-ul li::before {
+  content: "◆";
+  position: absolute;
+  left: -16px;
+  top: 0.1em;
+  font-size: 0.62rem;
+  color: var(--dcls-res-accent);
+}
+
+/* Extended HSG Deep-Dive Reference (<details>) */
+.dcls-hsg-deep-dive {
+  margin-top: 14px;
+  border: 1px dashed var(--dcls-res-border-strong);
+  border-radius: var(--radius-sm, 10px);
+  background: var(--dcls-res-surface-inset);
+  overflow: hidden;
+}
+
+.dcls-hsg-deep-dive summary {
+  padding: 11px 16px;
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: var(--dcls-res-accent-bright);
+  cursor: pointer;
+  user-select: none;
+  touch-action: manipulation;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+:root[data-theme="truc-thu"] .dcls-hsg-deep-dive summary,
+body.theme-truc-thu .dcls-hsg-deep-dive summary {
+  color: #8B2500;
+}
+
+.dcls-hsg-deep-dive summary::-webkit-details-marker {
+  display: none;
+}
+
+.dcls-hsg-deep-dive-body {
+  padding: 14px 18px 16px;
+  border-top: 1px solid var(--dcls-res-border-subtle);
+  font-size: 0.88rem;
+  line-height: 1.72;
+  color: var(--dcls-res-text-primary);
+  white-space: pre-line;
+}
+
+/* ==========================================================================
+   6. ACADEMIC DIAGNOSTIC & STUDY ROADMAP (#roadmap-review-box) — T0565–T0567
+   ========================================================================== */
+#screen-exam .roadmap-review-box {
+  position: relative;
+  background:
+    radial-gradient(circle at 95% 10%, rgba(212, 175, 55, 0.08) 0%, transparent 45%),
+    linear-gradient(160deg, var(--dcls-res-surface-elevated) 0%, var(--dcls-res-surface-card) 100%) !important;
+  border: 1.5px solid var(--dcls-res-border-strong) !important;
+  border-radius: var(--radius-lg, 20px);
+  padding: var(--space-7, 28px);
+  margin-top: var(--space-8, 32px);
+  box-shadow: var(--dcls-res-shadow-card);
+  color: var(--dcls-res-text-primary);
+}
+
+#screen-exam .roadmap-title {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: clamp(1.15rem, 1.8vw, 1.4rem);
+  font-weight: 800;
+  color: var(--dcls-res-accent-bright) !important;
+  margin-bottom: 6px;
+}
+
+:root[data-theme="truc-thu"] #screen-exam .roadmap-title,
+:root[data-theme="light"] #screen-exam .roadmap-title,
+body.theme-truc-thu #screen-exam .roadmap-title {
+  color: #8B2500 !important;
+}
+
+#screen-exam .roadmap-desc {
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: var(--dcls-res-text-secondary) !important;
+  margin-bottom: var(--space-4, 16px);
+}
+
+/* Diagnostic KPI Strip inside Roadmap */
+.dcls-roadmap-diagnostics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+  margin-bottom: var(--space-5, 20px);
+}
+
+.dcls-roadmap-diag-card {
+  background: var(--dcls-res-surface-inset);
+  border: 1px solid var(--dcls-res-border-default);
+  border-radius: var(--radius-sm, 10px);
+  padding: 11px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.dcls-roadmap-diag-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--dcls-res-text-muted);
+}
+
+.dcls-roadmap-stat-val {
+  font-size: 1.02rem;
+  font-weight: 800;
+  color: var(--dcls-res-text-primary);
+}
+
+/* Academic Syllabus Item (.roadmap-item) */
+#screen-exam .roadmap-item {
+  background: var(--dcls-res-surface-card) !important;
+  border: 1px solid var(--dcls-res-border-default) !important;
+  border-left: 4px solid var(--dcls-res-accent) !important;
+  border-radius: var(--radius-md, 14px);
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.18s ease;
+}
+
+#screen-exam .roadmap-item:hover {
+  border-color: var(--dcls-res-border-strong) !important;
+  box-shadow: var(--dcls-shadow-sm, 0 4px 14px rgba(0, 0, 0, 0.16));
+}
+
+.dcls-roadmap-idx-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.dcls-roadmap-idx {
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: var(--radius-xs, 6px);
+  background: var(--dcls-res-accent-soft);
+  border: 1px solid var(--dcls-res-border-strong);
+  color: var(--dcls-res-accent-bright);
+}
+
+:root[data-theme="truc-thu"] .dcls-roadmap-idx,
+body.theme-truc-thu .dcls-roadmap-idx {
+  color: #8B2500;
+}
+
+.dcls-roadmap-priority {
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 2px 9px;
+  border-radius: var(--radius-pill, 9999px);
+}
+
+.dcls-roadmap-priority--high {
+  background: var(--dcls-res-wrong-pill-bg);
+  color: var(--dcls-res-wrong-pill-fg);
+  border: 1px solid var(--dcls-res-wrong-pill-bd);
+}
+
+.dcls-roadmap-priority--mastered {
+  background: var(--dcls-res-correct-pill-bg);
+  color: var(--dcls-res-correct-pill-fg);
+  border: 1px solid var(--dcls-res-correct-pill-bd);
+}
+
+#screen-exam .roadmap-item-info {
+  flex: 1 1 320px;
+  min-width: 0;
+}
+
+#screen-exam .roadmap-item-info h4 {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: 1.04rem !important;
+  font-weight: 800;
+  color: var(--dcls-res-text-primary) !important;
+  margin-bottom: 5px;
+}
+
+#screen-exam .roadmap-item-info p {
+  font-size: 0.85rem !important;
+  line-height: 1.55;
+  color: var(--dcls-res-text-secondary) !important;
+  font-weight: 500;
+}
+
+/* Interactive Question Jump Chips inside Roadmap */
+.dcls-roadmap-q-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.dcls-roadmap-q-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--dcls-res-border-default);
+  background: var(--dcls-res-surface-inset);
+  color: var(--dcls-res-text-primary);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.75rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.dcls-roadmap-q-chip:hover {
+  background: var(--dcls-res-accent-soft);
+  border-color: var(--dcls-res-accent);
+}
+
+#screen-exam .roadmap-link-btn {
+  background: linear-gradient(135deg, var(--dcls-gold, #D4AF37) 0%, #B88917 100%);
+  color: #1A1109 !important;
+  border: 1px solid rgba(255, 243, 214, 0.5);
+  border-radius: var(--radius-sm, 10px);
+  padding: 10px 18px;
+  font-size: 0.84rem;
+  font-weight: 800;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  white-space: nowrap;
+  touch-action: manipulation;
+  transition:
+    transform 0.18s ease,
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+:root[data-theme="truc-thu"] #screen-exam .roadmap-link-btn,
+:root[data-theme="light"] #screen-exam .roadmap-link-btn,
+body.theme-truc-thu #screen-exam .roadmap-link-btn {
+  background: #8B2500;
+  color: #FFFDF9 !important;
+  border-color: #5C1500;
+}
+
+#screen-exam .roadmap-link-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(212, 175, 55, 0.28);
+}
+
+/* ==========================================================================
+   7. RESPONSIVE MOBILE ERGONOMICS, COARSE POINTER & ACCESSIBILITY
+   ========================================================================== */
+@media (max-width: 768px) {
+  #screen-exam .result-summary-box {
+    padding: 20px 16px !important;
+    text-align: center;
+  }
+
+  .dcls-exec-eyebrow {
+    justify-content: center;
+  }
+
+  #screen-exam .grand-score-circle {
+    width: 128px !important;
+    height: 128px !important;
+    margin: 4px auto 14px !important;
+  }
+
+  #screen-exam .grand-score-circle strong {
+    font-size: 2.2rem !important;
+  }
+
+  #screen-exam .result-rank-title {
+    text-align: center;
+  }
+
+  #screen-exam .result-comment {
+    text-align: center;
+    margin: 6px auto 14px !important;
+  }
+
+  #screen-exam .result-stats-row {
+    grid-template-columns: 1fr !important;
+  }
+
+  .dcls-review-filter-bar {
+    position: static;
+    padding: 12px 14px;
+  }
+
+  .dcls-filter-controls,
+  .dcls-btn-filter-imperfect,
+  .dcls-btn-jump-roadmap,
+  #screen-exam .roadmap-link-btn,
+  #screen-exam .tang-thu-cac-widget .widget-btn {
+    width: 100%;
+  }
+
+  #section-essays-wrapper .essay-card {
+    padding: 18px 14px !important;
+  }
+
+  #section-essays-wrapper .essay-guide-box {
+    padding: 16px 14px !important;
+  }
+
+  #screen-exam .roadmap-review-box {
+    padding: 20px 15px;
+  }
+}
+
+/* Coarse Pointer Touch Target Guarantee (>= 44px) */
+@media (pointer: coarse) {
+  .dcls-btn-filter-imperfect,
+  .dcls-btn-jump-roadmap,
+  .dcls-roadmap-q-chip,
+  .dcls-rubric-check-label,
+  .dcls-hsg-deep-dive summary,
+  #screen-exam .roadmap-link-btn,
+  #screen-exam .tang-thu-cac-widget .widget-btn,
+  #screen-exam .result-actions-row button,
+  #screen-exam .result-actions-row a {
+    min-height: var(--dcls-touch-target, 44px);
+  }
+
+  .dcls-rubric-checkbox {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+/* Keyboard Focus-Visible Rings */
+.dcls-btn-filter-imperfect:focus-visible,
+.dcls-btn-jump-roadmap:focus-visible,
+.dcls-roadmap-q-chip:focus-visible,
+.dcls-rubric-checkbox:focus-visible,
+.dcls-hsg-deep-dive summary:focus-visible,
+#screen-exam .roadmap-link-btn:focus-visible,
+#screen-exam .tang-thu-cac-widget .widget-btn:focus-visible,
+#screen-exam .result-actions-row button:focus-visible,
+#screen-exam .result-actions-row a:focus-visible,
+#screen-exam .opt-card:focus-visible,
+.option-btn:focus-visible {
+  outline: 2px solid var(--dcls-gold, #D4AF37);
+  outline-offset: 2px;
+}
+
+:root[data-theme="truc-thu"] .dcls-btn-filter-imperfect:focus-visible,
+:root[data-theme="truc-thu"] .dcls-btn-jump-roadmap:focus-visible,
+:root[data-theme="truc-thu"] .dcls-roadmap-q-chip:focus-visible,
+:root[data-theme="truc-thu"] #screen-exam .roadmap-link-btn:focus-visible,
+:root[data-theme="truc-thu"] #screen-exam .opt-card:focus-visible,
+body.theme-truc-thu .dcls-btn-filter-imperfect:focus-visible,
+body.theme-truc-thu .dcls-btn-jump-roadmap:focus-visible,
+body.theme-truc-thu .dcls-roadmap-q-chip:focus-visible,
+body.theme-truc-thu #screen-exam .roadmap-link-btn:focus-visible,
+body.theme-truc-thu #screen-exam .opt-card:focus-visible {
+  outline-color: var(--dcls-vermilion, #8B2500);
+}
+
+/* Legacy WebKit Scrollbar Fallback (Strictly Guarded per Modern Web Guidance) */
+@supports not (scrollbar-color: auto) {
+  #section-essays-wrapper .essay-textarea::-webkit-scrollbar {
+    width: 10px;
+  }
+  #section-essays-wrapper .essay-textarea::-webkit-scrollbar-thumb {
+    background-color: var(--dcls-res-border-strong);
+    border-radius: 5px;
+  }
+}
+
+/* Windows High Contrast / Forced Colors Mode Support */
+@media (forced-colors: active) {
+  .option-btn.correct,
+  #screen-exam .opt-card.is-correct,
+  #screen-exam .statement-row.correct-row {
+    outline: 2px solid Highlight;
+  }
+  .option-btn.wrong,
+  #screen-exam .opt-card.is-wrong,
+  #screen-exam .statement-row.wrong-row {
+    outline: 2px dashed LinkText;
+  }
+}
+
+/* Reduced Motion Preference */
+@media (prefers-reduced-motion: reduce) {
+  .dcls-score-ring-fill,
+  .dcls-btn-filter-imperfect,
+  .dcls-btn-jump-roadmap,
+  .dcls-roadmap-q-chip,
+  .dcls-rubric-section,
+  #screen-exam .roadmap-item,
+  #screen-exam .roadmap-link-btn,
+  #screen-exam .tang-thu-cac-widget .widget-btn,
+  #screen-exam .result-actions-row button,
+  #screen-exam .result-actions-row a {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

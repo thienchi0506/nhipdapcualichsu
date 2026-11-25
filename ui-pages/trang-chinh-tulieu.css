@@ -1,0 +1,1741 @@
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — ENTERPRISE HERITAGE UI DESIGN SYSTEM
+   File        : ui-pages/trang-chinh-tulieu.css
+   Agent       : A18 (Chuyên gia Thiết kế & Kỹ sư Phần mềm Giao diện)
+   Division    : Mục Chính 2 — Quản lý bởi Tổng Công Trình Sư LEAD-02
+   Task Range  : T0358-T0378
+   Scope       : Kho Tư Liệu Gốc — Lưu Trữ Quốc Gia Số (trang-chinh.html)
+                 (#tu-lieu-tab-grid, #tu-lieu-tab-namquoc, #tu-lieu-tab-reader,
+                  #tu-lieu-tab-chauban, #tu-lieu-tab-bando, #tu-lieu-tab-baicoc,
+                  #tu-lieu-tab-ngoc-lu & .dcls-tulieu-*)
+   Zero-Conflict Discipline:
+                 100% selectors được cô lập chặt chẽ trong phạm vi Kho Tư Liệu Gốc,
+                 tuyệt đối không chạm .sach-tab-pane, #ditich-tab-grid hay vùng khác.
+   Compliance  : ui-system/tokens.css · WCAG 2.2 AA/AAA · Modern Web Guidance
+                 (typography, persistent-toast-notifications, dark-mode,
+                  customize-scrollbar-color-and-thickness)
+   ========================================================================== */
+
+/* ==========================================================================
+   1. HỆ BIẾN CỤC BỘ LƯU TRỮ QUỐC GIA SỐ — TƯƠNG PHẢN KÉP (T0358–T0361)
+   Đồng bộ 100% giữa Sơn Mài Hoàng Kim (Dark) và Trúc Thư Giấy Điệp (Light),
+   triệt tiêu hoàn toàn nguy cơ chữ tối trên nền tối hoặc chữ sáng trên nền sáng.
+   ========================================================================== */
+:root,
+:root[data-theme="dark"],
+body.theme-muc-co {
+  /* Bề mặt Sắc Phong Sơn Mài Hoàng Kim */
+  --dcls-tl-surface-scroll: linear-gradient(
+    180deg,
+    var(--dcls-surface-2, #221914) 0%,
+    var(--dcls-surface-1, #18120E) 42%,
+    var(--dcls-surface-inset, #130E0B) 100%
+  );
+  --dcls-tl-surface-card: linear-gradient(
+    160deg,
+    var(--dcls-surface-2, #221914) 0%,
+    var(--dcls-surface-1, #18120E) 100%
+  );
+  --dcls-tl-surface-card-hover: linear-gradient(
+    160deg,
+    var(--dcls-surface-elevated, #362820) 0%,
+    var(--dcls-surface-2, #221914) 100%
+  );
+  --dcls-tl-surface-toolbar: rgba(24, 18, 14, 0.92);
+  --dcls-tl-surface-callout: rgba(212, 175, 55, 0.08);
+  --dcls-tl-surface-verse: linear-gradient(
+    145deg,
+    rgba(44, 33, 26, 0.92) 0%,
+    rgba(24, 18, 14, 0.96) 100%
+  );
+  --dcls-tl-surface-table-head: rgba(212, 175, 55, 0.14);
+  --dcls-tl-surface-table-alt: rgba(255, 248, 231, 0.04);
+  --dcls-tl-surface-player: linear-gradient(
+    135deg,
+    rgba(78, 20, 16, 0.94) 0%,
+    rgba(30, 14, 10, 0.98) 100%
+  );
+
+  /* Hệ mực chữ chuẩn WCAG AAA/AA trên nền Sơn Mài */
+  --dcls-tl-ink: var(--dcls-text-primary, #F4ECD8);
+  --dcls-tl-ink-secondary: var(--dcls-text-secondary, #C8B89E);
+  --dcls-tl-ink-muted: var(--dcls-text-muted, #A6947C);
+  --dcls-tl-heading: var(--dcls-gold-bright, #F5D77F);
+  --dcls-tl-accent: var(--dcls-gold, #D4AF37);
+  --dcls-tl-accent-strong: var(--dcls-gold-bright, #F5D77F);
+  --dcls-tl-han-ink: #FFE494;
+  --dcls-tl-verse-ink: #FFF6DF;
+  --dcls-tl-seal-bg: var(--dcls-vermilion, #8E2424);
+  --dcls-tl-seal-ink: var(--dcls-text-on-vermilion, #FFFDF9);
+
+  /* Khung viền, bóng đổ & thanh cuộn (>= 3:1 contrast theo WCAG 1.4.11) */
+  --dcls-tl-border: var(--dcls-border-default, rgba(212, 175, 55, 0.24));
+  --dcls-tl-border-gold: var(--dcls-border-gold, rgba(212, 175, 55, 0.48));
+  --dcls-tl-border-strong: var(--dcls-border-strong, rgba(212, 175, 55, 0.72));
+  --dcls-tl-dropcap-bg: linear-gradient(
+    145deg,
+    rgba(142, 36, 36, 0.42) 0%,
+    rgba(44, 33, 26, 0.88) 100%
+  );
+  --dcls-tl-dropcap-ink: var(--dcls-gold-bright, #F5D77F);
+  --dcls-tl-dropcap-border: rgba(245, 215, 127, 0.56);
+  --dcls-tl-shadow-card: var(--dcls-shadow-sm, 0 4px 14px rgba(0, 0, 0, 0.46));
+  --dcls-tl-shadow-hover: var(--dcls-shadow-gold, 0 10px 28px rgba(212, 175, 55, 0.2));
+  --dcls-tl-shadow-scroll: var(--dcls-shadow-md, 0 10px 30px rgba(0, 0, 0, 0.58));
+  --dcls-tl-scrollbar-thumb: #C49E35;
+  --dcls-tl-scrollbar-track: #1C140F;
+}
+
+:root[data-theme="truc-thu"],
+:root[data-theme="light"],
+body.theme-truc-thu {
+  /* Bề mặt Sắc Phong Giấy Điệp Trúc Thư */
+  --dcls-tl-surface-scroll: linear-gradient(
+    180deg,
+    var(--dcls-surface-1, #FFFDF9) 0%,
+    #FCF7EC 55%,
+    var(--dcls-surface-inset, #F2EAD8) 100%
+  );
+  --dcls-tl-surface-card: linear-gradient(
+    160deg,
+    var(--dcls-surface-1, #FFFDF9) 0%,
+    #F8F1E1 100%
+  );
+  --dcls-tl-surface-card-hover: linear-gradient(
+    160deg,
+    var(--dcls-surface-elevated, #FFFFFF) 0%,
+    #FBF4E4 100%
+  );
+  --dcls-tl-surface-toolbar: rgba(255, 253, 249, 0.94);
+  --dcls-tl-surface-callout: rgba(139, 37, 0, 0.055);
+  --dcls-tl-surface-verse: linear-gradient(
+    145deg,
+    #FFFDF9 0%,
+    #F6EDE0 100%
+  );
+  --dcls-tl-surface-table-head: rgba(139, 37, 0, 0.1);
+  --dcls-tl-surface-table-alt: rgba(154, 116, 18, 0.055);
+  --dcls-tl-surface-player: linear-gradient(
+    135deg,
+    #6E1B14 0%,
+    #3E0E0A 100%
+  );
+
+  /* Hệ mực Nho sắc nét chuẩn WCAG AAA/AA trên nền Giấy Điệp */
+  --dcls-tl-ink: var(--dcls-text-primary, #24150B);
+  --dcls-tl-ink-secondary: var(--dcls-text-secondary, #58402E);
+  --dcls-tl-ink-muted: var(--dcls-text-muted, #6E523D);
+  --dcls-tl-heading: var(--dcls-vermilion, #8B2500);
+  --dcls-tl-accent: var(--dcls-gold, #9A7412);
+  --dcls-tl-accent-strong: var(--dcls-vermilion, #8B2500);
+  --dcls-tl-han-ink: #7B1E1E;
+  --dcls-tl-verse-ink: #24150B;
+  --dcls-tl-seal-bg: var(--dcls-vermilion, #8B2500);
+  --dcls-tl-seal-ink: var(--dcls-text-on-vermilion, #FFFDF9);
+
+  /* Khung viền, bóng đổ & thanh cuộn (>= 3:1 contrast trên nền sáng) */
+  --dcls-tl-border: var(--dcls-border-default, #D8C7A8);
+  --dcls-tl-border-gold: var(--dcls-border-gold, #C4A466);
+  --dcls-tl-border-strong: var(--dcls-border-strong, #9A7412);
+  --dcls-tl-dropcap-bg: linear-gradient(
+    145deg,
+    rgba(139, 37, 0, 0.1) 0%,
+    rgba(196, 164, 102, 0.18) 100%
+  );
+  --dcls-tl-dropcap-ink: var(--dcls-vermilion, #8B2500);
+  --dcls-tl-dropcap-border: rgba(139, 37, 0, 0.42);
+  --dcls-tl-shadow-card: var(--dcls-shadow-sm, 0 2px 10px rgba(60, 32, 14, 0.08));
+  --dcls-tl-shadow-hover: var(--dcls-shadow-gold, 0 8px 24px rgba(139, 37, 0, 0.15));
+  --dcls-tl-shadow-scroll: var(--dcls-shadow-md, 0 8px 24px rgba(60, 32, 14, 0.12));
+  --dcls-tl-scrollbar-thumb: #876B47;
+  --dcls-tl-scrollbar-track: #EDE3CE;
+}
+
+/* Sắc thái định danh riêng cho từng Hồ sơ Tư liệu (tự động thích ứng 2 theme) */
+#tu-lieu-tab-namquoc {
+  --tl-doc-accent: var(--dcls-tl-heading);
+  --tl-doc-border: var(--dcls-tl-border-gold);
+}
+
+#tu-lieu-tab-reader {
+  --tl-doc-accent: var(--dcls-tl-heading);
+  --tl-doc-border: var(--dcls-tl-border-strong);
+}
+
+#tu-lieu-tab-chauban {
+  --tl-doc-accent: var(--dcls-tl-heading);
+  --tl-doc-border: var(--dcls-tl-border-gold);
+}
+
+#tu-lieu-tab-bando {
+  --tl-doc-accent: #7AB2E5;
+  --tl-doc-border: rgba(122, 178, 229, 0.45);
+}
+
+#tu-lieu-tab-baicoc {
+  --tl-doc-accent: #6EC8A0;
+  --tl-doc-border: rgba(110, 200, 160, 0.42);
+}
+
+#tu-lieu-tab-ngoc-lu {
+  --tl-doc-accent: var(--dcls-tl-heading);
+  --tl-doc-border: var(--dcls-tl-border-gold);
+}
+
+:root[data-theme="truc-thu"] #tu-lieu-tab-bando,
+:root[data-theme="light"] #tu-lieu-tab-bando,
+body.theme-truc-thu #tu-lieu-tab-bando {
+  --tl-doc-accent: var(--dcls-cobalt, #1A5276);
+  --tl-doc-border: rgba(26, 82, 118, 0.42);
+}
+
+:root[data-theme="truc-thu"] #tu-lieu-tab-baicoc,
+:root[data-theme="light"] #tu-lieu-tab-baicoc,
+body.theme-truc-thu #tu-lieu-tab-baicoc {
+  --tl-doc-accent: var(--dcls-jade, #196F3D);
+  --tl-doc-border: rgba(25, 111, 61, 0.42);
+}
+
+/* ==========================================================================
+   2. THANH TAB LƯU TRỮ QUỐC GIA SỐ (.dcls-tulieu-tabs) — (T0362–T0363)
+   Cô lập tuyệt đối bằng :has(#btn-tab-namquoc) & .dcls-tulieu-tabs.
+   ========================================================================== */
+:root .modal-tabs:has(#btn-tab-namquoc),
+:root .modal-tabs.dcls-tulieu-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  padding: var(--space-3, 12px) var(--space-3, 12px);
+  margin-block: 0 var(--space-5, 20px);
+  border-radius: var(--radius-md, 14px);
+  background: var(--dcls-tl-surface-card) !important;
+  border: 1px solid var(--dcls-tl-border-gold) !important;
+  box-shadow: var(--dcls-tl-shadow-card);
+  scrollbar-width: thin;
+  scrollbar-color: var(--dcls-tl-scrollbar-thumb) var(--dcls-tl-scrollbar-track);
+}
+
+@supports not (scrollbar-color: auto) {
+  :root .modal-tabs:has(#btn-tab-namquoc),
+  :root .modal-tabs.dcls-tulieu-tabs {
+    scrollbar-width: auto;
+  }
+
+  :root .modal-tabs:has(#btn-tab-namquoc)::-webkit-scrollbar,
+  :root .modal-tabs.dcls-tulieu-tabs::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  :root .modal-tabs:has(#btn-tab-namquoc)::-webkit-scrollbar-thumb,
+  :root .modal-tabs.dcls-tulieu-tabs::-webkit-scrollbar-thumb {
+    background: var(--dcls-tl-scrollbar-thumb);
+    border-radius: var(--radius-pill, 9999px);
+  }
+
+  :root .modal-tabs:has(#btn-tab-namquoc)::-webkit-scrollbar-track,
+  :root .modal-tabs.dcls-tulieu-tabs::-webkit-scrollbar-track {
+    background: var(--dcls-tl-scrollbar-track);
+  }
+}
+
+:root .modal-tabs:has(#btn-tab-namquoc) .modal-tab-btn,
+:root .modal-tabs.dcls-tulieu-tabs .modal-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1-5, 6px);
+  min-block-size: 2.375rem;
+  padding: var(--space-2, 8px) var(--space-4, 16px) !important;
+  border-radius: var(--radius-pill, 9999px) !important;
+  border: 1px solid var(--dcls-tl-border-gold) !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  color: var(--dcls-tl-ink) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif) !important;
+  font-size: var(--text-xs, 0.8125rem) !important;
+  font-weight: var(--weight-semibold, 600) !important;
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums lining-nums;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition-property: background-color, border-color, color, box-shadow, transform !important;
+  transition-duration: var(--duration-fast, 150ms) !important;
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1)) !important;
+}
+
+:root .modal-tabs:has(#btn-tab-namquoc) .modal-tab-btn:hover,
+:root .modal-tabs.dcls-tulieu-tabs .modal-tab-btn:hover {
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.14)) !important;
+  border-color: var(--dcls-tl-border-strong) !important;
+  color: var(--dcls-tl-heading) !important;
+}
+
+:root .modal-tabs:has(#btn-tab-namquoc) .modal-tab-btn.active,
+:root .modal-tabs.dcls-tulieu-tabs .modal-tab-btn.active {
+  background-color: var(--dcls-tl-seal-bg) !important;
+  border-color: var(--dcls-tl-border-strong) !important;
+  color: var(--dcls-tl-seal-ink) !important;
+  box-shadow: var(--dcls-tl-shadow-card) !important;
+  font-weight: var(--weight-bold, 700) !important;
+}
+
+/* Đưa nút Tổng mục lục (#btn-tab-grid) lên đầu hàng trực quan bằng flex order */
+:root .modal-tabs:has(#btn-tab-namquoc) #btn-tab-grid,
+:root .modal-tabs.dcls-tulieu-tabs #btn-tab-grid {
+  order: -1;
+  border-width: 1.5px !important;
+}
+
+:root .modal-tabs:has(#btn-tab-namquoc) .modal-tab-btn:focus-visible,
+:root .modal-tabs.dcls-tulieu-tabs .modal-tab-btn:focus-visible {
+  outline: var(--dcls-focus-ring-width, 2px) solid var(--dcls-focus-ring, var(--dcls-gold, #D4AF37));
+  outline-offset: var(--dcls-focus-ring-offset, 2px);
+}
+
+/* ==========================================================================
+   3. DANH MỤC HỒ SƠ TƯ LIỆU QUỐC GIA SỐ (#tu-lieu-tab-grid) — (T0364–T0365)
+   Nâng cấp 6 thẻ .modal-card thành Thẻ Hồ Sơ Lưu Trữ Quốc Gia Số sang trọng.
+   ========================================================================== */
+:root #tu-lieu-tab-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 272px), 1fr));
+  gap: var(--space-5, 20px) !important;
+  padding-block: var(--space-1, 4px) var(--space-3, 12px);
+}
+
+/* Banner giới thiệu Kho Lưu Trữ Quốc Gia Số (chèn đầu lưới bởi JS) */
+.dcls-tl-archive-banner {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4, 16px);
+  padding: var(--space-4, 16px) var(--space-5, 20px);
+  border-radius: var(--radius-md, 14px);
+  background: var(--dcls-tl-surface-scroll);
+  border: 1px solid var(--dcls-tl-border-gold);
+  border-inline-start: 4px solid var(--dcls-tl-accent);
+  box-shadow: var(--dcls-tl-shadow-card);
+}
+
+.dcls-tl-archive-banner__lead {
+  flex: 1 1 280px;
+  min-inline-size: 0;
+}
+
+.dcls-tl-archive-banner__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1-5, 6px);
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-size: var(--text-2xs, 0.6875rem);
+  font-weight: var(--weight-bold, 700);
+  letter-spacing: var(--tracking-royal, 0.1em);
+  text-transform: uppercase;
+  color: var(--dcls-tl-accent-strong);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.dcls-tl-archive-banner__title {
+  margin: var(--space-1, 4px) 0 0;
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: clamp(1.05rem, 0.96rem + 0.45vw, 1.28rem);
+  font-weight: var(--weight-extrabold, 800);
+  line-height: 1.3;
+  color: var(--dcls-tl-ink);
+  text-wrap: balance;
+}
+
+.dcls-tl-archive-banner__stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2, 8px);
+}
+
+.dcls-tl-stat-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1-5, 6px);
+  min-block-size: 2rem;
+  padding: var(--space-1, 4px) var(--space-3, 12px);
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.12));
+  border: 1px solid var(--dcls-tl-border-gold);
+  color: var(--dcls-tl-heading);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-bold, 700);
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* Thẻ danh mục tư liệu sang trọng */
+:root #tu-lieu-tab-grid .modal-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-5, 20px) !important;
+  border-radius: var(--radius-lg, 20px) !important;
+  background: var(--dcls-tl-surface-card) !important;
+  border: 1.5px solid var(--dcls-tl-border-gold) !important;
+  box-shadow: var(--dcls-tl-shadow-card) !important;
+  color: var(--dcls-tl-ink) !important;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  overflow: hidden;
+  transition-property: transform, background-color, border-color, box-shadow !important;
+  transition-duration: var(--duration-normal, 250ms) !important;
+  transition-timing-function: var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)) !important;
+}
+
+/* Viền chỉ vàng nội thất kiểu tủ kính lưu trữ hoàng gia */
+:root #tu-lieu-tab-grid .modal-card::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border-radius: calc(var(--radius-lg, 20px) - 5px);
+  border: 1px solid var(--dcls-border-subtle, rgba(212, 175, 55, 0.14));
+  pointer-events: none;
+}
+
+:root #tu-lieu-tab-grid .modal-card:hover {
+  transform: translateY(-4px);
+  background: var(--dcls-tl-surface-card-hover) !important;
+  border-color: var(--dcls-tl-border-strong) !important;
+  box-shadow: var(--dcls-tl-shadow-hover) !important;
+}
+
+:root #tu-lieu-tab-grid .modal-card:active {
+  transform: translateY(-1px);
+}
+
+:root #tu-lieu-tab-grid .modal-card:focus-visible {
+  outline: var(--dcls-focus-ring-width, 2px) solid var(--dcls-focus-ring, var(--dcls-gold, #D4AF37));
+  outline-offset: 3px;
+}
+
+/* Dải mã lưu trữ & ấn triện ở đỉnh thẻ */
+.dcls-tl-card__meta-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2, 8px);
+  margin-block-end: var(--space-3, 12px);
+  padding-block-end: var(--space-2, 8px);
+  border-block-end: 1px dashed var(--dcls-tl-border);
+}
+
+.dcls-tl-card__code {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-size: var(--text-2xs, 0.6875rem);
+  font-weight: var(--weight-semibold, 600);
+  letter-spacing: 0.04em;
+  color: var(--dcls-tl-ink-muted);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.dcls-tl-card__seal {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 1.375rem;
+  padding: 0.125rem 0.5rem;
+  border-radius: var(--radius-xs, 6px);
+  background-color: var(--dcls-tl-seal-bg);
+  border: 1px solid var(--dcls-tl-border-gold);
+  color: var(--dcls-tl-seal-ink);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: var(--text-2xs, 0.6875rem);
+  font-weight: var(--weight-extrabold, 800);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+:root #tu-lieu-tab-grid .modal-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 3rem;
+  block-size: 3rem;
+  margin-block-end: var(--space-3, 12px);
+  border-radius: var(--radius-md, 14px);
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.14));
+  border: 1px solid var(--dcls-tl-border-gold);
+  font-size: 1.55rem;
+  line-height: 1;
+  box-shadow: inset 0 0 12px rgba(212, 175, 55, 0.12);
+}
+
+:root #tu-lieu-tab-grid .modal-card__tag {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 1.625rem;
+  padding: 0.2rem 0.65rem !important;
+  margin-block-end: var(--space-2, 8px);
+  border-radius: var(--radius-pill, 9999px) !important;
+  background: var(--dcls-gold-soft, rgba(212, 175, 55, 0.14)) !important;
+  border: 1px solid var(--dcls-tl-border-gold) !important;
+  color: var(--dcls-tl-heading) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: var(--text-2xs, 0.6875rem) !important;
+  font-weight: var(--weight-bold, 700) !important;
+  letter-spacing: 0.04em;
+  line-height: 1.35;
+}
+
+:root #tu-lieu-tab-grid .modal-card__title {
+  margin: 0 0 var(--space-2, 8px) !important;
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif) !important;
+  font-size: clamp(1.08rem, 0.98rem + 0.35vw, 1.24rem) !important;
+  font-weight: var(--weight-extrabold, 800) !important;
+  line-height: 1.32 !important;
+  color: var(--dcls-tl-heading) !important;
+  text-wrap: balance;
+}
+
+:root #tu-lieu-tab-grid .modal-card__desc {
+  margin: 0 !important;
+  flex: 1 1 auto;
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: var(--text-sm, 0.875rem) !important;
+  line-height: 1.68 !important;
+  color: var(--dcls-tl-ink-secondary) !important;
+  text-align: start;
+  text-wrap: pretty;
+}
+
+:root #tu-lieu-tab-grid .modal-card__desc strong {
+  color: var(--dcls-tl-ink) !important;
+  font-weight: var(--weight-semibold, 600);
+}
+
+/* Chân thẻ điều hướng đọc sắc phong */
+.dcls-tl-card__cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2, 8px);
+  margin-block-start: var(--space-4, 16px);
+  padding-block-start: var(--space-3, 12px);
+  border-block-start: 1px solid var(--dcls-tl-border);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: var(--text-xs, 0.8125rem);
+  font-weight: var(--weight-bold, 700);
+  color: var(--dcls-tl-accent-strong);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.dcls-tl-card__cta-arrow {
+  display: inline-block;
+  transition: transform var(--duration-fast, 150ms) var(--ease-standard, cubic-bezier(0.2, 0, 0, 1));
+}
+
+:root #tu-lieu-tab-grid .modal-card:hover .dcls-tl-card__cta-arrow {
+  transform: translateX(4px);
+}
+
+/* ==========================================================================
+   4. THANH TIỆN ÍCH ĐỌC TƯ LIỆU NHỎ GỌN (.dcls-tulieu-toolbar) — (T0373–T0376)
+   Gồm Mã lưu trữ · Điều chỉnh cỡ chữ A- / 100% / A+ · Sao chép trích dẫn học thuật
+   ========================================================================== */
+.dcls-tulieu-toolbar {
+  position: sticky;
+  top: var(--space-2, 8px);
+  z-index: 15;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2, 8px) var(--space-3, 12px);
+  margin-block: 0 var(--space-5, 20px);
+  padding: var(--space-2, 8px) var(--space-3, 12px);
+  border-radius: var(--radius-md, 14px);
+  background-color: var(--dcls-tl-surface-toolbar);
+  border: 1px solid var(--dcls-tl-border-gold);
+  box-shadow: var(--dcls-tl-shadow-card);
+  backdrop-filter: blur(var(--blur-md, 12px));
+  -webkit-backdrop-filter: blur(var(--blur-md, 12px));
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+}
+
+.dcls-tl-toolbar__info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  min-inline-size: 0;
+}
+
+.dcls-tl-toolbar__code {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1, 4px);
+  min-block-size: 1.75rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: var(--radius-xs, 6px);
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.14));
+  border: 1px solid var(--dcls-tl-border-gold);
+  color: var(--dcls-tl-heading);
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-bold, 700);
+  letter-spacing: 0.03em;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.dcls-tl-toolbar__reading-meta {
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-medium, 500);
+  color: var(--dcls-tl-ink-muted);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.dcls-tl-toolbar__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  margin-inline-start: auto;
+}
+
+/* Cụm nút A- / 100% / A+ */
+.dcls-tl-font-group {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.1));
+  border: 1px solid var(--dcls-tl-border-gold);
+}
+
+.dcls-tl-tool-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1-5, 6px);
+  min-block-size: 2.125rem;
+  min-inline-size: 2.25rem;
+  padding: 0.25rem 0.65rem;
+  border: 0;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: transparent;
+  color: var(--dcls-tl-ink);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: var(--text-xs, 0.8125rem);
+  font-weight: var(--weight-bold, 700);
+  line-height: 1.25;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition-property: background-color, border-color, color, box-shadow, transform, opacity;
+  transition-duration: var(--duration-fast, 150ms);
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1));
+}
+
+.dcls-tl-tool-btn:hover:not(:disabled) {
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.22));
+  color: var(--dcls-tl-heading);
+}
+
+.dcls-tl-tool-btn:active:not(:disabled) {
+  transform: scale(0.96);
+}
+
+.dcls-tl-tool-btn:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.dcls-tl-tool-btn:focus-visible,
+.dcls-tl-cite-btn:focus-visible {
+  outline: var(--dcls-focus-ring-width, 2px) solid var(--dcls-focus-ring, var(--dcls-gold, #D4AF37));
+  outline-offset: 2px;
+}
+
+.dcls-tl-font-readout {
+  min-inline-size: 3.35rem;
+  padding-inline: 0.45rem;
+  border-inline: 1px solid var(--dcls-tl-border);
+  border-radius: 0;
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-semibold, 600);
+  color: var(--dcls-tl-heading);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* Nút Sao chép trích dẫn chuẩn học thuật */
+.dcls-tl-cite-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1-5, 6px);
+  min-block-size: 2.25rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--dcls-tl-border-strong);
+  background-color: var(--dcls-tl-seal-bg);
+  color: var(--dcls-tl-seal-ink);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: var(--text-xs, 0.8125rem);
+  font-weight: var(--weight-bold, 700);
+  line-height: 1.3;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  box-shadow: var(--dcls-tl-shadow-card);
+  transition-property: background-color, border-color, color, box-shadow, transform;
+  transition-duration: var(--duration-fast, 150ms);
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1));
+}
+
+.dcls-tl-cite-btn:hover {
+  background-color: var(--dcls-vermilion-hover, #A93226);
+  border-color: var(--dcls-gold-bright, #F5D77F);
+  box-shadow: var(--dcls-tl-shadow-hover);
+  transform: translateY(-1px);
+}
+
+.dcls-tl-cite-btn:active {
+  transform: scale(0.97);
+}
+
+.dcls-tl-cite-btn[data-copied="true"] {
+  background-color: var(--dcls-jade, #1F7A6B);
+  border-color: var(--dcls-tl-border-strong);
+  color: #FFFDF9;
+}
+
+/* ==========================================================================
+   5. TRÌNH ĐỌC CỔ THƯ SẮC PHONG CHO 6 TƯ LIỆU GỐC — (T0366–T0372)
+   Áp dụng cho #tu-lieu-tab-namquoc, #tu-lieu-tab-reader, #tu-lieu-tab-chauban,
+   #tu-lieu-tab-bando, #tu-lieu-tab-baicoc, #tu-lieu-tab-ngoc-lu
+   ========================================================================== */
+:root :is(
+  #tu-lieu-tab-namquoc,
+  #tu-lieu-tab-reader,
+  #tu-lieu-tab-chauban,
+  #tu-lieu-tab-bando,
+  #tu-lieu-tab-baicoc,
+  #tu-lieu-tab-ngoc-lu
+) {
+  --dcls-tl-scale: var(--dcls-tl-global-scale, 1);
+  position: relative;
+  contain: layout style;
+  content-visibility: visible;
+  padding: clamp(1.25rem, 2.5vw, 2.25rem) clamp(1rem, 3vw, 2.5rem) !important;
+  margin-block-start: var(--space-2, 8px) !important;
+  border-radius: var(--radius-lg, 20px) !important;
+  border: 2px solid var(--tl-doc-border, var(--dcls-tl-border-gold)) !important;
+  background: var(--dcls-tl-surface-scroll) !important;
+  color: var(--dcls-tl-ink) !important;
+  box-shadow: var(--dcls-tl-shadow-scroll) !important;
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif) !important;
+  font-size: calc(1rem * var(--dcls-tl-scale, 1)) !important;
+  line-height: 1.82 !important;
+  overflow-wrap: break-word;
+}
+
+/* Khung viền kép Sắc Phong Hoàng Triều bên trong (chỉ hiển thị tinh tế trên màn hình >= 640px) */
+@media (min-width: 640px) {
+  :root :is(
+    #tu-lieu-tab-namquoc,
+    #tu-lieu-tab-reader,
+    #tu-lieu-tab-chauban,
+    #tu-lieu-tab-bando,
+    #tu-lieu-tab-baicoc,
+    #tu-lieu-tab-ngoc-lu
+  )::before {
+    content: "";
+    position: absolute;
+    inset: 7px;
+    border-radius: calc(var(--radius-lg, 20px) - 6px);
+    border: 1px solid var(--dcls-border-subtle, rgba(212, 175, 55, 0.16));
+    pointer-events: none;
+  }
+}
+
+/* Đầu trang Sắc Phong (Eyebrow, Tiêu đề chính, Phụ đề, Dải Niên đại) — kèm pure-CSS fallback */
+:root :is(
+  #tu-lieu-tab-namquoc,
+  #tu-lieu-tab-reader,
+  #tu-lieu-tab-chauban,
+  #tu-lieu-tab-bando,
+  #tu-lieu-tab-baicoc,
+  #tu-lieu-tab-ngoc-lu
+) > :is(.dcls-tl-doc-header, div[style*="border-bottom"]) {
+  position: relative;
+  text-align: center !important;
+  padding-block: var(--space-2, 8px) var(--space-5, 20px) !important;
+  margin-block-end: var(--space-6, 24px) !important;
+  border-block-end: 3px double var(--tl-doc-border, var(--dcls-tl-border-gold)) !important;
+}
+
+:root :is(
+  #tu-lieu-tab-namquoc,
+  #tu-lieu-tab-reader,
+  #tu-lieu-tab-chauban,
+  #tu-lieu-tab-bando,
+  #tu-lieu-tab-baicoc,
+  #tu-lieu-tab-ngoc-lu
+) > :is(.dcls-tl-doc-header, div[style*="border-bottom"]) > :is(.dcls-tl-eyebrow, span:first-child) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: 1.75rem;
+  padding: 0.25rem 0.9rem !important;
+  border-radius: var(--radius-pill, 9999px) !important;
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.14)) !important;
+  border: 1px solid var(--tl-doc-border, var(--dcls-tl-border-gold)) !important;
+  color: var(--tl-doc-accent, var(--dcls-tl-heading)) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif) !important;
+  font-size: var(--text-xs, 0.75rem) !important;
+  font-weight: var(--weight-bold, 700) !important;
+  letter-spacing: 0.08em !important;
+  line-height: 1.4;
+}
+
+:root :is(
+  #tu-lieu-tab-namquoc,
+  #tu-lieu-tab-reader,
+  #tu-lieu-tab-chauban,
+  #tu-lieu-tab-bando,
+  #tu-lieu-tab-baicoc,
+  #tu-lieu-tab-ngoc-lu
+) h3 {
+  margin-block: var(--space-3, 12px) var(--space-2, 8px) !important;
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif) !important;
+  font-size: calc(clamp(1.28rem, 1.08rem + 0.9vw, 1.68rem) * var(--dcls-tl-scale, 1)) !important;
+  font-weight: var(--weight-black, 900) !important;
+  line-height: 1.28 !important;
+  color: var(--tl-doc-accent, var(--dcls-tl-heading)) !important;
+  text-wrap: balance;
+}
+
+:root :is(
+  #tu-lieu-tab-namquoc,
+  #tu-lieu-tab-reader,
+  #tu-lieu-tab-chauban,
+  #tu-lieu-tab-bando,
+  #tu-lieu-tab-baicoc,
+  #tu-lieu-tab-ngoc-lu
+) > :is(.dcls-tl-doc-header, div[style*="border-bottom"]) > :is(.dcls-tl-subtitle, p) {
+  max-inline-size: 66ch !important;
+  margin-inline: auto !important;
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: calc(0.95rem * var(--dcls-tl-scale, 1)) !important;
+  font-style: italic;
+  line-height: 1.65 !important;
+  color: var(--dcls-tl-ink-secondary) !important;
+  text-wrap: pretty;
+}
+
+:root :is(
+  #tu-lieu-tab-namquoc,
+  #tu-lieu-tab-reader,
+  #tu-lieu-tab-chauban,
+  #tu-lieu-tab-bando,
+  #tu-lieu-tab-baicoc,
+  #tu-lieu-tab-ngoc-lu
+) > :is(.dcls-tl-doc-header, div[style*="border-bottom"]) > :is(.dcls-tl-meta-strip, div) {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2, 8px) var(--space-3, 12px) !important;
+  margin-block-start: var(--space-3, 12px) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: var(--text-xs, 0.8125rem) !important;
+  font-weight: var(--weight-semibold, 600) !important;
+  color: var(--dcls-tl-ink-secondary) !important;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+:root :is(
+  #tu-lieu-tab-namquoc,
+  #tu-lieu-tab-reader,
+  #tu-lieu-tab-chauban,
+  #tu-lieu-tab-bando,
+  #tu-lieu-tab-baicoc,
+  #tu-lieu-tab-ngoc-lu
+) > :is(.dcls-tl-doc-header, div[style*="border-bottom"]) > :is(.dcls-tl-meta-strip, div) span {
+  color: var(--dcls-tl-heading) !important;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* Tiêu đề chương khảo cứu h4 & h5 */
+:root :is(
+  #tu-lieu-tab-namquoc,
+  #tu-lieu-tab-reader,
+  #tu-lieu-tab-chauban,
+  #tu-lieu-tab-bando,
+  #tu-lieu-tab-baicoc,
+  #tu-lieu-tab-ngoc-lu
+) h4 {
+  max-inline-size: 72ch;
+  margin-inline: auto;
+  margin-block: var(--space-6, 24px) var(--space-3, 12px) !important;
+  padding-inline-start: var(--space-3, 12px) !important;
+  border-inline-start: 4px solid var(--tl-doc-accent, var(--dcls-tl-accent)) !important;
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif) !important;
+  font-size: calc(clamp(1.06rem, 0.98rem + 0.35vw, 1.24rem) * var(--dcls-tl-scale, 1)) !important;
+  font-weight: var(--weight-extrabold, 800) !important;
+  line-height: 1.38 !important;
+  color: var(--tl-doc-accent, var(--dcls-tl-heading)) !important;
+  text-wrap: balance;
+}
+
+:root :is(
+  #tu-lieu-tab-namquoc,
+  #tu-lieu-tab-reader,
+  #tu-lieu-tab-chauban,
+  #tu-lieu-tab-bando,
+  #tu-lieu-tab-baicoc,
+  #tu-lieu-tab-ngoc-lu
+) h5 {
+  margin-block: 0 var(--space-2, 8px) !important;
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif) !important;
+  font-size: calc(1.02rem * var(--dcls-tl-scale, 1)) !important;
+  font-weight: var(--weight-bold, 700) !important;
+  line-height: 1.4 !important;
+  color: var(--tl-doc-accent, var(--dcls-tl-heading)) !important;
+}
+
+/* Văn bản biên tập chính luận: độ rộng đọc tối ưu 72ch, bỏ text-align: justify
+   tránh vệt trắng (rivers of whitespace) theo chuẩn Modern Web Guidance */
+:root :is(
+  #tu-lieu-tab-namquoc,
+  #tu-lieu-tab-reader,
+  #tu-lieu-tab-chauban,
+  #tu-lieu-tab-bando,
+  #tu-lieu-tab-baicoc,
+  #tu-lieu-tab-ngoc-lu
+) :is(p, ul, ol) {
+  max-inline-size: 72ch;
+  margin-inline: auto;
+  font-size: calc(1rem * var(--dcls-tl-scale, 1)) !important;
+  line-height: 1.82 !important;
+  color: var(--dcls-tl-ink) !important;
+  text-align: start !important;
+  text-wrap: pretty;
+}
+
+:root :is(
+  #tu-lieu-tab-namquoc,
+  #tu-lieu-tab-reader,
+  #tu-lieu-tab-chauban,
+  #tu-lieu-tab-bando,
+  #tu-lieu-tab-baicoc,
+  #tu-lieu-tab-ngoc-lu
+) p {
+  margin-block: 0 0.95em !important;
+}
+
+:root :is(
+  #tu-lieu-tab-namquoc,
+  #tu-lieu-tab-reader,
+  #tu-lieu-tab-chauban,
+  #tu-lieu-tab-bando,
+  #tu-lieu-tab-baicoc,
+  #tu-lieu-tab-ngoc-lu
+) :is(ul, ol) {
+  padding-inline-start: 1.45em !important;
+  margin-block: 0 1.1em !important;
+}
+
+:root :is(
+  #tu-lieu-tab-namquoc,
+  #tu-lieu-tab-reader,
+  #tu-lieu-tab-chauban,
+  #tu-lieu-tab-bando,
+  #tu-lieu-tab-baicoc,
+  #tu-lieu-tab-ngoc-lu
+) li {
+  margin-block-end: 0.55em !important;
+  color: var(--dcls-tl-ink) !important;
+  text-align: start !important;
+}
+
+:root :is(
+  #tu-lieu-tab-namquoc,
+  #tu-lieu-tab-reader,
+  #tu-lieu-tab-chauban,
+  #tu-lieu-tab-bando,
+  #tu-lieu-tab-baicoc,
+  #tu-lieu-tab-ngoc-lu
+) :is(strong, b):not(.so-lua-player__title) {
+  color: var(--dcls-tl-heading) !important;
+  font-weight: var(--weight-bold, 700);
+}
+
+/* ==========================================================================
+   6. CHỮ DROP-CAP NGHỆ THUẬT KHẮC SON THẾP VÀNG — (T0368)
+   An toàn tuyệt đối cho chữ cái tiếng Việt có dấu chồng (Ấ, Ổ, Ự, Đ),
+   hỗ trợ cả đoạn mở đầu sắc phong và đoạn trích khai từ.
+   ========================================================================== */
+.dcls-tl-dropcap::first-letter {
+  float: left;
+  float: inline-start;
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: calc(clamp(2.85rem, 2.45rem + 1.2vw, 3.55rem) * var(--dcls-tl-scale, 1));
+  font-weight: var(--weight-black, 900);
+  font-style: normal;
+  line-height: 1.02;
+  padding-block: 0.1em 0.08em;
+  padding-inline: 0.2em 0.22em;
+  margin-inline-end: 0.28em;
+  margin-block-start: 0.06em;
+  margin-block-end: 0.06em;
+  border-radius: var(--radius-xs, 6px);
+  border: 1.5px solid var(--dcls-tl-dropcap-border);
+  background: var(--dcls-tl-dropcap-bg);
+  color: var(--dcls-tl-dropcap-ink) !important;
+  box-shadow: var(--dcls-tl-shadow-card);
+}
+
+/* ==========================================================================
+   7. SẮC PHONG THƠ THẦN "NAM QUỐC SƠN HÀ" & NHỊP THƠ TỨ TUYỆT — (T0369–T0370)
+   ========================================================================== */
+:root #tu-lieu-tab-namquoc .so-lua-box {
+  max-inline-size: 100%;
+  padding: clamp(1rem, 2vw, 1.5rem) !important;
+  margin-block: var(--space-5, 20px) !important;
+  border-radius: var(--radius-md, 14px) !important;
+  border: 1.5px solid var(--dcls-tl-border-strong) !important;
+  background: var(--dcls-tl-surface-verse) !important;
+  box-shadow: var(--dcls-tl-shadow-card) !important;
+}
+
+/* Khắc phục triệt để lỗi tương phản chữ #8B2500/#7B1E1E chìm trên nền tối của Mini Player */
+:root :is(#tu-lieu-tab-namquoc, #tu-lieu-tab-reader) .so-lua-player {
+  padding: var(--space-4, 16px) !important;
+  margin-block-end: var(--space-4, 16px) !important;
+  border-radius: var(--radius-md, 14px) !important;
+  border: 1.5px solid var(--dcls-gold, #D4AF37) !important;
+  background: var(--dcls-tl-surface-player) !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.32) !important;
+}
+
+:root :is(#tu-lieu-tab-namquoc, #tu-lieu-tab-reader) .so-lua-player__title {
+  color: #FFE7A3 !important;
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif) !important;
+  font-size: calc(clamp(0.95rem, 0.88rem + 0.3vw, 1.1rem) * var(--dcls-tl-scale, 1)) !important;
+  font-weight: var(--weight-bold, 700) !important;
+  line-height: 1.4 !important;
+}
+
+:root :is(#tu-lieu-tab-namquoc, #tu-lieu-tab-reader) .so-lua-player__status-text {
+  color: #F4E6C8 !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: var(--text-xs, 0.8125rem) !important;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+:root :is(#tu-lieu-tab-namquoc, #tu-lieu-tab-reader) .so-lua-player__btn {
+  min-block-size: 2.5rem;
+  padding: var(--space-2, 8px) var(--space-4, 16px) !important;
+  border-radius: var(--radius-pill, 9999px) !important;
+  border: 1.5px solid #F5D77F !important;
+  background: linear-gradient(135deg, #9B281B 0%, #6E160E 100%) !important;
+  color: #FFFDF9 !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif) !important;
+  font-size: var(--text-xs, 0.8125rem) !important;
+  font-weight: var(--weight-bold, 700) !important;
+  touch-action: manipulation;
+  transition-property: transform, background-color, border-color, box-shadow !important;
+  transition-duration: var(--duration-fast, 150ms) !important;
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1)) !important;
+}
+
+:root :is(#tu-lieu-tab-namquoc, #tu-lieu-tab-reader) .so-lua-player__btn:hover {
+  border-color: #FFF3D6 !important;
+  box-shadow: 0 0 14px rgba(245, 215, 127, 0.45) !important;
+  transform: translateY(-1px);
+}
+
+:root :is(#tu-lieu-tab-namquoc, #tu-lieu-tab-reader) .so-lua-player__btn:focus-visible,
+:root #tu-lieu-tab-namquoc .so-lua-tab-pill:focus-visible {
+  outline: 2px solid #F5D77F;
+  outline-offset: 2px;
+}
+
+/* Bảng đối chiếu 4 cột cổ thư Nam Quốc Sơn Hà (Desktop) */
+:root #tu-lieu-tab-namquoc .so-lua-desktop-table {
+  border-radius: var(--radius-sm, 10px);
+  border: 1px solid var(--dcls-tl-border-gold);
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--dcls-tl-scrollbar-thumb) var(--dcls-tl-scrollbar-track);
+}
+
+@supports not (scrollbar-color: auto) {
+  :root #tu-lieu-tab-namquoc .so-lua-desktop-table {
+    scrollbar-width: auto;
+  }
+
+  :root #tu-lieu-tab-namquoc .so-lua-desktop-table::-webkit-scrollbar {
+    height: 8px;
+  }
+
+  :root #tu-lieu-tab-namquoc .so-lua-desktop-table::-webkit-scrollbar-thumb {
+    background: var(--dcls-tl-scrollbar-thumb);
+    border-radius: var(--radius-pill, 9999px);
+  }
+
+  :root #tu-lieu-tab-namquoc .so-lua-desktop-table::-webkit-scrollbar-track {
+    background: var(--dcls-tl-scrollbar-track);
+  }
+}
+
+:root #tu-lieu-tab-namquoc .so-lua-desktop-table table {
+  inline-size: 100%;
+  margin: 0 !important;
+  border-collapse: collapse;
+  font-size: calc(0.95rem * var(--dcls-tl-scale, 1)) !important;
+}
+
+:root #tu-lieu-tab-namquoc .so-lua-desktop-table thead tr {
+  background: var(--dcls-tl-surface-table-head) !important;
+  border-block-end: 2px solid var(--dcls-tl-border-gold) !important;
+}
+
+:root #tu-lieu-tab-namquoc .so-lua-desktop-table th {
+  padding: var(--space-3, 12px) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: calc(0.8125rem * var(--dcls-tl-scale, 1)) !important;
+  font-weight: var(--weight-bold, 700) !important;
+  letter-spacing: 0.03em;
+  color: var(--dcls-tl-heading) !important;
+  text-align: start !important;
+}
+
+:root #tu-lieu-tab-namquoc .so-lua-desktop-table tbody tr {
+  background: transparent !important;
+  border-block-end: 1px solid var(--dcls-tl-border) !important;
+}
+
+:root #tu-lieu-tab-namquoc .so-lua-desktop-table tbody tr:nth-child(even) {
+  background: var(--dcls-tl-surface-table-alt) !important;
+}
+
+:root #tu-lieu-tab-namquoc .so-lua-desktop-table tbody tr:last-child {
+  border-block-end: 0 !important;
+}
+
+:root #tu-lieu-tab-namquoc .so-lua-desktop-table td {
+  padding: var(--space-3, 12px) !important;
+  vertical-align: middle;
+  line-height: 1.75;
+  color: var(--dcls-tl-ink) !important;
+}
+
+:root #tu-lieu-tab-namquoc .so-lua-desktop-table td:first-child {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-size: calc(0.8125rem * var(--dcls-tl-scale, 1)) !important;
+  font-weight: var(--weight-bold, 700) !important;
+  color: var(--dcls-tl-heading) !important;
+  font-variant-numeric: tabular-nums lining-nums;
+  white-space: nowrap;
+}
+
+:root #tu-lieu-tab-namquoc .so-lua-desktop-table td:nth-child(2) {
+  font-family: 'Noto Serif TC', var(--font-editorial, 'Noto Serif', serif) !important;
+  font-size: calc(1.22rem * var(--dcls-tl-scale, 1)) !important;
+  font-weight: var(--weight-bold, 700) !important;
+  letter-spacing: 0.1em;
+  line-height: 1.85;
+  color: var(--dcls-tl-han-ink) !important;
+}
+
+:root #tu-lieu-tab-namquoc .so-lua-desktop-table td:nth-child(3) {
+  font-style: italic;
+  font-weight: var(--weight-semibold, 600);
+  line-height: 1.85;
+  color: var(--dcls-tl-ink) !important;
+}
+
+:root #tu-lieu-tab-namquoc .so-lua-desktop-table td:nth-child(5) {
+  font-weight: var(--weight-bold, 700) !important;
+  line-height: 1.85;
+  color: var(--dcls-tl-heading) !important;
+}
+
+/* Sớ lụa xếp tầng dọc trên Mobile: đồng bộ cả 2 theme và co giãn theo A-/A+ */
+:root #tu-lieu-tab-namquoc .so-lua-tab-pill {
+  min-block-size: 2.25rem;
+  padding: 0.4rem 0.9rem !important;
+  border-radius: var(--radius-pill, 9999px) !important;
+  border: 1px solid var(--dcls-tl-border-gold) !important;
+  background: var(--dcls-tl-surface-card) !important;
+  color: var(--dcls-tl-ink) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: var(--text-xs, 0.8125rem) !important;
+  font-weight: var(--weight-bold, 700);
+  transition-property: background-color, border-color, color, box-shadow, transform !important;
+  transition-duration: var(--duration-fast, 150ms) !important;
+}
+
+:root #tu-lieu-tab-namquoc .so-lua-tab-pill.active {
+  background: var(--dcls-tl-seal-bg) !important;
+  border-color: var(--dcls-tl-border-strong) !important;
+  color: var(--dcls-tl-seal-ink) !important;
+  box-shadow: var(--dcls-tl-shadow-card) !important;
+}
+
+:root #tu-lieu-tab-namquoc .so-lua-card {
+  background: var(--dcls-tl-surface-card) !important;
+  border: 1.5px solid var(--dcls-tl-border-gold) !important;
+  border-radius: var(--radius-md, 14px) !important;
+  box-shadow: var(--dcls-tl-shadow-card) !important;
+}
+
+:root #tu-lieu-tab-namquoc .so-lua-card__badge {
+  color: var(--dcls-tl-heading) !important;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+:root #tu-lieu-tab-namquoc .so-lua-card__seal {
+  background: var(--dcls-tl-seal-bg) !important;
+  color: var(--dcls-tl-seal-ink) !important;
+  border-color: var(--dcls-tl-border-gold) !important;
+}
+
+:root #tu-lieu-tab-namquoc .so-lua-field-label {
+  color: var(--dcls-tl-ink-muted) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+}
+
+:root #tu-lieu-tab-namquoc .so-lua-text--han {
+  font-size: calc(1.4rem * var(--dcls-tl-scale, 1)) !important;
+  letter-spacing: 0.14em;
+  line-height: 1.85 !important;
+  color: var(--dcls-tl-han-ink) !important;
+  text-shadow: none !important;
+}
+
+:root #tu-lieu-tab-namquoc .so-lua-text--phien-am {
+  font-size: calc(1.02rem * var(--dcls-tl-scale, 1)) !important;
+  line-height: 1.85 !important;
+  color: var(--dcls-tl-ink) !important;
+}
+
+:root #tu-lieu-tab-namquoc .so-lua-row--dich-tho {
+  background: var(--dcls-tl-surface-callout) !important;
+  border-inline-start: 3px solid var(--dcls-tl-accent) !important;
+  border-radius: 0 var(--radius-xs, 6px) var(--radius-xs, 6px) 0 !important;
+}
+
+:root #tu-lieu-tab-namquoc .so-lua-text--dich-tho {
+  font-size: calc(1.06rem * var(--dcls-tl-scale, 1)) !important;
+  line-height: 1.92 !important;
+  color: var(--dcls-tl-heading) !important;
+}
+
+:root #tu-lieu-tab-namquoc .so-lua-text--dich-nghia {
+  font-size: calc(0.96rem * var(--dcls-tl-scale, 1)) !important;
+  line-height: 1.78 !important;
+  color: var(--dcls-tl-ink-secondary) !important;
+}
+
+/* Khổ thơ dịch chuẩn mực (Trần Trọng Kim, Lê Thước - Nam Trân, Nguyễn Tri Tài) */
+:root #tu-lieu-tab-namquoc p.dcls-tl-poem-stanza {
+  max-inline-size: 46ch !important;
+  margin-block: var(--space-2, 8px) var(--space-3, 12px) !important;
+  margin-inline: var(--space-3, 12px) auto !important;
+  padding: var(--space-3, 12px) var(--space-5, 20px) !important;
+  border-radius: 0 var(--radius-sm, 10px) var(--radius-sm, 10px) 0;
+  border-inline-start: 3px solid var(--dcls-tl-accent) !important;
+  background: var(--dcls-tl-surface-callout) !important;
+  color: var(--dcls-tl-verse-ink) !important;
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif) !important;
+  font-size: calc(1.04rem * var(--dcls-tl-scale, 1)) !important;
+  font-style: italic;
+  font-weight: var(--weight-semibold, 600) !important;
+  line-height: 1.98 !important;
+  letter-spacing: 0.015em;
+}
+
+/* ==========================================================================
+   8. BỨC TRƯỚNG HÙNG VĂN "BÌNH NGÔ ĐẠI CÁO" & NHỊP BIỀN NGẪU — (T0371–T0372)
+   ========================================================================== */
+:root #tu-lieu-tab-reader .binh-ngo-excerpts-box {
+  max-inline-size: 100%;
+  padding: clamp(1rem, 2.2vw, 1.5rem) !important;
+  margin-block: var(--space-4, 16px) var(--space-6, 24px) !important;
+  border-radius: var(--radius-md, 14px) !important;
+  border: 1.5px solid var(--dcls-tl-border-strong) !important;
+  background: var(--dcls-tl-surface-verse) !important;
+  box-shadow: var(--dcls-tl-shadow-card) !important;
+}
+
+:root #tu-lieu-tab-reader .binh-ngo-excerpt-card {
+  position: relative;
+  padding: var(--space-4, 16px) var(--space-5, 20px) !important;
+  margin-block-end: var(--space-3, 12px) !important;
+  border-radius: var(--radius-sm, 10px) !important;
+  border: 1px solid var(--dcls-tl-border-gold) !important;
+  border-inline-start: 4px solid var(--dcls-tl-accent) !important;
+  background: var(--dcls-tl-surface-card) !important;
+  box-shadow: var(--dcls-tl-shadow-card) !important;
+}
+
+:root #tu-lieu-tab-reader .binh-ngo-excerpt-card:last-child {
+  margin-block-end: 0 !important;
+}
+
+:root #tu-lieu-tab-reader .binh-ngo-excerpt-title {
+  display: block !important;
+  margin-block-end: var(--space-3, 12px) !important;
+  padding-block-end: var(--space-2, 8px) !important;
+  border-block-end: 1px dashed var(--dcls-tl-border-gold) !important;
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif) !important;
+  font-size: calc(0.98rem * var(--dcls-tl-scale, 1)) !important;
+  font-weight: var(--weight-bold, 700) !important;
+  line-height: 1.45 !important;
+  color: var(--dcls-tl-heading) !important;
+}
+
+/* Nhịp dòng phú biền ngẫu chuẩn mực (đăng đối từng cặp vế câu) */
+:root #tu-lieu-tab-reader .binh-ngo-excerpt-text {
+  max-inline-size: 62ch !important;
+  margin: 0 !important;
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif) !important;
+  font-size: calc(1.05rem * var(--dcls-tl-scale, 1)) !important;
+  font-style: italic;
+  line-height: 1.96 !important;
+  letter-spacing: 0.01em;
+  color: var(--dcls-tl-verse-ink) !important;
+  text-shadow: none !important;
+}
+
+:root #tu-lieu-tab-reader .binh-ngo-excerpt-text strong {
+  color: var(--dcls-tl-heading) !important;
+  font-weight: var(--weight-extrabold, 800) !important;
+}
+
+/* Định dạng nhịp cặp câu đối biền ngẫu khi JS phân tách dòng (.dcls-tl-couplet) */
+.dcls-tl-couplet {
+  display: block;
+  padding-block: 0.28em;
+  border-block-end: 1px dotted var(--dcls-border-subtle, rgba(212, 175, 55, 0.16));
+}
+
+.dcls-tl-couplet:last-child {
+  padding-block-end: 0;
+  border-block-end: 0;
+}
+
+.dcls-tl-verse-line {
+  display: block;
+  line-height: 1.92;
+}
+
+.dcls-tl-verse-line--antithesis {
+  padding-inline-start: clamp(0.75rem, 2vw, 1.5rem);
+}
+
+/* ==========================================================================
+   9. CÁC KHỐI CHÚ GIẢI, CHÂU BÚT & NÚT CHÂN TRANG TRONG 6 TƯ LIỆU — (T0367)
+   Đồng bộ toàn bộ hộp inline style của Châu Bản, Bản Đồ, Bãi Cọc, Ngọc Lũ.
+   ========================================================================== */
+:root :is(
+  #tu-lieu-tab-namquoc,
+  #tu-lieu-tab-reader,
+  #tu-lieu-tab-chauban,
+  #tu-lieu-tab-bando,
+  #tu-lieu-tab-baicoc,
+  #tu-lieu-tab-ngoc-lu
+) :is(
+  .dcls-tl-callout,
+  div[style*="border-left: 4px"]:not(.binh-ngo-excerpt-card),
+  div[style*="border: 1.5px"]
+) {
+  max-inline-size: 72ch;
+  margin-inline: auto;
+  margin-block: var(--space-4, 16px) !important;
+  padding: var(--space-4, 16px) var(--space-5, 20px) !important;
+  border-radius: var(--radius-sm, 10px) !important;
+  border: 1px solid var(--tl-doc-border, var(--dcls-tl-border-gold)) !important;
+  border-inline-start: 4px solid var(--tl-doc-accent, var(--dcls-tl-accent)) !important;
+  background: var(--dcls-tl-surface-callout) !important;
+  color: var(--dcls-tl-ink) !important;
+}
+
+:root :is(
+  #tu-lieu-tab-namquoc,
+  #tu-lieu-tab-reader,
+  #tu-lieu-tab-chauban,
+  #tu-lieu-tab-bando,
+  #tu-lieu-tab-baicoc,
+  #tu-lieu-tab-ngoc-lu
+) .dcls-tl-subnote {
+  margin-block-start: var(--space-2, 8px) !important;
+  padding-inline-start: var(--space-4, 16px) !important;
+  border-inline-start: 2px solid var(--dcls-tl-border-gold) !important;
+  color: var(--dcls-tl-ink-secondary) !important;
+}
+
+/* Lưới 6 hình thức Châu bút trong Châu Bản Triều Nguyễn */
+:root #tu-lieu-tab-chauban .dcls-tl-chaubut-grid {
+  max-inline-size: 72ch;
+  margin-inline: auto;
+  margin-block: var(--space-4, 16px) !important;
+  gap: var(--space-3, 12px) !important;
+}
+
+:root #tu-lieu-tab-chauban .dcls-tl-chaubut-card {
+  padding: var(--space-3, 12px) var(--space-4, 16px) !important;
+  border-radius: var(--radius-sm, 10px) !important;
+  border: 1px solid var(--dcls-tl-border-gold) !important;
+  background: var(--dcls-tl-surface-card) !important;
+  box-shadow: var(--dcls-tl-shadow-card);
+}
+
+/* Chân trang & Nút trở về Danh mục (khắc phục transition: all inline) */
+:root :is(
+  #tu-lieu-tab-namquoc,
+  #tu-lieu-tab-reader,
+  #tu-lieu-tab-chauban,
+  #tu-lieu-tab-bando,
+  #tu-lieu-tab-baicoc,
+  #tu-lieu-tab-ngoc-lu
+) .dcls-tl-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3, 12px);
+  margin-block-start: var(--space-6, 24px) !important;
+  padding-block-start: var(--space-4, 16px) !important;
+  border-block-start: 1px dashed var(--tl-doc-border, var(--dcls-tl-border-gold)) !important;
+}
+
+:root :is(
+  #tu-lieu-tab-namquoc,
+  #tu-lieu-tab-reader,
+  #tu-lieu-tab-chauban,
+  #tu-lieu-tab-bando,
+  #tu-lieu-tab-baicoc,
+  #tu-lieu-tab-ngoc-lu
+) .dcls-tl-back-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2, 8px);
+  min-block-size: 2.5rem;
+  margin: 0 !important;
+  padding: var(--space-2, 8px) var(--space-5, 20px) !important;
+  border-radius: var(--radius-pill, 9999px) !important;
+  border: 1.5px solid var(--dcls-tl-border-strong) !important;
+  background: var(--dcls-tl-seal-bg) !important;
+  color: var(--dcls-tl-seal-ink) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif) !important;
+  font-size: var(--text-sm, 0.875rem) !important;
+  font-weight: var(--weight-bold, 700) !important;
+  line-height: 1.35;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  box-shadow: var(--dcls-tl-shadow-card) !important;
+  transition-property: background-color, border-color, color, box-shadow, transform !important;
+  transition-duration: var(--duration-fast, 150ms) !important;
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1)) !important;
+}
+
+:root :is(
+  #tu-lieu-tab-namquoc,
+  #tu-lieu-tab-reader,
+  #tu-lieu-tab-chauban,
+  #tu-lieu-tab-bando,
+  #tu-lieu-tab-baicoc,
+  #tu-lieu-tab-ngoc-lu
+) .dcls-tl-back-btn--secondary {
+  background: var(--dcls-tl-surface-card) !important;
+  color: var(--dcls-tl-heading) !important;
+  border-color: var(--dcls-tl-border-gold) !important;
+}
+
+:root :is(
+  #tu-lieu-tab-namquoc,
+  #tu-lieu-tab-reader,
+  #tu-lieu-tab-chauban,
+  #tu-lieu-tab-bando,
+  #tu-lieu-tab-baicoc,
+  #tu-lieu-tab-ngoc-lu
+) .dcls-tl-back-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--dcls-tl-shadow-hover) !important;
+}
+
+:root :is(
+  #tu-lieu-tab-namquoc,
+  #tu-lieu-tab-reader,
+  #tu-lieu-tab-chauban,
+  #tu-lieu-tab-bando,
+  #tu-lieu-tab-baicoc,
+  #tu-lieu-tab-ngoc-lu
+) .dcls-tl-back-btn:focus-visible {
+  outline: var(--dcls-focus-ring-width, 2px) solid var(--dcls-focus-ring, var(--dcls-gold, #D4AF37));
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   10. TOAST THÔNG BÁO TRÍCH DẪN DỰ PHÒNG ĐỘC LẬP (.dcls-tulieu-toast-region)
+   Chuẩn Modern Web Guidance: persistent-toast-notifications (popover="manual",
+   role="region", allow-discrete tách rời, co giãn 200% WCAG 1.4.4 & 320px Reflow).
+   ========================================================================== */
+.dcls-tulieu-sr-live {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.dcls-tulieu-toast-region {
+  box-sizing: border-box;
+  position: fixed;
+  inset: auto;
+  right: max(var(--space-4, 16px), env(safe-area-inset-right, 0px));
+  bottom: max(var(--space-5, 20px), env(safe-area-inset-bottom, 0px));
+  z-index: var(--z-toast, 2800);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--space-2, 8px);
+  inline-size: min(25rem, calc(100vw - 1.5rem));
+  max-inline-size: calc(100vw - 1.5rem);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  pointer-events: none;
+}
+
+/* Khi gắn bên trong .antique-modal-overlay (trình duyệt cũ thiếu Popover API) */
+.antique-modal-overlay .dcls-tulieu-toast-region:not([popover]) {
+  z-index: 30;
+}
+
+.dcls-tulieu-toast-region[popover] {
+  inset: auto;
+  right: max(var(--space-4, 16px), env(safe-area-inset-right, 0px));
+  bottom: max(var(--space-5, 20px), env(safe-area-inset-bottom, 0px));
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.dcls-tulieu-toast-region[popover]:is(:popover-open, .\:popover-open) {
+  display: flex;
+}
+
+@supports not selector(:popover-open) {
+  .dcls-tulieu-toast-region[popover]:not(.\:popover-open):not(.is-active) {
+    display: none;
+  }
+}
+
+.dcls-tulieu-toast-region:empty {
+  display: none;
+}
+
+.dcls-tulieu-toast {
+  box-sizing: border-box;
+  inline-size: 100%;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: flex-start;
+  gap: var(--space-3, 12px);
+  padding: var(--space-3, 12px) var(--space-4, 16px);
+  border-radius: var(--radius-md, 14px);
+  border: 1px solid var(--dcls-tl-border-strong);
+  border-inline-start: 4px solid var(--dcls-tl-accent);
+  background: var(--dcls-tl-surface-toolbar);
+  color: var(--dcls-tl-ink);
+  box-shadow: var(--dcls-tl-shadow-scroll);
+  backdrop-filter: blur(var(--blur-md, 12px));
+  -webkit-backdrop-filter: blur(var(--blur-md, 12px));
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  line-height: 1.5;
+  pointer-events: auto;
+  opacity: 1;
+  transform: translateY(0);
+  transition-property: transform, opacity, display, overlay;
+  transition-duration: var(--duration-normal, 250ms);
+  transition-timing-function: var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1));
+  transition-behavior: allow-discrete;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dcls-tulieu-toast[data-state="entering"],
+  .dcls-tulieu-toast[data-state="closing"] {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  @starting-style {
+    .dcls-tulieu-toast {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+  }
+}
+
+.dcls-tulieu-toast__seal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-inline-size: 1.75rem;
+  min-block-size: 1.75rem;
+  border-radius: var(--radius-xs, 6px);
+  background-color: var(--dcls-tl-seal-bg);
+  color: var(--dcls-tl-seal-ink);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-extrabold, 800);
+}
+
+.dcls-tulieu-toast__body {
+  min-inline-size: 0;
+}
+
+.dcls-tulieu-toast__title {
+  margin: 0 0 2px;
+  font-size: var(--text-xs, 0.8125rem);
+  font-weight: var(--weight-bold, 700);
+  color: var(--dcls-tl-heading);
+}
+
+.dcls-tulieu-toast__msg {
+  margin: 0;
+  font-size: var(--text-xs, 0.8125rem);
+  color: var(--dcls-tl-ink-secondary);
+  overflow-wrap: break-word;
+}
+
+.dcls-tulieu-toast__close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-inline-size: 2rem;
+  min-block-size: 2rem;
+  padding: var(--space-1, 4px);
+  border-radius: var(--radius-xs, 6px);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--dcls-tl-ink-muted);
+  font-size: var(--text-sm, 0.875rem);
+  line-height: 1;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition-property: background-color, border-color, color;
+  transition-duration: var(--duration-fast, 150ms);
+}
+
+.dcls-tulieu-toast__close:hover {
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.16));
+  color: var(--dcls-tl-heading);
+}
+
+.dcls-tulieu-toast__close:focus-visible {
+  outline: var(--dcls-focus-ring-width, 2px) solid var(--dcls-focus-ring, var(--dcls-gold, #D4AF37));
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   11. ĐÁP ỨNG THIẾT BỊ DI ĐỘNG, CẢM ỨNG 44PX & GIẢM CHUYỂN ĐỘNG — (T0377–T0378)
+   ========================================================================== */
+@media (max-width: 768px) {
+  :root .modal-tabs:has(#btn-tab-namquoc),
+  :root .modal-tabs.dcls-tulieu-tabs {
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    border-radius: 0 !important;
+    border-inline: 0 !important;
+    border-block-start: 0 !important;
+  }
+
+  .dcls-tulieu-toolbar {
+    top: 2.85rem;
+    padding: var(--space-2, 8px) var(--space-2, 8px);
+  }
+
+  .dcls-tl-toolbar__reading-meta {
+    display: none;
+  }
+
+  .dcls-tl-toolbar__controls {
+    inline-size: 100%;
+    justify-content: space-between;
+  }
+
+  .dcls-tl-dropcap::first-letter {
+    font-size: calc(2.55rem * var(--dcls-tl-scale, 1));
+    padding-inline: 0.16em 0.18em;
+    margin-inline-end: 0.22em;
+  }
+}
+
+/* Touch Target >= 44px bắt buộc trên màn hình cảm ứng (WCAG 2.5.8 / Vercel WIG) */
+@media (pointer: coarse) {
+  :root .modal-tabs:has(#btn-tab-namquoc) .modal-tab-btn,
+  :root .modal-tabs.dcls-tulieu-tabs .modal-tab-btn,
+  .dcls-tl-tool-btn,
+  .dcls-tl-cite-btn,
+  .dcls-tulieu-toast__close,
+  :root :is(#tu-lieu-tab-namquoc, #tu-lieu-tab-reader) .so-lua-player__btn,
+  :root #tu-lieu-tab-namquoc .so-lua-tab-pill,
+  :root :is(
+    #tu-lieu-tab-namquoc,
+    #tu-lieu-tab-reader,
+    #tu-lieu-tab-chauban,
+    #tu-lieu-tab-bando,
+    #tu-lieu-tab-baicoc,
+    #tu-lieu-tab-ngoc-lu
+  ) .dcls-tl-back-btn {
+    min-block-size: var(--dcls-touch-target, 44px) !important;
+    min-inline-size: var(--dcls-touch-target, 44px);
+  }
+}
+
+/* Tôn trọng tùy chọn giảm chuyển động của người dùng (WCAG 2.3.3) */
+@media (prefers-reduced-motion: reduce) {
+  :root #tu-lieu-tab-grid .modal-card,
+  :root #tu-lieu-tab-grid .modal-card .dcls-tl-card__cta-arrow,
+  :root .modal-tabs:has(#btn-tab-namquoc) .modal-tab-btn,
+  :root .modal-tabs.dcls-tulieu-tabs .modal-tab-btn,
+  .dcls-tl-tool-btn,
+  .dcls-tl-cite-btn,
+  .dcls-tulieu-toast,
+  :root :is(#tu-lieu-tab-namquoc, #tu-lieu-tab-reader) .so-lua-player__btn,
+  :root #tu-lieu-tab-namquoc .so-lua-tab-pill,
+  :root :is(
+    #tu-lieu-tab-namquoc,
+    #tu-lieu-tab-reader,
+    #tu-lieu-tab-chauban,
+    #tu-lieu-tab-bando,
+    #tu-lieu-tab-baicoc,
+    #tu-lieu-tab-ngoc-lu
+  ) .dcls-tl-back-btn {
+    transition-duration: 0.01ms !important;
+    animation: none !important;
+  }
+
+  :root #tu-lieu-tab-grid .modal-card:hover,
+  .dcls-tl-cite-btn:hover,
+  :root :is(#tu-lieu-tab-namquoc, #tu-lieu-tab-reader) .so-lua-player__btn:hover {
+    transform: none !important;
+  }
+}

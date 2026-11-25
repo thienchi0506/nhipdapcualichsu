@@ -1,0 +1,1593 @@
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — ENTERPRISE HERITAGE DESIGN SYSTEM
+   File        : ui-pages/trang-chinh-ditich.css
+   Agent ID    : A16 (Chuyên gia Thiết kế & Kỹ sư Phần mềm Giao diện)
+   Mục Chính   : 2 (Quản lý bởi Tổng Công Trình Sư LEAD-02)
+   Task Range  : T0316–T0336
+   Scope       : Khu vực Bản đồ Tọa độ Di sản (#ditich-tab-map),
+                 Lưới 6 Đại Di Tích (#ditich-tab-grid) &
+                 6 Hồ sơ Chuyên khảo (#wrapper-tab-ditich-*, #ditich-reader-*)
+                 trên trang-chinh.html
+   Themes      : Sơn Mài Hoàng Kim (Dark Default) & Trúc Thư Giấy Điệp (Light)
+   Compliance  : Zero `transition: all` · Tabular Numerals · 44x44px Touch Targets
+                 WCAG 2.2 AA/AAA Contrast · Reduced Motion · Scrollbar Guards
+   ========================================================================== */
+
+/* ==========================================================================
+   1. SCOPED HERITAGE TOKENS & PER-MONUMENT ACCENT PALETTES (T0316–T0317)
+   Calibrated separately for Sơn Mài Hoàng Kim (Dark) & Trúc Thư Giấy Điệp (Light)
+   so text/badges never lose contrast on either dark lacquer or light parchment.
+   ========================================================================== */
+:root,
+:root[data-theme="dark"],
+body.theme-muc-co {
+  --ditich-shell-bg:          var(--dcls-surface-1, #18120E);
+  --ditich-card-bg:           var(--dcls-surface-2, #221914);
+  --ditich-card-bg-elevated:  var(--dcls-surface-3, #2C211A);
+  --ditich-inset-bg:          var(--dcls-surface-inset, #130E0B);
+  --ditich-glass-bg:          var(--dcls-surface-glass, rgba(24, 18, 14, 0.86));
+  --ditich-text-main:         var(--dcls-text-primary, #F4ECD8);
+  --ditich-text-sub:          var(--dcls-text-secondary, #C8B89E);
+  --ditich-text-dim:          var(--dcls-text-muted, #A6947C);
+  --ditich-gold:              var(--dcls-gold, #D4AF37);
+  --ditich-gold-bright:       var(--dcls-gold-bright, #F5D77F);
+  --ditich-border-subtle:     var(--dcls-border-subtle, rgba(212, 175, 55, 0.14));
+  --ditich-border-default:    var(--dcls-border-default, rgba(212, 175, 55, 0.24));
+  --ditich-border-gold:       var(--dcls-border-gold, rgba(212, 175, 55, 0.48));
+  --ditich-shadow-card:       var(--dcls-shadow-md, 0 8px 24px rgba(0, 0, 0, 0.56));
+  --ditich-shadow-hover:      var(--dcls-shadow-lg, 0 18px 48px rgba(0, 0, 0, 0.72));
+  --ditich-scroll-thumb:      rgba(212, 175, 55, 0.46);
+  --ditich-scroll-track:      rgba(19, 14, 11, 0.72);
+
+  /* Cartographic SVG Map Tokens (Dark — Deep Maritime Lacquer & Bronze) */
+  --ditich-map-sea-bg:        radial-gradient(circle at 50% 42%, #1D2D3C 0%, #101923 58%, #0B1017 100%);
+  --ditich-map-land-fill:     #3B271B;
+  --ditich-map-land-stroke:   #D4AF37;
+  --ditich-map-island-fill:   #E8C84A;
+  --ditich-map-island-label:  #FFE7AD;
+  --ditich-map-sea-label:     rgba(245, 215, 127, 0.58);
+  --ditich-map-marker-label:  #FFF8E7;
+  --ditich-map-marker-shadow: 0 1px 4px rgba(0, 0, 0, 0.92);
+  --ditich-radar-core:        #F5D77F;
+  --ditich-radar-wave:        rgba(245, 215, 127, 0.78);
+  --ditich-radar-ring-fill:   rgba(212, 175, 55, 0.22);
+
+  /* Default Monument Accent (Imperial Vermilion & Gold) */
+  --ditich-accent:            #E89A8E;
+  --ditich-accent-solid:      #8E2424;
+  --ditich-accent-hover:      #A93226;
+  --ditich-accent-soft:       rgba(142, 36, 36, 0.24);
+  --ditich-accent-border:     rgba(229, 136, 126, 0.45);
+  --ditich-accent-on-solid:   #FFFDF9;
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) {
+  --ditich-shell-bg:          var(--dcls-surface-1, #FFFDF9);
+  --ditich-card-bg:           var(--dcls-surface-1, #FFFDF9);
+  --ditich-card-bg-elevated:  var(--dcls-surface-2, #EFE7D4);
+  --ditich-inset-bg:          var(--dcls-surface-inset, #F2EAD8);
+  --ditich-glass-bg:          var(--dcls-surface-glass, rgba(246, 241, 229, 0.92));
+  --ditich-text-main:         var(--dcls-text-primary, #24150B);
+  --ditich-text-sub:          var(--dcls-text-secondary, #58402E);
+  --ditich-text-dim:          var(--dcls-text-muted, #6E523D);
+  --ditich-gold:              var(--dcls-gold, #9A7412);
+  --ditich-gold-bright:       var(--dcls-gold-bright, #B88917);
+  --ditich-border-subtle:     var(--dcls-border-subtle, #E6DAC3);
+  --ditich-border-default:    var(--dcls-border-default, #D8C7A8);
+  --ditich-border-gold:       var(--dcls-border-gold, #C4A466);
+  --ditich-shadow-card:       var(--dcls-shadow-sm, 0 2px 10px rgba(60, 32, 14, 0.08));
+  --ditich-shadow-hover:      var(--dcls-shadow-md, 0 10px 26px rgba(60, 32, 14, 0.15));
+  --ditich-scroll-thumb:      #B89C76;
+  --ditich-scroll-track:      #EFE7D4;
+
+  /* Cartographic SVG Map Tokens (Light — Antique Parchment Sea Chart) */
+  --ditich-map-sea-bg:        radial-gradient(circle at 50% 42%, #DCE9EE 0%, #C8DCE5 58%, #B8D0DC 100%);
+  --ditich-map-land-fill:     #EADBC0;
+  --ditich-map-land-stroke:   #8B5E1A;
+  --ditich-map-island-fill:   #8B2500;
+  --ditich-map-island-label:  #3D1D08;
+  --ditich-map-sea-label:     rgba(26, 82, 118, 0.68);
+  --ditich-map-marker-label:  #1F1209;
+  --ditich-map-marker-shadow: 0 1px 3px rgba(255, 253, 249, 0.96);
+  --ditich-radar-core:        #8B2500;
+  --ditich-radar-wave:        rgba(139, 37, 0, 0.72);
+  --ditich-radar-ring-fill:   rgba(154, 116, 18, 0.22);
+
+  --ditich-accent:            #8B2500;
+  --ditich-accent-solid:      #8B2500;
+  --ditich-accent-hover:      #A93226;
+  --ditich-accent-soft:       rgba(139, 37, 0, 0.10);
+  --ditich-accent-border:     rgba(139, 37, 0, 0.36);
+  --ditich-accent-on-solid:   #FFFDF9;
+}
+
+/* --- 6 Monument-Specific Semantic Accent Scopes (Dark + Light Safe) --- */
+[data-ditich-site="thanglong"],
+#wrapper-tab-ditich-thanglong,
+#ditich-reader-thanglong {
+  --ditich-accent:          #F09A8E;
+  --ditich-accent-solid:    #8E2424;
+  --ditich-accent-hover:    #A93226;
+  --ditich-accent-soft:     rgba(142, 36, 36, 0.24);
+  --ditich-accent-border:   rgba(240, 154, 142, 0.46);
+}
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) :is([data-ditich-site="thanglong"], #wrapper-tab-ditich-thanglong, #ditich-reader-thanglong) {
+  --ditich-accent:          #8B2500;
+  --ditich-accent-solid:    #8B2500;
+  --ditich-accent-hover:    #A93226;
+  --ditich-accent-soft:     rgba(139, 37, 0, 0.10);
+  --ditich-accent-border:   rgba(139, 37, 0, 0.38);
+}
+
+[data-ditich-site="coloa"],
+#wrapper-tab-ditich-coloa,
+#ditich-reader-coloa {
+  --ditich-accent:          #F5D77F;
+  --ditich-accent-solid:    #9A7412;
+  --ditich-accent-hover:    #B88917;
+  --ditich-accent-soft:     rgba(212, 175, 55, 0.18);
+  --ditich-accent-border:   rgba(245, 215, 127, 0.50);
+}
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) :is([data-ditich-site="coloa"], #wrapper-tab-ditich-coloa, #ditich-reader-coloa) {
+  --ditich-accent:          #78580D;
+  --ditich-accent-solid:    #8A650E;
+  --ditich-accent-hover:    #9A7412;
+  --ditich-accent-soft:     rgba(154, 116, 18, 0.12);
+  --ditich-accent-border:   rgba(154, 116, 18, 0.44);
+}
+
+[data-ditich-site="bachdang"],
+#wrapper-tab-ditich-bachdang,
+#ditich-reader-bachdang {
+  --ditich-accent:          #82B9EA;
+  --ditich-accent-solid:    #1F5A88;
+  --ditich-accent-hover:    #2A6FA6;
+  --ditich-accent-soft:     rgba(46, 111, 163, 0.24);
+  --ditich-accent-border:   rgba(130, 185, 234, 0.48);
+}
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) :is([data-ditich-site="bachdang"], #wrapper-tab-ditich-bachdang, #ditich-reader-bachdang) {
+  --ditich-accent:          #1A5276;
+  --ditich-accent-solid:    #1A5276;
+  --ditich-accent-hover:    #225F8F;
+  --ditich-accent-soft:     rgba(26, 82, 118, 0.10);
+  --ditich-accent-border:   rgba(26, 82, 118, 0.38);
+}
+
+[data-ditich-site="nhunguyet"],
+#wrapper-tab-ditich-nhunguyet,
+#ditich-reader-nhunguyet {
+  --ditich-accent:          #74CFA6;
+  --ditich-accent-solid:    #1B6B54;
+  --ditich-accent-hover:    #248469;
+  --ditich-accent-soft:     rgba(31, 122, 107, 0.24);
+  --ditich-accent-border:   rgba(116, 207, 166, 0.48);
+}
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) :is([data-ditich-site="nhunguyet"], #wrapper-tab-ditich-nhunguyet, #ditich-reader-nhunguyet) {
+  --ditich-accent:          #196F3D;
+  --ditich-accent-solid:    #196F3D;
+  --ditich-accent-hover:    #1F7A6B;
+  --ditich-accent-soft:     rgba(25, 111, 61, 0.10);
+  --ditich-accent-border:   rgba(25, 111, 61, 0.38);
+}
+
+[data-ditich-site="hue"],
+#wrapper-tab-ditich-hue,
+#ditich-reader-hue {
+  --ditich-accent:          #D7B4F3;
+  --ditich-accent-solid:    #6C3483;
+  --ditich-accent-hover:    #82439C;
+  --ditich-accent-soft:     rgba(136, 78, 160, 0.24);
+  --ditich-accent-border:   rgba(215, 180, 243, 0.46);
+}
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) :is([data-ditich-site="hue"], #wrapper-tab-ditich-hue, #ditich-reader-hue) {
+  --ditich-accent:          #5B2C6F;
+  --ditich-accent-solid:    #6C3483;
+  --ditich-accent-hover:    #7D3C98;
+  --ditich-accent-soft:     rgba(108, 52, 131, 0.10);
+  --ditich-accent-border:   rgba(108, 52, 131, 0.38);
+}
+
+[data-ditich-site="dienbienphu"],
+#wrapper-tab-ditich-dienbienphu,
+#ditich-reader-dienbienphu {
+  --ditich-accent:          #F49B93;
+  --ditich-accent-solid:    #A92820;
+  --ditich-accent-hover:    #C0392B;
+  --ditich-accent-soft:     rgba(184, 55, 43, 0.24);
+  --ditich-accent-border:   rgba(244, 155, 147, 0.48);
+}
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) :is([data-ditich-site="dienbienphu"], #wrapper-tab-ditich-dienbienphu, #ditich-reader-dienbienphu) {
+  --ditich-accent:          #9E2119;
+  --ditich-accent-solid:    #A92820;
+  --ditich-accent-hover:    #C0392B;
+  --ditich-accent-soft:     rgba(169, 40, 32, 0.10);
+  --ditich-accent-border:   rgba(169, 40, 32, 0.38);
+}
+
+/* ==========================================================================
+   2. CRITICAL MOBILE VISIBILITY FIX FOR #ditich-tab-grid (T0318)
+   Prevents legacy `#ditich-tab-grid { display: grid !important; }` on <=768px
+   from leaking underneath #ditich-tab-map or #wrapper-tab-ditich-*!
+   ========================================================================== */
+:root #ditich-tab-grid[style*="display: none"],
+:root #ditich-tab-grid[style*="display:none"],
+:root #ditich-tab-grid[hidden],
+:root #ditich-tab-grid.is-hidden,
+:root #ditich-tab-map[style*="display: none"],
+:root #ditich-tab-map[style*="display:none"],
+:root #ditich-tab-map[hidden],
+:root [id^="wrapper-tab-ditich-"][style*="display: none"],
+:root [id^="wrapper-tab-ditich-"][style*="display:none"],
+:root [id^="wrapper-tab-ditich-"][hidden] {
+  display: none !important;
+}
+
+/* ==========================================================================
+   3. LUXURY SEGMENTED CONTROL & MONOGRAPH BOOKMARK BAR (T0318–T0320)
+   Upgrades `.modal-tabs:has(#btn-tab-ditich-map)` + `.dcls-ditich-control-deck`
+   ========================================================================== */
+:root #modal-body-content .modal-tabs:has(#btn-tab-ditich-map),
+:root .dcls-ditich-control-deck {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3, 12px);
+  margin-bottom: var(--space-5, 20px);
+  padding: var(--space-3, 12px);
+  border-radius: var(--radius-lg, 20px);
+  border: 1px solid var(--ditich-border-default);
+  background: var(--ditich-shell-bg);
+  box-shadow: var(--ditich-shadow-card);
+}
+
+.dcls-ditich-deck-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3, 12px);
+}
+
+/* Luxury Segmented Control (Bản Đồ Di Sản <-> Lưới 6 Đại Di Tích) */
+.dcls-ditich-segmented {
+  position: relative;
+  display: inline-grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: var(--space-1, 4px);
+  padding: var(--space-1, 4px);
+  border-radius: var(--radius-md, 14px);
+  border: 1px solid var(--ditich-border-gold);
+  background-color: var(--ditich-inset-bg);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.28);
+  max-width: 100%;
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) .dcls-ditich-segmented {
+  background-color: #E7DCC6;
+  box-shadow: inset 0 1px 2px rgba(60, 32, 14, 0.10);
+}
+
+:root #modal-body-content #btn-tab-ditich-map,
+:root #modal-body-content #btn-tab-ditich-grid {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2, 8px);
+  min-height: 40px;
+  padding: var(--space-2, 8px) var(--space-4, 16px);
+  border-radius: var(--radius-sm, 10px);
+  border: 1px solid transparent;
+  background-color: transparent;
+  color: var(--ditich-text-sub);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1.25;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    border-color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    box-shadow var(--duration-normal, 250ms) var(--ease-standard, ease);
+}
+
+:root #modal-body-content :is(#btn-tab-ditich-map, #btn-tab-ditich-grid):hover:not(.active) {
+  color: var(--ditich-text-main);
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.12));
+}
+
+:root #modal-body-content :is(#btn-tab-ditich-map, #btn-tab-ditich-grid).active {
+  background-color: var(--dcls-vermilion, #8E2424);
+  background-image: linear-gradient(135deg, var(--dcls-vermilion-hover, #A93226) 0%, var(--dcls-vermilion, #8E2424) 100%);
+  border-color: var(--ditich-gold);
+  color: var(--dcls-text-on-vermilion, #FFFDF9);
+  box-shadow: var(--dcls-shadow-gold, 0 6px 20px rgba(212, 175, 55, 0.22));
+}
+
+:root #modal-body-content :is(#btn-tab-ditich-map, #btn-tab-ditich-grid).active::after {
+  content: "";
+  position: absolute;
+  inset-inline: 14px;
+  bottom: 2px;
+  height: 2px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--dcls-gold-bright, #F5D77F);
+}
+
+.dcls-seg-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 7px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: rgba(255, 253, 249, 0.14);
+  border: 1px solid rgba(255, 253, 249, 0.22);
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: var(--text-2xs, 0.6875rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+:root #modal-body-content :is(#btn-tab-ditich-map, #btn-tab-ditich-grid):not(.active) .dcls-seg-count {
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.14));
+  border-color: var(--ditich-border-default);
+  color: var(--ditich-gold);
+}
+
+/* Status Pill on Right of Deck Top */
+.dcls-ditich-deck-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  padding: 6px 12px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--ditich-border-subtle);
+  background-color: var(--ditich-card-bg);
+  color: var(--ditich-text-sub);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.dcls-ditich-deck-meta__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--ditich-gold);
+  box-shadow: 0 0 8px var(--ditich-gold);
+}
+
+/* Secondary Strip: 6 Heritage Monograph Quick-Jump Chips */
+.dcls-ditich-monograph-strip {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 2px 2px 4px;
+  border-top: 1px dashed var(--ditich-border-subtle);
+  padding-top: var(--space-2, 8px);
+  scrollbar-width: thin;
+  scrollbar-color: var(--ditich-scroll-thumb) transparent;
+}
+
+@supports not (scrollbar-color: auto) {
+  .dcls-ditich-monograph-strip::-webkit-scrollbar {
+    height: 5px;
+  }
+  .dcls-ditich-monograph-strip::-webkit-scrollbar-thumb {
+    background-color: var(--ditich-scroll-thumb);
+    border-radius: var(--radius-pill, 9999px);
+  }
+  .dcls-ditich-monograph-strip::-webkit-scrollbar-track {
+    background-color: transparent;
+  }
+}
+
+:root #modal-body-content :is(
+  #btn-tab-ditich-thanglong,
+  #btn-tab-ditich-coloa,
+  #btn-tab-ditich-bachdang,
+  #btn-tab-ditich-nhunguyet,
+  #btn-tab-ditich-hue,
+  #btn-tab-ditich-dienbienphu
+) {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 6px 13px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--ditich-border-default);
+  background-color: var(--ditich-card-bg);
+  color: var(--ditich-text-sub);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+:root #modal-body-content :is(
+  #btn-tab-ditich-thanglong,
+  #btn-tab-ditich-coloa,
+  #btn-tab-ditich-bachdang,
+  #btn-tab-ditich-nhunguyet,
+  #btn-tab-ditich-hue,
+  #btn-tab-ditich-dienbienphu
+):hover:not(.active) {
+  border-color: var(--ditich-gold);
+  background-color: var(--ditich-card-bg-elevated);
+  color: var(--ditich-text-main);
+  transform: translateY(-1px);
+}
+
+:root #modal-body-content :is(
+  #btn-tab-ditich-thanglong,
+  #btn-tab-ditich-coloa,
+  #btn-tab-ditich-bachdang,
+  #btn-tab-ditich-nhunguyet,
+  #btn-tab-ditich-hue,
+  #btn-tab-ditich-dienbienphu
+).active {
+  background-color: var(--ditich-accent-solid);
+  border-color: var(--ditich-gold);
+  color: var(--ditich-accent-on-solid);
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.32));
+}
+
+.dcls-monograph-idx {
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: 0.68rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.82;
+}
+
+@media (max-width: 680px) {
+  .dcls-ditich-segmented {
+    width: 100%;
+    grid-template-columns: 1fr 1fr;
+  }
+  :root #modal-body-content #btn-tab-ditich-map,
+  :root #modal-body-content #btn-tab-ditich-grid {
+    padding-inline: 10px;
+    font-size: 0.8rem;
+  }
+  .dcls-ditich-deck-meta {
+    display: none;
+  }
+}
+
+/* ==========================================================================
+   4. INTERACTIVE HERITAGE MAP (#ditich-tab-map) & RADAR PULSE (T0321–T0325)
+   ========================================================================== */
+:root #ditich-tab-map .heritage-map-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4, 16px);
+}
+
+/* Timeline Filter Pills */
+:root #ditich-tab-map .map-timeline-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  overflow-x: auto;
+  padding: 4px 2px 12px;
+  border-bottom: 1px solid var(--ditich-border-default);
+  scrollbar-width: none;
+}
+
+@supports not (scrollbar-color: auto) {
+  :root #ditich-tab-map .map-timeline-bar::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+}
+
+:root #ditich-tab-map .map-timeline-btn {
+  flex-shrink: 0;
+  min-height: 38px;
+  padding: 7px 15px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--ditich-border-default);
+  background-color: var(--ditich-card-bg);
+  color: var(--ditich-text-sub);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.78rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+:root #ditich-tab-map .map-timeline-btn:hover:not(.active) {
+  background-color: var(--ditich-card-bg-elevated);
+  border-color: var(--ditich-gold);
+  color: var(--ditich-text-main);
+  transform: translateY(-1px);
+}
+
+:root #ditich-tab-map .map-timeline-btn.active {
+  background-color: var(--dcls-vermilion, #8E2424);
+  background-image: linear-gradient(135deg, var(--dcls-vermilion-hover, #A93226) 0%, var(--dcls-vermilion, #8E2424) 100%);
+  border-color: var(--ditich-gold);
+  color: var(--dcls-text-on-vermilion, #FFFDF9);
+  box-shadow: var(--dcls-shadow-gold, 0 4px 16px rgba(212, 175, 55, 0.24));
+}
+
+/* SVG Cartographic Frame */
+:root #ditich-tab-map .map-svg-card {
+  background: var(--ditich-map-sea-bg);
+  border: 1.5px solid var(--ditich-border-gold);
+  border-radius: var(--radius-lg, 20px);
+  padding: var(--space-4, 16px);
+  box-shadow: var(--ditich-shadow-card);
+  position: relative;
+  overflow: hidden;
+}
+
+:root #ditich-tab-map .map-svg-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2, 8px);
+  margin-bottom: var(--space-2, 8px);
+  padding-bottom: var(--space-2, 8px);
+  border-bottom: 1px dashed var(--ditich-border-default);
+  color: var(--ditich-text-main);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.78rem);
+  font-weight: 600;
+}
+
+/* Live Coordinate & Active Counter Telemetry Bar */
+.dcls-map-telemetry-hud {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2, 8px);
+  margin-bottom: var(--space-3, 12px);
+  padding: 7px 12px;
+  border-radius: var(--radius-sm, 10px);
+  border: 1px solid var(--ditich-border-default);
+  background-color: var(--ditich-glass-bg);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: var(--text-2xs, 0.72rem);
+  font-variant-numeric: tabular-nums;
+  color: var(--ditich-text-main);
+}
+
+.dcls-map-telemetry-hud__coord {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ditich-gold-bright);
+  font-weight: 700;
+}
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) .dcls-map-telemetry-hud__coord {
+  color: var(--dcls-vermilion, #8B2500);
+}
+
+.dcls-map-telemetry-hud__count {
+  padding: 2px 8px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.14));
+  color: var(--ditich-gold);
+  font-weight: 700;
+}
+
+/* SVG Landmass & Islands Theme Adaptation */
+:root #ditich-tab-map .vn-land-path {
+  fill: var(--ditich-map-land-fill);
+  stroke: var(--ditich-map-land-stroke);
+  stroke-width: 2.2;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.28));
+}
+
+:root #ditich-tab-map .vn-island circle,
+:root #ditich-tab-map .vn-island ellipse {
+  fill: var(--ditich-map-island-fill);
+  stroke: var(--ditich-map-land-stroke);
+  stroke-width: 1.2;
+}
+
+:root #ditich-tab-map .vn-island text {
+  fill: var(--ditich-map-island-label) !important;
+  font-weight: 700;
+}
+
+:root #ditich-tab-map .vn-sea-label {
+  fill: var(--ditich-map-sea-label);
+  font-family: var(--font-display, 'Playfair Display', serif);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+/* --- SVG Heritage Markers, 44x44px Hit Target & Multi-Wave Radar Pulse --- */
+:root #ditich-tab-map .heritage-marker {
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  outline: none;
+  transition: opacity var(--duration-normal, 250ms) var(--ease-standard, ease);
+}
+
+/* Invisible 44x44px+ physical touch target inside 460x680 SVG viewBox */
+.dcls-ditich-marker-hit {
+  fill: transparent;
+  stroke: none;
+  pointer-events: all;
+}
+
+/* Stop legacy main-thread SVG `r` animation; replace with compositor transform/opacity */
+:root #ditich-tab-map .heritage-marker-ring {
+  animation: none !important;
+  fill: var(--ditich-radar-ring-fill);
+  stroke: var(--ditich-gold);
+  stroke-width: 1.5;
+  transform-box: fill-box;
+  transform-origin: center;
+  transition:
+    transform var(--duration-normal, 250ms) var(--ease-out-expo, ease),
+    opacity var(--duration-normal, 250ms) var(--ease-standard, ease);
+}
+
+:root #ditich-tab-map .heritage-marker-dot {
+  fill: var(--dcls-vermilion, #8E2424);
+  stroke: #FFFDF9;
+  stroke-width: 2;
+  transform-box: fill-box;
+  transform-origin: center;
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-out-expo, ease),
+    opacity var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+:root #ditich-tab-map .heritage-marker:hover .heritage-marker-dot {
+  transform: scale(1.22);
+}
+
+:root #ditich-tab-map .heritage-marker.active .heritage-marker-dot {
+  fill: var(--ditich-radar-core);
+  stroke: var(--dcls-vermilion, #8E2424);
+  stroke-width: 2.4;
+  transform: scale(1.35);
+  filter: drop-shadow(0 0 8px rgba(212, 175, 55, 0.75));
+}
+
+:root #ditich-tab-map .heritage-marker.active .heritage-marker-ring {
+  stroke: var(--ditich-radar-core);
+  stroke-width: 2;
+  transform: scale(1.18);
+}
+
+/* Compositor-Friendly Radar Pulse Waves on Active Marker */
+.dcls-ditich-radar-wave {
+  fill: none;
+  stroke: var(--ditich-radar-wave);
+  stroke-width: 1.8;
+  pointer-events: none;
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+:root #ditich-tab-map .heritage-marker.active .dcls-ditich-radar-wave--1 {
+  animation: dclsRadarPulseWave 2.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+:root #ditich-tab-map .heritage-marker.active .dcls-ditich-radar-wave--2 {
+  animation: dclsRadarPulseWave 2.4s cubic-bezier(0.16, 1, 0.3, 1) 0.8s infinite;
+}
+
+:root #ditich-tab-map .heritage-marker.active .dcls-ditich-radar-wave--3 {
+  animation: dclsRadarPulseWave 2.4s cubic-bezier(0.16, 1, 0.3, 1) 1.6s infinite;
+}
+
+@keyframes dclsRadarPulseWave {
+  0% {
+    transform: scale(0.55);
+    opacity: 0.92;
+  }
+  75% {
+    transform: scale(2.45);
+    opacity: 0.16;
+  }
+  100% {
+    transform: scale(2.85);
+    opacity: 0;
+  }
+}
+
+:root #ditich-tab-map .heritage-marker:focus-visible .heritage-marker-ring {
+  stroke: var(--ditich-gold-bright);
+  stroke-width: 3;
+  transform: scale(1.45);
+}
+
+:root #ditich-tab-map .heritage-marker-text {
+  fill: var(--ditich-map-marker-label);
+  text-shadow: var(--ditich-map-marker-shadow);
+  font-family: var(--font-editorial, 'Noto Serif', serif);
+  font-size: 10.5px;
+  font-weight: 700;
+}
+
+:root #ditich-tab-map .heritage-marker.active .heritage-marker-text {
+  font-size: 11.5px;
+  font-weight: 800;
+}
+
+/* --- Right Column: Heritage Info Card & Accessible List --- */
+:root #ditich-tab-map .heritage-info-card {
+  background: var(--ditich-card-bg);
+  border: 1.5px solid var(--ditich-border-gold);
+  border-radius: var(--radius-lg, 20px);
+  padding: var(--space-5, 20px);
+  box-shadow: var(--ditich-shadow-card);
+  color: var(--ditich-text-main);
+  gap: var(--space-3, 12px);
+}
+
+:root #ditich-tab-map .heritage-info-thumb {
+  width: 100%;
+  height: 190px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius-md, 14px);
+  border: 1px solid var(--ditich-border-gold);
+}
+
+:root #ditich-tab-map .heritage-info-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.14));
+  border: 1px solid var(--ditich-border-gold);
+  color: var(--ditich-gold);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-2xs, 0.6875rem);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+:root #ditich-tab-map .heritage-info-title {
+  margin: var(--space-2, 8px) 0 4px;
+  color: var(--ditich-text-main);
+  font-family: var(--font-display, 'Playfair Display', serif);
+  font-size: var(--text-xl, 1.25rem);
+  font-weight: 800;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+
+:root #ditich-tab-map .heritage-info-loc {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  color: var(--ditich-text-sub);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.78rem);
+  font-variant-numeric: tabular-nums;
+}
+
+:root #ditich-tab-map .heritage-info-desc {
+  color: var(--ditich-text-main);
+  font-family: var(--font-editorial, 'Noto Serif', serif);
+  font-size: var(--text-sm, 0.875rem);
+  line-height: 1.68;
+}
+
+:root #ditich-tab-map .heritage-info-card > div:last-child {
+  color: var(--ditich-text-dim) !important;
+  border-top-color: var(--ditich-border-subtle) !important;
+}
+
+/* Action Links inside Map Info Card */
+:root #ditich-tab-map .heritage-action-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2, 8px);
+  padding-top: var(--space-3, 12px);
+  border-top: 1px solid var(--ditich-border-subtle);
+}
+
+:root #ditich-tab-map .heritage-link-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 38px;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm, 10px);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.78rem);
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+:root #ditich-tab-map .heritage-link-btn:hover {
+  filter: none;
+  transform: translateY(-1px);
+}
+
+:root #ditich-tab-map .heritage-link-btn.lesson {
+  background-color: var(--dcls-vermilion-soft, rgba(142, 36, 36, 0.18));
+  border: 1px solid var(--ditich-border-gold);
+  color: var(--ditich-text-main);
+}
+:root #ditich-tab-map .heritage-link-btn.lesson:hover {
+  background-color: var(--dcls-vermilion, #8E2424);
+  color: var(--dcls-text-on-vermilion, #FFFDF9);
+}
+
+:root #ditich-tab-map .heritage-link-btn.exam {
+  background-color: var(--dcls-jade-soft, rgba(31, 122, 107, 0.16));
+  border: 1px solid var(--dcls-jade, #1F7A6B);
+  color: var(--ditich-text-main);
+}
+:root #ditich-tab-map .heritage-link-btn.exam:hover {
+  background-color: var(--dcls-jade, #1F7A6B);
+  color: #FFFDF9;
+}
+
+/* Accessible Compact List of 9 Heritage Points */
+:root #ditich-tab-map .heritage-details-column > div:last-child > div:first-child {
+  color: var(--ditich-gold) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-variant-numeric: tabular-nums;
+}
+
+:root #ditich-tab-map .heritage-compact-list {
+  background-color: var(--ditich-shell-bg);
+  border: 1px solid var(--ditich-border-default);
+  border-radius: var(--radius-md, 14px);
+  padding: var(--space-3, 12px);
+  max-height: 270px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--ditich-scroll-thumb) var(--ditich-scroll-track);
+}
+
+@supports not (scrollbar-color: auto) {
+  :root #ditich-tab-map .heritage-compact-list::-webkit-scrollbar {
+    width: 6px;
+  }
+  :root #ditich-tab-map .heritage-compact-list::-webkit-scrollbar-thumb {
+    background-color: var(--ditich-scroll-thumb);
+    border-radius: var(--radius-pill, 9999px);
+  }
+  :root #ditich-tab-map .heritage-compact-list::-webkit-scrollbar-track {
+    background-color: var(--ditich-scroll-track);
+  }
+}
+
+:root #ditich-tab-map .heritage-list-item {
+  min-height: 40px;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm, 10px);
+  border: 1px solid var(--ditich-border-subtle);
+  background-color: var(--ditich-card-bg);
+  color: var(--ditich-text-main);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.78rem);
+  font-variant-numeric: tabular-nums;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    color var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+:root #ditich-tab-map .heritage-list-item small {
+  color: var(--ditich-text-dim) !important;
+}
+
+:root #ditich-tab-map .heritage-list-item > span:last-child {
+  color: var(--ditich-gold) !important;
+  white-space: nowrap;
+  margin-left: 8px;
+}
+
+:root #ditich-tab-map .heritage-list-item:hover {
+  background-color: var(--ditich-card-bg-elevated);
+  border-color: var(--ditich-gold);
+}
+
+:root #ditich-tab-map .heritage-list-item.active {
+  background-color: var(--ditich-accent-soft);
+  border-color: var(--ditich-gold);
+  color: var(--ditich-text-main);
+  box-shadow: inset 3px 0 0 var(--ditich-gold);
+}
+
+/* ==========================================================================
+   5. 6-CARD HERITAGE GRID (#ditich-tab-grid) (T0326–T0329)
+   Overrides hardcoded light-only inline colors & `transition: all` cleanly.
+   ========================================================================== */
+:root #modal-body-content #ditich-tab-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr)) !important;
+  gap: var(--space-5, 20px) !important;
+  align-items: stretch;
+}
+
+:root #modal-body-content #ditich-tab-grid .modal-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: var(--space-4, 16px) !important;
+  border-radius: var(--radius-lg, 20px) !important;
+  border: 1.5px solid var(--ditich-accent-border) !important;
+  background: var(--ditich-card-bg) !important;
+  color: var(--ditich-text-main) !important;
+  box-shadow: var(--ditich-shadow-card) !important;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    transform var(--duration-normal, 250ms) var(--ease-out-expo, ease),
+    border-color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    background-color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    box-shadow var(--duration-normal, 250ms) var(--ease-standard, ease) !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  :root #modal-body-content #ditich-tab-grid .modal-card:hover {
+    transform: translateY(-4px) !important;
+    border-color: var(--ditich-gold) !important;
+    box-shadow: var(--ditich-shadow-hover) !important;
+  }
+  :root #modal-body-content #ditich-tab-grid .modal-card:hover img {
+    transform: scale(1.045);
+  }
+}
+
+/* Card Thumbnail Frame & Badge */
+:root #modal-body-content #ditich-tab-grid .modal-card > div:first-child > div:first-child {
+  border-radius: var(--radius-md, 14px) !important;
+  border: 1px solid var(--ditich-border-subtle);
+  height: 186px !important;
+  margin-bottom: var(--space-3, 12px) !important;
+}
+
+:root #modal-body-content #ditich-tab-grid .modal-card img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  transition: transform var(--duration-slow, 380ms) var(--ease-out-expo, ease) !important;
+}
+
+:root #modal-body-content #ditich-tab-grid .modal-card > div:first-child > div:first-child > span {
+  background-color: rgba(15, 11, 9, 0.82) !important;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border: 1px solid var(--ditich-gold);
+  color: #FFFDF9 !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.68rem !important;
+  letter-spacing: 0.04em !important;
+  padding: 4px 10px !important;
+}
+
+/* Card Title, Lead & Quick Metadata */
+:root #modal-body-content #ditich-tab-grid .modal-card strong {
+  color: var(--ditich-accent) !important;
+  font-family: var(--font-display, 'Playfair Display', serif) !important;
+}
+
+:root #modal-body-content #ditich-tab-grid .modal-card p {
+  color: var(--ditich-text-sub) !important;
+  font-family: var(--font-editorial, 'Noto Serif', serif);
+  font-size: var(--text-sm, 0.875rem) !important;
+  line-height: 1.6 !important;
+}
+
+:root #modal-body-content #ditich-tab-grid .modal-card > div:first-child > div:last-child {
+  color: var(--ditich-text-main) !important;
+  border-top: 1px dashed var(--ditich-border-default) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.78rem) !important;
+  font-variant-numeric: tabular-nums;
+}
+
+:root #modal-body-content #ditich-tab-grid .modal-card > div:first-child > div:last-child strong {
+  color: var(--ditich-gold) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif) !important;
+}
+
+/* Card Spec Telemetry Strip injected by JS */
+.dcls-ditich-card-telemetry {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: var(--space-3, 12px);
+}
+
+.dcls-ditich-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: var(--radius-xs, 6px);
+  border: 1px solid var(--ditich-border-subtle);
+  background-color: var(--ditich-inset-bg);
+  color: var(--ditich-text-sub);
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: 0.68rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Primary & Contextual Buttons inside Grid Card */
+:root #modal-body-content #ditich-tab-grid .modal-card > button,
+:root #modal-body-content #ditich-tab-grid .modal-card .dcls-ditich-primary-cta {
+  min-height: 42px !important;
+  height: auto !important;
+  padding: 10px 16px !important;
+  border-radius: var(--radius-sm, 10px) !important;
+  border: 1px solid var(--ditich-gold) !important;
+  background-color: var(--ditich-accent-solid) !important;
+  color: var(--ditich-accent-on-solid) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif) !important;
+  font-size: var(--text-sm, 0.86rem) !important;
+  font-weight: 700 !important;
+  touch-action: manipulation !important;
+  -webkit-tap-highlight-color: transparent !important;
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard, ease) !important;
+}
+
+:root #modal-body-content #ditich-tab-grid .modal-card > button:hover,
+:root #modal-body-content #ditich-tab-grid .modal-card .dcls-ditich-primary-cta:hover {
+  background-color: var(--ditich-accent-hover) !important;
+  box-shadow: var(--dcls-shadow-sm, 0 4px 12px rgba(0, 0, 0, 0.28)) !important;
+}
+
+.dcls-ditich-card-quickbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: var(--space-2, 8px);
+}
+
+.dcls-ditich-quick-btn {
+  flex: 1 1 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 36px;
+  padding: 6px 10px;
+  border-radius: var(--radius-xs, 8px);
+  border: 1px solid var(--ditich-border-default);
+  background-color: var(--ditich-shell-bg);
+  color: var(--ditich-text-sub);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    color var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+.dcls-ditich-quick-btn:hover {
+  background-color: var(--ditich-accent-soft);
+  border-color: var(--ditich-gold);
+  color: var(--ditich-text-main);
+  transform: translateY(-1px);
+}
+
+/* ==========================================================================
+   6. 6 HERITAGE PROFILES (#wrapper-tab-ditich-*, .ditich-reader-box)
+      SHARP HERITAGE SPEC FRAME & CONTEXTUAL SHORTCUT HUB (T0330–T0336)
+   ========================================================================== */
+:root #modal-body-content .ditich-reader-box {
+  background: var(--ditich-shell-bg) !important;
+  border: 1.5px solid var(--ditich-accent-border) !important;
+  border-radius: var(--radius-xl, 24px) !important;
+  padding: clamp(18px, 3vw, 34px) !important;
+  color: var(--ditich-text-main) !important;
+  box-shadow: var(--ditich-shadow-card) !important;
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif) !important;
+}
+
+/* Top & Bottom Reader Navigation Bars */
+:root #modal-body-content .ditich-reader-box > div:first-child,
+:root #modal-body-content .ditich-reader-box > div:last-child {
+  border-color: var(--ditich-border-default) !important;
+  gap: var(--space-3, 12px) !important;
+}
+
+:root #modal-body-content .ditich-reader-box button {
+  min-height: 40px;
+  border-radius: var(--radius-sm, 10px) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif) !important;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard, ease) !important;
+}
+
+/* Secondary prev/next buttons inside reader nav */
+:root #modal-body-content .ditich-reader-box > div:is(:first-child, :last-child) > div button {
+  background-color: var(--ditich-card-bg) !important;
+  border: 1px solid var(--ditich-border-gold) !important;
+  color: var(--ditich-text-main) !important;
+}
+
+:root #modal-body-content .ditich-reader-box > div:is(:first-child, :last-child) > div button:hover {
+  background-color: var(--ditich-accent-soft) !important;
+  border-color: var(--ditich-gold) !important;
+  transform: translateY(-1px);
+}
+
+/* Primary "Quay lại Danh mục 6 Di tích" button */
+:root #modal-body-content .ditich-reader-box > div:is(:first-child, :last-child) > button {
+  background-color: var(--ditich-accent-solid) !important;
+  border: 1px solid var(--ditich-gold) !important;
+  color: var(--ditich-accent-on-solid) !important;
+}
+:root #modal-body-content .ditich-reader-box > div:is(:first-child, :last-child) > button:hover {
+  background-color: var(--ditich-accent-hover) !important;
+  transform: translateY(-1px);
+}
+
+/* Monument Header Banner inside Reader */
+:root #modal-body-content .ditich-reader-box h3 {
+  color: var(--ditich-accent) !important;
+  font-family: var(--font-display, 'Playfair Display', serif) !important;
+  font-size: clamp(1.3rem, 2.4vw, 1.72rem) !important;
+  line-height: 1.3 !important;
+  text-wrap: balance;
+}
+
+:root #modal-body-content .ditich-reader-box h3 + p {
+  color: var(--ditich-text-sub) !important;
+}
+
+:root #modal-body-content .ditich-reader-box h3 ~ span,
+:root #modal-body-content .ditich-reader-box > div:nth-child(2) > span {
+  background-color: var(--ditich-accent-soft) !important;
+  border-color: var(--ditich-accent-border) !important;
+  color: var(--ditich-accent) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+}
+
+/* Hero Archival Photo Frame */
+:root #modal-body-content .ditich-reader-box img {
+  border-radius: var(--radius-sm, 10px) !important;
+}
+
+:root #modal-body-content .ditich-reader-box img + p,
+:root #modal-body-content .ditich-reader-box div:has(> img) + p {
+  color: var(--ditich-text-dim) !important;
+}
+
+:root #modal-body-content .ditich-reader-box div:has(> img) {
+  background-color: var(--ditich-card-bg) !important;
+  border-color: var(--ditich-border-gold) !important;
+  border-radius: var(--radius-md, 14px) !important;
+}
+
+/* --- SHARP HERITAGE SPEC FRAME (Bento Telemetry Grid — T0331) --- */
+.dcls-heritage-spec-frame {
+  margin: var(--space-5, 20px) 0;
+  padding: var(--space-4, 16px);
+  border-radius: var(--radius-lg, 20px);
+  border: 1.5px solid var(--ditich-border-gold);
+  background:
+    linear-gradient(135deg, var(--ditich-accent-soft) 0%, transparent 65%),
+    var(--ditich-card-bg);
+  box-shadow: var(--ditich-shadow-card);
+}
+
+.dcls-heritage-spec-frame__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2, 8px);
+  margin-bottom: var(--space-3, 12px);
+  padding-bottom: var(--space-2, 8px);
+  border-bottom: 1px dashed var(--ditich-border-default);
+}
+
+.dcls-heritage-spec-frame__title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ditich-gold);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.78rem);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.dcls-heritage-spec-frame__code {
+  padding: 3px 10px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--ditich-accent-border);
+  background-color: var(--ditich-inset-bg);
+  color: var(--ditich-accent);
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: var(--text-2xs, 0.7rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.dcls-heritage-spec-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-3, 12px);
+}
+
+@media (max-width: 920px) {
+  .dcls-heritage-spec-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .dcls-heritage-spec-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.dcls-heritage-spec-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: var(--space-3, 12px);
+  border-radius: var(--radius-md, 14px);
+  border: 1px solid var(--ditich-border-subtle);
+  background-color: var(--ditich-shell-bg);
+}
+
+.dcls-heritage-spec-cell__label {
+  color: var(--ditich-text-dim);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.dcls-heritage-spec-cell__val {
+  color: var(--ditich-text-main);
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: var(--text-sm, 0.86rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.35;
+}
+
+.dcls-heritage-spec-cell__sub {
+  color: var(--ditich-text-sub);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.74rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.35;
+}
+
+/* --- CONTEXTUAL ACTION HUB (Sa Bàn Chiến Dịch · Sử Quan Ảo · Tư Liệu Gốc — T0333) --- */
+.dcls-ditich-context-hub {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3, 12px);
+  margin: var(--space-4, 16px) 0 var(--space-5, 20px);
+  padding: var(--space-4, 16px);
+  border-radius: var(--radius-lg, 20px);
+  border: 1px solid var(--ditich-border-gold);
+  background-color: var(--ditich-card-bg-elevated);
+}
+
+.dcls-ditich-context-hub__label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ditich-gold);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.76rem);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.dcls-ditich-context-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2, 8px);
+}
+
+.dcls-context-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 8px 15px;
+  border-radius: var(--radius-sm, 10px);
+  border: 1px solid var(--ditich-border-default);
+  background-color: var(--ditich-shell-bg);
+  color: var(--ditich-text-main);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.8rem);
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+.dcls-context-btn:hover {
+  border-color: var(--ditich-gold);
+  background-color: var(--ditich-accent-soft);
+  transform: translateY(-1px);
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.25));
+}
+
+.dcls-context-btn--saban {
+  background-color: var(--dcls-vermilion, #8E2424);
+  background-image: linear-gradient(135deg, var(--dcls-vermilion-hover, #A93226) 0%, var(--dcls-vermilion, #8E2424) 100%);
+  border-color: var(--ditich-gold);
+  color: var(--dcls-text-on-vermilion, #FFFDF9);
+}
+.dcls-context-btn--saban:hover {
+  background-color: var(--dcls-vermilion-hover, #A93226);
+  color: var(--dcls-text-on-vermilion, #FFFDF9);
+  box-shadow: var(--dcls-shadow-gold, 0 6px 20px rgba(212, 175, 55, 0.24));
+}
+
+.dcls-context-btn--suquan {
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.16));
+  border-color: var(--ditich-gold);
+  color: var(--ditich-gold-bright);
+}
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) .dcls-context-btn--suquan {
+  color: var(--dcls-vermilion, #8B2500);
+}
+.dcls-context-btn--suquan:hover {
+  background-color: var(--ditich-gold);
+  color: var(--dcls-text-on-gold, #1A1109);
+}
+
+/* --- Archival Data Table inside Reader (Overrides hardcoded #FFFDF8 / #FBF7ED) --- */
+:root #modal-body-content .ditich-reader-box table {
+  width: 100% !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  overflow: hidden;
+  border-radius: var(--radius-md, 14px) !important;
+  border: 1.5px solid var(--ditich-border-gold) !important;
+  background-color: var(--ditich-card-bg) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-variant-numeric: tabular-nums;
+}
+
+:root #modal-body-content .ditich-reader-box table thead tr {
+  background-color: var(--ditich-accent-solid) !important;
+  color: var(--ditich-accent-on-solid) !important;
+}
+
+:root #modal-body-content .ditich-reader-box table thead th {
+  padding: 12px 16px !important;
+  border-color: rgba(255, 253, 249, 0.18) !important;
+  color: var(--ditich-accent-on-solid) !important;
+  font-family: var(--font-display, 'Playfair Display', serif) !important;
+  font-size: var(--text-sm, 0.9rem) !important;
+}
+
+:root #modal-body-content .ditich-reader-box table tbody tr:nth-child(odd) {
+  background-color: var(--ditich-card-bg) !important;
+}
+
+:root #modal-body-content .ditich-reader-box table tbody tr:nth-child(even) {
+  background-color: var(--ditich-card-bg-elevated) !important;
+}
+
+:root #modal-body-content .ditich-reader-box table tbody tr:hover {
+  background-color: var(--ditich-accent-soft) !important;
+}
+
+:root #modal-body-content .ditich-reader-box table tbody td {
+  padding: 11px 16px !important;
+  border-color: var(--ditich-border-subtle) !important;
+  color: var(--ditich-text-main) !important;
+  font-size: var(--text-sm, 0.88rem) !important;
+  line-height: 1.6 !important;
+}
+
+:root #modal-body-content .ditich-reader-box table tbody td:first-child {
+  color: var(--ditich-gold) !important;
+  font-weight: 700 !important;
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  :root #modal-body-content .ditich-reader-box table tbody td:first-child {
+    white-space: normal;
+  }
+}
+
+/* --- Editorial Prose, Section Headings & Callouts inside Reader --- */
+:root #modal-body-content .ditich-reader-box h4 {
+  color: var(--ditich-accent) !important;
+  border-left-color: var(--ditich-gold) !important;
+  font-family: var(--font-display, 'Playfair Display', serif) !important;
+  scroll-margin-top: var(--space-6, 24px);
+}
+
+:root #modal-body-content .ditich-reader-box p,
+:root #modal-body-content .ditich-reader-box li {
+  color: var(--ditich-text-main) !important;
+}
+
+:root #modal-body-content .ditich-reader-box div[style*="border-left"] {
+  background-color: var(--ditich-card-bg) !important;
+  border-left-color: var(--ditich-accent) !important;
+  border-radius: 0 var(--radius-sm, 10px) var(--radius-sm, 10px) 0;
+  padding: 12px 16px !important;
+  color: var(--ditich-text-main) !important;
+}
+
+:root #modal-body-content .ditich-reader-box div[style*="border-left"] strong {
+  color: var(--ditich-accent) !important;
+}
+
+:root #modal-body-content .ditich-reader-box a {
+  color: var(--ditich-gold-bright);
+  text-underline-offset: 3px;
+}
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) #modal-body-content .ditich-reader-box a {
+  color: var(--dcls-vermilion, #8B2500);
+}
+
+/* ==========================================================================
+   7. FOCUS-VISIBLE, COARSE POINTER 44x44px TARGETS & REDUCED MOTION (T0334–T0336)
+   ========================================================================== */
+:root #modal-body-content :is(
+  #btn-tab-ditich-map,
+  #btn-tab-ditich-grid,
+  #btn-tab-ditich-thanglong,
+  #btn-tab-ditich-coloa,
+  #btn-tab-ditich-bachdang,
+  #btn-tab-ditich-nhunguyet,
+  #btn-tab-ditich-hue,
+  #btn-tab-ditich-dienbienphu,
+  .map-timeline-btn,
+  .heritage-link-btn,
+  .heritage-list-item,
+  .dcls-ditich-quick-btn,
+  .dcls-context-btn,
+  .ditich-reader-box button,
+  #ditich-tab-grid .modal-card button
+):focus-visible {
+  outline: var(--dcls-focus-ring-width, 2px) solid var(--dcls-focus-ring, var(--ditich-gold)) !important;
+  outline-offset: var(--dcls-focus-ring-offset, 2px) !important;
+}
+
+@media (pointer: coarse) {
+  :root #modal-body-content :is(
+    #btn-tab-ditich-map,
+    #btn-tab-ditich-grid,
+    #btn-tab-ditich-thanglong,
+    #btn-tab-ditich-coloa,
+    #btn-tab-ditich-bachdang,
+    #btn-tab-ditich-nhunguyet,
+    #btn-tab-ditich-hue,
+    #btn-tab-ditich-dienbienphu,
+    .map-timeline-btn,
+    .heritage-link-btn,
+    .heritage-list-item,
+    .dcls-ditich-quick-btn,
+    .dcls-context-btn,
+    .ditich-reader-box button,
+    #ditich-tab-grid .modal-card > button
+  ) {
+    min-height: var(--dcls-touch-target, 44px) !important;
+    min-width: var(--dcls-touch-target, 44px);
+  }
+}
+
+@media (max-width: 640px) {
+  :root #modal-body-content #ditich-tab-grid {
+    grid-template-columns: 1fr !important;
+    gap: var(--space-4, 16px) !important;
+  }
+  :root #modal-body-content #ditich-tab-grid .modal-card > div:first-child > div:first-child {
+    height: 170px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root #ditich-tab-map .dcls-ditich-radar-wave,
+  :root #ditich-tab-map .heritage-marker-ring {
+    animation: none !important;
+  }
+  :root #ditich-tab-map .heritage-marker.active .dcls-ditich-radar-wave--1 {
+    opacity: 0.72;
+    transform: scale(1.75);
+  }
+  :root #modal-body-content #ditich-tab-grid .modal-card,
+  :root #modal-body-content #ditich-tab-grid .modal-card img,
+  :root #modal-body-content .dcls-context-btn,
+  :root #modal-body-content .dcls-ditich-quick-btn,
+  :root #modal-body-content .map-timeline-btn {
+    transition-duration: 0.01ms !important;
+    transform: none !important;
+  }
+}

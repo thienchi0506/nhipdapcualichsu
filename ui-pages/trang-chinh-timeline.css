@@ -1,0 +1,2310 @@
+@charset "UTF-8";
+/* ==========================================================================
+ * DẤU CHÂN LỊCH SỬ — ENTERPRISE HERITAGE UI PAGE MODULE
+ * File:        ui-pages/trang-chinh-timeline.css
+ * Agent:       A15 (Chuyên gia Thiết kế & Kỹ sư Phần mềm Giao diện)
+ * Division:    Mục Chính 2 — Quản lý bởi Tổng Công Trình Sư LEAD-02
+ * Task Range:  T0295–T0315
+ * Scope:       1. Khu vực Trục Thời Gian Tương Tác (#interactive-timeline)
+ *              2. Thanh Nhảy Nhanh 6 Thời Kỳ Lịch Sử (.dcls-tl-quickjump)
+ *              3. Dải Biên Niên Sử Hoàng Kim (#tl-track, .tl-node, #tl-content-card)
+ *              4. Bảng Tổng Hợp 6 Thời Kỳ Chuẩn Infographic Doanh Nghiệp
+ *                 (#dcls-era-infographic & .dmr-overview-table / .dmr-container)
+ * Themes:      Sơn Mài Hoàng Kim (dark - default) & Trúc Thư Giấy Điệp (truc-thu)
+ * Compliance:  WCAG 2.2 AA · Modern Web Guidance · Zero transition:all · Tabular Nums
+ * ========================================================================== */
+
+/* --------------------------------------------------------------------------
+ * [T0298] REGISTERED CUSTOM PROPERTIES FOR SCROLL-DRIVEN DUAL-EDGE FADE MASKS
+ * Required so scroll-driven animations interpolate lengths smoothly instead of jumping.
+ * -------------------------------------------------------------------------- */
+@property --dcls-tl-fade-start {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+@property --dcls-tl-fade-end {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+@keyframes dcls-tl-reveal-fade-start {
+  to {
+    --dcls-tl-fade-start: var(--_tl-fade-size, 2.5rem);
+  }
+}
+
+@keyframes dcls-tl-hide-fade-end {
+  from {
+    --dcls-tl-fade-end: var(--_tl-fade-size, 2.5rem);
+  }
+}
+
+/* --------------------------------------------------------------------------
+ * [T0295] 6-ERA HERITAGE ACCENT PALETTE & TIMELINE SEMANTIC TOKENS
+ * Theme 1 (Default): Sơn Mài Hoàng Kim (:root / [data-theme="dark"] / .theme-muc-co)
+ * -------------------------------------------------------------------------- */
+:root,
+:root[data-theme="dark"],
+body.theme-muc-co {
+  /* Section & Card Surfaces */
+  --tl-section-bg:
+    radial-gradient(ellipse 85% 60% at 50% 0%, rgba(212, 175, 55, 0.10) 0%, transparent 68%),
+    radial-gradient(ellipse 70% 55% at 50% 100%, rgba(142, 36, 36, 0.12) 0%, transparent 72%),
+    linear-gradient(180deg, var(--dcls-surface-1, #18120E) 0%, var(--dcls-bg-canvas, #0F0B09) 52%, var(--dcls-surface-1, #18120E) 100%);
+  --tl-card-bg: var(--dcls-surface-2, #221914);
+  --tl-card-elevated: var(--dcls-surface-elevated, #362820);
+  --tl-card-inset: var(--dcls-surface-inset, #130E0B);
+  --tl-header-grad: linear-gradient(135deg, rgba(142, 36, 36, 0.92) 0%, rgba(56, 16, 12, 0.96) 100%);
+  --tl-table-head-bg: #281B14;
+  --tl-table-row-even: rgba(255, 248, 231, 0.025);
+  --tl-table-row-hover: rgba(212, 175, 55, 0.09);
+  --tl-table-sticky-bg: #1E1510;
+  --tl-table-sticky-hover: #2C1F17;
+
+  /* Typography & Borders */
+  --tl-text-main: var(--dcls-text-primary, #F4ECD8);
+  --tl-text-sub: var(--dcls-text-secondary, #C8B89E);
+  --tl-text-muted: var(--dcls-text-muted, #A6947C);
+  --tl-text-title: var(--dcls-gold-bright, #F5D77F);
+  --tl-border-subtle: var(--dcls-border-subtle, rgba(212, 175, 55, 0.16));
+  --tl-border-base: var(--dcls-border-default, rgba(212, 175, 55, 0.26));
+  --tl-border-gold: var(--dcls-border-gold, rgba(212, 175, 55, 0.48));
+  --tl-border-strong: var(--dcls-border-strong, rgba(212, 175, 55, 0.76));
+  --tl-rail-track: rgba(212, 175, 55, 0.24);
+  --tl-rail-fill: linear-gradient(90deg, #F5D77F 0%, #D4AF37 55%, #E8833A 100%);
+  --tl-focus-ring: var(--dcls-gold, #D4AF37);
+
+  /* Scrollbar Tokens (>= 3:1 non-text contrast per WCAG 1.4.11) */
+  --_tl-scroll-thumb: #B8922E;
+  --_tl-scroll-track: #18120E;
+
+  /* Per-Era Heritage Accents (Dark Mode — High Contrast on Lacquer) */
+  /* Era 1: Hồng Bàng & Văn Lang — Hoàng Kim Đông Sơn */
+  --era-0-accent: #F0C952;
+  --era-0-soft: rgba(240, 201, 82, 0.15);
+  --era-0-border: rgba(240, 201, 82, 0.48);
+
+  /* Era 2: Âu Lạc & Nam Việt — Thanh Ngọc Cổ Loa */
+  --era-1-accent: #4EC49D;
+  --era-1-soft: rgba(78, 196, 157, 0.15);
+  --era-1-border: rgba(78, 196, 157, 0.46);
+
+  /* Era 3: Bắc thuộc lần I — Thanh Lam Giao Chỉ */
+  --era-2-accent: #6EB2EC;
+  --era-2-soft: rgba(110, 178, 236, 0.15);
+  --era-2-border: rgba(110, 178, 236, 0.46);
+
+  /* Era 4: Trưng Nữ Vương — Hổ Phách Mê Linh */
+  --era-3-accent: #F7AE45;
+  --era-3-soft: rgba(247, 174, 69, 0.16);
+  --era-3-border: rgba(247, 174, 69, 0.48);
+
+  /* Era 5: Kỷ nguyên Đại Việt — Chu Sa Thăng Long */
+  --era-4-accent: #F27B6D;
+  --era-4-soft: rgba(242, 123, 109, 0.16);
+  --era-4-border: rgba(242, 123, 109, 0.48);
+
+  /* Era 6: Thời đại Hồ Chí Minh — Đỏ Sao Vàng Độc Lập */
+  --era-5-accent: #FF6B6B;
+  --era-5-soft: rgba(255, 107, 107, 0.16);
+  --era-5-border: rgba(255, 107, 107, 0.50);
+}
+
+/* --------------------------------------------------------------------------
+ * [T0295] Theme 2: Trúc Thư Giấy Điệp (:root[data-theme="truc-thu"|"light"] / body.theme-truc-thu)
+ * -------------------------------------------------------------------------- */
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) {
+  --tl-section-bg:
+    radial-gradient(ellipse 85% 60% at 50% 0%, rgba(154, 116, 18, 0.09) 0%, transparent 68%),
+    radial-gradient(ellipse 70% 55% at 50% 100%, rgba(139, 37, 0, 0.06) 0%, transparent 72%),
+    linear-gradient(180deg, var(--dcls-surface-2, #EFE7D4) 0%, var(--dcls-bg-canvas, #F6F1E5) 50%, var(--dcls-surface-2, #EFE7D4) 100%);
+  --tl-card-bg: var(--dcls-surface-1, #FFFDF9);
+  --tl-card-elevated: var(--dcls-surface-elevated, #FFFFFF);
+  --tl-card-inset: var(--dcls-surface-inset, #F2EAD8);
+  --tl-header-grad: linear-gradient(135deg, #8B2500 0%, #5C160C 100%);
+  --tl-table-head-bg: #EFE5CE;
+  --tl-table-row-even: rgba(139, 37, 0, 0.028);
+  --tl-table-row-hover: rgba(154, 116, 18, 0.10);
+  --tl-table-sticky-bg: #FFFDF9;
+  --tl-table-sticky-hover: #F5ECD8;
+
+  --tl-text-main: var(--dcls-text-primary, #24150B);
+  --tl-text-sub: var(--dcls-text-secondary, #58402E);
+  --tl-text-muted: var(--dcls-text-muted, #6E523D);
+  --tl-text-title: var(--dcls-vermilion, #8B2500);
+  --tl-border-subtle: var(--dcls-border-subtle, #E6DAC3);
+  --tl-border-base: var(--dcls-border-default, #D8C7A8);
+  --tl-border-gold: var(--dcls-border-gold, #C4A466);
+  --tl-border-strong: var(--dcls-border-strong, #9A7412);
+  --tl-rail-track: rgba(154, 116, 18, 0.30);
+  --tl-rail-fill: linear-gradient(90deg, #8B2500 0%, #B88917 60%, #9A7412 100%);
+  --tl-focus-ring: var(--dcls-vermilion, #8B2500);
+
+  --_tl-scroll-thumb: #8A6D46;
+  --_tl-scroll-track: #EFE7D4;
+
+  /* Per-Era Heritage Accents (Light Mode — WCAG AA >= 4.5:1 on Parchment) */
+  --era-0-accent: #8A6408;
+  --era-0-soft: rgba(154, 116, 18, 0.12);
+  --era-0-border: rgba(154, 116, 18, 0.42);
+
+  --era-1-accent: #166538;
+  --era-1-soft: rgba(22, 101, 56, 0.10);
+  --era-1-border: rgba(22, 101, 56, 0.38);
+
+  --era-2-accent: #184E77;
+  --era-2-soft: rgba(24, 78, 119, 0.10);
+  --era-2-border: rgba(24, 78, 119, 0.38);
+
+  --era-3-accent: #9A4206;
+  --era-3-soft: rgba(154, 66, 6, 0.10);
+  --era-3-border: rgba(154, 66, 6, 0.38);
+
+  --era-4-accent: #8B2500;
+  --era-4-soft: rgba(139, 37, 0, 0.10);
+  --era-4-border: rgba(139, 37, 0, 0.38);
+
+  --era-5-accent: #991B1B;
+  --era-5-soft: rgba(153, 27, 27, 0.11);
+  --era-5-border: rgba(153, 27, 27, 0.42);
+}
+
+/* Era variable mapping utility for any node, card, button, or table row */
+:where([data-era="0"]) {
+  --era-accent: var(--era-0-accent);
+  --era-soft: var(--era-0-soft);
+  --era-border: var(--era-0-border);
+}
+:where([data-era="1"]) {
+  --era-accent: var(--era-1-accent);
+  --era-soft: var(--era-1-soft);
+  --era-border: var(--era-1-border);
+}
+:where([data-era="2"]) {
+  --era-accent: var(--era-2-accent);
+  --era-soft: var(--era-2-soft);
+  --era-border: var(--era-2-border);
+}
+:where([data-era="3"]) {
+  --era-accent: var(--era-3-accent);
+  --era-soft: var(--era-3-soft);
+  --era-border: var(--era-3-border);
+}
+:where([data-era="4"]) {
+  --era-accent: var(--era-4-accent);
+  --era-soft: var(--era-4-soft);
+  --era-border: var(--era-4-border);
+}
+:where([data-era="5"]) {
+  --era-accent: var(--era-5-accent);
+  --era-soft: var(--era-5-soft);
+  --era-border: var(--era-5-border);
+}
+
+/* ==========================================================================
+ * 1. KHU VỰC TRỤC THỜI GIAN TƯƠNG TÁC (#interactive-timeline) — T0296
+ * ========================================================================== */
+#interactive-timeline.interactive-timeline-section {
+  position: relative;
+  padding: var(--space-12, 48px) max(var(--space-5, 20px), var(--sar, 0px))
+    var(--space-14, 56px) max(var(--space-5, 20px), var(--sal, 0px));
+  background: var(--tl-section-bg);
+  border-top: 2px solid var(--tl-border-gold);
+  border-bottom: 2px solid var(--tl-border-gold);
+  box-shadow: var(--dcls-shadow-md, 0 8px 24px rgba(0, 0, 0, 0.32));
+  scroll-margin-top: 96px;
+  color: var(--tl-text-main);
+  overflow-x: clip;
+}
+
+#interactive-timeline .interactive-timeline__container {
+  max-width: var(--container-xl, 1280px);
+  margin-inline: auto;
+  width: 100%;
+  container-type: inline-size;
+}
+
+#interactive-timeline .interactive-timeline__header {
+  text-align: center;
+  margin-bottom: var(--space-6, 24px);
+  max-width: 780px;
+  margin-inline: auto;
+}
+
+#interactive-timeline .interactive-timeline__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  min-block-size: 30px;
+  padding: var(--space-1, 4px) var(--space-4, 16px);
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.14));
+  border: 1px solid var(--tl-border-gold);
+  border-radius: var(--radius-pill, 9999px);
+  color: var(--tl-text-title);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-3, 12px);
+}
+
+#interactive-timeline .interactive-timeline__title {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: clamp(1.5rem, 2.8vw + 0.5rem, 2.35rem);
+  line-height: 1.25;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--tl-text-title);
+  margin-bottom: var(--space-2, 8px);
+  text-wrap: balance;
+}
+
+#interactive-timeline .interactive-timeline__subtitle {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: clamp(0.92rem, 0.6vw + 0.78rem, 1.05rem);
+  line-height: 1.6;
+  color: var(--tl-text-sub);
+  font-style: italic;
+  text-wrap: pretty;
+}
+
+/* ==========================================================================
+ * 2. THANH NHẢY NHANH 6 THỜI KỲ LỊCH SỬ (.dcls-tl-quickjump) — T0297–T0298
+ * Đặt ngay phía đầu khu vực trục thời gian, chuẩn ARIA tablist + dual-edge fade
+ * ========================================================================== */
+.dcls-tl-quickjump-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3, 12px);
+  padding: var(--space-2, 8px) var(--space-3, 12px);
+  margin-bottom: var(--space-5, 20px);
+  background-color: var(--tl-card-bg);
+  border: 1px solid var(--tl-border-base);
+  border-radius: var(--radius-lg, 20px);
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.24));
+}
+
+.dcls-tl-quickjump-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: 0 0 auto;
+  padding-inline: var(--space-2, 8px);
+  color: var(--tl-text-muted);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.dcls-tl-quickjump-shell {
+  flex: 1 1 auto;
+  min-inline-size: 0;
+  position: relative;
+}
+
+.dcls-tl-quickjump {
+  --_tl-fade-size: 2.25rem;
+  --_fade-dir: right;
+  --_fade-start-pos: 0;
+  --_fade-end-pos: 100%;
+
+  display: flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-block: 3px;
+  padding-inline: 4px;
+  scroll-snap-type: inline proximity;
+  scroll-padding-inline: var(--_tl-fade-size, 2.25rem);
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0,
+    #000 var(--dcls-tl-fade-start, 0px),
+    #000 calc(100% - var(--dcls-tl-fade-end, 0px)),
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0,
+    #000 var(--dcls-tl-fade-start, 0px),
+    #000 calc(100% - var(--dcls-tl-fade-end, 0px)),
+    transparent 100%
+  );
+}
+
+.dcls-tl-quickjump:dir(rtl) {
+  --_fade-dir: left;
+  --_fade-start-pos: 100%;
+  --_fade-end-pos: 0;
+}
+
+.dcls-tl-quickjump.more-start {
+  --dcls-tl-fade-start: var(--_tl-fade-size, 2.25rem);
+}
+
+.dcls-tl-quickjump.more-end {
+  --dcls-tl-fade-end: var(--_tl-fade-size, 2.25rem);
+}
+
+@supports (animation-timeline: scroll()) {
+  .dcls-tl-quickjump {
+    mask:
+      linear-gradient(#000, #000) no-clip subtract,
+      linear-gradient(to var(--_fade-dir), #000, transparent) var(--_fade-start-pos) 0 / var(--dcls-tl-fade-start) 100% no-repeat no-clip,
+      linear-gradient(to var(--_fade-dir), transparent, #000) var(--_fade-end-pos) 0 / var(--dcls-tl-fade-end) 100% no-repeat no-clip;
+    animation:
+      dcls-tl-reveal-fade-start linear both,
+      dcls-tl-hide-fade-end linear both;
+    animation-timeline: scroll(self inline);
+    animation-range:
+      0 var(--_tl-fade-size, 2.25rem),
+      calc(100% - var(--_tl-fade-size, 2.25rem)) 100%;
+  }
+}
+
+@supports not (scrollbar-color: auto) {
+  .dcls-tl-quickjump {
+    scrollbar-width: auto;
+  }
+  .dcls-tl-quickjump::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+}
+
+/* Quick-jump Tab Button — Stable dimensions across active/inactive states */
+.dcls-tl-quickjump__btn {
+  position: relative;
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-block-size: 38px;
+  padding: 6px 12px 8px;
+  background-color: var(--tl-card-inset);
+  border: 1px solid var(--tl-border-subtle);
+  border-radius: var(--radius-sm, 10px);
+  color: var(--tl-text-sub);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.25;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    color 0.18s ease,
+    transform 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.dcls-tl-quickjump__btn:hover {
+  background-color: var(--era-soft, var(--dcls-gold-soft));
+  border-color: var(--era-border, var(--tl-border-gold));
+  color: var(--tl-text-main);
+}
+
+/* Active Tab Indicator: Color + 3px Bottom Border (Forced-Colors & WCAG 1.4.1 Safe) */
+.dcls-tl-quickjump__btn[aria-selected="true"] {
+  background-color: var(--era-soft, var(--dcls-gold-soft));
+  border-color: var(--era-border, var(--tl-border-gold));
+  color: var(--tl-text-main);
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.2));
+}
+
+.dcls-tl-quickjump__btn[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 8px 0 8px;
+  border-block-end: 3px solid var(--era-accent, var(--dcls-gold, #D4AF37));
+  border-radius: 3px 3px 0 0;
+}
+
+.dcls-tl-quickjump__roman {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-inline-size: 22px;
+  min-block-size: 20px;
+  padding-inline: 5px;
+  border-radius: var(--radius-xs, 6px);
+  background-color: var(--era-soft, rgba(212, 175, 55, 0.16));
+  border: 1px solid var(--era-border, rgba(212, 175, 55, 0.4));
+  color: var(--era-accent, var(--dcls-gold));
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.dcls-tl-quickjump__name {
+  color: inherit;
+}
+
+.dcls-tl-quickjump__year {
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--tl-text-muted);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.dcls-tl-quickjump__btn[aria-selected="true"] .dcls-tl-quickjump__year {
+  color: var(--era-accent, var(--tl-text-title));
+}
+
+/* Companion Summary Trigger Button (outside role="tablist" per ARIA spec) */
+.dcls-tl-quickjump__summary-btn {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-block-size: 38px;
+  padding: 6px 14px;
+  border-radius: var(--radius-sm, 10px);
+  border: 1px solid var(--tl-border-gold);
+  background-color: var(--dcls-vermilion, #8E2424);
+  color: var(--dcls-text-on-vermilion, #FFFDF9);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.25;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    transform 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.dcls-tl-quickjump__summary-btn:hover {
+  background-color: var(--dcls-vermilion-hover, #A93226);
+  border-color: var(--dcls-gold-bright, #F5D77F);
+  transform: translateY(-1px);
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.28));
+}
+
+/* ==========================================================================
+ * 3. DẢI BIÊN NIÊN SỬ HOÀNG KIM (#tl-track-wrapper, #tl-track, .tl-node) — T0299–T0301
+ * ========================================================================== */
+#interactive-timeline .tl-track-wrapper {
+  position: relative;
+  padding: var(--space-5, 20px) var(--space-3, 12px) var(--space-4, 16px);
+  margin-bottom: var(--space-6, 24px);
+  background-color: var(--tl-card-bg);
+  border: 1px solid var(--tl-border-base);
+  border-radius: var(--radius-lg, 20px);
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.22));
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: inline proximity;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+@supports not (scrollbar-color: auto) {
+  #interactive-timeline .tl-track-wrapper {
+    scrollbar-width: auto;
+  }
+  #interactive-timeline .tl-track-wrapper::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+}
+
+#interactive-timeline #tl-track.tl-track {
+  --tl-progress: 0%;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(142px, 1fr));
+  gap: var(--space-2, 8px);
+  align-items: start;
+  position: relative;
+  min-width: 880px;
+  padding: var(--space-2, 8px) var(--space-4, 16px) var(--space-1, 4px);
+}
+
+/* Base Engraved Bronze Chronicle Line */
+#interactive-timeline #tl-track.tl-track::before {
+  content: "";
+  position: absolute;
+  top: 46px;
+  left: calc(8.333% + 16px);
+  right: calc(8.333% + 16px);
+  height: 4px;
+  border: 0;
+  border-radius: var(--radius-pill, 9999px);
+  background: var(--tl-rail-track);
+  z-index: 1;
+}
+
+/* Dynamic Golden Progress Rail synced to active milestone */
+#interactive-timeline #tl-track.tl-track::after {
+  content: "";
+  position: absolute;
+  top: 46px;
+  left: calc(8.333% + 16px);
+  width: calc((100% - 16.666% - 32px) * var(--tl-progress-ratio, 0));
+  height: 4px;
+  border-radius: var(--radius-pill, 9999px);
+  background: var(--tl-rail-fill);
+  box-shadow: 0 0 12px rgba(212, 175, 55, 0.45);
+  z-index: 1;
+  transition: width 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+#interactive-timeline .tl-node {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100% !important;
+  flex: initial !important;
+  padding: var(--space-2, 8px) var(--space-2, 8px) var(--space-3, 12px);
+  border-radius: var(--radius-md, 14px);
+  border: 1px solid transparent;
+  background-color: transparent;
+  text-align: center;
+  scroll-snap-align: center;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  /* Explicitly eliminate transition: all */
+  transition:
+    transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    opacity 0.2s ease;
+}
+
+/* Era Index Pill above the Golden Medallion */
+#interactive-timeline .tl-node::before {
+  content: attr(data-era-tag);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: 18px;
+  padding: 1px 8px;
+  margin-bottom: 6px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--tl-card-inset);
+  border: 1px solid var(--tl-border-subtle);
+  color: var(--tl-text-muted);
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  font-variant-numeric: tabular-nums;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+#interactive-timeline .tl-node:hover {
+  background-color: var(--era-soft, var(--dcls-gold-soft));
+  border-color: var(--era-border, var(--tl-border-base));
+}
+
+#interactive-timeline .tl-node.active {
+  background-color: var(--era-soft, var(--dcls-gold-soft));
+  border-color: var(--era-border, var(--tl-border-gold));
+  box-shadow: var(--dcls-shadow-sm, 0 4px 12px rgba(0, 0, 0, 0.22));
+}
+
+#interactive-timeline .tl-node.active::before {
+  background-color: var(--era-accent, var(--dcls-gold));
+  border-color: var(--era-accent, var(--dcls-gold));
+  color: var(--dcls-text-on-gold, #1A1109);
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu)
+  #interactive-timeline .tl-node.active::before {
+  color: #FFFDF9;
+}
+
+#interactive-timeline .tl-node__dot {
+  position: relative;
+  width: 52px !important;
+  height: 52px !important;
+  min-width: 52px !important;
+  min-height: 52px !important;
+  border-radius: 50%;
+  background-color: var(--tl-card-inset) !important;
+  background-image: none !important;
+  border: 2.5px solid var(--tl-border-gold) !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem !important;
+  margin-bottom: 10px !important;
+  box-shadow: var(--dcls-shadow-sm, 0 4px 10px rgba(0, 0, 0, 0.28)) !important;
+  transition:
+    transform 0.26s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.22s ease,
+    border-color 0.22s ease,
+    box-shadow 0.22s ease !important;
+}
+
+#interactive-timeline .tl-node:hover .tl-node__dot {
+  transform: translateY(-2px) scale(1.08) !important;
+  border-color: var(--era-accent, var(--dcls-gold)) !important;
+}
+
+#interactive-timeline .tl-node.active .tl-node__dot {
+  background: var(--tl-header-grad) !important;
+  border-color: var(--era-accent, var(--dcls-gold-bright, #F5D77F)) !important;
+  transform: scale(1.14) !important;
+  box-shadow:
+    0 0 0 4px var(--era-soft, rgba(212, 175, 55, 0.28)),
+    0 6px 18px rgba(0, 0, 0, 0.36) !important;
+}
+
+/* Compositor-only Ripple Wave (no box-shadow keyframe repaint; gated by no-preference) */
+#interactive-timeline .tl-node.active .tl-node__dot::before,
+#interactive-timeline .tl-node.active .tl-node__dot::after {
+  animation: none !important;
+  box-shadow: none !important;
+  border-color: var(--era-accent, var(--dcls-gold, #D4AF37));
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #interactive-timeline .tl-node.active .tl-node__dot::before,
+  #interactive-timeline .tl-node.active .tl-node__dot::after {
+    content: "";
+    position: absolute;
+    inset: -5px;
+    border-radius: 50%;
+    border: 1.5px solid var(--era-accent, var(--dcls-gold, #D4AF37));
+    pointer-events: none;
+    animation: dclsTlRippleCompositor 2.6s cubic-bezier(0.2, 0.6, 0.35, 1) infinite !important;
+  }
+
+  #interactive-timeline .tl-node.active .tl-node__dot::after {
+    animation-delay: 1.3s !important;
+  }
+}
+
+@keyframes dclsTlRippleCompositor {
+  0% {
+    transform: scale(0.96);
+    opacity: 0.78;
+  }
+  100% {
+    transform: scale(1.62);
+    opacity: 0;
+  }
+}
+
+#interactive-timeline .tl-node__label {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: 0.875rem !important;
+  font-weight: 700;
+  line-height: 1.32 !important;
+  color: var(--tl-text-main);
+  margin-bottom: 4px;
+  transition: color 0.2s ease;
+}
+
+#interactive-timeline .tl-node.active .tl-node__label {
+  color: var(--era-accent, var(--tl-text-title));
+}
+
+/* Strict Tabular Nums on Milestone Era Years */
+#interactive-timeline .tl-node__year {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: 22px;
+  padding: 2px 8px;
+  margin-top: 2px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--tl-card-inset);
+  border: 1px solid var(--tl-border-subtle);
+  color: var(--tl-text-sub);
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  font-size: 0.72rem !important;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums lining-nums;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+#interactive-timeline .tl-node.active .tl-node__year {
+  background-color: var(--tl-card-bg);
+  border-color: var(--era-border, var(--tl-border-gold));
+  color: var(--era-accent, var(--tl-text-title));
+  font-weight: 700;
+}
+
+/* ==========================================================================
+ * 4. THẺ MỐC LỊCH SỬ CHI TIẾT (#tl-content-card) — T0302–T0304
+ * ========================================================================== */
+#interactive-timeline #tl-content-card.tl-content-card {
+  position: relative;
+  background-color: var(--tl-card-bg) !important;
+  border: 1.5px solid var(--era-border, var(--tl-border-gold)) !important;
+  border-top: 4px solid var(--era-accent, var(--dcls-gold, #D4AF37)) !important;
+  border-radius: var(--radius-lg, 20px) !important;
+  padding: var(--space-7, 28px) var(--space-8, 32px) !important;
+  box-shadow: var(--dcls-shadow-md, 0 8px 24px rgba(0, 0, 0, 0.34)) !important;
+  color: var(--tl-text-main);
+  transform-origin: top center;
+  transition:
+    opacity 0.2s ease,
+    transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.24s ease,
+    box-shadow 0.24s ease;
+}
+
+#interactive-timeline #tl-content-card.tl-content-card::before {
+  inset: 6px;
+  border: 1px dashed var(--tl-border-subtle);
+  border-radius: calc(var(--radius-lg, 20px) - 6px);
+}
+
+/* Compositor-safe card switch transitions (no main-thread filter: blur) */
+#interactive-timeline #tl-content-card.parchment-unroll-exit {
+  opacity: 0;
+  transform: translateY(-6px) scale(0.992);
+  filter: none;
+}
+
+#interactive-timeline #tl-content-card.parchment-unroll-enter {
+  opacity: 0;
+  transform: translateY(8px) scale(0.992);
+  filter: none;
+}
+
+/* Injected Era Eyebrow Meta Strip */
+.dcls-tl-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2, 8px);
+  margin-bottom: var(--space-3, 12px);
+}
+
+.dcls-tl-card-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-block-size: 26px;
+  padding: 3px 12px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--era-soft, var(--dcls-gold-soft));
+  border: 1px solid var(--era-border, var(--tl-border-gold));
+  color: var(--era-accent, var(--tl-text-title));
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.dcls-tl-step-counter {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-block-size: 28px;
+  padding: 3px 10px;
+  border-radius: var(--radius-xs, 6px);
+  background-color: var(--tl-card-inset);
+  border: 1px solid var(--tl-border-base);
+  color: var(--tl-text-sub);
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+#interactive-timeline .tl-content__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3, 12px);
+  margin-bottom: var(--space-4, 16px);
+  padding-bottom: var(--space-3, 12px);
+  border-bottom: 1px solid var(--tl-border-base);
+}
+
+#interactive-timeline .tl-content__title {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: clamp(1.25rem, 2vw + 0.5rem, 1.65rem) !important;
+  line-height: 1.3 !important;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  color: var(--tl-text-title);
+  margin: 0;
+  text-wrap: balance;
+}
+
+#interactive-timeline .tl-content__period {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-block-size: 32px;
+  padding: 5px 14px;
+  border-radius: var(--radius-pill, 9999px);
+  background: var(--tl-header-grad);
+  border: 1px solid var(--era-border, var(--tl-border-gold));
+  color: #FFFDF9;
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: 0.8125rem !important;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  font-variant-numeric: tabular-nums lining-nums;
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.24));
+}
+
+/* Quick Historical Specs Strip inside Milestone Card */
+.dcls-tl-specs-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-3, 12px);
+  padding: var(--space-3, 12px) var(--space-4, 16px);
+  margin-bottom: var(--space-4, 16px);
+  background-color: var(--tl-card-inset);
+  border: 1px solid var(--tl-border-subtle);
+  border-radius: var(--radius-md, 14px);
+}
+
+.dcls-tl-spec-chip {
+  min-inline-size: 0;
+}
+
+.dcls-tl-spec-chip__label {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--tl-text-muted);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.dcls-tl-spec-chip__val {
+  display: block;
+  color: var(--tl-text-main);
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.45;
+  overflow-wrap: break-word;
+}
+
+#interactive-timeline .tl-content__text {
+  max-inline-size: 82ch;
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: clamp(0.95rem, 0.4vw + 0.85rem, 1.05rem) !important;
+  line-height: 1.78 !important;
+  color: var(--tl-text-main) !important;
+  margin-bottom: var(--space-5, 20px) !important;
+  text-align: start !important;
+  text-wrap: pretty;
+}
+
+#interactive-timeline .tl-content__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3, 12px);
+  padding-top: var(--space-3, 12px);
+  border-top: 1px dashed var(--tl-border-subtle);
+}
+
+.dcls-tl-primary-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2, 8px);
+}
+
+#interactive-timeline .tl-btn-read,
+#interactive-timeline #tl-btn-read-morong {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: var(--space-2, 8px);
+  min-block-size: 42px;
+  padding: 9px 20px;
+  background: var(--tl-header-grad) !important;
+  border: 1.5px solid var(--dcls-gold, #D4AF37) !important;
+  border-radius: var(--radius-pill, 9999px) !important;
+  color: #FFFDF9 !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.875rem !important;
+  font-weight: 700 !important;
+  line-height: 1.25;
+  cursor: pointer;
+  touch-action: manipulation;
+  box-shadow: var(--dcls-shadow-sm, 0 3px 10px rgba(0, 0, 0, 0.28)) !important;
+  transition:
+    transform 0.18s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    box-shadow 0.18s ease !important;
+}
+
+#interactive-timeline .tl-btn-read:hover,
+#interactive-timeline #tl-btn-read-morong:hover {
+  transform: translateY(-1px);
+  border-color: var(--dcls-gold-bright, #F5D77F) !important;
+  box-shadow: var(--dcls-shadow-gold, 0 6px 20px rgba(212, 175, 55, 0.25)) !important;
+}
+
+.dcls-tl-btn-overview {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-block-size: 42px;
+  padding: 9px 16px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--tl-border-gold);
+  background-color: var(--tl-card-inset);
+  color: var(--tl-text-title);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.84rem;
+  font-weight: 700;
+  line-height: 1.25;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    transform 0.18s ease,
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    color 0.18s ease;
+}
+
+.dcls-tl-btn-overview:hover {
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.15));
+  border-color: var(--dcls-gold, #D4AF37);
+  transform: translateY(-1px);
+}
+
+#interactive-timeline .tl-nav-btns {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+}
+
+#interactive-timeline .tl-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-block-size: 40px;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm, 10px);
+  border: 1px solid var(--tl-border-base);
+  background-color: var(--tl-card-inset);
+  color: var(--tl-text-main);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.25;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    transform 0.18s ease,
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    color 0.18s ease;
+}
+
+#interactive-timeline .tl-nav-btn:hover {
+  background-color: var(--dcls-gold, #D4AF37);
+  border-color: var(--dcls-gold, #D4AF37);
+  color: var(--dcls-text-on-gold, #1A1109);
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu)
+  #interactive-timeline .tl-nav-btn:hover {
+  background-color: var(--dcls-vermilion, #8B2500);
+  border-color: var(--dcls-vermilion, #8B2500);
+  color: #FFFDF9;
+}
+
+/* ==========================================================================
+ * 5. BẢNG TỔNG HỢP 6 THỜI KỲ CHUẨN INFOGRAPHIC DOANH NGHIỆP — T0305–T0309
+ * Áp dụng cho cả #dcls-era-infographic (trên trang) & .dmr-overview-table-wrap (Modal)
+ * ========================================================================== */
+.dcls-era-infographic {
+  margin-top: var(--space-8, 32px);
+  padding: var(--space-6, 24px) var(--space-6, 24px) var(--space-7, 28px);
+  background-color: var(--tl-card-bg);
+  border: 1.5px solid var(--tl-border-gold);
+  border-radius: var(--radius-xl, 28px);
+  box-shadow: var(--dcls-shadow-md, 0 8px 24px rgba(0, 0, 0, 0.30));
+  container-type: inline-size;
+}
+
+.dcls-era-infographic__top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-4, 16px);
+  margin-bottom: var(--space-5, 20px);
+}
+
+.dcls-era-infographic__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-block-size: 26px;
+  padding: 3px 12px;
+  margin-bottom: var(--space-2, 8px);
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.14));
+  border: 1px solid var(--tl-border-gold);
+  color: var(--tl-text-title);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.dcls-era-infographic__heading {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: clamp(1.2rem, 1.8vw + 0.45rem, 1.6rem);
+  font-weight: 800;
+  line-height: 1.28;
+  color: var(--tl-text-title);
+  margin: 0 0 4px;
+  text-wrap: balance;
+}
+
+.dcls-era-infographic__sub {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--tl-text-sub);
+  margin: 0;
+  text-wrap: pretty;
+}
+
+.dcls-era-infographic__controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2, 8px);
+}
+
+.dcls-era-view-switch {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  border-radius: var(--radius-sm, 10px);
+  background-color: var(--tl-card-inset);
+  border: 1px solid var(--tl-border-base);
+}
+
+.dcls-era-view-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-block-size: 34px;
+  padding: 5px 12px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-xs, 6px);
+  background-color: transparent;
+  color: var(--tl-text-sub);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    color 0.18s ease;
+}
+
+.dcls-era-view-btn[aria-pressed="true"] {
+  background-color: var(--tl-card-bg);
+  border-color: var(--tl-border-gold);
+  color: var(--tl-text-title);
+  font-weight: 700;
+}
+
+/* KPI Strip inside Infographic Panel */
+.dcls-era-kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-3, 12px);
+  margin-bottom: var(--space-4, 16px);
+}
+
+.dcls-era-kpi {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3, 12px);
+  padding: var(--space-3, 12px) var(--space-4, 16px);
+  background-color: var(--tl-card-inset);
+  border: 1px solid var(--tl-border-subtle);
+  border-radius: var(--radius-md, 14px);
+}
+
+.dcls-era-kpi__num {
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: clamp(1.15rem, 1.5vw + 0.5rem, 1.5rem);
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--tl-text-title);
+  font-variant-numeric: tabular-nums lining-nums;
+  white-space: nowrap;
+}
+
+.dcls-era-kpi__meta {
+  min-inline-size: 0;
+}
+
+.dcls-era-kpi__label {
+  display: block;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--tl-text-main);
+  line-height: 1.3;
+}
+
+.dcls-era-kpi__desc {
+  display: block;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.72rem;
+  color: var(--tl-text-muted);
+  line-height: 1.35;
+}
+
+/* Scroll Indicator & Nudge Toolbar above Data Table */
+.dcls-table-scroll-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3, 12px);
+  padding: 8px 14px;
+  margin-bottom: var(--space-2, 8px);
+  border-radius: var(--radius-sm, 10px);
+  background-color: var(--tl-card-inset);
+  border: 1px solid var(--tl-border-subtle);
+  color: var(--tl-text-sub);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.78rem;
+}
+
+.dcls-table-scroll-bar[hidden] {
+  display: none;
+}
+
+.dcls-table-scroll-bar__hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+}
+
+.dcls-table-scroll-bar__progress {
+  width: 72px;
+  height: 5px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--tl-rail-track);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.dcls-table-scroll-bar__fill {
+  height: 100%;
+  width: var(--scroll-pct, 25%);
+  border-radius: inherit;
+  background: var(--tl-rail-fill);
+  transition: width 0.12s linear;
+}
+
+.dcls-table-scroll-bar__btns {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dcls-table-nudge-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-inline-size: 32px;
+  min-block-size: 32px;
+  padding: 0 8px;
+  border-radius: var(--radius-xs, 6px);
+  border: 1px solid var(--tl-border-base);
+  background-color: var(--tl-card-bg);
+  color: var(--tl-text-main);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color 0.16s ease,
+    border-color 0.16s ease,
+    color 0.16s ease;
+}
+
+.dcls-table-nudge-btn:hover:not(:disabled) {
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.15));
+  border-color: var(--tl-border-gold);
+  color: var(--tl-text-title);
+}
+
+.dcls-table-nudge-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Enterprise Table Shell with Edge Scroll Shadows */
+.dcls-era-table-shell {
+  position: relative;
+  border-radius: var(--radius-lg, 20px);
+  border: 1.5px solid var(--tl-border-gold);
+  background-color: var(--tl-card-inset);
+  box-shadow: var(--dcls-shadow-sm, 0 4px 16px rgba(0, 0, 0, 0.22));
+  overflow: hidden;
+  container-type: inline-size;
+}
+
+.dcls-era-table-shell::before,
+.dcls-era-table-shell::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 22px;
+  pointer-events: none;
+  z-index: 4;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.dcls-era-table-shell::before {
+  left: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.28) 0%, transparent 100%);
+}
+
+.dcls-era-table-shell::after {
+  right: 0;
+  background: linear-gradient(270deg, rgba(0, 0, 0, 0.28) 0%, transparent 100%);
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu)
+  .dcls-era-table-shell::before {
+  background: linear-gradient(90deg, rgba(60, 32, 14, 0.14) 0%, transparent 100%);
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu)
+  .dcls-era-table-shell::after {
+  background: linear-gradient(270deg, rgba(60, 32, 14, 0.14) 0%, transparent 100%);
+}
+
+.dcls-era-table-shell.has-scroll-left::before {
+  opacity: 1;
+}
+
+.dcls-era-table-shell.has-scroll-right::after {
+  opacity: 1;
+}
+
+/* Scrollable Container — Never transition scrollbar-color (WebKit flicker bug) */
+.dcls-era-table-scroller,
+:root .dmr-overview-table-wrap {
+  overflow-x: auto;
+  overflow-y: visible;
+  max-inline-size: 100%;
+  background-color: var(--tl-card-bg);
+  border-radius: var(--radius-lg, 20px);
+  scrollbar-width: thin;
+  scrollbar-color: var(--_tl-scroll-thumb) var(--_tl-scroll-track);
+  -webkit-overflow-scrolling: touch;
+}
+
+:root .dmr-overview-table-wrap {
+  margin: var(--space-4, 16px) 0;
+  border: 1.5px solid var(--tl-border-gold);
+  box-shadow: var(--dcls-shadow-sm, 0 4px 16px rgba(0, 0, 0, 0.20));
+  container-type: inline-size;
+}
+
+@supports not (scrollbar-color: auto) {
+  .dcls-era-table-scroller,
+  :root .dmr-overview-table-wrap {
+    scrollbar-width: auto;
+  }
+
+  .dcls-era-table-scroller::-webkit-scrollbar,
+  :root .dmr-overview-table-wrap::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  .dcls-era-table-scroller::-webkit-scrollbar-thumb,
+  :root .dmr-overview-table-wrap::-webkit-scrollbar-thumb {
+    background-color: var(--_tl-scroll-thumb);
+    border-radius: 9999px;
+  }
+
+  .dcls-era-table-scroller::-webkit-scrollbar-track,
+  :root .dmr-overview-table-wrap::-webkit-scrollbar-track {
+    background-color: var(--_tl-scroll-track);
+  }
+}
+
+/* Core Infographic Table Styles */
+.dcls-era-table,
+:root .dmr-overview-table {
+  width: 100%;
+  min-width: 960px;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: var(--tl-text-main);
+  font-variant-numeric: tabular-nums;
+}
+
+.dcls-era-table caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.dcls-era-table thead th,
+:root .dmr-overview-table thead th {
+  position: sticky;
+  inset-block-start: 0;
+  top: 0;
+  z-index: 3;
+  padding: 14px 16px;
+  background: var(--tl-header-grad);
+  border: 0;
+  border-bottom: 2px solid var(--dcls-gold, #D4AF37);
+  border-right: 1px solid rgba(255, 255, 255, 0.10);
+  color: #FFFDF9;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-align: start;
+  white-space: nowrap;
+}
+
+.dcls-era-table thead th:last-child,
+:root .dmr-overview-table thead th:last-child {
+  border-right: 0;
+}
+
+.dcls-era-table tbody td,
+.dcls-era-table tbody th,
+:root .dmr-overview-table tbody td,
+:root .dmr-overview-table tbody th {
+  padding: 14px 16px;
+  border: 0;
+  border-bottom: 1px solid var(--tl-border-subtle);
+  border-right: 1px solid var(--tl-border-subtle);
+  background-color: transparent;
+  color: var(--tl-text-main);
+  vertical-align: top;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.dcls-era-table tbody tr > :last-child,
+:root .dmr-overview-table tbody tr > :last-child {
+  border-right: 0;
+}
+
+.dcls-era-table tbody tr:last-child > :is(td, th),
+:root .dmr-overview-table tbody tr:last-child > :is(td, th) {
+  border-bottom: 0;
+}
+
+.dcls-era-table tbody tr:nth-child(even) > :is(td, th),
+:root .dmr-overview-table tbody tr:nth-child(even) > :is(td, th) {
+  background-color: var(--tl-table-row-even);
+}
+
+.dcls-era-table tbody tr:hover > :is(td, th),
+:root .dmr-overview-table tbody tr:hover > :is(td, th) {
+  background-color: var(--era-soft, var(--tl-table-row-hover));
+  cursor: pointer;
+}
+
+.dcls-era-table tbody tr.is-active-era > :is(td, th) {
+  background-color: var(--era-soft, var(--tl-table-row-hover));
+}
+
+/* Per-Era Left Accent Spine on First Cell */
+.dcls-era-table tbody tr > :first-child,
+:root .dmr-overview-table tbody tr > :first-child {
+  box-shadow: inset 4px 0 0 0 var(--era-accent, var(--dcls-gold, #D4AF37));
+}
+
+/* Semantic Cell Typography & Badges (overrides hardcoded inline colors safely) */
+.dcls-era-cell-stt,
+:root .dmr-overview-table tbody tr > td:nth-child(1) {
+  text-align: center !important;
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: 0.85rem;
+  font-weight: 800 !important;
+  color: var(--era-accent, var(--tl-text-title)) !important;
+  font-variant-numeric: tabular-nums lining-nums;
+  white-space: nowrap;
+}
+
+.dcls-era-cell-name,
+:root .dmr-overview-table tbody tr > td:nth-child(2) strong {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: 0.96rem !important;
+  font-weight: 800;
+  color: var(--era-accent, var(--tl-text-title)) !important;
+  line-height: 1.35;
+}
+
+.dcls-era-cell-year,
+:root .dmr-overview-table tbody tr > td:nth-child(3) {
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: 0.82rem;
+  font-weight: 700 !important;
+  color: var(--tl-text-sub) !important;
+  font-variant-numeric: tabular-nums lining-nums;
+  white-space: nowrap !important;
+}
+
+.dcls-era-year-pill {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 26px;
+  padding: 2px 10px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--era-soft, var(--dcls-gold-soft));
+  border: 1px solid var(--era-border, var(--tl-border-base));
+  color: var(--era-accent, var(--tl-text-title));
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: 0.78rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums lining-nums;
+  white-space: nowrap;
+}
+
+.dcls-era-badge-symbol,
+:root .dmr-overview-table tbody tr > td:nth-child(6) > span {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 6px;
+  min-block-size: 28px;
+  padding: 4px 10px !important;
+  border-radius: var(--radius-xs, 6px) !important;
+  background-color: var(--era-soft, var(--dcls-gold-soft)) !important;
+  border: 1px solid var(--era-border, var(--tl-border-base));
+  color: var(--tl-text-main) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.8rem;
+  font-weight: 600 !important;
+  line-height: 1.35;
+}
+
+.dcls-era-cell-territory {
+  min-width: 240px;
+  max-width: 340px;
+  color: var(--tl-text-sub) !important;
+  font-size: 0.84rem;
+  line-height: 1.55;
+}
+
+.dcls-era-action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-block-size: 36px;
+  padding: 6px 12px !important;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--era-border, var(--tl-border-gold));
+  background-color: var(--tl-card-inset);
+  color: var(--era-accent, var(--tl-text-title));
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.78rem !important;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    color 0.18s ease,
+    transform 0.18s ease;
+}
+
+.dcls-era-action-btn:hover {
+  background-color: var(--era-accent, var(--dcls-gold));
+  border-color: var(--era-accent, var(--dcls-gold));
+  color: var(--dcls-text-on-gold, #1A1109);
+  transform: translateY(-1px);
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu)
+  .dcls-era-action-btn:hover {
+  color: #FFFDF9;
+}
+
+/* --------------------------------------------------------------------------
+ * [T0308] STACKED INFOGRAPHIC CARDS MODE (Explicit Card View OR Narrow Mobile Container)
+ * Users can view stacked cards automatically on narrow viewports (< 680px) OR toggle
+ * explicitly between "Thẻ Infographic" (.is-cards-mode) and "Bảng Cuộn Ngang" (.is-table-mode).
+ * -------------------------------------------------------------------------- */
+.dcls-era-infographic.is-cards-mode .dcls-table-scroll-bar {
+  display: none;
+}
+
+.dcls-era-infographic.is-cards-mode .dcls-era-table-shell {
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+
+.dcls-era-infographic.is-cards-mode .dcls-era-table-shell::before,
+.dcls-era-infographic.is-cards-mode .dcls-era-table-shell::after {
+  display: none;
+}
+
+.dcls-era-infographic.is-cards-mode .dcls-era-table-scroller {
+  overflow: visible;
+  background: transparent;
+}
+
+.dcls-era-infographic.is-cards-mode .dcls-era-table {
+  min-width: 0;
+  display: block;
+}
+
+.dcls-era-infographic.is-cards-mode .dcls-era-table thead {
+  display: none;
+}
+
+.dcls-era-infographic.is-cards-mode .dcls-era-table tbody {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: var(--space-4, 16px);
+}
+
+.dcls-era-infographic.is-cards-mode .dcls-era-table tbody tr {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--tl-card-inset);
+  border: 1px solid var(--era-border, var(--tl-border-base));
+  border-top: 4px solid var(--era-accent, var(--dcls-gold));
+  border-radius: var(--radius-md, 14px);
+  padding: var(--space-4, 16px);
+  box-shadow: var(--dcls-shadow-sm, 0 4px 12px rgba(0, 0, 0, 0.2));
+}
+
+.dcls-era-infographic.is-cards-mode .dcls-era-table tbody tr > :first-child {
+  box-shadow: none;
+}
+
+.dcls-era-infographic.is-cards-mode .dcls-era-table tbody tr > :is(td, th) {
+  display: block;
+  padding: 6px 0;
+  border: 0;
+  border-bottom: 1px dashed var(--tl-border-subtle);
+  background: transparent !important;
+  text-align: start !important;
+  max-width: none;
+  min-width: 0;
+}
+
+.dcls-era-infographic.is-cards-mode .dcls-era-table tbody tr > :last-child {
+  border-bottom: 0;
+  padding-top: 12px;
+  margin-top: auto;
+}
+
+.dcls-era-infographic.is-cards-mode .dcls-era-table tbody td[data-label]::before {
+  content: attr(data-label) ": ";
+  display: block;
+  margin-bottom: 2px;
+  color: var(--tl-text-muted);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.dcls-era-infographic.is-cards-mode .dcls-era-action-btn {
+  width: 100%;
+  min-block-size: 42px;
+}
+
+/* Container-query auto-stacking on narrow mobile containers unless user forced table scroll */
+@container (max-width: 660px) {
+  .dcls-era-infographic:not(.is-table-mode) .dcls-table-scroll-bar,
+  :root .dmr-overview-table-wrap:not(.is-table-mode) + .dcls-table-scroll-bar {
+    display: none;
+  }
+
+  .dcls-era-infographic:not(.is-table-mode) .dcls-era-table-shell {
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    overflow: visible;
+  }
+
+  .dcls-era-infographic:not(.is-table-mode) .dcls-era-table-scroller,
+  :root .dmr-overview-table-wrap:not(.is-table-mode) {
+    overflow: visible;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .dcls-era-infographic:not(.is-table-mode) .dcls-era-table,
+  :root .dmr-overview-table-wrap:not(.is-table-mode) .dmr-overview-table {
+    min-width: 0;
+    display: block;
+  }
+
+  .dcls-era-infographic:not(.is-table-mode) .dcls-era-table thead,
+  :root .dmr-overview-table-wrap:not(.is-table-mode) .dmr-overview-table thead {
+    display: none;
+  }
+
+  .dcls-era-infographic:not(.is-table-mode) .dcls-era-table tbody,
+  :root .dmr-overview-table-wrap:not(.is-table-mode) .dmr-overview-table tbody {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3, 12px);
+  }
+
+  .dcls-era-infographic:not(.is-table-mode) .dcls-era-table tbody tr,
+  :root .dmr-overview-table-wrap:not(.is-table-mode) .dmr-overview-table tbody tr {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--tl-card-inset);
+    border: 1px solid var(--era-border, var(--tl-border-base));
+    border-top: 4px solid var(--era-accent, var(--dcls-gold));
+    border-radius: var(--radius-md, 14px);
+    padding: var(--space-4, 16px);
+    box-shadow: var(--dcls-shadow-sm, 0 3px 10px rgba(0, 0, 0, 0.18));
+  }
+
+  .dcls-era-infographic:not(.is-table-mode) .dcls-era-table tbody tr > :first-child,
+  :root .dmr-overview-table-wrap:not(.is-table-mode) .dmr-overview-table tbody tr > :first-child {
+    box-shadow: none;
+  }
+
+  .dcls-era-infographic:not(.is-table-mode) .dcls-era-table tbody tr > :is(td, th),
+  :root .dmr-overview-table-wrap:not(.is-table-mode) .dmr-overview-table tbody tr > :is(td, th) {
+    display: block;
+    padding: 6px 0;
+    border: 0;
+    border-bottom: 1px dashed var(--tl-border-subtle);
+    background: transparent !important;
+    text-align: start !important;
+    max-width: none;
+    min-width: 0;
+    white-space: normal !important;
+  }
+
+  .dcls-era-infographic:not(.is-table-mode) .dcls-era-table tbody tr > :last-child,
+  :root .dmr-overview-table-wrap:not(.is-table-mode) .dmr-overview-table tbody tr > :last-child {
+    border-bottom: 0;
+    padding-top: 12px;
+  }
+
+  .dcls-era-infographic:not(.is-table-mode) .dcls-era-table tbody td[data-label]::before,
+  :root .dmr-overview-table-wrap:not(.is-table-mode) .dmr-overview-table tbody td[data-label]::before {
+    content: attr(data-label) ": ";
+    display: block;
+    margin-bottom: 2px;
+    color: var(--tl-text-muted);
+    font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  .dcls-era-infographic:not(.is-table-mode) .dcls-era-action-btn,
+  :root .dmr-overview-table-wrap:not(.is-table-mode) .dmr-overview-table .dmr-tab-btn {
+    width: 100%;
+    justify-content: center;
+    min-block-size: 44px;
+  }
+}
+
+/* ==========================================================================
+ * 6. HỒ SƠ ĐỌC MỞ RỘNG 6 THỜI KỲ TRONG MODAL (.dmr-*) — T0310–T0313
+ * Scoped cleanly so BOTH Dark & Light themes have WCAG AA/AAA contrast
+ * ========================================================================== */
+.antique-modal-box:has(.dmr-container) {
+  background-color: var(--tl-card-bg) !important;
+  border-color: var(--tl-border-gold) !important;
+}
+
+.antique-modal-box:has(.dmr-container) .antique-modal-body,
+#modal-body-content:has(.dmr-container) {
+  background-color: var(--dcls-bg-canvas, #0F0B09) !important;
+  color: var(--tl-text-main) !important;
+  overscroll-behavior: contain;
+}
+
+:root .dmr-container {
+  padding: var(--space-2, 8px) var(--space-2, 8px) var(--space-6, 24px);
+  background-color: var(--dcls-bg-canvas, #0F0B09);
+  border-radius: var(--radius-md, 14px);
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  color: var(--tl-text-main);
+}
+
+:root .dmr-tabs {
+  --_tl-fade-size: 2rem;
+  --_fade-dir: right;
+  --_fade-start-pos: 0;
+  --_fade-end-pos: 100%;
+
+  display: flex;
+  flex-wrap: nowrap;
+  gap: var(--space-2, 8px);
+  overflow-x: auto;
+  padding-bottom: var(--space-3, 12px);
+  margin-bottom: var(--space-5, 20px);
+  border-bottom: 1.5px solid var(--tl-border-gold);
+  scroll-snap-type: inline proximity;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+@supports not (scrollbar-color: auto) {
+  :root .dmr-tabs {
+    scrollbar-width: auto;
+  }
+  :root .dmr-tabs::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+}
+
+:root .dmr-tab-btn {
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-block-size: 38px;
+  padding: 8px 16px;
+  background-color: var(--tl-card-bg);
+  border: 1px solid var(--tl-border-base);
+  border-radius: var(--radius-pill, 9999px);
+  color: var(--tl-text-sub);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+:root .dmr-tab-btn:hover {
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.14));
+  border-color: var(--tl-border-gold);
+  color: var(--tl-text-main);
+}
+
+:root .dmr-tab-btn.active {
+  background: var(--tl-header-grad);
+  border-color: var(--dcls-gold, #D4AF37);
+  color: #FFFDF9;
+  font-weight: 700;
+  box-shadow: var(--dcls-shadow-sm, 0 3px 10px rgba(0, 0, 0, 0.28));
+}
+
+:root .dmr-hero {
+  background:
+    linear-gradient(135deg, rgba(142, 36, 36, 0.14) 0%, rgba(212, 175, 55, 0.10) 100%),
+    var(--tl-card-bg);
+  border: 1.5px solid var(--tl-border-gold);
+  border-radius: var(--radius-lg, 20px);
+  padding: var(--space-5, 20px) var(--space-6, 24px);
+  margin-bottom: var(--space-6, 24px);
+  box-shadow: var(--dcls-shadow-sm, 0 4px 14px rgba(0, 0, 0, 0.2));
+}
+
+:root .dmr-hero__badge {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 26px;
+  padding: 4px 12px;
+  background: var(--tl-header-grad);
+  border: 1px solid var(--tl-border-gold);
+  color: #FFFDF9;
+  border-radius: var(--radius-pill, 9999px);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-2, 8px);
+}
+
+:root .dmr-hero__title {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: clamp(1.25rem, 2vw + 0.45rem, 1.6rem);
+  color: var(--tl-text-title);
+  font-weight: 800;
+  line-height: 1.32;
+  margin-bottom: 6px;
+  text-wrap: balance;
+}
+
+:root .dmr-hero__period {
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: 0.88rem;
+  color: var(--tl-text-sub);
+  font-weight: 700;
+  font-style: normal;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+:root .dmr-hero__lead {
+  font-size: 0.98rem;
+  line-height: 1.75;
+  color: var(--tl-text-main);
+  margin-top: var(--space-3, 12px);
+  border-left: 3px solid var(--dcls-gold, #D4AF37);
+  padding-left: var(--space-3, 12px);
+  text-wrap: pretty;
+}
+
+:root .dmr-specs-grid {
+  background-color: var(--tl-card-bg);
+  border: 1px solid var(--tl-border-base);
+  border-radius: var(--radius-md, 14px);
+  padding: var(--space-4, 16px);
+}
+
+:root .dmr-spec-item {
+  color: var(--tl-text-main);
+}
+
+:root .dmr-spec-item strong {
+  color: var(--tl-text-title);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+}
+
+:root .dmr-section__heading {
+  color: var(--tl-text-title);
+  border-bottom-color: var(--tl-border-base);
+}
+
+:root .dmr-paragraph,
+:root .dmr-section__body,
+:root .dmr-list li,
+:root .dmr-numbered-list li {
+  color: var(--tl-text-main);
+  line-height: 1.8;
+  text-align: start;
+  text-wrap: pretty;
+}
+
+:root .dmr-quote-box {
+  background-color: var(--tl-card-bg);
+  border-left: 4px solid var(--dcls-gold, #D4AF37);
+  border-top: 1px dashed var(--tl-border-base);
+  border-right: 1px dashed var(--tl-border-base);
+  border-bottom: 1px dashed var(--tl-border-base);
+  color: var(--tl-text-main);
+}
+
+:root .dmr-quote-author {
+  color: var(--tl-text-title);
+}
+
+:root .dmr-fact-card {
+  background-color: var(--tl-card-bg);
+  border: 1px solid var(--tl-border-base);
+  border-top: 3px solid var(--dcls-gold, #D4AF37);
+  border-radius: var(--radius-sm, 10px);
+}
+
+:root .dmr-fact-card strong {
+  color: var(--tl-text-title);
+}
+
+:root .dmr-fact-card p {
+  color: var(--tl-text-sub);
+}
+
+:root .dmr-media-card {
+  background-color: var(--tl-card-bg);
+  border: 1px solid var(--tl-border-base);
+  border-radius: var(--radius-md, 14px);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+:root .dmr-media-card:hover {
+  border-color: var(--tl-border-gold);
+}
+
+:root .dmr-media-card__caption {
+  background-color: var(--tl-card-inset);
+  border-top: 1px solid var(--tl-border-subtle);
+  color: var(--tl-text-sub);
+}
+
+:root .dmr-media-card__caption div[style] {
+  color: var(--tl-text-muted) !important;
+}
+
+:root .dmr-zoom-badge {
+  background-color: var(--tl-card-bg);
+  border: 1px solid var(--tl-border-gold);
+  color: var(--tl-text-title);
+}
+
+:root .dmr-link-box {
+  background-color: var(--tl-card-bg);
+  border: 1.5px solid var(--tl-border-gold);
+  border-radius: var(--radius-md, 14px);
+}
+
+:root .dmr-link-box__text {
+  color: var(--tl-text-main);
+}
+
+:root .dmr-link-box__btn {
+  min-block-size: 38px;
+  padding: 8px 16px;
+  background: var(--tl-header-grad);
+  border: 1px solid var(--dcls-gold, #D4AF37);
+  border-radius: var(--radius-sm, 10px);
+  color: #FFFDF9;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  touch-action: manipulation;
+  transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+
+:root .dmr-gallery-heading,
+:root .dmr-container h3[style] {
+  color: var(--tl-text-title) !important;
+}
+
+:root .dmr-gallery-item {
+  background-color: var(--tl-card-bg);
+  border: 1px solid var(--tl-border-base);
+  border-radius: var(--radius-md, 14px);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+:root .dmr-gallery-item:hover {
+  border-color: var(--tl-border-gold);
+}
+
+:root .dmr-gallery-thumb {
+  background-color: var(--tl-card-inset);
+}
+
+:root .dmr-gallery-tag {
+  background: var(--tl-header-grad);
+  border: 1px solid var(--tl-border-gold);
+  color: #FFFDF9;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-variant-numeric: tabular-nums;
+}
+
+:root .dmr-gallery-info {
+  background-color: var(--tl-card-bg);
+  border-top: 1px solid var(--tl-border-subtle);
+}
+
+:root .dmr-gallery-info h4 {
+  color: var(--tl-text-title);
+}
+
+:root .dmr-gallery-info span {
+  color: var(--tl-text-sub);
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-style: normal;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+:root .dmr-actions {
+  border-top-color: var(--tl-border-base);
+}
+
+:root .dmr-nav-btn,
+:root .dmr-copy-btn {
+  min-block-size: 40px;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm, 10px);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.84rem;
+  touch-action: manipulation;
+  transition:
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    color 0.18s ease,
+    transform 0.18s ease;
+}
+
+:root .dmr-nav-btn {
+  background-color: var(--tl-card-bg);
+  border: 1px solid var(--tl-border-base);
+  color: var(--tl-text-main);
+}
+
+:root .dmr-nav-btn:hover {
+  background-color: var(--dcls-vermilion, #8E2424);
+  border-color: var(--dcls-gold, #D4AF37);
+  color: #FFFDF9;
+}
+
+:root .dmr-copy-btn {
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.16));
+  border: 1px solid var(--tl-border-gold);
+  color: var(--tl-text-title);
+}
+
+:root .dmr-copy-btn:hover {
+  background-color: var(--dcls-gold, #D4AF37);
+  color: var(--dcls-text-on-gold, #1A1109);
+}
+
+/* Lightbox (#dmr-lightbox) — Z-Index & Touch Safety (T0313) */
+#dmr-lightbox.dmr-lightbox {
+  z-index: var(--z-critical, 3200);
+  overscroll-behavior: contain;
+  background-color: rgba(8, 5, 3, 0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+#dmr-lightbox .dmr-lightbox__close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1.5px solid var(--dcls-gold, #D4AF37);
+  background-color: rgba(24, 18, 14, 0.8);
+  color: #FFFDF9;
+  font-size: 1.6rem;
+  touch-action: manipulation;
+  transition: background-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
+}
+
+#dmr-lightbox .dmr-lightbox__close:hover {
+  background-color: var(--dcls-gold, #D4AF37);
+  color: #1A1109;
+}
+
+/* Legacy unused .timeline-section safety cleanup (zero transition:all & safe scrollbar) */
+.timeline-section .tl-item__dot {
+  transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* ==========================================================================
+ * 7. ACCESSIBILITY: FOCUS-VISIBLE, COARSE POINTER (44PX) & REDUCED MOTION
+ * ========================================================================== */
+:is(
+  .dcls-tl-quickjump__btn,
+  .dcls-tl-quickjump__summary-btn,
+  #interactive-timeline .tl-node,
+  #interactive-timeline .tl-btn-read,
+  .dcls-tl-btn-overview,
+  #interactive-timeline .tl-nav-btn,
+  .dcls-era-view-btn,
+  .dcls-table-nudge-btn,
+  .dcls-era-action-btn,
+  .dcls-era-table-scroller,
+  :root .dmr-overview-table-wrap,
+  :root .dmr-tab-btn,
+  :root .dmr-nav-btn,
+  :root .dmr-copy-btn,
+  :root .dmr-link-box__btn,
+  #dmr-lightbox .dmr-lightbox__close
+):focus-visible {
+  outline: 2px solid var(--tl-focus-ring);
+  outline-offset: 2px;
+}
+
+.dcls-tl-quickjump__btn:focus-visible,
+:root .dmr-tab-btn:focus-visible {
+  outline-offset: -2px;
+}
+
+/* Touch Target Compliance (>= 44px) on Coarse Pointers */
+@media (pointer: coarse) {
+  :is(
+    .dcls-tl-quickjump__btn,
+    .dcls-tl-quickjump__summary-btn,
+    #interactive-timeline .tl-btn-read,
+    #interactive-timeline #tl-btn-read-morong,
+    .dcls-tl-btn-overview,
+    #interactive-timeline .tl-nav-btn,
+    .dcls-era-view-btn,
+    .dcls-table-nudge-btn,
+    .dcls-era-action-btn,
+    :root .dmr-tab-btn,
+    :root .dmr-nav-btn,
+    :root .dmr-copy-btn,
+    :root .dmr-link-box__btn,
+    #dmr-lightbox .dmr-lightbox__close
+  ) {
+    min-block-size: 44px;
+    min-height: 44px;
+  }
+}
+
+/* Responsive Layout Refinements for Tablet & Mobile Viewports */
+@media (max-width: 900px) {
+  .dcls-tl-quickjump-bar {
+    flex-wrap: wrap;
+  }
+  .dcls-tl-quickjump-label {
+    display: none;
+  }
+  .dcls-tl-quickjump-shell {
+    flex: 1 1 100%;
+    order: 1;
+  }
+  .dcls-tl-quickjump__summary-btn {
+    width: 100%;
+    justify-content: center;
+    order: 2;
+  }
+  .dcls-tl-specs-strip,
+  .dcls-era-kpi-strip {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  #interactive-timeline.interactive-timeline-section {
+    padding: var(--space-8, 32px) max(14px, var(--sar, 0px))
+      var(--space-10, 40px) max(14px, var(--sal, 0px));
+  }
+
+  #interactive-timeline #tl-track.tl-track {
+    grid-template-columns: repeat(6, minmax(118px, 1fr));
+    min-width: 740px;
+    padding-inline: var(--space-2, 8px);
+  }
+
+  #interactive-timeline #tl-track.tl-track::before,
+  #interactive-timeline #tl-track.tl-track::after {
+    top: 44px;
+  }
+
+  #interactive-timeline .tl-node__dot {
+    width: 46px !important;
+    height: 46px !important;
+    min-width: 46px !important;
+    min-height: 46px !important;
+    font-size: 1.2rem !important;
+  }
+
+  #interactive-timeline #tl-content-card.tl-content-card {
+    padding: var(--space-5, 20px) var(--space-4, 16px) !important;
+  }
+
+  .dcls-tl-primary-actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .dcls-tl-btn-overview {
+    width: 100%;
+  }
+
+  .dcls-era-infographic {
+    padding: var(--space-5, 20px) var(--space-4, 16px);
+    border-radius: var(--radius-lg, 20px);
+  }
+}
+
+/* Reduced Motion Protection (T0314) */
+@media (prefers-reduced-motion: reduce) {
+  #interactive-timeline #tl-track.tl-track::after,
+  #interactive-timeline .tl-node,
+  #interactive-timeline .tl-node__dot,
+  #interactive-timeline #tl-content-card.tl-content-card,
+  .dcls-tl-quickjump__btn,
+  .dcls-tl-quickjump__summary-btn,
+  #interactive-timeline .tl-btn-read,
+  .dcls-tl-btn-overview,
+  #interactive-timeline .tl-nav-btn,
+  .dcls-era-action-btn,
+  :root .dmr-media-card,
+  :root .dmr-gallery-item {
+    transition-duration: 0.01ms !important;
+  }
+
+  #interactive-timeline #tl-content-card.parchment-unroll-exit,
+  #interactive-timeline #tl-content-card.parchment-unroll-enter {
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}

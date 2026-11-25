@@ -1,0 +1,845 @@
+@charset "UTF-8";
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — ENTERPRISE HERITAGE DESIGN SYSTEM
+   File:        ui-system/audio-pill.css
+   Agent:       A45 (Chuyên gia Thiết kế & Kỹ sư Phần mềm Giao diện)
+   Division:    Mục Chính 5 — Quản lý bởi LEAD-05
+   Task Range:  T0925-T0945
+   Scope:       1. Sóng nhạc 4 cột SVG động (.dcls-eq-bars) trên luồng GPU Compositor
+                2. Chuẩn hóa Viên thuốc Nhạc nền nổi (#site-music-toggle) & Nút nhạc liên trang
+                3. Mini-Popover chọn 4 khúc nhạc lịch sử & Thanh âm lượng chuẩn WCAG 2.2 AA
+                4. Tương thích đồng thời Sơn Mài Hoàng Kim (dark) & Trúc Thư Giấy Điệp (truc-thu)
+   Compliance:  Zero `transition: all` · Zero `scrollbar-color` transition · Tabular Nums
+                44px Coarse Touch Targets · Prefers-Reduced-Motion Safe · Popover Top-Layer
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. HỆ BIẾN CỤC BỘ CHO AUDIO PILL & MINI-POPOVER (T0925–T0928)
+   Kế thừa 100% từ ui-system/tokens.css (--dcls-*) kèm giá trị dự phòng chuẩn
+   cho cả Sơn Mài Hoàng Kim (dark) và Trúc Thư Giấy Điệp (truc-thu / light).
+   -------------------------------------------------------------------------- */
+:root,
+:root[data-theme="dark"],
+body.theme-muc-co {
+  --dcls-audio-pill-bg:           var(--dcls-surface-glass, rgba(24, 18, 14, 0.90));
+  --dcls-audio-pill-bg-hover:     var(--dcls-surface-3, #2C211A);
+  --dcls-audio-pill-bg-active:    var(--dcls-surface-2, #221914);
+  --dcls-audio-pill-text:         var(--dcls-text-primary, #F4ECD8);
+  --dcls-audio-pill-muted:        var(--dcls-text-secondary, #C8B89E);
+  --dcls-audio-pill-border:       var(--dcls-border-gold, rgba(212, 175, 55, 0.46));
+  --dcls-audio-pill-border-on:    var(--dcls-border-strong, rgba(212, 175, 55, 0.72));
+  --dcls-audio-pill-shadow:       var(--dcls-shadow-md, 0 8px 24px rgba(0, 0, 0, 0.56));
+  --dcls-audio-pill-shadow-on:    var(--dcls-shadow-gold, 0 8px 28px rgba(212, 175, 55, 0.22), 0 0 14px rgba(212, 175, 55, 0.14));
+
+  --dcls-audio-eq-idle:           var(--dcls-text-secondary, #C8B89E);
+  --dcls-audio-eq-active:         var(--dcls-gold-bright, #F5D77F);
+
+  --dcls-audio-pop-bg:            var(--dcls-surface-2, #221914);
+  --dcls-audio-pop-header-bg:     var(--dcls-surface-1, #18120E);
+  --dcls-audio-pop-item-hover:    var(--dcls-surface-3, #2C211A);
+  --dcls-audio-pop-item-active:   var(--dcls-gold-soft, rgba(212, 175, 55, 0.16));
+  --dcls-audio-pop-border:        var(--dcls-border-gold, rgba(212, 175, 55, 0.46));
+  --dcls-audio-pop-divider:       var(--dcls-border-subtle, rgba(212, 175, 55, 0.14));
+  --dcls-audio-pop-text:          var(--dcls-text-primary, #F4ECD8);
+  --dcls-audio-pop-sub:           var(--dcls-text-secondary, #C8B89E);
+  --dcls-audio-pop-muted:         var(--dcls-text-muted, #A6947C);
+  --dcls-audio-pop-accent:        var(--dcls-gold-bright, #F5D77F);
+  --dcls-audio-pop-accent-solid:  var(--dcls-gold, #D4AF37);
+  --dcls-audio-pop-badge-bg:      var(--dcls-vermilion, #8E2424);
+  --dcls-audio-pop-badge-text:    var(--dcls-text-on-vermilion, #FFFDF9);
+  --dcls-audio-pop-shadow:        var(--dcls-shadow-lg, 0 18px 48px rgba(0, 0, 0, 0.72));
+  --dcls-audio-focus-ring:        var(--dcls-focus-ring, #D4AF37);
+
+  /* Tương phản rãnh chưa đầy >= 3.1:1 trên nền #221914 (chuẩn WCAG 2.2 Non-text Contrast) */
+  --dcls-audio-slider-track:      #7E6A55;
+  --dcls-audio-slider-fill:       var(--dcls-gold, #D4AF37);
+  --dcls-audio-slider-thumb:      var(--dcls-gold-bright, #F5D77F);
+  --dcls-audio-slider-thumb-ring: #18120E;
+}
+
+:root[data-theme="truc-thu"],
+:root[data-theme="light"],
+body.theme-truc-thu {
+  --dcls-audio-pill-bg:           var(--dcls-surface-glass, rgba(246, 241, 229, 0.94));
+  --dcls-audio-pill-bg-hover:     var(--dcls-surface-2, #EFE7D4);
+  --dcls-audio-pill-bg-active:    var(--dcls-surface-1, #FFFDF9);
+  --dcls-audio-pill-text:         var(--dcls-text-primary, #24150B);
+  --dcls-audio-pill-muted:        var(--dcls-text-secondary, #58402E);
+  --dcls-audio-pill-border:       var(--dcls-border-gold, #C4A466);
+  --dcls-audio-pill-border-on:    var(--dcls-vermilion, #8B2500);
+  --dcls-audio-pill-shadow:       var(--dcls-shadow-sm, 0 2px 8px rgba(60, 32, 14, 0.08));
+  --dcls-audio-pill-shadow-on:    var(--dcls-shadow-gold, 0 6px 22px rgba(139, 37, 0, 0.14), 0 2px 8px rgba(154, 116, 18, 0.12));
+
+  --dcls-audio-eq-idle:           var(--dcls-text-secondary, #58402E);
+  --dcls-audio-eq-active:         var(--dcls-vermilion, #8B2500);
+
+  --dcls-audio-pop-bg:            var(--dcls-surface-1, #FFFDF9);
+  --dcls-audio-pop-header-bg:     var(--dcls-surface-2, #EFE7D4);
+  --dcls-audio-pop-item-hover:    var(--dcls-surface-2, #EFE7D4);
+  --dcls-audio-pop-item-active:   var(--dcls-vermilion-soft, rgba(139, 37, 0, 0.09));
+  --dcls-audio-pop-border:        var(--dcls-border-gold, #C4A466);
+  --dcls-audio-pop-divider:       var(--dcls-border-subtle, #E6DAC3);
+  --dcls-audio-pop-text:          var(--dcls-text-primary, #24150B);
+  --dcls-audio-pop-sub:           var(--dcls-text-secondary, #58402E);
+  --dcls-audio-pop-muted:         var(--dcls-text-muted, #6E523D);
+  --dcls-audio-pop-accent:        var(--dcls-vermilion, #8B2500);
+  --dcls-audio-pop-accent-solid:  var(--dcls-vermilion, #8B2500);
+  --dcls-audio-pop-badge-bg:      var(--dcls-vermilion, #8B2500);
+  --dcls-audio-pop-badge-text:    var(--dcls-text-on-vermilion, #FFFDF9);
+  --dcls-audio-pop-shadow:        var(--dcls-shadow-lg, 0 16px 40px rgba(60, 32, 14, 0.16));
+  --dcls-audio-focus-ring:        var(--dcls-focus-ring, #8B2500);
+
+  /* Tương phản rãnh chưa đầy >= 4.0:1 trên nền #FFFDF9 (chuẩn WCAG 2.2 Non-text Contrast) */
+  --dcls-audio-slider-track:      #8C7860;
+  --dcls-audio-slider-fill:       var(--dcls-vermilion, #8B2500);
+  --dcls-audio-slider-thumb:      var(--dcls-vermilion, #8B2500);
+  --dcls-audio-slider-thumb-ring: #FFFDF9;
+}
+
+/* --------------------------------------------------------------------------
+   2. SÓNG NHẠC 4 CỘT SVG ĐỘNG (svg.dcls-eq-bars) — T0929–T0933
+   - Phân vùng chính xác trên `svg.dcls-eq-bars` để bảo toàn tuyệt đối
+     `.dcls-eq-bars > span` trong `ui-pages/flashcard-cinema.css`.
+   - Chỉ hoạt họa `transform: scaleY(...)` trên luồng GPU Compositor (0 reflow).
+   - Tự đứng yên khi tắt nhạc hoặc dưới `prefers-reduced-motion: reduce`.
+   -------------------------------------------------------------------------- */
+.dcls-music-icon-slot,
+:where(#music-btn-icon, .nav-music-icon, .audio-badge__icon):has(> svg.dcls-eq-bars) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  line-height: 0;
+  vertical-align: -0.14em;
+  pointer-events: none;
+}
+
+svg.dcls-eq-bars {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  flex: none;
+  overflow: visible;
+  color: currentColor;
+  opacity: 0.78;
+  pointer-events: none;
+  transition-property: color, opacity, transform;
+  transition-duration: var(--duration-fast, 150ms);
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1));
+}
+
+svg.dcls-eq-bars .dcls-eq-bar {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  transition-property: transform, opacity;
+  transition-duration: 180ms;
+  transition-timing-function: var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1));
+}
+
+/* Trạng thái Tắt (Idle / Muted): 4 cột đứng yên ở cao độ nền tĩnh lặng */
+svg.dcls-eq-bars .dcls-eq-bar--1 { transform: scaleY(0.28); }
+svg.dcls-eq-bars .dcls-eq-bar--2 { transform: scaleY(0.42); }
+svg.dcls-eq-bars .dcls-eq-bar--3 { transform: scaleY(0.28); }
+svg.dcls-eq-bars .dcls-eq-bar--4 { transform: scaleY(0.35); }
+
+/* Trạng thái Đã Bật nhưng Tạm Chờ / Nhường Thuyết Minh (Enabled · Standby/Ducked) */
+svg.dcls-eq-bars.is-enabled:not(.is-playing),
+:where([data-music-enabled="true"]:not([data-music-playing="true"])) svg.dcls-eq-bars {
+  opacity: 0.92;
+  color: var(--dcls-audio-eq-active);
+}
+
+svg.dcls-eq-bars.is-enabled:not(.is-playing) .dcls-eq-bar--1,
+:where([data-music-enabled="true"]:not([data-music-playing="true"])) svg.dcls-eq-bars .dcls-eq-bar--1 {
+  transform: scaleY(0.44);
+}
+
+svg.dcls-eq-bars.is-enabled:not(.is-playing) .dcls-eq-bar--2,
+:where([data-music-enabled="true"]:not([data-music-playing="true"])) svg.dcls-eq-bars .dcls-eq-bar--2 {
+  transform: scaleY(0.76);
+}
+
+svg.dcls-eq-bars.is-enabled:not(.is-playing) .dcls-eq-bar--3,
+:where([data-music-enabled="true"]:not([data-music-playing="true"])) svg.dcls-eq-bars .dcls-eq-bar--3 {
+  transform: scaleY(0.54);
+}
+
+svg.dcls-eq-bars.is-enabled:not(.is-playing) .dcls-eq-bar--4,
+:where([data-music-enabled="true"]:not([data-music-playing="true"])) svg.dcls-eq-bars .dcls-eq-bar--4 {
+  transform: scaleY(0.66);
+}
+
+/* Trạng thái Đang Phát (Playing): hợp âm tĩnh giàu nhạc cảm (hiển thị ngay cả khi reduce motion) */
+svg.dcls-eq-bars.is-playing,
+:where([data-music-playing="true"]) svg.dcls-eq-bars {
+  opacity: 1;
+  color: var(--dcls-audio-eq-active);
+}
+
+svg.dcls-eq-bars.is-playing .dcls-eq-bar--1,
+:where([data-music-playing="true"]) svg.dcls-eq-bars .dcls-eq-bar--1 {
+  transform: scaleY(0.56);
+}
+
+svg.dcls-eq-bars.is-playing .dcls-eq-bar--2,
+:where([data-music-playing="true"]) svg.dcls-eq-bars .dcls-eq-bar--2 {
+  transform: scaleY(1);
+}
+
+svg.dcls-eq-bars.is-playing .dcls-eq-bar--3,
+:where([data-music-playing="true"]) svg.dcls-eq-bars .dcls-eq-bar--3 {
+  transform: scaleY(0.70);
+}
+
+svg.dcls-eq-bars.is-playing .dcls-eq-bar--4,
+:where([data-music-playing="true"]) svg.dcls-eq-bars .dcls-eq-bar--4 {
+  transform: scaleY(0.86);
+}
+
+/* Nhịp sóng động đa chu kỳ — CHỈ kích hoạt khi người dùng cho phép chuyển động */
+@media (prefers-reduced-motion: no-preference) {
+  :root:not([data-page-hidden="true"]):not(.hg-reduced-motion)
+    :is(svg.dcls-eq-bars.is-playing, [data-music-playing="true"] svg.dcls-eq-bars)
+    .dcls-eq-bar--1 {
+    animation: dclsAudioEqPulse1 0.84s ease-in-out 0s infinite alternate;
+  }
+
+  :root:not([data-page-hidden="true"]):not(.hg-reduced-motion)
+    :is(svg.dcls-eq-bars.is-playing, [data-music-playing="true"] svg.dcls-eq-bars)
+    .dcls-eq-bar--2 {
+    animation: dclsAudioEqPulse2 0.62s ease-in-out -0.22s infinite alternate;
+  }
+
+  :root:not([data-page-hidden="true"]):not(.hg-reduced-motion)
+    :is(svg.dcls-eq-bars.is-playing, [data-music-playing="true"] svg.dcls-eq-bars)
+    .dcls-eq-bar--3 {
+    animation: dclsAudioEqPulse3 0.76s ease-in-out -0.41s infinite alternate;
+  }
+
+  :root:not([data-page-hidden="true"]):not(.hg-reduced-motion)
+    :is(svg.dcls-eq-bars.is-playing, [data-music-playing="true"] svg.dcls-eq-bars)
+    .dcls-eq-bar--4 {
+    animation: dclsAudioEqPulse4 0.92s ease-in-out -0.14s infinite alternate;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  svg.dcls-eq-bars .dcls-eq-bar,
+  #sound-bars.playing span {
+    animation: none !important;
+  }
+}
+
+@keyframes dclsAudioEqPulse1 {
+  0%   { transform: scaleY(0.28); }
+  100% { transform: scaleY(0.92); }
+}
+
+@keyframes dclsAudioEqPulse2 {
+  0%   { transform: scaleY(0.38); }
+  100% { transform: scaleY(1); }
+}
+
+@keyframes dclsAudioEqPulse3 {
+  0%   { transform: scaleY(0.24); }
+  100% { transform: scaleY(0.86); }
+}
+
+@keyframes dclsAudioEqPulse4 {
+  0%   { transform: scaleY(0.34); }
+  100% { transform: scaleY(0.96); }
+}
+
+/* --------------------------------------------------------------------------
+   3. VIÊN THUỐC NHẠC NỀN NỔI (#site-music-toggle) & NÚT NHẠC LIÊN TRANG — T0934–T0936
+   -------------------------------------------------------------------------- */
+:where(#btn-toggle-music, #btn-music, #audio-badge, #site-music-toggle) {
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+:where(#btn-toggle-music, #btn-music):has(> .dcls-music-icon-slot) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1-5, 6px);
+}
+
+:where(#btn-toggle-music, #btn-music, #audio-badge, #site-music-toggle):focus-visible {
+  outline: var(--dcls-focus-ring-width, 2px) solid var(--dcls-audio-focus-ring);
+  outline-offset: var(--dcls-focus-ring-offset, 2px);
+}
+
+/* Viên thuốc nổi độc lập khi trang không có nút nhạc trên thanh điều hướng */
+#site-music-toggle {
+  box-sizing: border-box;
+  position: fixed;
+  bottom: max(var(--space-4, 16px), env(safe-area-inset-bottom, 0px));
+  right: max(var(--space-4, 16px), env(safe-area-inset-right, 0px));
+  z-index: calc(var(--z-popover, 1200) - 30);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2, 8px);
+  min-height: 42px;
+  padding: var(--space-2, 8px) var(--space-4, 16px);
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--dcls-audio-pill-border);
+  background-color: var(--dcls-audio-pill-bg);
+  backdrop-filter: blur(var(--blur-md, 12px));
+  -webkit-backdrop-filter: blur(var(--blur-md, 12px));
+  color: var(--dcls-audio-pill-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-semibold, 600);
+  line-height: var(--leading-none, 1);
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  box-shadow: var(--dcls-audio-pill-shadow);
+  transition-property: transform, background-color, border-color, color, box-shadow, opacity;
+  transition-duration: var(--duration-fast, 150ms);
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1));
+}
+
+#site-music-toggle.active,
+#site-music-toggle[aria-pressed="true"] {
+  border-color: var(--dcls-audio-pill-border-on);
+  background-color: var(--dcls-audio-pill-bg-active);
+  box-shadow: var(--dcls-audio-pill-shadow-on);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #site-music-toggle:hover {
+    background-color: var(--dcls-audio-pill-bg-hover);
+    border-color: var(--dcls-audio-pill-border-on);
+    transform: translateY(-1px);
+  }
+}
+
+#site-music-toggle:active {
+  transform: scale(0.98);
+}
+
+@media (pointer: coarse) {
+  :where(#btn-toggle-music, #btn-music, #audio-badge, #site-music-toggle) {
+    min-height: var(--dcls-touch-target, 44px);
+    min-width: var(--dcls-touch-target, 44px);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   4. MINI-POPOVER CHỌN BÀI & THANH ÂM LƯỢNG (#dcls-audio-mini-popover) — T0937–T0945
+   - Hỗ trợ Top-Layer Popover API (`:popover-open`) + fallback tương thích sâu.
+   - Hỗ trợ CSS Anchor Positioning (`position-area`) + fallback tọa độ JS chống tràn.
+   -------------------------------------------------------------------------- */
+@supports not selector(:popover-open) {
+  .dcls-audio-popover[popover]:not(.\:popover-open):not(.is-open) {
+    display: none;
+  }
+}
+
+.dcls-audio-popover:not([popover]):not(.is-open) {
+  display: none;
+}
+
+.dcls-audio-popover {
+  box-sizing: border-box;
+  width: min(312px, calc(100vw - 24px));
+  max-height: min(460px, calc(100dvh - 24px));
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--dcls-audio-pop-border);
+  border-radius: var(--radius-lg, 20px);
+  background-color: var(--dcls-audio-pop-bg);
+  color: var(--dcls-audio-pop-text);
+  box-shadow: var(--dcls-audio-pop-shadow);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--dcls-audio-pop-border) transparent;
+}
+
+@supports not (scrollbar-color: auto) {
+  .dcls-audio-popover::-webkit-scrollbar {
+    width: 6px;
+  }
+  .dcls-audio-popover::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .dcls-audio-popover::-webkit-scrollbar-thumb {
+    background-color: var(--dcls-audio-pop-border);
+    border-radius: var(--radius-pill, 9999px);
+  }
+}
+
+.dcls-audio-popover[data-anchor-mode="js"] {
+  position: fixed;
+  inset: auto;
+  z-index: var(--z-popover, 1200);
+}
+
+@supports (position-area: block-end) {
+  .dcls-audio-popover[data-anchor-mode="css"] {
+    position: fixed;
+    inset: auto;
+    margin: var(--space-2, 8px) 0;
+    position-area: block-end span-inline-start;
+    position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline;
+  }
+}
+
+.dcls-audio-popover:is(:popover-open, .\:popover-open, .is-open) {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports selector(:popover-open) {
+    .dcls-audio-popover[popover] {
+      opacity: 0;
+      transform: translateY(-4px) scale(0.98);
+      transition-property: opacity, transform, display, overlay;
+      transition-duration: 150ms;
+      transition-timing-function: var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1));
+      transition-behavior: allow-discrete;
+    }
+
+    .dcls-audio-popover[popover]:popover-open {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      transition-duration: 130ms;
+    }
+
+    @starting-style {
+      .dcls-audio-popover[popover]:popover-open {
+        opacity: 0;
+        transform: translateY(-4px) scale(0.98);
+      }
+    }
+  }
+}
+
+/* 4.1 Phần đầu Mini-Popover (Tiêu đề cổ phong + Nút Bật/Tắt nhanh + Nút Đóng) */
+.dcls-audio-popover__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2, 8px);
+  padding: var(--space-3, 12px) var(--space-4, 16px);
+  background-color: var(--dcls-audio-pop-header-bg);
+  border-bottom: 1px solid var(--dcls-audio-pop-divider);
+}
+
+.dcls-audio-popover__heading-group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.dcls-audio-popover__eyebrow {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-bold, 700);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--dcls-audio-pop-accent);
+  line-height: 1.25;
+}
+
+.dcls-audio-popover__state {
+  font-size: var(--text-2xs, 0.6875rem);
+  color: var(--dcls-audio-pop-sub);
+  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dcls-audio-popover__header-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1-5, 6px);
+  flex: none;
+}
+
+.dcls-audio-popover__toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 32px;
+  padding: 5px 11px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--dcls-audio-pop-border);
+  background-color: transparent;
+  color: var(--dcls-audio-pop-text);
+  font-family: inherit;
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-semibold, 600);
+  cursor: pointer;
+  touch-action: manipulation;
+  transition-property: background-color, border-color, color, transform;
+  transition-duration: var(--duration-fast, 150ms);
+  transition-timing-function: ease-out;
+}
+
+.dcls-audio-popover__toggle-btn[aria-pressed="true"] {
+  background-color: var(--dcls-audio-pop-badge-bg);
+  border-color: var(--dcls-audio-pop-accent-solid);
+  color: var(--dcls-audio-pop-badge-text);
+}
+
+.dcls-audio-popover__close-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid transparent;
+  background-color: transparent;
+  color: var(--dcls-audio-pop-sub);
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition-property: background-color, border-color, color;
+  transition-duration: var(--duration-fast, 150ms);
+  transition-timing-function: ease-out;
+}
+
+/* Mở rộng diện tích chạm lên 44x44px chuẩn cảm ứng mà giữ kích thước thanh lịch */
+.dcls-audio-popover__close-btn::after {
+  content: "";
+  position: absolute;
+  inset: -6px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dcls-audio-popover__toggle-btn:hover {
+    border-color: var(--dcls-audio-pop-accent);
+  }
+  .dcls-audio-popover__close-btn:hover {
+    background-color: var(--dcls-audio-pop-item-hover);
+    border-color: var(--dcls-audio-pop-divider);
+    color: var(--dcls-audio-pop-text);
+  }
+}
+
+/* 4.2 Danh sách 4 khúc nhạc lịch sử */
+.dcls-audio-popover__tracks {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1, 4px);
+  padding: var(--space-2, 8px) var(--space-2, 8px);
+}
+
+.dcls-audio-track-btn {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 42px;
+  padding: var(--space-2, 8px) var(--space-3, 12px);
+  border-radius: var(--radius-sm, 10px);
+  border: 1px solid transparent;
+  background-color: transparent;
+  color: var(--dcls-audio-pop-text);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition-property: background-color, border-color, color, transform;
+  transition-duration: var(--duration-fast, 150ms);
+  transition-timing-function: ease-out;
+}
+
+.dcls-audio-track-btn__index {
+  flex: none;
+  min-width: 22px;
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-semibold, 600);
+  font-variant-numeric: tabular-nums;
+  color: var(--dcls-audio-pop-muted);
+}
+
+.dcls-audio-track-btn__meta {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.dcls-audio-track-btn__title {
+  font-size: var(--text-sm, 0.875rem);
+  font-weight: var(--weight-semibold, 600);
+  line-height: 1.3;
+  color: var(--dcls-audio-pop-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dcls-audio-track-btn__sub {
+  font-size: var(--text-2xs, 0.6875rem);
+  line-height: 1.25;
+  color: var(--dcls-audio-pop-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dcls-audio-track-btn__indicator {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  color: var(--dcls-audio-pop-accent);
+  opacity: 0;
+  transition-property: opacity, color;
+  transition-duration: var(--duration-fast, 150ms);
+  transition-timing-function: ease-out;
+}
+
+.dcls-audio-track-btn[aria-checked="true"] {
+  background-color: var(--dcls-audio-pop-item-active);
+  border-color: var(--dcls-audio-pop-border);
+}
+
+.dcls-audio-track-btn[aria-checked="true"] .dcls-audio-track-btn__index,
+.dcls-audio-track-btn[aria-checked="true"] .dcls-audio-track-btn__title {
+  color: var(--dcls-audio-pop-accent);
+}
+
+.dcls-audio-track-btn[aria-checked="true"] .dcls-audio-track-btn__indicator {
+  opacity: 1;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dcls-audio-track-btn:not([aria-checked="true"]):hover {
+    background-color: var(--dcls-audio-pop-item-hover);
+  }
+}
+
+/* 4.3 Thanh âm lượng chuẩn Brand-Consistent Range Slider (modern-web-guidance: slider) */
+.dcls-audio-popover__volume {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1, 4px);
+  padding: var(--space-2, 8px) var(--space-4, 16px) var(--space-3, 12px);
+  border-top: 1px solid var(--dcls-audio-pop-divider);
+}
+
+.dcls-audio-popover__volume-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2, 8px);
+}
+
+.dcls-audio-popover__volume-label {
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-semibold, 600);
+  color: var(--dcls-audio-pop-sub);
+  cursor: pointer;
+}
+
+.dcls-audio-popover__volume-output {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-bold, 700);
+  font-variant-numeric: tabular-nums;
+  color: var(--dcls-audio-pop-accent);
+  min-width: 3.2ch;
+  text-align: right;
+}
+
+.dcls-audio-popover__slider-wrap {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+}
+
+.dcls-audio-popover__mute-btn {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border-radius: var(--radius-xs, 6px);
+  border: 1px solid var(--dcls-audio-pop-divider);
+  background-color: transparent;
+  color: var(--dcls-audio-pop-sub);
+  cursor: pointer;
+  touch-action: manipulation;
+  transition-property: background-color, border-color, color;
+  transition-duration: var(--duration-fast, 150ms);
+  transition-timing-function: ease-out;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dcls-audio-popover__mute-btn:hover {
+    background-color: var(--dcls-audio-pop-item-hover);
+    border-color: var(--dcls-audio-pop-border);
+    color: var(--dcls-audio-pop-text);
+  }
+}
+
+.dcls-audio-volume-slider {
+  --slider-track-size: 6px;
+  --slider-thumb-size: 18px;
+  --slider-track-radius: var(--radius-pill, 9999px);
+  --slider-thumb-radius: 50%;
+  --slider-track-color: var(--dcls-audio-slider-track);
+  --slider-fill-color: var(--dcls-audio-slider-fill);
+  --slider-thumb-color: var(--dcls-audio-slider-thumb);
+  --slider-direction: to right;
+  --attr-min: 0;
+  --attr-max: 100;
+  --control-value: 45;
+  --slider-progress: calc(
+    progress(var(--control-value), var(--attr-min), var(--attr-max)) * 100%
+  );
+
+  -webkit-appearance: none;
+  appearance: none;
+  flex: 1 1 auto;
+  inline-size: 100%;
+  block-size: 32px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-xs, 6px);
+  background: transparent;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.dcls-audio-volume-slider:dir(rtl) {
+  --slider-direction: to left;
+}
+
+@supports not (opacity: progress(1, 0, 100)) {
+  .dcls-audio-volume-slider {
+    --slider-progress: calc(
+      (var(--control-value) - var(--attr-min)) /
+      (var(--attr-max) - var(--attr-min)) * 100%
+    );
+  }
+}
+
+/* Tách riêng pseudo-elements WebKit và Firefox (tuyệt đối không gộp dấu phẩy) */
+.dcls-audio-volume-slider::-webkit-slider-runnable-track {
+  block-size: var(--slider-track-size);
+  border: 0;
+  border-radius: var(--slider-track-radius);
+  background: linear-gradient(
+    var(--slider-direction),
+    var(--slider-fill-color) var(--slider-progress),
+    var(--slider-track-color) var(--slider-progress)
+  );
+}
+
+.dcls-audio-volume-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  inline-size: var(--slider-thumb-size);
+  block-size: var(--slider-thumb-size);
+  margin-block-start: calc(
+    (var(--slider-track-size) - var(--slider-thumb-size)) / 2
+  );
+  border: 2px solid var(--dcls-audio-slider-thumb-ring);
+  border-radius: var(--slider-thumb-radius);
+  background-color: var(--slider-thumb-color);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.36);
+  transition-property: transform, background-color, box-shadow;
+  transition-duration: 120ms;
+  transition-timing-function: ease-out;
+}
+
+.dcls-audio-volume-slider::-moz-range-track {
+  block-size: var(--slider-track-size);
+  border: 0;
+  border-radius: var(--slider-track-radius);
+  background: var(--slider-track-color);
+}
+
+.dcls-audio-volume-slider::-moz-range-progress {
+  block-size: var(--slider-track-size);
+  border-radius: var(--slider-track-radius);
+  background: var(--slider-fill-color);
+}
+
+.dcls-audio-volume-slider::-moz-range-thumb {
+  box-sizing: border-box;
+  inline-size: var(--slider-thumb-size);
+  block-size: var(--slider-thumb-size);
+  border: 2px solid var(--dcls-audio-slider-thumb-ring);
+  border-radius: var(--slider-thumb-radius);
+  background-color: var(--slider-thumb-color);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.36);
+  transition-property: transform, background-color, box-shadow;
+  transition-duration: 120ms;
+  transition-timing-function: ease-out;
+}
+
+.dcls-audio-volume-slider:focus-visible {
+  outline: 2px solid var(--dcls-audio-focus-ring);
+  outline-offset: 4px;
+}
+
+/* 4.4 Chân trang gợi ý thao tác nhanh */
+.dcls-audio-popover__footer {
+  padding: var(--space-2, 8px) var(--space-4, 16px);
+  background-color: var(--dcls-audio-pop-header-bg);
+  border-top: 1px solid var(--dcls-audio-pop-divider);
+  font-size: var(--text-2xs, 0.6875rem);
+  line-height: 1.35;
+  color: var(--dcls-audio-pop-muted);
+  text-align: center;
+}
+
+/* 4.5 Chuẩn cảm ứng WCAG 2.2 (min-height: 44px trên thiết bị con trỏ thô) */
+@media (pointer: coarse) {
+  .dcls-audio-popover__toggle-btn {
+    min-height: var(--dcls-touch-target, 44px);
+    padding-inline: var(--space-3, 12px);
+  }
+
+  .dcls-audio-popover__close-btn,
+  .dcls-audio-popover__mute-btn {
+    width: var(--dcls-touch-target, 44px);
+    height: var(--dcls-touch-target, 44px);
+  }
+
+  .dcls-audio-popover__close-btn::after {
+    inset: 0;
+  }
+
+  .dcls-audio-track-btn {
+    min-height: var(--dcls-touch-target, 44px);
+  }
+
+  .dcls-audio-volume-slider {
+    block-size: var(--dcls-touch-target, 44px);
+    --slider-thumb-size: 22px;
+  }
+}
+
+.dcls-audio-popover :where(button):focus-visible {
+  outline: 2px solid var(--dcls-audio-focus-ring);
+  outline-offset: 2px;
+}

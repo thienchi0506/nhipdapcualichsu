@@ -1,0 +1,1270 @@
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — QUẦN ANH HỘI: HÀN LÂM VIỆN LUẬN SỬ (LAYOUT & THEME)
+   File:        ui-pages/quan-anh-hoi-layout.css
+   Agent ID:    A41 (Chuyên gia Thiết kế & Kỹ sư Phần mềm Giao diện)
+   Division:    Mục Chính 5 — Quản lý bởi Tổng Công Trình Sư LEAD-05
+   Task Range:  T0841-T0861
+   Scope:
+     1. [T0841-T0846] Xóa bỏ hoàn toàn bảng màu xám lạnh Facebook (#F0F2F5 /
+        #18191A / #242526 / #3A3B3C). Tái định nghĩa trọn bộ hệ biến --qah-*
+        và cầu nối biến cổ trang (--giay-co, --do-ba-trau, --vang-dong, ...)
+        sang bảng màu Hàn Lâm Viện Luận Sử chuẩn ui-system/tokens.css:
+        - Sáng (Trúc Thư):  --qah-bg #F6F1E5 · --qah-card-bg #FFFDF9 ·
+                            --qah-border #DFD2B8 · --qah-text-main #24150B ·
+                            --qah-text-muted #654E3B · --qah-text-highlight #8B2500
+        - Tối  (Sơn Mài):   --qah-bg #120D0A · --qah-card-bg #1C1511 ·
+                            --qah-card-bg-elevated #261C17 ·
+                            --qah-border rgba(212, 175, 55, 0.22) ·
+                            --qah-text-main #F4ECD8 · --qah-text-muted #BFA98E ·
+                            --qah-text-highlight #F5D77F
+     2. [T0847-T0853] Chuẩn hóa .site-header.qah-header (z-index: var(--z-navbar)
+        = 800, transition: background-color thay cho background/all), .qah-navbar,
+        .qah-nav-tabs, .sub-navbar__dropdown (--z-popover = 1200), nút nhạc/theme
+        và cụm tài khoản .site-account-trigger / .site-account-popover.
+     3. [T0854-T0861] Tinh chỉnh #forum-hero (#forum-honor-roll, .stat-badge)
+        và khung lưới 3 cột sang trọng (.qah-layout-container, .qah-sidebar--left,
+        .qah-main-feed, .qah-sidebar--right, .qah-side-card, .forum-footer).
+   Compliance:  WCAG 2.2 AA/AAA Contrast · Zero transition:all · Tabular Numerals
+                Touch Target >= 44px (@media pointer: coarse) · Focus Visible
+                @supports not (scrollbar-color: auto) · prefers-reduced-motion
+   ========================================================================== */
+
+/* ==========================================================================
+   1. HỆ BIẾN NỀN TẢNG & BẢNG MÀU "HÀN LÂM VIỆN LUẬN SỬ" (T0841–T0846)
+   Tương thích đồng thời:
+   - Sơn Mài Hoàng Kim: :root (mặc định), :root[data-theme="dark"], body.theme-muc-co
+   - Trúc Thư Giấy Điệp: :root[data-theme="truc-thu"], :root[data-theme="light"],
+                         body.theme-truc-thu
+   ========================================================================== */
+:root {
+  /* Giữ nguyên thông số khung bố cục 3 cột theo Hợp đồng Kỹ thuật */
+  --qah-max-width:          1340px;
+  --qah-sidebar-left-width: 260px;
+  --qah-sidebar-right-width: 300px;
+  --qah-col-gap:            var(--space-6, 24px);
+  --qah-header-height:      60px;
+
+  /* Thang bo góc chuẩn đồng bộ tokens.css */
+  --qah-radius:             var(--radius-md, 14px);
+  --qah-radius-sm:          var(--radius-xs, 6px);
+  --qah-radius-lg:          var(--radius-lg, 20px);
+}
+
+/* --------------------------------------------------------------------------
+   1.1 Chế độ Tối — SƠN MÀI HOÀNG KIM (Hàn Lâm Viện Luận Sử Đêm)
+   -------------------------------------------------------------------------- */
+:root,
+:root[data-theme="dark"],
+body.theme-muc-co {
+  color-scheme: dark;
+  accent-color: var(--dcls-gold, #D4AF37);
+
+  /* Bảng màu Hàn Lâm Viện Luận Sử — Sơn Mài Hoàng Kim */
+  --qah-bg:                 #120D0A;
+  --qah-bg-gradient:        radial-gradient(ellipse 88% 48% at 50% 0%, rgba(212, 175, 55, 0.065) 0%, rgba(18, 13, 10, 0) 72%);
+  --qah-card-bg:            #1C1511;
+  --qah-card-bg-elevated:   #261C17;
+  --qah-surface-subtle:     #221914;
+  --qah-surface-hover:      #2F221B;
+  --qah-surface-inset:      #150F0C;
+
+  --qah-text-main:          #F4ECD8;
+  --qah-text-muted:         #BFA98E;
+  --qah-text-highlight:     #F5D77F;
+
+  --qah-gold:               var(--dcls-gold, #D4AF37);
+  --qah-gold-hover:         var(--dcls-gold-bright, #F5D77F);
+  --qah-gold-soft:          var(--dcls-gold-soft, rgba(212, 175, 55, 0.14));
+  --qah-red:                var(--dcls-vermilion, #8E2424);
+  --qah-red-hover:          var(--dcls-vermilion-hover, #A93226);
+  --qah-red-soft:           var(--dcls-vermilion-soft, rgba(142, 36, 36, 0.20));
+
+  --qah-border:             rgba(212, 175, 55, 0.22);
+  --qah-border-solid:       var(--dcls-border-gold, rgba(212, 175, 55, 0.46));
+  --qah-border-subtle:      var(--dcls-border-subtle, rgba(212, 175, 55, 0.14));
+
+  --qah-shadow:             var(--dcls-shadow-sm, 0 2px 10px rgba(0, 0, 0, 0.44));
+  --qah-shadow-hover:       var(--dcls-shadow-md, 0 10px 28px rgba(0, 0, 0, 0.58));
+
+  /* Biến chuyên biệt cho Header, Tab & Sidebar */
+  --qah-header-bg:          rgba(28, 21, 17, 0.92);
+  --qah-header-bg-scrolled: rgba(22, 16, 13, 0.97);
+  --qah-header-shadow:      0 4px 20px rgba(0, 0, 0, 0.50);
+  --qah-tab-hover-bg:       rgba(212, 175, 55, 0.10);
+  --qah-tab-active-bg:      rgba(212, 175, 55, 0.18);
+  --qah-tab-active-border:  #D4AF37;
+  --qah-tab-active-text:    #F5D77F;
+  --qah-tab-active-shadow:  0 0 14px rgba(212, 175, 55, 0.22);
+  --qah-dropdown-bg:        #211813;
+  --qah-scrollbar-thumb:    rgba(212, 175, 55, 0.42);
+  --qah-scrollbar-track:    #120D0A;
+
+  /* Cầu nối biến cổ trang nội tuyến trong quan-anh-hoi.html */
+  --giay-co:                #120D0A;
+  --giay-co-dam:            #1C1511;
+  --do-ba-trau:             var(--dcls-vermilion, #8E2424);
+  --do-hover:               var(--dcls-vermilion-hover, #A93226);
+  --do-sang:                var(--vermilion-500, #B8372B);
+  --vang-dong:              var(--dcls-gold, #D4AF37);
+  --vang-hover:             var(--dcls-gold-bright, #F5D77F);
+  --nau-den:                #F4ECD8;
+  --nau-go:                 #BFA98E;
+  --nen-toi:                #120D0A;
+  --nen-card:               #1C1511;
+  --chu-phu:                #BFA98E;
+  --bo-tron:                var(--radius-md, 14px);
+  --shadow-co:              var(--dcls-shadow-sm, 0 2px 10px rgba(0, 0, 0, 0.44));
+  --bg:                     #120D0A;
+  --ink:                    #F4ECD8;
+}
+
+/* --------------------------------------------------------------------------
+   1.2 Chế độ Sáng — TRÚC THƯ GIẤY ĐIỆP (Hàn Lâm Viện Luận Sử Ngày)
+   -------------------------------------------------------------------------- */
+:root[data-theme="truc-thu"],
+:root[data-theme="light"],
+body.theme-truc-thu {
+  color-scheme: light;
+  accent-color: var(--dcls-vermilion, #8B2500);
+
+  /* Bảng màu Hàn Lâm Viện Luận Sử — Trúc Thư Giấy Điệp */
+  --qah-bg:                 #F6F1E5;
+  --qah-bg-gradient:        radial-gradient(ellipse 90% 50% at 50% 0%, rgba(196, 164, 102, 0.16) 0%, rgba(246, 241, 229, 0) 72%);
+  --qah-card-bg:            #FFFDF9;
+  --qah-card-bg-elevated:   #FFFFFF;
+  --qah-surface-subtle:     #EFE7D4;
+  --qah-surface-hover:      #E7DCC4;
+  --qah-surface-inset:      #F2EAD8;
+
+  --qah-text-main:          #24150B;
+  --qah-text-muted:         #654E3B;
+  --qah-text-highlight:     #8B2500;
+
+  --qah-gold:               var(--dcls-gold, #9A7412);
+  --qah-gold-hover:         var(--dcls-gold-bright, #B88917);
+  --qah-gold-soft:          var(--dcls-gold-soft, rgba(154, 116, 18, 0.12));
+  --qah-red:                var(--dcls-vermilion, #8B2500);
+  --qah-red-hover:          var(--dcls-vermilion-hover, #A93226);
+  --qah-red-soft:           var(--dcls-vermilion-soft, rgba(139, 37, 0, 0.09));
+
+  --qah-border:             #DFD2B8;
+  --qah-border-solid:       var(--dcls-border-gold, #C4A466);
+  --qah-border-subtle:      var(--dcls-border-subtle, #E6DAC3);
+
+  --qah-shadow:             var(--dcls-shadow-sm, 0 2px 10px rgba(60, 32, 14, 0.06));
+  --qah-shadow-hover:       var(--dcls-shadow-md, 0 8px 24px rgba(60, 32, 14, 0.11));
+
+  /* Biến chuyên biệt cho Header, Tab & Sidebar */
+  --qah-header-bg:          rgba(255, 253, 249, 0.93);
+  --qah-header-bg-scrolled: rgba(255, 253, 249, 0.98);
+  --qah-header-shadow:      0 4px 18px rgba(60, 32, 14, 0.08);
+  --qah-tab-hover-bg:       rgba(139, 37, 0, 0.06);
+  --qah-tab-active-bg:      rgba(139, 37, 0, 0.10);
+  --qah-tab-active-border:  #8B2500;
+  --qah-tab-active-text:    #8B2500;
+  --qah-tab-active-shadow:  0 2px 8px rgba(139, 37, 0, 0.12);
+  --qah-dropdown-bg:        #FFFDF9;
+  --qah-scrollbar-thumb:    #8B6843;
+  --qah-scrollbar-track:    #EFE7D4;
+
+  /* Cầu nối biến cổ trang nội tuyến trong quan-anh-hoi.html */
+  --giay-co:                #F6F1E5;
+  --giay-co-dam:            #EFE7D4;
+  --do-ba-trau:             var(--dcls-vermilion, #8B2500);
+  --do-hover:               var(--dcls-vermilion-hover, #A93226);
+  --do-sang:                var(--vermilion-600, #A93226);
+  --vang-dong:              var(--dcls-gold, #9A7412);
+  --vang-hover:             var(--dcls-gold-bright, #B88917);
+  --nau-den:                #24150B;
+  --nau-go:                 #58402E;
+  --nen-toi:                #EFE7D4;
+  --nen-card:               #FFFDF9;
+  --chu-phu:                #654E3B;
+  --bo-tron:                var(--radius-md, 14px);
+  --shadow-co:              var(--dcls-shadow-sm, 0 2px 10px rgba(60, 32, 14, 0.06));
+  --bg:                     #F6F1E5;
+  --ink:                    #24150B;
+}
+
+/* ==========================================================================
+   2. NỀN TRANG, SCROLLBAR CHUẨN & SỐ LIỆU TABULAR-NUMS (T0844–T0846)
+   Gỡ bỏ triệt để mã màu cứng !important (#F0F2F5 / #18191A) trên body
+   ========================================================================== */
+html {
+  scroll-padding-top: calc(var(--qah-header-height, 60px) + var(--space-4, 16px));
+  scrollbar-color: var(--qah-scrollbar-thumb) var(--qah-scrollbar-track);
+}
+
+body,
+:root[data-theme="dark"] body,
+body.theme-muc-co {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  color: var(--qah-text-main, #F4ECD8) !important;
+  background-color: var(--qah-bg, #120D0A) !important;
+  background-image: var(--qah-bg-gradient, none) !important;
+  background-attachment: scroll;
+  background-repeat: no-repeat;
+}
+
+:root[data-theme="truc-thu"] body,
+:root[data-theme="light"] body,
+html:not([data-dcls-canvas-page="true"]) body.theme-truc-thu {
+  color: var(--qah-text-main, #24150B) !important;
+  background-color: var(--qah-bg, #F6F1E5) !important;
+  background-image: var(--qah-bg-gradient, none) !important;
+}
+
+/* Cấm transition scrollbar-color; bọc ::-webkit-scrollbar trong @supports not */
+.qah-topics-menu,
+.qah-highlight-topics__track,
+.feed-filter-tabs {
+  scrollbar-width: thin;
+  scrollbar-color: var(--qah-scrollbar-thumb) transparent;
+}
+
+@supports not (scrollbar-color: auto) {
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background-color: var(--qah-scrollbar-track);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: var(--qah-scrollbar-thumb);
+    border-radius: var(--radius-pill, 9999px);
+    border: 2px solid var(--qah-scrollbar-track);
+  }
+
+  .qah-topics-menu::-webkit-scrollbar,
+  .qah-highlight-topics__track::-webkit-scrollbar,
+  .feed-filter-tabs::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+
+  .qah-topics-menu::-webkit-scrollbar-thumb,
+  .qah-highlight-topics__track::-webkit-scrollbar-thumb,
+  .feed-filter-tabs::-webkit-scrollbar-thumb {
+    background-color: var(--qah-scrollbar-thumb);
+    border-radius: var(--radius-pill, 9999px);
+    border: none;
+  }
+}
+
+/* Chữ số Tabular Numerals cho mọi bộ đếm thích/bình luận, uy danh, BXH, mốc giờ */
+#stat-total-posts,
+#stat-total-replies,
+.stat-badge,
+.stat-badge strong,
+.honor-card,
+.qah-trending-stats,
+.qah-trending-topic,
+.post-stats-row,
+.post-stats-badge,
+.btn-post-action,
+.post-action-btn,
+.post-time-line,
+.comment-time,
+.comment-action-btn,
+.viewer-feed-stats,
+.qah-highlight-card__count,
+[data-like-count],
+[data-comment-count] {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Chuẩn hóa ngăn cuộn chuỗi cho <dialog:modal> mà không khóa cứng body */
+dialog:modal,
+.forum-report-dialog:modal {
+  overscroll-behavior: contain;
+  z-index: var(--z-modal, 2000);
+}
+
+dialog::backdrop,
+.forum-report-dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background-color: var(--dcls-backdrop, rgba(8, 5, 3, 0.72));
+}
+
+.toast-box {
+  z-index: var(--z-toast, 2800);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+}
+
+/* ==========================================================================
+   3. THANH ĐẦU TRANG QUẦN ANH HỘI (.site-header.qah-header) (T0847–T0853)
+   - z-index: var(--z-navbar) = 800
+   - transition: background-color (thay cho background / all)
+   - Gỡ bỏ hoàn toàn nền #242526 !important & viền #383A3C !important
+   ========================================================================== */
+.site-header.qah-header,
+:root[data-theme="dark"] .site-header.qah-header,
+:root[data-theme="dark"] body .site-header.qah-header,
+body.theme-muc-co .site-header.qah-header,
+:root[data-theme="truc-thu"] .site-header.qah-header,
+:root[data-theme="truc-thu"] body .site-header.qah-header,
+:root[data-theme="light"] .site-header.qah-header,
+:root[data-theme="light"] body .site-header.qah-header,
+body.theme-truc-thu .site-header.qah-header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-navbar, 800);
+  width: 100%;
+  background-image: none !important;
+  background-color: var(--qah-header-bg) !important;
+  border-bottom: 1.5px solid var(--qah-border) !important;
+  border-bottom-color: var(--qah-border) !important;
+  color: var(--qah-text-main) !important;
+  box-shadow: var(--qah-shadow) !important;
+  backdrop-filter: blur(var(--blur-md, 12px));
+  -webkit-backdrop-filter: blur(var(--blur-md, 12px));
+  transition:
+    background-color var(--duration-normal, 250ms) var(--ease-standard, cubic-bezier(0.2, 0, 0, 1)),
+    border-color var(--duration-normal, 250ms) var(--ease-standard, cubic-bezier(0.2, 0, 0, 1)),
+    color var(--duration-normal, 250ms) var(--ease-standard, cubic-bezier(0.2, 0, 0, 1)),
+    box-shadow var(--duration-normal, 250ms) var(--ease-standard, cubic-bezier(0.2, 0, 0, 1));
+}
+
+.site-header.qah-header.is-scrolled,
+:root[data-theme="dark"] body .site-header.qah-header.is-scrolled,
+:root[data-theme="truc-thu"] body .site-header.qah-header.is-scrolled,
+:root[data-theme="light"] body .site-header.qah-header.is-scrolled {
+  background-color: var(--qah-header-bg-scrolled) !important;
+  border-bottom-color: var(--qah-border-solid) !important;
+  box-shadow: var(--qah-header-shadow) !important;
+}
+
+/* Viền chỉ vàng / chu sa mảnh tinh tế chạy sát đỉnh Header */
+.site-header.qah-header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--qah-red) 22%,
+    var(--qah-gold) 50%,
+    var(--qah-red) 78%,
+    transparent 100%
+  );
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+.qah-navbar {
+  max-width: var(--qah-max-width, 1340px);
+  margin: 0 auto;
+  padding: 0 var(--space-5, 20px);
+  height: var(--qah-header-height, 60px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4, 16px);
+}
+
+/* 3.1 Cụm Thương Hiệu Quần Anh Hội (.qah-navbar__left) */
+.qah-navbar__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2, 10px);
+  padding: 4px 8px 4px 4px;
+  border-radius: var(--radius-sm, 10px);
+  transition:
+    opacity var(--duration-fast, 150ms) var(--ease-standard, ease),
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+.qah-navbar__brand:hover {
+  transform: translateY(-1px);
+}
+
+.qah-navbar__emblem {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-sm, 10px);
+  background: radial-gradient(circle at 35% 30%, var(--qah-gold-soft), var(--qah-red-soft));
+  border: 1px solid var(--qah-border-solid);
+  box-shadow: inset 0 1px 0 rgba(255, 253, 245, 0.18);
+  font-size: 1.35rem;
+  filter: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.qah-navbar__brand-title,
+:root[data-theme="dark"] .qah-navbar__brand-title {
+  font-family: var(--font-display, 'Playfair Display', Georgia, serif);
+  font-size: 1.15rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  color: var(--qah-text-highlight);
+  transition: color var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+.qah-navbar__brand-sub,
+:root[data-theme="dark"] .qah-navbar__brand-sub {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.72rem;
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: 0.03em;
+  color: var(--qah-text-muted);
+  transition: color var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+/* 3.2 Cụm Tab Điều Hướng Hàn Lâm (.qah-nav-tabs) */
+.qah-nav-tabs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1-5, 6px);
+  padding: 3px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--qah-surface-inset);
+  border: 1px solid var(--qah-border-subtle);
+}
+
+.qah-nav-tab,
+.sub-navbar__item > a,
+.sub-navbar__link,
+:root[data-theme="dark"] .qah-nav-tab,
+:root[data-theme="dark"] .sub-navbar__item > a,
+:root[data-theme="dark"] .sub-navbar__link {
+  min-height: 40px;
+  min-width: 44px;
+  padding: 6px 15px;
+  border-radius: var(--radius-pill, 9999px);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--qah-text-muted);
+  background-color: transparent;
+  border: 1px solid transparent;
+  touch-action: manipulation;
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+.qah-nav-label {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.qah-nav-tab:hover,
+.sub-navbar__item > a:hover,
+.sub-navbar__link:hover,
+:root[data-theme="dark"] .qah-nav-tab:hover,
+:root[data-theme="dark"] .sub-navbar__item > a:hover,
+:root[data-theme="dark"] .sub-navbar__link:hover {
+  color: var(--qah-text-main);
+  background-color: var(--qah-tab-hover-bg);
+  border-color: var(--qah-border);
+  transform: translateY(-1px);
+}
+
+.sub-navbar__item.active > a,
+.sub-navbar__item.active > .qah-nav-tab,
+.sub-navbar__item.is-open > .sub-navbar__link,
+:root[data-theme="dark"] .sub-navbar__item.active > a,
+:root[data-theme="dark"] .sub-navbar__item.active > .qah-nav-tab,
+:root[data-theme="dark"] .sub-navbar__item.is-open > .sub-navbar__link {
+  color: var(--qah-tab-active-text);
+  background-color: var(--qah-tab-active-bg);
+  border-color: var(--qah-tab-active-border);
+  box-shadow: var(--qah-tab-active-shadow);
+  font-weight: 700;
+}
+
+.arrow-down {
+  color: var(--qah-gold);
+  transition: transform var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+/* 3.3 Menu thả xuống của Sảnh Chính & Tài Liệu (.sub-navbar__dropdown) */
+.sub-navbar__dropdown,
+:root[data-theme="dark"] .sub-navbar__dropdown {
+  top: calc(100% + 8px);
+  background-color: var(--qah-dropdown-bg);
+  border: 1.5px solid var(--qah-border-solid);
+  border-radius: var(--radius-md, 14px);
+  box-shadow: var(--qah-shadow-hover);
+  padding: var(--space-2, 8px);
+  min-width: 232px;
+  z-index: var(--z-popover, 1200);
+  transition:
+    opacity var(--duration-fast, 150ms) var(--ease-standard, ease),
+    transform var(--duration-fast, 150ms) var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)),
+    visibility var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+.sub-navbar__dropdown li a,
+:root[data-theme="dark"] .sub-navbar__dropdown li a {
+  padding: 10px 14px;
+  border-radius: var(--radius-xs, 6px);
+  border-left: 3px solid transparent;
+  color: var(--qah-text-main);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition:
+    color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+.sub-navbar__dropdown li a:hover,
+.sub-navbar__dropdown li a:focus-visible,
+:root[data-theme="dark"] .sub-navbar__dropdown li a:hover,
+:root[data-theme="dark"] .sub-navbar__dropdown li a:focus-visible {
+  background-color: var(--qah-tab-hover-bg);
+  color: var(--qah-text-highlight);
+  border-left-color: var(--qah-tab-active-border);
+  transform: translateX(3px);
+}
+
+/* 3.4 Cụm Nút Phải: Nhạc Nền, Đổi Giao Diện & Tài Khoản (.qah-navbar__right) */
+.qah-icon-btn,
+.qah-icon-btn.theme-toggle,
+:root[data-theme="dark"] .qah-icon-btn,
+:root[data-theme="dark"] .qah-icon-btn.theme-toggle {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  min-height: 42px;
+  padding: 0;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--qah-surface-subtle);
+  border: 1.5px solid var(--qah-border);
+  color: var(--qah-text-highlight);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: manipulation;
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+.qah-icon-btn:hover,
+.qah-icon-btn.theme-toggle:hover,
+:root[data-theme="dark"] .qah-icon-btn:hover,
+:root[data-theme="dark"] .qah-icon-btn.theme-toggle:hover {
+  background-color: var(--qah-tab-active-bg);
+  border-color: var(--qah-border-solid);
+  color: var(--qah-text-highlight);
+  transform: translateY(-1px);
+  box-shadow: var(--qah-tab-active-shadow);
+}
+
+.qah-icon-btn:active,
+.qah-icon-btn.theme-toggle:active {
+  transform: scale(0.94);
+}
+
+#theme-toggle #theme-toggle-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  line-height: 1;
+}
+
+/* Gỡ bỏ mã màu xám Facebook !important trên Widget Tài Khoản (site-account.js) */
+.site-account-widget {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif) !important;
+}
+
+.site-account-trigger,
+:root[data-theme="dark"] .site-account-trigger,
+body.theme-muc-co .site-account-trigger,
+body.theme-truc-thu .site-account-trigger {
+  min-height: 42px !important;
+  min-width: 42px !important;
+  padding: 4px 12px !important;
+  border-radius: var(--radius-pill, 9999px) !important;
+  border: 1.5px solid var(--qah-border) !important;
+  background-image: none !important;
+  background-color: var(--qah-surface-subtle) !important;
+  color: var(--qah-text-main) !important;
+  box-shadow: none !important;
+  touch-action: manipulation !important;
+  transition:
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard, ease),
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease) !important;
+}
+
+.site-account-trigger:hover,
+.site-account-trigger:focus-visible,
+:root[data-theme="dark"] .site-account-trigger:hover,
+:root[data-theme="dark"] .site-account-trigger:focus-visible {
+  background-color: var(--qah-tab-active-bg) !important;
+  border-color: var(--qah-border-solid) !important;
+  outline: 2px solid var(--dcls-focus-ring, var(--qah-gold)) !important;
+  outline-offset: 2px !important;
+}
+
+.site-account-popover,
+:root[data-theme="dark"] .site-account-popover,
+body.theme-muc-co .site-account-popover,
+body.theme-truc-thu .site-account-popover {
+  background-image: none !important;
+  background-color: var(--qah-dropdown-bg) !important;
+  border: 1.5px solid var(--qah-border-solid) !important;
+  color: var(--qah-text-main) !important;
+  border-radius: var(--radius-md, 14px) !important;
+  box-shadow: var(--qah-shadow-hover) !important;
+  z-index: var(--z-popover, 1200) !important;
+}
+
+.site-account-popover strong,
+:root[data-theme="dark"] .site-account-popover strong {
+  color: var(--qah-text-highlight) !important;
+}
+
+.site-account-action,
+:root[data-theme="dark"] .site-account-action {
+  background-image: none !important;
+  background-color: var(--qah-surface-subtle) !important;
+  border: 1px solid var(--qah-border) !important;
+  color: var(--qah-text-main) !important;
+  transition:
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    color var(--duration-fast, 150ms) var(--ease-standard, ease) !important;
+}
+
+.site-account-action:hover,
+:root[data-theme="dark"] .site-account-action:hover {
+  background-color: var(--qah-tab-active-bg) !important;
+  border-color: var(--qah-border-solid) !important;
+  color: var(--qah-text-highlight) !important;
+}
+
+/* ==========================================================================
+   4. ĐIỆN LUẬN SỬ HOÀNG GIA (#forum-hero & #forum-honor-roll) (T0854–T0856)
+   Lưu ý: Tuyệt đối KHÔNG ghi đè thuộc tính display để bảo toàn cơ chế ẩn/hiện
+   quản trị viên capNhatHienThiForumHero() trong quan-anh-hoi.html.
+   ========================================================================== */
+.forum-hero {
+  position: relative;
+  background:
+    radial-gradient(ellipse 75% 65% at 50% 18%, rgba(212, 175, 55, 0.16) 0%, transparent 70%),
+    linear-gradient(135deg, #1B0F0A 0%, #341710 50%, #140B08 100%);
+  border-bottom: 2px solid var(--dcls-gold, #D4AF37);
+  box-shadow: inset 0 -1px 0 rgba(245, 215, 127, 0.24), 0 8px 28px rgba(18, 10, 6, 0.28);
+  color: #F8EFE0;
+  padding: var(--space-10, 40px) var(--space-6, 24px) var(--space-8, 32px);
+}
+
+:root[data-theme="truc-thu"] .forum-hero,
+:root[data-theme="light"] .forum-hero,
+body.theme-truc-thu .forum-hero {
+  background:
+    radial-gradient(ellipse 75% 65% at 50% 18%, rgba(212, 175, 55, 0.22) 0%, transparent 70%),
+    linear-gradient(135deg, #2D160E 0%, #4A1F14 50%, #24110B 100%);
+  border-bottom: 2.5px solid #C4A466;
+  box-shadow: 0 8px 24px rgba(60, 32, 14, 0.16);
+}
+
+.forum-hero__inner {
+  max-width: 960px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.forum-hero__badge {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: var(--tracking-royal, 0.1em);
+  color: #F5D77F;
+  border: 1px solid rgba(212, 175, 55, 0.62);
+  background-color: rgba(24, 13, 9, 0.72);
+  padding: 5px 18px;
+  border-radius: var(--radius-pill, 9999px);
+  margin-bottom: var(--space-3, 12px);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+.forum-hero__title {
+  font-family: var(--font-display, 'Playfair Display', Georgia, serif);
+  font-size: clamp(1.95rem, 4.2vw, 2.85rem);
+  font-weight: 900;
+  color: #FFF4CC;
+  letter-spacing: 0.03em;
+  text-shadow: 0 3px 14px rgba(0, 0, 0, 0.82), 0 0 24px rgba(212, 175, 55, 0.32);
+  margin-bottom: var(--space-3, 12px);
+}
+
+.forum-hero__desc {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: 1rem;
+  color: #EADBC4;
+  max-width: 68ch;
+  margin: 0 auto var(--space-5, 20px);
+  line-height: 1.72;
+}
+
+.forum-stats-bar {
+  gap: var(--space-4, 16px);
+  margin-top: var(--space-4, 16px);
+}
+
+.stat-badge {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  background-color: rgba(20, 12, 8, 0.72);
+  border: 1px solid rgba(212, 175, 55, 0.42);
+  border-radius: var(--radius-sm, 10px);
+  padding: 8px 16px;
+  font-size: 0.85rem;
+  color: #F4ECD8;
+  box-shadow: inset 0 1px 0 rgba(245, 215, 127, 0.12);
+}
+
+.stat-badge strong {
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  color: #F5D77F;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.forum-honor-roll {
+  margin-top: var(--space-6, 24px);
+  background-color: rgba(22, 13, 9, 0.78);
+  border: 1.5px solid rgba(212, 175, 55, 0.55);
+  border-radius: var(--radius-lg, 20px);
+  padding: var(--space-5, 20px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(245, 215, 127, 0.14);
+}
+
+.honor-roll-title {
+  font-family: var(--font-display, 'Playfair Display', Georgia, serif);
+  color: #F5D77F;
+  letter-spacing: 0.12em;
+}
+
+.honor-card {
+  background-color: rgba(34, 21, 15, 0.88);
+  border: 1px solid rgba(212, 175, 55, 0.32);
+  border-radius: var(--radius-sm, 10px);
+  padding: 12px 16px;
+  transition:
+    transform var(--duration-normal, 250ms) var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)),
+    background-color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    border-color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    box-shadow var(--duration-normal, 250ms) var(--ease-standard, ease);
+}
+
+.honor-card:hover {
+  border-color: #F5D77F;
+  background-color: rgba(48, 29, 20, 0.96);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(212, 175, 55, 0.22);
+}
+
+.honor-card--first {
+  border-color: rgba(245, 215, 127, 0.68);
+  background: linear-gradient(135deg, rgba(64, 33, 18, 0.92) 0%, rgba(34, 20, 14, 0.90) 100%);
+}
+
+.honor-role {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  color: #D7C3A7;
+}
+
+/* ==========================================================================
+   5. KHUNG BỐ CỤC 3 CỘT HÀN LÂM VIỆN & SIDEBAR SANG TRỌNG (T0857–T0860)
+   Bảo toàn cấu trúc .qah-layout-container (260px | minmax(0,1fr) | 300px)
+   ========================================================================== */
+.qah-page-wrapper {
+  width: 100%;
+  min-height: calc(100vh - var(--qah-header-height, 60px));
+  min-height: calc(100dvh - var(--qah-header-height, 60px));
+}
+
+.qah-layout-container {
+  max-width: var(--qah-max-width, 1340px);
+  margin: var(--space-6, 24px) auto var(--space-16, 64px);
+  padding: 0 var(--space-5, 20px);
+  display: grid;
+  grid-template-columns:
+    var(--qah-sidebar-left-width, 260px)
+    minmax(0, 1fr)
+    var(--qah-sidebar-right-width, 300px);
+  gap: var(--qah-col-gap, 24px);
+  align-items: start;
+}
+
+.qah-sidebar {
+  position: sticky;
+  top: calc(var(--qah-header-height, 60px) + var(--space-4, 16px));
+  max-height: calc(100vh - var(--qah-header-height, 60px) - var(--space-8, 32px));
+  max-height: calc(100dvh - var(--qah-header-height, 60px) - var(--space-8, 32px));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+  gap: var(--space-4, 16px);
+}
+
+/* Thẻ Sidebar Hàn Lâm (.qah-side-card) */
+.qah-side-card,
+:root[data-theme="dark"] .qah-side-card {
+  position: relative;
+  background-color: var(--qah-card-bg);
+  border: 1px solid var(--qah-border);
+  border-radius: var(--qah-radius, 14px);
+  box-shadow: var(--qah-shadow);
+  padding: 18px;
+  overflow: hidden;
+  transition:
+    background-color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    border-color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    box-shadow var(--duration-normal, 250ms) var(--ease-standard, ease);
+}
+
+/* Đường viền triện mảnh đầu mỗi thẻ Sidebar */
+.qah-side-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 16px;
+  right: 16px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--qah-border-solid), transparent);
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.qah-side-card:hover {
+  border-color: var(--qah-border-solid);
+  box-shadow: var(--qah-shadow-hover);
+}
+
+.qah-side-card__header {
+  border-bottom: 1px solid var(--qah-border);
+  padding-bottom: 10px;
+  margin-bottom: 4px;
+}
+
+.qah-side-card__title,
+:root[data-theme="dark"] .qah-side-card__title {
+  font-family: var(--font-display, 'Playfair Display', Georgia, serif);
+  font-size: 0.94rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--qah-text-highlight);
+}
+
+/* 5.1 Thẻ Hồ Sơ Sĩ Tử & Phẩm Hàm (Cột Trái) */
+.qah-profile-avatar-wrap {
+  border: 2px solid var(--qah-gold);
+  background: linear-gradient(135deg, var(--qah-red) 0%, #3B120C 100%);
+  box-shadow: var(--qah-shadow);
+}
+
+.qah-profile-name,
+:root[data-theme="dark"] .qah-profile-name {
+  font-family: var(--font-display, 'Playfair Display', Georgia, serif);
+  color: var(--qah-text-highlight);
+}
+
+.qah-profile-rank {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  letter-spacing: 0.02em;
+}
+
+/* Bảo đảm tương phản WCAG AA trên cả nền Trúc Thư Sáng & Sơn Mài Tối */
+.rank-hien-si {
+  color: var(--qah-text-highlight);
+  background-color: var(--qah-red-soft);
+  border-color: var(--qah-border-solid);
+}
+
+:root[data-theme="dark"] .rank-hien-si,
+body.theme-muc-co .rank-hien-si {
+  color: #F5D77F;
+  background-color: rgba(212, 175, 55, 0.16);
+  border-color: rgba(212, 175, 55, 0.44);
+}
+
+.rank-quan-su {
+  color: #8B2500;
+  background-color: rgba(139, 37, 0, 0.11);
+  border-color: #8B2500;
+}
+
+:root[data-theme="dark"] .rank-quan-su,
+body.theme-muc-co .rank-quan-su {
+  color: #FFA096;
+  background-color: rgba(184, 55, 43, 0.22);
+  border-color: rgba(229, 136, 126, 0.55);
+}
+
+/* Lối tắt tiện ích Cột Trái */
+.qah-shortcut-item a,
+:root[data-theme="dark"] .qah-shortcut-item a {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--qah-text-main);
+  border: 1px solid transparent;
+  border-radius: var(--radius-xs, 6px);
+  touch-action: manipulation;
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    color var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+.qah-shortcut-item a:hover,
+:root[data-theme="dark"] .qah-shortcut-item a:hover {
+  background-color: var(--qah-tab-hover-bg);
+  border-color: var(--qah-border);
+  color: var(--qah-text-highlight);
+  transform: translateX(3px);
+}
+
+/* Thẻ Mời Đăng Nhập cho Khách */
+.qah-guest-invitation p,
+:root[data-theme="dark"] .qah-guest-invitation p {
+  color: var(--qah-text-muted);
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+
+.qah-btn-login-cta {
+  min-height: 42px;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  background: linear-gradient(135deg, #8B2500 0%, #A93226 100%);
+  border: 1.5px solid #D4AF37;
+  border-radius: var(--radius-sm, 10px);
+  color: #FFFDF9;
+  touch-action: manipulation;
+  box-shadow: 0 4px 14px rgba(139, 37, 0, 0.28);
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    opacity var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+.qah-btn-login-cta:hover {
+  background: linear-gradient(135deg, #9F2B04 0%, #BD3B2E 100%);
+  border-color: #F5D77F;
+  color: #FFFFFF;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(139, 37, 0, 0.38);
+}
+
+/* 5.2 Danh Sách Chủ Đề Đàm Luận (#qah-topics-menu) */
+.qah-topic-btn,
+:root[data-theme="dark"] .qah-topic-btn {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.83rem;
+  font-weight: 500;
+  color: var(--qah-text-main);
+  padding: 8px 11px;
+  border-radius: var(--radius-xs, 6px);
+  border: 1px solid transparent;
+  touch-action: manipulation;
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+.qah-topic-btn:hover,
+:root[data-theme="dark"] .qah-topic-btn:hover {
+  background-color: var(--qah-tab-hover-bg);
+  color: var(--qah-text-highlight);
+  border-color: var(--qah-border);
+  transform: translateX(3px);
+}
+
+.qah-topic-btn.active,
+:root[data-theme="dark"] .qah-topic-btn.active {
+  background-color: var(--qah-tab-active-bg);
+  color: var(--qah-tab-active-text);
+  border-color: var(--qah-tab-active-border);
+  font-weight: 700;
+  box-shadow: var(--qah-tab-active-shadow);
+}
+
+/* 5.3 Cột Phải: Thảo Luận Sôi Nổi, Quy Tắc Đàm Đạo & Tài Nguyên Sử Học */
+.qah-trending-item {
+  padding: 10px 12px;
+  border-radius: var(--radius-sm, 10px);
+  background-color: var(--qah-surface-inset);
+  border: 1px solid var(--qah-border);
+  touch-action: manipulation;
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+.qah-trending-item:hover {
+  background-color: var(--qah-tab-hover-bg);
+  border-color: var(--qah-border-solid);
+  transform: translateY(-1px);
+  box-shadow: var(--qah-shadow);
+}
+
+.qah-trending-topic,
+:root[data-theme="dark"] .qah-trending-topic {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-weight: 700;
+  font-size: 0.86rem;
+  color: var(--qah-text-highlight);
+}
+
+.qah-trending-stats,
+:root[data-theme="dark"] .qah-trending-stats {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.74rem;
+  color: var(--qah-text-muted);
+  margin-top: 4px;
+}
+
+.qah-guidelines-list,
+:root[data-theme="dark"] .qah-guidelines-list {
+  color: var(--qah-text-main);
+  line-height: 1.58;
+}
+
+.qah-guideline-item strong,
+:root[data-theme="dark"] .qah-guideline-item strong {
+  color: var(--qah-text-highlight);
+}
+
+.qah-help-link,
+:root[data-theme="dark"] .qah-help-link {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.83rem;
+  font-weight: 500;
+  color: var(--qah-text-muted);
+  padding: 7px 10px;
+  border-radius: var(--radius-xs, 6px);
+  border: 1px solid transparent;
+  touch-action: manipulation;
+  transition:
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+.qah-help-link:hover,
+:root[data-theme="dark"] .qah-help-link:hover {
+  color: var(--qah-text-highlight);
+  background-color: var(--qah-tab-hover-bg);
+  border-color: var(--qah-border);
+  transform: translateX(2px);
+}
+
+/* Chân trang Diễn Đàn (.forum-footer) */
+.forum-footer {
+  background-color: var(--qah-card-bg);
+  border-top: 1.5px solid var(--qah-border);
+  color: var(--qah-text-muted);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+}
+
+.forum-footer a {
+  color: var(--qah-text-highlight);
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   6. CẦU NỐI TƯƠNG THÍCH NỘI DUNG BẢNG TIN (KHÔNG DÙNG !important)
+   Khử toàn bộ mã xám #242526 / #3A3B3C / #383A3C nội tuyến dòng 3014–3468,
+   nhưng giữ nguyên độ ưu tiên mềm để A42–A44 tùy biến chuyên sâu không xung đột.
+   ========================================================================== */
+:root[data-theme="dark"] .scroll-composer,
+:root[data-theme="dark"] .scroll-post-card,
+:root[data-theme="dark"] .qah-composer-collapsed,
+:root[data-theme="dark"] .feed-controls-bar,
+:root[data-theme="dark"] .empty-feed-state,
+:root[data-theme="dark"] .loading-state,
+:root[data-theme="dark"] .admin-reports-panel,
+:root[data-theme="dark"] .forum-report-dialog {
+  background-color: var(--qah-card-bg);
+  color: var(--qah-text-main);
+  border-color: var(--qah-border);
+  box-shadow: var(--qah-shadow);
+}
+
+:root[data-theme="dark"] .qah-composer-collapsed__input-btn,
+:root[data-theme="dark"] .composer-author-input,
+:root[data-theme="dark"] .composer-topic-select,
+:root[data-theme="dark"] .composer-custom-topic-input,
+:root[data-theme="dark"] .composer-textarea,
+:root[data-theme="dark"] .composer-hashtags-input,
+:root[data-theme="dark"] .composer-hashtags-row,
+:root[data-theme="dark"] .composer-fact-chips,
+:root[data-theme="dark"] .fact-chip-btn,
+:root[data-theme="dark"] .viewer-topic-select,
+:root[data-theme="dark"] .btn-shuffle-feed,
+:root[data-theme="dark"] .post-category-tag,
+:root[data-theme="dark"] .feed-filter-btn,
+:root[data-theme="dark"] .btn-media-picker,
+:root[data-theme="dark"] .comment-input-wrap,
+:root[data-theme="dark"] .comment-bubble,
+:root[data-theme="dark"] .comment-item,
+:root[data-theme="dark"] .qah-post-menu-dropdown,
+:root[data-theme="dark"] .admin-report-card,
+:root[data-theme="dark"] .admin-trash-card,
+:root[data-theme="dark"] .report-dialog-form select,
+:root[data-theme="dark"] .report-dialog-form textarea {
+  background-color: var(--qah-card-bg-elevated);
+  color: var(--qah-text-main);
+  border-color: var(--qah-border);
+}
+
+:root[data-theme="dark"] .comments-drawer {
+  background-color: var(--qah-surface-inset);
+  border-color: var(--qah-border);
+}
+
+:root[data-theme="dark"] .composer-title,
+:root[data-theme="dark"] .feed-heading,
+:root[data-theme="dark"] .post-author-name,
+:root[data-theme="dark"] .comment-author-name,
+:root[data-theme="dark"] .viewer-topic-label,
+:root[data-theme="dark"] .qah-highlight-topics__heading {
+  color: var(--qah-text-highlight);
+}
+
+:root[data-theme="dark"] .post-body-content,
+:root[data-theme="dark"] .comment-text {
+  color: var(--qah-text-main);
+}
+
+:root[data-theme="dark"] .post-time-line,
+:root[data-theme="dark"] .comment-time,
+:root[data-theme="dark"] .viewer-feed-stats {
+  color: var(--qah-text-muted);
+}
+
+/* ==========================================================================
+   7. CHUẨN TIẾP CẬN WCAG 2.2 AA: FOCUS-VISIBLE, COARSE POINTER & REDUCED MOTION
+   ========================================================================== */
+.qah-navbar__brand:focus-visible,
+.qah-nav-tab:focus-visible,
+.sub-navbar__link:focus-visible,
+.sub-navbar__dropdown li a:focus-visible,
+.qah-icon-btn:focus-visible,
+#theme-toggle:focus-visible,
+.qah-shortcut-item a:focus-visible,
+.qah-btn-login-cta:focus-visible,
+.qah-topic-btn:focus-visible,
+.qah-trending-item:focus-visible,
+.qah-help-link:focus-visible,
+.forum-footer a:focus-visible {
+  outline: var(--dcls-focus-ring-width, 2px) solid var(--dcls-focus-ring, var(--qah-gold));
+  outline-offset: var(--dcls-focus-ring-offset, 2px);
+}
+
+/* Mọi nút, chip, tab tương tác đạt chuẩn >= 44px trên màn hình cảm ứng */
+@media (pointer: coarse) {
+  .qah-nav-tab,
+  .sub-navbar__item > a,
+  .sub-navbar__link,
+  .sub-navbar__dropdown li a,
+  .qah-icon-btn,
+  .qah-icon-btn.theme-toggle,
+  #btn-toggle-music,
+  #theme-toggle,
+  .site-account-trigger,
+  .qah-shortcut-item a,
+  .qah-btn-login-cta,
+  .qah-topic-btn,
+  .qah-trending-item,
+  .qah-help-link,
+  .feed-filter-btn,
+  .fact-chip-btn,
+  .btn-media-picker,
+  .btn-shuffle-feed {
+    min-height: var(--dcls-touch-target, 44px) !important;
+    touch-action: manipulation;
+  }
+
+  .qah-icon-btn,
+  .qah-icon-btn.theme-toggle,
+  #btn-toggle-music,
+  #theme-toggle {
+    min-width: var(--dcls-touch-target, 44px) !important;
+  }
+}
+
+@media (max-width: 600px) {
+  :root {
+    --qah-header-height: 56px;
+  }
+
+  .qah-nav-tabs {
+    padding: 2px;
+    background-color: transparent;
+    border-color: transparent;
+  }
+}
+
+/* Tôn trọng tuyệt đối @media (prefers-reduced-motion: reduce) */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  .forum-hero-canvas {
+    display: none !important;
+  }
+
+  .site-header.qah-header,
+  .qah-navbar__brand,
+  .qah-nav-tab,
+  .sub-navbar__link,
+  .sub-navbar__dropdown,
+  .sub-navbar__dropdown li a,
+  .arrow-down,
+  .qah-icon-btn,
+  .site-account-trigger,
+  .honor-card,
+  .qah-side-card,
+  .qah-shortcut-item a,
+  .qah-btn-login-cta,
+  .qah-topic-btn,
+  .qah-trending-item,
+  .qah-help-link,
+  .toast-box {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    transform: none !important;
+  }
+}

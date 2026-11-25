@@ -1,0 +1,2119 @@
+@charset "UTF-8";
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — SẢNH GAME & SA BÀN CAMPAIGN HUB STYLESHEET
+   File        : ui-pages/sanh-game-hub.css
+   Agent ID    : A31 (Chuyên gia Thiết kế & Kỹ sư Phần mềm Giao diện)
+   Mục Chính   : 4 (Quản lý bởi Tổng Công Trình Sư LEAD-04)
+   Task Range  : T0631-T0651
+   Mô tả       :
+     - [T0631-T0633] Cầu nối biến CSS cục bộ (--nen-den, --vang-dong, --do-ba-trau,
+       --chu-sang...) sang hệ Design Tokens --dcls-* có fallback an toàn; đồng bộ
+       hoàn hảo Sơn Mài Hoàng Kim (:root[data-theme="dark"]) & Trúc Thư Giấy Điệp
+       (:root[data-theme="truc-thu"] / body.theme-truc-thu), giữ tương phản chiến
+       trường kịch tính cho #particle-canvas & #vn-scene.
+     - [T0634-T0636] Nâng cấp .game-header cao chuẩn 52px kính mờ (Enterprise
+       Glass Topbar, --z-navbar: 800) kèm nút Tìm nhanh Ctrl+K & Đổi giao diện.
+     - [T0637-T0640] Thẻ .lobby-card chuẩn game chiến thuật AAA (Total War: Three
+       Kingdoms style), khung viền kép Hoàng Kim & 4 góc họa tiết Hồi Văn Đông Sơn.
+     - [T0641-T0644] Dải chuyển đổi nhanh 6 chiến dịch thuộc hệ sinh thái Sa Bàn
+       ngay tại sảnh chờ (.sgh-campaign-switcher) kèm gợi ý danh xưng Chủ tướng.
+     - [T0645-T0648] Nâng cấp #game-screen, #top-hud, thẻ quyết sách .vn-choice-btn
+       & .postwar-card gắn phím tắt số [1]..[9], huy hiệu biến thiên tài nguyên và
+       ép buộc font-variant-numeric: tabular-nums toàn diện.
+     - [T0649-T0651] Đồng bộ 3 hộp thoại #modal-leaderboard, #modal-inventory,
+       #modal-item-reward chuẩn A11y, overscroll-behavior: contain, bảng xếp hạng
+       thích ứng @container, thanh cuộn chuẩn @supports not (scrollbar-color: auto),
+       chỉ định rõ thuộc tính chuyển động, cảm ứng >= 44px & tôn trọng prefers-reduced-motion.
+   ========================================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap");
+
+/* ==========================================================================
+   0. CẦU NỐI DESIGN TOKENS & CHẾ ĐỘ KÉP (T0631–T0633)
+   Ghi đè an toàn khối :root nội tuyến của sanh-game.html để đồng bộ --dcls-*
+   ========================================================================== */
+:root,
+:root[data-theme="dark"],
+body.theme-muc-co {
+  color-scheme: dark;
+
+  /* Phông chữ 4 vai trò chuẩn hệ thống */
+  --sgh-font-display:   var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  --sgh-font-editorial: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  --sgh-font-ui:        var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  --sgh-font-mono:      var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+
+  /* Bề mặt Sơn Mài Hoàng Kim */
+  --sgh-bg-canvas:        var(--dcls-bg-canvas, #0F0B09);
+  --sgh-surface-1:        var(--dcls-surface-1, #18120E);
+  --sgh-surface-2:        var(--dcls-surface-2, #221914);
+  --sgh-surface-3:        var(--dcls-surface-3, #2C211A);
+  --sgh-surface-elevated: var(--dcls-surface-elevated, #362820);
+  --sgh-surface-glass:    var(--dcls-surface-glass, rgba(24, 18, 14, 0.84));
+  --sgh-header-glass:     rgba(20, 14, 11, 0.82);
+  --sgh-card-bg:
+    radial-gradient(120% 80% at 50% 0%, rgba(142, 36, 36, 0.20) 0%, rgba(212, 175, 55, 0.06) 44%, transparent 75%),
+    linear-gradient(165deg, rgba(38, 27, 21, 0.94) 0%, rgba(22, 16, 12, 0.97) 100%);
+  --sgh-quote-bg:         rgba(15, 11, 9, 0.68);
+  --sgh-input-bg:         rgba(16, 11, 9, 0.88);
+  --sgh-input-bg-focus:   rgba(24, 17, 13, 0.96);
+  --sgh-backdrop:         var(--dcls-backdrop, rgba(8, 5, 3, 0.80));
+
+  /* Văn bản tương phản WCAG AAA/AA */
+  --sgh-text-primary:      var(--dcls-text-primary, #F4ECD8);
+  --sgh-text-secondary:    var(--dcls-text-secondary, #C8B89E);
+  --sgh-text-muted:        var(--dcls-text-muted, #A6947C);
+  --sgh-text-accent:       var(--dcls-text-accent, #F5D77F);
+  --sgh-text-hero:         #FFF7E2;
+  --sgh-text-on-gold:      var(--dcls-text-on-gold, #1A1109);
+  --sgh-text-on-vermilion: var(--dcls-text-on-vermilion, #FFFDF9);
+
+  /* Sắc độ Hoàng Kim · Chu Sa · Ngọc Bích · Thanh Lam · Hổ Phách */
+  --sgh-gold:            var(--dcls-gold, #D4AF37);
+  --sgh-gold-bright:     var(--dcls-gold-bright, #F5D77F);
+  --sgh-gold-soft:       var(--dcls-gold-soft, rgba(212, 175, 55, 0.14));
+  --sgh-vermilion:       var(--dcls-vermilion, #8E2424);
+  --sgh-vermilion-hover: var(--dcls-vermilion-hover, #A93226);
+  --sgh-vermilion-soft:  rgba(142, 36, 36, 0.24);
+  --sgh-jade:            var(--dcls-jade, #1F7A6B);
+  --sgh-jade-text:       #7CE8BE;
+  --sgh-jade-soft:       rgba(31, 122, 107, 0.22);
+  --sgh-jade-border:     rgba(110, 231, 183, 0.45);
+  --sgh-danger-text:     #FF8585;
+  --sgh-danger-soft:     rgba(184, 55, 43, 0.22);
+  --sgh-danger-border:   rgba(242, 139, 130, 0.42);
+  --sgh-cobalt:          var(--dcls-cobalt, #2E6FA3);
+  --sgh-cobalt-text:     #8CC5F8;
+  --sgh-amber:           var(--dcls-amber, #D9822B);
+  --sgh-amber-text:      #FCD34D;
+
+  /* Viền, Khung & Đổ bóng */
+  --sgh-border-subtle:   var(--dcls-border-subtle, rgba(212, 175, 55, 0.14));
+  --sgh-border-default:  var(--dcls-border-default, rgba(212, 175, 55, 0.24));
+  --sgh-border-gold:     var(--dcls-border-gold, rgba(212, 175, 55, 0.48));
+  --sgh-border-strong:   var(--dcls-border-strong, rgba(212, 175, 55, 0.74));
+  --sgh-inner-frame:     rgba(245, 215, 127, 0.16);
+  --sgh-rim-light:       rgba(255, 243, 214, 0.14);
+  --sgh-shadow-sm:       var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.42));
+  --sgh-shadow-md:       var(--dcls-shadow-md, 0 8px 24px rgba(0, 0, 0, 0.56));
+  --sgh-shadow-lg:       var(--dcls-shadow-lg, 0 18px 48px rgba(0, 0, 0, 0.72));
+  --sgh-shadow-gold:     var(--dcls-shadow-gold, 0 8px 28px rgba(212, 175, 55, 0.22));
+  --sgh-focus-ring:      var(--dcls-gold-bright, #F5D77F);
+
+  /* Phím cơ khắc đồng & Header Modal */
+  --sgh-kbd-bg:          linear-gradient(180deg, #3A291D 0%, #211610 100%);
+  --sgh-kbd-border:      rgba(245, 215, 127, 0.52);
+  --sgh-kbd-shadow:      0 2px 0 rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 243, 214, 0.22);
+  --sgh-kbd-text:        #FFF3D6;
+  --sgh-modal-header-bg: linear-gradient(135deg, #6E1B1B 0%, #3E120E 60%, #28140F 100%);
+  --sgh-modal-header-fg: #FFF3D6;
+
+  /* Thanh cuộn chuẩn */
+  --sgh-scrollbar-thumb: rgba(212, 175, 55, 0.46);
+  --sgh-scrollbar-track: rgba(15, 11, 9, 0.65);
+
+  /* Ánh xạ ngược biến cục bộ của sanh-game.html */
+  --vang-dong:   var(--dcls-gold, #D4AF37);
+  --vang-sang:   var(--dcls-gold-bright, #F5D77F);
+  --vang-nhat:   #FFF3D6;
+  --do-ba-trau:  var(--dcls-vermilion, #8E2424);
+  --do-sang:     var(--dcls-vermilion-hover, #A93226);
+  --do-dam:      #4A0E0E;
+  --nau-den:     #241812;
+  --nau-go:      #362820;
+  --nen-toi:     var(--dcls-surface-1, #18120E);
+  --nen-den:     var(--dcls-bg-canvas, #0F0B09);
+  --giay-co:     #F4ECD8;
+  --chu-sang:    var(--dcls-text-primary, #F4ECD8);
+  --chu-phu:     var(--dcls-text-secondary, #C8B89E);
+  --xanh-ngoc:   var(--dcls-jade, #1F7A6B);
+  --bo-tron:     var(--radius-md, 14px);
+  --bong-co:     var(--dcls-shadow-lg, 0 18px 48px rgba(0, 0, 0, 0.72));
+}
+
+/* Chế độ Sáng: Trúc Thư Giấy Điệp (:root[data-theme="truc-thu"] / body.theme-truc-thu) */
+:root[data-theme="truc-thu"],
+:root[data-theme="light"],
+body.theme-truc-thu {
+  color-scheme: light;
+
+  --sgh-bg-canvas:        var(--dcls-bg-canvas, #F6F1E5);
+  --sgh-surface-1:        var(--dcls-surface-1, #FFFDF9);
+  --sgh-surface-2:        var(--dcls-surface-2, #EFE7D4);
+  --sgh-surface-3:        var(--dcls-surface-3, #E5D9BF);
+  --sgh-surface-elevated: var(--dcls-surface-elevated, #FFFFFF);
+  --sgh-surface-glass:    var(--dcls-surface-glass, rgba(246, 241, 229, 0.90));
+  --sgh-header-glass:     rgba(250, 245, 234, 0.88);
+  --sgh-card-bg:
+    radial-gradient(120% 75% at 50% 0%, rgba(154, 116, 18, 0.10) 0%, rgba(139, 37, 0, 0.04) 48%, transparent 76%),
+    linear-gradient(165deg, rgba(255, 253, 249, 0.96) 0%, rgba(242, 234, 216, 0.98) 100%);
+  --sgh-quote-bg:         rgba(239, 231, 212, 0.72);
+  --sgh-input-bg:         #FFFDF9;
+  --sgh-input-bg-focus:   #FFFFFF;
+  --sgh-backdrop:         var(--dcls-backdrop, rgba(36, 21, 11, 0.58));
+
+  --sgh-text-primary:      var(--dcls-text-primary, #24150B);
+  --sgh-text-secondary:    var(--dcls-text-secondary, #58402E);
+  --sgh-text-muted:        var(--dcls-text-muted, #6E523D);
+  --sgh-text-accent:       var(--dcls-text-accent, #8B2500);
+  --sgh-text-hero:         #24150B;
+  --sgh-text-on-gold:      var(--dcls-text-on-gold, #120A04);
+  --sgh-text-on-vermilion: var(--dcls-text-on-vermilion, #FFFDF9);
+
+  --sgh-gold:            var(--dcls-gold, #9A7412);
+  --sgh-gold-bright:     var(--dcls-gold-bright, #B88917);
+  --sgh-gold-soft:       var(--dcls-gold-soft, rgba(154, 116, 18, 0.12));
+  --sgh-vermilion:       var(--dcls-vermilion, #8B2500);
+  --sgh-vermilion-hover: var(--dcls-vermilion-hover, #A93226);
+  --sgh-vermilion-soft:  rgba(139, 37, 0, 0.10);
+  --sgh-jade:            var(--dcls-jade, #196F3D);
+  --sgh-jade-text:       #145A32;
+  --sgh-jade-soft:       rgba(25, 111, 61, 0.11);
+  --sgh-jade-border:     rgba(25, 111, 61, 0.36);
+  --sgh-danger-text:     #9B1C1C;
+  --sgh-danger-soft:     rgba(155, 28, 28, 0.10);
+  --sgh-danger-border:   rgba(155, 28, 28, 0.34);
+  --sgh-cobalt:          var(--dcls-cobalt, #1A5276);
+  --sgh-cobalt-text:     #154360;
+  --sgh-amber:           var(--dcls-amber, #B45309);
+  --sgh-amber-text:      #92400E;
+
+  --sgh-border-subtle:   var(--dcls-border-subtle, #E6DAC3);
+  --sgh-border-default:  var(--dcls-border-default, #D8C7A8);
+  --sgh-border-gold:     var(--dcls-border-gold, #C4A466);
+  --sgh-border-strong:   var(--dcls-border-strong, #9A7412);
+  --sgh-inner-frame:     rgba(154, 116, 18, 0.22);
+  --sgh-rim-light:       rgba(255, 255, 255, 0.75);
+  --sgh-shadow-sm:       var(--dcls-shadow-sm, 0 2px 8px rgba(60, 32, 14, 0.06));
+  --sgh-shadow-md:       var(--dcls-shadow-md, 0 6px 20px rgba(60, 32, 14, 0.10));
+  --sgh-shadow-lg:       var(--dcls-shadow-lg, 0 16px 40px rgba(60, 32, 14, 0.16));
+  --sgh-shadow-gold:     var(--dcls-shadow-gold, 0 6px 22px rgba(139, 37, 0, 0.12));
+  --sgh-focus-ring:      var(--dcls-vermilion, #8B2500);
+
+  --sgh-kbd-bg:          linear-gradient(180deg, #FFFDF9 0%, #EAE0C8 100%);
+  --sgh-kbd-border:      #B89758;
+  --sgh-kbd-shadow:      0 2px 0 rgba(99, 80, 56, 0.28), inset 0 1px 0 #FFFFFF;
+  --sgh-kbd-text:        #24150B;
+  --sgh-modal-header-bg: linear-gradient(135deg, #8B2500 0%, #681B08 65%, #4E1508 100%);
+  --sgh-modal-header-fg: #FFFDF9;
+
+  --sgh-scrollbar-thumb: rgba(154, 116, 18, 0.48);
+  --sgh-scrollbar-track: rgba(229, 217, 191, 0.65);
+
+  /* Ánh xạ ngược biến cục bộ cho Trúc Thư Giấy Điệp */
+  --vang-dong:   var(--dcls-gold, #9A7412);
+  --vang-sang:   var(--dcls-vermilion, #8B2500);
+  --vang-nhat:   #24150B;
+  --do-ba-trau:  var(--dcls-vermilion, #8B2500);
+  --do-sang:     var(--dcls-vermilion-hover, #A93226);
+  --do-dam:      #541212;
+  --nau-den:     #24150B;
+  --nau-go:      #58402E;
+  --nen-toi:     var(--dcls-surface-2, #EFE7D4);
+  --nen-den:     var(--dcls-bg-canvas, #F6F1E5);
+  --giay-co:     var(--dcls-bg-canvas, #F6F1E5);
+  --chu-sang:    var(--dcls-text-primary, #24150B);
+  --chu-phu:     var(--dcls-text-secondary, #58402E);
+  --xanh-ngoc:   var(--dcls-jade, #196F3D);
+}
+
+/* ==========================================================================
+   1. NỀN TẢNG TRANG, SCROLLBAR & NATIVE DIALOG CONTAINMENT (T0631–T0633)
+   ========================================================================== */
+html {
+  scrollbar-color: var(--sgh-scrollbar-thumb) var(--sgh-scrollbar-track);
+}
+
+html body {
+  font-family: var(--sgh-font-editorial);
+  background-color: var(--sgh-bg-canvas);
+  color: var(--sgh-text-primary);
+  line-height: 1.6;
+}
+
+/* Cho phép bôi đen trích dẫn văn học - lịch sử trong khi giữ nút bấm gọn gàng */
+html body .lobby-quote,
+html body .vn-text-content,
+html body .postwar-quote,
+html body .vn-endgame__message,
+html body .reward-desc {
+  user-select: text;
+}
+
+/* Chuẩn hóa lớp nền & #particle-canvas theo thang --z-canvas: 1, không dùng transition: all */
+html body .game-canvas-bg {
+  z-index: 0;
+  transition: opacity 0.8s var(--ease-standard, ease);
+}
+
+/* Ở chế độ Trúc Thư Sáng: phủ lớp lụa giấy điệp thanh nhã lên nền trang ngoài,
+   nhưng vẫn giữ #particle-canvas (z-index: 1) hiển thị hạt bụi vàng tinh tế */
+:root[data-theme="truc-thu"] body .game-canvas-bg,
+:root[data-theme="light"] body .game-canvas-bg,
+body.theme-truc-thu .game-canvas-bg {
+  background-color: var(--sgh-bg-canvas);
+  background-image:
+    radial-gradient(ellipse at 50% 12%, rgba(154, 116, 18, 0.16) 0%, transparent 62%),
+    radial-gradient(circle at 14% 86%, rgba(139, 37, 0, 0.08) 0%, transparent 52%),
+    linear-gradient(180deg, rgba(246, 241, 229, 0.90) 0%, rgba(239, 231, 212, 0.95) 100%),
+    url('../anh-nen2.jpg');
+}
+
+:root[data-theme="truc-thu"] body .game-canvas-bg::after,
+:root[data-theme="light"] body .game-canvas-bg::after,
+body.theme-truc-thu .game-canvas-bg::after {
+  background: radial-gradient(ellipse at center, transparent 42%, rgba(216, 199, 168, 0.55) 100%);
+}
+
+html body #particle-canvas {
+  z-index: var(--z-canvas, 1);
+  pointer-events: none;
+}
+
+/* Chặn cuộn nền cho mọi <dialog:modal> theo chuẩn Modern Web Guidance */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Focus ring chuẩn WCAG 2.2 AA rõ nét cho mọi nút & liên kết */
+html body :is(a, button, input, [role="button"], [tabindex="0"]):focus-visible {
+  outline: var(--dcls-focus-ring-width, 2px) solid var(--sgh-focus-ring);
+  outline-offset: var(--dcls-focus-ring-offset, 2px);
+}
+
+/* Bọc toàn bộ ::-webkit-scrollbar trong @supports not (scrollbar-color: auto) */
+.modal-body,
+.sgh-table-scroll,
+.sgh-campaign-rail {
+  scrollbar-width: thin;
+  scrollbar-color: var(--sgh-scrollbar-thumb) var(--sgh-scrollbar-track);
+}
+
+@supports not (scrollbar-color: auto) {
+  .modal-body,
+  .sgh-table-scroll,
+  .sgh-campaign-rail {
+    scrollbar-width: auto;
+  }
+
+  .modal-body::-webkit-scrollbar,
+  .sgh-table-scroll::-webkit-scrollbar,
+  .sgh-campaign-rail::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  .modal-body::-webkit-scrollbar-track,
+  .sgh-table-scroll::-webkit-scrollbar-track,
+  .sgh-campaign-rail::-webkit-scrollbar-track {
+    background: var(--sgh-scrollbar-track);
+    border-radius: 4px;
+  }
+
+  .modal-body::-webkit-scrollbar-thumb,
+  .sgh-table-scroll::-webkit-scrollbar-thumb,
+  .sgh-campaign-rail::-webkit-scrollbar-thumb {
+    background: var(--sgh-scrollbar-thumb);
+    border-radius: 4px;
+  }
+}
+
+/* ==========================================================================
+   2. THANH HEADER KÍNH MỜ CHUẨN 52PX (.game-header) — T0634–T0636
+   ========================================================================== */
+html body .game-header {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline: 0;
+  height: auto;
+  min-block-size: calc(52px + env(safe-area-inset-top, 0px));
+  padding-block: env(safe-area-inset-top, 0px) 0;
+  padding-inline: max(var(--space-5, 20px), env(safe-area-inset-left, 0px))
+                  max(var(--space-5, 20px), env(safe-area-inset-right, 0px));
+  z-index: var(--z-navbar, 800);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3, 12px);
+  background: var(--sgh-header-glass);
+  backdrop-filter: blur(var(--blur-md, 12px)) saturate(145%);
+  -webkit-backdrop-filter: blur(var(--blur-md, 12px)) saturate(145%);
+  border-bottom: 1px solid var(--sgh-border-gold);
+  box-shadow:
+    var(--sgh-shadow-sm),
+    inset 0 -1px 0 var(--sgh-border-subtle);
+}
+
+html body .game-header__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  min-width: 0;
+  font-family: var(--sgh-font-display);
+  font-size: clamp(0.95rem, 0.85rem + 0.35vw, 1.125rem);
+  font-weight: 800;
+  color: var(--sgh-text-accent);
+  letter-spacing: 0.05em;
+  text-shadow: none;
+}
+
+:root:not([data-theme="truc-thu"]):not([data-theme="light"]) body:not(.theme-truc-thu) .game-header__brand {
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.65);
+}
+
+html body .game-header__brand span {
+  font-family: var(--sgh-font-ui);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: var(--sgh-text-secondary);
+  border-inline-start: 1px solid var(--sgh-border-gold);
+  padding-inline-start: var(--space-2, 8px);
+}
+
+html body .game-header__actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-2, 8px);
+  flex-wrap: nowrap;
+}
+
+/* Nút điều hướng trên thanh Header 52px — Zero transition: all */
+html body .btn-header,
+html body .sgh-header-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-block-size: 36px;
+  padding: 5px 13px;
+  border-radius: var(--radius-pill, 9999px);
+  font-family: var(--sgh-font-ui);
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  color: var(--sgh-text-primary);
+  background-color: var(--sgh-surface-2);
+  border: 1px solid var(--sgh-border-gold);
+  box-shadow: inset 0 1px 0 var(--sgh-rim-light);
+  cursor: pointer;
+  touch-action: manipulation;
+  position: relative;
+  overflow: hidden;
+  white-space: nowrap;
+  transition:
+    transform 180ms var(--ease-standard, ease),
+    background-color 180ms var(--ease-standard, ease),
+    border-color 180ms var(--ease-standard, ease),
+    color 180ms var(--ease-standard, ease),
+    box-shadow 180ms var(--ease-standard, ease);
+}
+
+html body .btn-header:hover,
+html body .sgh-header-pill:hover {
+  background-color: var(--sgh-vermilion);
+  border-color: var(--sgh-gold-bright);
+  color: var(--sgh-text-on-vermilion);
+  transform: translateY(-1px);
+  box-shadow: var(--sgh-shadow-gold);
+}
+
+html body .btn-header:active,
+html body .sgh-header-pill:active {
+  transform: translateY(0);
+}
+
+html body .sgh-header-pill__kbd {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 6px;
+  border-radius: var(--radius-xs, 6px);
+  font-family: var(--sgh-font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  background: var(--sgh-gold-soft);
+  border: 1px solid var(--sgh-border-default);
+  color: var(--sgh-text-accent);
+}
+
+html body .sgh-header-pill:hover .sgh-header-pill__kbd {
+  color: var(--sgh-text-on-vermilion);
+  border-color: rgba(255, 253, 249, 0.45);
+  background: rgba(255, 253, 249, 0.14);
+}
+
+.sgh-inline-svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+
+/* ==========================================================================
+   3. SẢNH CHỜ & THẺ .lobby-card CHUẨN TOTAL WAR: THREE KINGDOMS (T0637–T0640)
+   ========================================================================== */
+html body .lobby-screen {
+  min-height: 100svh;
+  min-height: 100dvh;
+  padding: calc(52px + env(safe-area-inset-top, 0px) + var(--space-7, 28px))
+           max(var(--space-4, 16px), env(safe-area-inset-right, 0px))
+           calc(var(--space-10, 40px) + env(safe-area-inset-bottom, 0px))
+           max(var(--space-4, 16px), env(safe-area-inset-left, 0px));
+  transition:
+    opacity 320ms var(--ease-standard, ease),
+    transform 320ms var(--ease-standard, ease);
+}
+
+html body .lobby-screen.hidden {
+  display: none !important;
+}
+
+html body .lobby-card {
+  max-width: 900px;
+  width: 100%;
+  background: var(--sgh-card-bg);
+  border: 1.5px solid var(--sgh-border-gold);
+  border-radius: var(--radius-lg, 20px);
+  padding: clamp(26px, 3.6vw, 42px) clamp(20px, 3.8vw, 44px);
+  box-shadow:
+    var(--sgh-shadow-lg),
+    var(--sgh-shadow-gold),
+    inset 0 0 0 1px var(--sgh-inner-frame),
+    inset 0 1px 0 var(--sgh-rim-light);
+  backdrop-filter: blur(var(--blur-md, 12px));
+  -webkit-backdrop-filter: blur(var(--blur-md, 12px));
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* Viền chiện Hồi Văn thuần CSS làm nền tảng trước cả khi JS gắn 4 góc SVG */
+html body .lobby-card::before,
+html body .lobby-card::after {
+  content: '';
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  pointer-events: none;
+  z-index: 2;
+  font-size: 0;
+  text-shadow: none;
+  border-color: var(--sgh-gold);
+  border-style: solid;
+  opacity: 0.88;
+}
+
+html body .lobby-card::before {
+  top: 10px;
+  left: 10px;
+  border-width: 2px 0 0 2px;
+  border-top-left-radius: 6px;
+}
+
+html body .lobby-card::after {
+  bottom: 10px;
+  right: 10px;
+  border-width: 0 2px 2px 0;
+  border-bottom-right-radius: 6px;
+}
+
+/* Khi JS gắn đủ 4 góc chạm khắc Hồi Văn Đông Sơn SVG (.sgh-has-corners) */
+html body .lobby-card.sgh-has-corners::before,
+html body .lobby-card.sgh-has-corners::after {
+  content: none;
+}
+
+/* Dải ấn chương đỉnh thẻ phong cách Total War: Three Kingdoms */
+.sgh-card-crest-line {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline: 12%;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--sgh-gold) 22%,
+    var(--sgh-gold-bright) 50%,
+    var(--sgh-gold) 78%,
+    transparent 100%
+  );
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* 4 Góc khung nghệ thuật Hồi Văn Đông Sơn (TL, TR, BL, BR) */
+.sgh-corner-ornament {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  color: var(--sgh-gold);
+  opacity: 0.9;
+  pointer-events: none;
+  z-index: 2;
+  filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.35));
+}
+
+.sgh-corner-ornament--tl { top: 9px; left: 9px; }
+.sgh-corner-ornament--tr { top: 9px; right: 9px; transform: scaleX(-1); }
+.sgh-corner-ornament--bl { bottom: 9px; left: 9px; transform: scaleY(-1); }
+.sgh-corner-ornament--br { bottom: 9px; right: 9px; transform: scale(-1, -1); }
+
+html body .lobby-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-block-size: 30px;
+  padding: 5px 18px;
+  background: linear-gradient(135deg, var(--sgh-vermilion) 0%, #631616 100%);
+  color: #FFF5DC;
+  border: 1px solid var(--sgh-border-gold);
+  border-radius: var(--radius-pill, 9999px);
+  font-family: var(--sgh-font-ui);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-4, 16px);
+  box-shadow: var(--sgh-shadow-sm), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+
+html body .lobby-title {
+  font-family: var(--sgh-font-display);
+  font-size: clamp(1.65rem, 1.15rem + 2.4vw, 2.55rem);
+  font-weight: 800;
+  color: var(--sgh-text-hero);
+  letter-spacing: 0.03em;
+  line-height: 1.22;
+  margin-bottom: var(--space-2, 8px);
+  text-wrap: balance;
+  text-shadow: none;
+}
+
+:root:not([data-theme="truc-thu"]):not([data-theme="light"]) body:not(.theme-truc-thu) .lobby-title {
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.82), 0 0 28px rgba(212, 175, 55, 0.28);
+}
+
+html body .lobby-subtitle {
+  font-family: var(--sgh-font-editorial);
+  font-size: clamp(0.88rem, 0.8rem + 0.35vw, 1.05rem);
+  font-weight: 700;
+  color: var(--sgh-text-accent);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-5, 20px);
+  font-style: normal;
+}
+
+html body .lobby-quote {
+  background: var(--sgh-quote-bg);
+  border-block: 1px solid var(--sgh-border-subtle);
+  border-inline: 3px solid var(--sgh-gold);
+  padding: var(--space-4, 16px) var(--space-6, 24px);
+  margin: 0 auto var(--space-6, 24px);
+  border-radius: var(--radius-sm, 10px);
+  font-family: var(--sgh-font-editorial);
+  font-style: italic;
+  font-size: 0.9375rem;
+  color: var(--sgh-text-secondary);
+  line-height: 1.82;
+  max-inline-size: 66ch;
+  text-wrap: pretty;
+  box-shadow: inset 0 1px 10px rgba(0, 0, 0, 0.14);
+}
+
+html body .lobby-quote strong {
+  color: var(--sgh-text-accent);
+  font-weight: 700;
+}
+
+/* Khối nhập Danh xưng Tướng quân + Gợi ý nhanh danh tướng lịch sử */
+html body .lobby-input-group {
+  max-width: 520px;
+  margin: 0 auto var(--space-5, 20px);
+  text-align: left;
+}
+
+html body .lobby-input-group label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: var(--sgh-font-ui);
+  font-size: 0.78rem;
+  color: var(--sgh-text-accent);
+  margin-bottom: 8px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+html body .lobby-input {
+  width: 100%;
+  min-block-size: 46px;
+  padding: 11px 16px;
+  background: var(--sgh-input-bg);
+  border: 1.5px solid var(--sgh-border-gold);
+  border-radius: var(--radius-sm, 10px);
+  color: var(--sgh-text-primary);
+  font-family: var(--sgh-font-editorial);
+  font-size: 1rem;
+  font-weight: 600;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.18);
+  transition:
+    border-color 200ms var(--ease-standard, ease),
+    background-color 200ms var(--ease-standard, ease),
+    box-shadow 200ms var(--ease-standard, ease);
+}
+
+html body .lobby-input::placeholder {
+  color: var(--sgh-text-muted);
+  font-weight: 400;
+}
+
+html body .lobby-input:focus {
+  border-color: var(--sgh-gold-bright);
+  background: var(--sgh-input-bg-focus);
+  box-shadow:
+    0 0 0 3px var(--sgh-gold-soft),
+    inset 0 2px 5px rgba(0, 0, 0, 0.12);
+}
+
+/* Gợi ý danh xưng danh tướng 1 chạm */
+.sgh-commander-presets {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.sgh-commander-presets__label {
+  font-family: var(--sgh-font-ui);
+  font-size: 0.72rem;
+  color: var(--sgh-text-muted);
+  margin-right: 2px;
+}
+
+.sgh-preset-chip {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 28px;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill, 9999px);
+  font-family: var(--sgh-font-ui);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--sgh-text-secondary);
+  background-color: var(--sgh-surface-2);
+  border: 1px solid var(--sgh-border-default);
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color 160ms var(--ease-standard, ease),
+    border-color 160ms var(--ease-standard, ease),
+    color 160ms var(--ease-standard, ease),
+    transform 160ms var(--ease-standard, ease);
+}
+
+.sgh-preset-chip:hover,
+.sgh-preset-chip.is-selected {
+  background-color: var(--sgh-gold-soft);
+  border-color: var(--sgh-border-gold);
+  color: var(--sgh-text-accent);
+  transform: translateY(-1px);
+}
+
+/* Cụm 3 nút hành động chính tại Sảnh chờ (1 nút lớn trên + 2 nút phụ song song) */
+html body .lobby-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3, 12px);
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+html body .lobby-actions > .btn-lobby--primary:first-child {
+  grid-column: 1 / -1;
+}
+
+html body .btn-lobby {
+  min-block-size: 46px;
+  padding: 12px 20px;
+  border-radius: var(--radius-md, 14px);
+  font-family: var(--sgh-font-ui);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border: 1.5px solid var(--sgh-border-gold);
+  touch-action: manipulation;
+  transition:
+    transform 240ms var(--ease-spring, cubic-bezier(0.175, 0.885, 0.32, 1.275)),
+    background-color 200ms var(--ease-standard, ease),
+    border-color 200ms var(--ease-standard, ease),
+    color 200ms var(--ease-standard, ease),
+    box-shadow 200ms var(--ease-standard, ease);
+}
+
+html body .btn-lobby--primary {
+  background: linear-gradient(135deg, #9E2622 0%, #7B1E1E 52%, #521111 100%);
+  color: #FFF5DC;
+  border-color: var(--sgh-gold);
+  font-family: var(--sgh-font-display);
+  font-size: 1.04rem;
+  letter-spacing: 0.06em;
+  min-block-size: 52px;
+  box-shadow:
+    0 8px 24px rgba(123, 30, 30, 0.42),
+    inset 0 1px 0 rgba(255, 243, 214, 0.28);
+}
+
+html body .btn-lobby--primary:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #B22E28 0%, #8E2424 52%, #631414 100%);
+  border-color: var(--sgh-gold-bright);
+  color: #FFFFFF;
+  box-shadow:
+    0 12px 28px rgba(123, 30, 30, 0.56),
+    var(--sgh-shadow-gold);
+}
+
+html body .btn-lobby--secondary {
+  background-color: var(--sgh-surface-2);
+  color: var(--sgh-text-primary);
+  font-size: 0.82rem;
+  padding: 11px 14px;
+  box-shadow: var(--sgh-shadow-sm), inset 0 1px 0 var(--sgh-rim-light);
+}
+
+html body .btn-lobby--secondary:hover {
+  background-color: var(--sgh-vermilion);
+  border-color: var(--sgh-gold-bright);
+  color: var(--sgh-text-on-vermilion);
+  transform: translateY(-2px);
+  box-shadow: var(--sgh-shadow-gold);
+}
+
+/* ==========================================================================
+   4. DẢI CHUYỂN ĐỔI NHANH HỆ SINH THÁI SA BÀN (.sgh-campaign-switcher) — T0641–T0644
+   ========================================================================== */
+.sgh-campaign-switcher {
+  margin-top: var(--space-7, 28px);
+  padding-top: var(--space-5, 20px);
+  border-top: 1px solid var(--sgh-border-default);
+  text-align: left;
+  position: relative;
+}
+
+.sgh-campaign-switcher::before {
+  content: '❖';
+  position: absolute;
+  top: -11px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0 12px;
+  font-size: 0.82rem;
+  color: var(--sgh-gold);
+  background: var(--sgh-surface-1);
+  border-radius: var(--radius-pill, 9999px);
+}
+
+.sgh-campaign-switcher__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: var(--space-3, 12px);
+}
+
+.sgh-campaign-switcher__title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--sgh-font-ui);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sgh-text-accent);
+}
+
+.sgh-campaign-switcher__meta {
+  font-family: var(--sgh-font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--sgh-text-muted);
+  padding: 2px 9px;
+  border-radius: var(--radius-pill, 9999px);
+  background: var(--sgh-surface-2);
+  border: 1px solid var(--sgh-border-subtle);
+}
+
+.sgh-campaign-rail {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.sgh-campaign-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 6px;
+  min-block-size: 76px;
+  padding: 11px 13px;
+  border-radius: var(--radius-sm, 10px);
+  background-color: var(--sgh-surface-2);
+  border: 1px solid var(--sgh-border-default);
+  box-shadow: inset 0 1px 0 var(--sgh-rim-light);
+  color: var(--sgh-text-primary);
+  text-decoration: none;
+  touch-action: manipulation;
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 180ms var(--ease-standard, ease),
+    background-color 180ms var(--ease-standard, ease),
+    border-color 180ms var(--ease-standard, ease),
+    box-shadow 180ms var(--ease-standard, ease);
+}
+
+.sgh-campaign-item:hover {
+  transform: translateY(-2px);
+  background-color: var(--sgh-surface-3);
+  border-color: var(--sgh-border-gold);
+  box-shadow: var(--sgh-shadow-md);
+}
+
+.sgh-campaign-item.is-current {
+  background: linear-gradient(
+    135deg,
+    var(--sgh-vermilion-soft) 0%,
+    var(--sgh-gold-soft) 100%
+  );
+  border-color: var(--sgh-border-strong);
+  box-shadow: var(--sgh-shadow-sm), inset 0 0 0 1px var(--sgh-inner-frame);
+}
+
+.sgh-campaign-item__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.sgh-campaign-item__era {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--sgh-font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--sgh-text-accent);
+}
+
+.sgh-campaign-item__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 7px;
+  border-radius: var(--radius-pill, 9999px);
+  font-family: var(--sgh-font-ui);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  background: var(--sgh-surface-1);
+  border: 1px solid var(--sgh-border-subtle);
+  color: var(--sgh-text-secondary);
+}
+
+.sgh-campaign-item.is-current .sgh-campaign-item__badge {
+  background: var(--sgh-vermilion);
+  border-color: var(--sgh-gold);
+  color: #FFFDF9;
+}
+
+.sgh-campaign-item__name {
+  font-family: var(--sgh-font-editorial);
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--sgh-text-primary);
+}
+
+.sgh-campaign-item__desc {
+  font-family: var(--sgh-font-ui);
+  font-size: 0.72rem;
+  line-height: 1.4;
+  color: var(--sgh-text-muted);
+}
+
+/* ==========================================================================
+   5. GIAO DIỆN TRONG GAME, TOP HUD & THẺ QUYẾT SÁCH SỐ (T0645–T0648)
+   ========================================================================== */
+html body .game-screen {
+  padding-top: calc(52px + env(safe-area-inset-top, 0px));
+  transition: opacity 280ms var(--ease-standard, ease);
+}
+
+html body .game-screen.hidden {
+  display: none !important;
+}
+
+/* Ép buộc font-variant-numeric: tabular-nums cho toàn bộ chỉ số, bộ đếm & bảng */
+html body .hud-value,
+html body #hud-army,
+html body #hud-wounded,
+html body #hud-gold,
+html body #hud-peace,
+html body #hud-items-badge,
+html body .hud-float-badge,
+html body #vn-chapter-badge,
+html body .sgh-choice-key,
+html body .sgh-delta-pill,
+html body .postwar-sum-value,
+html body #postwar-gold,
+html body #postwar-wounded,
+html body #postwar-peace,
+html body #postwar-items-count,
+html body .postwar-card__meta,
+html body .postwar-card__btn,
+html body .vn-endgame__stat-val,
+html body .leaderboard-table td,
+html body .rank-badge,
+html body #reward-benefits,
+html body .sgh-tabular {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* Thanh chỉ số phía trên (#top-hud) khớp khít dưới Header 52px */
+html body .hud-bar {
+  position: sticky;
+  top: calc(52px + env(safe-area-inset-top, 0px));
+  z-index: var(--z-sticky, 400);
+  background: var(--sgh-surface-glass);
+  backdrop-filter: blur(var(--blur-md, 12px)) saturate(135%);
+  -webkit-backdrop-filter: blur(var(--blur-md, 12px)) saturate(135%);
+  border-bottom: 1.5px solid var(--sgh-border-gold);
+  box-shadow: var(--sgh-shadow-md);
+  padding: 10px max(16px, env(safe-area-inset-left, 0px));
+}
+
+html body .hud-stat-box {
+  background: var(--sgh-surface-1);
+  border: 1px solid var(--sgh-border-gold);
+  border-radius: var(--radius-sm, 10px);
+  padding: 8px 12px;
+  box-shadow: var(--sgh-shadow-sm), inset 0 1px 0 var(--sgh-rim-light);
+  transition:
+    transform 180ms var(--ease-standard, ease),
+    border-color 180ms var(--ease-standard, ease),
+    background-color 180ms var(--ease-standard, ease),
+    box-shadow 180ms var(--ease-standard, ease);
+}
+
+html body .hud-stat-box:hover {
+  border-color: var(--sgh-gold-bright);
+  transform: translateY(-1px);
+}
+
+html body .hud-icon {
+  background: var(--sgh-surface-2);
+  border: 1px solid var(--sgh-border-gold);
+  box-shadow: var(--sgh-shadow-sm);
+}
+
+html body .hud-label {
+  font-family: var(--sgh-font-ui);
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--sgh-text-muted);
+}
+
+html body .hud-value {
+  font-family: var(--sgh-font-editorial);
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--sgh-text-primary);
+}
+
+html body .hud-value--highlight {
+  color: var(--sgh-text-accent);
+  text-shadow: none;
+}
+
+html body .hud-value--danger {
+  color: var(--sgh-danger-text);
+  text-shadow: none;
+}
+
+html body .hud-btn-inventory {
+  background: linear-gradient(135deg, var(--sgh-vermilion-soft) 0%, var(--sgh-surface-2) 100%);
+  border-color: var(--sgh-border-gold);
+  touch-action: manipulation;
+}
+
+html body .hud-btn-inventory:hover {
+  background: var(--sgh-vermilion);
+  border-color: var(--sgh-gold-bright);
+}
+
+html body .hud-btn-inventory:hover .hud-label,
+html body .hud-btn-inventory:hover .hud-value {
+  color: var(--sgh-text-on-vermilion);
+}
+
+/* Sân khấu Visual Novel #vn-scene: giữ nền tối điện ảnh bảo toàn sương mù & lửa chiến trận */
+html body .vn-scene {
+  border: 1.5px solid var(--sgh-border-gold);
+  border-radius: var(--radius-lg, 20px);
+  box-shadow: var(--sgh-shadow-lg);
+  background: linear-gradient(180deg, #0B0806 0%, #17100C 45%, #1E1612 100%);
+}
+
+html body .vn-speaker-name {
+  background: linear-gradient(135deg, #8E2424 0%, #4E1212 100%);
+  color: #FFF5DC;
+  border: 1.5px solid #D4AF37;
+  border-bottom: none;
+  font-family: var(--sgh-font-display);
+  letter-spacing: 0.04em;
+}
+
+html body .vn-textbox {
+  background: var(--sgh-surface-glass);
+  backdrop-filter: blur(var(--blur-md, 12px));
+  -webkit-backdrop-filter: blur(var(--blur-md, 12px));
+  border: 1.5px solid var(--sgh-border-gold);
+  border-radius: 0 var(--radius-md, 14px) var(--radius-md, 14px) var(--radius-md, 14px);
+  box-shadow: var(--sgh-shadow-md), inset 0 1px 0 var(--sgh-rim-light);
+  transition:
+    border-color 200ms var(--ease-standard, ease),
+    box-shadow 200ms var(--ease-standard, ease);
+}
+
+html body .vn-textbox:hover {
+  border-color: var(--sgh-gold-bright);
+}
+
+html body .vn-text-content {
+  color: var(--sgh-text-primary);
+  font-size: 1.02rem;
+  line-height: 1.82;
+  max-inline-size: 78ch;
+  text-wrap: pretty;
+}
+
+html body .vn-continue-hint {
+  font-family: var(--sgh-font-ui);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--sgh-text-accent);
+}
+
+/* Khu vực Quyết Sách Chiến Lược (#vn-choices & .vn-choice-btn) */
+html body .vn-choices {
+  background: linear-gradient(180deg, rgba(12, 8, 6, 0.42) 0%, rgba(12, 8, 6, 0.78) 100%);
+  border-top: 1px solid rgba(212, 175, 55, 0.25);
+  padding: 18px 20px 22px;
+  gap: 12px;
+}
+
+html body .vn-choices__title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-family: var(--sgh-font-display);
+  font-size: 1.04rem;
+  font-weight: 800;
+  color: #FFF3D6;
+  margin-bottom: 4px;
+}
+
+.sgh-choices-shortcut-note {
+  font-family: var(--sgh-font-ui);
+  font-size: 0.73rem;
+  font-weight: 500;
+  color: #DFCBB0;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+html body #vn-choices-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  counter-reset: sgh-choice-counter;
+}
+
+html body .vn-choice-btn {
+  counter-increment: sgh-choice-counter;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  column-gap: 14px;
+  row-gap: 4px;
+  width: 100%;
+  min-block-size: 56px;
+  padding: 15px 18px;
+  background: var(--sgh-surface-1);
+  border: 1.5px solid var(--sgh-border-gold);
+  border-radius: var(--radius-md, 14px);
+  color: var(--sgh-text-primary);
+  box-shadow: var(--sgh-shadow-md), inset 0 1px 0 var(--sgh-rim-light);
+  touch-action: manipulation;
+  transition:
+    transform 180ms var(--ease-standard, ease),
+    background-color 180ms var(--ease-standard, ease),
+    border-color 180ms var(--ease-standard, ease),
+    box-shadow 180ms var(--ease-standard, ease);
+}
+
+/* Fallback chỉ báo phím số bằng CSS thuần khi JS chưa can thiệp */
+html body .vn-choice-btn:not([data-sgh-enhanced="true"]) {
+  display: block;
+  padding-inline-start: 56px;
+}
+
+html body .vn-choice-btn:not([data-sgh-enhanced="true"])::before {
+  content: counter(sgh-choice-counter);
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-xs, 6px);
+  background: var(--sgh-kbd-bg);
+  border: 1px solid var(--sgh-kbd-border);
+  box-shadow: var(--sgh-kbd-shadow);
+  color: var(--sgh-kbd-text);
+  font-family: var(--sgh-font-mono);
+  font-size: 0.85rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 1;
+}
+
+html body .vn-choice-btn:hover,
+html body .vn-choice-btn.is-key-pressed {
+  background: var(--sgh-surface-2);
+  border-color: var(--sgh-gold-bright);
+  transform: translateX(4px);
+  box-shadow: var(--sgh-shadow-gold);
+  color: var(--sgh-text-primary);
+}
+
+html body .vn-choice-btn:active {
+  transform: translateX(2px) scale(0.992);
+}
+
+/* Phím số cơ khắc đồng <kbd class="sgh-choice-key"> do sanh-game-hub.js gắn */
+.sgh-choice-key {
+  grid-row: 1 / span 3;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  margin-top: 2px;
+  border-radius: var(--radius-xs, 6px);
+  background: var(--sgh-kbd-bg);
+  border: 1.5px solid var(--sgh-kbd-border);
+  box-shadow: var(--sgh-kbd-shadow);
+  color: var(--sgh-kbd-text);
+  font-family: var(--sgh-font-mono);
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1;
+  flex-shrink: 0;
+  transition:
+    transform 160ms var(--ease-standard, ease),
+    background-color 160ms var(--ease-standard, ease),
+    border-color 160ms var(--ease-standard, ease);
+}
+
+html body .vn-choice-btn:hover .sgh-choice-key,
+html body .vn-choice-btn.is-key-pressed .sgh-choice-key {
+  border-color: var(--sgh-gold-bright);
+  transform: scale(1.06);
+}
+
+.sgh-choice-body {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+html body .vn-choice-label {
+  font-family: var(--sgh-font-display);
+  font-weight: 700;
+  font-size: 0.98rem;
+  color: var(--sgh-text-accent);
+  line-height: 1.35;
+  margin-bottom: 0;
+}
+
+.sgh-choice-desc {
+  font-family: var(--sgh-font-editorial);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--sgh-text-primary);
+}
+
+html body .vn-choice-hint {
+  font-family: var(--sgh-font-ui);
+  font-size: 0.76rem;
+  font-style: normal;
+  color: var(--sgh-text-secondary);
+  margin-top: 2px;
+}
+
+/* Các thẻ pill định lượng hệ quả tài nguyên (tabular-nums) */
+.sgh-delta-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.sgh-delta-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 9px;
+  border-radius: var(--radius-pill, 9999px);
+  font-family: var(--sgh-font-ui);
+  font-size: 0.72rem;
+  font-weight: 600;
+  border: 1px solid var(--sgh-border-default);
+  background: var(--sgh-surface-2);
+  color: var(--sgh-text-secondary);
+}
+
+.sgh-delta-pill--positive {
+  background: var(--sgh-jade-soft);
+  border-color: var(--sgh-jade-border);
+  color: var(--sgh-jade-text);
+}
+
+.sgh-delta-pill--negative {
+  background: var(--sgh-danger-soft);
+  border-color: var(--sgh-danger-border);
+  color: var(--sgh-danger-text);
+}
+
+.sgh-delta-pill--cost {
+  background: var(--sgh-gold-soft);
+  border-color: var(--sgh-border-gold);
+  color: var(--sgh-text-accent);
+}
+
+/* ==========================================================================
+   6. HẬU CHIẾN (#vn-postwar) & TỔNG KẾT (#vn-endgame) — T0646–T0648
+   ========================================================================== */
+html body .vn-postwar,
+html body .vn-endgame {
+  background: var(--sgh-card-bg);
+  border: 1.5px solid var(--sgh-border-gold);
+  border-radius: var(--radius-lg, 20px);
+  box-shadow: var(--sgh-shadow-lg), inset 0 1px 0 var(--sgh-rim-light);
+}
+
+html body .vn-postwar.hidden,
+html body .vn-endgame.hidden {
+  display: none !important;
+}
+
+html body .postwar-title,
+html body .vn-endgame__title {
+  font-family: var(--sgh-font-display);
+  color: var(--sgh-text-hero);
+  text-wrap: balance;
+  text-shadow: none;
+}
+
+html body .postwar-quote,
+html body .vn-endgame__message {
+  background: var(--sgh-quote-bg);
+  color: var(--sgh-text-secondary);
+  border-inline: 3px solid var(--sgh-gold);
+  max-inline-size: 68ch;
+  text-wrap: pretty;
+}
+
+html body .postwar-summary-bar {
+  background: var(--sgh-surface-2);
+  border: 1px solid var(--sgh-border-gold);
+  border-radius: var(--radius-md, 14px);
+}
+
+html body .postwar-sum-label {
+  font-family: var(--sgh-font-ui);
+  color: var(--sgh-text-muted);
+}
+
+html body .postwar-sum-value {
+  color: var(--sgh-text-primary);
+}
+
+html body #postwar-wounded {
+  color: var(--sgh-danger-text) !important;
+}
+
+html body #postwar-peace {
+  color: var(--sgh-text-accent) !important;
+}
+
+html body .postwar-card {
+  background: var(--sgh-surface-1);
+  border: 1.5px solid var(--sgh-border-gold);
+  border-radius: var(--radius-md, 14px);
+  box-shadow: var(--sgh-shadow-sm), inset 0 1px 0 var(--sgh-rim-light);
+  transition:
+    transform 200ms var(--ease-standard, ease),
+    border-color 200ms var(--ease-standard, ease),
+    box-shadow 200ms var(--ease-standard, ease);
+}
+
+html body .postwar-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--sgh-gold-bright);
+  box-shadow: var(--sgh-shadow-md);
+}
+
+html body .postwar-card--done {
+  border-color: var(--sgh-jade) !important;
+  background: linear-gradient(145deg, var(--sgh-jade-soft) 0%, var(--sgh-surface-1) 100%) !important;
+  box-shadow: var(--sgh-shadow-sm) !important;
+}
+
+.sgh-postwar-key-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 26px;
+  height: 26px;
+  padding: 0 7px;
+  border-radius: var(--radius-xs, 6px);
+  background: var(--sgh-kbd-bg);
+  border: 1px solid var(--sgh-kbd-border);
+  box-shadow: var(--sgh-kbd-shadow);
+  color: var(--sgh-kbd-text);
+  font-family: var(--sgh-font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+html body .postwar-card__title {
+  font-family: var(--sgh-font-display);
+  color: var(--sgh-text-accent);
+  padding-inline-end: 34px;
+}
+
+html body .postwar-card__desc {
+  color: var(--sgh-text-secondary);
+}
+
+html body .postwar-card__meta {
+  background: var(--sgh-surface-2);
+  border: 1px solid var(--sgh-border-subtle);
+  font-family: var(--sgh-font-ui);
+}
+
+html body .postwar-card__cost { color: var(--sgh-text-primary); }
+html body .postwar-card__benefit { color: var(--sgh-jade-text); }
+html body .postwar-card__item-preview { color: var(--sgh-text-accent); }
+
+html body .postwar-card__btn {
+  min-block-size: 44px;
+  font-family: var(--sgh-font-ui);
+  background: linear-gradient(135deg, var(--sgh-vermilion) 0%, #581313 100%);
+  color: #FFF5DC;
+  border-color: var(--sgh-border-gold);
+  touch-action: manipulation;
+  transition:
+    transform 180ms var(--ease-standard, ease),
+    background-color 180ms var(--ease-standard, ease),
+    border-color 180ms var(--ease-standard, ease),
+    box-shadow 180ms var(--ease-standard, ease);
+}
+
+html body .postwar-card__btn:disabled {
+  background: var(--sgh-jade-soft);
+  border-color: var(--sgh-jade-border);
+  color: var(--sgh-jade-text);
+}
+
+html body .vn-endgame__stat {
+  background: var(--sgh-surface-1);
+  border: 1px solid var(--sgh-border-gold);
+  border-radius: var(--radius-sm, 10px);
+}
+
+html body .vn-endgame__stat-val {
+  color: var(--sgh-text-primary);
+}
+
+html body .vn-endgame__stat-label {
+  font-family: var(--sgh-font-ui);
+  color: var(--sgh-text-muted);
+}
+
+/* Ô tổng điểm cuối cùng giữ nền Chu Sa Hoàng Triều để chữ #FFF3D6 luôn tương phản >11:1 */
+html body #endgame-stats .vn-endgame__stat:last-child {
+  background: linear-gradient(135deg, #7B1E1E 0%, #4A0E0E 100%) !important;
+  border-color: var(--sgh-gold) !important;
+  box-shadow: var(--sgh-shadow-gold);
+}
+
+html body #endgame-stats .vn-endgame__stat:last-child .vn-endgame__stat-label {
+  color: #F5E6C8;
+}
+
+html body .btn-pause-back {
+  min-block-size: 42px;
+  font-family: var(--sgh-font-ui);
+  background-color: var(--sgh-surface-2);
+  color: var(--sgh-text-primary);
+  border: 1.5px solid var(--sgh-border-gold);
+  border-radius: var(--radius-pill, 9999px);
+  touch-action: manipulation;
+  transition:
+    transform 180ms var(--ease-standard, ease),
+    background-color 180ms var(--ease-standard, ease),
+    border-color 180ms var(--ease-standard, ease),
+    color 180ms var(--ease-standard, ease),
+    box-shadow 180ms var(--ease-standard, ease);
+}
+
+html body .btn-pause-back:hover {
+  background-color: var(--sgh-vermilion);
+  border-color: var(--sgh-gold-bright);
+  color: var(--sgh-text-on-vermilion);
+  transform: translateY(-1px);
+  box-shadow: var(--sgh-shadow-gold);
+}
+
+/* ==========================================================================
+   7. ĐỒNG BỘ 3 HỘP THOẠI: LEADERBOARD · INVENTORY · REWARD (T0649–T0651)
+   ========================================================================== */
+html body .modal-overlay {
+  z-index: var(--z-modal, 2000);
+  background: var(--sgh-backdrop);
+  backdrop-filter: blur(var(--blur-md, 12px));
+  -webkit-backdrop-filter: blur(var(--blur-md, 12px));
+  overscroll-behavior: contain;
+  transition: opacity 240ms var(--ease-standard, ease);
+}
+
+html body .modal-box {
+  max-width: 720px;
+  background: var(--sgh-surface-1);
+  border: 1.5px solid var(--sgh-border-gold);
+  border-radius: var(--radius-lg, 20px);
+  box-shadow:
+    var(--sgh-shadow-lg),
+    var(--sgh-shadow-gold),
+    inset 0 1px 0 var(--sgh-rim-light);
+  overscroll-behavior: contain;
+  transition: transform 260ms var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1));
+}
+
+html body #modal-inventory .modal-box {
+  max-width: 760px;
+}
+
+html body #modal-item-reward .modal-box.item-reward-box {
+  max-width: 520px;
+}
+
+/* Đồng bộ thanh tiêu đề của cả 3 Modal (kể cả inline style của #modal-item-reward) */
+html body .modal-header,
+html body #modal-item-reward .modal-header {
+  padding: 16px 22px;
+  background: var(--sgh-modal-header-bg) !important;
+  border-bottom: 1.5px solid var(--sgh-gold);
+}
+
+html body .modal-title,
+html body #modal-item-reward .modal-title {
+  font-family: var(--sgh-font-display);
+  font-size: clamp(1.05rem, 0.95rem + 0.4vw, 1.28rem);
+  font-weight: 800;
+  color: var(--sgh-modal-header-fg) !important;
+  letter-spacing: 0.03em;
+}
+
+html body .btn-modal-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  margin-inline-end: -6px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(245, 215, 127, 0.35);
+  color: #FFF5DC;
+  font-size: 1.45rem;
+  touch-action: manipulation;
+  transition:
+    transform 160ms var(--ease-standard, ease),
+    background-color 160ms var(--ease-standard, ease),
+    border-color 160ms var(--ease-standard, ease),
+    color 160ms var(--ease-standard, ease);
+}
+
+html body .btn-modal-close:hover {
+  background-color: rgba(255, 107, 107, 0.22);
+  border-color: #FFD1D1;
+  color: #FFFFFF;
+  transform: scale(1.06);
+}
+
+html body .modal-body {
+  padding: 20px 22px 24px;
+  background: var(--sgh-surface-1);
+  color: var(--sgh-text-primary);
+  overscroll-behavior: contain;
+}
+
+/* --- 7A. Bảng Xếp Hạng (#modal-leaderboard) --- */
+.sgh-lb-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.sgh-lb-stat {
+  padding: 10px 12px;
+  border-radius: var(--radius-sm, 10px);
+  background: var(--sgh-surface-2);
+  border: 1px solid var(--sgh-border-default);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sgh-lb-stat__label {
+  font-family: var(--sgh-font-ui);
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--sgh-text-muted);
+}
+
+.sgh-lb-stat__val {
+  font-family: var(--sgh-font-editorial);
+  font-size: 1rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums lining-nums;
+  color: var(--sgh-text-accent);
+}
+
+.sgh-table-scroll {
+  overflow-x: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+  border-radius: var(--radius-sm, 10px);
+  border: 1px solid var(--sgh-border-default);
+  background: var(--sgh-surface-2);
+}
+
+html body .leaderboard-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-family: var(--sgh-font-ui);
+  font-size: 0.875rem;
+}
+
+html body .leaderboard-table thead th {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 2;
+  background: var(--sgh-surface-3);
+  color: var(--sgh-text-accent);
+  padding: 11px 12px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-bottom: 1.5px solid var(--sgh-border-gold);
+}
+
+html body .leaderboard-table tbody td {
+  padding: 11px 12px;
+  border-bottom: 1px solid var(--sgh-border-subtle);
+  color: var(--sgh-text-primary);
+  background: var(--sgh-surface-1);
+  vertical-align: middle;
+}
+
+html body .leaderboard-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+html body .leaderboard-table tbody tr:hover td {
+  background: var(--sgh-gold-soft);
+}
+
+html body .leaderboard-table tbody tr.sgh-row-commander td {
+  background: var(--sgh-vermilion-soft);
+}
+
+/* Sửa tương phản chữ xanh mint inline (#6ee7b7) ở cột Kết Cuộc trên cả 2 giao diện */
+html body #leaderboard-content td:last-child span,
+.sgh-outcome-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: var(--radius-pill, 9999px);
+  background: var(--sgh-jade-soft);
+  border: 1px solid var(--sgh-jade-border);
+  color: var(--sgh-jade-text) !important;
+  font-family: var(--sgh-font-ui);
+  font-size: 0.74rem !important;
+  font-weight: 600;
+}
+
+html body .rank-badge {
+  width: 28px;
+  height: 28px;
+  font-family: var(--sgh-font-mono);
+  font-weight: 700;
+  border: 1px solid var(--sgh-border-default);
+  background: var(--sgh-surface-2);
+  color: var(--sgh-text-secondary);
+}
+
+html body .rank-badge.rank-1 {
+  background: linear-gradient(135deg, #F5D77F 0%, #C9971C 100%);
+  border-color: #FFF3D6;
+  color: #1A1109;
+  box-shadow: 0 2px 8px rgba(212, 175, 55, 0.4);
+}
+
+html body .rank-badge.rank-2 {
+  background: linear-gradient(135deg, #E5E7EB 0%, #9CA3AF 100%);
+  border-color: #F3F4F6;
+  color: #111827;
+}
+
+html body .rank-badge.rank-3 {
+  background: linear-gradient(135deg, #E09F67 0%, #A96028 100%);
+  border-color: #FCD34D;
+  color: #FFFDF9;
+}
+
+/* Responsive Stacked Cards khi khung bảng hẹp (< 500px) theo chuẩn Modern Web Guidance */
+@container (width < 500px) {
+  html body .leaderboard-table,
+  html body .leaderboard-table thead,
+  html body .leaderboard-table tbody,
+  html body .leaderboard-table tr,
+  html body .leaderboard-table th,
+  html body .leaderboard-table td {
+    display: block;
+  }
+
+  html body .leaderboard-table thead {
+    display: none;
+  }
+
+  html body .leaderboard-table tbody tr {
+    margin: 8px;
+    border: 1px solid var(--sgh-border-gold);
+    border-radius: var(--radius-sm, 10px);
+    overflow: hidden;
+  }
+
+  html body .leaderboard-table tbody td {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px 12px;
+    text-align: right;
+  }
+
+  html body .leaderboard-table {
+    --sgh-col-1: "Thứ hạng";
+    --sgh-col-2: "Danh tướng";
+    --sgh-col-3: "Điểm toàn diện";
+    --sgh-col-4: "Binh lực còn";
+    --sgh-col-5: "Kết cuộc";
+  }
+
+  html body .leaderboard-table tbody td::before {
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--sgh-text-muted);
+    text-align: left;
+  }
+
+  html body .leaderboard-table tbody td:nth-child(1)::before { content: var(--sgh-col-1); }
+  html body .leaderboard-table tbody td:nth-child(2)::before { content: var(--sgh-col-2); }
+  html body .leaderboard-table tbody td:nth-child(3)::before { content: var(--sgh-col-3); }
+  html body .leaderboard-table tbody td:nth-child(4)::before { content: var(--sgh-col-4); }
+  html body .leaderboard-table tbody td:nth-child(5)::before { content: var(--sgh-col-5); }
+}
+
+/* --- 7B. Túi Bảo Vật & Vật Phẩm Lịch Sử (#modal-inventory) --- */
+.sgh-inv-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  border-radius: var(--radius-sm, 10px);
+  background: var(--sgh-surface-2);
+  border: 1px solid var(--sgh-border-default);
+}
+
+.sgh-inv-progress {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 190px;
+  flex: 1;
+}
+
+.sgh-inv-progress__text {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--sgh-font-ui);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--sgh-text-secondary);
+}
+
+.sgh-inv-progress__count {
+  font-family: var(--sgh-font-mono);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--sgh-text-accent);
+}
+
+.sgh-inv-progress__track {
+  height: 6px;
+  border-radius: var(--radius-pill, 9999px);
+  background: var(--sgh-surface-3);
+  overflow: hidden;
+}
+
+.sgh-inv-progress__fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--sgh-vermilion) 0%, var(--sgh-gold) 100%);
+  transition: width 300ms var(--ease-standard, ease);
+}
+
+.sgh-inv-filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.sgh-inv-filter-btn {
+  min-block-size: 32px;
+  padding: 4px 11px;
+  border-radius: var(--radius-pill, 9999px);
+  font-family: var(--sgh-font-ui);
+  font-size: 0.74rem;
+  font-weight: 600;
+  background: var(--sgh-surface-1);
+  border: 1px solid var(--sgh-border-default);
+  color: var(--sgh-text-secondary);
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color 160ms var(--ease-standard, ease),
+    border-color 160ms var(--ease-standard, ease),
+    color 160ms var(--ease-standard, ease);
+}
+
+.sgh-inv-filter-btn:hover,
+.sgh-inv-filter-btn[aria-pressed="true"] {
+  background: var(--sgh-vermilion);
+  border-color: var(--sgh-gold);
+  color: #FFFDF9;
+}
+
+html body .items-grid {
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 14px;
+}
+
+html body .item-card {
+  background: var(--sgh-surface-2);
+  border: 1.5px solid var(--sgh-border-default);
+  border-radius: var(--radius-md, 14px);
+  padding: 16px 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: var(--sgh-shadow-sm), inset 0 1px 0 var(--sgh-rim-light);
+  transition:
+    transform 180ms var(--ease-standard, ease),
+    border-color 180ms var(--ease-standard, ease),
+    box-shadow 180ms var(--ease-standard, ease),
+    opacity 180ms var(--ease-standard, ease);
+}
+
+html body .item-card:hover {
+  border-color: var(--sgh-border-gold);
+  transform: translateY(-3px);
+  box-shadow: var(--sgh-shadow-md);
+}
+
+html body .item-card.sgh-item-card--owned {
+  background: linear-gradient(160deg, var(--sgh-gold-soft) 0%, var(--sgh-surface-1) 100%);
+  border-color: var(--sgh-border-strong) !important;
+  box-shadow: var(--sgh-shadow-gold) !important;
+  opacity: 1 !important;
+}
+
+html body .item-card.sgh-item-card--locked {
+  opacity: 0.82 !important;
+  border-style: dashed;
+}
+
+html body .item-card__name {
+  font-family: var(--sgh-font-display);
+  color: var(--sgh-text-accent) !important;
+}
+
+html body .item-card.sgh-item-card--locked .item-card__name {
+  color: var(--sgh-text-primary) !important;
+}
+
+html body .item-card__rarity {
+  font-family: var(--sgh-font-ui);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill, 9999px);
+  background: var(--sgh-vermilion);
+  color: #FFFDF9;
+  border: 1px solid var(--sgh-border-gold);
+}
+
+html body .item-card__rarity.sgh-rarity--owned {
+  background: var(--sgh-jade) !important;
+  border-color: var(--sgh-jade-border) !important;
+  color: #FFFDF9 !important;
+}
+
+html body .item-card__rarity.sgh-rarity--locked {
+  background: var(--sgh-surface-3) !important;
+  border-color: var(--sgh-border-default) !important;
+  color: var(--sgh-text-muted) !important;
+}
+
+html body .item-card__desc {
+  font-family: var(--sgh-font-ui);
+  font-size: 0.78rem;
+  color: var(--sgh-text-secondary);
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+/* --- 7C. Hộp Thoại Nhận Bảo Vật Hậu Chiến (#modal-item-reward) --- */
+html body .item-reward-box {
+  background: var(--sgh-card-bg);
+  border: 2px solid var(--sgh-border-strong);
+  box-shadow: var(--sgh-shadow-lg), var(--sgh-shadow-gold);
+}
+
+html body .reward-icon-wrapper {
+  background: radial-gradient(circle, #F5D77F 0%, #8E2424 72%, #24150B 100%);
+  border: 3px solid var(--sgh-gold);
+}
+
+html body .reward-name {
+  font-family: var(--sgh-font-display);
+  color: var(--sgh-text-accent);
+  text-shadow: none;
+}
+
+html body .reward-rarity {
+  font-family: var(--sgh-font-ui);
+  background: var(--sgh-vermilion);
+  color: #FFFDF9;
+  border-color: var(--sgh-border-gold);
+}
+
+html body .reward-desc {
+  color: var(--sgh-text-secondary);
+  text-wrap: pretty;
+}
+
+html body .reward-benefits {
+  background: var(--sgh-jade-soft);
+  border: 1.5px dashed var(--sgh-jade-border);
+  border-radius: var(--radius-sm, 10px);
+  color: var(--sgh-jade-text);
+  font-family: var(--sgh-font-ui);
+}
+
+/* ==========================================================================
+   8. RESPONSIVE, TOUCH ERGONOMICS (>= 44PX) & REDUCED MOTION — QUY CHUẨN MỚI
+   ========================================================================== */
+@media (max-width: 860px) {
+  .sgh-campaign-rail {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  html body .game-header {
+    padding-inline: 12px;
+    padding-block: max(6px, env(safe-area-inset-top, 0px)) 6px;
+  }
+
+  html body .game-header__brand span {
+    display: none;
+  }
+
+  html body .sgh-header-pill__text-desktop {
+    display: none;
+  }
+
+  html body .lobby-screen {
+    padding-top: calc(64px + env(safe-area-inset-top, 0px));
+  }
+
+  html body .lobby-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .sgh-campaign-rail {
+    grid-template-columns: 1fr;
+  }
+
+  html body .game-screen {
+    padding-top: calc(56px + env(safe-area-inset-top, 0px));
+  }
+
+  html body .hud-bar {
+    top: calc(56px + env(safe-area-inset-top, 0px));
+  }
+
+  .sgh-lb-summary {
+    grid-template-columns: 1fr;
+  }
+
+  html body .vn-choice-btn {
+    padding: 13px 14px;
+    column-gap: 10px;
+  }
+}
+
+/* Quy chuẩn Cảm Ứng (@media (pointer: coarse)): mọi nút >= 44x44px */
+@media (pointer: coarse) {
+  html body .btn-header,
+  html body .sgh-header-pill,
+  html body .sgh-preset-chip,
+  html body .btn-lobby,
+  html body .sgh-campaign-item,
+  html body .hud-btn-inventory,
+  html body .vn-choice-btn,
+  html body .postwar-card__btn,
+  html body .btn-pause-back,
+  html body .btn-modal-close,
+  html body .sgh-inv-filter-btn {
+    min-height: 44px;
+    min-width: 44px;
+    touch-action: manipulation;
+  }
+}
+
+/* Quy chuẩn Tôn trọng giảm chuyển động (@media (prefers-reduced-motion: reduce) & .hg-reduced-motion) */
+@media (prefers-reduced-motion: reduce) {
+  html body .btn-lobby::after,
+  html body .btn-header::after,
+  html body .postwar-card__btn::after,
+  html body .vn-choice-btn::after {
+    display: none !important;
+  }
+
+  html body .screen-shake,
+  html body .hud-box--pulse,
+  html body .vn-avatar--talking,
+  html body .vn-continue-hint,
+  html body .vn-endgame__crown,
+  html body .reward-icon-wrapper {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  html body .btn-header,
+  html body .sgh-header-pill,
+  html body .btn-lobby,
+  html body .sgh-campaign-item,
+  html body .vn-choice-btn,
+  html body .postwar-card,
+  html body .item-card,
+  html body .modal-box {
+    transition-duration: 0.01ms !important;
+    transform: none !important;
+  }
+}
+
+html body.hg-reduced-motion .btn-lobby::after,
+html body.hg-reduced-motion .btn-header::after,
+html body.hg-reduced-motion .postwar-card__btn::after,
+html body.hg-reduced-motion .vn-choice-btn::after,
+.hg-reduced-motion .btn-lobby::after,
+.hg-reduced-motion .btn-header::after,
+.hg-reduced-motion .postwar-card__btn::after,
+.hg-reduced-motion .vn-choice-btn::after {
+  display: none !important;
+}
+
+html body.hg-reduced-motion .vn-avatar--talking,
+html body.hg-reduced-motion .vn-continue-hint,
+html body.hg-reduced-motion .vn-endgame__crown,
+html body.hg-reduced-motion .reward-icon-wrapper,
+.hg-reduced-motion .vn-avatar--talking,
+.hg-reduced-motion .vn-continue-hint,
+.hg-reduced-motion .vn-endgame__crown,
+.hg-reduced-motion .reward-icon-wrapper {
+  animation: none !important;
+}

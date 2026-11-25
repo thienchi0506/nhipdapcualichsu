@@ -1,0 +1,1327 @@
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — ENTERPRISE AUTHENTICATION & SCHOLAR PORTAL STYLESHEET
+   File:        ui-pages/dang-nhap-auth.css
+   Agent:       A12 (Chuyên gia Thiết kế & Kỹ sư Phần mềm Giao diện)
+   Division:    Mục Chính 2 — Quản lý bởi Tổng Công Trình Sư LEAD-02
+   Task Range:  T0232-T0252
+   Target Page: dang-nhap.html (Đại Việt Hùng Ca — Báo Danh Nhập Ngũ)
+   Highlights:
+     - T0232-T0234: Cầu nối biến Legacy (--mau-*) sang Hệ Design Tokens (--dcls-*),
+                    tương thích kép Sơn Mài Hoàng Kim (Dark) & Trúc Thư Giấy Điệp (Light).
+     - T0235-T0237: Thanh đầu trang tối giản (.dcls-auth-topbar): Quay về Sảnh Chính
+                    + Chuyển đổi Theme Sáng/Tối sắc nét chuẩn Safe-Area.
+     - T0238-T0240: Bố cục Split-Screen sang trọng (>= 960px) với bảng giới thiệu
+                    Đặc Quyền Học Giả & Tướng Quân Đại Việt bên trái, thẻ .form-box
+                    kính mờ sơn mài / trúc thư tinh xảo bên phải; 1 cột gọn gàng trên mobile.
+     - T0241-T0243: Khắc phục :is(:autofill, :-webkit-autofill), xóa bỏ hoàn toàn
+                    transition: all, chuẩn hóa :focus-visible, tabular-nums, touch target 44px
+                    (@media (pointer: coarse)) và @media (prefers-reduced-motion: reduce).
+   ========================================================================== */
+
+/* ==========================================================================
+   1. HỆ BIẾN CẦU NỐI & DỰ PHÒNG ĐA CHỦ ĐỀ (T0232–T0234)
+   Ghi đè an toàn các mã màu cứng trong inline <style> của dang-nhap.html,
+   đảm bảo hoạt động hoàn hảo cả khi đã nạp hoặc chưa nạp ui-system/tokens.css.
+   ========================================================================== */
+:root,
+:root[data-theme="dark"],
+body.theme-muc-co {
+  color-scheme: dark;
+
+  /* Cầu nối bắt buộc bảo toàn 100% biến cục bộ của dang-nhap.html */
+  --mau-nen-toi:    var(--dcls-bg-canvas, #0F0B09);
+  --mau-go-sam:     var(--dcls-surface-1, #18120E);
+  --mau-go-nhat:    var(--dcls-surface-2, #221914);
+  --mau-vang-dong:  var(--dcls-gold, #D4AF37);
+  --mau-vang-hover: var(--dcls-gold-bright, #F5D77F);
+  --mau-do-sam:     var(--dcls-vermilion, #8E2424);
+  --mau-do-hover:   var(--dcls-vermilion-hover, #A93226);
+  --mau-loi:        var(--vermilion-300, #E5887E);
+  --mau-thanh-cong: var(--jade-300, #6EC8A0);
+  --mau-chu-sang:   var(--dcls-text-primary, #F4ECD8);
+
+  /* Token chuyên biệt cho cổng Báo Danh (Sơn Mài Hoàng Kim) */
+  --dcls-auth-canvas-overlay: linear-gradient(
+    135deg,
+    rgba(15, 11, 9, 0.90) 0%,
+    rgba(24, 18, 14, 0.80) 48%,
+    rgba(15, 11, 9, 0.94) 100%
+  );
+  --dcls-auth-ambient-glow: radial-gradient(
+    circle at 22% 28%,
+    rgba(212, 175, 55, 0.11) 0%,
+    rgba(142, 36, 36, 0.08) 38%,
+    transparent 70%
+  );
+  --dcls-auth-topbar-bg: rgba(18, 13, 10, 0.82);
+  --dcls-auth-card-bg: linear-gradient(
+    165deg,
+    rgba(34, 25, 20, 0.88) 0%,
+    rgba(20, 14, 11, 0.94) 100%
+  );
+  --dcls-auth-showcase-bg: linear-gradient(
+    160deg,
+    rgba(28, 20, 15, 0.78) 0%,
+    rgba(18, 13, 10, 0.86) 100%
+  );
+  --dcls-auth-privilege-bg: rgba(34, 25, 20, 0.64);
+  --dcls-auth-privilege-hover: rgba(44, 33, 26, 0.86);
+  --dcls-auth-input-bg: rgba(15, 11, 9, 0.66);
+  --dcls-auth-input-bg-focus: rgba(24, 18, 14, 0.92);
+  --dcls-auth-placeholder: var(--dcls-text-muted, #A6947C);
+  --dcls-auth-autofill-bg: #1E1510;
+  --dcls-auth-autofill-ring: var(--dcls-gold, #D4AF37);
+  --dcls-auth-google-bg: rgba(244, 236, 216, 0.06);
+  --dcls-auth-google-hover: rgba(244, 236, 216, 0.12);
+  --dcls-auth-btn-bg: linear-gradient(
+    135deg,
+    var(--dcls-vermilion, #8E2424) 0%,
+    #5C1414 100%
+  );
+  --dcls-auth-btn-hover: linear-gradient(
+    135deg,
+    var(--dcls-vermilion-hover, #A93226) 0%,
+    var(--dcls-vermilion, #8E2424) 100%
+  );
+  --dcls-auth-btn-text: var(--dcls-gold-bright, #F5D77F);
+  --dcls-auth-btn-border: var(--dcls-gold, #D4AF37);
+  --dcls-auth-title-color: var(--dcls-gold-bright, #F5D77F);
+  --dcls-auth-title-shadow: 0 3px 16px rgba(0, 0, 0, 0.65);
+  --dcls-auth-error-bg: rgba(142, 36, 36, 0.22);
+  --dcls-auth-error-border: rgba(229, 136, 126, 0.42);
+  --dcls-auth-success-bg: rgba(31, 122, 107, 0.22);
+  --dcls-auth-success-border: rgba(110, 200, 160, 0.42);
+}
+
+/* Chủ đề Sáng: Trúc Thư Giấy Điệp (tương thích đầy đủ cả :root[data-theme="truc-thu"],
+   :root[data-theme="light"] và body.theme-truc-thu) */
+:root[data-theme="truc-thu"],
+:root[data-theme="light"],
+body.theme-truc-thu {
+  color-scheme: light;
+
+  --mau-nen-toi:    var(--dcls-bg-canvas, #F6F1E5);
+  --mau-go-sam:     var(--dcls-surface-1, #FFFDF9);
+  --mau-go-nhat:    var(--dcls-surface-2, #EFE7D4);
+  --mau-vang-dong:  var(--dcls-gold, #9A7412);
+  --mau-vang-hover: var(--dcls-gold-bright, #B88917);
+  --mau-do-sam:     var(--dcls-vermilion, #8B2500);
+  --mau-do-hover:   var(--dcls-vermilion-hover, #A93226);
+  --mau-loi:        var(--vermilion-600, #A93226);
+  --mau-thanh-cong: var(--dcls-jade, #196F3D);
+  --mau-chu-sang:   var(--dcls-text-primary, #24150B);
+
+  --dcls-auth-canvas-overlay: linear-gradient(
+    135deg,
+    rgba(246, 241, 229, 0.94) 0%,
+    rgba(239, 231, 212, 0.88) 50%,
+    rgba(244, 236, 216, 0.96) 100%
+  );
+  --dcls-auth-ambient-glow: radial-gradient(
+    circle at 22% 25%,
+    rgba(154, 116, 18, 0.10) 0%,
+    rgba(139, 37, 0, 0.06) 42%,
+    transparent 70%
+  );
+  --dcls-auth-topbar-bg: rgba(255, 253, 249, 0.88);
+  --dcls-auth-card-bg: linear-gradient(
+    165deg,
+    rgba(255, 253, 249, 0.95) 0%,
+    rgba(244, 236, 216, 0.94) 100%
+  );
+  --dcls-auth-showcase-bg: linear-gradient(
+    160deg,
+    rgba(255, 253, 249, 0.86) 0%,
+    rgba(239, 231, 212, 0.90) 100%
+  );
+  --dcls-auth-privilege-bg: rgba(255, 253, 249, 0.78);
+  --dcls-auth-privilege-hover: rgba(255, 255, 255, 0.96);
+  --dcls-auth-input-bg: #FFFDF9;
+  --dcls-auth-input-bg-focus: #FFFFFF;
+  --dcls-auth-placeholder: var(--dcls-text-muted, #6E523D);
+  --dcls-auth-autofill-bg: #F5EBD6;
+  --dcls-auth-autofill-ring: var(--dcls-vermilion, #8B2500);
+  --dcls-auth-google-bg: rgba(36, 21, 11, 0.035);
+  --dcls-auth-google-hover: rgba(154, 116, 18, 0.10);
+  --dcls-auth-btn-bg: linear-gradient(
+    135deg,
+    var(--dcls-vermilion, #8B2500) 0%,
+    #6E1B08 100%
+  );
+  --dcls-auth-btn-hover: linear-gradient(
+    135deg,
+    var(--dcls-vermilion-hover, #A93226) 0%,
+    var(--dcls-vermilion, #8B2500) 100%
+  );
+  --dcls-auth-btn-text: var(--dcls-text-on-vermilion, #FFFDF9);
+  --dcls-auth-btn-border: #6E1B08;
+  --dcls-auth-title-color: var(--dcls-vermilion, #8B2500);
+  --dcls-auth-title-shadow: 0 1px 0 rgba(255, 253, 249, 0.9);
+  --dcls-auth-error-bg: rgba(169, 50, 38, 0.09);
+  --dcls-auth-error-border: rgba(169, 50, 38, 0.35);
+  --dcls-auth-success-bg: rgba(25, 111, 61, 0.09);
+  --dcls-auth-success-border: rgba(25, 111, 61, 0.35);
+}
+
+/* ==========================================================================
+   2. NỀN TRANG, THANH CUỘN CHUẨN & THANH ĐẦU TRANG TỐI GIẢN (T0235–T0237)
+   ========================================================================== */
+html {
+  scrollbar-color: var(--dcls-border-gold, rgba(212, 175, 55, 0.46)) transparent;
+}
+
+@supports not (scrollbar-color: auto) {
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--dcls-bg-canvas, #0F0B09);
+  }
+  ::-webkit-scrollbar-thumb {
+    background-color: var(--dcls-border-gold, rgba(212, 175, 55, 0.46));
+    border-radius: var(--radius-pill, 9999px);
+  }
+}
+
+html body {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  color: var(--dcls-text-primary, #F4ECD8);
+  background-color: var(--dcls-bg-canvas, #0F0B09);
+  background-image:
+    var(--dcls-auth-ambient-glow),
+    var(--dcls-auth-canvas-overlay),
+    url('../anh-nen.jpg');
+  background-position: center, center, center;
+  background-size: cover, cover, cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding-top: calc(74px + var(--sat, 0px));
+  padding-bottom: calc(28px + var(--sab, 0px));
+  padding-left: max(16px, var(--sal, 0px));
+  padding-right: max(16px, var(--sar, 0px));
+  align-items: center;
+  justify-content: center;
+}
+
+/* Giảm độ chói sao đêm khi chuyển sang chế độ Sáng (Trúc Thư) */
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"]) .stars,
+body.theme-truc-thu .stars {
+  opacity: 0.18;
+}
+
+/* Thanh đầu trang tối giản (Quay về Sảnh Chính + Chuyển Theme Sáng/Tối) */
+.dcls-auth-topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: var(--z-navbar, 800);
+  background: var(--dcls-auth-topbar-bg);
+  backdrop-filter: blur(var(--blur-md, 12px)) saturate(140%);
+  -webkit-backdrop-filter: blur(var(--blur-md, 12px)) saturate(140%);
+  border-bottom: 1px solid var(--dcls-border-default, rgba(212, 175, 55, 0.22));
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.24));
+  padding: calc(8px + var(--sat, 0px)) max(20px, var(--sar, 0px)) 8px max(20px, var(--sal, 0px));
+}
+
+.dcls-auth-topbar__inner {
+  max-width: var(--container-xl, 1280px);
+  margin: 0 auto;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3, 12px);
+}
+
+.dcls-auth-topbar__back {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  min-height: 40px;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--dcls-border-gold, rgba(212, 175, 55, 0.46));
+  background: var(--dcls-gold-soft, rgba(212, 175, 55, 0.14));
+  color: var(--dcls-text-primary, #F4ECD8);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  font-weight: var(--weight-semibold, 600);
+  text-decoration: none;
+  letter-spacing: 0.01em;
+  touch-action: manipulation;
+  transition:
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+.dcls-auth-topbar__back svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: var(--dcls-gold, #D4AF37);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dcls-auth-topbar__back:hover {
+    background: var(--dcls-surface-elevated, #362820);
+    border-color: var(--dcls-gold-bright, #F5D77F);
+    color: var(--dcls-text-accent, #F5D77F);
+    transform: translateX(-2px);
+    box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.3));
+  }
+}
+
+.dcls-auth-topbar__crest {
+  display: none;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-bold, 700);
+  letter-spacing: var(--tracking-royal, 0.1em);
+  text-transform: uppercase;
+  color: var(--dcls-text-secondary, #C8B89E);
+  user-select: none;
+}
+
+.dcls-auth-topbar__crest svg {
+  width: 16px;
+  height: 16px;
+  color: var(--dcls-gold, #D4AF37);
+}
+
+@media (min-width: 768px) {
+  .dcls-auth-topbar__crest {
+    display: inline-flex;
+  }
+}
+
+.dcls-auth-topbar__actions {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+}
+
+.dcls-auth-theme-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2, 8px);
+  min-height: 40px;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--dcls-border-gold, rgba(212, 175, 55, 0.46));
+  background: var(--dcls-surface-2, #221914);
+  color: var(--dcls-text-primary, #F4ECD8);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  font-weight: var(--weight-semibold, 600);
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard, ease),
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+.dcls-auth-theme-btn .theme-toggle-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--dcls-gold, #D4AF37);
+  line-height: 0;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dcls-auth-theme-btn:hover {
+    background: var(--dcls-surface-elevated, #362820);
+    border-color: var(--dcls-gold-bright, #F5D77F);
+    color: var(--dcls-text-accent, #F5D77F);
+    box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.28));
+  }
+}
+
+/* ==========================================================================
+   3. BỐ CỤC SPLIT-SCREEN (>= 960PX) & 1 CỘT GỌN GÀNG MOBILE (T0238–T0240)
+   Bảo toàn 100% cây DOM trực tiếp .container > (.page-title, .form-box, .back-link)
+   và sắp xếp thứ tự hiển thị thông minh trên di động để bàn phím ảo không che nút.
+   ========================================================================== */
+html body .container {
+  width: 100% !important;
+  max-width: 480px !important;
+  margin: 0 auto !important;
+  padding: var(--space-3, 12px) var(--space-1, 4px) !important;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5, 20px);
+  animation: dclsAuthRise var(--duration-slow, 380ms) var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1));
+  will-change: auto;
+}
+
+@keyframes dclsAuthRise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Thứ tự ưu tiên trên Mobile (< 960px):
+   1. Tiêu đề trang -> 2. Khung Form Báo Danh (ngay tầm tay) -> 3. Đặc Quyền -> 4. Link phụ */
+html body .page-title {
+  order: 1;
+  margin-bottom: 0 !important;
+  text-align: center;
+}
+
+html body .form-box {
+  order: 2;
+}
+
+html body .dcls-auth-showcase {
+  order: 3;
+}
+
+html body .back-link {
+  order: 4;
+  margin-top: 0 !important;
+}
+
+/* Bố cục Split-Screen sang trọng trên màn hình >= 960px */
+@media (min-width: 960px) {
+  html body .container {
+    max-width: 1120px !important;
+    padding: var(--space-6, 24px) var(--space-4, 16px) !important;
+    display: grid;
+    grid-template-columns: minmax(420px, 1.12fr) minmax(410px, 460px);
+    grid-template-rows: auto 1fr auto;
+    column-gap: clamp(32px, 4.5vw, 64px);
+    row-gap: var(--space-4, 16px);
+    align-items: start;
+  }
+
+  html body .page-title {
+    grid-column: 1;
+    grid-row: 1;
+    text-align: left;
+    padding-left: var(--space-1, 4px);
+  }
+
+  html body .dcls-auth-showcase {
+    grid-column: 1;
+    grid-row: 2 / span 2;
+    align-self: stretch;
+  }
+
+  html body .form-box {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    align-self: center;
+  }
+
+  html body .back-link {
+    grid-column: 2;
+    grid-row: 3;
+    text-align: center;
+  }
+
+  html body .page-title__divider {
+    background: linear-gradient(
+      90deg,
+      var(--dcls-gold, #D4AF37),
+      rgba(212, 175, 55, 0.35),
+      transparent
+    );
+    width: 112px;
+  }
+}
+
+/* Tinh chỉnh cụm tiêu đề ĐẠI VIỆT HÙNG CA */
+html body .page-title__main {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: clamp(1.65rem, 3.2vw + 0.5rem, 2.55rem) !important;
+  font-weight: var(--weight-black, 900);
+  line-height: var(--leading-tight, 1.2);
+  letter-spacing: 0.05em !important;
+  color: var(--dcls-auth-title-color);
+  text-shadow: var(--dcls-auth-title-shadow);
+}
+
+html body .page-title__sub {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: clamp(0.92rem, 1vw + 0.55rem, 1.05rem) !important;
+  font-style: italic;
+  color: var(--dcls-text-secondary, #C8B89E);
+  margin-top: var(--space-2, 8px) !important;
+}
+
+html body .page-title__sub svg {
+  width: 17px;
+  height: 17px;
+  color: var(--dcls-gold, #D4AF37);
+  flex-shrink: 0;
+}
+
+html body .page-title__divider {
+  display: block;
+  height: 2px;
+  width: 84px;
+  margin: var(--space-3, 12px) auto 0;
+  background: linear-gradient(90deg, transparent, var(--dcls-gold, #D4AF37), transparent);
+}
+
+@media (min-width: 960px) {
+  html body .page-title__divider {
+    margin-inline: 0 auto;
+  }
+}
+
+/* ==========================================================================
+   4. BẢNG ĐẶC QUYỀN HỌC GIẢ & TƯỚNG QUÂN ĐẠI VIỆT (.dcls-auth-showcase)
+   ========================================================================== */
+.dcls-auth-showcase {
+  position: relative;
+  border-radius: var(--radius-lg, 20px);
+  border: 1px solid var(--dcls-border-gold, rgba(212, 175, 55, 0.46));
+  background: var(--dcls-auth-showcase-bg);
+  backdrop-filter: blur(var(--blur-md, 12px));
+  -webkit-backdrop-filter: blur(var(--blur-md, 12px));
+  padding: var(--space-6, 24px);
+  box-shadow:
+    var(--dcls-shadow-md, 0 8px 24px rgba(0, 0, 0, 0.4)),
+    inset 0 1px 0 rgba(245, 215, 127, 0.14);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5, 20px);
+}
+
+.dcls-auth-showcase__header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2, 8px);
+}
+
+.dcls-auth-showcase__kicker {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: var(--space-2, 8px);
+  padding: 5px 12px;
+  border-radius: var(--radius-pill, 9999px);
+  background: var(--dcls-gold-soft, rgba(212, 175, 55, 0.14));
+  border: 1px solid var(--dcls-border-gold, rgba(212, 175, 55, 0.46));
+  color: var(--dcls-gold, #D4AF37);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-2xs, 0.6875rem);
+  font-weight: var(--weight-bold, 700);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.dcls-auth-showcase__kicker svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
+.dcls-auth-showcase__heading {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: clamp(1.12rem, 1.4vw + 0.6rem, 1.38rem);
+  font-weight: var(--weight-bold, 700);
+  line-height: var(--leading-snug, 1.35);
+  color: var(--dcls-text-primary, #F4ECD8);
+}
+
+.dcls-auth-showcase__lead {
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  line-height: var(--leading-normal, 1.6);
+  color: var(--dcls-text-secondary, #C8B89E);
+}
+
+.dcls-auth-privileges {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-3, 12px);
+}
+
+.dcls-auth-privilege {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3, 12px);
+  padding: 12px 14px;
+  border-radius: var(--radius-md, 14px);
+  border: 1px solid var(--dcls-border-subtle, rgba(212, 175, 55, 0.16));
+  background: var(--dcls-auth-privilege-bg);
+  transition:
+    background-color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    border-color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    transform var(--duration-normal, 250ms) var(--ease-standard, ease),
+    box-shadow var(--duration-normal, 250ms) var(--ease-standard, ease);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dcls-auth-privilege:hover {
+    background: var(--dcls-auth-privilege-hover);
+    border-color: var(--dcls-border-gold, rgba(212, 175, 55, 0.46));
+    transform: translateX(3px);
+    box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.22));
+  }
+}
+
+.dcls-auth-privilege__icon {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  border-radius: var(--radius-sm, 10px);
+  background: var(--dcls-gold-soft, rgba(212, 175, 55, 0.14));
+  border: 1px solid var(--dcls-border-gold, rgba(212, 175, 55, 0.40));
+  color: var(--dcls-gold, #D4AF37);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dcls-auth-privilege__icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.dcls-auth-privilege__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.dcls-auth-privilege__title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2, 8px);
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: 0.95rem;
+  font-weight: var(--weight-bold, 700);
+  color: var(--dcls-text-primary, #F4ECD8);
+  line-height: 1.35;
+}
+
+.dcls-auth-privilege__badge {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  font-size: var(--text-2xs, 0.6875rem);
+  font-weight: var(--weight-semibold, 600);
+  font-variant-numeric: tabular-nums;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill, 9999px);
+  background: var(--dcls-vermilion-soft, rgba(142, 36, 36, 0.18));
+  color: var(--dcls-text-accent, #F5D77F);
+  border: 1px solid var(--dcls-border-default, rgba(212, 175, 55, 0.24));
+  white-space: nowrap;
+}
+
+.dcls-auth-privilege__desc {
+  margin-top: 4px;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--dcls-text-secondary, #C8B89E);
+}
+
+/* Dải chỉ số di sản (tabular-nums bắt buộc theo quy chuẩn toàn cục) */
+.dcls-auth-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-2, 8px);
+  padding-top: var(--space-4, 16px);
+  border-top: 1px solid var(--dcls-border-default, rgba(212, 175, 55, 0.22));
+}
+
+.dcls-auth-stat {
+  text-align: center;
+  padding: 8px 6px;
+  border-radius: var(--radius-sm, 10px);
+  background: var(--dcls-gold-soft, rgba(212, 175, 55, 0.08));
+  border: 1px solid var(--dcls-border-subtle, rgba(212, 175, 55, 0.14));
+}
+
+.dcls-auth-stat__value {
+  display: block;
+  font-family: var(--font-display, 'Playfair Display', serif);
+  font-size: 1.2rem;
+  font-weight: var(--weight-bold, 700);
+  font-variant-numeric: tabular-nums;
+  color: var(--dcls-gold, #D4AF37);
+  line-height: 1.2;
+}
+
+.dcls-auth-stat__label {
+  display: block;
+  margin-top: 3px;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-2xs, 0.6875rem);
+  color: var(--dcls-text-secondary, #C8B89E);
+  line-height: 1.3;
+}
+
+@media (max-width: 959px) {
+  .dcls-auth-showcase {
+    padding: var(--space-5, 20px) var(--space-4, 16px);
+    gap: var(--space-4, 16px);
+  }
+}
+
+/* ==========================================================================
+   5. KHUNG BIỂU MẪU KÍNH MỜ SƠN MÀI / TRÚC THƯ (.form-box) & TABS (T0240–T0242)
+   ========================================================================== */
+html body .form-box,
+html body .auth-box {
+  position: relative;
+  width: 100% !important;
+  max-width: 460px !important;
+  margin: 0 auto !important;
+  padding: 28px 26px !important;
+  border-radius: var(--radius-lg, 20px) !important;
+  border: 1.5px solid var(--dcls-border-gold, rgba(212, 175, 55, 0.46)) !important;
+  background: var(--dcls-auth-card-bg) !important;
+  backdrop-filter: blur(var(--blur-lg, 20px)) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(var(--blur-lg, 20px)) saturate(140%) !important;
+  box-shadow:
+    var(--dcls-shadow-lg, 0 18px 48px rgba(0, 0, 0, 0.72)),
+    inset 0 1px 0 rgba(245, 215, 127, 0.16) !important;
+  will-change: auto;
+}
+
+/* Viền trang trí hoa văn góc tinh xảo trên đỉnh thẻ .form-box */
+html body .form-box::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 24px;
+  right: 24px;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--dcls-gold, #D4AF37) 50%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  html body .form-box,
+  html body .auth-box {
+    padding: 24px 18px !important;
+    backdrop-filter: blur(var(--blur-sm, 8px)) !important;
+    -webkit-backdrop-filter: blur(var(--blur-sm, 8px)) !important;
+  }
+}
+
+@media (max-width: 380px) {
+  html body .form-box,
+  html body .auth-box {
+    padding: 20px 14px !important;
+  }
+}
+
+/* Tabs chuyển đổi Đăng Nhập / Ghi Danh — khắc phục triệt để transition: all */
+html body .tabs {
+  display: flex;
+  gap: var(--space-2, 8px) !important;
+  padding: 4px;
+  margin-bottom: var(--space-6, 24px) !important;
+  border-radius: var(--radius-md, 14px);
+  background: var(--dcls-surface-inset, rgba(0, 0, 0, 0.24));
+  border: 1px solid var(--dcls-border-default, rgba(212, 175, 55, 0.22));
+  border-bottom-width: 1px;
+}
+
+html body .tab-btn {
+  flex: 1;
+  min-height: 44px;
+  padding: 10px 12px !important;
+  border-radius: var(--radius-sm, 10px);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--dcls-text-muted, #A6947C);
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: 0.96rem !important;
+  font-weight: var(--weight-bold, 700);
+  letter-spacing: 0.02em;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: var(--space-2, 8px);
+  cursor: pointer;
+  touch-action: manipulation;
+  will-change: auto;
+  transition:
+    color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    background-color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    border-color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    box-shadow var(--duration-normal, 250ms) var(--ease-standard, ease);
+}
+
+html body .tab-btn svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+/* Khắc phục vi phạm CSS bắt buộc: đổi transition: all trên .tab-btn::after
+   sang thuộc tính tường minh width và background-color */
+html body .tab-btn::after {
+  content: '';
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--dcls-gold, #D4AF37);
+  transform: translateX(-50%);
+  transition:
+    width var(--duration-normal, 250ms) var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)),
+    background-color var(--duration-normal, 250ms) var(--ease-standard, ease);
+}
+
+html body .tab-btn.active {
+  color: var(--dcls-text-primary, #F4ECD8);
+  background: var(--dcls-surface-elevated, #362820);
+  border-color: var(--dcls-border-gold, rgba(212, 175, 55, 0.46));
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.25));
+}
+
+html body .tab-btn.active svg {
+  color: var(--dcls-gold, #D4AF37);
+}
+
+html body .tab-btn.active::after {
+  width: 42%;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  html body .tab-btn:not(.active):hover {
+    color: var(--dcls-text-primary, #F4ECD8);
+    background: var(--dcls-gold-soft, rgba(212, 175, 55, 0.10));
+  }
+}
+
+/* ==========================================================================
+   6. TRƯỜNG NHẬP LIỆU, MẮT MẬT KHẨU SVG & SỬA MÀU :-webkit-autofill (T0241–T0243)
+   ========================================================================== */
+html body .form-group {
+  margin-bottom: var(--space-4, 16px) !important;
+}
+
+html body .form-group label {
+  display: flex !important;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 7px !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.85rem !important;
+  font-weight: var(--weight-semibold, 600) !important;
+  color: var(--dcls-text-secondary, #C8B89E) !important;
+  letter-spacing: 0.01em;
+}
+
+html body .form-group input {
+  width: 100%;
+  min-height: 46px !important;
+  height: auto !important;
+  padding: 11px 14px !important;
+  border-radius: var(--radius-sm, 10px) !important;
+  border: 1.5px solid var(--dcls-border-default, rgba(212, 175, 55, 0.28)) !important;
+  background: var(--dcls-auth-input-bg) !important;
+  color: var(--dcls-text-primary, #F4ECD8) !important;
+  caret-color: var(--dcls-gold, #D4AF37);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 1rem !important; /* 16px chuẩn chống iOS Safari tự động phóng to */
+  line-height: 1.4;
+  touch-action: manipulation;
+  transition:
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard, ease),
+    color var(--duration-fast, 150ms) var(--ease-standard, ease) !important;
+}
+
+html body .form-group input::placeholder {
+  color: var(--dcls-auth-placeholder) !important;
+  font-style: normal;
+  opacity: 0.82;
+}
+
+html body .form-group input:focus {
+  border-color: var(--dcls-gold, #D4AF37) !important;
+  background: var(--dcls-auth-input-bg-focus) !important;
+  box-shadow: 0 0 0 3px var(--dcls-gold-soft, rgba(212, 175, 55, 0.16)) !important;
+}
+
+/* Trạng thái lỗi sau khi người dùng đã tương tác (:user-invalid) */
+html body .form-group input:is(:user-invalid, .user-invalid-fallback) {
+  border-color: var(--mau-loi, #E5887E) !important;
+}
+
+/* Sửa màu :autofill / :-webkit-autofill chuẩn Modern Web Guidance:
+   - Bọc trong :is(:autofill, :-webkit-autofill) để trình duyệt cũ không hủy quy tắc.
+   - Dùng vòng viền trong (inset 2px) phi màu sắc + nền đặc (inset 100vmax) đè lên !important của UA.
+   - Không thay đổi border-width hay padding để tránh nhảy bố cục (CLS = 0). */
+html body .form-group input:is(:autofill, :-webkit-autofill),
+html body .form-group input:is(:autofill, :-webkit-autofill):hover,
+html body .form-group input:is(:autofill, :-webkit-autofill):focus {
+  border-color: var(--dcls-auth-autofill-ring) !important;
+  -webkit-text-fill-color: var(--dcls-text-primary, #F4ECD8) !important;
+  caret-color: var(--dcls-text-primary, #F4ECD8) !important;
+  box-shadow:
+    inset 0 0 0 2px var(--dcls-auth-autofill-ring),
+    inset 0 0 0 100vmax var(--dcls-auth-autofill-bg) !important;
+}
+
+html body .form-group input:is(:autofill, :-webkit-autofill):focus-visible {
+  outline: 2px solid var(--dcls-focus-ring, var(--dcls-gold, #D4AF37)) !important;
+  outline-offset: 2px !important;
+  box-shadow:
+    inset 0 0 0 2px var(--dcls-auth-autofill-ring),
+    inset 0 0 0 100vmax var(--dcls-auth-autofill-bg),
+    0 0 0 4px var(--dcls-gold-soft, rgba(212, 175, 55, 0.20)) !important;
+}
+
+/* Nút bật/tắt hiển thị mật khẩu bằng SVG sắc nét */
+html body .password-input-wrap input {
+  padding-right: 48px !important;
+}
+
+html body .btn-toggle-password {
+  position: absolute;
+  right: 3px !important;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 42px !important;
+  height: 42px !important;
+  min-width: 42px !important;
+  min-height: 42px !important;
+  border-radius: var(--radius-xs, 6px);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--dcls-text-secondary, #C8B89E);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+html body .btn-toggle-password svg {
+  width: 20px;
+  height: 20px;
+  pointer-events: none;
+}
+
+html body .btn-toggle-password[aria-pressed="true"] {
+  color: var(--dcls-gold, #D4AF37);
+  background: var(--dcls-gold-soft, rgba(212, 175, 55, 0.12));
+}
+
+@media (hover: hover) and (pointer: fine) {
+  html body .btn-toggle-password:hover {
+    color: var(--dcls-gold, #D4AF37);
+    background: var(--dcls-gold-soft, rgba(212, 175, 55, 0.14));
+  }
+}
+
+/* ==========================================================================
+   7. THANH ĐO ĐỘ MẠNH MẬT KHẨU 4 VẠCH TRỰC QUAN KHI GHI DANH (T0244–T0246)
+   ========================================================================== */
+.dcls-pwd-meter {
+  margin-top: var(--space-2, 8px);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dcls-pwd-meter__bars {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  height: 5px;
+}
+
+.dcls-pwd-meter__bar {
+  display: block;
+  height: 100%;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--dcls-border-default, rgba(212, 175, 55, 0.22));
+  transition:
+    background-color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+/* Cấp độ 1: Yếu (Chu Sa) */
+.dcls-pwd-meter[data-strength="1"] .dcls-pwd-meter__bar[data-bar="1"] {
+  background-color: var(--mau-loi, #E5887E);
+}
+
+/* Cấp độ 2: Trung bình (Hổ Phách) */
+.dcls-pwd-meter[data-strength="2"] .dcls-pwd-meter__bar[data-bar="1"],
+.dcls-pwd-meter[data-strength="2"] .dcls-pwd-meter__bar[data-bar="2"] {
+  background-color: var(--dcls-amber, #D9822B);
+}
+
+/* Cấp độ 3: Khá mạnh (Hoàng Kim) */
+.dcls-pwd-meter[data-strength="3"] .dcls-pwd-meter__bar[data-bar="1"],
+.dcls-pwd-meter[data-strength="3"] .dcls-pwd-meter__bar[data-bar="2"],
+.dcls-pwd-meter[data-strength="3"] .dcls-pwd-meter__bar[data-bar="3"] {
+  background-color: var(--dcls-gold, #D4AF37);
+}
+
+/* Cấp độ 4: Tuyệt mật (Ngọc Bích) */
+.dcls-pwd-meter[data-strength="4"] .dcls-pwd-meter__bar {
+  background-color: var(--mau-thanh-cong, #269278);
+}
+
+.dcls-pwd-meter__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2, 8px);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  line-height: 1.35;
+}
+
+.dcls-pwd-meter__label {
+  color: var(--dcls-text-muted, #A6947C);
+  transition: color var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+.dcls-pwd-meter[data-strength="1"] .dcls-pwd-meter__label {
+  color: var(--mau-loi, #E5887E);
+}
+.dcls-pwd-meter[data-strength="2"] .dcls-pwd-meter__label {
+  color: var(--dcls-amber, #D9822B);
+}
+.dcls-pwd-meter[data-strength="3"] .dcls-pwd-meter__label {
+  color: var(--dcls-gold, #D4AF37);
+}
+.dcls-pwd-meter[data-strength="4"] .dcls-pwd-meter__label {
+  color: var(--mau-thanh-cong, #269278);
+}
+
+.dcls-pwd-meter__score {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  font-size: var(--text-2xs, 0.6875rem);
+  font-weight: var(--weight-semibold, 600);
+  font-variant-numeric: tabular-nums;
+  color: var(--dcls-text-secondary, #C8B89E);
+  flex-shrink: 0;
+}
+
+/* Chỉ báo khớp mật khẩu xác nhận theo thời gian thực */
+.dcls-pwd-confirm-hint {
+  margin-top: 6px;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  line-height: 1.35;
+  color: var(--dcls-text-muted, #A6947C);
+}
+
+.dcls-pwd-confirm-hint[hidden] {
+  display: none !important;
+}
+
+.dcls-pwd-confirm-hint[data-match="true"] {
+  color: var(--mau-thanh-cong, #269278);
+}
+
+.dcls-pwd-confirm-hint[data-match="false"] {
+  color: var(--mau-loi, #E5887E);
+}
+
+/* ==========================================================================
+   8. NÚT BẤM CHÍNH, GOOGLE SIGN-IN, THÔNG BÁO & LINK QUAY LẠI
+   ========================================================================== */
+html body .btn-primary,
+html body .auth-btn {
+  width: 100% !important;
+  min-height: 48px !important;
+  height: auto !important;
+  padding: 12px 20px !important;
+  margin-top: var(--space-2, 8px);
+  border-radius: var(--radius-sm, 10px) !important;
+  border: 1.5px solid var(--dcls-auth-btn-border) !important;
+  background: var(--dcls-auth-btn-bg) !important;
+  color: var(--dcls-auth-btn-text) !important;
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: 1rem !important;
+  font-weight: var(--weight-bold, 700) !important;
+  letter-spacing: 0.08em !important;
+  box-shadow: var(--dcls-shadow-sm, 0 4px 12px rgba(0, 0, 0, 0.3)) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer;
+  touch-action: manipulation;
+  will-change: auto;
+  transition:
+    background-color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    border-color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-normal, 250ms) var(--ease-standard, ease) !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  html body .btn-primary:hover {
+    background: var(--dcls-auth-btn-hover) !important;
+    transform: translateY(-2px);
+    box-shadow: var(--dcls-shadow-gold, 0 8px 24px rgba(142, 36, 36, 0.32)) !important;
+  }
+}
+
+html body .divider {
+  margin: var(--space-5, 20px) 0 !important;
+  gap: var(--space-3, 12px);
+}
+
+html body .divider__line {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--dcls-border-gold, rgba(212, 175, 55, 0.42)),
+    transparent
+  );
+}
+
+html body .divider__text {
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-style: normal;
+  color: var(--dcls-text-muted, #A6947C);
+}
+
+html body .btn-google {
+  width: 100% !important;
+  min-height: 46px !important;
+  height: auto !important;
+  padding: 11px 16px !important;
+  border-radius: var(--radius-sm, 10px) !important;
+  border: 1.5px solid var(--dcls-border-gold, rgba(212, 175, 55, 0.42)) !important;
+  background: var(--dcls-auth-google-bg) !important;
+  color: var(--dcls-text-primary, #F4ECD8) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+  font-size: 0.92rem !important;
+  font-weight: var(--weight-semibold, 600) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  cursor: pointer;
+  touch-action: manipulation;
+  will-change: auto;
+  transition:
+    background-color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    border-color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-normal, 250ms) var(--ease-standard, ease) !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  html body .btn-google:hover {
+    background: var(--dcls-auth-google-hover) !important;
+    border-color: var(--dcls-gold, #D4AF37) !important;
+    transform: translateY(-1px);
+    box-shadow: var(--dcls-shadow-sm, 0 4px 12px rgba(0, 0, 0, 0.18));
+  }
+}
+
+/* Hộp thông báo trạng thái xác thực — xóa transition: all */
+html body .message-box {
+  min-height: 24px;
+  margin-top: var(--space-4, 16px);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  border-radius: var(--radius-xs, 6px);
+  transition:
+    color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    opacity var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+html body .message-box:not(:empty) {
+  padding: 10px 12px;
+}
+
+html body .message-box.error:not(:empty) {
+  color: var(--mau-loi, #E5887E);
+  background: var(--dcls-auth-error-bg);
+  border: 1px solid var(--dcls-auth-error-border);
+}
+
+html body .message-box.success:not(:empty) {
+  color: var(--mau-thanh-cong, #6EC8A0);
+  background: var(--dcls-auth-success-bg);
+  border: 1px solid var(--dcls-auth-success-border);
+}
+
+/* Link quay về Trang Chủ Khởi Đầu bên dưới thẻ form */
+html body .back-link {
+  text-align: center;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.85rem !important;
+  color: var(--dcls-text-secondary, #C8B89E);
+}
+
+html body .back-link a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill, 9999px);
+  color: inherit;
+  text-decoration: none;
+  touch-action: manipulation;
+  transition:
+    color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+html body .back-link a svg {
+  width: 16px;
+  height: 16px;
+  color: var(--dcls-gold, #D4AF37);
+  flex-shrink: 0;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  html body .back-link a:hover {
+    color: var(--dcls-gold, #D4AF37);
+    background: var(--dcls-gold-soft, rgba(212, 175, 55, 0.12));
+    text-shadow: none;
+  }
+}
+
+/* Khắc phục các nút chuyển cảnh phụ trong dang-nhap.html từng dùng transition: all */
+html body .trans-btn,
+html body .btn-demo-transition {
+  touch-action: manipulation;
+  transition:
+    background-color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    border-color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-normal, 250ms) var(--ease-standard, ease);
+}
+
+/* ==========================================================================
+   9. ACCESSIBILITY: :FOCUS-VISIBLE, COARSE POINTER 44PX & REDUCED MOTION
+   ========================================================================== */
+html body :is(
+  .dcls-auth-topbar__back,
+  .dcls-auth-theme-btn,
+  .tab-btn,
+  .form-group input,
+  .btn-toggle-password,
+  .btn-primary,
+  .btn-google,
+  .back-link a,
+  .trans-btn
+):focus-visible {
+  outline: var(--dcls-focus-ring-width, 2px) solid var(--dcls-focus-ring, var(--dcls-gold, #D4AF37)) !important;
+  outline-offset: var(--dcls-focus-ring-offset, 2px) !important;
+}
+
+/* Cảm ứng (@media (pointer: coarse)): bắt buộc vùng chạm tối thiểu >= 44px */
+@media (pointer: coarse) {
+  html body .dcls-auth-topbar__back,
+  html body .dcls-auth-theme-btn,
+  html body .tab-btn,
+  html body .form-group input,
+  html body .btn-toggle-password,
+  html body .btn-primary,
+  html body .btn-google,
+  html body .back-link a,
+  html body .trans-btn {
+    min-height: 44px !important;
+  }
+
+  html body .btn-toggle-password {
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+  }
+}
+
+/* Tiện ích ẩn trực quan cho trình đọc màn hình (Accessible Live Region) */
+.dcls-auth-sr-only:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Tôn trọng tuyệt đối @media (prefers-reduced-motion: reduce) */
+@media (prefers-reduced-motion: reduce) {
+  html body .container,
+  html body .star,
+  html body .page-transition__info {
+    animation: none !important;
+  }
+
+  html body .star {
+    opacity: 0.35;
+  }
+
+  html body .tab-content,
+  html body .tab-btn,
+  html body .tab-btn::after,
+  html body .form-group input,
+  html body .btn-toggle-password,
+  html body .btn-primary,
+  html body .btn-google,
+  html body .dcls-auth-topbar__back,
+  html body .dcls-auth-theme-btn,
+  html body .dcls-auth-privilege,
+  html body .dcls-pwd-meter__bar {
+    transition-duration: 0.01ms !important;
+  }
+
+  html body .btn-primary:hover,
+  html body .btn-google:hover,
+  html body .dcls-auth-topbar__back:hover,
+  html body .dcls-auth-privilege:hover {
+    transform: none !important;
+  }
+}

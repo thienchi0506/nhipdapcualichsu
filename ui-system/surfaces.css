@@ -1,0 +1,1064 @@
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — ENTERPRISE HERITAGE UI DESIGN SYSTEM
+   Module:      ui-system/surfaces.css
+   Specialist:  A03 (Mục Chính 1 — Quản lý bởi Tổng Công Trình Sư LEAD-01)
+   Task Range:  T0043–T0063
+   Description: Chất liệu bề mặt Sơn Mài Hoàng Kim (Dark) & Trúc Thư Giấy Điệp (Light),
+                vân chất liệu SVG data-URI siêu nhẹ không tốn mạng, thanh cuộn chuẩn
+                Modern Web Guidance, thang 5 cấp độ nổi (E0..E4), cùng 10 cấu kiện
+                bề mặt & hoa văn cung đình cốt lõi (.dcls-*).
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   [T0043 & T0044 & T0045] HẠ TẦNG CHẤT LIỆU BỀ MẶT, VÂN SVG DATA-URI SIÊU NHẸ,
+   VIỀN SÁNG TRÊN (DARK RIM LIGHT) & BÓNG HỔ PHÁCH ẤM (LIGHT AMBER SHADOW)
+   - Không dùng bộ lọc <feTurbulence> nặng GPU; dùng nét vector tinh tế (~400B).
+   - Mặc định & [data-theme="dark"]: Sơn Mài Hoàng Kim (viền sáng inset 0 1px 0).
+   - [data-theme="truc-thu"] / .theme-truc-thu: Trúc Thư Giấy Điệp (bóng hổ phách).
+   -------------------------------------------------------------------------- */
+:root,
+:root[data-theme="dark"] {
+  /* [T0044] Vân Sơn Mài Xước Mịn & Bụi Vàng Quỳ (Inline SVG Data-URI) */
+  --dcls-svg-lacquer-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23F5D77F' stroke-width='0.6' stroke-opacity='0.032'%3E%3Cpath d='M0 18h46M68 18h52M12 54h64M92 54h28M0 90h34M56 90h64'/%3E%3Cpath d='M24 36h58M0 72h42M76 72h44M18 108h72' stroke-opacity='0.02'/%3E%3C/g%3E%3Cg fill='%23D4AF37' fill-opacity='0.045'%3E%3Ccircle cx='28' cy='22' r='0.7'/%3E%3Ccircle cx='94' cy='41' r='0.6'/%3E%3Ccircle cx='52' cy='79' r='0.8'/%3E%3Ccircle cx='106' cy='103' r='0.6'/%3E%3Ccircle cx='15' cy='98' r='0.5'/%3E%3C/g%3E%3C/svg%3E");
+
+  /* [T0044] Vân Sợi Giấy Dó & Ánh Vỏ Điệp Nghiền (Inline SVG Data-URI) */
+  --dcls-svg-paper-fiber: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%238B5A2B' stroke-width='0.55' stroke-linecap='round' stroke-opacity='0.045'%3E%3Cpath d='M8 14q12-4 24 2M74 22q14 5 26-2M22 58q16-6 30 3M82 68q12-5 24 4M14 102q18 4 32-3M68 96q15-4 28 3'/%3E%3Cpath d='M44 34q8 8 18 4M12 78q10-7 20-2M92 42q8 7 16 2' stroke-opacity='0.028'/%3E%3C/g%3E%3Cg fill='%23FFFFFF' fill-opacity='0.38'%3E%3Ccircle cx='36' cy='28' r='0.8'/%3E%3Ccircle cx='88' cy='52' r='0.9'/%3E%3Ccircle cx='48' cy='88' r='0.7'/%3E%3Ccircle cx='102' cy='106' r='0.8'/%3E%3C/g%3E%3C/svg%3E");
+
+  /* [T0060] Hoa văn Trâm Sen & Kim Cương Cổ cho thanh ngăn (.dcls-divider-ornate) */
+  --dcls-svg-divider-emblem: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='16' viewBox='0 0 36 16'%3E%3Cg fill='none' stroke='%23000' stroke-width='1.25'%3E%3Cpath d='M18 1.5L24.5 8 18 14.5 11.5 8Z'/%3E%3Cpath d='M6 8l3.5-3.5L13 8 9.5 11.5ZM23 8l3.5-3.5L30 8l-3.5 3.5Z' stroke-width='1'/%3E%3C/g%3E%3Ccircle cx='18' cy='8' r='2' fill='%23000'/%3E%3Ccircle cx='2.5' cy='8' r='1.2' fill='%23000'/%3E%3Ccircle cx='33.5' cy='8' r='1.2' fill='%23000'/%3E%3C/svg%3E");
+
+  /* [T0061] Bộ 4 Góc Chiện Cung Đình (.dcls-corner-frame) dùng cho CSS Mask */
+  --dcls-svg-corner-tl: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='square' d='M1.5 22V1.5H22M5.5 14V5.5H14M5.5 9.5H9.5V5.5'/%3E%3C/svg%3E");
+  --dcls-svg-corner-tr: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='square' d='M22.5 22V1.5H2M18.5 14V5.5H10M18.5 9.5H14.5V5.5'/%3E%3C/svg%3E");
+  --dcls-svg-corner-bl: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='square' d='M1.5 2V22.5H22M5.5 10V18.5H14M5.5 14.5H9.5V18.5'/%3E%3C/svg%3E");
+  --dcls-svg-corner-br: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='square' d='M22.5 2V22.5H2M18.5 10V18.5H10M18.5 14.5H14.5V18.5'/%3E%3C/svg%3E");
+
+  /* [T0043] Ánh xạ vân bề mặt chủ đạo của chế độ Tối (Sơn Mài Hoàng Kim) */
+  --dcls-surface-texture: var(--dcls-svg-lacquer-grain);
+  --dcls-surface-texture-size: 120px 120px;
+
+  /* [T0045] Ánh sáng viền trên sang trọng (Specular Rim Light) trên nền tối */
+  --dcls-rim-top-subtle: inset 0 1px 0 rgba(245, 215, 127, 0.10);
+  --dcls-rim-top-default: inset 0 1px 0 rgba(245, 215, 127, 0.16);
+  --dcls-rim-top-strong: inset 0 1px 0 rgba(245, 215, 127, 0.24), inset 0 0 0 1px rgba(212, 175, 55, 0.08);
+
+  /* [T0045] Hợp thành bóng đổ 5 cấp độ nổi (E0..E4) — Chế độ Sơn Mài Hoàng Kim */
+  --dcls-elev-0-shadow: none;
+  --dcls-elev-1-shadow: var(--dcls-rim-top-subtle), var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.42));
+  --dcls-elev-2-shadow: var(--dcls-rim-top-default), var(--dcls-shadow-md, 0 8px 24px rgba(0, 0, 0, 0.52));
+  --dcls-elev-3-shadow: var(--dcls-rim-top-strong), var(--dcls-shadow-lg, 0 14px 36px rgba(0, 0, 0, 0.64));
+  --dcls-elev-4-shadow:
+    var(--dcls-rim-top-strong),
+    var(--dcls-shadow-lg, 0 20px 52px rgba(0, 0, 0, 0.76)),
+    var(--dcls-shadow-gold, 0 0 28px rgba(212, 175, 55, 0.18));
+
+  /* Pha màu nội bộ cho bề mặt đặc thù */
+  --dcls-glass-bg-fallback: rgba(24, 15, 11, 0.95);
+  --dcls-glass-tint: linear-gradient(160deg, rgba(245, 215, 127, 0.06) 0%, rgba(142, 36, 36, 0.05) 55%, rgba(18, 11, 8, 0.18) 100%);
+  --dcls-featured-wash:
+    radial-gradient(120% 90% at 100% 0%, rgba(212, 175, 55, 0.14) 0%, transparent 55%),
+    radial-gradient(100% 90% at 0% 100%, rgba(142, 36, 36, 0.18) 0%, transparent 60%);
+  --dcls-reading-bg: #1B120D;
+  --dcls-reading-ink: var(--dcls-text-primary, #F4EAD5);
+  --dcls-reading-rule: rgba(212, 175, 55, 0.18);
+  --dcls-hud-bg: rgba(20, 13, 9, 0.84);
+  --dcls-hud-bg-fallback: rgba(20, 13, 9, 0.96);
+  --dcls-sheen-gradient: linear-gradient(
+    135deg,
+    rgba(212, 175, 55, 0.18) 0%,
+    rgba(245, 215, 127, 0.06) 38%,
+    rgba(142, 36, 36, 0.14) 72%,
+    rgba(212, 175, 55, 0.22) 100%
+  );
+  --dcls-sheen-streak: linear-gradient(
+    105deg,
+    transparent 20%,
+    rgba(245, 215, 127, 0.20) 48%,
+    rgba(255, 250, 230, 0.30) 50%,
+    rgba(245, 215, 127, 0.16) 52%,
+    transparent 80%
+  );
+  --dcls-backdrop-bg: rgba(8, 5, 3, 0.76);
+  --dcls-focus-ring: var(--dcls-gold, #D4AF37);
+
+  /* [T0046] Biến thanh cuộn Sơn Mài Hoàng Kim */
+  --dcls-scrollbar-track: #140D09;
+  --dcls-scrollbar-thumb: rgba(212, 175, 55, 0.40);
+  --dcls-scrollbar-thumb-hover: rgba(245, 215, 127, 0.68);
+}
+
+/* Chế độ Sáng: Trúc Thư / Giấy Điệp (Đồng bộ cả data-theme lẫn body.theme-truc-thu) */
+:root[data-theme="truc-thu"],
+:root[data-theme="light"],
+body.theme-truc-thu {
+  --dcls-surface-texture: var(--dcls-svg-paper-fiber);
+  --dcls-surface-texture-size: 120px 120px;
+
+  /* [T0045] Viền ngà sáng mịn kết hợp bóng hổ phách ấm nhẹ trên nền sáng */
+  --dcls-rim-top-subtle: inset 0 1px 0 rgba(255, 255, 255, 0.72);
+  --dcls-rim-top-default: inset 0 1px 0 rgba(255, 255, 255, 0.86);
+  --dcls-rim-top-strong: inset 0 1px 0 rgba(255, 255, 255, 0.94), inset 0 0 0 1px rgba(154, 116, 18, 0.10);
+
+  --dcls-elev-0-shadow: none;
+  --dcls-elev-1-shadow:
+    var(--dcls-rim-top-subtle),
+    0 1px 3px rgba(122, 62, 16, 0.06),
+    0 4px 12px rgba(139, 69, 19, 0.06);
+  --dcls-elev-2-shadow:
+    var(--dcls-rim-top-default),
+    0 2px 6px rgba(122, 62, 16, 0.07),
+    0 10px 24px rgba(139, 69, 19, 0.09);
+  --dcls-elev-3-shadow:
+    var(--dcls-rim-top-strong),
+    0 6px 14px rgba(122, 62, 16, 0.09),
+    0 16px 36px rgba(139, 69, 19, 0.13);
+  --dcls-elev-4-shadow:
+    var(--dcls-rim-top-strong),
+    0 12px 28px rgba(102, 48, 12, 0.14),
+    0 24px 56px rgba(139, 69, 19, 0.18),
+    0 0 0 1px rgba(154, 116, 18, 0.18);
+
+  --dcls-glass-bg-fallback: rgba(252, 248, 238, 0.96);
+  --dcls-glass-tint: linear-gradient(160deg, rgba(255, 255, 255, 0.55) 0%, rgba(184, 137, 23, 0.06) 65%, rgba(139, 37, 0, 0.04) 100%);
+  --dcls-featured-wash:
+    radial-gradient(120% 90% at 100% 0%, rgba(184, 137, 23, 0.13) 0%, transparent 55%),
+    radial-gradient(100% 90% at 0% 100%, rgba(139, 37, 0, 0.07) 0%, transparent 60%);
+  --dcls-reading-bg: #FFFDF8;
+  --dcls-reading-ink: var(--dcls-text-primary, #26160C);
+  --dcls-reading-rule: rgba(154, 116, 18, 0.24);
+  --dcls-hud-bg: rgba(250, 244, 231, 0.88);
+  --dcls-hud-bg-fallback: rgba(250, 244, 231, 0.97);
+  --dcls-sheen-gradient: linear-gradient(
+    135deg,
+    rgba(184, 137, 23, 0.16) 0%,
+    rgba(255, 252, 242, 0.65) 42%,
+    rgba(139, 37, 0, 0.08) 76%,
+    rgba(154, 116, 18, 0.20) 100%
+  );
+  --dcls-sheen-streak: linear-gradient(
+    105deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.55) 48%,
+    rgba(255, 248, 220, 0.80) 50%,
+    rgba(255, 255, 255, 0.45) 52%,
+    transparent 80%
+  );
+  --dcls-backdrop-bg: rgba(38, 22, 12, 0.56);
+  --dcls-focus-ring: var(--dcls-vermilion, #8B2500);
+
+  /* [T0046] Biến thanh cuộn Trúc Thư Giấy Điệp */
+  --dcls-scrollbar-track: #EAE0CD;
+  --dcls-scrollbar-thumb: rgba(139, 37, 0, 0.36);
+  --dcls-scrollbar-thumb-hover: rgba(139, 37, 0, 0.62);
+}
+
+/* Khi trang giữ data-theme="dark" trên html nhưng bật class body.theme-muc-co (Quần Anh Hội) */
+body.theme-muc-co {
+  --dcls-surface-texture: var(--dcls-svg-lacquer-grain);
+  --dcls-focus-ring: var(--dcls-gold, #D4AF37);
+  --dcls-scrollbar-track: #140D09;
+  --dcls-scrollbar-thumb: rgba(212, 175, 55, 0.40);
+  --dcls-scrollbar-thumb-hover: rgba(245, 215, 127, 0.68);
+}
+
+/* Tiện ích đắp lớp vân chất liệu Sơn Mài / Giấy Điệp độc lập */
+.dcls-textured-surface {
+  background-image: var(--dcls-surface-texture);
+  background-size: var(--dcls-surface-texture-size, 120px 120px);
+  background-repeat: repeat;
+}
+
+/* --------------------------------------------------------------------------
+   [T0046] HỆ THỐNG THANH CUỘN CHUẨN MODERN WEB GUIDANCE
+   - Dùng `scrollbar-color` trên `:root` TUYỆT ĐỐI KHÔNG CÓ transition.
+   - Bọc toàn bộ `::-webkit-scrollbar*` mảnh 8px trong `@supports not (scrollbar-color: auto)`
+     kèm `scrollbar-width: auto` reset cho trình duyệt WebKit cũ.
+   -------------------------------------------------------------------------- */
+:root {
+  scrollbar-color: var(--dcls-scrollbar-thumb) var(--dcls-scrollbar-track);
+}
+
+body.theme-truc-thu,
+.dcls-scroll-area {
+  scrollbar-color: var(--dcls-scrollbar-thumb) var(--dcls-scrollbar-track);
+}
+
+.dcls-scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--dcls-scrollbar-thumb) var(--dcls-scrollbar-track);
+}
+
+@supports not (scrollbar-color: auto) {
+  :root,
+  body.theme-truc-thu,
+  .dcls-scroll-area,
+  .dcls-scroll-thin {
+    scrollbar-width: auto;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background-color: var(--dcls-scrollbar-track, #140D09);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: var(--dcls-scrollbar-thumb, rgba(212, 175, 55, 0.40));
+    border-radius: var(--radius-pill, 9999px);
+    border: 2px solid var(--dcls-scrollbar-track, #140D09);
+    background-clip: padding-box;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: var(--dcls-scrollbar-thumb-hover, rgba(245, 215, 127, 0.68));
+  }
+
+  ::-webkit-scrollbar-corner {
+    background-color: var(--dcls-scrollbar-track, #140D09);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   [T0047 – T0051] HỆ THỐNG 5 CẤP ĐỘ NỔI BỀ MẶT (ELEVATION E0..E4)
+   - Không bao giờ áp màu đè lên <canvas> hoặc vùng WebGL 3D.
+   -------------------------------------------------------------------------- */
+
+/* [T0047] E0 — Nền Tảng / Mặt Phẳng Gốc (Ground Canvas Surface) */
+.dcls-elevation-0,
+.dcls-surface-e0,
+.dcls-e0,
+[data-dcls-elevation="0"] {
+  background-color: var(--dcls-bg-canvas, #120B08);
+  background-image: var(--dcls-surface-texture);
+  background-size: var(--dcls-surface-texture-size, 120px 120px);
+  color: var(--dcls-text-primary, #F4EAD5);
+  box-shadow: var(--dcls-elev-0-shadow);
+}
+
+/* [T0048] E1 — Bề Mặt Tựa Nhẹ / Thanh Lọc / Khối Phụ (Low-Relief Seated Surface) */
+.dcls-elevation-1,
+.dcls-surface-e1,
+.dcls-e1,
+[data-dcls-elevation="1"] {
+  background-color: var(--dcls-surface-1, #1B120D);
+  background-image: var(--dcls-surface-texture);
+  background-size: var(--dcls-surface-texture-size, 120px 120px);
+  color: var(--dcls-text-primary, #F4EAD5);
+  border: 1px solid var(--dcls-border-subtle, rgba(212, 175, 55, 0.14));
+  border-radius: var(--radius-sm, 10px);
+  box-shadow: var(--dcls-elev-1-shadow);
+}
+
+/* [T0049] E2 — Thẻ Chuẩn / Tủ Trưng Bày / Khối Nội Dung Chính (Standard Raised Surface) */
+.dcls-elevation-2,
+.dcls-surface-e2,
+.dcls-e2,
+[data-dcls-elevation="2"] {
+  background-color: var(--dcls-surface-2, #231711);
+  background-image: var(--dcls-surface-texture);
+  background-size: var(--dcls-surface-texture-size, 120px 120px);
+  color: var(--dcls-text-primary, #F4EAD5);
+  border: 1px solid var(--dcls-border-default, rgba(212, 175, 55, 0.24));
+  border-radius: var(--radius-md, 14px);
+  box-shadow: var(--dcls-elev-2-shadow);
+}
+
+/* [T0050] E3 — Thanh Neo Nổi / Ngăn Kéo / Popover / Thẻ Đang Chọn (Floating Surface) */
+.dcls-elevation-3,
+.dcls-surface-e3,
+.dcls-e3,
+[data-dcls-elevation="3"] {
+  background-color: var(--dcls-surface-3, #2C1D15);
+  background-image: var(--dcls-surface-texture);
+  background-size: var(--dcls-surface-texture-size, 120px 120px);
+  color: var(--dcls-text-primary, #F4EAD5);
+  border: 1px solid var(--dcls-border-gold, rgba(212, 175, 55, 0.42));
+  border-radius: var(--radius-lg, 20px);
+  box-shadow: var(--dcls-elev-3-shadow);
+}
+
+/* [T0051] E4 — Điện Các Tối Thượng / Modal / Sử Quan AI / Chiếu Thư Nổi (Command Overlay) */
+.dcls-elevation-4,
+.dcls-surface-e4,
+.dcls-e4,
+[data-dcls-elevation="4"] {
+  background-color: var(--dcls-surface-elevated, #342219);
+  background-image: var(--dcls-surface-texture);
+  background-size: var(--dcls-surface-texture-size, 120px 120px);
+  color: var(--dcls-text-primary, #F4EAD5);
+  border: 1.5px solid var(--dcls-border-gold, #D4AF37);
+  border-radius: var(--radius-xl, 28px);
+  box-shadow: var(--dcls-elev-4-shadow);
+}
+
+/* Bổ trợ tương thích cho cả [data-theme="truc-thu"], [data-theme="light"] và body.theme-truc-thu */
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu)
+  :is(.dcls-elevation-0, .dcls-surface-e0, .dcls-e0, [data-dcls-elevation="0"]) {
+  background-color: var(--dcls-bg-canvas, #F4EEDF);
+  color: var(--dcls-text-primary, #26160C);
+}
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu)
+  :is(.dcls-elevation-1, .dcls-surface-e1, .dcls-e1, [data-dcls-elevation="1"]) {
+  background-color: var(--dcls-surface-1, #FAF5EA);
+  color: var(--dcls-text-primary, #26160C);
+  border-color: var(--dcls-border-subtle, rgba(139, 69, 19, 0.16));
+}
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu)
+  :is(.dcls-elevation-2, .dcls-surface-e2, .dcls-e2, [data-dcls-elevation="2"]) {
+  background-color: var(--dcls-surface-2, #FFFDF9);
+  color: var(--dcls-text-primary, #26160C);
+  border-color: var(--dcls-border-default, #D5C2A5);
+}
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu)
+  :is(.dcls-elevation-3, .dcls-surface-e3, .dcls-e3, [data-dcls-elevation="3"]) {
+  background-color: var(--dcls-surface-3, #FFFFFF);
+  color: var(--dcls-text-primary, #26160C);
+  border-color: var(--dcls-border-gold, #9A7412);
+}
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu)
+  :is(.dcls-elevation-4, .dcls-surface-e4, .dcls-e4, [data-dcls-elevation="4"]) {
+  background-color: var(--dcls-surface-elevated, #FFFDFB);
+  color: var(--dcls-text-primary, #26160C);
+  border-color: var(--dcls-border-gold, #9A7412);
+}
+
+/* --------------------------------------------------------------------------
+   [T0052] MẶT KÍNH SƠN MÀI / GIẤY ĐIỆP MỜ (.dcls-glass-panel)
+   - Có lớp nền dự phòng đặc khi thiết bị không hỗ trợ backdrop-filter.
+   -------------------------------------------------------------------------- */
+.dcls-glass-panel {
+  position: relative;
+  min-width: 0;
+  background-color: var(--dcls-surface-glass, rgba(24, 15, 11, 0.78));
+  background-image: var(--dcls-glass-tint), var(--dcls-surface-texture);
+  background-size: 100% 100%, var(--dcls-surface-texture-size, 120px 120px);
+  color: var(--dcls-text-primary, #F4EAD5);
+  border: 1px solid var(--dcls-border-gold, rgba(212, 175, 55, 0.34));
+  border-radius: var(--radius-lg, 20px);
+  padding: var(--space-5, 20px);
+  box-shadow: var(--dcls-elev-3-shadow);
+  -webkit-backdrop-filter: blur(14px) saturate(135%);
+  backdrop-filter: blur(14px) saturate(135%);
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) .dcls-glass-panel {
+  background-color: var(--dcls-surface-glass, rgba(252, 247, 236, 0.84));
+  color: var(--dcls-text-primary, #26160C);
+  border-color: var(--dcls-border-gold, rgba(154, 116, 18, 0.36));
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .dcls-glass-panel {
+    background-color: var(--dcls-glass-bg-fallback);
+  }
+}
+
+.dcls-glass-panel--compact {
+  padding: var(--space-3, 12px) var(--space-4, 16px);
+  border-radius: var(--radius-md, 14px);
+}
+
+.dcls-glass-panel--strong {
+  border-width: 1.5px;
+  border-color: var(--dcls-gold, #D4AF37);
+  box-shadow: var(--dcls-elev-4-shadow);
+}
+
+/* --------------------------------------------------------------------------
+   [T0053] THẺ DI SẢN CHUẨN (.dcls-card)
+   - Bề mặt E2 mặc định, chống tràn chữ trong Flex/Grid (min-width: 0).
+   -------------------------------------------------------------------------- */
+.dcls-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background-color: var(--dcls-surface-2, #231711);
+  background-image: var(--dcls-surface-texture);
+  background-size: var(--dcls-surface-texture-size, 120px 120px);
+  color: var(--dcls-text-primary, #F4EAD5);
+  border: 1px solid var(--dcls-border-default, rgba(212, 175, 55, 0.24));
+  border-radius: var(--radius-md, 14px);
+  padding: var(--space-5, 20px);
+  box-shadow: var(--dcls-elev-2-shadow);
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) .dcls-card {
+  background-color: var(--dcls-surface-2, #FFFDF9);
+  color: var(--dcls-text-primary, #26160C);
+  border-color: var(--dcls-border-default, #D5C2A5);
+}
+
+.dcls-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3, 12px);
+  margin-bottom: var(--space-3, 12px);
+  min-width: 0;
+}
+
+.dcls-card__title {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  color: var(--dcls-text-primary, inherit);
+  line-height: 1.3;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+  margin: 0;
+}
+
+.dcls-card__body {
+  flex: 1 1 auto;
+  min-width: 0;
+  color: var(--dcls-text-secondary, rgba(244, 234, 213, 0.84));
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) .dcls-card__body {
+  color: var(--dcls-text-secondary, #4A3222);
+}
+
+.dcls-card__meta {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.84rem;
+  color: var(--dcls-text-muted, rgba(244, 234, 213, 0.64));
+  font-variant-numeric: tabular-nums;
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) .dcls-card__meta {
+  color: var(--dcls-text-muted, #73543F);
+}
+
+.dcls-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3, 12px);
+  margin-top: var(--space-4, 16px);
+  padding-top: var(--space-3, 12px);
+  border-top: 1px solid var(--dcls-border-subtle, rgba(212, 175, 55, 0.14));
+}
+
+/* --------------------------------------------------------------------------
+   [T0054] THẺ TƯƠNG TÁC (.dcls-card--interactive)
+   - Chỉ khai báo thuộc tính chuyển động tường minh (compositor-friendly).
+   - Bảo đảm cảm ứng >= 44px, touch-action: manipulation & :focus-visible rõ nét.
+   -------------------------------------------------------------------------- */
+.dcls-card--interactive {
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  text-decoration: none;
+  transform-origin: center bottom;
+  transition:
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.22s ease,
+    background-color 0.22s ease,
+    box-shadow 0.22s ease,
+    color 0.22s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dcls-card--interactive:hover {
+    transform: translateY(-2px);
+    border-color: var(--dcls-gold, #D4AF37);
+    box-shadow: var(--dcls-elev-3-shadow);
+  }
+
+  :is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu)
+    .dcls-card--interactive:hover {
+    border-color: var(--dcls-vermilion, #8B2500);
+  }
+}
+
+.dcls-card--interactive:active {
+  transform: translateY(0) scale(0.992);
+}
+
+.dcls-card--interactive:focus-visible {
+  outline: 2px solid var(--dcls-focus-ring, var(--dcls-gold, #D4AF37));
+  outline-offset: 2px;
+  border-color: var(--dcls-gold, #D4AF37);
+}
+
+.dcls-card--interactive:focus-within {
+  border-color: var(--dcls-border-gold, rgba(212, 175, 55, 0.55));
+}
+
+@media (pointer: coarse) {
+  .dcls-card--interactive {
+    min-height: 44px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   [T0055] THẺ TÔN VINH / BẢO VẬT TIÊU ĐIỂM (.dcls-card--featured)
+   - Sắc hoàng kim chủ đạo, viền sáng đỉnh thẻ vẽ ngay bằng lớp nền để không
+     chiếm dụng pseudo-element khi ghép chung với .dcls-corner-frame & .dcls-metallic-sheen.
+   -------------------------------------------------------------------------- */
+.dcls-card--featured {
+  overflow: hidden;
+  background-color: var(--dcls-surface-3, #2C1D15);
+  background-image:
+    linear-gradient(
+      90deg,
+      transparent 0%,
+      var(--dcls-gold, #D4AF37) 25%,
+      var(--dcls-gold-bright, #F5D77F) 50%,
+      var(--dcls-gold, #D4AF37) 75%,
+      transparent 100%
+    ),
+    var(--dcls-featured-wash),
+    var(--dcls-surface-texture);
+  background-position: top center, center, 0 0;
+  background-size: 76% 2px, 100% 100%, var(--dcls-surface-texture-size, 120px 120px);
+  background-repeat: no-repeat, no-repeat, repeat;
+  border: 1.5px solid var(--dcls-border-gold, #D4AF37);
+  border-radius: var(--radius-lg, 20px);
+  box-shadow:
+    var(--dcls-elev-3-shadow),
+    var(--dcls-shadow-gold, 0 0 24px rgba(212, 175, 55, 0.16));
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) .dcls-card--featured {
+  background-color: var(--dcls-surface-3, #FFFDF8);
+  border-color: var(--dcls-gold, #9A7412);
+}
+
+/* --------------------------------------------------------------------------
+   [T0056] TRANG THƯ TỊCH ĐỌC CHUYÊN SÂU (.dcls-reading-sheet)
+   - Dành cho Tàng Thư Các, Chiếu/Hịch/Cáo, bài luận Quần Anh Hội & đề đọc hiểu.
+   - Tối ưu khổ dòng 72ch, chiều cao dòng 1.78, lề kép cổ thư tinh tế.
+   -------------------------------------------------------------------------- */
+.dcls-reading-sheet {
+  position: relative;
+  width: 100%;
+  max-width: var(--dcls-reading-max-width, 72ch);
+  margin-inline: auto;
+  background-color: var(--dcls-reading-bg);
+  background-image: var(--dcls-surface-texture);
+  background-size: var(--dcls-surface-texture-size, 120px 120px);
+  color: var(--dcls-reading-ink);
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  line-height: 1.78;
+  text-rendering: optimizeLegibility;
+  overflow-wrap: break-word;
+  padding: clamp(var(--space-5, 20px), 4vw, var(--space-10, 40px));
+  border: 1px solid var(--dcls-border-gold, rgba(212, 175, 55, 0.36));
+  border-radius: var(--radius-lg, 20px);
+  box-shadow:
+    var(--dcls-elev-2-shadow),
+    inset 0 0 0 4px var(--dcls-reading-bg),
+    inset 0 0 0 5px var(--dcls-reading-rule);
+}
+
+.dcls-reading-sheet--wide {
+  --dcls-reading-max-width: 92ch;
+}
+
+.dcls-reading-sheet--full {
+  --dcls-reading-max-width: 100%;
+}
+
+.dcls-reading-sheet :is(h1, h2, h3, h4) {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  line-height: 1.3;
+  text-wrap: balance;
+  scroll-margin-top: calc(var(--space-16, 64px) + var(--space-4, 16px));
+}
+
+/* --------------------------------------------------------------------------
+   [T0057] BỀ MẶT HUD CHIẾN THUẬT & KHẢO THÍ (.dcls-hud-surface)
+   - Áp dụng bắt buộc `font-variant-numeric: tabular-nums` cho mọi chỉ số,
+     quân lực, ngân khố, tọa độ, mực thủy triều & đồng hồ đếm ngược.
+   - Bảo toàn `pointer-events` cho lớp phủ WebGL 3D / Canvas 2D.
+   -------------------------------------------------------------------------- */
+.dcls-hud-layer {
+  pointer-events: none;
+  z-index: var(--z-hud, 100);
+}
+
+.dcls-hud-surface {
+  position: relative;
+  pointer-events: auto;
+  min-width: 0;
+  background-color: var(--dcls-hud-bg);
+  background-image: var(--dcls-surface-texture);
+  background-size: var(--dcls-surface-texture-size, 120px 120px);
+  color: var(--dcls-text-primary, #F4EAD5);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-variant-numeric: tabular-nums;
+  border: 1px solid var(--dcls-border-gold, rgba(212, 175, 55, 0.42));
+  border-radius: var(--radius-sm, 10px);
+  padding: var(--space-2, 8px) var(--space-3, 12px);
+  box-shadow: var(--dcls-elev-2-shadow);
+  -webkit-backdrop-filter: blur(10px) saturate(125%);
+  backdrop-filter: blur(10px) saturate(125%);
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) .dcls-hud-surface {
+  color: var(--dcls-text-primary, #26160C);
+  border-color: var(--dcls-border-gold, #9A7412);
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .dcls-hud-surface {
+    background-color: var(--dcls-hud-bg-fallback);
+  }
+}
+
+.dcls-hud-surface :is(output, time, [data-metric], .dcls-hud-value),
+.dcls-tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+:is(button, a, [role="button"]).dcls-hud-surface {
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    transform 0.16s ease,
+    background-color 0.16s ease,
+    border-color 0.16s ease,
+    color 0.16s ease,
+    box-shadow 0.16s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  :is(button, a, [role="button"]).dcls-hud-surface:hover {
+    border-color: var(--dcls-gold-bright, #F5D77F);
+    transform: translateY(-1px);
+  }
+}
+
+:is(button, a, [role="button"]).dcls-hud-surface:focus-visible {
+  outline: 2px solid var(--dcls-focus-ring, var(--dcls-gold, #D4AF37));
+  outline-offset: 2px;
+}
+
+@media (pointer: coarse) {
+  :is(button, a, [role="button"]).dcls-hud-surface {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   [T0058] KHUNG TRƯNG BÀY ĐA PHƯƠNG TIỆN & HIỆN VẬT 3D (.dcls-media-frame)
+   - Tuyệt đối không can thiệp kích thước nội tại width/height của thẻ <canvas>.
+   -------------------------------------------------------------------------- */
+.dcls-media-frame {
+  position: relative;
+  overflow: hidden;
+  min-width: 0;
+  background-color: var(--dcls-surface-1, #18100C);
+  border: 1.5px solid var(--dcls-border-gold, rgba(212, 175, 55, 0.44));
+  border-radius: var(--radius-md, 14px);
+  box-shadow: var(--dcls-elev-2-shadow);
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) .dcls-media-frame {
+  background-color: var(--dcls-surface-1, #F5EFE2);
+  border-color: var(--dcls-border-gold, #B89C76);
+}
+
+.dcls-media-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  box-shadow:
+    var(--dcls-rim-top-default),
+    inset 0 0 24px rgba(0, 0, 0, 0.22);
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) .dcls-media-frame::after {
+  box-shadow:
+    var(--dcls-rim-top-default),
+    inset 0 0 18px rgba(122, 62, 16, 0.08);
+}
+
+.dcls-media-frame > :is(img, video, iframe, model-viewer) {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  border: 0;
+}
+
+.dcls-media-frame--16x9 {
+  aspect-ratio: 16 / 9;
+}
+
+.dcls-media-frame--4x3 {
+  aspect-ratio: 4 / 3;
+}
+
+.dcls-media-frame--1x1 {
+  aspect-ratio: 1 / 1;
+}
+
+.dcls-media-frame--16x9 > :is(img, video, iframe, model-viewer),
+.dcls-media-frame--4x3 > :is(img, video, iframe, model-viewer),
+.dcls-media-frame--1x1 > :is(img, video, iframe, model-viewer) {
+  height: 100%;
+  object-fit: cover;
+}
+
+.dcls-media-frame__caption {
+  padding: var(--space-2, 8px) var(--space-3, 12px);
+  background-color: var(--dcls-surface-2, #231711);
+  border-top: 1px solid var(--dcls-border-subtle, rgba(212, 175, 55, 0.18));
+  font-size: 0.82rem;
+  color: var(--dcls-text-secondary, rgba(244, 234, 213, 0.82));
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) .dcls-media-frame__caption {
+  background-color: var(--dcls-surface-2, #FFFDF9);
+  color: var(--dcls-text-secondary, #4A3222);
+}
+
+/* --------------------------------------------------------------------------
+   [T0059] ÁNH KIM SƠN THẾP VÀNG QUỲ / ĐỒNG CỔ (.dcls-metallic-sheen)
+   - Dùng lớp giả ::after để kết hợp hoàn hảo cùng .dcls-corner-frame (::before).
+   - Chỉ diễn hoạt `transform` & `opacity` (compositor-friendly).
+   -------------------------------------------------------------------------- */
+.dcls-metallic-sheen {
+  position: relative;
+  overflow: hidden;
+  background-image: var(--dcls-sheen-gradient);
+  border-color: var(--dcls-gold, #D4AF37);
+  box-shadow: var(--dcls-rim-top-strong);
+}
+
+.dcls-metallic-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: var(--dcls-sheen-streak);
+  transform: translateX(-115%);
+  opacity: 0;
+  transition:
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.25s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dcls-metallic-sheen:hover::after,
+  .dcls-card--interactive:hover .dcls-metallic-sheen::after {
+    transform: translateX(115%);
+    opacity: 1;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   [T0060] ĐƯỜNG NGĂN HOA VĂN CUNG ĐÌNH (.dcls-divider-ornate)
+   - Hỗ trợ cả <hr class="dcls-divider-ornate">, <div class="dcls-divider-ornate"></div>
+     lẫn thanh ngăn có nhãn chữ ở giữa.
+   -------------------------------------------------------------------------- */
+.dcls-divider-ornate {
+  position: relative;
+  overflow: visible;
+  border: 0;
+  margin-block: var(--space-6, 24px);
+  color: var(--dcls-gold, #D4AF37);
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) .dcls-divider-ornate {
+  color: var(--dcls-vermilion, #8B2500);
+}
+
+/* Trường hợp <hr> hoặc khối rỗng: vẽ 2 đường vuốt mảnh + hoa văn kim cương ở tâm */
+hr.dcls-divider-ornate,
+.dcls-divider-ornate:empty {
+  display: block;
+  width: 100%;
+  height: 16px;
+  background:
+    linear-gradient(
+      90deg,
+      transparent 0%,
+      var(--dcls-border-gold, rgba(212, 175, 55, 0.48)) 32%,
+      currentColor 44%,
+      transparent 45.5%,
+      transparent 54.5%,
+      currentColor 56%,
+      var(--dcls-border-gold, rgba(212, 175, 55, 0.48)) 68%,
+      transparent 100%
+    ) center / 100% 1px no-repeat;
+}
+
+hr.dcls-divider-ornate::before,
+.dcls-divider-ornate:empty::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 36px;
+  height: 16px;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  background-color: currentColor;
+  -webkit-mask: var(--dcls-svg-divider-emblem) center / contain no-repeat;
+  mask: var(--dcls-svg-divider-emblem) center / contain no-repeat;
+}
+
+/* Trường hợp có chữ/nhãn chương mục bên trong */
+.dcls-divider-ornate:not(hr):not(:empty) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3, 12px);
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-align: center;
+}
+
+.dcls-divider-ornate:not(hr):not(:empty)::before,
+.dcls-divider-ornate:not(hr):not(:empty)::after {
+  content: "";
+  flex: 1 1 24px;
+  height: 1px;
+}
+
+.dcls-divider-ornate:not(hr):not(:empty)::before {
+  background: linear-gradient(90deg, transparent 0%, var(--dcls-border-gold, rgba(212, 175, 55, 0.35)) 55%, currentColor 100%);
+}
+
+.dcls-divider-ornate:not(hr):not(:empty)::after {
+  background: linear-gradient(270deg, transparent 0%, var(--dcls-border-gold, rgba(212, 175, 55, 0.35)) 55%, currentColor 100%);
+}
+
+/* --------------------------------------------------------------------------
+   [T0061] KHUNG BỐN GÓC CHIỆN CỔ CUNG ĐÌNH (.dcls-corner-frame)
+   - Dựng đủ 4 góc hồi văn trên một lớp giả ::before duy nhất qua CSS Mask,
+     không cần thêm thẻ HTML phụ, tự động đổi màu theo theme.
+   -------------------------------------------------------------------------- */
+.dcls-corner-frame {
+  position: relative;
+  --dcls-corner-size: 22px;
+  --dcls-corner-inset: 6px;
+  --dcls-corner-color: var(--dcls-gold, #D4AF37);
+  --dcls-corner-opacity: 0.84;
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) .dcls-corner-frame {
+  --dcls-corner-color: var(--dcls-vermilion, #8B2500);
+  --dcls-corner-opacity: 0.76;
+}
+
+.dcls-corner-frame--sm {
+  --dcls-corner-size: 16px;
+  --dcls-corner-inset: 4px;
+}
+
+.dcls-corner-frame--lg {
+  --dcls-corner-size: 28px;
+  --dcls-corner-inset: 8px;
+}
+
+.dcls-corner-frame::before {
+  content: "";
+  position: absolute;
+  inset: var(--dcls-corner-inset, 6px);
+  pointer-events: none;
+  z-index: 1;
+  background-color: var(--dcls-corner-color);
+  opacity: var(--dcls-corner-opacity);
+  -webkit-mask-image:
+    var(--dcls-svg-corner-tl),
+    var(--dcls-svg-corner-tr),
+    var(--dcls-svg-corner-bl),
+    var(--dcls-svg-corner-br);
+  mask-image:
+    var(--dcls-svg-corner-tl),
+    var(--dcls-svg-corner-tr),
+    var(--dcls-svg-corner-bl),
+    var(--dcls-svg-corner-br);
+  -webkit-mask-position: top left, top right, bottom left, bottom right;
+  mask-position: top left, top right, bottom left, bottom right;
+  -webkit-mask-size: var(--dcls-corner-size) var(--dcls-corner-size);
+  mask-size: var(--dcls-corner-size) var(--dcls-corner-size);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  transition: opacity 0.22s ease, background-color 0.22s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dcls-corner-frame.dcls-card--interactive:hover::before {
+    --dcls-corner-opacity: 1;
+  }
+}
+
+/* Dự phòng thanh góc chữ L cho trình duyệt cực cũ không hỗ trợ CSS Mask */
+@supports not ((mask-image: none) or (-webkit-mask-image: none)) {
+  .dcls-corner-frame::before {
+    background-color: transparent;
+    background-image:
+      linear-gradient(var(--dcls-corner-color), var(--dcls-corner-color)),
+      linear-gradient(var(--dcls-corner-color), var(--dcls-corner-color)),
+      linear-gradient(var(--dcls-corner-color), var(--dcls-corner-color)),
+      linear-gradient(var(--dcls-corner-color), var(--dcls-corner-color)),
+      linear-gradient(var(--dcls-corner-color), var(--dcls-corner-color)),
+      linear-gradient(var(--dcls-corner-color), var(--dcls-corner-color)),
+      linear-gradient(var(--dcls-corner-color), var(--dcls-corner-color)),
+      linear-gradient(var(--dcls-corner-color), var(--dcls-corner-color));
+    background-position:
+      top left, top left,
+      top right, top right,
+      bottom left, bottom left,
+      bottom right, bottom right;
+    background-size:
+      var(--dcls-corner-size) 1.5px, 1.5px var(--dcls-corner-size),
+      var(--dcls-corner-size) 1.5px, 1.5px var(--dcls-corner-size),
+      var(--dcls-corner-size) 1.5px, 1.5px var(--dcls-corner-size),
+      var(--dcls-corner-size) 1.5px, 1.5px var(--dcls-corner-size);
+    background-repeat: no-repeat;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   [T0062] NGĂN CUỘN LAN TRUYỀN TRÊN DIALOG & BACKDROP (MODERN MODAL CONTAINMENT)
+   - Dùng `overscroll-behavior: contain` trên `dialog:modal` và
+     `overflow: hidden; overscroll-behavior: contain` trên `dialog::backdrop`.
+   - Tuyệt đối không gán `position: fixed` lên `html`/`body` gây nhảy vị trí cuộn.
+   -------------------------------------------------------------------------- */
+dialog:modal,
+.dcls-modal-surface,
+.dcls-drawer-surface {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop,
+.dcls-backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.dcls-modal-surface {
+  z-index: var(--z-modal, 2000);
+  background-color: var(--dcls-surface-elevated, #342219);
+  background-image: var(--dcls-surface-texture);
+  background-size: var(--dcls-surface-texture-size, 120px 120px);
+  color: var(--dcls-text-primary, #F4EAD5);
+  border: 1.5px solid var(--dcls-border-gold, #D4AF37);
+  border-radius: var(--radius-xl, 28px);
+  box-shadow: var(--dcls-elev-4-shadow);
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) .dcls-modal-surface {
+  background-color: var(--dcls-surface-elevated, #FFFDFB);
+  color: var(--dcls-text-primary, #26160C);
+  border-color: var(--dcls-border-gold, #9A7412);
+}
+
+.dcls-modal-surface::backdrop,
+.dcls-backdrop {
+  background-color: var(--dcls-backdrop-bg);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+
+/* Bảo vệ tuyệt đối thẻ <canvas> 2D/WebGL 3D nằm bên trong bất kỳ bề mặt nào */
+:is(
+  .dcls-elevation-0,
+  .dcls-elevation-1,
+  .dcls-elevation-2,
+  .dcls-elevation-3,
+  .dcls-elevation-4,
+  .dcls-surface-e0,
+  .dcls-surface-e1,
+  .dcls-surface-e2,
+  .dcls-surface-e3,
+  .dcls-surface-e4,
+  .dcls-e0,
+  .dcls-e1,
+  .dcls-e2,
+  .dcls-e3,
+  .dcls-e4,
+  .dcls-card,
+  .dcls-glass-panel,
+  .dcls-hud-surface,
+  .dcls-media-frame
+) canvas {
+  background-image: none;
+}
+
+/* --------------------------------------------------------------------------
+   [T0063] TRỢ NĂNG TƯƠNG PHẢN CAO, CHẾ ĐỘ IN & GIẢM CHUYỂN ĐỘNG (WCAG 2.2)
+   - Đồng bộ cả `@media (prefers-reduced-motion: reduce)` và `.hg-reduced-motion`.
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .dcls-card--interactive,
+  :is(button, a, [role="button"]).dcls-hud-surface,
+  .dcls-metallic-sheen::after,
+  .dcls-corner-frame::before {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+
+  .dcls-card--interactive:hover,
+  .dcls-card--interactive:active,
+  :is(button, a, [role="button"]).dcls-hud-surface:hover {
+    transform: none;
+  }
+
+  .dcls-metallic-sheen::after {
+    display: none;
+  }
+}
+
+.hg-reduced-motion .dcls-card--interactive,
+.hg-reduced-motion :is(button, a, [role="button"]).dcls-hud-surface,
+.hg-reduced-motion .dcls-metallic-sheen::after,
+.hg-reduced-motion .dcls-corner-frame::before {
+  transition: none !important;
+  animation: none !important;
+  transform: none !important;
+}
+
+@media (forced-colors: active) {
+  .dcls-card,
+  .dcls-glass-panel,
+  .dcls-reading-sheet,
+  .dcls-hud-surface,
+  .dcls-media-frame,
+  .dcls-modal-surface {
+    border: 1px solid CanvasText;
+    box-shadow: none;
+    background-image: none;
+  }
+
+  .dcls-corner-frame::before,
+  .dcls-metallic-sheen::after {
+    display: none;
+  }
+}
+
+@media print {
+  .dcls-card,
+  .dcls-glass-panel,
+  .dcls-reading-sheet,
+  .dcls-media-frame {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    border: 1px solid #888888 !important;
+    break-inside: avoid;
+  }
+
+  .dcls-hud-surface {
+    box-shadow: none !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+}

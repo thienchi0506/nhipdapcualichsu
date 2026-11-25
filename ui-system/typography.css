@@ -1,0 +1,646 @@
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — ENTERPRISE HERITAGE DESIGN SYSTEM
+   Module      : ui-system/typography.css
+   Specialist  : A02 (Mục Chính 1 — Quản lý bởi Tổng Công Trình Sư LEAD-01)
+   Task Range  : T0022–T0042
+   Description : Hệ thống Typography 4 vai trò chuẩn tiếng Việt sắc nét:
+                 1. Display   : Playfair Display (--font-display)
+                 2. Editorial : Noto Serif       (--font-editorial)
+                 3. UI        : Be Vietnam Pro   (--font-ui)
+                 4. Numeric   : JetBrains Mono   (--font-mono)
+                 Tích hợp thang chữ linh hoạt clamp() đạt chuẩn WCAG 1.4.4,
+                 text-wrap: balance / pretty, tabular-nums lining-nums cho
+                 đồng hồ/điểm số/tọa độ/thủy triều, và triệt tiêu lỗi rơi
+                 phông chữ hệ thống trên toàn bộ popup/modal/widget.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   [T0022] CẦU NỐI BIẾN PHÔNG CHỮ & THANG ĐO TYPOGRAPHY DỰ PHÒNG AN TOÀN
+   Sử dụng :where(:root) (độ đặc hiệu 0,0,0) để cung cấp giá trị dự phòng khi
+   tệp được nạp độc lập mà không bao giờ ghi đè ui-system/tokens.css.
+   -------------------------------------------------------------------------- */
+:where(:root) {
+  --font-display: 'Playfair Display', 'Noto Serif', Georgia, serif;
+  --font-editorial: 'Noto Serif', Georgia, serif;
+  --font-ui: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+
+  /* Thang Fluid Typography (min/max theo rem, tỷ lệ max/min <= 2.0 đạt WCAG 1.4.4) */
+  --dcls-size-display-hero: clamp(2.125rem, 1.35rem + 3.4vw, 4.25rem);
+  --dcls-size-h1: clamp(1.75rem, 1.25rem + 2.2vw, 3rem);
+  --dcls-size-h2: clamp(1.375rem, 1.05rem + 1.45vw, 2.25rem);
+  --dcls-size-h3: clamp(1.15rem, 0.98rem + 0.8vw, 1.625rem);
+  --dcls-size-h4: clamp(1rem, 0.92rem + 0.4vw, 1.25rem);
+  --dcls-size-prose: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  --dcls-size-quote: clamp(1.025rem, 0.96rem + 0.32vw, 1.2rem);
+  --dcls-size-ui-label: clamp(0.8125rem, 0.78rem + 0.15vw, 0.875rem);
+  --dcls-size-eyebrow: clamp(0.75rem, 0.71rem + 0.18vw, 0.84375rem);
+  --dcls-size-era-pill: clamp(0.75rem, 0.72rem + 0.15vw, 0.8125rem);
+
+  /* Nhịp dòng không đơn vị (unitless line-height) bảo vệ dấu chồng tiếng Việt */
+  --dcls-leading-display: 1.18;
+  --dcls-leading-tight: 1.24;
+  --dcls-leading-snug: 1.35;
+  --dcls-leading-ui: 1.5;
+  --dcls-leading-editorial: 1.78;
+
+  /* Độ rộng dòng tối ưu khả năng đọc (Readability Measure) */
+  --dcls-measure-prose: 68ch;
+  --dcls-measure-compact: 56ch;
+}
+
+/* --------------------------------------------------------------------------
+   [T0023] NỀN TẢNG HIỂN THỊ DẤU TIẾNG VIỆT & KẾ THỪA PHÔNG CHỮ FORM CONTROLS
+   -------------------------------------------------------------------------- */
+:where(html) {
+  font-kerning: normal;
+  font-variant-ligatures: common-ligatures contextual;
+  font-synthesis-weight: none;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+:where(body) {
+  text-align: start;
+  overflow-wrap: break-word;
+}
+
+/* Ngăn trình duyệt tự ý ép Arial / MS Shell Dlg lên nút bấm & ô nhập liệu */
+:where(button, input, select, textarea, optgroup) {
+  font-family: inherit;
+  font-feature-settings: inherit;
+  font-variation-settings: inherit;
+}
+
+/* --------------------------------------------------------------------------
+   [T0024] TIỆN ÍCH 4 VAI TRÒ PHÔNG CHỮ (4-ROLE FONT FAMILY UTILITIES)
+   -------------------------------------------------------------------------- */
+.dcls-font-display {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+}
+
+.dcls-font-editorial {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+}
+
+.dcls-font-ui {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+}
+
+.dcls-font-mono {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+}
+
+/* --------------------------------------------------------------------------
+   [T0025–T0029] THANG FLUID TYPOGRAPHY CHO DISPLAY HERO & H1..H4
+   -------------------------------------------------------------------------- */
+
+/* [T0025] Display Hero — Đại tự trang chào, bức trướng chiến dịch, vinh danh */
+.dcls-display-hero {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: var(--dcls-size-display-hero, clamp(2.125rem, 1.35rem + 3.4vw, 4.25rem));
+  font-weight: 900;
+  line-height: var(--dcls-leading-display, 1.18);
+  letter-spacing: -0.01em;
+  font-kerning: normal;
+  text-wrap: balance;
+}
+
+/* [T0026] Heading 1 — Tiêu đề chính của phân khu / sảnh lớn */
+.dcls-h1 {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: var(--dcls-size-h1, clamp(1.75rem, 1.25rem + 2.2vw, 3rem));
+  font-weight: 800;
+  line-height: 1.22;
+  letter-spacing: -0.005em;
+  font-kerning: normal;
+  text-wrap: balance;
+}
+
+/* [T0027] Heading 2 — Tiêu đề chương mục / chuyên đề lịch sử */
+.dcls-h2 {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: var(--dcls-size-h2, clamp(1.375rem, 1.05rem + 1.45vw, 2.25rem));
+  font-weight: 700;
+  line-height: 1.28;
+  letter-spacing: 0;
+  font-kerning: normal;
+  text-wrap: balance;
+}
+
+/* [T0028] Heading 3 — Tiêu đề thẻ cổ vật, bài học, đề thi */
+.dcls-h3 {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: var(--dcls-size-h3, clamp(1.15rem, 0.98rem + 0.8vw, 1.625rem));
+  font-weight: 700;
+  line-height: var(--dcls-leading-snug, 1.35);
+  letter-spacing: 0;
+  font-kerning: normal;
+  text-wrap: balance;
+}
+
+/* [T0029] Heading 4 — Tiểu mục điều khiển, bảng thông tin phụ trợ */
+.dcls-h4 {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: var(--dcls-size-h4, clamp(1rem, 0.92rem + 0.4vw, 1.25rem));
+  font-weight: 700;
+  line-height: 1.42;
+  letter-spacing: 0;
+  text-wrap: balance;
+}
+
+/* --------------------------------------------------------------------------
+   [T0030] VĂN BẢN BIÊN TẬP CHUYÊN SÂU (.dcls-editorial-prose)
+   Độ dài dòng chuẩn 68ch, line-height 1.78 tối ưu đọc dài tiếng Việt có dấu.
+   -------------------------------------------------------------------------- */
+.dcls-editorial-prose {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: var(--dcls-size-prose, clamp(1rem, 0.95rem + 0.25vw, 1.125rem));
+  font-weight: 400;
+  line-height: 1.78;
+  max-width: 68ch;
+  max-inline-size: var(--dcls-measure-prose, 68ch);
+  color: var(--dcls-text-primary, inherit);
+  text-align: start;
+  text-wrap: pretty;
+  overflow-wrap: break-word;
+  font-kerning: normal;
+  font-variant-ligatures: common-ligatures;
+}
+
+.dcls-editorial-prose :where(p, ul, ol, dl, figure) {
+  margin-block: 0 1.25em;
+}
+
+.dcls-editorial-prose > :where(:last-child) {
+  margin-block-end: 0;
+}
+
+.dcls-editorial-prose :where(h2) {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: var(--dcls-size-h2, clamp(1.375rem, 1.05rem + 1.45vw, 2.25rem));
+  line-height: 1.28;
+  margin-block: 1.75em 0.65em;
+  text-wrap: balance;
+}
+
+.dcls-editorial-prose :where(h3) {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: var(--dcls-size-h3, clamp(1.15rem, 0.98rem + 0.8vw, 1.625rem));
+  line-height: 1.35;
+  margin-block: 1.5em 0.55em;
+  text-wrap: balance;
+}
+
+.dcls-editorial-prose :where(h4) {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: var(--dcls-size-h4, clamp(1rem, 0.92rem + 0.4vw, 1.25rem));
+  line-height: 1.42;
+  margin-block: 1.35em 0.45em;
+  text-wrap: balance;
+}
+
+.dcls-editorial-prose :where(ul, ol) {
+  padding-inline-start: 1.5em;
+}
+
+.dcls-editorial-prose :where(li + li) {
+  margin-block-start: 0.45em;
+}
+
+.dcls-editorial-prose :where(strong, b) {
+  font-weight: 700;
+  color: var(--dcls-text-primary, inherit);
+}
+
+.dcls-editorial-prose :where(a) {
+  color: var(--dcls-text-accent, var(--dcls-gold-bright, #F5D77F));
+  text-decoration: underline;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.2em;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+:root[data-theme="truc-thu"] .dcls-editorial-prose :where(a),
+body.theme-truc-thu .dcls-editorial-prose :where(a) {
+  color: var(--dcls-vermilion, #8B2500);
+}
+
+.dcls-editorial-prose :where(figcaption) {
+  margin-block-start: 0.65em;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--dcls-text-muted, inherit);
+  text-wrap: pretty;
+}
+
+/* --------------------------------------------------------------------------
+   [T0031–T0033] NHÃN GIAO DIỆN, EYEBROW CUNG ĐÌNH & THẺ NIÊN ĐẠI (.dcls-era-pill)
+   Không khóa cứng height/block-size để đạt chuẩn WCAG 1.4.12 Text Spacing.
+   -------------------------------------------------------------------------- */
+
+/* [T0031] UI Label — Nhãn điều khiển, biểu mẫu, chú giải số liệu */
+.dcls-ui-label {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: var(--dcls-size-ui-label, clamp(0.8125rem, 0.78rem + 0.15vw, 0.875rem));
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.015em;
+  color: var(--dcls-text-secondary, inherit);
+}
+
+/* [T0032] Eyebrow — Dòng dẫn nhập nghi lễ phía trên tiêu đề chính */
+.dcls-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2, 0.5rem);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: var(--dcls-size-eyebrow, clamp(0.75rem, 0.71rem + 0.18vw, 0.84375rem));
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--dcls-text-accent, var(--dcls-gold-bright, #F5D77F));
+}
+
+:root[data-theme="truc-thu"] .dcls-eyebrow,
+body.theme-truc-thu .dcls-eyebrow {
+  color: var(--dcls-vermilion, #8B2500);
+}
+
+/* [T0033] Era Pill — Nhãn triều đại / mốc niên đại lịch sử (không dùng balance trên hộp viền) */
+.dcls-era-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1, 0.25rem);
+  min-block-size: 1.75rem;
+  padding-block: 0.25rem;
+  padding-inline: 0.75rem;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--dcls-border-gold, rgba(212, 175, 55, 0.45));
+  background-color: var(--dcls-gold-soft, rgba(212, 175, 55, 0.14));
+  color: var(--dcls-text-accent, var(--dcls-gold-bright, #F5D77F));
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: var(--dcls-size-era-pill, clamp(0.75rem, 0.72rem + 0.15vw, 0.8125rem));
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.035em;
+  font-variant-numeric: tabular-nums lining-nums;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+:root[data-theme="truc-thu"] .dcls-era-pill,
+body.theme-truc-thu .dcls-era-pill {
+  background-color: var(--dcls-gold-soft, rgba(139, 37, 0, 0.08));
+  border-color: var(--dcls-border-gold, #C4A575);
+  color: var(--dcls-vermilion, #8B2500);
+}
+
+/* --------------------------------------------------------------------------
+   [T0034–T0035] TRÍCH DẪN CHIẾU CHỈ (.dcls-blockquote-imperial) & DROPCAP (.dcls-dropcap)
+   -------------------------------------------------------------------------- */
+
+/* [T0034] Blockquote Imperial — Trích dẫn chiếu thư, hịch văn, sử biên niên */
+.dcls-blockquote-imperial {
+  position: relative;
+  margin-block: var(--space-6, 1.5rem);
+  margin-inline: 0;
+  padding-block: var(--space-5, 1.25rem);
+  padding-inline: var(--space-6, 1.5rem) var(--space-5, 1.25rem);
+  max-width: 68ch;
+  max-inline-size: var(--dcls-measure-prose, 68ch);
+  border-left: 4px solid var(--dcls-gold, #D4AF37);
+  border-inline-start: 4px solid var(--dcls-gold, #D4AF37);
+  border-radius: 0 var(--radius-md, 14px) var(--radius-md, 14px) 0;
+  background-color: var(--dcls-surface-2, rgba(212, 175, 55, 0.06));
+  box-shadow: var(--dcls-shadow-sm, 0 4px 16px rgba(0, 0, 0, 0.2));
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: var(--dcls-size-quote, clamp(1.025rem, 0.96rem + 0.32vw, 1.2rem));
+  font-style: italic;
+  line-height: 1.78;
+  color: var(--dcls-text-primary, inherit);
+  text-align: start;
+  text-wrap: pretty;
+  overflow-wrap: break-word;
+}
+
+.dcls-blockquote-imperial :where(p) {
+  margin-block: 0 0.75em;
+}
+
+.dcls-blockquote-imperial :where(p:last-child) {
+  margin-block-end: 0;
+}
+
+.dcls-blockquote-imperial :where(cite, footer, .dcls-blockquote-cite) {
+  display: block;
+  margin-block-start: var(--space-3, 0.75rem);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.875rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: 0.02em;
+  color: var(--dcls-text-accent, var(--dcls-gold, #D4AF37));
+}
+
+:root[data-theme="truc-thu"] .dcls-blockquote-imperial,
+body.theme-truc-thu .dcls-blockquote-imperial {
+  border-left-color: var(--dcls-vermilion, #8B2500);
+  border-inline-start-color: var(--dcls-vermilion, #8B2500);
+  background-color: var(--dcls-surface-1, #FFFDF8);
+  color: var(--dcls-text-primary, #26160C);
+  box-shadow: var(--dcls-shadow-sm, 0 4px 14px rgba(139, 37, 0, 0.07));
+}
+
+:root[data-theme="truc-thu"] .dcls-blockquote-imperial :where(cite, footer, .dcls-blockquote-cite),
+body.theme-truc-thu .dcls-blockquote-imperial :where(cite, footer, .dcls-blockquote-cite) {
+  color: var(--dcls-vermilion, #8B2500);
+}
+
+/* [T0035] Dropcap — Chữ hoa đầu đoạn khắc son thếp vàng (an toàn cho dấu Ấ, Ổ, Ự, Đ) */
+.dcls-dropcap::first-letter,
+.dcls-editorial-prose.has-dropcap > p:first-of-type::first-letter,
+.dcls-dropcap-char {
+  float: left;
+  float: inline-start;
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: clamp(3rem, 2.55rem + 1.4vw, 3.85rem);
+  font-weight: 900;
+  font-style: normal;
+  line-height: 0.96;
+  padding-block: 0.08em 0.04em;
+  padding-inline: 0 0.22em;
+  margin-inline-end: 0.06em;
+  color: var(--dcls-gold-bright, var(--dcls-gold, #D4AF37));
+}
+
+:root[data-theme="truc-thu"] .dcls-dropcap::first-letter,
+:root[data-theme="truc-thu"] .dcls-editorial-prose.has-dropcap > p:first-of-type::first-letter,
+:root[data-theme="truc-thu"] .dcls-dropcap-char,
+body.theme-truc-thu .dcls-dropcap::first-letter,
+body.theme-truc-thu .dcls-editorial-prose.has-dropcap > p:first-of-type::first-letter,
+body.theme-truc-thu .dcls-dropcap-char {
+  color: var(--dcls-vermilion, #8B2500);
+}
+
+/* --------------------------------------------------------------------------
+   [T0036–T0037] CÂN BẰNG TIÊU ĐỀ (balance) & CHỐNG MỒ CÔI CHỮ THẺ (pretty)
+   Tuân thủ chuẩn hiệu năng Modern Web Guidance: tuyệt đối không đặt trên `*`
+   và tránh đặt `balance` lên các nút/hộp có khung viền hẹp.
+   -------------------------------------------------------------------------- */
+
+/* [T0036] Cân bằng dòng tiêu đề h1, h2, h3 trên toàn hệ thống */
+:where(
+  h1,
+  h2,
+  h3,
+  .hero-title,
+  .section-title,
+  .welcome-banner__title,
+  .antique-modal-title,
+  .modal-title,
+  .video-title,
+  .question-title
+) {
+  text-wrap: balance;
+}
+
+.dcls-balance {
+  text-wrap: balance;
+}
+
+/* [T0037] Ngắt dòng thẩm mỹ chống từ mồ côi (orphan/runt) cho đoạn mô tả thẻ & trích dẫn */
+:where(
+  blockquote,
+  .card__desc,
+  .card-desc,
+  .exam-card-desc,
+  .catalog-card-desc,
+  .exam-desc,
+  .roadmap-desc,
+  .tier-desc,
+  .battle-card__desc,
+  .lobby-mode-sub,
+  .lobby-desc,
+  .character-card__desc,
+  .grade-card__desc,
+  .diff-card__desc,
+  .item-card__desc,
+  .stage-card__desc,
+  .postwar-card__desc,
+  .modal-card__desc,
+  .modal-video-desc,
+  .heritage-info-desc,
+  .timeline-desc,
+  .welcome-banner__desc,
+  .forum-hero__desc,
+  .player-desc-note,
+  .relic-desc,
+  .active-relic-desc,
+  .choice-desc,
+  .cmd-desc,
+  .skill-desc,
+  .loot-desc,
+  .reward-desc,
+  .postwar-reward-desc,
+  .weapon-slot-desc,
+  .flip-desc,
+  .ach-desc,
+  .bd938-tac-desc,
+  .bd938-lock-desc,
+  .question-text,
+  .museum-vitrine-card p,
+  .museum-placard p,
+  .historical-card p,
+  .bv-set-card p,
+  .scroll-post-card p
+) {
+  text-wrap: pretty;
+}
+
+.dcls-card-desc,
+.dcls-pretty {
+  text-wrap: pretty;
+}
+
+/* --------------------------------------------------------------------------
+   [T0038–T0039] SỐ HỌC CỐ ĐỊNH ĐỘ RỘNG (TABULAR & LINING NUMS) & MÃ NGUỒN
+   Chống rung lắc bố cục cho đồng hồ đếm ngược, điểm thi, tọa độ, thủy triều.
+   -------------------------------------------------------------------------- */
+.dcls-tabular,
+time,
+output,
+.timer,
+.stat-value,
+.q-palette-btn,
+[id*="clock"],
+[id*="time"]:not(#interactive-timeline),
+[id*="score"],
+:where(
+  .timer-countdown,
+  .countdown,
+  .battle-timer-pill,
+  .mobile-timer-badge,
+  .mobile-timer-text,
+  .tactical-tide-countdown,
+  .tide-countdown-time,
+  .tide-clock-box,
+  .tide-val,
+  .tide-metric-num,
+  .minimap-coords,
+  .score,
+  .score-item,
+  .grand-score-circle,
+  .insight-item-score,
+  .trend-bar-score,
+  .analytics-stat-val,
+  .stat-val,
+  .stat-num,
+  .stat-pill,
+  .stat-card-3d,
+  .hud-stat-box,
+  .hud-stat-item,
+  .river-stat-box,
+  .counter-val,
+  .fc-counter,
+  .collection-counter,
+  .weapon-bar-counter,
+  .battle-code-num,
+  .vn-endgame__stat-val,
+  .progress,
+  .progress-pct-badge,
+  .catalog-counter-badge,
+  .mistake-badge-count,
+  .post-stats-badge,
+  .qah-topic-strip-stat,
+  .qah-trending-stats,
+  .history-table td,
+  .leaderboard-table td,
+  #hg-meter,
+  #minimap-coords,
+  #tide-metric-height,
+  #tide-countdown-val,
+  #bd938-tide,
+  #killed-ships-val,
+  #val-muu-luoc,
+  #fc-current-idx,
+  #fc-total-count,
+  [id^="hud-"],
+  [id^="stat-"],
+  [id^="sum-"],
+  [id^="fs-"],
+  [id^="sb-"],
+  [id*="count"],
+  [id*="coord"],
+  [id*="tide"],
+  [id*="quota"],
+  [id*="progress-num"]
+) {
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
+}
+
+/* [T0039] Mã định danh, tọa độ kỹ thuật & khối pre/code chuẩn JetBrains Mono */
+:where(code, kbd, samp, pre),
+.dcls-code {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.dcls-numeric-mono {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
+}
+
+/* --------------------------------------------------------------------------
+   [T0040–T0042] TRIỆT TIÊU LỖI RƠI PHÔNG HỆ THỐNG TRÊN POPUP / MODAL / WIDGET
+   Sử dụng độ đặc hiệu `:root ...` (+0,1,0) để thắng tuyệt đối các khai báo
+   `font-family: -apple-system, "Segoe UI"...` hoặc `font: ... system-ui` trong
+   su-quan-ao.css, certificate-generator.css, museum-notes.css cũng như thẻ
+   <style> chèn động cuối <head> bởi site-account.js và pwa-client.js (bất kể
+   phần tử được gắn vào <body> hay <html>).
+   -------------------------------------------------------------------------- */
+
+/* [T0040] Sử Quan Ảo AI Modal & Nút nổi (.dcls-su-quan-modal) */
+:root .dcls-su-quan-modal,
+:root .dcls-su-quan-float-btn,
+:root .dcls-su-quan-float-badge,
+:root .dcls-su-quan-modal :is(button, input, select, textarea, optgroup) {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+}
+
+:root .dcls-su-quan-modal .dcls-sq-header h3,
+:root #dcls-sq-title {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+}
+
+:root .dcls-su-quan-modal .dcls-sq-msg.assistant .dcls-sq-msg-bubble {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  line-height: 1.68;
+}
+
+:root .dcls-su-quan-modal :is(code, pre) {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+}
+
+/* [T0041] Bằng Khen / Chứng Nhận Thành Tích (.cert-modal-box) */
+:root .cert-modal-box,
+:root .cert-modal-box :is(button, input, select, textarea) {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+}
+
+:root .cert-modal-box .cert-modal-header h3 {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+}
+
+/* [T0042-A] Hộp Tài Khoản Toàn Trang (.site-account-widget & .account-popover) */
+:root .site-account-widget,
+:root .site-account-popover,
+:root .site-account-widget :is(button, input, select, textarea),
+:root .account-popover,
+:root .account-popover :is(button, input, select, textarea) {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+}
+
+:root .site-account-widget {
+  line-height: 1.4;
+}
+
+/* [T0042-B] Sổ Ghi Chú Bảo Tàng (.museum-notes / #ghi-chu-bao-tang) & Banner PWA */
+:root .museum-notes,
+:root .museum-notes :is(button, input, select, textarea),
+:root .museum-notes__lock input,
+:root .dcls-net-banner,
+:root .dcls-net-banner button,
+:root .btn-pwa-install,
+:root .dcls-pwa-update-toast,
+:root .dcls-pwa-update-toast button {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+}
+
+:root .museum-notes .museum-notes__header h2 {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+}
+
+:root .museum-notes .museum-notes__toolbar h3 {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+}
+
+:root .museum-notes pre {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  line-height: 1.65;
+}
+
+/* --------------------------------------------------------------------------
+   TÔN TRỌNG TÙY CHỌN GIẢM CHUYỂN ĐỘNG (WCAG 2.3.3 / REDUCED MOTION)
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .dcls-editorial-prose :where(a),
+  .dcls-era-pill {
+    transition: none;
+  }
+}

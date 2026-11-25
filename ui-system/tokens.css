@@ -1,0 +1,585 @@
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — ENTERPRISE HERITAGE DESIGN SYSTEM
+   File:        ui-system/tokens.css
+   Agent:       A01 (Specialist UI Design & Software Engineer)
+   Division:    Mục Chính 1 — Quản lý bởi LEAD-01
+   Task Range:  T0001-T0021
+   Architecture: 3-Tier Enterprise Design Tokens
+                 Tier 1: Primitive Scales & Foundational Metrics
+                 Tier 2: Semantic Theme Tokens (--dcls-*)
+                         - Sơn Mài Hoàng Kim (Dark - Default)
+                         - Trúc Thư Giấy Điệp (Light)
+                 Tier 3: Legacy Aliases Bridge (100% Backward Compatibility)
+   Compliance:  WCAG 2.2 AA/AAA Contrast · Modern Web Guidance · Zero FOUC
+   ========================================================================== */
+
+/* ==========================================================================
+   TIER 1: PRIMITIVE COLOR SCALES & FOUNDATIONAL METRICS (T0001–T0010)
+   Theme-invariant raw values. Components MUST consume Tier 2 (--dcls-*)
+   or Tier 1 layout/spacing/z-index/typography scales.
+   ========================================================================== */
+:root {
+  /* ------------------------------------------------------------------------
+     1.1 Hoàng Kim Đông Sơn (Imperial Bronze & Gold Scale: 50..950) — T0001
+     ------------------------------------------------------------------------ */
+  --gold-50:  #FFFDF5;
+  --gold-100: #FFF3D6;
+  --gold-200: #F9E5A7;
+  --gold-300: #F5D77F;
+  --gold-400: #E8C84A;
+  --gold-500: #D4AF37;
+  --gold-600: #B88917;
+  --gold-700: #9A7412;
+  --gold-800: #78580D;
+  --gold-900: #543C08;
+  --gold-950: #302104;
+
+  /* ------------------------------------------------------------------------
+     1.2 Chu Sa Cung Đình (Royal Vermilion & Seal Red Scale: 50..950) — T0002
+     ------------------------------------------------------------------------ */
+  --vermilion-50:  #FDF2F0;
+  --vermilion-100: #FADBD8;
+  --vermilion-200: #F2B8B2;
+  --vermilion-300: #E5887E;
+  --vermilion-400: #D1564A;
+  --vermilion-500: #B8372B;
+  --vermilion-600: #A93226;
+  --vermilion-700: #8E2424;
+  --vermilion-750: #8B2500;
+  --vermilion-800: #7B1E1E;
+  --vermilion-900: #541212;
+  --vermilion-950: #2E0808;
+
+  /* ------------------------------------------------------------------------
+     1.3 Sơn Mài & Gỗ Mun (Lacquer & Ebony Wood Scale: 950..50) — T0003
+     ------------------------------------------------------------------------ */
+  --lacquer-950: #0F0B09;
+  --lacquer-900: #18120E;
+  --lacquer-850: #221914;
+  --lacquer-800: #2C211A;
+  --lacquer-750: #362820;
+  --lacquer-700: #423127;
+  --lacquer-600: #58402E;
+  --lacquer-500: #755943;
+  --lacquer-400: #9A826B;
+  --lacquer-300: #B8A590;
+  --lacquer-200: #C8B89E;
+  --lacquer-100: #E5D9C5;
+  --lacquer-50:  #F4ECD8;
+  --ink-ebony:   #24150B;
+
+  /* ------------------------------------------------------------------------
+     1.4 Giấy Điệp Trúc Thư (Bamboo Scroll & Dó Parchment: 50..900) — T0004
+     ------------------------------------------------------------------------ */
+  --parchment-50:  #FFFDF9;
+  --parchment-100: #F6F1E5;
+  --parchment-150: #F4ECD8;
+  --parchment-200: #EFE7D4;
+  --parchment-300: #E5D9BF;
+  --parchment-400: #D8C7A8;
+  --parchment-500: #C4A466;
+  --parchment-600: #A8916D;
+  --parchment-700: #877050;
+  --parchment-800: #635038;
+  --parchment-900: #3F3222;
+
+  /* ------------------------------------------------------------------------
+     1.5 Ngọc Bích (Imperial Jade Scale: 50..950) — T0005
+     ------------------------------------------------------------------------ */
+  --jade-50:  #EDF9F5;
+  --jade-100: #D4EFDF;
+  --jade-200: #A7DFC3;
+  --jade-300: #6EC8A0;
+  --jade-400: #3BA984;
+  --jade-500: #269278;
+  --jade-600: #1F7A6B;
+  --jade-700: #196F3D;
+  --jade-800: #145332;
+  --jade-900: #0F3B25;
+  --jade-950: #082215;
+
+  /* ------------------------------------------------------------------------
+     1.6 Thanh Lam (Porcelain Cobalt Scale: 50..950) — T0006
+     ------------------------------------------------------------------------ */
+  --cobalt-50:  #EFF6FF;
+  --cobalt-100: #D4E6F1;
+  --cobalt-200: #ADCFF0;
+  --cobalt-300: #7AB2E5;
+  --cobalt-400: #4C91D4;
+  --cobalt-500: #2E6FA3;
+  --cobalt-600: #225F8F;
+  --cobalt-700: #1A5276;
+  --cobalt-800: #143E5A;
+  --cobalt-900: #0E2B40;
+  --cobalt-950: #081A28;
+
+  /* ------------------------------------------------------------------------
+     1.7 Hổ Phách (Royal Amber Scale: 50..950) — T0007
+     ------------------------------------------------------------------------ */
+  --amber-50:  #FFFBEB;
+  --amber-100: #FEF3C7;
+  --amber-200: #FDE68A;
+  --amber-300: #FCD34D;
+  --amber-400: #F59E0B;
+  --amber-500: #D9822B;
+  --amber-600: #B45309;
+  --amber-700: #92400E;
+  --amber-800: #78350F;
+  --amber-900: #55240A;
+  --amber-950: #331405;
+
+  /* ------------------------------------------------------------------------
+     1.8 Spacing Scale (8pt / 4px Sub-grid) — T0008
+     ------------------------------------------------------------------------ */
+  --space-0:   0px;
+  --space-0-5: 2px;
+  --space-1:   4px;
+  --space-1-5: 6px;
+  --space-2:   8px;
+  --space-3:   12px;
+  --space-4:   16px;
+  --space-5:   20px;
+  --space-6:   24px;
+  --space-7:   28px;
+  --space-8:   32px;
+  --space-9:   36px;
+  --space-10:  40px;
+  --space-11:  44px;
+  --space-12:  48px;
+  --space-14:  56px;
+  --space-16:  64px;
+  --space-20:  80px;
+  --space-24:  96px;
+
+  /* ------------------------------------------------------------------------
+     1.9 Border Radius Scale — T0009
+     ------------------------------------------------------------------------ */
+  --radius-none: 0px;
+  --radius-xs:   6px;
+  --radius-sm:   10px;
+  --radius-md:   14px;
+  --radius-lg:   20px;
+  --radius-xl:   28px;
+  --radius-2xl:  36px;
+  --radius-pill: 9999px;
+
+  /* ------------------------------------------------------------------------
+     1.10 Z-Index 10-Tier Enterprise Stacking Scale — T0010
+     ------------------------------------------------------------------------ */
+  --z-canvas:   1;
+  --z-hud:      100;
+  --z-sticky:   400;
+  --z-navbar:   800;
+  --z-popover:  1200;
+  --z-drawer:   1600;
+  --z-modal:    2000;
+  --z-copilot:  2400;
+  --z-toast:    2800;
+  --z-critical: 3200;
+
+  /* ------------------------------------------------------------------------
+     1.11 Typography Families, Fluid Scale & Metrics — T0011
+     ------------------------------------------------------------------------ */
+  --font-display:   'Playfair Display', 'Noto Serif', Georgia, serif;
+  --font-editorial: 'Noto Serif', Georgia, serif;
+  --font-ui:        'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+  --font-mono:      'JetBrains Mono', ui-monospace, Consolas, monospace;
+
+  --text-2xs: 0.6875rem; /* 11px */
+  --text-xs:  0.75rem;   /* 12px */
+  --text-sm:  0.875rem;  /* 14px */
+  --text-base: 1rem;     /* 16px */
+  --text-lg:  1.125rem;  /* 18px */
+  --text-xl:  1.25rem;   /* 20px */
+  --text-2xl: clamp(1.35rem, 2.2vw + 0.4rem, 1.75rem);
+  --text-3xl: clamp(1.6rem, 3vw + 0.4rem, 2.25rem);
+  --text-4xl: clamp(1.9rem, 4.5vw + 0.5rem, 3rem);
+
+  --leading-none:    1;
+  --leading-tight:   1.25;
+  --leading-snug:    1.375;
+  --leading-normal:  1.6;
+  --leading-relaxed: 1.75;
+
+  --tracking-tight:  -0.015em;
+  --tracking-normal: 0em;
+  --tracking-wide:   0.04em;
+  --tracking-royal:  0.1em;
+
+  --weight-regular:  400;
+  --weight-medium:   500;
+  --weight-semibold: 600;
+  --weight-bold:     700;
+  --weight-extrabold: 800;
+  --weight-black:    900;
+
+  /* ------------------------------------------------------------------------
+     1.12 Container Widths, Backdrop Blur, Safe Area & Ergonomics — T0012
+     ------------------------------------------------------------------------ */
+  --container-xs:    480px;
+  --container-sm:    640px;
+  --container-md:    768px;
+  --container-lg:    1024px;
+  --container-xl:    1280px;
+  --container-2xl:   1440px;
+  --container-prose: 68ch;
+
+  --blur-none: 0px;
+  --blur-xs:   4px;
+  --blur-sm:   8px;
+  --blur-md:   12px;
+  --blur-lg:   20px;
+  --blur-xl:   32px;
+
+  --sat: env(safe-area-inset-top, 0px);
+  --sab: env(safe-area-inset-bottom, 0px);
+  --sal: env(safe-area-inset-left, 0px);
+  --sar: env(safe-area-inset-right, 0px);
+
+  --dcls-touch-target:      44px;
+  --dcls-focus-ring-width:  2px;
+  --dcls-focus-ring-offset: 2px;
+
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring:   cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  --duration-fast:   150ms;
+  --duration-normal: 250ms;
+  --duration-slow:   380ms;
+}
+
+/* ==========================================================================
+   TIER 2 & TIER 3 (DARK DEFAULT): SƠN MÀI HOÀNG KIM (MỰC CỔ) — T0013–T0017
+   Applies to :root by default, :root[data-theme="dark"], and body.theme-muc-co
+   ========================================================================== */
+:root,
+:root[data-theme="dark"],
+body.theme-muc-co {
+  color-scheme: dark;
+  accent-color: var(--dcls-gold);
+
+  /* --- 2.1 Semantic Surfaces (Sơn Mài Đen Nhánh & Gỗ Mun) --- */
+  --dcls-bg-canvas:        #0F0B09;
+  --dcls-surface-1:        #18120E;
+  --dcls-surface-2:        #221914;
+  --dcls-surface-3:        #2C211A;
+  --dcls-surface-elevated: #362820;
+  --dcls-surface-glass:    rgba(24, 18, 14, 0.84);
+  --dcls-surface-inset:    #130E0B;
+  --dcls-backdrop:         rgba(8, 5, 3, 0.78);
+
+  /* --- 2.2 Semantic Typography Colors (Ngà Vàng Cao Quý — WCAG AAA/AA) --- */
+  --dcls-text-primary:      #F4ECD8;
+  --dcls-text-secondary:    #C8B89E;
+  --dcls-text-muted:        #A6947C;
+  --dcls-text-accent:       #F5D77F;
+  --dcls-text-on-gold:      #1A1109;
+  --dcls-text-on-vermilion: #FFFDF9;
+  --dcls-text-inverse:      #24150B;
+
+  /* --- 2.3 Semantic Accents & Heritage Status Colors --- */
+  --dcls-gold:            #D4AF37;
+  --dcls-gold-bright:     #F5D77F;
+  --dcls-gold-soft:       rgba(212, 175, 55, 0.14);
+  --dcls-vermilion:       #8E2424;
+  --dcls-vermilion-hover: #A93226;
+  --dcls-vermilion-soft:  rgba(142, 36, 36, 0.18);
+  --dcls-jade:            #1F7A6B;
+  --dcls-jade-soft:       rgba(31, 122, 107, 0.18);
+  --dcls-cobalt:          #2E6FA3;
+  --dcls-cobalt-soft:     rgba(46, 111, 163, 0.18);
+  --dcls-amber:           #D9822B;
+  --dcls-amber-soft:      rgba(217, 130, 43, 0.18);
+  --dcls-focus-ring:      var(--dcls-gold);
+
+  /* --- 2.4 Semantic Borders & Elevation Shadows --- */
+  --dcls-border-subtle:  rgba(212, 175, 55, 0.14);
+  --dcls-border-default: rgba(212, 175, 55, 0.22);
+  --dcls-border-gold:    rgba(212, 175, 55, 0.46);
+  --dcls-border-strong:  rgba(212, 175, 55, 0.72);
+
+  --dcls-shadow-sm:   0 2px 8px rgba(0, 0, 0, 0.42);
+  --dcls-shadow-md:   0 8px 24px rgba(0, 0, 0, 0.56);
+  --dcls-shadow-lg:   0 18px 48px rgba(0, 0, 0, 0.72);
+  --dcls-shadow-gold: 0 8px 28px rgba(212, 175, 55, 0.22), 0 0 14px rgba(212, 175, 55, 0.14);
+
+  /* --- 3.1 Legacy Bridge: Thao Trường, Tàng Thư Các & Video Phát --- */
+  --bg:          var(--dcls-bg-canvas);
+  --bg-darker:   var(--lacquer-950);
+  --paper:       var(--dcls-surface-1);
+  --paper-dark:  var(--dcls-surface-2);
+  --paper-card:  var(--dcls-surface-2);
+  --card:        var(--dcls-surface-1);
+  --ink:         var(--dcls-text-primary);
+  --ink-light:   var(--dcls-text-secondary);
+  --ink-muted:   var(--dcls-text-muted);
+  --border:      var(--dcls-border-default);
+  --border-dark: var(--dcls-border-gold);
+  --gold:        var(--dcls-gold);
+  --gold-light:  var(--dcls-gold-bright);
+  --gold-dark:   var(--gold-700);
+  --gold-bg:     var(--dcls-gold-soft);
+  --red:         var(--dcls-vermilion);
+  --red-dark:    var(--vermilion-900);
+  --red-light:   var(--dcls-vermilion-soft);
+  --green:       var(--dcls-jade);
+  --green-light: var(--dcls-jade-soft);
+  --blue:        var(--dcls-cobalt);
+  --blue-light:  var(--dcls-cobalt-soft);
+  --radius:      var(--radius-md);
+  --font-serif:  var(--font-editorial);
+  --font-sans:   var(--font-ui);
+
+  /* --- 3.2 Legacy Bridge: Sảnh Chính, Cổng Vào & Bảo Tàng --- */
+  --giay-co:     var(--dcls-bg-canvas);
+  --giay-co-dam: var(--dcls-surface-1);
+  --giay-xam:    var(--dcls-surface-2);
+  --do-ba-trau:  var(--dcls-vermilion);
+  --do-hover:    var(--dcls-vermilion-hover);
+  --do-sang:     var(--vermilion-500);
+  --do-dam:      var(--vermilion-900);
+  --do-ruou:     var(--vermilion-900);
+  --do-lua:      var(--vermilion-400);
+  --vang-dong:   var(--dcls-gold);
+  --vang-hover:  var(--dcls-gold-bright);
+  --vang-sang:   var(--dcls-gold-bright);
+  --vang-nhat:   var(--gold-100);
+  --nau-den:     var(--dcls-text-primary);
+  --nau-go:      var(--lacquer-750);
+  --nau-tram:    var(--lacquer-800);
+  --nen-toi:     var(--dcls-bg-canvas);
+  --nen-den:     var(--lacquer-950);
+  --nen-card:    var(--dcls-surface-1);
+  --chu-sang:    var(--dcls-text-primary);
+  --chu-chinh:   var(--dcls-text-primary);
+  --chu-phu:     var(--dcls-text-secondary);
+  --bo-tron:     var(--radius-md);
+  --bo-goc:      var(--radius-sm);
+  --bong-co:     var(--dcls-shadow-lg);
+  --shadow-co:   var(--dcls-shadow-sm);
+
+  /* --- 3.3 Legacy Bridge: Báo Danh Nhập Ngũ (dang-nhap.html) --- */
+  --mau-nen-toi:    var(--dcls-bg-canvas);
+  --mau-go-sam:     var(--dcls-surface-1);
+  --mau-go-nhat:    var(--dcls-surface-2);
+  --mau-vang-dong:  var(--dcls-gold);
+  --mau-vang-hover: var(--dcls-gold-bright);
+  --mau-do-sam:     var(--dcls-vermilion);
+  --mau-do-hover:   var(--dcls-vermilion-hover);
+  --mau-loi:        var(--vermilion-300);
+  --mau-thanh-cong: var(--jade-300);
+  --mau-chu-sang:   var(--dcls-text-primary);
+
+  /* --- 3.4 Legacy Bridge: Sa Bàn Chiến Thuật 2D/3D & Bạch Đằng 938 --- */
+  --xanh-ngoc:     var(--dcls-jade);
+  --xanh-la:       var(--jade-500);
+  --xanh-thuy:     var(--dcls-cobalt);
+  --xanh-song:     var(--cobalt-900);
+  --cam-chay:      var(--dcls-amber);
+  --gold-primary:  var(--dcls-gold);
+  --gold-glow:     var(--dcls-gold-bright);
+  --red-vermilion: var(--dcls-vermilion);
+  --red-crimson:   var(--dcls-vermilion-hover);
+  --red-ember:     var(--vermilion-400);
+  --bg-dark:       var(--dcls-bg-canvas);
+  --bg-panel:      var(--dcls-surface-glass);
+  --bg-glass:      var(--dcls-surface-glass);
+  --border-bronze: var(--dcls-border-gold);
+  --text-gold:     var(--dcls-text-primary);
+  --text-dim:      var(--dcls-text-muted);
+  --water-teal:    var(--dcls-jade);
+  --bd938-gold:    var(--dcls-gold);
+  --bd938-muted:   var(--dcls-text-secondary);
+  --bd938-line:    var(--dcls-border-default);
+
+  /* --- 3.5 Legacy Bridge: Quần Anh Hội (quan-anh-hoi.html) --- */
+  --qah-bg:               var(--dcls-bg-canvas);
+  --qah-card-bg:          var(--dcls-surface-1);
+  --qah-card-bg-elevated: var(--dcls-surface-elevated);
+  --qah-text-main:        var(--dcls-text-primary);
+  --qah-text-muted:       var(--dcls-text-secondary);
+  --qah-text-highlight:   var(--dcls-text-accent);
+  --qah-gold:             var(--dcls-gold);
+  --qah-gold-hover:       var(--dcls-gold-bright);
+  --qah-gold-soft:        var(--dcls-gold-soft);
+  --qah-red:              var(--dcls-vermilion);
+  --qah-red-hover:        var(--dcls-vermilion-hover);
+  --qah-red-soft:         var(--dcls-vermilion-soft);
+  --qah-border:           var(--dcls-border-default);
+  --qah-border-solid:     var(--dcls-border-gold);
+  --qah-shadow:           var(--dcls-shadow-sm);
+  --qah-shadow-hover:     var(--dcls-shadow-md);
+  --qah-radius:           var(--radius-md);
+  --qah-radius-sm:        var(--radius-xs);
+}
+
+/* ==========================================================================
+   TIER 2 & TIER 3 (LIGHT THEME): TRÚC THƯ GIẤY ĐIỆP — T0018–T0021
+   Applies simultaneously to :root[data-theme="truc-thu"],
+   :root[data-theme="light"], and body.theme-truc-thu
+   ========================================================================== */
+:root[data-theme="truc-thu"],
+:root[data-theme="light"],
+body.theme-truc-thu {
+  color-scheme: light;
+  accent-color: var(--dcls-vermilion);
+
+  /* --- 2.1 Semantic Surfaces (Giấy Điệp Trúc Thư Ngà Ấm) --- */
+  --dcls-bg-canvas:        #F6F1E5;
+  --dcls-surface-1:        #FFFDF9;
+  --dcls-surface-2:        #EFE7D4;
+  --dcls-surface-3:        #E5D9BF;
+  --dcls-surface-elevated: #FFFFFF;
+  --dcls-surface-glass:    rgba(246, 241, 229, 0.90);
+  --dcls-surface-inset:    #F2EAD8;
+  --dcls-backdrop:         rgba(36, 21, 11, 0.56);
+
+  /* --- 2.2 Semantic Typography Colors (Mực Nho Sắc Nét — WCAG AAA/AA) --- */
+  --dcls-text-primary:      #24150B;
+  --dcls-text-secondary:    #58402E;
+  --dcls-text-muted:        #6E523D;
+  --dcls-text-accent:       #8B2500;
+  --dcls-text-on-gold:      #120A04;
+  --dcls-text-on-vermilion: #FFFDF9;
+  --dcls-text-inverse:      #FFFDF9;
+
+  /* --- 2.3 Semantic Accents & Heritage Status Colors --- */
+  --dcls-gold:            #9A7412;
+  --dcls-gold-bright:     #B88917;
+  --dcls-gold-soft:       rgba(154, 116, 18, 0.12);
+  --dcls-vermilion:       #8B2500;
+  --dcls-vermilion-hover: #A93226;
+  --dcls-vermilion-soft:  rgba(139, 37, 0, 0.09);
+  --dcls-jade:            #196F3D;
+  --dcls-jade-soft:       rgba(25, 111, 61, 0.10);
+  --dcls-cobalt:          #1A5276;
+  --dcls-cobalt-soft:     rgba(26, 82, 118, 0.10);
+  --dcls-amber:           #B45309;
+  --dcls-amber-soft:      rgba(180, 83, 9, 0.10);
+  --dcls-focus-ring:      var(--dcls-vermilion);
+
+  /* --- 2.4 Semantic Borders & Elevation Shadows --- */
+  --dcls-border-subtle:  #E6DAC3;
+  --dcls-border-default: #D8C7A8;
+  --dcls-border-gold:    #C4A466;
+  --dcls-border-strong:  #9A7412;
+
+  --dcls-shadow-sm:   0 2px 8px rgba(60, 32, 14, 0.06);
+  --dcls-shadow-md:   0 6px 20px rgba(60, 32, 14, 0.10);
+  --dcls-shadow-lg:   0 16px 40px rgba(60, 32, 14, 0.16);
+  --dcls-shadow-gold: 0 6px 22px rgba(139, 37, 0, 0.14), 0 2px 8px rgba(154, 116, 18, 0.12);
+
+  /* --- 3.1 Legacy Bridge: Thao Trường, Tàng Thư Các & Video Phát --- */
+  --bg:          var(--dcls-bg-canvas);
+  --bg-darker:   var(--dcls-surface-3);
+  --paper:       var(--dcls-surface-1);
+  --paper-dark:  var(--dcls-surface-2);
+  --paper-card:  var(--dcls-surface-elevated);
+  --card:        var(--dcls-surface-1);
+  --ink:         var(--dcls-text-primary);
+  --ink-light:   var(--dcls-text-secondary);
+  --ink-muted:   var(--dcls-text-muted);
+  --border:      var(--dcls-border-default);
+  --border-dark: var(--dcls-border-gold);
+  --gold:        var(--dcls-gold);
+  --gold-light:  var(--dcls-gold-bright);
+  --gold-dark:   var(--gold-800);
+  --gold-bg:     var(--dcls-gold-soft);
+  --red:         var(--dcls-vermilion);
+  --red-dark:    var(--vermilion-900);
+  --red-light:   var(--vermilion-100);
+  --green:       var(--dcls-jade);
+  --green-light: var(--jade-100);
+  --blue:        var(--dcls-cobalt);
+  --blue-light:  var(--cobalt-100);
+
+  /* --- 3.2 Legacy Bridge: Sảnh Chính, Cổng Vào & Bảo Tàng --- */
+  --giay-co:     var(--dcls-bg-canvas);
+  --giay-co-dam: var(--dcls-surface-2);
+  --giay-xam:    var(--dcls-surface-3);
+  --do-ba-trau:  var(--dcls-vermilion);
+  --do-hover:    var(--dcls-vermilion-hover);
+  --do-sang:     var(--vermilion-600);
+  --do-dam:      var(--vermilion-900);
+  --do-ruou:     var(--vermilion-900);
+  --do-lua:      var(--vermilion-600);
+  --vang-dong:   var(--dcls-gold);
+  --vang-hover:  var(--dcls-gold-bright);
+  --vang-sang:   var(--gold-800);
+  --vang-nhat:   var(--gold-900);
+  --nau-den:     var(--dcls-text-primary);
+  --nau-go:      var(--lacquer-600);
+  --nau-tram:    var(--parchment-300);
+  --nen-toi:     var(--dcls-surface-2);
+  --nen-den:     var(--dcls-surface-3);
+  --nen-card:    var(--dcls-surface-1);
+  --chu-sang:    var(--dcls-text-primary);
+  --chu-chinh:   var(--dcls-text-primary);
+  --chu-phu:     var(--dcls-text-secondary);
+  --bong-co:     var(--dcls-shadow-lg);
+  --shadow-co:   var(--dcls-shadow-sm);
+
+  /* --- 3.3 Legacy Bridge: Báo Danh Nhập Ngũ (dang-nhap.html) --- */
+  --mau-nen-toi:    var(--dcls-bg-canvas);
+  --mau-go-sam:     var(--dcls-surface-1);
+  --mau-go-nhat:    var(--dcls-surface-2);
+  --mau-vang-dong:  var(--dcls-gold);
+  --mau-vang-hover: var(--dcls-gold-bright);
+  --mau-do-sam:     var(--dcls-vermilion);
+  --mau-do-hover:   var(--dcls-vermilion-hover);
+  --mau-loi:        var(--vermilion-600);
+  --mau-thanh-cong: var(--dcls-jade);
+  --mau-chu-sang:   var(--dcls-text-primary);
+
+  /* --- 3.4 Legacy Bridge: Sa Bàn Chiến Thuật 2D/3D & Bạch Đằng 938 --- */
+  --xanh-ngoc:     var(--dcls-jade);
+  --xanh-la:       var(--dcls-jade);
+  --xanh-thuy:     var(--dcls-cobalt);
+  --xanh-song:     var(--cobalt-700);
+  --cam-chay:      var(--dcls-amber);
+  --gold-primary:  var(--dcls-gold);
+  --gold-glow:     var(--dcls-gold-bright);
+  --red-vermilion: var(--dcls-vermilion);
+  --red-crimson:   var(--dcls-vermilion-hover);
+  --red-ember:     var(--vermilion-600);
+  --bg-dark:       var(--dcls-bg-canvas);
+  --bg-panel:      var(--dcls-surface-glass);
+  --bg-glass:      var(--dcls-surface-glass);
+  --border-bronze: var(--dcls-border-gold);
+  --text-gold:     var(--dcls-text-primary);
+  --text-dim:      var(--dcls-text-muted);
+  --water-teal:    var(--dcls-jade);
+  --bd938-gold:    var(--dcls-gold);
+  --bd938-muted:   var(--dcls-text-secondary);
+  --bd938-line:    var(--dcls-border-default);
+
+  /* --- 3.5 Legacy Bridge: Quần Anh Hội (quan-anh-hoi.html) --- */
+  --qah-bg:               var(--dcls-bg-canvas);
+  --qah-card-bg:          var(--dcls-surface-1);
+  --qah-card-bg-elevated: var(--dcls-surface-elevated);
+  --qah-text-main:        var(--dcls-text-primary);
+  --qah-text-muted:       var(--dcls-text-secondary);
+  --qah-text-highlight:   var(--dcls-text-accent);
+  --qah-gold:             var(--dcls-gold);
+  --qah-gold-hover:       var(--dcls-gold-bright);
+  --qah-gold-soft:        var(--dcls-gold-soft);
+  --qah-red:              var(--dcls-vermilion);
+  --qah-red-hover:        var(--dcls-vermilion-hover);
+  --qah-red-soft:         var(--dcls-vermilion-soft);
+  --qah-border:           var(--dcls-border-default);
+  --qah-border-solid:     var(--dcls-border-gold);
+  --qah-shadow:           var(--dcls-shadow-sm);
+  --qah-shadow-hover:     var(--dcls-shadow-md);
+}
+
+/* ==========================================================================
+   ACCESSIBILITY MOTION OVERRIDE (prefers-reduced-motion: reduce) — T0021
+   Collapses duration tokens when user requests reduced motion.
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast:   0.01ms;
+    --duration-normal: 0.01ms;
+    --duration-slow:   0.01ms;
+  }
+}

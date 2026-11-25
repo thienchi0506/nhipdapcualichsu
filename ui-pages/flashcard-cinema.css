@@ -1,0 +1,1651 @@
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — ENTERPRISE HERITAGE UI PAGES
+   File:        ui-pages/flashcard-cinema.css
+   Agent ID:    A23 (Chuyên gia Thiết kế & Kỹ sư Phần mềm Giao diện)
+   Division:    Mục Chính 3 — Quản lý bởi Tổng Công Trình Sư LEAD-03
+   Task Range:  T0463-T0483
+   Scope:
+     1. [T0463-T0465] Hệ khóa phím khắc đồng Đông Sơn (.dcls-kbd) & Token cầu nối
+     2. [T0466-T0471] Tinh chỉnh #flashcard-section (tang-thu-cac.html):
+        chiều sâu lật 3D vật lý, bóng đổ đa tầng, điều hướng bàn phím & cảm ứng
+     3. [T0472-T0483] Rạp Chiếu Tư Liệu Lịch Sử (video-phat.html):
+        Sơn Mài Tối (Cinema) & Trúc Thư Sáng, « Chế Độ Rạp Tối (Tắt Đèn Tập Trung) »,
+        sân khấu 16:9 chuẩn rạp, danh mục #related-section & chỉ báo Đang Chiếu
+   Compliance:
+     - 100% var(--dcls-*, <fallback>) an toàn độc lập & đồng bộ ui-system/tokens.css
+     - Hỗ trợ song song :root[data-theme="truc-thu"] và body.theme-truc-thu
+     - Zero `transition: all` · Zero animate `scrollbar-color`
+     - `::-webkit-scrollbar` bọc nghiêm ngặt trong `@supports not (scrollbar-color: auto)`
+     - `tabular-nums` cho mọi bộ đếm · Touch target >= 44px · `@media (prefers-reduced-motion: reduce)`
+   ========================================================================== */
+
+/* ==========================================================================
+   1. [T0463-T0465] SHARED KEYCAP (.dcls-kbd) & ACCESSIBLE UTILITY PRIMITIVES
+   ========================================================================== */
+
+.dcls-sr-only:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Phím cơ khắc đồng Đông Sơn (.dcls-kbd) — Tương thích độc lập & khớp T0102 */
+.dcls-kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.8em;
+  height: 1.75em;
+  padding: 0 7px;
+  border-radius: var(--radius-xs, 6px);
+  border: 1px solid rgba(212, 175, 55, 0.62);
+  border-bottom-width: 2px;
+  border-bottom-color: #8C6B1F;
+  background-color: #2A1C11;
+  background-image: linear-gradient(180deg, #3C2818 0%, #21150C 100%);
+  color: var(--dcls-gold-bright, #F5D77F);
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-size: 0.75rem;
+  font-weight: 700;
+  font-style: normal;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  font-variant-numeric: tabular-nums lining-nums;
+  white-space: nowrap;
+  user-select: none;
+  vertical-align: middle;
+  box-shadow:
+    inset 0 1px 0 rgba(245, 215, 127, 0.28),
+    0 2px 0 #120B07,
+    0 3px 6px rgba(0, 0, 0, 0.42);
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.65);
+  transition:
+    transform 0.12s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.12s ease,
+    border-color 0.18s ease,
+    background-color 0.18s ease,
+    color 0.18s ease;
+}
+
+.dcls-kbd.is-pressed {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 1px 2px rgba(0, 0, 0, 0.55),
+    0 0 0 #120B07;
+}
+
+/* Chế độ sáng Trúc Thư cho .dcls-kbd */
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) .dcls-kbd {
+  background-color: #F6ECD9;
+  background-image: linear-gradient(180deg, #FFFDF8 0%, #E7D7B9 100%);
+  border-color: #B89650;
+  border-bottom-color: #8A6924;
+  color: #5C3A08;
+  text-shadow: none;
+  box-shadow:
+    inset 0 1px 0 #FFFFFF,
+    0 2px 0 #C7AE7B,
+    0 3px 5px rgba(60, 35, 10, 0.14);
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu) .dcls-kbd.is-pressed {
+  box-shadow:
+    inset 0 1px 2px rgba(60, 35, 10, 0.24),
+    0 0 0 #C7AE7B;
+}
+
+/* Khi bật Đèn Soi Sử Liệu (.spotlight-active) hoặc Chế Độ Rạp Tối, giữ phím đồng tối nổi bật */
+.modal-box.spotlight-active .dcls-kbd,
+:is(html[data-cinema-lights="off"], body.dcls-cinema-lights-off) .dcls-kbd {
+  background-color: #2A1C11;
+  background-image: linear-gradient(180deg, #3C2818 0%, #21150C 100%);
+  border-color: rgba(212, 175, 55, 0.62);
+  border-bottom-color: #8C6B1F;
+  color: #F5D77F;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.65);
+  box-shadow:
+    inset 0 1px 0 rgba(245, 215, 127, 0.28),
+    0 2px 0 #120B07,
+    0 3px 6px rgba(0, 0, 0, 0.42);
+}
+
+/* ==========================================================================
+   2. [T0466-T0471] #flashcard-section — 3D FLIP DEPTH & KEYBOARD ERGONOMICS
+      Target page: tang-thu-cac.html (Preserves all IDs & JS hooks 100%)
+   ========================================================================== */
+
+#flashcard-section {
+  /* Hệ biến mặt thẻ Sơn Mài Hoàng Kim (Dark Default) */
+  --fc-divider: rgba(212, 175, 55, 0.36);
+  --fc-heading: var(--dcls-text-accent, #F5D77F);
+  --fc-sub-bg: rgba(212, 175, 55, 0.12);
+  --fc-sub-border: rgba(212, 175, 55, 0.34);
+  --fc-sub-text: var(--dcls-text-secondary, #E6D5B8);
+
+  --fc-front-bg: linear-gradient(145deg, #2D1D14 0%, #1B110B 58%, #140C08 100%);
+  --fc-front-border: var(--dcls-gold, #D4AF37);
+  --fc-front-inner-line: rgba(245, 215, 127, 0.2);
+  --fc-front-title: #FFEAA7;
+  --fc-front-badge-bg: rgba(212, 175, 55, 0.16);
+  --fc-front-badge-border: rgba(212, 175, 55, 0.42);
+  --fc-front-badge-text: var(--dcls-gold-bright, #F5D77F);
+  --fc-front-hint: #CBB69A;
+
+  --fc-back-bg: linear-gradient(145deg, #7D1F1F 0%, #531212 58%, #360A0A 100%);
+  --fc-back-border: #F5D77F;
+  --fc-back-inner-line: rgba(255, 224, 130, 0.24);
+  --fc-back-text: #FFF8EC;
+  --fc-back-badge-bg: rgba(255, 215, 100, 0.18);
+  --fc-back-badge-border: rgba(255, 215, 100, 0.45);
+  --fc-back-badge-text: #FFE494;
+  --fc-back-hint: #FFE082;
+
+  --fc-shadow-rest:
+    0 12px 26px -8px rgba(0, 0, 0, 0.56),
+    0 4px 10px rgba(0, 0, 0, 0.36),
+    0 0 0 1px rgba(212, 175, 55, 0.14);
+  --fc-shadow-hover:
+    0 22px 42px -10px rgba(0, 0, 0, 0.7),
+    0 8px 20px rgba(212, 175, 55, 0.26),
+    0 0 18px rgba(212, 175, 55, 0.16);
+  --fc-shadow-flipped:
+    0 20px 40px -10px rgba(0, 0, 0, 0.68),
+    0 6px 18px rgba(142, 36, 36, 0.38),
+    0 0 20px rgba(245, 215, 127, 0.2);
+
+  position: relative;
+  margin-top: var(--space-6, 24px);
+  padding-top: var(--space-5, 20px);
+  border-top: 1.5px dashed var(--fc-divider);
+}
+
+/* Chế độ sáng Trúc Thư Giấy Điệp (Light Mode) + Tương thích khi modal sáng độc lập */
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu)
+  #flashcard-section {
+  --fc-divider: rgba(154, 116, 18, 0.38);
+  --fc-heading: var(--dcls-vermilion, #8B2500);
+  --fc-sub-bg: rgba(154, 116, 18, 0.1);
+  --fc-sub-border: rgba(154, 116, 18, 0.32);
+  --fc-sub-text: var(--dcls-text-secondary, #58402E);
+
+  --fc-front-bg: linear-gradient(145deg, #FFFDF9 0%, #F7EFE0 62%, #EFE2C9 100%);
+  --fc-front-border: var(--dcls-border-strong, #B88917);
+  --fc-front-inner-line: rgba(154, 116, 18, 0.22);
+  --fc-front-title: var(--dcls-vermilion, #7B1E1E);
+  --fc-front-badge-bg: rgba(139, 37, 0, 0.09);
+  --fc-front-badge-border: rgba(139, 37, 0, 0.26);
+  --fc-front-badge-text: var(--dcls-vermilion, #8B2500);
+  --fc-front-hint: #6E523D;
+
+  --fc-shadow-rest:
+    0 10px 24px -8px rgba(60, 32, 14, 0.16),
+    0 3px 8px rgba(60, 32, 14, 0.08),
+    0 0 0 1px rgba(184, 137, 23, 0.15);
+  --fc-shadow-hover:
+    0 18px 36px -8px rgba(60, 32, 14, 0.24),
+    0 8px 18px rgba(154, 116, 18, 0.2),
+    0 0 0 1px rgba(139, 37, 0, 0.24);
+  --fc-shadow-flipped:
+    0 18px 36px -8px rgba(90, 20, 15, 0.34),
+    0 6px 16px rgba(139, 37, 0, 0.22);
+}
+
+/* Đèn Soi Sử Liệu (.spotlight-active) luôn ưu tiên bảng màu Sơn Mài rực ánh đèn lồng */
+#modal-box.spotlight-active #flashcard-section,
+.modal-box.spotlight-active #flashcard-section {
+  --fc-heading: #FFD54F;
+  --fc-sub-bg: rgba(212, 175, 55, 0.12);
+  --fc-sub-border: rgba(212, 175, 55, 0.4);
+  --fc-sub-text: #FFE494;
+  --fc-front-bg: linear-gradient(145deg, #2B1C13 0%, #180F0A 100%);
+  --fc-front-border: #D4AF37;
+  --fc-front-inner-line: rgba(245, 215, 127, 0.24);
+  --fc-front-title: #FFEAA7;
+  --fc-front-badge-bg: rgba(212, 175, 55, 0.18);
+  --fc-front-badge-border: rgba(212, 175, 55, 0.42);
+  --fc-front-badge-text: #F5D77F;
+  --fc-front-hint: #D7C2A6;
+}
+
+#flashcard-section .flashcard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3, 12px);
+  margin-bottom: var(--space-4, 16px);
+}
+
+#flashcard-section .flashcard-header h3 {
+  margin: 0;
+  color: var(--fc-heading);
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: clamp(1.05rem, 1.5vw + 0.5rem, 1.2rem);
+  font-weight: 700;
+  line-height: 1.35;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+}
+
+#flashcard-section .flashcard-sub {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.8rem;
+  font-style: normal;
+  font-weight: 500;
+  color: var(--fc-sub-text);
+  background-color: var(--fc-sub-bg);
+  border: 1px solid var(--fc-sub-border);
+  padding: 5px 12px;
+  border-radius: var(--radius-pill, 9999px);
+}
+
+/* Thanh chú thích phím tắt .dcls-kbd (Space lật · ←/→ chuyển thẻ) */
+.flashcard-kbd-bar {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-3, 12px);
+  padding: 6px 12px;
+  border-radius: var(--radius-pill, 9999px);
+  background-color: var(--fc-sub-bg);
+  border: 1px solid var(--fc-sub-border);
+  color: var(--fc-sub-text);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.78rem;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.flashcard-kbd-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.flashcard-kbd-sep {
+  width: 1px;
+  height: 14px;
+  background-color: var(--fc-sub-border);
+  opacity: 0.75;
+}
+
+/* Fallback CSS thuần trên máy tính khi chưa nạp JS chèn <kbd class="dcls-kbd"> */
+@media (hover: hover) and (pointer: fine) {
+  #flashcard-section:not(:has(.dcls-kbd)) .flashcard-sub::after {
+    content: " · Space: Lật · ←/→: Chuyển thẻ";
+    font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+    font-size: 0.74rem;
+    font-weight: 700;
+    opacity: 0.92;
+  }
+}
+
+/* Ẩn thanh phím tắt vật lý trên thiết bị thuần cảm ứng màn hình hẹp để tối ưu diện tích */
+@media (max-width: 768px) and (pointer: coarse) {
+  .flashcard-kbd-bar {
+    display: none;
+  }
+}
+
+/* Lưới thẻ 3D trên Desktop */
+#flashcard-section .flashcards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 272px), 1fr));
+  gap: var(--space-4, 16px);
+  perspective: 1400px;
+}
+
+/* Khung thẻ 3D có chiều sâu phối cảnh & tiêu điểm bàn phím chuẩn WCAG 2.2 */
+#flashcard-section .flip-card {
+  position: relative;
+  background-color: transparent;
+  height: 218px;
+  perspective: 1200px;
+  -webkit-perspective: 1200px;
+  cursor: pointer;
+  user-select: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  border-radius: var(--radius-md, 14px);
+  outline: none;
+}
+
+#flashcard-section .flip-card:focus-visible {
+  outline: 2px solid var(--dcls-gold, #D4AF37);
+  outline-offset: 4px;
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu)
+  #flashcard-section .flip-card:focus-visible {
+  outline-color: var(--dcls-vermilion, #8B2500);
+}
+
+.modal-box.spotlight-active #flashcard-section .flip-card:focus-visible {
+  outline-color: var(--dcls-gold, #D4AF37);
+}
+
+/* Ruột thẻ lật 3D: chỉ hoạt họa transform & box-shadow (Zero transition: all) */
+#flashcard-section .flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: left;
+  border-radius: var(--radius-md, 14px);
+  transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
+  transform: translate3d(0, 0, 0) rotateY(0deg);
+  box-shadow: var(--fc-shadow-rest);
+  transition:
+    transform 0.62s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.34s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+#flashcard-section .flip-card.flipped .flip-card-inner {
+  transform: translate3d(0, 0, 0) rotateY(180deg);
+  box-shadow: var(--fc-shadow-flipped);
+}
+
+/* Nâng chiều sâu Z-axis & bóng đổ động chỉ trên thiết bị trỏ tinh (chống dính hover cảm ứng) */
+@media (hover: hover) and (pointer: fine) {
+  #flashcard-section .flip-card:hover .flip-card-inner {
+    box-shadow: var(--fc-shadow-hover);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    #flashcard-section .flip-card:hover:not(.flipped) .flip-card-inner {
+      transform: translate3d(0, -5px, 10px) rotateY(-3deg);
+    }
+
+    #flashcard-section .flip-card.flipped:hover .flip-card-inner {
+      transform: translate3d(0, -5px, 10px) rotateY(177deg);
+      box-shadow: var(--fc-shadow-hover);
+    }
+  }
+}
+
+/* Hai mặt thẻ trước/sau: khảm viền chỉ vàng nội thất tạo độ dày thẻ bài cổ */
+#flashcard-section :is(.flip-card-front, .flip-card-back) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius-md, 14px);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  overflow: hidden;
+  box-sizing: border-box;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
+}
+
+#flashcard-section :is(.flip-card-front, .flip-card-back)::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border-radius: calc(var(--radius-md, 14px) - 4px);
+  pointer-events: none;
+  border: 1px solid var(--fc-front-inner-line);
+}
+
+#flashcard-section .flip-card-back::before {
+  border-color: var(--fc-back-inner-line);
+}
+
+#flashcard-section .flip-card-front {
+  background: var(--fc-front-bg) !important;
+  border: 2px solid var(--fc-front-border) !important;
+  color: var(--fc-front-title) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 253, 245, 0.22);
+  z-index: 2;
+  transform: rotateY(0deg) translateZ(1px);
+}
+
+#flashcard-section .flip-card-back {
+  background: var(--fc-back-bg) !important;
+  border: 2px solid var(--fc-back-border) !important;
+  color: var(--fc-back-text) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 232, 165, 0.24);
+  z-index: 1;
+  transform: rotateY(180deg) translateZ(1px);
+}
+
+#flashcard-section .flip-badge:not(.flip-badge--back) {
+  background: var(--fc-front-badge-bg) !important;
+  border: 1px solid var(--fc-front-badge-border) !important;
+  color: var(--fc-front-badge-text) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill, 9999px);
+}
+
+#flashcard-section .flip-badge--back {
+  background: var(--fc-back-badge-bg) !important;
+  border: 1px solid var(--fc-back-badge-border) !important;
+  color: var(--fc-back-badge-text) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill, 9999px);
+}
+
+#flashcard-section .flip-title {
+  color: var(--fc-front-title) !important;
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.42;
+  margin: auto 0;
+  text-wrap: pretty;
+}
+
+#flashcard-section .flip-desc {
+  --fc-desc-thumb: rgba(245, 215, 127, 0.55);
+  --fc-desc-track: rgba(0, 0, 0, 0.2);
+
+  color: var(--fc-back-text) !important;
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: 0.86rem;
+  line-height: 1.56;
+  margin: auto 0;
+  padding-right: 6px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--fc-desc-thumb) var(--fc-desc-track);
+}
+
+@supports not (scrollbar-color: auto) {
+  #flashcard-section .flip-desc {
+    scrollbar-width: auto;
+  }
+
+  #flashcard-section .flip-desc::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  #flashcard-section .flip-desc::-webkit-scrollbar-thumb {
+    background-color: var(--fc-desc-thumb);
+    border-radius: 9999px;
+  }
+
+  #flashcard-section .flip-desc::-webkit-scrollbar-track {
+    background-color: var(--fc-desc-track);
+  }
+}
+
+#flashcard-section .flip-hint:not(.flip-hint--back) {
+  color: var(--fc-front-hint) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.72rem;
+  font-style: normal;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+#flashcard-section .flip-hint--back {
+  color: var(--fc-back-hint) !important;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.72rem;
+  font-style: normal;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+#flashcard-section .flip-hint .dcls-kbd {
+  height: 1.55em;
+  min-width: 1.6em;
+  padding: 0 5px;
+  font-size: 0.68rem;
+}
+
+/* Bộ đếm thẻ & Điều hướng Mobile chuẩn Tabular Numerals + Touch 44px */
+#fc-counter,
+#fc-current-idx,
+#fc-total-count {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+#flashcard-section .btn-fc-nav {
+  touch-action: manipulation;
+  transition:
+    transform 0.16s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.16s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease !important;
+}
+
+#flashcard-section .btn-fc-nav:focus-visible {
+  outline: 2px solid var(--dcls-gold, #D4AF37);
+  outline-offset: 2px;
+}
+
+@media (pointer: coarse) {
+  #flashcard-section .btn-fc-nav {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+@media (max-width: 768px) {
+  @supports not (scrollbar-color: auto) {
+    #flashcard-section .flashcards-grid::-webkit-scrollbar {
+      display: none;
+    }
+  }
+}
+
+/* Giảm chuyển động cho Flashcard 3D: giữ nguyên trạng thái lật rõ ràng, không quay chóng mặt */
+@media (prefers-reduced-motion: reduce) {
+  #flashcard-section .flip-card-inner {
+    transition: box-shadow 0.15s ease !important;
+  }
+
+  #flashcard-section .flip-card:not(.flipped) .flip-card-back {
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  #flashcard-section .flip-card.flipped .flip-card-front {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+/* ==========================================================================
+   3. [T0472-T0483] HISTORICAL DOCUMENTARY CINEMA — RẠP CHIẾU TƯ LIỆU LỊCH SỬ
+      Target page: video-phat.html (Scoped safely via page attribute / :has())
+   ========================================================================== */
+
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) {
+  /* Token ngữ nghĩa riêng cho Rạp Chiếu Tư Liệu — Sơn Mài Tối (Cinema Default) */
+  --cinema-bg: var(--dcls-bg-canvas, #0F0B09);
+  --cinema-bg-glow: radial-gradient(ellipse 85% 45% at 50% 14%, rgba(142, 36, 36, 0.22) 0%, rgba(212, 175, 55, 0.06) 42%, transparent 76%);
+  --cinema-header-bg: linear-gradient(90deg, rgba(84, 18, 18, 0.94) 0%, rgba(36, 14, 11, 0.96) 100%);
+  --cinema-header-border: var(--dcls-border-gold, rgba(212, 175, 55, 0.55));
+  --cinema-crumb-bg: rgba(24, 16, 12, 0.92);
+  --cinema-crumb-border: var(--dcls-border-subtle, rgba(212, 175, 55, 0.2));
+  --cinema-crumb-text: var(--dcls-text-secondary, #C8B89E);
+
+  --cinema-stage-bg: linear-gradient(180deg, #241812 0%, #160F0B 100%);
+  --cinema-stage-header-bg: linear-gradient(180deg, rgba(58, 34, 22, 0.92) 0%, rgba(28, 18, 13, 0.96) 100%);
+  --cinema-stage-footer-bg: #140D09;
+  --cinema-stage-border: var(--dcls-border-gold, rgba(212, 175, 55, 0.52));
+  --cinema-stage-shadow:
+    0 22px 56px -12px rgba(0, 0, 0, 0.78),
+    0 0 0 1px rgba(212, 175, 55, 0.16),
+    0 0 42px rgba(212, 175, 55, 0.08);
+
+  --cinema-card-bg: var(--dcls-surface-1, #1B130E);
+  --cinema-card-hover-bg: var(--dcls-surface-2, #261B14);
+  --cinema-card-current-bg: linear-gradient(155deg, #351F14 0%, #22130C 100%);
+  --cinema-card-border: var(--dcls-border-default, rgba(212, 175, 55, 0.26));
+  --cinema-card-border-strong: var(--dcls-gold, #D4AF37);
+  --cinema-text-main: var(--dcls-text-primary, #F4ECD8);
+  --cinema-text-sub: var(--dcls-text-secondary, #C8B89E);
+  --cinema-text-muted: var(--dcls-text-muted, #A6947C);
+  --cinema-accent: var(--dcls-gold, #D4AF37);
+  --cinema-accent-bright: var(--dcls-gold-bright, #F5D77F);
+  --cinema-vermilion: var(--dcls-vermilion, #8E2424);
+  --cinema-focus: var(--dcls-gold, #D4AF37);
+}
+
+/* Chế độ Sáng: Trúc Thư Giấy Điệp — Hỗ trợ song song :root[data-theme="truc-thu"] & body.theme-truc-thu */
+:is(
+  html[data-dcls-page="video-phat"][data-theme="truc-thu"],
+  html[data-dcls-page="video-phat"][data-theme="light"],
+  :root[data-theme="truc-thu"]:has(#video-player-card, #player-viewport),
+  :root[data-theme="light"]:has(#video-player-card, #player-viewport)
+),
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) body.theme-truc-thu {
+  --cinema-bg: var(--dcls-bg-canvas, #F6F1E5);
+  --cinema-bg-glow: radial-gradient(ellipse 80% 40% at 50% 10%, rgba(154, 116, 18, 0.1) 0%, rgba(139, 37, 0, 0.05) 45%, transparent 75%);
+  --cinema-header-bg: rgba(246, 241, 229, 0.96);
+  --cinema-header-border: var(--dcls-vermilion, #8B2500);
+  --cinema-crumb-bg: var(--dcls-surface-2, #EFE7D4);
+  --cinema-crumb-border: var(--dcls-border-default, #D8C7A8);
+  --cinema-crumb-text: var(--dcls-text-secondary, #58402E);
+
+  --cinema-stage-bg: linear-gradient(180deg, #FFFDF9 0%, #F7EFE0 100%);
+  --cinema-stage-header-bg: linear-gradient(180deg, #F8F0DF 0%, #FFFDF9 100%);
+  --cinema-stage-footer-bg: #F3EAD7;
+  --cinema-stage-border: var(--dcls-border-gold, #C4A466);
+  --cinema-stage-shadow:
+    0 18px 42px -12px rgba(60, 32, 14, 0.16),
+    0 4px 12px rgba(60, 32, 14, 0.08),
+    0 0 0 1px rgba(154, 116, 18, 0.18);
+
+  --cinema-card-bg: var(--dcls-surface-1, #FFFDF9);
+  --cinema-card-hover-bg: #FAF3E6;
+  --cinema-card-current-bg: linear-gradient(155deg, #FFF6E5 0%, #F3E4C8 100%);
+  --cinema-card-border: var(--dcls-border-default, #D8C7A8);
+  --cinema-card-border-strong: var(--dcls-vermilion, #8B2500);
+  --cinema-text-main: var(--dcls-text-primary, #24150B);
+  --cinema-text-sub: var(--dcls-text-secondary, #58402E);
+  --cinema-text-muted: var(--dcls-text-muted, #6E523D);
+  --cinema-accent: var(--dcls-vermilion, #8B2500);
+  --cinema-accent-bright: var(--dcls-gold, #9A7412);
+  --cinema-vermilion: var(--dcls-vermilion, #8B2500);
+  --cinema-focus: var(--dcls-vermilion, #8B2500);
+}
+
+/* Nền toàn trang Rạp Chiếu */
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) body {
+  background-color: var(--cinema-bg) !important;
+  background-image: var(--cinema-bg-glow);
+  background-repeat: no-repeat;
+  color: var(--cinema-text-main) !important;
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+}
+
+/* 3.1 Chuẩn hóa Header & Breadcrumb (Sửa z-index -> var(--z-navbar, 800), xóa transition: all) */
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .site-header {
+  z-index: var(--z-navbar, 800);
+  background: var(--cinema-header-bg) !important;
+  border-bottom: 2px solid var(--cinema-header-border) !important;
+  backdrop-filter: blur(var(--blur-md, 12px));
+  -webkit-backdrop-filter: blur(var(--blur-md, 12px));
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .header-inner,
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .breadcrumb-inner,
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .main-container {
+  max-width: var(--container-xl, 1240px);
+}
+
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport))
+  :is(.header-btn, .btn-return-library, .related-card) {
+  touch-action: manipulation;
+  transition:
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.22s ease,
+    background-color 0.22s ease,
+    border-color 0.22s ease,
+    color 0.22s ease,
+    box-shadow 0.22s ease !important;
+}
+
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport))
+  :is(.brand-link, .header-btn, .btn-return-library, .related-card, .breadcrumb-inner a):focus-visible {
+  outline: 2px solid var(--cinema-focus);
+  outline-offset: 2px;
+}
+
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .breadcrumb-strip {
+  background: var(--cinema-crumb-bg) !important;
+  border-bottom: 1px solid var(--cinema-crumb-border) !important;
+  color: var(--cinema-crumb-text) !important;
+}
+
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .breadcrumb-inner a {
+  color: var(--cinema-accent) !important;
+  font-weight: 600;
+}
+
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .breadcrumb-inner strong {
+  color: var(--cinema-text-main) !important;
+}
+
+/* Đảm bảo tương phản WCAG AA/AAA độc lập cho chế độ Trúc Thư Sáng ngay cả khi chưa nạp theme-truc-thu.css */
+:is(
+  html[data-dcls-page="video-phat"][data-theme="truc-thu"],
+  html[data-dcls-page="video-phat"][data-theme="light"],
+  :root[data-theme="truc-thu"]:has(#video-player-card, #player-viewport),
+  :root[data-theme="light"]:has(#video-player-card, #player-viewport)
+) .brand-link,
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) body.theme-truc-thu .brand-link {
+  color: var(--dcls-vermilion, #8B2500) !important;
+  text-shadow: none !important;
+}
+
+:is(
+  html[data-dcls-page="video-phat"][data-theme="truc-thu"],
+  html[data-dcls-page="video-phat"][data-theme="light"],
+  :root[data-theme="truc-thu"]:has(#video-player-card, #player-viewport),
+  :root[data-theme="light"]:has(#video-player-card, #player-viewport)
+) :is(.header-btn--music, .btn-theme-toggle),
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport))
+  body.theme-truc-thu :is(.header-btn--music, .btn-theme-toggle) {
+  background-color: var(--dcls-surface-1, #FFFDF9) !important;
+  border: 1px solid var(--dcls-vermilion, #8B2500) !important;
+  color: var(--dcls-vermilion, #8B2500) !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  :is(
+    html[data-dcls-page="video-phat"][data-theme="truc-thu"],
+    html[data-dcls-page="video-phat"][data-theme="light"],
+    :root[data-theme="truc-thu"]:has(#video-player-card, #player-viewport),
+    :root[data-theme="light"]:has(#video-player-card, #player-viewport)
+  ) :is(.header-btn--music, .btn-theme-toggle):hover,
+  :is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport))
+    body.theme-truc-thu :is(.header-btn--music, .btn-theme-toggle):hover {
+    background-color: var(--dcls-vermilion, #8B2500) !important;
+    color: var(--dcls-text-on-vermilion, #FFFDF9) !important;
+  }
+}
+
+:is(
+  html[data-dcls-page="video-phat"][data-theme="truc-thu"],
+  html[data-dcls-page="video-phat"][data-theme="light"],
+  :root[data-theme="truc-thu"]:has(#video-player-card, #player-viewport),
+  :root[data-theme="light"]:has(#video-player-card, #player-viewport)
+) :is(.header-btn--back, .btn-return-library),
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport))
+  body.theme-truc-thu :is(.header-btn--back, .btn-return-library) {
+  background: linear-gradient(135deg, #8B2500 0%, #A93226 100%) !important;
+  border-color: #C4A466 !important;
+  color: #FFFDF9 !important;
+  box-shadow: 0 3px 10px rgba(139, 37, 0, 0.2) !important;
+}
+
+:is(
+  html[data-dcls-page="video-phat"][data-theme="truc-thu"],
+  html[data-dcls-page="video-phat"][data-theme="light"],
+  :root[data-theme="truc-thu"]:has(#video-player-card, #player-viewport),
+  :root[data-theme="light"]:has(#video-player-card, #player-viewport)
+) :is(.video-meta .channel-name, .video-meta strong),
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport))
+  body.theme-truc-thu :is(.video-meta .channel-name, .video-meta strong) {
+  color: var(--dcls-vermilion, #8B2500) !important;
+}
+
+:is(
+  html[data-dcls-page="video-phat"][data-theme="truc-thu"],
+  html[data-dcls-page="video-phat"][data-theme="light"],
+  :root[data-theme="truc-thu"]:has(#video-player-card, #player-viewport),
+  :root[data-theme="light"]:has(#video-player-card, #player-viewport)
+) .player-desc-note,
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport))
+  body.theme-truc-thu .player-desc-note {
+  color: var(--dcls-text-secondary, #58402E) !important;
+}
+
+:is(
+  html[data-dcls-page="video-phat"][data-theme="truc-thu"],
+  html[data-dcls-page="video-phat"][data-theme="light"],
+  :root[data-theme="truc-thu"]:has(#video-player-card, #player-viewport),
+  :root[data-theme="light"]:has(#video-player-card, #player-viewport)
+) .current-badge,
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport))
+  body.theme-truc-thu .current-badge {
+  background-color: var(--dcls-vermilion, #8B2500) !important;
+  color: #FFFDF9 !important;
+}
+
+:is(
+  html[data-dcls-page="video-phat"][data-theme="truc-thu"],
+  html[data-dcls-page="video-phat"][data-theme="light"],
+  :root[data-theme="truc-thu"]:has(#video-player-card, #player-viewport),
+  :root[data-theme="light"]:has(#video-player-card, #player-viewport)
+) .error-card,
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport))
+  body.theme-truc-thu .error-card {
+  background-color: var(--dcls-surface-1, #FFFDF9) !important;
+  border-color: #A93226 !important;
+  color: var(--dcls-text-primary, #24150B) !important;
+  box-shadow: var(--dcls-shadow-md, 0 6px 20px rgba(60, 32, 14, 0.1)) !important;
+}
+
+:is(
+  html[data-dcls-page="video-phat"][data-theme="truc-thu"],
+  html[data-dcls-page="video-phat"][data-theme="light"],
+  :root[data-theme="truc-thu"]:has(#video-player-card, #player-viewport),
+  :root[data-theme="light"]:has(#video-player-card, #player-viewport)
+) .error-title,
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport))
+  body.theme-truc-thu .error-title {
+  color: var(--dcls-vermilion, #8B2500) !important;
+}
+
+:is(
+  html[data-dcls-page="video-phat"][data-theme="truc-thu"],
+  html[data-dcls-page="video-phat"][data-theme="light"],
+  :root[data-theme="truc-thu"]:has(#video-player-card, #player-viewport),
+  :root[data-theme="light"]:has(#video-player-card, #player-viewport)
+) .error-desc,
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport))
+  body.theme-truc-thu .error-desc {
+  color: var(--dcls-text-secondary, #58402E) !important;
+}
+
+:is(
+  html[data-dcls-page="video-phat"][data-theme="truc-thu"],
+  html[data-dcls-page="video-phat"][data-theme="light"],
+  :root[data-theme="truc-thu"]:has(#video-player-card, #player-viewport),
+  :root[data-theme="light"]:has(#video-player-card, #player-viewport)
+) .site-footer,
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport))
+  body.theme-truc-thu .site-footer {
+  background-color: var(--dcls-surface-2, #EFE7D4) !important;
+  border-top-color: var(--dcls-border-default, #D8C7A8) !important;
+  color: var(--dcls-text-secondary, #58402E) !important;
+}
+
+/* Nút đổi Theme trên Header Rạp Chiếu (khi đứng độc lập chưa nạp theme-truc-thu.css) */
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport))
+  .btn-theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--dcls-gold, #D4AF37);
+  background-color: rgba(0, 0, 0, 0.32);
+  color: var(--dcls-gold-bright, #FCE09B);
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+  white-space: nowrap;
+}
+
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport))
+  .btn-theme-toggle .theme-toggle-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  height: 15px;
+  flex: none;
+}
+
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .breadcrumb-inner {
+  scrollbar-width: none;
+}
+
+@supports not (scrollbar-color: auto) {
+  :is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport))
+    .breadcrumb-inner::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* 3.2 Thanh Điều Khiển Rạp Chiếu (.top-nav-bar & « Chế Độ Rạp Tối (Tắt Đèn Tập Trung) ») */
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .top-nav-bar {
+  margin-bottom: var(--space-5, 20px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3, 12px);
+  flex-wrap: wrap;
+}
+
+.dcls-cinema-toolbar {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2, 8px);
+}
+
+.dcls-cinema-lights-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 8px 16px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1.5px solid var(--cinema-stage-border);
+  background-color: var(--cinema-card-bg);
+  color: var(--cinema-text-main);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.84rem;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+  user-select: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.3));
+  transition:
+    transform 0.18s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.22s ease,
+    border-color 0.22s ease,
+    color 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+.dcls-cinema-lights-btn:focus-visible {
+  outline: 2px solid var(--cinema-focus);
+  outline-offset: 2px;
+}
+
+.dcls-cinema-lights-btn__lamp {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: var(--dcls-amber, #D9822B);
+  box-shadow: 0 0 8px rgba(217, 130, 43, 0.75);
+  flex: none;
+  transition:
+    background-color 0.22s ease,
+    box-shadow 0.22s ease,
+    transform 0.22s ease;
+}
+
+.dcls-cinema-lights-btn__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  flex: none;
+  color: var(--cinema-accent);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dcls-cinema-lights-btn:hover {
+    border-color: var(--cinema-card-border-strong);
+    background-color: var(--cinema-card-hover-bg);
+    transform: translateY(-1px);
+  }
+}
+
+.dcls-cinema-lights-btn[aria-pressed="true"] {
+  background-color: #1A100B !important;
+  border-color: #F5D77F !important;
+  color: #FFF6DC !important;
+  box-shadow:
+    0 0 0 1px rgba(245, 215, 127, 0.35),
+    0 6px 20px rgba(0, 0, 0, 0.75),
+    0 0 18px rgba(212, 175, 55, 0.28) !important;
+}
+
+.dcls-cinema-lights-btn[aria-pressed="true"] .dcls-cinema-lights-btn__lamp {
+  background-color: #6EC8A0;
+  box-shadow: 0 0 10px rgba(110, 200, 160, 0.9);
+}
+
+.dcls-cinema-lights-btn[aria-pressed="true"] .dcls-cinema-lights-btn__icon {
+  color: #F5D77F;
+}
+
+/* Nhãn trạng thái tự động phối hợp êm ái với SiteMusic */
+.dcls-cinema-music-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--cinema-crumb-border);
+  background-color: var(--cinema-crumb-bg);
+  color: var(--cinema-text-sub);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.76rem;
+  font-weight: 600;
+  line-height: 1.2;
+  transition:
+    opacity 0.22s ease,
+    background-color 0.22s ease,
+    border-color 0.22s ease,
+    color 0.22s ease;
+}
+
+.dcls-cinema-music-pill[data-music-ducked="true"] {
+  border-color: rgba(212, 175, 55, 0.42);
+  color: var(--cinema-accent);
+}
+
+.dcls-cinema-music-pill__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: currentColor;
+  opacity: 0.85;
+  flex: none;
+}
+
+/* 3.3 Màn Nhung Rạp Tối (#dcls-cinema-curtain) — Làm dịu khung xung quanh #player-viewport */
+.dcls-cinema-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: calc(var(--z-navbar, 800) + 40);
+  background:
+    radial-gradient(ellipse 75% 65% at 50% 46%, rgba(16, 10, 7, 0.82) 0%, rgba(4, 2, 1, 0.95) 100%);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.36s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+:is(html[data-cinema-lights="off"], body.dcls-cinema-lights-off) .dcls-cinema-curtain {
+  opacity: 1;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+/* Nâng sân khấu chiếu & nút Tắt/Bật đèn lên trên màn nhung tối mà không khóa cuộn html/body */
+:is(html[data-cinema-lights="off"], body.dcls-cinema-lights-off) .top-nav-bar {
+  position: relative;
+  z-index: calc(var(--z-navbar, 800) + 55);
+}
+
+:is(html[data-cinema-lights="off"], body.dcls-cinema-lights-off)
+  .top-nav-bar > :not(.dcls-cinema-toolbar) {
+  opacity: 0.28;
+  transition: opacity 0.25s ease;
+}
+
+:is(html[data-cinema-lights="off"], body.dcls-cinema-lights-off)
+  .top-nav-bar > :not(.dcls-cinema-toolbar):is(:hover, :focus-within) {
+  opacity: 1;
+}
+
+:is(html[data-cinema-lights="off"], body.dcls-cinema-lights-off) #video-player-card {
+  position: relative;
+  z-index: calc(var(--z-navbar, 800) + 50);
+  background: #0D0806 !important;
+  border-color: rgba(212, 175, 55, 0.45) !important;
+  box-shadow:
+    0 0 0 1px rgba(212, 175, 55, 0.36),
+    0 32px 96px rgba(0, 0, 0, 0.96),
+    0 0 88px rgba(212, 175, 55, 0.14) !important;
+}
+
+/* Dịu cả thanh tiêu đề và chân thẻ bao quanh #player-viewport khi tắt đèn, sáng lại khi rê/focus */
+:is(html[data-cinema-lights="off"], body.dcls-cinema-lights-off)
+  #video-player-card :is(.video-player-header, .video-player-footer) {
+  background: #110A07 !important;
+  border-color: rgba(212, 175, 55, 0.16) !important;
+  opacity: 0.24;
+  transition:
+    opacity 0.28s ease,
+    background-color 0.28s ease,
+    border-color 0.28s ease;
+}
+
+:is(html[data-cinema-lights="off"], body.dcls-cinema-lights-off)
+  #video-player-card :is(.video-player-header, .video-player-footer):is(:hover, :focus-within) {
+  opacity: 0.96;
+}
+
+:is(html[data-cinema-lights="off"], body.dcls-cinema-lights-off)
+  #video-player-card .video-title {
+  color: #FFF8E7 !important;
+}
+
+:is(html[data-cinema-lights="off"], body.dcls-cinema-lights-off)
+  #video-player-card :is(.video-meta, .player-desc-note) {
+  color: #C8B89E !important;
+}
+
+:is(html[data-cinema-lights="off"], body.dcls-cinema-lights-off) .dcls-cinema-music-pill {
+  background-color: rgba(24, 15, 10, 0.92);
+  border-color: rgba(212, 175, 55, 0.32);
+  color: #E6D5B8;
+}
+
+/* 3.4 Sân Khấu Khung Chiếu Tư Liệu (#video-player-card & #player-viewport) */
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .video-player-card {
+  background: var(--cinema-stage-bg) !important;
+  border: 1.5px solid var(--cinema-stage-border) !important;
+  border-radius: var(--radius-lg, 20px);
+  box-shadow: var(--cinema-stage-shadow) !important;
+  margin-bottom: var(--space-10, 40px);
+  overflow: hidden;
+  transition:
+    border-color 0.28s ease,
+    box-shadow 0.32s ease,
+    background-color 0.28s ease;
+}
+
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .video-player-header {
+  padding: var(--space-6, 24px) var(--space-6, 24px) var(--space-5, 20px);
+  background: var(--cinema-stage-header-bg) !important;
+  border-bottom: 1px solid var(--cinema-crumb-border) !important;
+}
+
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .video-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill, 9999px);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin-bottom: var(--space-3, 12px);
+}
+
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .video-title {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: clamp(1.3rem, 2.5vw + 0.45rem, 1.95rem);
+  line-height: 1.32;
+  color: var(--cinema-text-main) !important;
+  text-wrap: balance;
+  margin-bottom: var(--space-3, 12px);
+}
+
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .video-meta {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.875rem;
+  color: var(--cinema-text-sub) !important;
+  gap: var(--space-3, 12px) var(--space-5, 20px);
+}
+
+/* Khung hình #player-viewport luôn giữ chuẩn màn ảnh đen 16:9 ở cả Sáng & Tối */
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .player-viewport-wrapper {
+  color-scheme: dark;
+  background-color: #050302;
+  color: #F4ECD8;
+  accent-color: #D4AF37;
+  aspect-ratio: 16 / 9;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.06);
+}
+
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .video-player-footer {
+  padding: var(--space-4, 16px) var(--space-6, 24px);
+  background: var(--cinema-stage-footer-bg) !important;
+  border-top: 1px solid var(--cinema-crumb-border) !important;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3, 12px);
+  flex-wrap: wrap;
+}
+
+.dcls-cinema-stage-nav {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2, 8px);
+}
+
+.dcls-cinema-pos-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 11px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--cinema-card-border);
+  background-color: var(--cinema-card-bg);
+  color: var(--cinema-accent);
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-size: 0.76rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.dcls-cinema-step-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm, 10px);
+  border: 1px solid var(--cinema-card-border);
+  background-color: var(--cinema-card-bg);
+  color: var(--cinema-text-main);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    transform 0.18s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.dcls-cinema-step-btn:focus-visible {
+  outline: 2px solid var(--cinema-focus);
+  outline-offset: 2px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dcls-cinema-step-btn:hover {
+    border-color: var(--cinema-card-border-strong);
+    background-color: var(--cinema-card-hover-bg);
+    color: var(--cinema-accent);
+    transform: translateY(-1px);
+  }
+}
+
+/* 3.5 Danh Mục Video Tư Liệu Lịch Sử (#related-section & #related-grid) */
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .related-section {
+  margin-top: var(--space-10, 40px);
+}
+
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .related-title {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: clamp(1.2rem, 2vw + 0.35rem, 1.5rem);
+  font-weight: 700;
+  color: var(--cinema-accent) !important;
+  border-left: 4px solid var(--cinema-vermilion) !important;
+  padding-left: var(--space-3, 12px);
+  margin-bottom: var(--space-4, 16px);
+  text-wrap: balance;
+}
+
+/* Thanh Lọc Giai Đoạn & Tìm Nhanh Tư Liệu (.dcls-catalog-toolbar) */
+.dcls-catalog-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3, 12px);
+  margin-bottom: var(--space-5, 20px);
+  padding: var(--space-3, 12px) var(--space-4, 16px);
+  border-radius: var(--radius-md, 14px);
+  border: 1px solid var(--cinema-card-border);
+  background-color: var(--cinema-card-bg);
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.18));
+}
+
+.dcls-catalog-chips {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2, 8px);
+}
+
+.dcls-catalog-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 6px 13px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--cinema-card-border);
+  background-color: transparent;
+  color: var(--cinema-text-sub);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    transform 0.16s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.dcls-catalog-chip:focus-visible {
+  outline: 2px solid var(--cinema-focus);
+  outline-offset: 2px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dcls-catalog-chip:hover {
+    border-color: var(--cinema-card-border-strong);
+    color: var(--cinema-text-main);
+    background-color: var(--cinema-card-hover-bg);
+  }
+}
+
+.dcls-catalog-chip[aria-pressed="true"] {
+  background-color: var(--cinema-vermilion);
+  border-color: var(--cinema-card-border-strong);
+  color: var(--dcls-text-on-vermilion, #FFFDF9);
+  box-shadow: 0 3px 10px rgba(139, 37, 0, 0.28);
+}
+
+.dcls-catalog-search-group {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  flex: 1 1 240px;
+  justify-content: flex-end;
+}
+
+.dcls-catalog-search {
+  width: min(100%, 270px);
+  min-height: 36px;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--cinema-card-border);
+  background-color: var(--cinema-bg);
+  color: var(--cinema-text-main);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.82rem;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.dcls-catalog-search::placeholder {
+  color: var(--cinema-text-muted);
+}
+
+.dcls-catalog-search:focus-visible {
+  outline: 2px solid var(--cinema-focus);
+  outline-offset: 1px;
+  border-color: var(--cinema-card-border-strong);
+}
+
+.dcls-catalog-count {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-size: 0.76rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums lining-nums;
+  color: var(--cinema-accent);
+  white-space: nowrap;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--cinema-crumb-border);
+  background-color: var(--cinema-crumb-bg);
+}
+
+.dcls-catalog-empty {
+  grid-column: 1 / -1;
+  padding: var(--space-8, 32px) var(--space-4, 16px);
+  text-align: center;
+  border-radius: var(--radius-md, 14px);
+  border: 1px dashed var(--cinema-card-border);
+  background-color: var(--cinema-card-bg);
+  color: var(--cinema-text-sub);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.9rem;
+}
+
+/* Lưới thẻ tư liệu sắc sảo */
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .related-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 268px), 1fr));
+  gap: var(--space-5, 20px);
+}
+
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .related-card {
+  position: relative;
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  background: var(--cinema-card-bg) !important;
+  border: 1.5px solid var(--cinema-card-border) !important;
+  border-radius: var(--radius-md, 14px);
+  overflow: hidden;
+  box-shadow: var(--dcls-shadow-sm, 0 2px 10px rgba(0, 0, 0, 0.24));
+}
+
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .related-card[hidden] {
+  display: none !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  @media (prefers-reduced-motion: no-preference) {
+    :is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport))
+      .related-card:not(.current):hover {
+      transform: translate3d(0, -4px, 0);
+    }
+  }
+
+  :is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport))
+    .related-card:not(.current):hover {
+    background: var(--cinema-card-hover-bg) !important;
+    border-color: var(--cinema-card-border-strong) !important;
+    box-shadow: var(--dcls-shadow-md, 0 12px 28px rgba(0, 0, 0, 0.42)) !important;
+  }
+}
+
+/* Thẻ tư liệu ĐANG CHIẾU (.related-card.current) — Nổi bật tức thì, không gây nhảy layout */
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .related-card.current {
+  background: var(--cinema-card-current-bg) !important;
+  border-color: var(--cinema-card-border-strong) !important;
+  box-shadow:
+    0 0 0 2px var(--cinema-card-border-strong),
+    var(--dcls-shadow-gold, 0 10px 28px rgba(212, 175, 55, 0.28)) !important;
+}
+
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .related-card img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+  background-color: #0B0705;
+  border-bottom: 1px solid var(--cinema-crumb-border);
+}
+
+/* Số thứ tự cuộn tư liệu (#01..#24) & Nhãn nổi ĐANG CHIẾU trên góc ảnh bìa */
+.dcls-card-index {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;
+  padding: 3px 8px;
+  border-radius: var(--radius-xs, 6px);
+  background-color: rgba(15, 10, 7, 0.84);
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  color: #F5D77F;
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-size: 0.7rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums lining-nums;
+  line-height: 1.2;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  pointer-events: none;
+}
+
+.dcls-now-playing-ribbon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill, 9999px);
+  background: linear-gradient(135deg, #9E2626 0%, #681313 100%);
+  border: 1px solid #F5D77F;
+  color: #FFFDF8;
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
+  pointer-events: none;
+}
+
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .related-card__body {
+  padding: var(--space-4, 16px);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .related-card__title {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: 0.96rem;
+  font-weight: 700;
+  line-height: 1.42;
+  color: var(--cinema-text-main) !important;
+  text-wrap: pretty;
+  margin-bottom: 2px;
+}
+
+.dcls-card-note {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: var(--cinema-text-muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .related-card__meta {
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--cinema-accent-bright) !important;
+  margin-top: auto;
+  padding-top: 6px;
+  border-top: 1px dashed var(--cinema-crumb-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport)) .current-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 11px;
+  border-radius: var(--radius-pill, 9999px);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: 0.74rem;
+  font-weight: 700;
+  margin-top: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.22);
+}
+
+/* Sóng âm 3 cột chỉ báo video đang chiếu (Chỉ hoạt họa scaleY trên luồng Compositor) */
+.dcls-eq-bars {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 11px;
+  width: 12px;
+  flex: none;
+}
+
+.dcls-eq-bars span {
+  display: block;
+  width: 2.5px;
+  height: 100%;
+  border-radius: 2px;
+  background-color: currentColor;
+  transform-origin: bottom center;
+  transform: scaleY(0.55);
+}
+
+.dcls-eq-bars span:nth-child(2) {
+  transform: scaleY(0.95);
+}
+
+.dcls-eq-bars span:nth-child(3) {
+  transform: scaleY(0.7);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root:not([data-page-hidden="true"]):not(.hg-reduced-motion) .dcls-eq-bars span:nth-child(1) {
+    animation: dclsCinemaEqBar 0.9s ease-in-out infinite alternate;
+  }
+
+  :root:not([data-page-hidden="true"]):not(.hg-reduced-motion) .dcls-eq-bars span:nth-child(2) {
+    animation: dclsCinemaEqBar 0.68s ease-in-out 0.18s infinite alternate;
+  }
+
+  :root:not([data-page-hidden="true"]):not(.hg-reduced-motion) .dcls-eq-bars span:nth-child(3) {
+    animation: dclsCinemaEqBar 0.82s ease-in-out 0.34s infinite alternate;
+  }
+}
+
+@keyframes dclsCinemaEqBar {
+  0% {
+    transform: scaleY(0.32);
+  }
+  100% {
+    transform: scaleY(1);
+  }
+}
+
+/* 3.6 Чуẩn cảm ứng >= 44px & Responsive Mobile cho Rạp Chiếu Tư Liệu */
+@media (pointer: coarse) {
+  :is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport))
+    :is(
+      .header-btn,
+      .btn-return-library,
+      .dcls-cinema-lights-btn,
+      .dcls-cinema-step-btn,
+      .dcls-catalog-chip,
+      .dcls-catalog-search
+    ) {
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 720px) {
+  .dcls-cinema-toolbar {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .dcls-cinema-lights-btn {
+    flex: 1 1 auto;
+  }
+
+  .dcls-cinema-lights-btn .dcls-kbd {
+    display: none;
+  }
+
+  .dcls-catalog-search-group {
+    flex: 1 1 100%;
+    justify-content: space-between;
+  }
+
+  .dcls-catalog-search {
+    flex: 1 1 auto;
+    width: auto;
+  }
+
+  :is(html[data-dcls-page="video-phat"], :root:has(#video-player-card, #player-viewport))
+    .video-player-footer {
+    padding: var(--space-3, 12px) var(--space-4, 16px);
+  }
+
+  .dcls-cinema-stage-nav {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dcls-cinema-curtain,
+  .dcls-cinema-lights-btn,
+  .dcls-cinema-step-btn,
+  .dcls-catalog-chip {
+    transition-duration: 0.01ms !important;
+  }
+}

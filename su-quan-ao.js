@@ -16,6 +16,76 @@
 
   let lastQueryTimestamp = 0;
   let isAwaitingResponse = false;
+  let modelCatalog = [];
+  let defaultModelId = '';
+  let catalogEndpoint = '';
+  let catalogLoading = false;
+  const THINKING_LABELS = { minimal: 'Tối thiểu', low: 'Thấp', medium: 'Trung bình', high: 'Cao', xhigh: 'Rất cao' };
+
+  function coKetNoiAI() {
+    return typeof window.DCLS_SU_QUAN_API_ENDPOINT === 'string' && !!window.DCLS_SU_QUAN_API_ENDPOINT.trim();
+  }
+
+  function capNhatMucSuyNghi() {
+    const modelSelect = document.getElementById('dcls-sq-model');
+    const thinkingSelect = document.getElementById('dcls-sq-thinking');
+    if (!modelSelect || !thinkingSelect) return;
+    const previous = thinkingSelect.value;
+    const model = modelCatalog.find(item => item.id === (modelSelect.value || defaultModelId));
+    const levels = model?.levels || [];
+    thinkingSelect.replaceChildren(new Option('Mặc định của model', ''));
+    levels.forEach(level => {
+      if (THINKING_LABELS[level]) thinkingSelect.add(new Option(THINKING_LABELS[level], level));
+    });
+    thinkingSelect.value = levels.includes(previous) ? previous : '';
+    thinkingSelect.disabled = isAwaitingResponse || !coKetNoiAI() || !levels.length;
+  }
+
+  async function taiDanhSachModel() {
+    if (!coKetNoiAI() || catalogLoading) return;
+    const endpoint = window.DCLS_SU_QUAN_API_ENDPOINT.trim();
+    if (catalogEndpoint === endpoint) return;
+    catalogLoading = true;
+    modelCatalog = [];
+    const modelSelect = document.getElementById('dcls-sq-model');
+    const note = document.getElementById('dcls-sq-model-note');
+    modelSelect.disabled = true;
+    modelSelect.replaceChildren(new Option('Mặc định của website', ''));
+    capNhatMucSuyNghi();
+    note.textContent = 'Đang tải danh sách mô hình…';
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 8000);
+    try {
+      const url = new URL(endpoint, window.location.href);
+      url.searchParams.set('action', 'models');
+      const response = await fetch(url, { signal: controller.signal });
+      if (!response.ok) throw new Error('Không tải được danh sách');
+      const data = await response.json();
+      // Ignore a response from a connection that changed while loading.
+      if (!coKetNoiAI() || window.DCLS_SU_QUAN_API_ENDPOINT.trim() !== endpoint) return;
+      if (!Array.isArray(data.models) || typeof data.defaultModel !== 'string') throw new Error('Danh sách không hợp lệ');
+      modelCatalog = data.models.filter(item => item && typeof item.id === 'string' && typeof item.name === 'string' && Array.isArray(item.levels));
+      if (!modelCatalog.some(item => item.enabled && item.id === data.defaultModel)) throw new Error('Thiếu model mặc định');
+      defaultModelId = data.defaultModel;
+      const defaultName = modelCatalog.find(item => item.id === defaultModelId).name;
+      modelSelect.replaceChildren(new Option(`Mặc định — ${defaultName}`, ''));
+      modelCatalog.forEach(item => {
+        const option = new Option(item.name + (item.enabled ? '' : ' (chưa bật)'), item.id);
+        option.disabled = !item.enabled;
+        modelSelect.add(option);
+      });
+      catalogEndpoint = endpoint;
+      note.textContent = 'Áp dụng cho câu hỏi tiếp theo. Mức Cao có thể trả lời chậm hơn và dùng nhiều tài nguyên hơn. Khả dụng tùy dự án.';
+    } catch (_) {
+      modelCatalog = [];
+      note.textContent = 'Chưa tải được danh sách model. Bạn vẫn có thể hỏi bằng mô hình mặc định.';
+    } finally {
+      clearTimeout(timer);
+      catalogLoading = false;
+      modelSelect.disabled = isAwaitingResponse || !modelCatalog.length;
+      capNhatMucSuyNghi();
+    }
+  }
 
   // 1. Tạo Giao diện HTML của Sử Quan Ảo
   function khoiTaoGiaoDienSuQuan() {
@@ -81,6 +151,23 @@
 
           <!-- Footer Input -->
           <div class="dcls-sq-footer">
+            <div class="dcls-sq-model-row">
+              <div class="dcls-sq-model-controls">
+              <div>
+              <label for="dcls-sq-model">Mô hình AI</label>
+              <select id="dcls-sq-model" disabled>
+                <option value="">Mặc định của website</option>
+              </select>
+              </div>
+              <div>
+                <label for="dcls-sq-thinking">Mức suy nghĩ</label>
+                <select id="dcls-sq-thinking" disabled>
+                  <option value="">Mặc định của model</option>
+                </select>
+              </div>
+              </div>
+              <small id="dcls-sq-model-note">Chưa kết nối AI; đang dùng câu trả lời có sẵn.</small>
+            </div>
             <form class="dcls-sq-input-wrapper" onsubmit="xuLyGuiCauHoi(event)">
               <input type="text" 
                      id="dcls-sq-input" 
@@ -106,6 +193,7 @@
     const wrapper = document.createElement('div');
     wrapper.innerHTML = modalHtml;
     document.body.appendChild(wrapper.firstElementChild);
+    document.getElementById('dcls-sq-model').addEventListener('change', capNhatMucSuyNghi);
     capNhatHienThiQuota();
   }
 
@@ -115,6 +203,13 @@
     const overlay = document.getElementById('dcls-su-quan-modal-overlay');
     if (overlay) {
       overlay.classList.add('open');
+      const modelSelect = document.getElementById('dcls-sq-model');
+      const hasApi = coKetNoiAI();
+      if (modelSelect) modelSelect.disabled = !hasApi || isAwaitingResponse || !modelCatalog.length;
+      const modelNote = document.getElementById('dcls-sq-model-note');
+      if (modelNote && !hasApi) modelNote.textContent = 'Chưa kết nối AI; đang dùng câu trả lời có sẵn.';
+      capNhatMucSuyNghi();
+      if (hasApi) taiDanhSachModel();
       const input = document.getElementById('dcls-sq-input');
       if (input) setTimeout(() => input.focus(), 150);
       cuonChatVeDay();
@@ -246,7 +341,7 @@
       let phanHoi = null;
 
       // Ưu tiên 1: Nếu chủ dự án đã cấu hình Proxy Serverless
-      if (window.DCLS_SU_QUAN_API_ENDPOINT && typeof window.DCLS_SU_QUAN_API_ENDPOINT === 'string') {
+      if (coKetNoiAI()) {
         phanHoi = await goiApiServerProxy(query);
       } else {
         // Ưu tiên 2: Sử dụng Bộ tri thức Khảo cứu Nội sinh chuẩn xác, không tốn phí và an toàn bảo mật 100%
@@ -272,26 +367,28 @@
   // 7. Gọi API Server Proxy (Nếu có cấu hình)
   async function goiApiServerProxy(query) {
     const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), 12000);
+    const timeoutId = setTimeout(() => controller.abort(), 100000);
 
-    const res = await fetch(window.DCLS_SU_QUAN_API_ENDPOINT, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ prompt: query }),
-      signal: controller.signal
-    });
-    clearTimeout(timeoutId);
-
-    if (!res.ok) {
+    const selectedModel = document.getElementById('dcls-sq-model')?.value || '';
+    const thinkingLevel = document.getElementById('dcls-sq-thinking')?.value || '';
+    try {
+      const res = await fetch(window.DCLS_SU_QUAN_API_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ prompt: query, model: selectedModel, thinkingLevel }),
+        signal: controller.signal
+      });
       const data = await res.json().catch(() => ({}));
-      throw new Error(data.error || `Lỗi máy chủ (${res.status})`);
+      if (!res.ok) throw new Error(data.error || `Lỗi máy chủ (${res.status})`);
+      return {
+        text: data.reply || 'Sử gia chưa có thông tin chính xác về câu hỏi này.',
+        plainText: true,
+        source: 'Mô hình học thuật: ' + (data.model || 'Gemini Serverless AI')
+          + (THINKING_LABELS[data.thinkingLevel] ? ' · Mức suy nghĩ: ' + THINKING_LABELS[data.thinkingLevel] : '')
+      };
+    } finally {
+      clearTimeout(timeoutId);
     }
-
-    const data = await res.json();
-    return {
-      text: data.reply || 'Sử gia chưa có thông tin chính xác về câu hỏi này.',
-      source: 'Mô hình học thuật: ' + (data.model || 'Gemini Serverless AI')
-    };
   }
 
   // 8. BỘ TRI THỨC KHẢO CỨU NỘI SINH (RULE-BASED & VERIFIED KNOWLEDGE ENGINE)
@@ -441,13 +538,13 @@
 
     let sourceHtml = '';
     if (data.source) {
-      sourceHtml = `<div class="dcls-sq-msg-source">📚 ${data.source}</div>`;
+      sourceHtml = `<div class="dcls-sq-msg-source">📚 ${escapeText(data.source)}</div>`;
     }
 
     msgEl.innerHTML = `
       <div class="dcls-sq-msg-avatar">${isUser ? '👤' : '📜'}</div>
       <div class="dcls-sq-msg-bubble">
-        <div>${data.text}</div>
+        <div>${isUser || data.plainText ? escapeText(data.text).replace(/\n/g, '<br>') : data.text}</div>
         ${sourceHtml}
         ${linksHtml}
       </div>
@@ -455,6 +552,10 @@
 
     chatBody.appendChild(msgEl);
     cuonChatVeDay();
+  }
+
+  function escapeText(value) {
+    return String(value).replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]);
   }
 
   function themTinNhanDangSuyNghi() {
@@ -491,6 +592,9 @@
     if (btn) btn.disabled = disabled;
     const input = document.getElementById('dcls-sq-input');
     if (input) input.disabled = disabled;
+    const modelSelect = document.getElementById('dcls-sq-model');
+    if (modelSelect) modelSelect.disabled = disabled || !coKetNoiAI() || !modelCatalog.length || catalogLoading;
+    capNhatMucSuyNghi();
   }
 
   // 10. Tự động khởi tạo khi tài liệu nạp xong

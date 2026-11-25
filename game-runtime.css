@@ -1,37 +1,788 @@
-#hg-controls{position:fixed;right:14px;bottom:12px;z-index:2300;display:flex;gap:6px;align-items:center;font:600 12px 'Be Vietnam Pro',Arial,sans-serif}
-#hg-controls button,#hg-settings button,#hg-settings select{font:inherit;color:#fff0d2;background:#201811;border:1px solid #b99b57;border-radius:8px;padding:8px 11px;min-height:44px;cursor:pointer;touch-action:manipulation}
-#hg-controls button:focus-visible,#hg-settings :focus-visible{outline:3px solid #70d6e9;outline-offset:3px}
-#hg-controls button[aria-pressed=true]{background:#62451c}
-#hg-meter{background:#151a1eee;color:#9ae6c9;padding:7px;border-radius:6px;max-width:220px}
-#site-music-toggle{min-width:44px;min-height:44px;touch-action:manipulation}
-#hg-settings{color:#f7eddb;background:#191d22;border:1px solid #c6aa69;border-radius:16px;width:min(440px,90vw);max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain;margin:auto;padding:28px;font:15px/1.6 'Be Vietnam Pro',Arial,sans-serif;box-shadow:0 24px 80px #000a}
-#hg-settings::backdrop{background:#0009}
-#hg-settings h2{margin:0 32px 20px 0;font-size:22px}
-#hg-settings label{display:flex;align-items:center;gap:12px;margin:14px 0}
-#hg-settings select{margin-left:auto}
-#hg-settings input{width:18px;height:18px;accent-color:#c7a75b}
-#hg-settings p{font-size:13px;color:#bbc6ce;margin-top:20px}
-#hg-settings .hg-close{position:absolute;right:12px;top:9px;font-size:28px;line-height:1;padding:5px 10px}
-.hg-no-shake .screen-shake,.hg-no-shake body.screen-shake{animation:none!important;transform:none!important}
-.hg-reduced-motion .frame-act-1,.hg-reduced-motion .frame-act-2,.hg-reduced-motion .frame-act-3{animation:none!important}
-@media(max-width:600px){
-  #hg-controls{display:flex;top:auto;bottom:calc(env(safe-area-inset-bottom,0px) + 72px);right:max(8px,env(safe-area-inset-right,0px));gap:4px;padding:3px;background:#101820dc;border:1px solid #b99b57;border-radius:12px;z-index:2300;}
-  #hg-controls button{min-width:44px;min-height:44px;padding:8px;font-size:11px;}
-  #hg-settings{width:calc(100vw - 24px);max-height:calc(100dvh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px) - 24px);padding:22px 16px;}
-  #hg-settings .hg-close{min-width:44px;min-height:44px;}
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — ENTERPRISE GAME RUNTIME UI & DIALOG CONTAINMENT
+   File:        game-runtime.css
+   Agent ID:    A40 (Chuyên gia Thiết kế & Kỹ sư Phần mềm Giao diện)
+   Division:    Mục Chính 4 — Quản lý bởi Tổng Công Trình Sư LEAD-04
+   Task Range:  T0820-T0840 (Sub-tasks T0820-T0826)
+   --------------------------------------------------------------------------
+   Phạm vi nâng cấp & bảo toàn 100% hợp đồng runtime (game-runtime.js / 3D):
+   - #hg-controls, #hg-meter, #hg-pause, #hg-open, #site-music-toggle:
+     Thanh kính mờ viền đồng tinh tế (--dcls-surface-glass, --dcls-border-gold),
+     tabular-nums cho bộ đếm FPS/frame time, z-index chuẩn thang --z-popover
+     (không đè lên --z-modal: 2000 & --z-copilot: 2400).
+   - Phối hợp vị trí thông minh không đè nút Sử Quan Ảo (#dcls-su-quan-float-btn
+     / .dcls-su-quan-float-btn) cả khi có và chưa nạp DclsDock (overlays.js).
+   - <dialog id="hg-settings"> (.hg-close) & <dialog id="hg-defeat">:
+     Chuẩn scroll containment trên dialog:modal & ::backdrop (overflow: hidden;
+     overscroll-behavior: contain; tuyệt đối không khóa position: fixed lên body).
+   - #hg-orders (output, [data-command]) & nút [data-nhu-nguyet-return].
+   - Đổi :focus-visible sang vàng sáng thương hiệu (--dcls-gold-bright / --dcls-gold).
+   - Hỗ trợ đồng thời Sơn Mài Hoàng Kim (dark) & Trúc Thư Giấy Điệp (truc-thu),
+     @media (pointer: coarse) >= 44x44px, @supports not (scrollbar-color: auto),
+     và @media (prefers-reduced-motion: reduce) đồng bộ .hg-reduced-motion.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   0. HỆ BIẾN NGỮ NGHĨA RUNTIME KÉP (DARK SƠN MÀI & LIGHT TRÚC THƯ)
+   -------------------------------------------------------------------------- */
+:root,
+:root[data-theme="dark"],
+body.theme-muc-co {
+  --hg-dock-bg: linear-gradient(
+    145deg,
+    rgba(36, 26, 20, 0.86) 0%,
+    rgba(20, 14, 11, 0.90) 100%
+  );
+  --hg-dock-surface: var(--dcls-surface-glass, rgba(24, 18, 14, 0.84));
+  --hg-dock-border: var(--dcls-border-gold, rgba(212, 175, 55, 0.48));
+  --hg-dock-rim: inset 0 1px 0 rgba(245, 215, 127, 0.18);
+  --hg-dock-shadow: var(--dcls-shadow-md, 0 8px 24px rgba(0, 0, 0, 0.56)),
+    0 0 18px rgba(212, 175, 55, 0.12);
+
+  --hg-btn-bg: rgba(44, 33, 26, 0.88);
+  --hg-btn-bg-hover: rgba(66, 49, 39, 0.95);
+  --hg-btn-bg-pressed: linear-gradient(
+    135deg,
+    rgba(142, 36, 36, 0.92) 0%,
+    rgba(92, 58, 16, 0.92) 100%
+  );
+  --hg-btn-fg: var(--dcls-text-primary, #F4ECD8);
+  --hg-btn-fg-accent: var(--dcls-gold-bright, #F5D77F);
+  --hg-btn-border: var(--dcls-border-gold, rgba(212, 175, 55, 0.46));
+  --hg-btn-border-hover: var(--dcls-gold-bright, #F5D77F);
+
+  --hg-meter-bg: rgba(15, 36, 31, 0.88);
+  --hg-meter-fg: #A7DFC3;
+  --hg-meter-border: rgba(110, 200, 160, 0.36);
+
+  --hg-dialog-bg: radial-gradient(
+      ellipse 90% 60% at 50% 0%,
+      rgba(92, 32, 22, 0.32) 0%,
+      transparent 68%
+    ),
+    var(--dcls-surface-1, #18120E);
+  --hg-dialog-row-bg: var(--dcls-surface-2, #221914);
+  --hg-dialog-row-hover: var(--dcls-surface-3, #2C211A);
+  --hg-dialog-fg: var(--dcls-text-primary, #F4ECD8);
+  --hg-dialog-sub: var(--dcls-text-secondary, #C8B89E);
+  --hg-dialog-muted: var(--dcls-text-muted, #A6947C);
+  --hg-dialog-heading: var(--dcls-gold-bright, #F5D77F);
+  --hg-dialog-border: var(--dcls-border-gold, rgba(212, 175, 55, 0.52));
+  --hg-dialog-divider: var(--dcls-border-subtle, rgba(212, 175, 55, 0.18));
+  --hg-dialog-shadow: var(--dcls-shadow-lg, 0 18px 48px rgba(0, 0, 0, 0.72)),
+    var(--dcls-shadow-gold, 0 8px 28px rgba(212, 175, 55, 0.20));
+  --hg-backdrop-bg: var(--dcls-backdrop, rgba(8, 5, 3, 0.78));
+
+  --hg-orders-bg: linear-gradient(
+    145deg,
+    rgba(20, 34, 42, 0.90) 0%,
+    rgba(16, 24, 30, 0.94) 100%
+  );
+  --hg-orders-border: rgba(212, 175, 55, 0.44);
+  --hg-orders-fg: var(--dcls-text-primary, #F4ECD8);
+  --hg-orders-output-fg: var(--dcls-gold-bright, #F5D77F);
+
+  --hg-primary-cta-bg: linear-gradient(
+    135deg,
+    var(--dcls-vermilion, #8E2424) 0%,
+    var(--dcls-vermilion-hover, #A93226) 100%
+  );
+  --hg-primary-cta-fg: var(--dcls-text-on-vermilion, #FFFDF9);
+
+  --hg-focus-ring: var(--dcls-gold-bright, #F5D77F);
+  --hg-focus-halo: rgba(245, 215, 127, 0.26);
+  --hg-scrollbar-thumb: rgba(212, 175, 55, 0.52);
+  --hg-scrollbar-track: rgba(15, 11, 9, 0.45);
 }
-#hg-orders{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:2200;display:flex;gap:8px;align-items:center;max-width:calc(100vw - 520px);padding:8px 12px;background:#14242ded;border:1px solid #648f91;border-radius:10px;color:#e2f2e9;font:600 12px/1.4 'Be Vietnam Pro',Arial,sans-serif}
-#hg-orders[hidden]{display:none}
-#hg-orders output{max-width:240px}
-#hg-orders button,#hg-defeat button{border:1px solid #a38c56;background:#2b383d;color:#fff1d1;border-radius:6px;padding:8px;min-height:44px;cursor:pointer;font:inherit;white-space:nowrap;touch-action:manipulation}
-#hg-defeat{margin:auto;background:#1a2329;color:#f1e8d3;max-width:420px;max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain;border:1px solid #c4a66c;border-radius:14px;padding:25px;font:16px/1.6 'Be Vietnam Pro',Arial,sans-serif}
-#hg-defeat::backdrop{background:#0009}
-.hg-game-3d #hg-controls{bottom:70px}
-.hg-game-3d #hg-orders{bottom:70px}
-@media(max-width:1000px){#hg-orders{left:10px;bottom:calc(env(safe-area-inset-bottom,0px) + 76px);transform:none;max-width:calc(100vw - 20px)}}
-@media(max-width:600px){
-  #hg-orders{left:8px;right:8px;bottom:calc(env(safe-area-inset-bottom,0px) + 76px);max-width:none;flex-wrap:wrap;gap:6px;padding:7px;}
-  #hg-orders output{flex:1 1 100%;max-width:none;white-space:normal;}
-  #hg-orders button{flex:1 1 calc(50% - 6px);white-space:normal;}
-  #hg-defeat{width:calc(100vw - 24px);padding:20px 16px;}
+
+:root[data-theme="truc-thu"],
+:root[data-theme="light"],
+body.theme-truc-thu {
+  --hg-dock-bg: linear-gradient(
+    145deg,
+    rgba(255, 253, 249, 0.92) 0%,
+    rgba(239, 231, 212, 0.94) 100%
+  );
+  --hg-dock-surface: var(--dcls-surface-glass, rgba(246, 241, 229, 0.90));
+  --hg-dock-border: var(--dcls-border-gold, #C4A466);
+  --hg-dock-rim: inset 0 1px 0 rgba(255, 255, 255, 0.82);
+  --hg-dock-shadow: var(--dcls-shadow-md, 0 6px 20px rgba(60, 32, 14, 0.12)),
+    0 2px 8px rgba(154, 116, 18, 0.10);
+
+  --hg-btn-bg: var(--dcls-surface-1, #FFFDF9);
+  --hg-btn-bg-hover: var(--dcls-surface-2, #EFE7D4);
+  --hg-btn-bg-pressed: linear-gradient(
+    135deg,
+    var(--dcls-vermilion, #8B2500) 0%,
+    var(--dcls-vermilion-hover, #A93226) 100%
+  );
+  --hg-btn-fg: var(--dcls-text-primary, #24150B);
+  --hg-btn-fg-accent: var(--dcls-vermilion, #8B2500);
+  --hg-btn-border: var(--dcls-border-gold, #C4A466);
+  --hg-btn-border-hover: var(--dcls-border-strong, #9A7412);
+
+  --hg-meter-bg: rgba(25, 111, 61, 0.10);
+  --hg-meter-fg: #145332;
+  --hg-meter-border: rgba(25, 111, 61, 0.34);
+
+  --hg-dialog-bg: radial-gradient(
+      ellipse 90% 55% at 50% 0%,
+      rgba(154, 116, 18, 0.10) 0%,
+      transparent 70%
+    ),
+    var(--dcls-surface-1, #FFFDF9);
+  --hg-dialog-row-bg: var(--dcls-surface-2, #EFE7D4);
+  --hg-dialog-row-hover: var(--dcls-surface-3, #E5D9BF);
+  --hg-dialog-fg: var(--dcls-text-primary, #24150B);
+  --hg-dialog-sub: var(--dcls-text-secondary, #58402E);
+  --hg-dialog-muted: var(--dcls-text-muted, #6E523D);
+  --hg-dialog-heading: var(--dcls-vermilion, #8B2500);
+  --hg-dialog-border: var(--dcls-border-strong, #9A7412);
+  --hg-dialog-divider: var(--dcls-border-default, #D8C7A8);
+  --hg-dialog-shadow: var(--dcls-shadow-lg, 0 16px 40px rgba(60, 32, 14, 0.18)),
+    var(--dcls-shadow-gold, 0 6px 22px rgba(139, 37, 0, 0.12));
+  --hg-backdrop-bg: var(--dcls-backdrop, rgba(36, 21, 11, 0.56));
+
+  --hg-orders-bg: linear-gradient(
+    145deg,
+    rgba(255, 253, 249, 0.94) 0%,
+    rgba(239, 231, 212, 0.96) 100%
+  );
+  --hg-orders-border: var(--dcls-border-gold, #C4A466);
+  --hg-orders-fg: var(--dcls-text-primary, #24150B);
+  --hg-orders-output-fg: var(--dcls-vermilion, #8B2500);
+
+  --hg-primary-cta-bg: linear-gradient(
+    135deg,
+    var(--dcls-vermilion, #8B2500) 0%,
+    var(--dcls-vermilion-hover, #A93226) 100%
+  );
+  --hg-primary-cta-fg: var(--dcls-text-on-vermilion, #FFFDF9);
+
+  --hg-focus-ring: var(--dcls-gold, #9A7412);
+  --hg-focus-halo: rgba(154, 116, 18, 0.24);
+  --hg-scrollbar-thumb: #8B6843;
+  --hg-scrollbar-track: #EAE0CD;
+}
+
+/* --------------------------------------------------------------------------
+   1. THANH ĐIỀU KHIỂN KÍNH MỜ VIỀN ĐỒNG (#hg-controls & #hg-meter) — T0820–T0822
+   -------------------------------------------------------------------------- */
+#hg-controls {
+  box-sizing: border-box;
+  position: fixed;
+  right: max(var(--space-4, 16px), env(safe-area-inset-right, 0px));
+  bottom: max(var(--space-3, 12px), env(safe-area-inset-bottom, 0px));
+  /* Chuẩn hóa theo thang z-index doanh nghiệp (dưới --z-modal: 2000 & --z-copilot: 2400) */
+  z-index: var(--z-popover, 1200);
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: var(--space-1-5, 6px);
+  width: fit-content;
+  height: fit-content;
+  max-width: calc(100vw - 24px);
+  padding: var(--space-1-5, 6px);
+  background-color: var(--hg-dock-surface);
+  background-image: var(--hg-dock-bg);
+  backdrop-filter: blur(var(--blur-md, 12px)) saturate(135%);
+  -webkit-backdrop-filter: blur(var(--blur-md, 12px)) saturate(135%);
+  border: 1px solid var(--hg-dock-border);
+  border-radius: var(--radius-md, 14px);
+  box-shadow: var(--hg-dock-shadow), var(--hg-dock-rim);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-semibold, 600);
+  line-height: var(--leading-snug, 1.375);
+  font-variant-numeric: tabular-nums;
+  pointer-events: auto;
+  transition-property: opacity, transform;
+  transition-duration: var(--duration-normal, 250ms);
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1));
+}
+
+#hg-controls[hidden] {
+  display: none;
+}
+
+#hg-controls button,
+#hg-settings button,
+#hg-settings select {
+  box-sizing: border-box;
+  font: inherit;
+  color: var(--hg-btn-fg);
+  background-color: var(--hg-btn-bg);
+  border: 1px solid var(--hg-btn-border);
+  border-radius: var(--radius-sm, 10px);
+  padding: var(--space-2, 8px) var(--space-3, 12px);
+  min-height: var(--dcls-touch-target, 44px);
+  min-width: var(--dcls-touch-target, 44px);
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+  transition-property: transform, opacity, background-color, border-color, color, box-shadow;
+  transition-duration: var(--duration-fast, 150ms);
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1));
+}
+
+#hg-controls button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1-5, 6px);
+  white-space: nowrap;
+}
+
+#hg-controls button:hover,
+#hg-settings button:hover,
+#hg-settings select:hover {
+  background-color: var(--hg-btn-bg-hover);
+  border-color: var(--hg-btn-border-hover);
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.28));
+}
+
+#hg-controls button:active,
+#hg-settings button:active {
+  transform: scale(0.97);
+}
+
+/* Trạng thái đang tạm dừng sa bàn (aria-pressed="true") nổi bật rõ ràng */
+#hg-controls button[aria-pressed="true"] {
+  background: var(--hg-btn-bg-pressed);
+  color: #FFFDF9;
+  border-color: var(--dcls-gold-bright, #F5D77F);
+  box-shadow: 0 0 14px rgba(212, 175, 55, 0.28);
+}
+
+/* Đổi :focus-visible sang vàng sáng đồng bộ thương hiệu Dấu Chân Lịch Sử */
+#hg-controls button:focus-visible,
+#hg-settings :focus-visible,
+#hg-orders button:focus-visible,
+#hg-defeat :focus-visible,
+#site-music-toggle:focus-visible {
+  outline: 2px solid var(--hg-focus-ring);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px var(--hg-focus-halo);
+}
+
+/* Bộ đếm FPS / p95 ms chuẩn tabular-nums không nhảy chữ số */
+#hg-meter {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  max-width: 232px;
+  padding: var(--space-1-5, 6px) var(--space-2, 8px);
+  background-color: var(--hg-meter-bg);
+  color: var(--hg-meter-fg);
+  border: 1px solid var(--hg-meter-border);
+  border-radius: var(--radius-xs, 6px);
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, Consolas, monospace);
+  font-size: var(--text-2xs, 0.6875rem);
+  font-weight: var(--weight-semibold, 600);
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#hg-meter[hidden] {
+  display: none;
+}
+
+#site-music-toggle {
+  min-width: var(--dcls-touch-target, 44px);
+  min-height: var(--dcls-touch-target, 44px);
+  touch-action: manipulation;
+  font-variant-numeric: tabular-nums;
+  transition-property: transform, opacity, background-color, border-color, color, box-shadow;
+  transition-duration: var(--duration-fast, 150ms);
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1));
+}
+
+/* --------------------------------------------------------------------------
+   2. HỘP THOẠI TÙY CHỈNH SA BÀN (<dialog id="hg-settings">) — T0823–T0824
+      Tuân thủ prevent-page-scroll-under-modal-dialog (overscroll-behavior: contain)
+   -------------------------------------------------------------------------- */
+#hg-settings {
+  box-sizing: border-box;
+  z-index: var(--z-modal, 2000);
+  width: min(460px, calc(100vw - 24px));
+  max-width: calc(100vw - 24px);
+  max-height: calc(100dvh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px) - 24px);
+  margin: auto;
+  padding: var(--space-7, 28px) var(--space-6, 24px) var(--space-6, 24px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--hg-scrollbar-thumb) var(--hg-scrollbar-track);
+  color: var(--hg-dialog-fg);
+  background: var(--hg-dialog-bg);
+  border: 1.5px solid var(--hg-dialog-border);
+  border-radius: var(--radius-lg, 20px);
+  box-shadow: var(--hg-dialog-shadow);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  line-height: var(--leading-normal, 1.6);
+  font-variant-numeric: tabular-nums;
+}
+
+#hg-settings:modal,
+#hg-defeat:modal {
+  overscroll-behavior: contain;
+}
+
+#hg-settings::backdrop,
+#hg-defeat::backdrop {
+  /* Bắt buộc: biến ::backdrop thành scroll container không cuộn để chặn cuộn xuyên nền */
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background-color: var(--hg-backdrop-bg);
+  backdrop-filter: blur(var(--blur-sm, 8px));
+  -webkit-backdrop-filter: blur(var(--blur-sm, 8px));
+}
+
+#hg-settings h2 {
+  margin: 0 48px var(--space-4, 16px) 0;
+  padding-bottom: var(--space-3, 12px);
+  border-bottom: 1px solid var(--hg-dialog-divider);
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: clamp(1.2rem, 2.5vw, 1.4rem);
+  font-weight: var(--weight-bold, 700);
+  line-height: var(--leading-tight, 1.25);
+  color: var(--hg-dialog-heading);
+  text-wrap: balance;
+}
+
+#hg-settings label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3, 12px);
+  min-height: var(--dcls-touch-target, 44px);
+  margin: var(--space-2, 8px) 0;
+  padding: var(--space-2, 8px) var(--space-3, 12px);
+  background-color: var(--hg-dialog-row-bg);
+  border: 1px solid var(--hg-dialog-divider);
+  border-radius: var(--radius-sm, 10px);
+  color: var(--hg-dialog-fg);
+  font-weight: var(--weight-medium, 500);
+  cursor: pointer;
+  touch-action: manipulation;
+  transition-property: background-color, border-color, color;
+  transition-duration: var(--duration-fast, 150ms);
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1));
+}
+
+#hg-settings label:hover {
+  background-color: var(--hg-dialog-row-hover);
+  border-color: var(--hg-btn-border);
+}
+
+#hg-settings select {
+  margin-left: auto;
+  min-width: 132px;
+  font-weight: var(--weight-semibold, 600);
+}
+
+#hg-settings input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  margin: 0;
+  accent-color: var(--dcls-gold, #D4AF37);
+  cursor: pointer;
+}
+
+#hg-settings p {
+  margin: var(--space-4, 16px) 0 0;
+  padding-top: var(--space-3, 12px);
+  border-top: 1px dashed var(--hg-dialog-divider);
+  font-size: var(--text-xs, 0.75rem);
+  line-height: 1.55;
+  color: var(--hg-dialog-sub);
+  text-wrap: pretty;
+}
+
+#hg-settings .hg-close {
+  position: absolute;
+  top: var(--space-3, 12px);
+  right: var(--space-3, 12px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border-radius: var(--radius-pill, 9999px);
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+/* --------------------------------------------------------------------------
+   3. THANH LỆNH TÁC CHIẾN 3D (#hg-orders) & BẢNG KẾT QUẢ (#hg-defeat) — T0825
+   -------------------------------------------------------------------------- */
+#hg-orders {
+  box-sizing: border-box;
+  position: fixed;
+  left: 50%;
+  bottom: max(var(--space-3, 12px), env(safe-area-inset-bottom, 0px));
+  transform: translateX(-50%);
+  z-index: calc(var(--z-popover, 1200) - 10);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  max-width: calc(100vw - 520px);
+  padding: var(--space-2, 8px) var(--space-3, 12px);
+  background: var(--hg-orders-bg);
+  backdrop-filter: blur(var(--blur-md, 12px)) saturate(135%);
+  -webkit-backdrop-filter: blur(var(--blur-md, 12px)) saturate(135%);
+  border: 1px solid var(--hg-orders-border);
+  border-radius: var(--radius-md, 14px);
+  box-shadow: var(--hg-dock-shadow), var(--hg-dock-rim);
+  color: var(--hg-orders-fg);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-semibold, 600);
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+  pointer-events: auto;
+}
+
+#hg-orders[hidden] {
+  display: none;
+}
+
+#hg-orders output {
+  max-width: 260px;
+  color: var(--hg-orders-output-fg);
+  font-weight: var(--weight-bold, 700);
+  font-variant-numeric: tabular-nums;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#hg-orders button,
+#hg-defeat button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--dcls-touch-target, 44px);
+  min-width: var(--dcls-touch-target, 44px);
+  padding: var(--space-2, 8px) var(--space-3, 12px);
+  border: 1px solid var(--hg-btn-border);
+  border-radius: var(--radius-sm, 10px);
+  background-color: var(--hg-btn-bg);
+  color: var(--hg-btn-fg);
+  font: inherit;
+  font-weight: var(--weight-semibold, 600);
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition-property: transform, opacity, background-color, border-color, color, box-shadow;
+  transition-duration: var(--duration-fast, 150ms);
+  transition-timing-function: var(--ease-standard, cubic-bezier(0.2, 0, 0, 1));
+}
+
+#hg-orders button:hover,
+#hg-defeat button:hover {
+  background-color: var(--hg-btn-bg-hover);
+  border-color: var(--hg-btn-border-hover);
+}
+
+#hg-orders button:active,
+#hg-defeat button:active {
+  transform: scale(0.97);
+}
+
+#hg-orders button[data-command="retreat"] {
+  border-color: rgba(217, 130, 43, 0.55);
+}
+
+/* Hộp thoại kết thúc trận đánh khi thất thủ (#hg-defeat) */
+#hg-defeat {
+  box-sizing: border-box;
+  z-index: var(--z-modal, 2000);
+  width: min(440px, calc(100vw - 24px));
+  max-width: calc(100vw - 24px);
+  max-height: calc(100dvh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px) - 24px);
+  margin: auto;
+  padding: var(--space-6, 24px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--hg-scrollbar-thumb) var(--hg-scrollbar-track);
+  background: var(--hg-dialog-bg);
+  color: var(--hg-dialog-fg);
+  border: 1.5px solid var(--hg-dialog-border);
+  border-radius: var(--radius-lg, 20px);
+  box-shadow: var(--hg-dialog-shadow);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, -apple-system, sans-serif);
+  font-size: var(--text-base, 1rem);
+  line-height: var(--leading-normal, 1.6);
+  font-variant-numeric: tabular-nums;
+}
+
+#hg-defeat h2 {
+  margin: 0 0 var(--space-3, 12px);
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: clamp(1.2rem, 2.6vw, 1.45rem);
+  font-weight: var(--weight-bold, 700);
+  line-height: var(--leading-tight, 1.25);
+  color: var(--hg-dialog-heading);
+  text-wrap: balance;
+}
+
+#hg-defeat p {
+  margin: 0 0 var(--space-4, 16px);
+  font-size: var(--text-sm, 0.875rem);
+  color: var(--hg-dialog-sub);
+  text-wrap: pretty;
+}
+
+#hg-defeat button {
+  margin-top: var(--space-2, 8px);
+  margin-right: var(--space-2, 8px);
+  padding: var(--space-2, 8px) var(--space-4, 16px);
+  border-radius: var(--radius-pill, 9999px);
+}
+
+#hg-defeat button:not([data-nhu-nguyet-return]) {
+  background: var(--hg-primary-cta-bg);
+  color: var(--hg-primary-cta-fg);
+  border-color: var(--dcls-gold, #D4AF37);
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.35));
+}
+
+#hg-defeat button:not([data-nhu-nguyet-return]):hover {
+  border-color: var(--dcls-gold-bright, #F5D77F);
+  box-shadow: var(--dcls-shadow-gold, 0 6px 20px rgba(212, 175, 55, 0.24));
+}
+
+/* --------------------------------------------------------------------------
+   4. ĐIỀU PHỐI VỊ TRÍ CHỐNG ĐÈ NÚT SỬ QUAN ẢO & THANH ĐÁY 2D/3D — T0822, T0826
+   -------------------------------------------------------------------------- */
+.hg-game-3d #hg-controls {
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 70px);
+}
+
+.hg-game-3d #hg-orders {
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 70px);
+}
+
+/* Tương thích khi DclsDock (ui-system/overlays.js) chủ động điều phối khe cắm đáy */
+:root #hg-controls[data-dcls-dock-slot="bottom"] {
+  top: auto;
+  right: var(--dcls-dock-edge-right, max(var(--space-4, 16px), env(safe-area-inset-right, 0px)));
+  bottom: var(--dcls-hg-controls-bottom, max(var(--space-3, 12px), env(safe-area-inset-bottom, 0px)));
+}
+
+/* Khi chưa nạp overlays.js: nếu Sử Quan Ảo (.dcls-su-quan-float-btn: bottom 88px,
+   right 24px, 54x54px) xuất hiện cùng chế độ 3D (bottom 70px), dịch #hg-controls
+   sang trái nút Sử Quan Ảo để 0px chồng lấp */
+body.hg-game-3d:has(
+    #dcls-su-quan-float-btn:not([data-dcls-dock-ready="true"]),
+    .dcls-su-quan-float-btn:not([data-dcls-dock-ready="true"])
+  )
+  #hg-controls:not([data-dcls-dock-slot]) {
+  right: calc(max(24px, env(safe-area-inset-right, 0px)) + 66px);
+}
+
+/* Nếu có nút nhạc nền nổi #site-music-toggle (bottom 16px, right 16px) trên trang 2D,
+   nâng nhẹ #hg-controls hoặc nhường khoảng cách an toàn */
+body:not(.hg-game-3d):has(#site-music-toggle) #hg-controls:not([data-dcls-dock-slot]) {
+  right: calc(max(16px, env(safe-area-inset-right, 0px)) + 132px);
+}
+
+/* Khi hộp thoại Sử Quan Ảo hoặc Cổng khóa Mobile đang mở, ẩn nhẹ thanh điều khiển nền */
+body.mobile-notice-open #hg-controls,
+body.mobile-notice-open #hg-orders,
+body:has(#dcls-su-quan-modal-overlay.open) #hg-controls,
+body:has(#dcls-su-quan-modal-overlay.open) #hg-orders,
+:root[data-mgw-open="true"] #hg-controls,
+:root[data-mgw-open="true"] #hg-orders {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Responsive Tablet & Mobile */
+@media (max-width: 1000px) {
+  #hg-orders {
+    left: max(10px, env(safe-area-inset-left, 0px));
+    bottom: calc(env(safe-area-inset-bottom, 0px) + 76px);
+    transform: none;
+    max-width: calc(100vw - 20px - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px));
+  }
+}
+
+@media (max-width: 760px) {
+  /* Trên sa-ban-3d.html màn hình nhỏ, #hg-controls neo theo top; đặt bottom: auto để không kéo giãn */
+  .hg-game-3d #hg-controls:not([data-dcls-dock-slot]) {
+    bottom: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  #hg-controls {
+    top: auto;
+    bottom: calc(env(safe-area-inset-bottom, 0px) + 72px);
+    right: max(8px, env(safe-area-inset-right, 0px));
+    gap: var(--space-1, 4px);
+    padding: var(--space-1, 4px);
+    border-radius: var(--radius-sm, 10px);
+  }
+
+  /* Chống đè tuyệt đối lên .dcls-su-quan-float-btn (bottom: 78px; right: 16px; 48x48px)
+     trên sa-ban.html di động khi chưa nạp overlays.js */
+  body:not(.hg-game-3d):has(
+      #dcls-su-quan-float-btn:not([data-dcls-dock-ready="true"]),
+      .dcls-su-quan-float-btn:not([data-dcls-dock-ready="true"])
+    )
+    #hg-controls:not([data-dcls-dock-slot]) {
+    right: calc(max(16px, env(safe-area-inset-right, 0px)) + 56px);
+    bottom: calc(env(safe-area-inset-bottom, 0px) + 76px);
+    max-width: calc(100vw - 80px - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px));
+  }
+
+  #hg-controls button {
+    min-width: 44px;
+    min-height: 44px;
+    padding: var(--space-2, 8px) 10px;
+    font-size: var(--text-2xs, 0.6875rem);
+  }
+
+  #hg-settings {
+    width: calc(100vw - 24px);
+    max-height: calc(100dvh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px) - 24px);
+    padding: 22px 16px 18px;
+  }
+
+  #hg-settings .hg-close {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  #hg-orders {
+    left: max(8px, env(safe-area-inset-left, 0px));
+    right: max(8px, env(safe-area-inset-right, 0px));
+    bottom: calc(env(safe-area-inset-bottom, 0px) + 76px);
+    max-width: none;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 8px;
+  }
+
+  #hg-orders output {
+    flex: 1 1 100%;
+    max-width: none;
+    white-space: normal;
+  }
+
+  #hg-orders button {
+    flex: 1 1 calc(50% - 6px);
+    white-space: normal;
+  }
+
+  #hg-defeat {
+    width: calc(100vw - 24px);
+    padding: 20px 16px;
+  }
+
+  #hg-defeat button {
+    width: 100%;
+    margin-right: 0;
+  }
+}
+
+/* Đảm bảo vùng chạm cảm ứng >= 44x44px chuẩn WCAG 2.5.5 */
+@media (pointer: coarse) {
+  #hg-controls button,
+  #hg-settings button,
+  #hg-settings select,
+  #hg-settings label,
+  #hg-settings .hg-close,
+  #hg-orders button,
+  #hg-defeat button,
+  #site-music-toggle {
+    min-width: 44px;
+    min-height: 44px;
+    touch-action: manipulation;
+  }
+}
+
+/* Thanh cuộn dự phòng cho trình duyệt cũ chưa hỗ trợ scrollbar-color chuẩn */
+@supports not (scrollbar-color: auto) {
+  #hg-settings,
+  #hg-defeat {
+    scrollbar-width: auto;
+  }
+
+  #hg-settings::-webkit-scrollbar,
+  #hg-defeat::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  #hg-settings::-webkit-scrollbar-track,
+  #hg-defeat::-webkit-scrollbar-track {
+    background: var(--hg-scrollbar-track);
+  }
+
+  #hg-settings::-webkit-scrollbar-thumb,
+  #hg-defeat::-webkit-scrollbar-thumb {
+    background: var(--hg-scrollbar-thumb);
+    border-radius: 9999px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   5. QUY TẮC CHỐNG RUNG & GIẢM CHUYỂN ĐỘNG (.hg-no-shake / .hg-reduced-motion)
+   -------------------------------------------------------------------------- */
+.hg-no-shake .screen-shake,
+.hg-no-shake body.screen-shake {
+  animation: none !important;
+  transform: none !important;
+}
+
+.hg-reduced-motion .frame-act-1,
+.hg-reduced-motion .frame-act-2,
+.hg-reduced-motion .frame-act-3 {
+  animation: none !important;
+}
+
+:root.hg-reduced-motion #hg-controls,
+:root.hg-reduced-motion #hg-controls button,
+:root.hg-reduced-motion #hg-settings button,
+:root.hg-reduced-motion #hg-settings select,
+:root.hg-reduced-motion #hg-settings label,
+:root.hg-reduced-motion #hg-orders button,
+:root.hg-reduced-motion #hg-defeat button,
+:root.hg-reduced-motion #site-music-toggle {
+  transition-duration: 0.01ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .screen-shake,
+  body.screen-shake,
+  .frame-act-1,
+  .frame-act-2,
+  .frame-act-3 {
+    animation: none !important;
+  }
+
+  #hg-controls,
+  #hg-controls button,
+  #hg-settings button,
+  #hg-settings select,
+  #hg-settings label,
+  #hg-orders button,
+  #hg-defeat button,
+  #site-music-toggle {
+    transition-duration: 0.01ms;
+  }
 }

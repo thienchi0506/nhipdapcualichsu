@@ -1,0 +1,414 @@
+/* ==========================================================================
+   ĐẠI CỔ LỊCH SỬ · ENTERPRISE UI DESIGN SYSTEM — MOTION & VIEW TRANSITIONS
+   File: ui-system/motion.css
+   Agent: A09 | Mục Chính: 1 | Quản lý: LEAD-01 | Gói công việc: T0169-T0189
+   ==========================================================================
+   Hợp đồng Kỹ thuật & Quy chuẩn Modern Web Guidance:
+   1. Hệ biến thời lượng (--dur-*) & đường cong vật lý (--ease-*).
+   2. Cross-Document View Transitions (@view-transition { navigation: auto; })
+      bên trong @media (prefers-reduced-motion: no-preference) — cross-fade 220ms.
+   3. TUYỆT ĐỐI KHÔNG dùng từ khóa `all` cho thuộc tính chuyển tiếp — chỉ hoạt
+      họa trên luồng compositor (`transform` và `opacity`), 0 gây reflow.
+   4. Mọi hiệu ứng hover nổi bắt buộc bọc trong
+      `@media (hover: hover) and (pointer: fine)` để chống dính hover cảm ứng.
+   5. Tôn trọng `@media (prefers-reduced-motion: reduce)` và `.hg-reduced-motion`
+      tương thích đồng bộ với `game-runtime.js`.
+   6. Phối hợp cờ `:root[data-page-hidden="true"]` từ `ui-system/motion.js`
+      để tạm dừng toàn bộ `@keyframes` chạy nền khi người dùng ẩn tab.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. HỆ BIẾN THỜI LƯỢNG & ĐƯỜNG CONG VẬT LÝ (MOTION DESIGN TOKENS)
+   -------------------------------------------------------------------------- */
+:root {
+  /* Thời lượng chuẩn toàn cục (T0169–T0173) */
+  --dur-instant: 90ms;
+  --dur-fast: 160ms;
+  --dur-normal: 260ms;
+  --dur-slow: 420ms;
+
+  /* Thời lượng chuyên biệt cho chuyển trang & cảnh lớn */
+  --dur-vt: 220ms;
+  --dur-deliberate: 600ms;
+
+  /* Đường cong vật lý & giảm tốc tự nhiên (T0174–T0177) */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-in-out: cubic-bezier(0.45, 0, 0.55, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+
+  /* Thông số biên độ dịch chuyển & nhịp trễ nối tiếp (Stagger) */
+  --dcls-reveal-y: 18px;
+  --dcls-reveal-x: 18px;
+  --dcls-reveal-scale: 0.975;
+  --dcls-stagger-step: 55ms;
+  --dcls-hover-lift-sm-y: -2px;
+  --dcls-hover-lift-y: -3px;
+  --dcls-hover-lift-lg-y: -5px;
+  --dcls-hover-scale: 1.025;
+  --dcls-press-scale: 0.98;
+}
+
+/* --------------------------------------------------------------------------
+   2. CHUYỂN TRANG ĐA TÀI LIỆU (CROSS-DOCUMENT VIEW TRANSITIONS — 220ms)
+   Tuân thủ modern-web-guidance: `cross-document-transitions` &
+   `consistent-cross-document-transitions`
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+
+  ::view-transition-old(root) {
+    animation: dcls-vt-fade-out var(--dur-vt, 220ms) var(--ease-out-quart) both;
+  }
+
+  ::view-transition-new(root) {
+    animation: dcls-vt-fade-in var(--dur-vt, 220ms) var(--ease-out-expo) both;
+  }
+}
+
+/* Chốt an toàn giảm chuyển động cho View Transitions */
+@media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+}
+
+@keyframes dcls-vt-fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes dcls-vt-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   3. HIỆU ỨNG XUẤT HIỆN KHI CUỘN (.dcls-reveal — PROGRESSIVE ENHANCEMENT)
+   - Mặc định hiển thị 100% (`opacity: 1; transform: none`) khi chưa nạp JS,
+     khi in ấn (`@media print`), hoặc khi bật `prefers-reduced-motion: reduce`
+     để không bao giờ che khuất nội dung lịch sử / đề thi.
+   - Chỉ áp trạng thái ẩn khởi đầu khi `ui-system/motion.js` đã kích hoạt
+     `:root[data-dcls-motion="ready"]` trên môi trường hỗ trợ IntersectionObserver.
+   -------------------------------------------------------------------------- */
+.dcls-reveal {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  :root[data-dcls-motion="ready"]:not(.hg-reduced-motion) .dcls-reveal {
+    transition:
+      opacity var(--dur-slow) var(--ease-out-expo),
+      transform var(--dur-slow) var(--ease-spring);
+    transition-delay: var(
+      --dcls-reveal-delay,
+      min(calc(var(--dcls-reveal-index, 0) * var(--dcls-stagger-step, 55ms)), 360ms)
+    );
+  }
+
+  /* Trạng thái chờ trước khi lọt vào khung nhìn (chỉ áp khi chưa focus bàn phím) */
+  :root[data-dcls-motion="ready"]:not(.hg-reduced-motion)
+    .dcls-reveal:not(.is-revealed):not(.is-visible):not([data-revealed="true"]):not(:focus-within) {
+    opacity: 0;
+    transform: translate3d(0, var(--dcls-reveal-y), 0);
+  }
+
+  /* Biến thể chỉ mờ dần (không dịch chuyển không gian) */
+  :root[data-dcls-motion="ready"]:not(.hg-reduced-motion)
+    .dcls-reveal--fade:not(.is-revealed):not(.is-visible):not([data-revealed="true"]):not(:focus-within) {
+    opacity: 0;
+    transform: translate3d(0, 0, 0);
+  }
+
+  /* Biến thể phóng nhẹ từ tâm */
+  :root[data-dcls-motion="ready"]:not(.hg-reduced-motion)
+    .dcls-reveal--scale:not(.is-revealed):not(.is-visible):not([data-revealed="true"]):not(:focus-within) {
+    opacity: 0;
+    transform: scale3d(var(--dcls-reveal-scale), var(--dcls-reveal-scale), 1);
+  }
+
+  /* Biến thể trượt ngang tinh tế (Dòng thời gian / Thẻ đối xứng) */
+  :root[data-dcls-motion="ready"]:not(.hg-reduced-motion)
+    .dcls-reveal--left:not(.is-revealed):not(.is-visible):not([data-revealed="true"]):not(:focus-within) {
+    opacity: 0;
+    transform: translate3d(calc(var(--dcls-reveal-x) * -1), 0, 0);
+  }
+
+  :root[data-dcls-motion="ready"]:not(.hg-reduced-motion)
+    .dcls-reveal--right:not(.is-revealed):not(.is-visible):not([data-revealed="true"]):not(:focus-within) {
+    opacity: 0;
+    transform: translate3d(var(--dcls-reveal-x), 0, 0);
+  }
+
+  /* Trạng thái đích sau khi IntersectionObserver xác nhận hoặc nhận tiêu điểm */
+  :root[data-dcls-motion="ready"]:not(.hg-reduced-motion)
+    .dcls-reveal:where(.is-revealed, .is-visible, [data-revealed="true"], :focus-within) {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale3d(1, 1, 1);
+  }
+}
+
+/* Đảm bảo bản in luôn hiển thị trọn vẹn tức thì */
+@media print {
+  .dcls-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   4. HIỆU ỨNG HOVER NỔI & TƯƠNG TÁC XÚC GIÁC (COMPOSITOR-ONLY)
+   - Chỉ hoạt họa `transform` và `opacity`.
+   - Toàn bộ hiệu ứng hover nổi bọc nghiêm ngặt trong
+     `@media (hover: hover) and (pointer: fine)` để triệt tiêu lỗi dính hover
+     trên màn hình cảm ứng di động / máy tính bảng.
+   -------------------------------------------------------------------------- */
+:where(
+  .dcls-hover-lift,
+  .dcls-hover-lift-sm,
+  .dcls-hover-lift-lg,
+  .dcls-hover-scale,
+  .dcls-pressable
+) {
+  /* Khai báo transform đồng nhất ở trạng thái gốc để ngăn nhảy stacking context khi hover */
+  transform: translate3d(0, 0, 0) scale3d(1, 1, 1);
+  transition:
+    transform var(--dur-normal) var(--ease-spring),
+    opacity var(--dur-fast) var(--ease-out-expo);
+}
+
+.dcls-hover-fade {
+  transition: opacity var(--dur-fast) var(--ease-out-expo);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dcls-hover-fade:hover:not(:disabled):not([aria-disabled="true"]) {
+    opacity: 0.88;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    :root:not(.hg-reduced-motion)
+      .dcls-hover-lift-sm:hover:not(:disabled):not([aria-disabled="true"]) {
+      transform: translate3d(0, var(--dcls-hover-lift-sm-y), 0) scale3d(1, 1, 1);
+    }
+
+    :root:not(.hg-reduced-motion)
+      .dcls-hover-lift:hover:not(:disabled):not([aria-disabled="true"]) {
+      transform: translate3d(0, var(--dcls-hover-lift-y), 0) scale3d(1, 1, 1);
+    }
+
+    :root:not(.hg-reduced-motion)
+      .dcls-hover-lift-lg:hover:not(:disabled):not([aria-disabled="true"]) {
+      transform: translate3d(0, var(--dcls-hover-lift-lg-y), 0) scale3d(1, 1, 1);
+    }
+
+    :root:not(.hg-reduced-motion)
+      .dcls-hover-scale:hover:not(:disabled):not([aria-disabled="true"]) {
+      transform: translate3d(0, 0, 0) scale3d(var(--dcls-hover-scale), var(--dcls-hover-scale), 1);
+    }
+  }
+}
+
+/* Phản hồi nhấn xúc giác (Press Feedback) — nhanh 90ms */
+@media (prefers-reduced-motion: no-preference) {
+  :root:not(.hg-reduced-motion)
+    :where(
+      .dcls-pressable,
+      .dcls-hover-lift,
+      .dcls-hover-lift-sm
+    ):active:not(:disabled):not([aria-disabled="true"]) {
+    transform: translate3d(0, 0, 0) scale3d(var(--dcls-press-scale), var(--dcls-press-scale), 1);
+    transition-duration: var(--dur-instant);
+  }
+}
+
+/* Nhóm nút phụ hiện theo hover trên chuột nhưng LUÔN hiện khi focus bàn phím & cảm ứng */
+.dcls-hover-reveal-parent .dcls-hover-reveal-target {
+  opacity: 1;
+  transition: opacity var(--dur-fast) var(--ease-out-expo);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dcls-hover-reveal-parent:not(:hover):not(:focus-within) .dcls-hover-reveal-target {
+    opacity: 0;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   5. CHUYỂN ĐỘNG VÀO / RA PHẦN TỬ RỜI RẠC & KEYFRAMES CHUẨN COMPOSITOR
+   Sử dụng `@starting-style` và chỉ hoạt họa `opacity` + `transform`
+   -------------------------------------------------------------------------- */
+.dcls-enter-fade {
+  opacity: 1;
+  transition: opacity var(--dur-normal) var(--ease-out-expo);
+}
+
+@starting-style {
+  .dcls-enter-fade {
+    opacity: 0;
+  }
+}
+
+.dcls-enter-rise {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  transition:
+    opacity var(--dur-normal) var(--ease-out-expo),
+    transform var(--dur-normal) var(--ease-spring);
+}
+
+@starting-style {
+  .dcls-enter-rise {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+}
+
+.dcls-enter-scale {
+  opacity: 1;
+  transform: scale3d(1, 1, 1);
+  transition:
+    opacity var(--dur-normal) var(--ease-out-expo),
+    transform var(--dur-normal) var(--ease-spring);
+}
+
+@starting-style {
+  .dcls-enter-scale {
+    opacity: 0;
+    transform: scale3d(0.96, 0.96, 1);
+  }
+}
+
+/* Trạng thái đóng / ẩn của phần tử có hoạt họa */
+:where(.dcls-enter-fade, .dcls-enter-rise, .dcls-enter-scale):where([hidden], [data-closing]) {
+  opacity: 0;
+}
+
+.dcls-enter-rise:where([hidden], [data-closing]) {
+  transform: translate3d(0, 8px, 0);
+}
+
+.dcls-enter-scale:where([hidden], [data-closing]) {
+  transform: scale3d(0.97, 0.97, 1);
+}
+
+/* Keyframes tiện ích tái sử dụng (100% Compositor: chỉ `transform` & `opacity`) */
+@keyframes dcls-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes dcls-rise-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes dcls-scale-in {
+  from {
+    opacity: 0;
+    transform: scale3d(0.95, 0.95, 1);
+  }
+  to {
+    opacity: 1;
+    transform: scale3d(1, 1, 1);
+  }
+}
+
+@keyframes dcls-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes dcls-pulse-soft {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale3d(1, 1, 1);
+  }
+  50% {
+    opacity: 0.72;
+    transform: scale3d(1.04, 1.04, 1);
+  }
+}
+
+.dcls-spin {
+  animation: dcls-spin 0.95s linear infinite;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root:not(.hg-reduced-motion) .dcls-pulse-soft {
+    animation: dcls-pulse-soft 2.4s var(--ease-in-out) infinite;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   6. GIẢM CHUYỂN ĐỘNG (REDUCED MOTION) & TIẾT KIỆM CPU/GPU KHI ẨN TAB
+   - Không ép `0.01ms` toàn cục trên `*` gây giật chớp (theo modern-web-guidance `motion`).
+   - Giữ lại chuyển tiếp mờ nhẹ ngắn cho thành phần UI, hủy dịch chuyển không gian.
+   - Đóng băng mọi `@keyframes` chạy nền khi `data-page-hidden="true"`.
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  :where(
+    .dcls-hover-lift,
+    .dcls-hover-lift-sm,
+    .dcls-hover-lift-lg,
+    .dcls-hover-scale,
+    .dcls-pressable
+  ) {
+    transform: none;
+    transition: opacity var(--dur-instant) linear;
+  }
+
+  :where(.dcls-enter-rise, .dcls-enter-scale) {
+    transform: none;
+    transition: opacity var(--dur-instant) linear;
+  }
+
+  @starting-style {
+    .dcls-enter-rise,
+    .dcls-enter-scale {
+      transform: none;
+    }
+  }
+
+  :where(.dcls-enter-rise, .dcls-enter-scale):where([hidden], [data-closing]) {
+    transform: none;
+  }
+
+  /* Làm chậm vòng xoay báo tải thay vì tắt đột ngột gây tưởng treo ứng dụng */
+  .dcls-spin {
+    animation-duration: 3.6s;
+  }
+}
+
+/* Tạm dừng toàn bộ hoạt họa CSS khi người dùng chuyển sang tab khác */
+:root[data-page-hidden="true"] :where(body, body *, body *::before, body *::after) {
+  animation-play-state: paused !important;
+}

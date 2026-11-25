@@ -1,0 +1,741 @@
+@charset "UTF-8";
+/* ==========================================================================
+ * DẤU CHÂN LỊCH SỬ — ENTERPRISE HERITAGE DESIGN SYSTEM
+ * Tệp: ui-system/layout-grid.css
+ * Phụ trách: Chuyên gia Giao diện A10 (Mục Chính 1 · Quản lý bởi LEAD-01)
+ * Gói công việc: T0190–T0210
+ * Mô tả:
+ *   1. Hệ thống Bento Grid 12 cột chuẩn doanh nghiệp (.dcls-bento-grid) + Subgrid.
+ *   2. Container Queries ngữ cảnh linh kiện (container-type: inline-size).
+ *   3. Quy chuẩn neo cuộn scroll-margin-top: 84px cho mọi phần tử mang [id].
+ *   4. Lớp giáp min-width: 0 chống tràn Flex/Grid trên màn hình hẹp 320px.
+ *   5. Khung nhìn động 100dvh / 100svh và vùng an toàn tai thỏ env(safe-area-inset-*).
+ * Quy ước bất khả xâm phạm:
+ *   - TUYỆT ĐỐI KHÔNG dùng `transition: all` hoặc animate `scrollbar-color`.
+ *   - Mọi `::-webkit-scrollbar` bọc trong `@supports not (scrollbar-color: auto)`.
+ *   - Bảo toàn 100% vùng <canvas> 2D/WebGL 3D, không ép nền đè cảnh dựng.
+ * ========================================================================== */
+
+/* --------------------------------------------------------------------------
+ * 1. BIẾN BỐ CỤC, KHUNG NHÌN ĐỘNG & SAFE-AREA INSETS (T0190–T0193)
+ * -------------------------------------------------------------------------- */
+:where(:root) {
+  --dcls-safe-top: env(safe-area-inset-top, 0px);
+  --dcls-safe-right: env(safe-area-inset-right, 0px);
+  --dcls-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --dcls-safe-left: env(safe-area-inset-left, 0px);
+
+  /* Cầu nối tương thích ngược với biến cục bộ ở index / trang-chinh / thao-truong */
+  --sat: env(safe-area-inset-top, 0px);
+  --sar: env(safe-area-inset-right, 0px);
+  --sab: env(safe-area-inset-bottom, 0px);
+  --sal: env(safe-area-inset-left, 0px);
+
+  /* Thông số khung lưới trung tâm */
+  --dcls-scroll-offset: 84px;
+  --dcls-grid-columns: 12;
+  --dcls-grid-max-width: 1360px;
+  --dcls-grid-wide-width: 1520px;
+  --dcls-grid-narrow-width: 960px;
+  --dcls-grid-reading-width: 740px;
+  --dcls-bento-gap: clamp(var(--space-3, 12px), 1.75vw, var(--space-5, 20px));
+  --dcls-bento-row-min: 112px;
+  --dcls-page-pad-inline: clamp(var(--space-4, 16px), 3vw, var(--space-8, 32px));
+  --dcls-section-pad-block: clamp(var(--space-8, 32px), 5vw, var(--space-16, 64px));
+}
+
+/* --------------------------------------------------------------------------
+ * 2. QUY CHUẨN NEO MỤC LỤC & ĐIỀU HƯỚNG NỘI TRANG [id] (T0194–T0196)
+ *    - Áp dụng scroll-margin-top: 84px cho mọi thẻ có [id] qua :where() (độ ưu
+ *      tiên 0,0,0) để các neo đặc thù như .question-card (90px) hay
+ *      .interactive-timeline-section (130px) vẫn giữ nguyên giá trị riêng.
+ * -------------------------------------------------------------------------- */
+:where([id]) {
+  scroll-margin-top: 84px;
+  scroll-margin-top: calc(84px + env(safe-area-inset-top, 0px));
+}
+
+.dcls-anchor-target {
+  scroll-margin-top: 84px;
+  scroll-margin-top: calc(var(--dcls-scroll-offset, 84px) + env(safe-area-inset-top, 0px));
+}
+
+/* Tôn trọng tuyệt đối thiết lập giảm chuyển động của hệ điều hành */
+@media (prefers-reduced-motion: reduce) {
+  :where(html) {
+    scroll-behavior: auto !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+ * 3. CHUẨN 100dvh & VÙNG AN TOÀN TAI THỎ env(safe-area-inset-*) (T0197–T0199)
+ *    - Dùng 100% thay vì 100vw để tránh tràn ngang do chiều rộng thanh cuộn.
+ *    - Dùng 100vh làm fallback trước 100dvh cho trình duyệt đời cũ.
+ * -------------------------------------------------------------------------- */
+:where(html) {
+  max-inline-size: 100%;
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+:where(body) {
+  min-height: 100vh;
+  min-height: 100dvh;
+  max-inline-size: 100%;
+  overflow-x: clip;
+}
+
+.dcls-viewport-dvh,
+.dcls-min-dvh,
+.dcls-shell-dvh {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.dcls-fullscreen-dvh,
+.dcls-h-dvh {
+  height: 100vh;
+  height: 100dvh;
+}
+
+.dcls-min-svh {
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
+.dcls-min-lvh {
+  min-height: 100vh;
+  min-height: 100lvh;
+}
+
+.dcls-safe-area,
+.dcls-safe-insets {
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  padding-left: env(safe-area-inset-left, 0px);
+}
+
+.dcls-safe-top {
+  padding-top: max(var(--space-2, 8px), env(safe-area-inset-top, 0px));
+}
+
+.dcls-safe-bottom {
+  padding-bottom: max(var(--space-3, 12px), env(safe-area-inset-bottom, 0px));
+}
+
+.dcls-safe-inline {
+  padding-left: max(var(--dcls-page-pad-inline, 16px), env(safe-area-inset-left, 0px));
+  padding-right: max(var(--dcls-page-pad-inline, 16px), env(safe-area-inset-right, 0px));
+}
+
+.dcls-safe-sticky-top {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-sticky, 400);
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.dcls-safe-fixed-bottom {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: var(--z-sticky, 400);
+  padding-right: max(var(--space-3, 12px), env(safe-area-inset-right, 0px));
+  padding-bottom: max(var(--space-2, 8px), env(safe-area-inset-bottom, 0px));
+  padding-left: max(var(--space-3, 12px), env(safe-area-inset-left, 0px));
+}
+
+/* --------------------------------------------------------------------------
+ * 4. KHUNG CHỨA TRANG & NHỊP ĐIỆU PHÂN KHU (PAGE SHELL & CONTAINERS) (T0200)
+ * -------------------------------------------------------------------------- */
+.dcls-container {
+  inline-size: min(100%, var(--dcls-grid-max-width, 1360px));
+  margin-inline: auto;
+  padding-left: max(var(--dcls-page-pad-inline, 16px), env(safe-area-inset-left, 0px));
+  padding-right: max(var(--dcls-page-pad-inline, 16px), env(safe-area-inset-right, 0px));
+  min-inline-size: 0;
+  container: dcls-layout / inline-size;
+}
+
+.dcls-container--wide {
+  --dcls-grid-max-width: var(--dcls-grid-wide-width, 1520px);
+}
+
+.dcls-container--narrow {
+  --dcls-grid-max-width: var(--dcls-grid-narrow-width, 960px);
+}
+
+.dcls-container--reading {
+  --dcls-grid-max-width: var(--dcls-grid-reading-width, 740px);
+}
+
+.dcls-container--fluid {
+  inline-size: 100%;
+  max-inline-size: none;
+}
+
+.dcls-section {
+  padding-block: var(--dcls-section-pad-block, clamp(32px, 5vw, 64px));
+  min-inline-size: 0;
+}
+
+/* Bố cục 2 cột biên tập / bài thi (Main + Sticky Aside) */
+.dcls-editorial-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 340px);
+  gap: var(--dcls-bento-gap, var(--space-6, 24px));
+  align-items: start;
+  inline-size: 100%;
+  min-inline-size: 0;
+}
+
+/* Bố cục 3 cột diễn đàn Quần Anh Hội (Left Rail + Feed + Right Rail) */
+.dcls-tri-rail-grid {
+  display: grid;
+  grid-template-columns: minmax(220px, 260px) minmax(0, 1fr) minmax(240px, 300px);
+  gap: var(--dcls-bento-gap, var(--space-5, 20px));
+  align-items: start;
+  inline-size: 100%;
+  min-inline-size: 0;
+}
+
+/* Lưới tự động co giãn không gây tràn trên 320px */
+.dcls-auto-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, var(--dcls-card-min-width, 260px)), 1fr)
+  );
+  gap: var(--dcls-bento-gap, var(--space-5, 20px));
+  inline-size: 100%;
+  min-inline-size: 0;
+}
+
+/* --------------------------------------------------------------------------
+ * 5. HỆ THỐNG BENTO GRID 12 CỘT CHUẨN DOANH NGHIỆP (.dcls-bento-grid) (T0201–T0204)
+ *    - Dùng minmax(0, 1fr) cho cả 12 rãnh để triệt tiêu nở cột ngoài ý muốn.
+ *    - KHÔNG dùng grid-auto-flow: dense mặc định để giữ đúng thứ tự Tab bàn phím.
+ * -------------------------------------------------------------------------- */
+.dcls-bento-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-auto-rows: minmax(var(--dcls-bento-row-min, 112px), auto);
+  gap: var(--dcls-bento-gap, var(--space-5, 20px));
+  inline-size: 100%;
+  min-inline-size: 0;
+  container: dcls-bento / inline-size;
+}
+
+.dcls-bento-grid--compact {
+  --dcls-bento-gap: var(--space-3, 12px);
+  --dcls-bento-row-min: 88px;
+}
+
+.dcls-bento-grid--spacious {
+  --dcls-bento-gap: var(--space-6, 24px);
+  --dcls-bento-row-min: 152px;
+}
+
+.dcls-bento-grid--auto-rows {
+  grid-auto-rows: auto;
+}
+
+/* Chỉ dùng cho bộ sưu tập ảnh tĩnh không chứa nút điều khiển tương tác */
+.dcls-bento-grid--dense-static {
+  grid-auto-flow: dense;
+}
+
+:where(.dcls-bento-grid > *) {
+  grid-column: span 12;
+  min-width: 0;
+  min-inline-size: 0;
+}
+
+/* Ô Bento / Thẻ Bento chuẩn Sơn Mài Hoàng Kim & Trúc Thư Giấy Điệp */
+.dcls-bento-item,
+.dcls-bento-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-3, 12px);
+  min-width: 0;
+  min-inline-size: 0;
+  padding: clamp(var(--space-4, 16px), 2.2vw, var(--space-6, 24px));
+  border-radius: var(--radius-lg, 20px);
+  background-color: var(--dcls-surface-1, #1B130F);
+  border: 1px solid var(--dcls-border-default, rgba(212, 175, 55, 0.24));
+  color: var(--dcls-text-primary, #F5ECD8);
+  box-shadow: var(--dcls-shadow-sm, 0 4px 16px rgba(0, 0, 0, 0.28));
+  overflow: clip;
+  container: dcls-card / inline-size;
+  transition:
+    transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.2s ease,
+    box-shadow 0.24s ease,
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+:is(:root[data-theme="truc-thu"], :root[data-theme="light"], body.theme-truc-thu)
+  :where(.dcls-bento-item, .dcls-bento-card) {
+  background-color: var(--dcls-surface-1, #FFFDF8);
+  border-color: var(--dcls-border-default, #D5C2A5);
+  color: var(--dcls-text-primary, #26160C);
+  box-shadow: var(--dcls-shadow-sm, 0 4px 16px rgba(139, 37, 0, 0.06));
+}
+
+.dcls-bento-card--elevated {
+  background-color: var(--dcls-surface-elevated, #241914);
+  border-color: var(--dcls-border-gold, rgba(212, 175, 55, 0.48));
+  box-shadow: var(--dcls-shadow-md, 0 10px 28px rgba(0, 0, 0, 0.36));
+}
+
+.dcls-bento-card--glass {
+  background-color: var(--dcls-surface-glass, rgba(24, 17, 13, 0.76));
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.dcls-bento-card--interactive {
+  cursor: pointer;
+  touch-action: manipulation;
+  text-decoration: none;
+}
+
+.dcls-bento-card--interactive:hover:not(:disabled):not([aria-disabled="true"]) {
+  transform: translateY(-2px);
+  border-color: var(--dcls-gold, #D4AF37);
+  box-shadow: var(--dcls-shadow-gold, 0 8px 24px rgba(212, 175, 55, 0.2));
+}
+
+.dcls-bento-card--interactive:active:not(:disabled):not([aria-disabled="true"]) {
+  transform: translateY(0) scale(0.99);
+}
+
+.dcls-bento-card--interactive:focus-visible {
+  outline: 2px solid var(--dcls-gold, #D4AF37);
+  outline-offset: 2px;
+}
+
+@media (pointer: coarse) {
+  .dcls-bento-card--interactive {
+    min-height: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dcls-bento-item,
+  .dcls-bento-card,
+  .dcls-bento-card--interactive:hover:not(:disabled):not([aria-disabled="true"]),
+  .dcls-bento-card--interactive:active:not(:disabled):not([aria-disabled="true"]) {
+    transition: none;
+    transform: none;
+  }
+}
+
+/* Căn thẳng hàng tiêu đề - thân - chân giữa các thẻ anh em bằng Subgrid */
+.dcls-bento-subgrid {
+  grid-row: span 3;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  grid-template-rows: subgrid;
+  gap: var(--space-3, 12px);
+}
+
+/* Chỉ số KPI / Số liệu trong ô Bento luôn thẳng cột chữ số */
+.dcls-bento-metric,
+.dcls-bento-stat__value,
+.dcls-tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Độ mở cột tường minh trên Desktop (1..12 cột) */
+.dcls-col-1, .dcls-bento-span-1   { grid-column: span 1; }
+.dcls-col-2, .dcls-bento-span-2   { grid-column: span 2; }
+.dcls-col-3, .dcls-bento-span-3,
+.dcls-bento-quarter               { grid-column: span 3; }
+.dcls-col-4, .dcls-bento-span-4,
+.dcls-bento-third                 { grid-column: span 4; }
+.dcls-col-5, .dcls-bento-span-5   { grid-column: span 5; }
+.dcls-col-6, .dcls-bento-span-6,
+.dcls-bento-half                  { grid-column: span 6; }
+.dcls-col-7, .dcls-bento-span-7   { grid-column: span 7; }
+.dcls-col-8, .dcls-bento-span-8,
+.dcls-bento-wide                  { grid-column: span 8; }
+.dcls-col-9, .dcls-bento-span-9   { grid-column: span 9; }
+.dcls-col-10, .dcls-bento-span-10 { grid-column: span 10; }
+.dcls-col-11, .dcls-bento-span-11 { grid-column: span 11; }
+.dcls-col-12, .dcls-bento-span-12,
+.dcls-bento-full                  { grid-column: 1 / -1; }
+
+/* Ô đặc trưng Bento (Hero / Feature / Sidebar) */
+.dcls-bento-hero {
+  grid-column: span 8;
+  grid-row: span 2;
+}
+
+.dcls-bento-feature {
+  grid-column: span 6;
+  grid-row: span 2;
+}
+
+.dcls-bento-sidebar {
+  grid-column: span 4;
+  grid-row: span 2;
+}
+
+/* Độ mở hàng (1..4 hàng) */
+.dcls-row-1 { grid-row: span 1; }
+.dcls-row-2,
+.dcls-bento-tall { grid-row: span 2; }
+.dcls-row-3 { grid-row: span 3; }
+.dcls-row-4 { grid-row: span 4; }
+
+/* Thu gọn thông minh trên Máy tính bảng (<= 1024px) */
+@media (max-width: 1024px) {
+  .dcls-tri-rail-grid {
+    grid-template-columns: minmax(200px, 240px) minmax(0, 1fr);
+  }
+
+  .dcls-editorial-split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .dcls-col-7, .dcls-bento-span-7,
+  .dcls-col-8, .dcls-bento-span-8, .dcls-bento-wide, .dcls-bento-hero,
+  .dcls-col-9, .dcls-bento-span-9,
+  .dcls-col-10, .dcls-bento-span-10,
+  .dcls-col-11, .dcls-bento-span-11 {
+    grid-column: 1 / -1;
+  }
+
+  .dcls-col-3, .dcls-bento-span-3, .dcls-bento-quarter,
+  .dcls-col-4, .dcls-bento-span-4, .dcls-bento-third, .dcls-bento-sidebar,
+  .dcls-col-5, .dcls-bento-span-5,
+  .dcls-col-6, .dcls-bento-span-6, .dcls-bento-half, .dcls-bento-feature {
+    grid-column: span 6;
+  }
+
+  .dcls-col-1, .dcls-bento-span-1,
+  .dcls-col-2, .dcls-bento-span-2 {
+    grid-column: span 4;
+  }
+
+  .dcls-md-col-12 { grid-column: 1 / -1; }
+  .dcls-md-col-6  { grid-column: span 6; }
+  .dcls-md-col-4  { grid-column: span 4; }
+}
+
+/* Thu gọn trên Điện thoại di động (<= 768px) */
+@media (max-width: 768px) {
+  .dcls-tri-rail-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .dcls-bento-grid {
+    --dcls-bento-row-min: auto;
+    grid-auto-rows: auto;
+  }
+
+  .dcls-col-1, .dcls-bento-span-1,
+  .dcls-col-2, .dcls-bento-span-2,
+  .dcls-col-3, .dcls-bento-span-3, .dcls-bento-quarter,
+  .dcls-col-4, .dcls-bento-span-4, .dcls-bento-third, .dcls-bento-sidebar,
+  .dcls-col-5, .dcls-bento-span-5,
+  .dcls-col-6, .dcls-bento-span-6, .dcls-bento-half, .dcls-bento-feature,
+  .dcls-col-7, .dcls-bento-span-7,
+  .dcls-col-8, .dcls-bento-span-8, .dcls-bento-wide, .dcls-bento-hero,
+  .dcls-col-9, .dcls-bento-span-9,
+  .dcls-col-10, .dcls-bento-span-10,
+  .dcls-col-11, .dcls-bento-span-11 {
+    grid-column: 1 / -1;
+    grid-row: auto;
+  }
+
+  /* Cho phép gạch 2 cột chỉ số nhỏ trên màn hình di động trung bình (>= 360px) */
+  .dcls-sm-col-6 {
+    grid-column: span 6;
+  }
+}
+
+/* --------------------------------------------------------------------------
+ * 6. CONTAINER QUERIES — THÍCH ỨNG THEO CHIỀU RỘNG KHỐI CHỨA (T0205–T0207)
+ *    - Khai báo container-type: inline-size (không bao giờ dùng block-size).
+ *    - Linh kiện tự xoay từ xếp chồng dọc sang chia cột ngang dựa vào cqi thực tế.
+ * -------------------------------------------------------------------------- */
+.dcls-cq {
+  container-type: inline-size;
+  min-inline-size: 0;
+}
+
+.dcls-cq-card {
+  container: dcls-card / inline-size;
+  min-inline-size: 0;
+}
+
+.dcls-cq-section {
+  container: dcls-section / inline-size;
+  min-inline-size: 0;
+}
+
+.dcls-cq-sidebar {
+  container: dcls-sidebar / inline-size;
+  min-inline-size: 0;
+}
+
+.dcls-cq-split,
+.dcls-cq-split--hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4, 16px);
+  align-items: center;
+  min-inline-size: 0;
+}
+
+.dcls-cq-stats {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3, 12px);
+  min-inline-size: 0;
+}
+
+.dcls-cq-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--space-2, 8px);
+  min-inline-size: 0;
+}
+
+.dcls-cq-title {
+  font-size: clamp(1.05rem, 3.6cqi, 1.65rem);
+  line-height: 1.28;
+  text-wrap: balance;
+}
+
+@container (inline-size >= 380px) {
+  .dcls-cq-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dcls-cq-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+}
+
+@container (inline-size >= 520px) {
+  .dcls-cq-split {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: var(--space-5, 20px);
+  }
+
+  .dcls-cq-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@container (inline-size >= 720px) {
+  .dcls-cq-split--hero {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    gap: var(--space-6, 24px);
+  }
+
+  .dcls-cq-stats--quad {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@container (inline-size < 340px) {
+  .dcls-cq-hide-narrow {
+    display: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
+ * 7. BẢO VỆ min-width: 0 CHỐNG TRÀN FLEX/GRID TRÊN MÀN HÌNH 320px (T0208–T0210)
+ *    - Khắc phục triệt để lỗi phần tử con trong Flex/Grid giữ min-width: auto
+ *      làm vỡ khung ngang trên iPhone SE / màn hình gập 320px.
+ *    - Dùng :where() (độ ưu tiên 0,0,0) cho các class thực tế của toàn dự án
+ *      để không phá các thanh cuộn ngang có chủ đích hoặc <canvas> cố định.
+ * -------------------------------------------------------------------------- */
+.dcls-min-w-0 {
+  min-width: 0;
+  min-inline-size: 0;
+}
+
+.dcls-flex {
+  display: flex;
+  min-width: 0;
+  min-inline-size: 0;
+}
+
+.dcls-flex-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3, 12px);
+  min-width: 0;
+  min-inline-size: 0;
+}
+
+.dcls-grid {
+  display: grid;
+  min-width: 0;
+  min-inline-size: 0;
+}
+
+:where(
+  .dcls-bento-grid > *,
+  .dcls-auto-grid > *,
+  .dcls-editorial-split > *,
+  .dcls-tri-rail-grid > *,
+  .dcls-flex > *,
+  .dcls-flex-wrap > *,
+  .dcls-grid > *,
+  .cards-grid > *,
+  .character-cards-grid > *,
+  .modal-cards-grid > *,
+  .dmr-fact-grid > *,
+  .dmr-gallery-grid > *,
+  .dmr-specs-grid > *,
+  .placard-grid > *,
+  .heritage-map-layout > *,
+  .qah-layout-container > *,
+  .honor-cards-grid > *,
+  .flashcards-grid > *,
+  .analytics-hero-grid > *,
+  .analytics-main-grid > *,
+  .diff-cards-grid > *,
+  .exam-grid > *,
+  .grade-cards-grid > *,
+  .options-grid > *,
+  .palette-grid > *,
+  .related-grid > *,
+  .exam-scroll-layout > *
+) {
+  min-width: 0;
+  min-inline-size: 0;
+}
+
+:where(
+  .header-inner,
+  .header-titles,
+  .navbar,
+  .qah-navbar,
+  .qah-navbar__left,
+  .qah-navbar__center,
+  .qah-navbar__right,
+  .test-header,
+  .question-card,
+  .exam-card,
+  .catalog-card,
+  .random-card,
+  .battle-card,
+  .historical-card,
+  .bv-set-card,
+  .scroll-post-card,
+  .scroll-composer,
+  .museum-vitrine-card,
+  .museum-placard,
+  .heritage-info-card,
+  .video-player-card,
+  .related-card
+) {
+  min-width: 0;
+  max-width: 100%;
+}
+
+/* Xử lý chuỗi dài không khoảng trắng (URL, mã phòng thi, trích dẫn sử liệu) */
+.dcls-break-words,
+:where(
+  .dcls-bento-item,
+  .dcls-bento-card,
+  .question-text,
+  .exam-card-desc,
+  .catalog-card-desc,
+  .scroll-post-card p
+) {
+  overflow-wrap: break-word;
+}
+
+.dcls-truncate {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dcls-line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  line-clamp: 2;
+  overflow: clip;
+}
+
+.dcls-line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  line-clamp: 3;
+  overflow: clip;
+}
+
+/* Vùng cuộn cục bộ ổn định rãnh cuộn, chống kéo tràn nền trang */
+.dcls-scroll-pane {
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  overscroll-behavior: contain;
+}
+
+@supports not (scrollbar-color: auto) {
+  .dcls-scroll-pane::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  .dcls-scroll-pane::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .dcls-scroll-pane::-webkit-scrollbar-thumb {
+    background-color: var(--dcls-border-gold, rgba(212, 175, 55, 0.35));
+    border-radius: var(--radius-pill, 9999px);
+  }
+}
+
+/* Khóa an toàn đặc biệt cho màn hình siêu nhỏ 320px–359px */
+@media (max-width: 359px) {
+  :where(:root) {
+    --dcls-page-pad-inline: var(--space-3, 12px);
+    --dcls-bento-gap: var(--space-3, 12px);
+  }
+
+  .dcls-sm-col-6 {
+    grid-column: 1 / -1;
+  }
+
+  .dcls-bento-item,
+  .dcls-bento-card {
+    padding: var(--space-3, 12px);
+    border-radius: var(--radius-md, 14px);
+  }
+
+  /* Hạ ngưỡng tối thiểu của các lưới thẻ cố định để không tràn ngang ở 320px */
+  :where(
+    .cards-grid,
+    .character-cards-grid,
+    .modal-cards-grid,
+    .exam-grid,
+    .related-grid,
+    .honor-cards-grid,
+    .flashcards-grid
+  ) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

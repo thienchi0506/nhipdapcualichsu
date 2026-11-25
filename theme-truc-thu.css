@@ -1,78 +1,189 @@
 /* =========================================================================
-   HỆ THỐNG GIAO DIỆN SÁNG: "TRÚC THƯ / GIẤY ĐIỆP" (PROMPT 8)
-   Nền giấy cổ ngà ấm áp · Mực nho đậm nét · Chu sa quý phái · Tương phản cao
+   HỆ THỐNG GIAO DIỆN KÉP: "TRÚC THƯ / GIẤY ĐIỆP" & "SƠN MÀI HOÀNG KIM"
+   Agent: A08 | Phân khu: Mục Chính 1 (LEAD-01) | Dải công việc: T0148-T0168
+   Nền giấy cổ ngà ấm áp · Mực nho đậm nét · Chu sa quý phái · Sơn mài hoàng kim
+   Tuân thủ 100% Hợp đồng Design Tokens & Modern Web Guidance (Zero transition:all)
    ========================================================================= */
 
-/* 1. Nút Bấm Chuyển Đổi Theme (Thanh Điều Hướng & Đầu Trang) */
+/* 0. NỀN TẢNG COLOR-SCHEME, SCROLLBAR CHUẨN & DIALOG CONTAINMENT */
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --dcls-scrollbar-thumb: var(--dcls-gold, #B58E32);
+  --dcls-scrollbar-track: var(--dcls-bg-canvas, #18100C);
+  scrollbar-color: var(--dcls-scrollbar-thumb) var(--dcls-scrollbar-track);
+  accent-color: var(--dcls-gold, #D4AF37);
+}
+
+:root[data-theme="truc-thu"],
+:root[data-theme="light"],
+body.theme-truc-thu {
+  color-scheme: light;
+  --dcls-scrollbar-thumb: #8B6843;
+  --dcls-scrollbar-track: #EAE0CD;
+  scrollbar-color: var(--dcls-scrollbar-thumb) var(--dcls-scrollbar-track);
+  accent-color: var(--dcls-vermilion, #8B2500);
+
+  /* Cầu nối biến Legacy: Nhóm Thao Trường & Toàn Trang (Ánh xạ chuẩn sang --dcls-*) */
+  --bg: var(--dcls-bg-canvas, #F4EEDF);
+  --bg-darker: var(--dcls-surface-2, #EAE0CD);
+  --paper: var(--dcls-surface-1, #FFFDF9);
+  --paper-dark: var(--dcls-surface-3, #EFE6D5);
+  --paper-card: var(--dcls-surface-elevated, #FFFFFF);
+  --ink: var(--dcls-text-primary, #26160C);
+  --ink-light: var(--dcls-text-secondary, #4A3222);
+  --ink-muted: var(--dcls-text-muted, #73543F);
+  --border: var(--dcls-border-default, #D5C2A5);
+  --border-dark: var(--dcls-border-strong, #B89C76);
+  --gold: var(--dcls-vermilion, #8B2500);
+  --gold-light: var(--dcls-vermilion-hover, #B22222);
+  --gold-dark: #5C1500;
+  --gold-bg: var(--dcls-gold-soft, rgba(139, 37, 0, 0.08));
+  --red: #A93226;
+  --red-light: #FADBD8;
+  --green: var(--dcls-jade, #196F3D);
+  --green-light: #D4EFDF;
+  --blue: var(--dcls-cobalt, #1A5276);
+  --blue-light: #D4E6F1;
+
+  /* Cầu nối biến Legacy: Nhóm Sảnh Chính */
+  --giay-co: #F5EFE0;
+  --giay-co-dam: #EBE1CE;
+  --do-ba-trau: var(--dcls-vermilion, #8B2500);
+  --do-hover: var(--dcls-vermilion-hover, #A93226);
+  --vang-dong: var(--dcls-gold, #9A7412);
+  --vang-hover: var(--dcls-gold-bright, #B88917);
+  --nau-den: var(--dcls-text-primary, #26160C);
+  --nen-toi: var(--dcls-surface-2, #ECE2CE);
+  --nen-card: var(--dcls-surface-1, #FFFDF8);
+  --chu-phu: var(--dcls-text-secondary, #5C4332);
+}
+
+/* Fallback thanh cuộn cho trình duyệt WebKit cũ chưa hỗ trợ scrollbar-color */
+@supports not (scrollbar-color: auto) {
+  ::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background-color: var(--dcls-scrollbar-thumb, #8B6843);
+    border-radius: 6px;
+    border: 2px solid var(--dcls-scrollbar-track, #18100C);
+  }
+  ::-webkit-scrollbar-track {
+    background-color: var(--dcls-scrollbar-track, #18100C);
+  }
+}
+
+/* Ngăn cuộn chuỗi xuyên qua <dialog> modal mà không gán position:fixed lên html/body */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Chữ số đẳng cách (Tabular Numerals) cho đồng hồ, điểm số, bộ đếm, bảng câu hỏi */
+.badge-pill,
+.progress,
+.fc-counter,
+.mobile-timer-text,
+#mobile-timer-countdown,
+#mobile-palette-summary,
+#res-score,
+.stat-pill,
+.q-palette-btn {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 1. NÚT BẤM CHUYỂN ĐỔI THEME & BIỂU TƯỢNG SVG ĐÔNG SƠN / MỰC CỔ */
 .btn-theme-toggle {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 6px;
-  background: rgba(139, 37, 0, 0.12);
-  border: 1px solid var(--gold, #D4AF37);
-  color: var(--gold, #FFEAA7);
+  background-color: rgba(139, 37, 0, 0.14);
+  border: 1px solid var(--dcls-gold, var(--gold, #D4AF37));
+  color: var(--dcls-gold-bright, var(--gold, #FFEAA7));
   padding: 6px 14px;
-  border-radius: 20px;
+  border-radius: var(--radius-pill, 9999px);
   font-size: 0.85rem;
   font-weight: 700;
   cursor: pointer;
-  transition: all 0.25s ease;
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease,
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease,
+    box-shadow 0.25s ease;
   user-select: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
   font-family: inherit;
 }
+
 .btn-theme-toggle:hover {
-  background: var(--gold, #D4AF37);
-  color: var(--bg, #140c08);
+  background-color: var(--dcls-gold, var(--gold, #D4AF37));
+  color: var(--dcls-text-on-gold, #140C08);
   transform: translateY(-1px);
   box-shadow: 0 4px 12px rgba(139, 37, 0, 0.25);
 }
+
 .btn-theme-toggle:active {
   transform: scale(0.96);
 }
 
-/* 2. ĐỊNH NGHĨA BIẾN MÀU TẬP TRUNG CHO THEME "TRÚC THƯ / GIẤY ĐIỆP" */
-:root[data-theme="truc-thu"],
-body.theme-truc-thu {
-  /* Biến Thao Trường & Toàn Trang */
-  --bg: #F4EEDF;
-  --bg-darker: #EAE0CD;
-  --paper: #FFFDF9;
-  --paper-dark: #EFE6D5;
-  --paper-card: #FFFFFF;
-  --ink: #26160C;
-  --ink-light: #4A3222;
-  --ink-muted: #73543F;
-  --border: #D5C2A5;
-  --border-dark: #B89C76;
-  --gold: #8B2500;
-  --gold-light: #B22222;
-  --gold-dark: #5C1500;
-  --gold-bg: rgba(139, 37, 0, 0.08);
-  --red: #A93226;
-  --red-light: #FADBD8;
-  --green: #196F3D;
-  --green-light: #D4EFDF;
-  --blue: #1A5276;
-  --blue-light: #D4E6F1;
-
-  /* Biến Sảnh Chính */
-  --giay-co: #F5EFE0;
-  --giay-co-dam: #EBE1CE;
-  --do-ba-trau: #8B2500;
-  --do-hover: #A93226;
-  --vang-dong: #9C7A14;
-  --vang-hover: #B88F18;
-  --nau-den: #26160C;
-  --nen-toi: #ECE2CE;
-  --nen-card: #FFFDF8;
-  --chu-phu: #5C4332;
+.btn-theme-toggle:focus-visible,
+#theme-toggle:focus-visible {
+  outline: 2px solid var(--dcls-gold, #D4AF37);
+  outline-offset: 2px;
 }
 
-/* 3. ÁP DỤNG TRÊN THAO TRƯỜNG KHẢO THÍ */
-body.theme-truc-thu {
-  background-color: var(--bg) !important;
-  color: var(--ink) !important;
+body.theme-truc-thu .btn-theme-toggle:focus-visible,
+body.theme-truc-thu #theme-toggle:focus-visible {
+  outline: 2px solid var(--dcls-vermilion, #8B2500);
+  outline-offset: 2px;
 }
+
+@media (pointer: coarse) {
+  .btn-theme-toggle,
+  #theme-toggle {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+.btn-theme-toggle .theme-toggle-icon,
+#theme-toggle #theme-toggle-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.15em;
+  height: 1.15em;
+  flex: none;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.dcls-theme-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  flex: none;
+  pointer-events: none;
+  forced-color-adjust: none;
+}
+
+/* 2. ÁP DỤNG NỀN CHUNG TRÚC THƯ (BẢO VỆ TUYỆT ĐỐI VÙNG CANVAS & WEBGL 3D SA BÀN) */
+html:not([data-dcls-canvas-page="true"]) body.theme-truc-thu:not(:has(#webgl-canvas, #bg-canvas, #gameCanvas, #game-canvas-bg, #splash)) {
+  background-color: var(--bg, #F4EEDF) !important;
+  color: var(--ink, #26160C) !important;
+}
+
+/* 3. ÁP DỤNG TRÊN THAO TRƯỜNG KHẢO THÍ (THAO-TRUONG.HTML) */
 
 /* A. Header Thao Trường */
 body.theme-truc-thu .header {
@@ -106,13 +217,17 @@ body.theme-truc-thu .btn-bang-vang-badge {
   border-color: #8B2500 !important;
   color: #8B2500 !important;
 }
+body.theme-truc-thu .btn-bang-vang-badge:hover {
+  background: #8B2500 !important;
+  color: #FFFDF8 !important;
+}
 body.theme-truc-thu .btn-theme-toggle {
-  background: rgba(139, 37, 0, 0.08) !important;
+  background-color: rgba(139, 37, 0, 0.08) !important;
   border-color: #8B2500 !important;
   color: #8B2500 !important;
 }
 body.theme-truc-thu .btn-theme-toggle:hover {
-  background: #8B2500 !important;
+  background-color: #8B2500 !important;
   color: #FFFDF8 !important;
 }
 
@@ -166,15 +281,43 @@ body.theme-truc-thu .catalog-card-desc {
   color: #4A3222 !important;
 }
 
-/* D. Giao Diện Phòng Thi & Câu Hỏi (Test Screen) */
+/* D. Giao Diện Phòng Thi & Câu Hỏi (Test Screen & Continuous Exam Paper) */
 body.theme-truc-thu .test-header,
 body.theme-truc-thu .test-bottom-bar,
-body.theme-truc-thu .palette-sidebar {
+body.theme-truc-thu .palette-sidebar,
+body.theme-truc-thu .mobile-exam-header {
   background: rgba(245, 238, 223, 0.96) !important;
   border-color: #D5C2A5 !important;
   color: #26160C !important;
 }
-body.theme-truc-thu .question-card {
+body.theme-truc-thu .paper-header {
+  background: #FFFDF9 !important;
+  border-color: #C5AC81 !important;
+  color: #26160C !important;
+  box-shadow: 0 4px 14px rgba(139, 37, 0, 0.06) !important;
+}
+body.theme-truc-thu .paper-header h2 {
+  color: #8B2500 !important;
+}
+body.theme-truc-thu .section-divider {
+  background: linear-gradient(135deg, #F5ECE0 0%, #EBE0CE 100%) !important;
+  border-color: #8B2500 !important;
+  color: #26160C !important;
+  box-shadow: 0 4px 14px rgba(139, 37, 0, 0.08) !important;
+}
+body.theme-truc-thu .section-divider h3 {
+  color: #8B2500 !important;
+}
+body.theme-truc-thu .section-divider div {
+  color: #4A3222 !important;
+}
+body.theme-truc-thu .section-divider .section-badge {
+  background: #8B2500 !important;
+  border-color: #8B2500 !important;
+  color: #FFFDF8 !important;
+}
+body.theme-truc-thu .question-card,
+body.theme-truc-thu .essay-card {
   background: #FFFDF9 !important;
   border-color: #D5C2A5 !important;
   color: #26160C !important;
@@ -183,31 +326,45 @@ body.theme-truc-thu .question-card {
 body.theme-truc-thu .question-title {
   color: #8B2500 !important;
 }
-body.theme-truc-thu .question-text {
+body.theme-truc-thu .question-text,
+body.theme-truc-thu .question-stem {
   color: #26160C !important;
 }
-body.theme-truc-thu .option-btn {
+body.theme-truc-thu .passage-box {
+  background: #FAF6EE !important;
+  border-color: #C5AC81 !important;
+  color: #26160C !important;
+}
+body.theme-truc-thu .passage-title {
+  color: #8B2500 !important;
+}
+body.theme-truc-thu .option-btn,
+body.theme-truc-thu .opt-card {
   background: #FAF6EE !important;
   border-color: #D8C7AA !important;
   color: #26160C !important;
 }
-body.theme-truc-thu .option-btn:hover {
+body.theme-truc-thu .option-btn:hover,
+body.theme-truc-thu .opt-card:hover:not(.locked) {
   background: #F0E6D2 !important;
   border-color: #8B2500 !important;
 }
-body.theme-truc-thu .option-btn.selected {
+body.theme-truc-thu .option-btn.selected,
+body.theme-truc-thu .opt-card.selected {
   background: #EAE0CD !important;
   border-color: #8B2500 !important;
   color: #8B2500 !important;
   font-weight: 700 !important;
 }
-body.theme-truc-thu .option-btn.correct {
+body.theme-truc-thu .option-btn.correct,
+body.theme-truc-thu .opt-card.is-correct {
   background: #E8F8F0 !important;
   border-color: #196F3D !important;
   color: #196F3D !important;
   font-weight: 700 !important;
 }
-body.theme-truc-thu .option-btn.wrong {
+body.theme-truc-thu .option-btn.wrong,
+body.theme-truc-thu .opt-card.is-wrong {
   background: #FDEDEC !important;
   border-color: #A93226 !important;
   color: #A93226 !important;
@@ -343,15 +500,53 @@ body.theme-truc-thu .map-timeline-btn.active {
   color: #FFFDF8 !important;
 }
 
-/* Sử Quan Ảo trong Theme Sáng */
+/* 5. SỬ QUAN ẢO (SU-QUAN-AO.CSS) — HOÀN THIỆN SÁNG & TỐI, KHỬ TRANSITION:ALL */
+.dcls-sq-close-btn,
+.dcls-sq-chip,
+.dcls-sq-send-btn {
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease !important;
+}
+
+.dcls-su-quan-float-btn:focus-visible,
+.dcls-sq-close-btn:focus-visible,
+.dcls-sq-chip:focus-visible,
+.dcls-sq-send-btn:focus-visible,
+.dcls-sq-link-btn:focus-visible {
+  outline: 2px solid var(--dcls-gold, #D4AF37);
+  outline-offset: 2px;
+}
+
+body.theme-truc-thu .dcls-su-quan-overlay {
+  background: rgba(38, 22, 12, 0.52) !important;
+}
+body.theme-truc-thu .dcls-su-quan-float-btn {
+  background: radial-gradient(circle at 35% 35%, #A93226, #8B2500, #5C1500) !important;
+  border-color: #D4AF37 !important;
+  color: #FFFDF8 !important;
+  box-shadow: 0 6px 20px rgba(139, 37, 0, 0.35) !important;
+}
 body.theme-truc-thu .dcls-su-quan-modal {
   background: #FDFBF7 !important;
+  background-image: none !important;
   border-color: #8B2500 !important;
   color: #26160C !important;
+  box-shadow: 0 16px 44px rgba(60, 30, 20, 0.24) !important;
 }
 body.theme-truc-thu .dcls-sq-header {
   background: linear-gradient(90deg, #EFE4D0, #F5ECE0, #EFE4D0) !important;
   border-bottom-color: #D5C2A5 !important;
+}
+body.theme-truc-thu .dcls-sq-avatar {
+  background: #FFFDF8 !important;
+  border-color: #8B2500 !important;
+  color: #8B2500 !important;
+  box-shadow: 0 2px 6px rgba(139, 37, 0, 0.15) !important;
 }
 body.theme-truc-thu .dcls-sq-header h3 {
   color: #8B2500 !important;
@@ -359,9 +554,29 @@ body.theme-truc-thu .dcls-sq-header h3 {
 body.theme-truc-thu .dcls-sq-header-sub {
   color: #5C4031 !important;
 }
+body.theme-truc-thu .dcls-sq-close-btn {
+  background: #FFFDF8 !important;
+  border-color: #C5AC81 !important;
+  color: #8B2500 !important;
+}
+body.theme-truc-thu .dcls-sq-close-btn:hover {
+  background: #8B2500 !important;
+  border-color: #8B2500 !important;
+  color: #FFFDF8 !important;
+}
 body.theme-truc-thu .dcls-sq-notice {
   background: rgba(139, 37, 0, 0.08) !important;
+  border-bottom-color: #D5C2A5 !important;
   color: #4A3222 !important;
+}
+body.theme-truc-thu .dcls-sq-notice-badge {
+  background: #FFFDF8 !important;
+  border-color: #C5AC81 !important;
+  color: #8B2500 !important;
+}
+body.theme-truc-thu .dcls-sq-suggestions {
+  background: #F4EEDF !important;
+  border-bottom-color: #D5C2A5 !important;
 }
 body.theme-truc-thu .dcls-sq-chip {
   background: #FAF6EE !important;
@@ -370,16 +585,43 @@ body.theme-truc-thu .dcls-sq-chip {
 }
 body.theme-truc-thu .dcls-sq-chip:hover {
   background: #8B2500 !important;
+  border-color: #8B2500 !important;
   color: #FFFDF8 !important;
+}
+body.theme-truc-thu .dcls-sq-body {
+  background: #FAF6EE !important;
+}
+body.theme-truc-thu .dcls-sq-msg-avatar {
+  background: #FFFDF8 !important;
+  border-color: #C5AC81 !important;
+  color: #8B2500 !important;
 }
 body.theme-truc-thu .dcls-sq-msg.assistant .dcls-sq-msg-bubble {
   background: #FFFDF9 !important;
   border-color: #D5C2A5 !important;
   color: #26160C !important;
+  box-shadow: 0 2px 8px rgba(60, 30, 20, 0.06) !important;
 }
 body.theme-truc-thu .dcls-sq-msg.user .dcls-sq-msg-bubble {
   background: #8B2500 !important;
+  border-color: #8B2500 !important;
   color: #FFFDF8 !important;
+}
+body.theme-truc-thu .dcls-sq-msg-source {
+  color: #8B2500 !important;
+  border-top-color: #D5C2A5 !important;
+}
+body.theme-truc-thu .dcls-sq-link-btn {
+  background: rgba(139, 37, 0, 0.08) !important;
+  border-color: #8B2500 !important;
+  color: #8B2500 !important;
+}
+body.theme-truc-thu .dcls-sq-link-btn:hover {
+  background: #8B2500 !important;
+  color: #FFFDF8 !important;
+}
+body.theme-truc-thu .dcls-sq-typing-dot {
+  background: #8B2500 !important;
 }
 body.theme-truc-thu .dcls-sq-footer {
   background: #F5EFE0 !important;
@@ -387,11 +629,125 @@ body.theme-truc-thu .dcls-sq-footer {
 }
 body.theme-truc-thu .dcls-sq-input {
   background: #FFFDF9 !important;
-  border-color: #D5C2A5 !important;
+  border-color: #C5AC81 !important;
+  color: #26160C !important;
+}
+body.theme-truc-thu .dcls-sq-input::placeholder {
+  color: #8C735D !important;
+}
+body.theme-truc-thu .dcls-sq-input:focus {
+  border-color: #8B2500 !important;
+  box-shadow: 0 0 0 3px rgba(139, 37, 0, 0.14) !important;
+}
+body.theme-truc-thu .dcls-sq-send-btn {
+  background: linear-gradient(135deg, #8B2500, #A93226) !important;
+  border-color: #D4AF37 !important;
+  color: #FFFDF8 !important;
+}
+body.theme-truc-thu .dcls-sq-meta-info {
+  color: #73543F !important;
+}
+body.theme-truc-thu .dcls-sq-model-row {
+  color: #4A3222 !important;
+}
+body.theme-truc-thu .dcls-sq-model-row select {
+  background: #FFFDF9 !important;
+  border-color: #C5AC81 !important;
   color: #26160C !important;
 }
 
-/* J. Sub-navbar & Dropdown Tài Liệu (Quần Anh Hội & Toàn Web) */
+/* 6. CHỨNG NHẬN THÀNH TÍCH (CERTIFICATE-GENERATOR.CSS) — ĐỒNG BỘ SÁNG & TỐI */
+.cert-modal-close-btn,
+.btn-cert-download,
+.btn-cert-share {
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease !important;
+}
+
+.cert-modal-close-btn:focus-visible,
+.btn-cert-download:focus-visible,
+.btn-cert-share:focus-visible {
+  outline: 2px solid var(--dcls-gold, #D4AF37);
+  outline-offset: 2px;
+}
+
+body.theme-truc-thu .cert-modal-overlay {
+  background: rgba(38, 22, 12, 0.55) !important;
+}
+body.theme-truc-thu .cert-modal-box {
+  background: #FDFBF7 !important;
+  color: #26160C !important;
+  border-color: #8B2500 !important;
+  box-shadow: 0 16px 44px rgba(60, 30, 20, 0.24) !important;
+}
+body.theme-truc-thu .cert-modal-header {
+  background: linear-gradient(90deg, #EFE4D0, #F5ECE0, #EFE4D0) !important;
+  border-bottom-color: #D5C2A5 !important;
+}
+body.theme-truc-thu .cert-modal-header h3 {
+  color: #8B2500 !important;
+}
+body.theme-truc-thu .cert-modal-close-btn {
+  background: #FFFDF8 !important;
+  border-color: #C5AC81 !important;
+  color: #8B2500 !important;
+}
+body.theme-truc-thu .cert-modal-close-btn:hover {
+  background: #8B2500 !important;
+  border-color: #8B2500 !important;
+  color: #FFFDF8 !important;
+}
+body.theme-truc-thu .cert-modal-body {
+  background: #F5EFE0 !important;
+}
+body.theme-truc-thu .cert-preview-wrapper {
+  border-color: #C5AC81 !important;
+  box-shadow: 0 8px 24px rgba(60, 30, 20, 0.16) !important;
+}
+body.theme-truc-thu .cert-customize-row {
+  background: #FFFDF9 !important;
+  border-color: #D5C2A5 !important;
+}
+body.theme-truc-thu .cert-customize-label {
+  color: #5C4031 !important;
+}
+body.theme-truc-thu .cert-name-input {
+  background: #FFFDF9 !important;
+  border-color: #C5AC81 !important;
+  color: #26160C !important;
+}
+body.theme-truc-thu .cert-name-input:focus {
+  border-color: #8B2500 !important;
+  box-shadow: 0 0 0 3px rgba(139, 37, 0, 0.14) !important;
+}
+body.theme-truc-thu .cert-modal-footer {
+  background: #EAE0CD !important;
+  border-top-color: #D5C2A5 !important;
+}
+body.theme-truc-thu .cert-footer-disclaimer {
+  color: #5C4332 !important;
+}
+body.theme-truc-thu .btn-cert-download {
+  background: linear-gradient(135deg, #8B2500, #A93226) !important;
+  border-color: #D4AF37 !important;
+  color: #FFFDF8 !important;
+}
+body.theme-truc-thu .btn-cert-share {
+  background: #FFFDF9 !important;
+  border-color: #8B2500 !important;
+  color: #8B2500 !important;
+}
+body.theme-truc-thu .btn-cert-share:hover {
+  background: #8B2500 !important;
+  color: #FFFDF8 !important;
+}
+
+/* 7. QUẦN ANH HỘI & SUB-NAVBAR & BẢO TÀNG DI SẢN V2 */
 body.theme-truc-thu .sub-navbar {
   background: #4E2A1E !important;
   border-top-color: rgba(212, 175, 55, 0.4) !important;
@@ -411,7 +767,6 @@ body.theme-truc-thu .sub-navbar__dropdown li a:hover {
   border-left-color: #8B2500 !important;
 }
 
-/* K. Quần Anh Hội Cổ Phong: Thẻ Chiếu Thư, Triện Son, Án Thư & Anh Hào Bảng */
 body.theme-truc-thu .scroll-composer,
 body.theme-truc-thu .scroll-post-card {
   background: #FFFDF8 !important;
@@ -458,7 +813,6 @@ body.theme-truc-thu .forum-mobile-fab {
   color: #FFFDF8 !important;
 }
 
-/* L. BẢO TÀNG DI SẢN & CỔ VẬT V2 (Trúc Thư Theme) */
 body.theme-truc-thu .museum-banner-hero {
   background: linear-gradient(135deg, #4A2E1A 0%, #382112 100%) !important;
   border-color: #D4AF37 !important;
@@ -503,12 +857,9 @@ body.theme-truc-thu .btn-museum-ask-ai:hover {
   color: #FFFDF8 !important;
 }
 
-/* M. TÀNG THƯ CÁC - TRI THỨC LỊCH SỬ (Trúc Thư Theme) */
-body.theme-truc-thu {
-  background-color: #F4EEDF !important;
-}
+/* 8. TÀNG THƯ CÁC (TANG-THU-CAC.HTML) — HỖ TRỢ ĐẦY ĐỦ TRÚC THƯ SÁNG & SƠN MÀI TỐI */
 
-/* Header Tàng Thư Các */
+/* 8A. Tàng Thư Các — Giao Diện Trúc Thư Sáng */
 body.theme-truc-thu .header h1 {
   color: #8B2500 !important;
   text-shadow: none !important;
@@ -537,7 +888,7 @@ body.theme-truc-thu .search::placeholder {
   color: #8C735D !important;
 }
 
-/* Tabs Khối Lớp (Sửa lỗi trùng màu red-on-red "bài mấy" & "khối lớp") */
+/* Tabs Khối Lớp (Giữ nguyên fix chống chữ đỏ trên nền đỏ cho .tab.active span/small) */
 body.theme-truc-thu .tab.active,
 body.theme-truc-thu .grade-tabs .tab.active {
   background: linear-gradient(135deg, #8B2500 0%, #A93226 100%) !important;
@@ -567,7 +918,7 @@ body.theme-truc-thu .grade-tabs .tab:not(.active) small {
   color: #5C4332 !important;
 }
 
-/* Nút "Vào học" (Sửa lỗi mất chữ "vào học") */
+/* Nút "Vào học" (Giữ chữ sáng rõ trên nền chu sa) */
 body.theme-truc-thu .study {
   background: linear-gradient(135deg, #8B2500 0%, #A93226 100%) !important;
   color: #FFFDF8 !important;
@@ -613,8 +964,8 @@ body.theme-truc-thu .lesson.done .lesson-name {
   color: #196F3D !important;
 }
 
-/* Modal Chi Tiết Bài Học */
-body.theme-truc-thu .modal-box {
+/* Modal Chi Tiết Bài Học (Tôn trọng chế độ .spotlight-active khi bật Đèn Soi Sử Liệu) */
+body.theme-truc-thu .modal-box:not(.spotlight-active) {
   background: #FDF9F0 !important;
   border-color: #8B2500 !important;
   color: #26160C !important;
@@ -624,15 +975,15 @@ body.theme-truc-thu .close {
   color: #FFFDF8 !important;
   border-color: #D4AF37 !important;
 }
-body.theme-truc-thu .modal h2 {
+body.theme-truc-thu .modal-box:not(.spotlight-active) h2 {
   color: #8B2500 !important;
   border-bottom-color: #D4AF37 !important;
 }
-body.theme-truc-thu .section {
+body.theme-truc-thu .modal-box:not(.spotlight-active) .section {
   background: #FFFDF8 !important;
   border-color: #D5C2A5 !important;
 }
-body.theme-truc-thu .section h3 {
+body.theme-truc-thu .modal-box:not(.spotlight-active) .section h3 {
   color: #8B2500 !important;
   border-left-color: #8B2500 !important;
 }
@@ -646,8 +997,739 @@ body.theme-truc-thu .mindmap {
   color: #FFEAA7 !important;
   border-color: #D4AF37 !important;
 }
+:is(html[data-dcls-page="tang-thu-cac"], :root:has(#topics)) body.theme-truc-thu .footer {
+  background: #EAE0CD !important;
+  color: #8B2500 !important;
+  border-top-color: #8B2500 !important;
+}
 
+/* 8B. Tàng Thư Các — Giao Diện Sơn Mài Hoàng Kim Tối (Mực Cổ) */
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) {
+  background-color: var(--dcls-bg-canvas, #140D0A) !important;
+  background-image: radial-gradient(rgba(212, 175, 55, 0.1) 1px, transparent 0) !important;
+  color: var(--dcls-text-primary, #F4ECD8) !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .header {
+  background: linear-gradient(135deg, #2A0B08 0%, #4A1410 50%, #240906 100%) !important;
+  border-bottom-color: var(--dcls-gold, #D4AF37) !important;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.65) !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .header h1 {
+  color: var(--dcls-gold-bright, #F5D77F) !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .header p {
+  color: #E2D3BE !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) :is(.btn-back, .btn-music, .progress) {
+  background: rgba(20, 12, 8, 0.55) !important;
+  border-color: rgba(212, 175, 55, 0.6) !important;
+  color: #F5D77F !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) :is(.btn-back, .btn-music):hover {
+  background: var(--dcls-gold, #D4AF37) !important;
+  color: #140C08 !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .search {
+  background: #1F140E !important;
+  border-color: rgba(212, 175, 55, 0.65) !important;
+  color: #F5EFE0 !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .search::placeholder {
+  color: #A8937D !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .grade-tabs .tab:not(.active) {
+  background: #231711 !important;
+  border-color: rgba(212, 175, 55, 0.32) !important;
+  color: #EADBC4 !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .grade-tabs .tab:not(.active) small {
+  color: #BFA888 !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .grade-tabs .tab.active {
+  background: linear-gradient(135deg, #8E2424 0%, #581313 100%) !important;
+  border-color: #D4AF37 !important;
+  color: #FFFDF8 !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5) !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .grade-tabs .tab.active span {
+  color: #FFFDF8 !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .grade-tabs .tab.active small {
+  color: #FFE6A5 !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .toolbar {
+  color: #F5D77F !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .toggle-all {
+  background: #231711 !important;
+  border-color: rgba(212, 175, 55, 0.5) !important;
+  color: #F5D77F !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .toggle-all:hover {
+  background: #8E2424 !important;
+  color: #FFFDF8 !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .topic {
+  background: #1D130E !important;
+  border-color: rgba(212, 175, 55, 0.28) !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45) !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .topic-head {
+  background: linear-gradient(90deg, rgba(142, 36, 36, 0.3), rgba(212, 175, 55, 0.14)) !important;
+  color: #F5D77F !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .topic-list {
+  border-top-color: rgba(212, 175, 55, 0.2) !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .lesson {
+  border-bottom-color: rgba(212, 175, 55, 0.16) !important;
+  color: #F4ECD8 !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .lesson-name {
+  color: #F4ECD8 !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .lesson.done .lesson-name {
+  color: #58D68D !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .empty {
+  background: #1D130E !important;
+  border-color: rgba(212, 175, 55, 0.4) !important;
+  color: #E2D3BE !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .modal-box:not(.spotlight-active) {
+  background: radial-gradient(ellipse at center, #221610 0%, #160E0A 100%) !important;
+  border-color: #D4AF37 !important;
+  color: #F4ECD8 !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .badge {
+  background: rgba(212, 175, 55, 0.14) !important;
+  border-color: rgba(212, 175, 55, 0.4) !important;
+  color: #F5D77F !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .modal-tool-btn:not(.active):not(.reading) {
+  background: #2A1B14 !important;
+  border-color: rgba(212, 175, 55, 0.5) !important;
+  color: #F5D77F !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .modal h2 {
+  color: #F5D77F !important;
+  border-bottom-color: rgba(212, 175, 55, 0.45) !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .section {
+  background: rgba(34, 22, 16, 0.88) !important;
+  border-color: rgba(212, 175, 55, 0.25) !important;
+  color: #F4ECD8 !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) :is(.section h3, .flashcard-header h3) {
+  color: #F5D77F !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .lesson-content h4 {
+  color: #FFE082 !important;
+  background: linear-gradient(90deg, rgba(212, 175, 55, 0.18), transparent) !important;
+  border-left-color: #D4AF37 !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) :is(.lesson-content b, .lesson-content strong) {
+  color: #F5D77F !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .key-term {
+  background: rgba(44, 28, 18, 0.92) !important;
+  border-color: rgba(212, 175, 55, 0.45) !important;
+  color: #F5EFE0 !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .table-responsive {
+  background: #1B120D !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .history-table {
+  background: #1B120D !important;
+  border-color: rgba(212, 175, 55, 0.5) !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .history-table tbody td {
+  color: #F0E6D2 !important;
+  border-color: rgba(212, 175, 55, 0.2) !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .history-table tbody tr:nth-child(even) {
+  background: rgba(255, 248, 220, 0.04) !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .history-table tbody tr:hover {
+  background: rgba(212, 175, 55, 0.1) !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .history-table strong {
+  color: #F5D77F !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .flashcard-sub {
+  color: #E8D5B0 !important;
+  background: rgba(212, 175, 55, 0.12) !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .flip-card-front {
+  background: linear-gradient(135deg, #2A1B13 0%, #1C110C 100%) !important;
+  border-color: #D4AF37 !important;
+  color: #F4ECD8 !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .flip-badge:not(.flip-badge--back) {
+  background: rgba(212, 175, 55, 0.15) !important;
+  color: #F5D77F !important;
+  border-color: rgba(212, 175, 55, 0.35) !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .flip-title {
+  color: #FFEAA7 !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .flip-hint:not(.flip-hint--back) {
+  color: #C5B097 !important;
+}
+:is(html[data-dcls-page="tang-thu-cac"][data-theme="dark"], :root[data-theme="dark"]:has(#topics)) body:not(.theme-truc-thu) .footer {
+  background: #100A07 !important;
+  color: #D4AF37 !important;
+  border-top-color: #D4AF37 !important;
+}
 
+/* 9. PHÁT VIDEO TƯ LIỆU (VIDEO-PHAT.HTML) — GIAO DIỆN TRÚC THƯ SÁNG & SƠN MÀI TỐI */
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) :is(.header-btn, .btn-return-library, .related-card) {
+  transition:
+    transform 0.22s ease,
+    opacity 0.22s ease,
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease,
+    box-shadow 0.25s ease !important;
+}
 
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu {
+  background: #F4EEDF !important;
+  color: #26160C !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .site-header {
+  background: rgba(245, 238, 223, 0.96) !important;
+  border-bottom: 2px solid #8B2500 !important;
+  box-shadow: 0 4px 16px rgba(139, 37, 0, 0.08) !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .brand-link {
+  color: #8B2500 !important;
+  text-shadow: none !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .header-btn--music {
+  background: #FFFDF8 !important;
+  border-color: #8B2500 !important;
+  color: #8B2500 !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .header-btn--music:hover {
+  background: #8B2500 !important;
+  color: #FFFDF8 !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu :is(.header-btn--back, .btn-return-library) {
+  background: linear-gradient(135deg, #8B2500 0%, #A93226 100%) !important;
+  border-color: #D4AF37 !important;
+  color: #FFFDF8 !important;
+  box-shadow: 0 3px 10px rgba(139, 37, 0, 0.22) !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu :is(.header-btn--back, .btn-return-library):hover {
+  background: linear-gradient(135deg, #6B1C00 0%, #8B2500 100%) !important;
+  color: #FFE6A5 !important;
+  border-color: #8B2500 !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .breadcrumb-strip {
+  background: #EAE0CD !important;
+  border-bottom-color: #D5C2A5 !important;
+  color: #5C4332 !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .breadcrumb-inner a {
+  color: #8B2500 !important;
+  font-weight: 600;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .breadcrumb-inner strong {
+  color: #26160C !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .video-player-card {
+  background: #FFFDF9 !important;
+  border-color: #C5AC81 !important;
+  box-shadow: 0 8px 26px rgba(60, 30, 20, 0.1) !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .video-player-header {
+  background: linear-gradient(180deg, #F7EFE0 0%, #FFFDF9 100%) !important;
+  border-bottom-color: #D5C2A5 !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .video-badge {
+  background: #8B2500 !important;
+  color: #FFFDF8 !important;
+  border-color: #D4AF37 !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .video-title {
+  color: #26160C !important;
+  text-shadow: none !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .video-meta {
+  color: #4A3222 !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu :is(.video-meta .channel-name, .video-meta strong) {
+  color: #8B2500 !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .video-player-footer {
+  background: #F5EFE0 !important;
+  border-top: 1px solid #D5C2A5 !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .player-desc-note {
+  color: #5C4332 !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .error-card {
+  background: #FFFDF9 !important;
+  border-color: #A93226 !important;
+  color: #26160C !important;
+  box-shadow: 0 6px 20px rgba(169, 50, 38, 0.1) !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .error-title {
+  color: #8B2500 !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .error-desc {
+  color: #4A3222 !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .related-title {
+  color: #8B2500 !important;
+  border-left-color: #8B2500 !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .related-card {
+  background: #FFFDF9 !important;
+  border-color: #D5C2A5 !important;
+  color: #26160C !important;
+  box-shadow: 0 4px 12px rgba(60, 30, 20, 0.06) !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .related-card:hover {
+  border-color: #8B2500 !important;
+  box-shadow: 0 8px 20px rgba(139, 37, 0, 0.14) !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .related-card.current {
+  background: #F5ECE0 !important;
+  border-color: #8B2500 !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .related-card__title {
+  color: #26160C !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .related-card__meta {
+  color: #5C4332 !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .current-badge {
+  background: #8B2500 !important;
+  color: #FFFDF8 !important;
+}
+:is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) body.theme-truc-thu .site-footer {
+  background: #EAE0CD !important;
+  border-top-color: #D5C2A5 !important;
+  color: #5C4332 !important;
+}
 
+/* 10. BÁO DANH ĐĂNG NHẬP (DANG-NHAP.HTML) — GIAO DIỆN TRÚC THƯ SÁNG & SƠN MÀI TỐI */
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) :is(.btn-primary, .btn-google, .btn-toggle-password, .form-group input) {
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease,
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease,
+    box-shadow 0.25s ease;
+}
 
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(245, 239, 224, 0.92) 0%,
+      rgba(244, 238, 223, 0.86) 45%,
+      rgba(235, 225, 206, 0.95) 100%
+    ),
+    url('anh-nen.jpg') center / cover no-repeat fixed !important;
+  background-color: #F4EEDF !important;
+  color: #26160C !important;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu .stars {
+  opacity: 0.2;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu .page-title__main {
+  color: #8B2500 !important;
+  text-shadow: 0 1px 2px rgba(255, 253, 248, 0.9) !important;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu .page-title__sub {
+  color: #5C4332 !important;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu .page-title__divider {
+  background: linear-gradient(90deg, transparent, #8B2500, transparent) !important;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu :is(.form-box, .auth-box) {
+  background: linear-gradient(180deg, #FFFDF9 0%, #F7EFE0 100%) !important;
+  border: 2px solid #8B2500 !important;
+  color: #26160C !important;
+  box-shadow: 0 12px 32px rgba(60, 30, 20, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.85) !important;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu .tabs {
+  border-bottom-color: #D5C2A5 !important;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu .tab-btn {
+  color: #73543F !important;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu :is(.tab-btn.active, .tab-btn:hover) {
+  color: #8B2500 !important;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu .tab-btn::after {
+  background: #8B2500 !important;
+  transition: width 0.3s ease !important;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu .form-group label {
+  color: #4A3222 !important;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu .form-group input {
+  background: #FFFDF8 !important;
+  border: 1.5px solid #C8B496 !important;
+  border-radius: 8px !important;
+  color: #26160C !important;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu .form-group input::placeholder {
+  color: #8C735D !important;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu .form-group input:focus {
+  background: #FFFFFF !important;
+  border-color: #8B2500 !important;
+  box-shadow: 0 0 0 3px rgba(139, 37, 0, 0.14) !important;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu .btn-toggle-password {
+  color: #8B2500 !important;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu :is(.btn-primary, .auth-btn) {
+  background: linear-gradient(135deg, #8B2500 0%, #A93226 100%) !important;
+  border-color: #D4AF37 !important;
+  color: #FFFDF8 !important;
+  box-shadow: 0 4px 14px rgba(139, 37, 0, 0.25) !important;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu :is(.btn-primary, .auth-btn):hover {
+  background: linear-gradient(135deg, #6B1C00 0%, #8B2500 100%) !important;
+  color: #FFE6A5 !important;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu .divider__line {
+  background: linear-gradient(90deg, transparent, #C8B496, transparent) !important;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu .divider__text {
+  color: #73543F !important;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu .btn-google {
+  background: #FFFDF9 !important;
+  border-color: #C5AC81 !important;
+  color: #26160C !important;
+  box-shadow: 0 2px 8px rgba(60, 30, 20, 0.06) !important;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu .btn-google:hover {
+  background: #F5ECE0 !important;
+  border-color: #8B2500 !important;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu .message-box.error {
+  color: #A93226 !important;
+  font-weight: 600;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu .message-box.success {
+  color: #196F3D !important;
+  font-weight: 600;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu .back-link {
+  color: #5C4332 !important;
+}
+:is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) body.theme-truc-thu .back-link:hover {
+  color: #8B2500 !important;
+  text-shadow: none !important;
+}
+
+/* 11. TÔN TRỌNG PREFERS-REDUCED-MOTION (GIỮ CHUYỂN MÀU MƯỢT, TẮT DỊCH CHUYỂN KHÔNG GIAN) */
+@media (prefers-reduced-motion: reduce) {
+  .dcls-su-quan-modal,
+  .cert-modal-box {
+    animation: none !important;
+  }
+
+  .btn-theme-toggle,
+  .dcls-sq-close-btn,
+  .dcls-sq-chip,
+  .dcls-sq-send-btn,
+  .cert-modal-close-btn,
+  .btn-cert-download,
+  .btn-cert-share,
+  :is(html[data-dcls-page="video-phat"], :root:has(#video-player-card)) :is(.header-btn, .btn-return-library, .related-card),
+  :is(html[data-dcls-page="dang-nhap"], :root:has(#form-dang-nhap)) :is(.btn-primary, .btn-google, .btn-toggle-password) {
+    transition:
+      opacity 0.18s ease,
+      background-color 0.2s ease,
+      border-color 0.2s ease,
+      color 0.2s ease !important;
+  }
+
+  .btn-theme-toggle:hover,
+  .btn-theme-toggle:active,
+  body.theme-truc-thu .lobby-mode-btn:hover,
+  body.theme-truc-thu .study:hover,
+  .dcls-su-quan-float-btn:hover,
+  .dcls-su-quan-float-btn:active,
+  .dcls-sq-close-btn:hover,
+  .dcls-sq-chip:hover,
+  .dcls-sq-send-btn:hover,
+  .cert-modal-close-btn:hover,
+  .btn-cert-download:hover {
+    transform: none !important;
+  }
+}
+
+/* 12. CHẾ ĐỘ XUẤT BẢN IN ẤN (@MEDIA PRINT) — NỀN TRẮNG CHỮ ĐEN SẠCH ĐẸP CHO BÀI HỌC & ĐỀ THI */
+@media print {
+  @page {
+    margin: 14mm 12mm;
+  }
+
+  :root,
+  html,
+  body {
+    color-scheme: light !important;
+    background: #FFFFFF !important;
+    background-color: #FFFFFF !important;
+    background-image: none !important;
+    color: #000000 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+  }
+
+  /* Ẩn toàn bộ thanh điều hướng, nút nổi, trình phát nhạc, trợ lý AI và công cụ tương tác phụ */
+  .site-header-wrapper,
+  .navbar,
+  .sub-navbar,
+  .header,
+  .site-header,
+  .breadcrumb-strip,
+  .top-nav-bar,
+  .test-header,
+  .test-bottom-bar,
+  .palette-sidebar,
+  .mobile-exam-header,
+  .mobile-exam-bottom-bar,
+  .result-actions-row,
+  .btn-theme-toggle,
+  #theme-toggle,
+  #site-music-toggle,
+  .dcls-su-quan-float-btn,
+  .dcls-su-quan-overlay,
+  .cert-modal-overlay,
+  .spotlight-lantern,
+  .scroll-roller,
+  .modal-tools,
+  .modal-actions,
+  .flashcard-mobile-nav,
+  .close,
+  .study,
+  .toggle-all,
+  .footer,
+  .site-footer {
+    display: none !important;
+  }
+
+  /* A. In Bài Học Chi Tiết trên Tàng Thư Các: khi Modal bài học đang mở, ẩn danh sách ngoài */
+  body:has(.modal.active) > main {
+    display: none !important;
+  }
+
+  .modal.active {
+    position: static !important;
+    display: block !important;
+    background: #FFFFFF !important;
+    backdrop-filter: none !important;
+    padding: 0 !important;
+    opacity: 1 !important;
+  }
+
+  .modal.active .modal-box {
+    position: static !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    overflow: visible !important;
+    padding: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    animation: none !important;
+    transform: none !important;
+  }
+
+  .modal-box::after {
+    display: none !important;
+  }
+
+  /* Khi in toàn bộ đề cương Tàng Thư Các (không mở modal), tự mở rộng danh sách bài */
+  .topic-list {
+    display: block !important;
+  }
+
+  /* B. In Đề Thi & Kết Quả trên Thao Trường Khảo Thí */
+  .exam-scroll-layout,
+  .exam-paper-container,
+  main {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Chuẩn hóa thẻ bài học, bảng niên biểu, sơ đồ tư duy, câu hỏi và phương án sang nền trắng mực đen */
+  .paper-header,
+  .section-divider,
+  .question-card,
+  .essay-card,
+  .passage-box,
+  .statement-row,
+  .result-summary-box,
+  .mistake-item,
+  .topic,
+  .topic-head,
+  .section,
+  .key-term,
+  .mindmap,
+  .node {
+    background: #FFFFFF !important;
+    background-image: none !important;
+    color: #000000 !important;
+    border: 1px solid #333333 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  .paper-header h2,
+  .section-divider h3,
+  .question-title,
+  .question-meta,
+  .question-stem,
+  .question-text,
+  .passage-title,
+  .modal h2,
+  .section h3,
+  .lesson-content h4,
+  .lesson-content b,
+  .lesson-content strong,
+  .topic-head,
+  .lesson-name {
+    color: #000000 !important;
+    text-shadow: none !important;
+    background: transparent !important;
+  }
+
+  .option-btn,
+  .opt-card {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    border: 1px solid #666666 !important;
+    box-shadow: none !important;
+    padding: 8px 12px !important;
+  }
+
+  .option-btn.selected,
+  .opt-card.selected,
+  .option-btn.correct,
+  .opt-card.is-correct {
+    border: 2px solid #000000 !important;
+    font-weight: 700 !important;
+  }
+
+  .option-btn.wrong,
+  .opt-card.is-wrong {
+    border: 1.5px dashed #333333 !important;
+  }
+
+  .opt-badge {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    border: 1px solid #000000 !important;
+  }
+
+  /* Bảng niên biểu lịch sử rõ nét khi in */
+  .table-responsive {
+    overflow: visible !important;
+    box-shadow: none !important;
+    background: none !important;
+  }
+
+  .history-table {
+    width: 100% !important;
+    min-width: 0 !important;
+    background: #FFFFFF !important;
+    border: 1px solid #000000 !important;
+  }
+
+  .history-table thead th,
+  .history-table tbody td {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    border: 1px solid #333333 !important;
+  }
+
+  /* Trải phẳng thẻ Flashcard 3D khi in để hiển thị cả câu hỏi & đáp án trên giấy */
+  .flashcards-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 10px !important;
+  }
+
+  .flip-card {
+    height: auto !important;
+    min-height: 0 !important;
+    perspective: none !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .flip-card-inner {
+    position: static !important;
+    transform: none !important;
+    box-shadow: none !important;
+    border: 1px solid #333333 !important;
+    padding: 10px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+  }
+
+  .flip-card-front,
+  .flip-card-back {
+    position: static !important;
+    transform: none !important;
+    backface-visibility: visible !important;
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    border: none !important;
+    padding: 4px 0 !important;
+    height: auto !important;
+  }
+
+  .flip-card-back {
+    border-top: 1px dashed #666666 !important;
+    padding-top: 8px !important;
+  }
+
+  .flip-title,
+  .flip-desc,
+  .flip-badge,
+  .flip-hint {
+    color: #000000 !important;
+    background: transparent !important;
+  }
+
+  /* Chống cắt ngang câu hỏi, đoạn tư liệu và mục bài học giữa hai trang giấy */
+  h1, h2, h3, h4,
+  .section-divider,
+  .topic-head {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .question-card,
+  .essay-card,
+  .passage-box,
+  .statement-row,
+  .section,
+  .key-term,
+  .mindmap,
+  .history-table tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

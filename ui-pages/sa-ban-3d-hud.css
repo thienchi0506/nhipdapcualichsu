@@ -1,0 +1,1788 @@
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — ENTERPRISE HERITAGE 3D TACTICAL HUD DESIGN SYSTEM
+   File:        ui-pages/sa-ban-3d-hud.css
+   Agent:       A36 (Chuyên gia Thiết kế & Kỹ sư Phần mềm Giao diện)
+   Division:    Mục Chính 4 — Quản lý bởi Tổng Công Trình Sư LEAD-04
+   Task Range:  T0736-T0756
+   Target Page: sa-ban-3d.html (Three.js r128 — Bạch Đằng 938 & Như Nguyệt 1077)
+   Scope:
+     - .ui-layer (Kỷ luật tuyệt đối pointer-events: none giải phóng 100% raycast/camera 3D)
+     - .top-hud, .hud-left, .general-profile-badge, .hud-tools-right (.btn-hud-tool)
+     - .hud-stats-cluster & .stat-card-3d (Cố định độ rộng tabular-nums chống nhảy khung)
+     - .tide-compass-panel, .wind-compass-box, .camera-modes-bar, #battle-stage-banner
+     - #tactical-minimap-panel (Khung La Bàn Chiến Thuật Hoàng Kim & Tọa độ X/Z)
+     - #quest-overlay-box (Cẩm nang Nhiệm Vụ Quân Cơ kèm nút Thu gọn / Mở rộng tiện lợi)
+     - #hero-skills-dock & #cd-overlay-1..4 (Hiển thị hồi chiêu chuẩn xác, tabular-nums)
+     - #bachdang-guide-overlay (Chiếu chỉ Hướng dẫn Thủy chiến Bạch Đằng)
+     - #lobby-3d-modal (Sảnh Khởi Chiến 3D Sơn Mài Hoàng Kim / Trúc Thư Giấy Điệp)
+   Compliance:
+     - 100% Design Tokens (`ui-system/tokens.css`: `--dcls-*`, `--space-*`, `--radius-*`, `--z-*`)
+     - Dual Theme: `:root[data-theme="dark"]` & `:root[data-theme="truc-thu"]` / `body.theme-truc-thu`
+     - Zero `transition: all` · Zero `scrollbar-color` animation
+     - `::-webkit-scrollbar` wrapped strictly in `@supports not (scrollbar-color: auto)`
+     - `font-variant-numeric: tabular-nums` on all counters, timers, tide metrics, coordinates
+     - `@media (pointer: coarse)` >= 44x44px touch targets & `touch-action: manipulation`
+     - `dialog:modal` & `dialog::backdrop` overscroll containment · Reduced motion parity
+   ========================================================================== */
+
+/* ==========================================================================
+   1. HỆ BIẾN NGỮ NGHĨA SA BÀN 3D & CẦU NỐI DI SẢN (T0736)
+   Đồng bộ tự động giữa Sơn Mài Hoàng Kim (Dark) và Trúc Thư Giấy Điệp (Light).
+   Lưu ý kiến trúc `threejs-game-ui-designer`: Vùng chiến trường `<canvas>` 3D
+   luôn giữ nền tối chiều sâu không gian thực, trong khi toàn bộ HUD / Thẻ /
+   La bàn / Sảnh Khởi Chiến chuyển sang bề mặt kính mờ tinh tuyển theo chủ đề.
+   ========================================================================== */
+:root,
+:root[data-theme="dark"],
+body.theme-muc-co {
+  /* Ánh xạ ngược an toàn cho các biến cục bộ cũ trong sa-ban-3d.html */
+  --gold-primary:  var(--dcls-gold, #D4AF37);
+  --gold-glow:     var(--dcls-gold-bright, #F5D77F);
+  --gold-dark:     var(--gold-700, #9A7412);
+  --red-vermilion: var(--dcls-vermilion, #8E2424);
+  --red-crimson:   var(--dcls-vermilion-hover, #A93226);
+  --red-ember:     var(--vermilion-400, #D1564A);
+  --bg-dark:       var(--dcls-bg-canvas, #0F0B09);
+  --bg-panel:      var(--dcls-surface-glass, rgba(24, 18, 14, 0.84));
+  --bg-glass:      var(--dcls-surface-glass, rgba(24, 18, 14, 0.84));
+  --border-bronze: var(--dcls-border-gold, rgba(212, 175, 55, 0.46));
+  --text-gold:     var(--dcls-text-primary, #F4ECD8);
+  --text-dim:      var(--dcls-text-muted, #A6947C);
+  --water-teal:    var(--dcls-jade, #1F7A6B);
+
+  /* Biến chuyên biệt Sa Bàn 3D HUD — Chế độ Sơn Mài Hoàng Kim */
+  --sb3d-canvas-bg:          #0A0D12;
+  --sb3d-hud-glass:
+    linear-gradient(180deg, rgba(15, 11, 9, 0.92) 0%, rgba(24, 18, 14, 0.82) 100%);
+  --sb3d-panel-glass:
+    linear-gradient(160deg, rgba(28, 21, 16, 0.88) 0%, rgba(16, 12, 9, 0.92) 100%);
+  --sb3d-panel-elevated:
+    linear-gradient(165deg, rgba(38, 28, 21, 0.95) 0%, rgba(20, 15, 11, 0.97) 100%);
+  --sb3d-card-surface:       rgba(24, 18, 14, 0.82);
+  --sb3d-card-surface-hover: rgba(44, 33, 26, 0.92);
+  --sb3d-inset-surface:      rgba(12, 9, 7, 0.78);
+
+  --sb3d-border-hairline:    var(--dcls-border-subtle, rgba(212, 175, 55, 0.16));
+  --sb3d-border-default:     var(--dcls-border-default, rgba(212, 175, 55, 0.26));
+  --sb3d-border-gold:        var(--dcls-border-gold, rgba(212, 175, 55, 0.48));
+  --sb3d-border-strong:      var(--dcls-border-strong, rgba(212, 175, 55, 0.76));
+  --sb3d-top-specular:       rgba(245, 215, 127, 0.18);
+
+  --sb3d-text-main:          var(--dcls-text-primary, #F4ECD8);
+  --sb3d-text-sub:           var(--dcls-text-secondary, #C8B89E);
+  --sb3d-text-muted:         var(--dcls-text-muted, #A6947C);
+  --sb3d-text-accent:        var(--dcls-gold-bright, #F5D77F);
+  --sb3d-text-emerald:       #6EE7B7;
+  --sb3d-text-danger:        #FCA5A5;
+
+  /* Nút công cụ & Nút chuyển bản 2D */
+  --sb3d-btn-bg:             rgba(28, 21, 16, 0.84);
+  --sb3d-btn-hover-bg:       rgba(54, 40, 32, 0.94);
+  --sb3d-btn-active-bg:
+    linear-gradient(135deg, rgba(31, 122, 107, 0.44) 0%, rgba(20, 62, 90, 0.62) 100%);
+  --sb3d-btn-active-border:  #5EEAD4;
+  --sb3d-btn-active-fg:      #ECFDF5;
+  --sb3d-btn-2d-bg:
+    linear-gradient(135deg, rgba(142, 36, 36, 0.78) 0%, rgba(120, 88, 13, 0.72) 100%);
+  --sb3d-btn-2d-fg:          var(--dcls-gold-bright, #F5D77F);
+  --sb3d-btn-2d-border:      var(--dcls-gold, #D4AF37);
+
+  /* Thanh chỉ số 5 trụ cột quân cơ */
+  --sb3d-meter-track:        rgba(244, 236, 216, 0.14);
+  --sb3d-meter-gold:         linear-gradient(90deg, #B88917 0%, #F5D77F 100%);
+  --sb3d-meter-jade:         linear-gradient(90deg, #1F7A6B 0%, #6EC8A0 100%);
+  --sb3d-meter-vermilion:    linear-gradient(90deg, #8E2424 0%, #E5887E 100%);
+  --sb3d-meter-cobalt:       linear-gradient(90deg, #225F8F 0%, #7AB2E5 100%);
+
+  /* Sảnh Khởi Chiến 3D (#lobby-3d-modal) */
+  --sb3d-lobby-backdrop:
+    radial-gradient(ellipse 76% 68% at 50% 42%, rgba(18, 13, 10, 0.44) 0%, rgba(8, 6, 5, 0.86) 100%);
+  --sb3d-lobby-shell-bg:
+    radial-gradient(ellipse 90% 55% at 50% 0%, rgba(212, 175, 55, 0.13) 0%, transparent 62%),
+    radial-gradient(ellipse 70% 60% at 12% 100%, rgba(142, 36, 36, 0.18) 0%, transparent 65%),
+    linear-gradient(180deg, rgba(26, 19, 15, 0.94) 0%, rgba(14, 10, 8, 0.97) 100%);
+  --sb3d-lobby-card-bg:
+    linear-gradient(160deg, rgba(34, 25, 20, 0.88) 0%, rgba(19, 14, 11, 0.94) 100%);
+  --sb3d-lobby-card-hover:
+    linear-gradient(160deg, rgba(46, 34, 26, 0.95) 0%, rgba(26, 19, 15, 0.98) 100%);
+  --sb3d-title-gradient:
+    linear-gradient(180deg, #FFFDF5 0%, #F5D77F 56%, #D4AF37 100%);
+
+  /* Sắc Ngọc Bích cho Chiến Dịch 2: Như Nguyệt 1077 */
+  --sb3d-jade-accent:        #6EC8A0;
+  --sb3d-jade-border:        rgba(110, 200, 160, 0.52);
+  --sb3d-jade-border-strong: #3BA984;
+  --sb3d-jade-glow:          rgba(31, 122, 107, 0.32);
+  --sb3d-jade-cta-bg:        linear-gradient(135deg, #145332 0%, #1F7A6B 55%, #269278 100%);
+  --sb3d-jade-cta-hover:     linear-gradient(135deg, #196F3D 0%, #269278 55%, #3BA984 100%);
+  --sb3d-jade-cta-fg:        #FFFDF9;
+
+  /* Sắc Chu Sa Hoàng Kim cho Chiến Dịch 1: Bạch Đằng 938 */
+  --sb3d-vermilion-cta-bg:   linear-gradient(135deg, #7B1E1E 0%, #A93226 52%, #C28E26 100%);
+  --sb3d-vermilion-cta-hover: linear-gradient(135deg, #8E2424 0%, #B8372B 48%, #E8C84A 100%);
+  --sb3d-vermilion-cta-fg:   #FFFDF9;
+
+  /* Thanh cuộn chuẩn WCAG 1.4.11 (>= 3:1 contrast) */
+  --sb3d-scroll-thumb:       rgba(212, 175, 55, 0.52);
+  --sb3d-scroll-track:       rgba(15, 11, 9, 0.55);
+}
+
+/* Chế độ Trúc Thư Giấy Điệp (Light Theme — Tương phản Mực Nho sắc nét WCAG AAA/AA) */
+:root[data-theme="truc-thu"],
+:root[data-theme="light"],
+body.theme-truc-thu {
+  --sb3d-canvas-bg:          #0A0D12; /* Chiến trường 3D giữ nền không gian thực */
+  --sb3d-hud-glass:
+    linear-gradient(180deg, rgba(255, 253, 249, 0.94) 0%, rgba(246, 241, 229, 0.88) 100%);
+  --sb3d-panel-glass:
+    linear-gradient(160deg, rgba(255, 253, 249, 0.93) 0%, rgba(239, 231, 212, 0.95) 100%);
+  --sb3d-panel-elevated:
+    linear-gradient(165deg, #FFFDF9 0%, #F4ECD8 100%);
+  --sb3d-card-surface:       rgba(255, 253, 249, 0.90);
+  --sb3d-card-surface-hover: #FFFFFF;
+  --sb3d-inset-surface:      rgba(229, 217, 191, 0.65);
+
+  --sb3d-border-hairline:    var(--dcls-border-subtle, #E6DAC3);
+  --sb3d-border-default:     var(--dcls-border-default, #D8C7A8);
+  --sb3d-border-gold:        var(--dcls-border-gold, #C4A466);
+  --sb3d-border-strong:      var(--dcls-border-strong, #9A7412);
+  --sb3d-top-specular:       rgba(255, 255, 255, 0.85);
+
+  --sb3d-text-main:          var(--dcls-text-primary, #24150B);
+  --sb3d-text-sub:           var(--dcls-text-secondary, #58402E);
+  --sb3d-text-muted:         var(--dcls-text-muted, #6E523D);
+  --sb3d-text-accent:        var(--dcls-vermilion, #8B2500);
+  --sb3d-text-emerald:       var(--dcls-jade, #196F3D);
+  --sb3d-text-danger:        #8B2500;
+
+  --sb3d-btn-bg:             rgba(255, 253, 249, 0.92);
+  --sb3d-btn-hover-bg:       #EFE7D4;
+  --sb3d-btn-active-bg:
+    linear-gradient(135deg, rgba(25, 111, 61, 0.16) 0%, rgba(26, 82, 118, 0.14) 100%);
+  --sb3d-btn-active-border:  var(--dcls-jade, #196F3D);
+  --sb3d-btn-active-fg:      #0F3B25;
+  --sb3d-btn-2d-bg:
+    linear-gradient(135deg, #8B2500 0%, #A93226 100%);
+  --sb3d-btn-2d-fg:          #FFFDF9;
+  --sb3d-btn-2d-border:      #9A7412;
+
+  --sb3d-meter-track:        rgba(63, 50, 34, 0.16);
+  --sb3d-meter-gold:         linear-gradient(90deg, #9A7412 0%, #D4AF37 100%);
+  --sb3d-meter-jade:         linear-gradient(90deg, #145332 0%, #269278 100%);
+  --sb3d-meter-vermilion:    linear-gradient(90deg, #7B1E1E 0%, #C0392B 100%);
+  --sb3d-meter-cobalt:       linear-gradient(90deg, #143E5A 0%, #2E6FA3 100%);
+
+  --sb3d-lobby-backdrop:
+    radial-gradient(ellipse 76% 68% at 50% 42%, rgba(36, 21, 11, 0.34) 0%, rgba(24, 15, 9, 0.68) 100%);
+  --sb3d-lobby-shell-bg:
+    radial-gradient(ellipse 90% 55% at 50% 0%, rgba(184, 137, 23, 0.14) 0%, transparent 62%),
+    radial-gradient(ellipse 70% 60% at 12% 100%, rgba(139, 37, 0, 0.08) 0%, transparent 65%),
+    linear-gradient(180deg, rgba(255, 253, 249, 0.96) 0%, rgba(244, 236, 216, 0.98) 100%);
+  --sb3d-lobby-card-bg:
+    linear-gradient(160deg, rgba(255, 253, 249, 0.96) 0%, rgba(239, 231, 212, 0.94) 100%);
+  --sb3d-lobby-card-hover:
+    linear-gradient(160deg, #FFFFFF 0%, #F6F1E5 100%);
+  --sb3d-title-gradient:
+    linear-gradient(180deg, #6E1812 0%, #8B2500 54%, #9A7412 100%);
+
+  --sb3d-jade-accent:        #145332;
+  --sb3d-jade-border:        rgba(25, 111, 61, 0.45);
+  --sb3d-jade-border-strong: #196F3D;
+  --sb3d-jade-glow:          rgba(25, 111, 61, 0.16);
+  --sb3d-jade-cta-bg:        linear-gradient(135deg, #145332 0%, #196F3D 100%);
+  --sb3d-jade-cta-hover:     linear-gradient(135deg, #0F3B25 0%, #145332 100%);
+  --sb3d-jade-cta-fg:        #FFFDF9;
+
+  --sb3d-vermilion-cta-bg:   linear-gradient(135deg, #7B1E1E 0%, #9A3B1E 100%);
+  --sb3d-vermilion-cta-hover: linear-gradient(135deg, #541212 0%, #8B2500 100%);
+  --sb3d-vermilion-cta-fg:   #FFFDF9;
+
+  --sb3d-scroll-thumb:       rgba(154, 116, 18, 0.56);
+  --sb3d-scroll-track:       rgba(229, 217, 191, 0.65);
+}
+
+/* ==========================================================================
+   2. KỶ LUẬT CANVAS 3D, Z-INDEX & POINTER-EVENTS TUYỆT ĐỐI (T0737)
+   Đảm bảo 100% vùng trống trên `.ui-layer` và các khung định vị con không bao
+   giờ chặn thao tác giữ chuột xoay OrbitControls hay Raycast chọn thuyền 3D.
+   ========================================================================== */
+#webgl-canvas-container {
+  z-index: var(--z-canvas, 1);
+  background-color: var(--sb3d-canvas-bg);
+}
+
+#webgl-canvas {
+  touch-action: none;
+}
+
+.vignette-overlay {
+  z-index: calc(var(--z-canvas, 1) + 1);
+  pointer-events: none !important;
+}
+
+.ui-layer {
+  z-index: var(--z-hud, 100);
+  pointer-events: none !important;
+}
+
+/* Khung gom nhóm góc phải & các lớp nhãn 3D phải giữ pointer-events: none
+   để khoảng trống bên cạnh thanh nút không nuốt thao tác xoay camera 3D */
+.tactical-cluster-top-right,
+#unit-labels-container,
+#building-labels-container {
+  pointer-events: none !important;
+}
+
+/* Chỉ bật pointer-events: auto trên các bề mặt HUD hữu hình và nút điều khiển */
+.top-hud.interactive,
+.tide-compass-panel,
+.camera-modes-bar,
+.tactical-actions-bar,
+#tactical-minimap-panel.interactive,
+#quest-overlay-box.interactive,
+#hero-skills-dock.interactive,
+#selected-unit-panel.interactive,
+#bachdang-ability-dock.interactive,
+#bachdang-boat-selection.interactive,
+#interaction-prompt-pill.interactive,
+#virtual-controls-wrapper.interactive,
+#btn-virtual-interact.interactive,
+#battle-stage-banner.interactive,
+.battle-guide-overlay.open,
+.battle-outcome-overlay.open,
+.ui-layer button,
+.ui-layer a,
+.ui-layer [role="button"] {
+  pointer-events: auto;
+}
+
+/* Phân tầng Z-Index chuẩn hệ thống (không đè lên `--z-copilot: 2400`) */
+#lobby-3d-modal {
+  z-index: var(--z-drawer, 1600);
+}
+
+.modal-3d-overlay,
+#bachdang-guide-overlay,
+#bachdang-outcome-overlay {
+  z-index: var(--z-modal, 2000);
+}
+
+#mobile-compat-notice {
+  z-index: var(--z-critical, 3200);
+}
+
+/* Đồng bộ chuẩn `dialog:modal` & `dialog::backdrop` chống cuộn xuyên nền
+   mà tuyệt đối không khóa cứng `position: fixed` lên `html`/`body` */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* ==========================================================================
+   3. QUY CHUẨN CHỮ SỐ CỐ ĐỊNH TABULAR-NUMS & FOCUS RING (T0738)
+   Ngăn chặn 100% hiện tượng giật/nhảy chiều ngang khi số liệu biến động liên tục
+   ========================================================================== */
+.stat-value,
+#hud-val-army,
+#hud-val-morale,
+#hud-val-injured,
+#hud-val-treasury,
+#hud-val-humanity,
+#val-muu-luoc,
+#tide-phase-label,
+#tide-metric-height,
+.wind-direction,
+#minimap-coords,
+.minimap-coords,
+.skill-cooldown-overlay,
+#cd-overlay-1,
+#cd-overlay-2,
+#cd-overlay-3,
+#cd-overlay-4,
+.ability-cooldown,
+#bachdang-special-cd,
+#bachdang-fire-cd,
+#bachdang-peace-cd,
+#stage-banner-text,
+#hg-meter {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* Vòng lấy nét bàn phím sắc nét đạt tương phản >= 3:1 & hỗ trợ Forced Colors */
+.ui-layer :where(button, a, [role="button"]):focus-visible,
+#lobby-3d-modal :where(button, a, [role="button"], .campaign-card):focus-visible,
+#bachdang-guide-overlay :where(button, a, [role="button"]):focus-visible {
+  outline: var(--dcls-focus-ring-width, 2px) solid var(--dcls-focus-ring, var(--dcls-gold, #D4AF37));
+  outline-offset: var(--dcls-focus-ring-offset, 2px);
+}
+
+@media (forced-colors: active) {
+  .ui-layer :where(button, a, [role="button"]):focus-visible,
+  #lobby-3d-modal :where(button, a, [role="button"], .campaign-card):focus-visible {
+    outline: 2px solid ButtonText;
+  }
+}
+
+/* ==========================================================================
+   4. THANH TOP HUD MỎNG GỌN KÍNH MỜ CAO CẤP (T0739–T0741)
+   ========================================================================== */
+.top-hud {
+  min-block-size: 50px;
+  height: auto;
+  max-height: none;
+  padding:
+    max(var(--space-1-5, 6px), var(--sat, 0px))
+    max(var(--space-3, 12px), var(--sar, 0px))
+    var(--space-1-5, 6px)
+    max(var(--space-3, 12px), var(--sal, 0px));
+  gap: var(--space-2, 8px);
+  background: var(--sb3d-hud-glass);
+  border-bottom: 1px solid var(--sb3d-border-gold);
+  box-shadow:
+    inset 0 1px 0 var(--sb3d-top-specular),
+    var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.42));
+  backdrop-filter: blur(var(--blur-md, 12px)) saturate(145%);
+  -webkit-backdrop-filter: blur(var(--blur-md, 12px)) saturate(145%);
+  font-family: var(--font-ui, 'Be Vietnam Pro', system-ui, sans-serif);
+}
+
+.hud-left {
+  gap: var(--space-2, 8px);
+  min-width: 0;
+}
+
+/* Ấn hiệu Danh Tướng (.general-profile-badge) */
+.general-profile-badge {
+  min-block-size: 38px;
+  height: auto;
+  padding: 3px var(--space-2, 8px) 3px 6px;
+  gap: var(--space-2, 8px);
+  background: var(--sb3d-card-surface);
+  border: 1px solid var(--sb3d-border-gold);
+  border-radius: var(--radius-xs, 6px);
+  box-shadow:
+    inset 0 1px 0 var(--sb3d-top-specular),
+    var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.36));
+}
+
+.commander-avatar-box {
+  width: 30px;
+  height: 30px;
+  border: 1.5px solid var(--dcls-gold, #D4AF37);
+  background: radial-gradient(circle at 35% 30%, #A93226 0%, #541212 75%, #2E0808 100%);
+  box-shadow: 0 0 0 2px var(--dcls-gold-soft, rgba(212, 175, 55, 0.14));
+}
+
+.commander-info h4 {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-bold, 700);
+  color: var(--sb3d-text-accent);
+  letter-spacing: var(--tracking-wide, 0.04em);
+  line-height: var(--leading-tight, 1.25);
+}
+
+.commander-info .rank-badge {
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.625rem;
+  font-weight: var(--weight-semibold, 600);
+  color: var(--sb3d-text-main);
+  background: var(--dcls-vermilion-soft, rgba(142, 36, 36, 0.18));
+  border: 1px solid var(--sb3d-border-default);
+  border-radius: 4px;
+  padding: 1px 5px;
+  line-height: 1.2;
+}
+
+/* Cụm 5 Chỉ Số Quân Cơ (.hud-stats-cluster & .stat-card-3d) — T0740 */
+.hud-stats-cluster {
+  gap: 6px;
+  align-items: stretch;
+}
+
+.stat-card-3d {
+  min-block-size: 38px;
+  height: auto;
+  min-inline-size: 98px;
+  padding: 4px 9px;
+  gap: 7px;
+  background: var(--sb3d-card-surface);
+  border: 1px solid var(--sb3d-border-default);
+  border-radius: var(--radius-xs, 6px);
+  box-shadow:
+    inset 0 1px 0 var(--sb3d-top-specular),
+    0 2px 6px rgba(0, 0, 0, 0.24);
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+.stat-card-3d:hover {
+  transform: translateY(-1px);
+  background: var(--sb3d-card-surface-hover);
+  border-color: var(--sb3d-border-gold);
+}
+
+/* Phản hồi tinh tế khi chỉ số quân cơ tăng/giảm (kích hoạt qua sa-ban-3d-hud.js) */
+.stat-card-3d[data-delta="up"] {
+  border-color: var(--dcls-jade, #1F7A6B);
+  box-shadow: 0 0 0 1px var(--dcls-jade-soft, rgba(31, 122, 107, 0.25));
+}
+
+.stat-card-3d[data-delta="down"] {
+  border-color: var(--dcls-vermilion-hover, #A93226);
+  box-shadow: 0 0 0 1px var(--dcls-vermilion-soft, rgba(142, 36, 36, 0.28));
+}
+
+.stat-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 5px;
+  background: var(--dcls-gold-soft, rgba(212, 175, 55, 0.12));
+  font-size: 0.88rem;
+  flex-shrink: 0;
+}
+
+.stat-details {
+  min-inline-size: 56px;
+  flex: 1 1 auto;
+  gap: 2px;
+}
+
+.stat-label {
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.6rem;
+  font-weight: var(--weight-semibold, 600);
+  color: var(--sb3d-text-muted);
+  letter-spacing: 0.04em;
+  line-height: 1.15;
+}
+
+.stat-value {
+  display: inline-block;
+  min-inline-size: 6ch;
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-bold, 700);
+  color: var(--sb3d-text-main);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.stat-bar-bg {
+  width: 100%;
+  min-inline-size: 46px;
+  height: 3px;
+  margin-top: 2px;
+  border-radius: var(--radius-pill, 9999px);
+  background: var(--sb3d-meter-track);
+}
+
+.stat-bar-fill {
+  background: var(--sb3d-meter-gold);
+  border-radius: var(--radius-pill, 9999px);
+  transition: width var(--duration-normal, 250ms) var(--ease-out-expo, ease-out);
+}
+
+.stat-bar-fill.green {
+  background: var(--sb3d-meter-jade);
+}
+
+.stat-bar-fill.red {
+  background: var(--sb3d-meter-vermilion);
+}
+
+.stat-bar-fill.blue {
+  background: var(--sb3d-meter-cobalt);
+}
+
+/* Nút công cụ Top HUD (.hud-tools-right & .btn-hud-tool) — T0741
+   Loại bỏ hoàn toàn `transition: all` gốc ở dòng 317 của sa-ban-3d.html */
+.hud-tools-right {
+  gap: 6px;
+}
+
+.btn-hud-tool,
+.hud-left .btn-hud-tool {
+  min-block-size: 34px;
+  height: auto;
+  padding: 5px 10px;
+  gap: 5px;
+  border-radius: var(--radius-xs, 6px);
+  border: 1px solid var(--sb3d-border-gold);
+  background: var(--sb3d-btn-bg);
+  color: var(--sb3d-text-main);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-semibold, 600);
+  line-height: 1.2;
+  text-decoration: none;
+  box-shadow: inset 0 1px 0 var(--sb3d-top-specular);
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+.btn-hud-tool:hover:not(:disabled) {
+  transform: translateY(-1px);
+  background: var(--sb3d-btn-hover-bg);
+  border-color: var(--sb3d-border-strong);
+  color: var(--sb3d-text-accent);
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.35));
+}
+
+.btn-hud-tool:active:not(:disabled) {
+  transform: translateY(0) scale(0.98);
+}
+
+.btn-hud-tool.active {
+  background: var(--sb3d-btn-active-bg);
+  border-color: var(--sb3d-btn-active-border);
+  color: var(--sb3d-btn-active-fg);
+}
+
+/* Chuẩn hóa nút chuyển sang Bản 2D (vốn có inline style màu vàng chói trên nền sáng) */
+.hud-tools-right > a.btn-hud-tool[href="sa-ban.html"],
+.btn-hud-tool.dcls-btn-2d-switch {
+  background: var(--sb3d-btn-2d-bg) !important;
+  border: 1px solid var(--sb3d-btn-2d-border) !important;
+  color: var(--sb3d-btn-2d-fg) !important;
+  font-weight: var(--weight-bold, 700) !important;
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.35)) !important;
+}
+
+.hud-tools-right > a.btn-hud-tool[href="sa-ban.html"]:hover,
+.btn-hud-tool.dcls-btn-2d-switch:hover {
+  border-color: var(--sb3d-border-strong) !important;
+  box-shadow: var(--dcls-shadow-gold, 0 6px 20px rgba(212, 175, 55, 0.24)) !important;
+}
+
+/* Nút Đổi Chế Độ Sáng/Tối Sơn Mài <-> Trúc Thư ngay trên Top HUD */
+.btn-hud-tool.dcls-sb3d-theme-btn {
+  padding-inline: 9px;
+}
+
+.dcls-sb3d-theme-btn .dcls-theme-icon-wrap {
+  display: inline-grid;
+  place-items: center;
+  line-height: 1;
+}
+
+.dcls-sb3d-theme-btn svg {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   5. ĐỒNG HỒ THỦY TRIỀU, HƯỚNG GIÓ, GÓC CAMERA & BANNER GIAI ĐOẠN (T0742–T0743)
+   ========================================================================== */
+.tactical-cluster-top-right {
+  top: calc(max(0px, var(--sat, 0px)) + 58px);
+  right: max(var(--space-4, 16px), var(--sar, 0px));
+  gap: var(--space-1-5, 6px);
+}
+
+.tide-compass-panel {
+  background: var(--sb3d-panel-glass);
+  border: 1px solid var(--sb3d-border-gold);
+  border-radius: var(--radius-sm, 10px);
+  padding: 6px 12px;
+  gap: 10px;
+  box-shadow:
+    inset 0 1px 0 var(--sb3d-top-specular),
+    var(--dcls-shadow-md, 0 8px 24px rgba(0, 0, 0, 0.45));
+  backdrop-filter: blur(var(--blur-md, 12px));
+  -webkit-backdrop-filter: blur(var(--blur-md, 12px));
+}
+
+.tide-circle-gauge {
+  border-color: var(--dcls-gold, #D4AF37);
+  flex-shrink: 0;
+}
+
+/* Mặc định tĩnh cho người dùng nhạy chuyển động; chỉ bật sóng nhấp nhô khi cho phép */
+.tide-wave-icon {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.hg-reduced-motion) .tide-wave-icon {
+    animation: pulseWave 2.4s infinite ease-in-out;
+  }
+}
+
+.tide-info-box h5 {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: 0.65rem;
+  font-weight: var(--weight-bold, 700);
+  color: var(--sb3d-text-accent);
+  letter-spacing: 0.04em;
+}
+
+.tide-status-text {
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-bold, 700);
+  color: var(--sb3d-text-emerald);
+  min-inline-size: 16ch;
+}
+
+.tide-metric-num {
+  font-size: var(--text-2xs, 0.6875rem);
+  color: var(--sb3d-text-sub);
+  min-inline-size: 22ch;
+}
+
+.wind-compass-box {
+  border-left: 1px solid var(--sb3d-border-default);
+  padding-left: 10px;
+}
+
+.compass-needle::after {
+  content: "▲";
+  content: "▲" / "";
+}
+
+.wind-info h6 {
+  color: var(--sb3d-text-muted);
+  font-size: 0.625rem;
+}
+
+.wind-direction {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  color: var(--sb3d-text-main);
+}
+
+/* Cụm nút Góc Camera & Lệnh Chiến Thuật — Loại bỏ `transition: all` gốc */
+.camera-modes-bar,
+.tactical-actions-bar {
+  background: var(--sb3d-panel-glass);
+  border: 1px solid var(--sb3d-border-gold);
+  border-radius: var(--radius-xs, 6px);
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.42));
+  backdrop-filter: blur(var(--blur-sm, 8px));
+  -webkit-backdrop-filter: blur(var(--blur-sm, 8px));
+}
+
+.btn-cam-mode,
+.tactical-actions-bar .btn-tactical-order {
+  min-block-size: 32px;
+  background: var(--sb3d-btn-bg);
+  border: 1px solid var(--sb3d-border-hairline);
+  color: var(--sb3d-text-sub);
+  border-radius: 5px;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+.btn-cam-mode:hover:not(:disabled),
+.tactical-actions-bar .btn-tactical-order:hover:not(:disabled) {
+  background: var(--sb3d-btn-hover-bg);
+  border-color: var(--sb3d-border-gold);
+  color: var(--sb3d-text-main);
+}
+
+.btn-cam-mode.active,
+.tactical-actions-bar .btn-tactical-order.active {
+  background: var(--sb3d-vermilion-cta-bg);
+  border-color: var(--dcls-gold, #D4AF37);
+  color: var(--dcls-text-on-vermilion, #FFFDF9);
+  box-shadow: var(--dcls-shadow-gold, 0 4px 16px rgba(212, 175, 55, 0.24));
+}
+
+/* Giữ nguyên diện mạo trong suốt tinh gọn cho chế độ chiến dịch Bạch Đằng & Như Nguyệt */
+body.campaign-bach-dang .camera-modes-bar,
+body.campaign-nhu-nguyet .camera-modes-bar {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+body.campaign-bach-dang #cam-btn-tactical,
+body.campaign-nhu-nguyet #cam-btn-tactical {
+  background: var(--sb3d-panel-glass);
+  border: 1px solid var(--sb3d-border-gold);
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.42));
+}
+
+/* Banner Giai Đoạn Chiến Đấu (#battle-stage-banner) — T0743 */
+#battle-stage-banner {
+  backdrop-filter: blur(var(--blur-md, 12px));
+  -webkit-backdrop-filter: blur(var(--blur-md, 12px));
+  box-shadow: var(--dcls-shadow-md, 0 8px 24px rgba(0, 0, 0, 0.56));
+}
+
+/* ==========================================================================
+   6. KHUNG LA BÀN & SA BÀN RADAR (#tactical-minimap-panel) — T0744
+   Nâng cấp viền đồng khắc 4 hướng Bắc - Đông - Nam - Tây (B · Đ · N · T),
+   tọa độ X/Z cố định độ rộng `tabular-nums`, kèm nút thu gọn radar tiện lợi
+   mà không chạm vào thuộc tính `width`/`height` gốc của `#minimap-canvas`.
+   ========================================================================== */
+#tactical-minimap-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto auto auto;
+  top: calc(max(0px, var(--sat, 0px)) + 178px);
+  right: max(var(--space-4, 16px), var(--sar, 0px));
+  width: 186px;
+  height: auto;
+  min-height: 0;
+  background: var(--sb3d-panel-glass);
+  border: 1.5px solid var(--sb3d-border-gold);
+  border-radius: var(--radius-sm, 10px);
+  box-shadow:
+    inset 0 1px 0 var(--sb3d-top-specular),
+    var(--dcls-shadow-md, 0 8px 24px rgba(0, 0, 0, 0.65));
+  backdrop-filter: blur(var(--blur-md, 12px));
+  -webkit-backdrop-filter: blur(var(--blur-md, 12px));
+  transition:
+    transform var(--duration-normal, 250ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+#tactical-minimap-panel:hover {
+  border-color: var(--sb3d-border-strong);
+  box-shadow:
+    inset 0 1px 0 var(--sb3d-top-specular),
+    var(--dcls-shadow-gold, 0 8px 28px rgba(212, 175, 55, 0.22));
+}
+
+#tactical-minimap-panel .minimap-header {
+  grid-row: 1;
+  grid-column: 1;
+  padding: 5px 8px;
+  gap: 5px;
+  background: var(--sb3d-card-surface);
+  border-bottom: 1px solid var(--sb3d-border-default);
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: 0.65rem;
+  font-weight: var(--weight-bold, 700);
+  color: var(--sb3d-text-accent);
+  letter-spacing: 0.03em;
+  line-height: 1.2;
+}
+
+#minimap-coords {
+  display: inline-block;
+  min-inline-size: 12.5ch;
+  margin-left: auto;
+  text-align: right;
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  font-size: 0.61rem;
+  font-weight: var(--weight-semibold, 600);
+  color: var(--sb3d-text-emerald);
+  letter-spacing: -0.02em;
+}
+
+/* Nút thu gọn/mở rộng nhanh khung Radar La Bàn (do sa-ban-3d-hud.js gắn thêm) */
+.dcls-minimap-toggle-btn {
+  display: inline-grid;
+  place-items: center;
+  min-inline-size: 24px;
+  min-block-size: 24px;
+  padding: 2px;
+  margin-left: 2px;
+  border-radius: 5px;
+  border: 1px solid var(--sb3d-border-default);
+  background: var(--sb3d-btn-bg);
+  color: var(--sb3d-text-main);
+  cursor: pointer;
+  flex-shrink: 0;
+  touch-action: manipulation;
+  transition:
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+.dcls-minimap-toggle-btn:hover {
+  background: var(--sb3d-btn-hover-bg);
+  border-color: var(--sb3d-border-strong);
+  color: var(--sb3d-text-accent);
+}
+
+.dcls-minimap-toggle-btn svg {
+  width: 13px;
+  height: 13px;
+  transition: transform var(--duration-normal, 250ms) var(--ease-standard, ease);
+}
+
+#tactical-minimap-panel.dcls-minimap-collapsed .dcls-minimap-toggle-btn svg {
+  transform: rotate(180deg);
+}
+
+/* Màn hình Radar giữ nguyên tỷ lệ khung gốc 172:125 (~1.376) để không méo tọa độ click */
+#tactical-minimap-panel #minimap-canvas {
+  grid-row: 2;
+  grid-column: 1;
+  display: block;
+  width: 100%;
+  height: 128px;
+  cursor: crosshair;
+  border-top: 1px solid rgba(212, 175, 55, 0.14);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.14);
+}
+
+/* Khung khắc la bàn 4 hướng B · Đ · N · T xếp trùng ô Grid với `#minimap-canvas`
+   cùng `pointer-events: none` để mọi cú click xuyên thẳng 100% xuống hàm điều quân gốc */
+.dcls-minimap-compass-overlay {
+  grid-row: 2;
+  grid-column: 1;
+  position: relative;
+  align-self: stretch;
+  justify-self: stretch;
+  pointer-events: none !important;
+  z-index: 2;
+  box-shadow: inset 0 0 18px rgba(6, 12, 18, 0.62);
+}
+
+.dcls-minimap-compass-overlay::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border: 1px dashed rgba(212, 175, 55, 0.28);
+  border-radius: 6px;
+  pointer-events: none;
+}
+
+.dcls-compass-cardinal {
+  position: absolute;
+  padding: 1px 4px;
+  border-radius: 3px;
+  background: rgba(8, 12, 18, 0.72);
+  border: 1px solid rgba(212, 175, 55, 0.34);
+  color: #F5D77F;
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: 0.54rem;
+  font-weight: var(--weight-bold, 700);
+  line-height: 1;
+  letter-spacing: 0.04em;
+  pointer-events: none;
+}
+
+.dcls-compass-cardinal--n {
+  top: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #FCA5A5;
+  border-color: rgba(242, 184, 178, 0.48);
+}
+
+.dcls-compass-cardinal--s {
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.dcls-compass-cardinal--w {
+  left: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.dcls-compass-cardinal--e {
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+#tactical-minimap-panel .minimap-legend {
+  grid-row: 3;
+  grid-column: 1;
+  padding: 4px 6px;
+  background: var(--sb3d-card-surface);
+  border-top: 1px solid var(--sb3d-border-hairline);
+  color: var(--sb3d-text-sub);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.6rem;
+  font-weight: var(--weight-medium, 500);
+}
+
+/* Khi người chơi thu gọn Radar La Bàn: chỉ giữ thanh tiêu đề + tọa độ X/Z trực tiếp */
+#tactical-minimap-panel.dcls-minimap-collapsed #minimap-canvas,
+#tactical-minimap-panel.dcls-minimap-collapsed .minimap-legend,
+#tactical-minimap-panel.dcls-minimap-collapsed .dcls-minimap-compass-overlay {
+  display: none;
+}
+
+#tactical-minimap-panel.dcls-minimap-collapsed .minimap-header {
+  border-bottom: 0;
+}
+
+/* ==========================================================================
+   7. CẨM NANG NHIỆM VỤ QUÂN CƠ (#quest-overlay-box) — T0745–T0747
+   Nâng cấp giao diện sớ quân cơ kèm nút Thu gọn / Mở rộng tiện lợi (`[Phím J]`),
+   huy hiệu báo tin mới khi đang thu gọn và thanh cuộn chuẩn Modern Web.
+   ========================================================================== */
+#quest-overlay-box.tactical-quest-overlay {
+  top: calc(max(0px, var(--sat, 0px)) + 60px);
+  left: max(var(--space-3, 12px), var(--sal, 0px));
+  width: min(380px, calc(100vw - 24px));
+  max-width: min(380px, calc(100vw - 24px));
+  max-height: min(34dvh, 290px);
+  padding: 12px 14px;
+  background: var(--sb3d-panel-glass);
+  border: 1px solid var(--sb3d-border-gold);
+  border-left: 4px solid var(--dcls-gold, #D4AF37);
+  border-radius: var(--radius-sm, 10px);
+  box-shadow:
+    inset 0 1px 0 var(--sb3d-top-specular),
+    var(--dcls-shadow-md, 0 8px 24px rgba(0, 0, 0, 0.56));
+  backdrop-filter: blur(var(--blur-md, 12px)) saturate(140%);
+  -webkit-backdrop-filter: blur(var(--blur-md, 12px)) saturate(140%);
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--sb3d-scroll-thumb) var(--sb3d-scroll-track);
+  transition:
+    background-color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    border-color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    box-shadow var(--duration-normal, 250ms) var(--ease-standard, ease),
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+/* Trạng thái Thu Gọn (Pill Quân Lệnh Gọn Nhẹ Không Che Tầm Nhìn Chiến Trường) */
+#quest-overlay-box.tactical-quest-overlay.collapsed {
+  width: auto;
+  max-width: min(340px, calc(100vw - 24px));
+  padding: 6px 8px 6px 12px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1.5px solid var(--sb3d-border-gold);
+  background: var(--sb3d-panel-elevated);
+  box-shadow:
+    inset 0 1px 0 var(--sb3d-top-specular),
+    var(--dcls-shadow-md, 0 6px 20px rgba(0, 0, 0, 0.55));
+  overflow: hidden;
+}
+
+#quest-overlay-box.tactical-quest-overlay.collapsed:hover {
+  border-color: var(--sb3d-border-strong);
+  box-shadow:
+    inset 0 1px 0 var(--sb3d-top-specular),
+    var(--dcls-shadow-gold, 0 8px 26px rgba(212, 175, 55, 0.26));
+  transform: translateY(-1px);
+}
+
+/* Chấm vàng thông báo khi có chỉ thị trận đánh mới lúc thẻ đang thu gọn */
+#quest-overlay-box.tactical-quest-overlay.collapsed[data-quest-unread="true"] {
+  border-color: var(--dcls-gold-bright, #F5D77F);
+  box-shadow:
+    0 0 0 2px var(--dcls-gold-soft, rgba(212, 175, 55, 0.24)),
+    var(--dcls-shadow-gold, 0 8px 28px rgba(212, 175, 55, 0.28));
+}
+
+#quest-overlay-box .quest-header-row {
+  gap: var(--space-2, 8px);
+  margin-bottom: 8px;
+}
+
+#quest-overlay-box.collapsed .quest-header-row {
+  margin-bottom: 0;
+}
+
+#quest-overlay-box .quest-tag {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-bold, 700);
+  color: var(--sb3d-text-accent);
+  letter-spacing: 0.05em;
+  min-width: 0;
+}
+
+#quest-header-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dcls-quest-unread-dot {
+  display: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--dcls-gold-bright, #F5D77F);
+  box-shadow: 0 0 8px rgba(245, 215, 127, 0.85);
+  flex-shrink: 0;
+}
+
+#quest-overlay-box.collapsed[data-quest-unread="true"] .dcls-quest-unread-dot {
+  display: inline-block;
+}
+
+#quest-overlay-box .phase-badge-3d {
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.65rem;
+  font-weight: var(--weight-semibold, 600);
+  background: var(--dcls-vermilion, #8E2424);
+  color: var(--dcls-text-on-vermilion, #FFFDF9);
+  border: 1px solid var(--sb3d-border-gold);
+  border-radius: var(--radius-pill, 9999px);
+  padding: 2px 8px;
+  white-space: nowrap;
+}
+
+/* Nút Thu gọn / Mở rộng nâng cấp (#btn-quest-toggle) — T0746 */
+#btn-quest-toggle.btn-quest-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-inline-size: 30px;
+  min-block-size: 28px;
+  padding: 4px 9px;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid var(--sb3d-border-gold);
+  background: var(--dcls-gold-soft, rgba(212, 175, 55, 0.14));
+  color: var(--sb3d-text-accent);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.68rem;
+  font-weight: var(--weight-bold, 700);
+  line-height: 1;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+#btn-quest-toggle.btn-quest-toggle:hover {
+  background: var(--dcls-gold, #D4AF37);
+  border-color: var(--dcls-gold-bright, #F5D77F);
+  color: var(--dcls-text-on-gold, #1A1109);
+}
+
+#btn-quest-toggle.btn-quest-toggle:active {
+  transform: scale(0.96);
+}
+
+#btn-quest-toggle .dcls-quest-chevron {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+  transition: transform var(--duration-normal, 250ms) var(--ease-standard, ease);
+}
+
+#quest-overlay-box:not(.collapsed) #btn-quest-toggle .dcls-quest-chevron {
+  transform: rotate(180deg);
+}
+
+#quest-overlay-box .quest-content-text {
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  color: var(--sb3d-text-main);
+  text-wrap: pretty;
+}
+
+#quest-overlay-box .quest-content-text b,
+#quest-overlay-box .quest-content-text strong {
+  color: var(--sb3d-text-accent);
+  font-weight: var(--weight-bold, 700);
+}
+
+#quest-overlay-box .quest-controls-hint {
+  margin-top: var(--space-2, 8px);
+  padding-top: 7px;
+  border-top: 1px dashed var(--sb3d-border-default);
+  font-size: 0.7rem;
+  line-height: 1.4;
+  color: var(--sb3d-text-sub);
+}
+
+/* ==========================================================================
+   8. THANH TUYỆT KỸ & LỚP PHỦ HỒI CHIÊU (#hero-skills-dock & #cd-overlay-1..4) — T0748–T0749
+   Khôi phục hiển thị `#cd-overlay-1..4` khi kỹ năng đang `.on-cd` (chiến dịch
+   Như Nguyệt 1077) đồng thời giữ ẩn tuyệt đối khi chiêu sẵn sàng (0s).
+   ========================================================================== */
+#hero-skills-dock .tactical-points-pill {
+  background: var(--sb3d-panel-elevated);
+  border: 1px solid var(--sb3d-border-gold);
+  border-radius: var(--radius-pill, 9999px);
+  padding: 3px 14px;
+  color: var(--sb3d-text-accent);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-xs, 0.75rem);
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.45));
+}
+
+#val-muu-luoc {
+  display: inline-block;
+  min-inline-size: 9ch;
+  text-align: right;
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+}
+
+#hero-skills-dock .btn-hero-skill {
+  position: relative;
+  overflow: hidden; /* Gói gọn màn rèm cooldown bên trong bo góc nút */
+  background: var(--sb3d-panel-elevated);
+  border: 1.5px solid var(--sb3d-border-gold);
+  border-radius: var(--radius-sm, 10px);
+  padding: 7px 12px;
+  color: var(--sb3d-text-main);
+  box-shadow:
+    inset 0 1px 0 var(--sb3d-top-specular),
+    var(--dcls-shadow-md, 0 6px 20px rgba(0, 0, 0, 0.5));
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+/* Cho phép tooltip `.skill-desc` hiển thị khi không bị che bởi rèm hồi chiêu */
+#hero-skills-dock .btn-hero-skill:not(.on-cd) {
+  overflow: visible;
+}
+
+#hero-skills-dock .btn-hero-skill:hover:not(.on-cd):not(:disabled) {
+  transform: translateY(-2px);
+  border-color: var(--sb3d-border-strong);
+  background: var(--sb3d-card-surface-hover);
+  box-shadow: var(--dcls-shadow-gold, 0 8px 26px rgba(212, 175, 55, 0.28));
+}
+
+#hero-skills-dock .skill-name {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  color: var(--sb3d-text-accent);
+}
+
+#hero-skills-dock .skill-hotkey {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  background: var(--sb3d-inset-surface);
+  color: var(--sb3d-text-accent);
+  border-color: var(--sb3d-border-gold);
+}
+
+#hero-skills-dock .skill-desc {
+  background: var(--sb3d-panel-elevated);
+  border: 1px solid var(--sb3d-border-gold);
+  color: var(--sb3d-text-main);
+  box-shadow: var(--dcls-shadow-md, 0 8px 24px rgba(0, 0, 0, 0.65));
+}
+
+/* Mặc định khi chiêu sẵn sàng: ẩn hoàn toàn #cd-overlay-1..4 */
+#cd-overlay-1,
+#cd-overlay-2,
+#cd-overlay-3,
+#cd-overlay-4 {
+  display: none !important;
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  top: auto;
+  width: 100%;
+  border-radius: inherit;
+  background:
+    linear-gradient(180deg, rgba(142, 36, 36, 0.78) 0%, rgba(15, 11, 9, 0.90) 100%);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  color: #FFFDF9;
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  font-size: var(--text-sm, 0.875rem);
+  font-weight: var(--weight-extrabold, 800);
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85);
+  pointer-events: none !important;
+  align-items: center;
+  justify-content: center;
+  transition: height 100ms linear;
+}
+
+/* Khi nút có class `.on-cd` (đang đếm ngược hồi chiêu): hiển thị rõ nét số giây */
+#hero-skills-dock .btn-hero-skill.on-cd {
+  border-color: var(--sb3d-border-default) !important;
+  cursor: not-allowed !important;
+}
+
+#hero-skills-dock .btn-hero-skill.on-cd #cd-overlay-1,
+#hero-skills-dock .btn-hero-skill.on-cd #cd-overlay-2,
+#hero-skills-dock .btn-hero-skill.on-cd #cd-overlay-3,
+#hero-skills-dock .btn-hero-skill.on-cd #cd-overlay-4 {
+  display: flex !important;
+}
+
+/* ==========================================================================
+   9. CHIẾU CHỈ HƯỚNG DẪN TRẬN BẠCH ĐẰNG (#bachdang-guide-overlay) — T0750–T0751
+   ========================================================================== */
+#bachdang-guide-overlay.battle-guide-overlay {
+  background: var(--dcls-backdrop, rgba(8, 5, 3, 0.78));
+  backdrop-filter: blur(var(--blur-md, 12px));
+  -webkit-backdrop-filter: blur(var(--blur-md, 12px));
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--sb3d-scroll-thumb) var(--sb3d-scroll-track);
+}
+
+#bachdang-guide-overlay .battle-guide-card {
+  position: relative;
+  width: min(680px, 100%);
+  padding: clamp(22px, 3.6vw, 36px);
+  background: var(--sb3d-lobby-shell-bg);
+  border: 2px solid var(--sb3d-border-gold);
+  border-radius: var(--radius-lg, 20px);
+  color: var(--sb3d-text-main);
+  box-shadow:
+    inset 0 1px 0 var(--sb3d-top-specular),
+    var(--dcls-shadow-lg, 0 18px 48px rgba(0, 0, 0, 0.72)),
+    var(--dcls-shadow-gold, 0 8px 28px rgba(212, 175, 55, 0.22));
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--sb3d-scroll-thumb) var(--sb3d-scroll-track);
+}
+
+#bachdang-guide-overlay .battle-guide-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  inset-inline: 24px;
+  height: 3px;
+  border-radius: 0 0 4px 4px;
+  background: linear-gradient(90deg, transparent, var(--dcls-gold, #D4AF37), var(--dcls-gold-bright, #F5D77F), var(--dcls-gold, #D4AF37), transparent);
+}
+
+#bachdang-guide-overlay #bachdang-guide-title {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: var(--text-2xl, clamp(1.35rem, 2.2vw + 0.4rem, 1.75rem));
+  font-weight: var(--weight-extrabold, 800);
+  color: var(--sb3d-text-accent);
+  letter-spacing: 0.02em;
+  line-height: var(--leading-tight, 1.25);
+  margin-bottom: var(--space-4, 16px);
+}
+
+#bachdang-guide-overlay .battle-guide-card p {
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-sm, 0.875rem);
+  line-height: var(--leading-normal, 1.6);
+  color: var(--sb3d-text-main);
+  margin: 10px 0;
+  text-wrap: pretty;
+}
+
+#bachdang-guide-overlay .battle-guide-card kbd {
+  display: inline-block;
+  min-inline-size: 1.75em;
+  padding: 2px 7px;
+  text-align: center;
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  font-size: 0.78rem;
+  font-weight: var(--weight-bold, 700);
+  color: var(--sb3d-text-accent);
+  background: var(--sb3d-inset-surface);
+  border: 1px solid var(--sb3d-border-gold);
+  border-bottom-width: 2px;
+  border-radius: 5px;
+}
+
+#bachdang-guide-overlay .battle-guide-continue {
+  min-block-size: 48px;
+  margin-top: var(--space-5, 20px);
+  padding: 13px 22px;
+  border-radius: var(--radius-sm, 10px);
+  border: 1.5px solid var(--dcls-gold, #D4AF37);
+  background: var(--sb3d-vermilion-cta-bg);
+  color: var(--sb3d-vermilion-cta-fg);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: var(--text-base, 1rem);
+  font-weight: var(--weight-extrabold, 800);
+  letter-spacing: 0.03em;
+  box-shadow: var(--dcls-shadow-gold, 0 8px 28px rgba(212, 175, 55, 0.22));
+  touch-action: manipulation;
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+#bachdang-guide-overlay .battle-guide-continue:hover {
+  transform: translateY(-2px);
+  background: var(--sb3d-vermilion-cta-hover);
+  border-color: var(--dcls-gold-bright, #F5D77F);
+}
+
+#bachdang-guide-overlay .battle-guide-continue:active {
+  transform: translateY(0) scale(0.99);
+}
+
+/* ==========================================================================
+   10. SẢNH KHỞI CHIẾN 3D (#lobby-3d-modal) — T0752–T0754
+   Nâng tầm thẩm mỹ Đại Bản Doanh Thủy Chiến Hoàng Kim / Trúc Thư Giấy Điệp.
+   Chuẩn hóa 100% inline styles màu xanh lá gắt ở `#campaign-card-2` sang Ngọc Bích.
+   ========================================================================== */
+#lobby-3d-modal.lobby-3d-modal {
+  padding:
+    calc(var(--sat, 0px) + var(--space-5, 20px))
+    max(var(--space-4, 16px), var(--sar, 0px))
+    calc(var(--sab, 0px) + var(--space-5, 20px))
+    max(var(--space-4, 16px), var(--sal, 0px));
+  background: var(--sb3d-lobby-backdrop);
+  backdrop-filter: blur(var(--blur-sm, 8px));
+  -webkit-backdrop-filter: blur(var(--blur-sm, 8px));
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--sb3d-scroll-thumb) var(--sb3d-scroll-track);
+  transition:
+    opacity var(--duration-slow, 380ms) var(--ease-standard, ease),
+    visibility var(--duration-slow, 380ms) var(--ease-standard, ease);
+}
+
+#lobby-3d-modal.lobby-3d-modal.hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none !important;
+}
+
+#lobby-3d-modal .lobby-hero-card {
+  max-width: 900px;
+  width: min(900px, 100%);
+  margin-block: auto;
+  padding: clamp(24px, 3.8vw, 42px) clamp(20px, 4vw, 44px);
+  background: var(--sb3d-lobby-shell-bg);
+  border: 1.5px solid var(--sb3d-border-strong);
+  border-radius: var(--radius-lg, 20px);
+  box-shadow:
+    inset 0 1px 0 var(--sb3d-top-specular),
+    inset 0 0 0 1px var(--sb3d-border-hairline),
+    var(--dcls-shadow-lg, 0 18px 48px rgba(0, 0, 0, 0.72)),
+    var(--dcls-shadow-gold, 0 8px 28px rgba(212, 175, 55, 0.22));
+}
+
+#lobby-3d-modal .lobby-hero-card::before {
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--dcls-vermilion, #8E2424) 18%,
+    var(--dcls-gold, #D4AF37) 50%,
+    var(--dcls-vermilion, #8E2424) 82%,
+    transparent 100%
+  );
+}
+
+/* Hoa văn góc viền Đông Sơn trang nhã */
+#lobby-3d-modal .lobby-hero-card::after {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px solid var(--sb3d-border-hairline);
+  border-radius: calc(var(--radius-lg, 20px) - 6px);
+  pointer-events: none;
+}
+
+#lobby-3d-modal .lobby-sub-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 16px;
+  margin-bottom: var(--space-3, 12px);
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: var(--text-xs, 0.75rem);
+  font-weight: var(--weight-bold, 700);
+  letter-spacing: var(--tracking-royal, 0.1em);
+  color: var(--dcls-text-on-vermilion, #FFFDF9);
+  background: linear-gradient(135deg, var(--dcls-vermilion, #8E2424) 0%, #681717 100%);
+  border: 1px solid var(--dcls-gold, #D4AF37);
+  border-radius: var(--radius-pill, 9999px);
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.35));
+}
+
+#lobby-3d-modal .lobby-main-title {
+  font-family: var(--font-display, 'Playfair Display', 'Noto Serif', Georgia, serif);
+  font-size: clamp(1.65rem, 3.1vw + 0.45rem, 2.5rem);
+  font-weight: var(--weight-black, 900);
+  line-height: 1.18;
+  letter-spacing: 0.03em;
+  background: var(--sb3d-title-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: none;
+  margin-bottom: var(--space-3, 12px);
+}
+
+#lobby-3d-modal .lobby-quote {
+  max-width: 64ch;
+  margin: 0 auto var(--space-6, 24px);
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: var(--text-sm, 0.875rem);
+  line-height: var(--leading-relaxed, 1.75);
+  color: var(--sb3d-text-sub);
+  text-wrap: pretty;
+}
+
+/* Lưới 2 Thẻ Chiến Dịch (Bạch Đằng 938 & Như Nguyệt 1077) */
+#lobby-3d-modal .campaign-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5, 20px);
+  margin-bottom: var(--space-6, 24px);
+  position: relative;
+  z-index: 1;
+}
+
+#lobby-3d-modal .campaign-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: var(--space-5, 20px);
+  background: var(--sb3d-lobby-card-bg);
+  border: 1.5px solid var(--sb3d-border-gold);
+  border-radius: var(--radius-md, 14px);
+  box-shadow:
+    inset 0 1px 0 var(--sb3d-top-specular),
+    var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.35));
+  transition:
+    transform var(--duration-normal, 250ms) var(--ease-standard, ease),
+    border-color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    background-color var(--duration-normal, 250ms) var(--ease-standard, ease),
+    box-shadow var(--duration-normal, 250ms) var(--ease-standard, ease);
+}
+
+#lobby-3d-modal .campaign-card.active-stage {
+  border-color: var(--sb3d-border-strong);
+  box-shadow:
+    inset 0 1px 0 var(--sb3d-top-specular),
+    var(--dcls-shadow-md, 0 8px 24px rgba(0, 0, 0, 0.42));
+}
+
+#lobby-3d-modal .campaign-card:not(.locked):hover {
+  transform: translateY(-3px);
+  background: var(--sb3d-lobby-card-hover);
+  border-color: var(--dcls-gold-bright, #F5D77F);
+  box-shadow:
+    inset 0 1px 0 var(--sb3d-top-specular),
+    var(--dcls-shadow-gold, 0 8px 28px rgba(212, 175, 55, 0.26));
+}
+
+/* Chiến Dịch 2 (#campaign-card-2): Chuẩn hóa inline style xanh lá sang Ngọc Bích */
+#lobby-3d-modal #campaign-card-2 {
+  border-color: var(--sb3d-jade-border) !important;
+  box-shadow:
+    inset 0 1px 0 var(--sb3d-top-specular),
+    0 8px 24px var(--sb3d-jade-glow) !important;
+}
+
+#lobby-3d-modal #campaign-card-2:not(.locked):hover {
+  border-color: var(--sb3d-jade-border-strong) !important;
+  box-shadow:
+    inset 0 1px 0 var(--sb3d-top-specular),
+    0 12px 32px var(--sb3d-jade-glow) !important;
+}
+
+#lobby-3d-modal .card-top-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+  padding: 3px 10px;
+  margin-bottom: var(--space-2, 8px);
+  border-radius: var(--radius-pill, 9999px);
+  background: var(--dcls-gold-soft, rgba(212, 175, 55, 0.14));
+  border: 1px solid var(--sb3d-border-default);
+  color: var(--sb3d-text-accent);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.6875rem;
+  font-weight: var(--weight-bold, 700);
+  letter-spacing: 0.05em;
+}
+
+#lobby-3d-modal #campaign-2-tag {
+  background: var(--dcls-jade-soft, rgba(31, 122, 107, 0.16));
+  border-color: var(--sb3d-jade-border);
+  color: var(--sb3d-jade-accent) !important;
+}
+
+#lobby-3d-modal .card-title {
+  font-family: var(--font-editorial, 'Noto Serif', Georgia, serif);
+  font-size: var(--text-lg, 1.125rem);
+  font-weight: var(--weight-extrabold, 800);
+  line-height: var(--leading-snug, 1.375);
+  color: var(--sb3d-text-accent);
+  margin-bottom: var(--space-2, 8px);
+}
+
+#lobby-3d-modal #campaign-card-2 .card-title {
+  color: var(--sb3d-jade-accent) !important;
+}
+
+/* Dải thẻ thông tin niên đại - danh tướng do sa-ban-3d-hud.js bổ sung tinh tế */
+.dcls-campaign-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: var(--space-3, 12px);
+}
+
+.dcls-campaign-meta-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 5px;
+  background: var(--sb3d-inset-surface);
+  border: 1px solid var(--sb3d-border-hairline);
+  color: var(--sb3d-text-sub);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.6875rem;
+  font-weight: var(--weight-medium, 500);
+  font-variant-numeric: tabular-nums;
+}
+
+#lobby-3d-modal .card-desc {
+  flex: 1 1 auto;
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.84rem;
+  line-height: var(--leading-normal, 1.6);
+  color: var(--sb3d-text-main);
+  margin-bottom: var(--space-4, 16px);
+  text-wrap: pretty;
+}
+
+/* Nút Khởi Chiến (.btn-enter-campaign) — Loại bỏ `transition: all` gốc */
+#lobby-3d-modal .btn-enter-campaign {
+  min-block-size: 44px;
+  padding: 11px 18px;
+  border-radius: var(--radius-xs, 6px);
+  border: 1px solid var(--dcls-gold, #D4AF37);
+  background: var(--sb3d-vermilion-cta-bg);
+  color: var(--sb3d-vermilion-cta-fg);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.85rem;
+  font-weight: var(--weight-bold, 700);
+  letter-spacing: 0.03em;
+  touch-action: manipulation;
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.4));
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+#lobby-3d-modal .btn-enter-campaign:hover:not(:disabled) {
+  transform: translateY(-1px);
+  background: var(--sb3d-vermilion-cta-hover);
+  border-color: var(--dcls-gold-bright, #F5D77F);
+  color: var(--sb3d-vermilion-cta-fg);
+  box-shadow: var(--dcls-shadow-gold, 0 6px 22px rgba(212, 175, 55, 0.28));
+}
+
+#lobby-3d-modal #btn-enter-campaign-2 {
+  background: var(--sb3d-jade-cta-bg) !important;
+  border: 1px solid var(--sb3d-jade-border-strong) !important;
+  color: var(--sb3d-jade-cta-fg) !important;
+  box-shadow: 0 4px 14px var(--sb3d-jade-glow) !important;
+}
+
+#lobby-3d-modal #btn-enter-campaign-2:hover:not(:disabled) {
+  background: var(--sb3d-jade-cta-hover) !important;
+  border-color: var(--dcls-gold, #D4AF37) !important;
+}
+
+/* Hàng Nút Phụ Sảnh Chờ (.lobby-aux-actions & .btn-lobby-aux) */
+#lobby-3d-modal .lobby-aux-actions {
+  position: relative;
+  z-index: 1;
+  flex-wrap: wrap;
+  gap: var(--space-3, 12px);
+  padding-top: var(--space-5, 20px);
+  border-top: 1px solid var(--sb3d-border-default);
+}
+
+#lobby-3d-modal .btn-lobby-aux {
+  min-block-size: 44px;
+  padding: 10px 18px;
+  border-radius: var(--radius-xs, 6px);
+  border: 1px solid var(--sb3d-border-gold);
+  background: var(--sb3d-btn-bg);
+  color: var(--sb3d-text-main);
+  font-family: var(--font-ui, 'Be Vietnam Pro', sans-serif);
+  font-size: 0.85rem;
+  font-weight: var(--weight-semibold, 600);
+  touch-action: manipulation;
+  transition:
+    transform var(--duration-fast, 150ms) var(--ease-standard, ease),
+    background-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    border-color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    color var(--duration-fast, 150ms) var(--ease-standard, ease),
+    box-shadow var(--duration-fast, 150ms) var(--ease-standard, ease);
+}
+
+#lobby-3d-modal .btn-lobby-aux:hover {
+  transform: translateY(-2px);
+  background: var(--sb3d-btn-hover-bg);
+  border-color: var(--sb3d-border-strong);
+  color: var(--sb3d-text-accent);
+  box-shadow: var(--dcls-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.35));
+}
+
+/* ==========================================================================
+   11. THANH CUỘN TIÊU CHUẨN & FALLBACK WEBKIT AN TOÀN (T0755)
+   Không bao giờ animate `scrollbar-color`; bọc toàn bộ `::-webkit-scrollbar`
+   trong `@supports not (scrollbar-color: auto)` theo chuẩn Modern Web Guidance.
+   ========================================================================== */
+@supports not (scrollbar-color: auto) {
+  #lobby-3d-modal,
+  #quest-overlay-box,
+  #bachdang-guide-overlay,
+  #bachdang-guide-overlay .battle-guide-card {
+    scrollbar-width: auto;
+  }
+
+  #lobby-3d-modal::-webkit-scrollbar,
+  #quest-overlay-box::-webkit-scrollbar,
+  #bachdang-guide-overlay::-webkit-scrollbar,
+  #bachdang-guide-overlay .battle-guide-card::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  #lobby-3d-modal::-webkit-scrollbar-thumb,
+  #quest-overlay-box::-webkit-scrollbar-thumb,
+  #bachdang-guide-overlay::-webkit-scrollbar-thumb,
+  #bachdang-guide-overlay .battle-guide-card::-webkit-scrollbar-thumb {
+    background: var(--sb3d-scroll-thumb);
+    border-radius: 9999px;
+  }
+
+  #lobby-3d-modal::-webkit-scrollbar-track,
+  #quest-overlay-box::-webkit-scrollbar-track,
+  #bachdang-guide-overlay::-webkit-scrollbar-track,
+  #bachdang-guide-overlay .battle-guide-card::-webkit-scrollbar-track {
+    background: var(--sb3d-scroll-track);
+  }
+}
+
+/* ==========================================================================
+   12. RESPONSIVE BREAKPOINTS, COARSE TOUCH 44PX & REDUCED MOTION (T0756)
+   ========================================================================== */
+@media (max-width: 1180px) {
+  .stat-card-3d {
+    min-inline-size: 88px;
+    padding: 4px 7px;
+  }
+
+  .stat-icon {
+    width: 20px;
+    height: 20px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 760px) {
+  #tactical-minimap-panel {
+    top: auto;
+    bottom: calc(var(--sab, 0px) + 96px);
+    right: max(10px, var(--sar, 0px));
+    width: 148px;
+  }
+
+  #tactical-minimap-panel #minimap-canvas {
+    height: 104px;
+  }
+
+  #quest-overlay-box.tactical-quest-overlay {
+    top: calc(var(--sat, 0px) + 58px);
+    left: max(8px, var(--sal, 0px));
+    width: min(340px, calc(100vw - 16px));
+    max-width: calc(100vw - 16px);
+  }
+
+  #lobby-3d-modal .campaign-cards-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-3, 12px);
+  }
+
+  #lobby-3d-modal .lobby-hero-card {
+    padding: 20px 16px;
+  }
+}
+
+/* Màn hình cảm ứng (`pointer: coarse`): Mọi nút bấm đạt chuẩn >= 44x44px,
+   dùng `touch-action: manipulation` cho nút đơn, bảo toàn `touch-action: none`
+   trên `#webgl-canvas` và các phím giữ bắn liên thanh `.battle-ability-button` */
+@media (pointer: coarse) {
+  .top-hud button,
+  .top-hud a,
+  .btn-hud-tool,
+  .btn-cam-mode,
+  .tactical-actions-bar .btn-tactical-order,
+  #btn-quest-toggle.btn-quest-toggle,
+  .dcls-minimap-toggle-btn,
+  #hero-skills-dock .btn-hero-skill,
+  #bachdang-guide-overlay .battle-guide-continue,
+  #lobby-3d-modal .btn-enter-campaign,
+  #lobby-3d-modal .btn-lobby-aux {
+    min-block-size: var(--dcls-touch-target, 44px);
+    min-inline-size: var(--dcls-touch-target, 44px);
+    touch-action: manipulation;
+  }
+}
+
+/* Tôn trọng tối đa cài đặt Giảm Chuyển Động của Hệ điều hành & Game Runtime */
+@media (prefers-reduced-motion: reduce) {
+  .stat-card-3d,
+  .btn-hud-tool,
+  .btn-cam-mode,
+  .tactical-actions-bar .btn-tactical-order,
+  #tactical-minimap-panel,
+  .dcls-minimap-toggle-btn svg,
+  #quest-overlay-box.tactical-quest-overlay,
+  #btn-quest-toggle .dcls-quest-chevron,
+  #hero-skills-dock .btn-hero-skill,
+  #cd-overlay-1,
+  #cd-overlay-2,
+  #cd-overlay-3,
+  #cd-overlay-4,
+  #bachdang-guide-overlay .battle-guide-continue,
+  #lobby-3d-modal.lobby-3d-modal,
+  #lobby-3d-modal .campaign-card,
+  #lobby-3d-modal .btn-enter-campaign,
+  #lobby-3d-modal .btn-lobby-aux {
+    transition-duration: 0.01ms !important;
+  }
+
+  .stat-card-3d:hover,
+  .btn-hud-tool:hover:not(:disabled),
+  #quest-overlay-box.tactical-quest-overlay.collapsed:hover,
+  #hero-skills-dock .btn-hero-skill:hover:not(.on-cd):not(:disabled),
+  #bachdang-guide-overlay .battle-guide-continue:hover,
+  #lobby-3d-modal .campaign-card:not(.locked):hover,
+  #lobby-3d-modal .btn-enter-campaign:hover:not(:disabled),
+  #lobby-3d-modal .btn-lobby-aux:hover {
+    transform: none !important;
+  }
+}
+
+html.hg-reduced-motion .stat-card-3d:hover,
+html.hg-reduced-motion .btn-hud-tool:hover:not(:disabled),
+html.hg-reduced-motion #quest-overlay-box.tactical-quest-overlay.collapsed:hover,
+html.hg-reduced-motion #hero-skills-dock .btn-hero-skill:hover:not(.on-cd):not(:disabled),
+html.hg-reduced-motion #lobby-3d-modal .campaign-card:not(.locked):hover,
+html.hg-reduced-motion #lobby-3d-modal .btn-lobby-aux:hover {
+  transform: none !important;
+}
