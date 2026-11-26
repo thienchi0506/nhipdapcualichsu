@@ -1,0 +1,579 @@
+/**
+ * ============================================================================
+ * DẤU CHÂN LỊCH SỬ — NASA & SMITHSONIAN 3D INTERACTIVE OBSERVATORY STAGE CSS
+ * File        : ui-system/nasa-3d-stage.css
+ * Division    : Mục Chính 2 — Quản lý bởi Tổng Công Trình Sư LEAD-02
+ * Agents      : A11–A20 (Gói công việc T0211–T0420)
+ * Skills Used : 3d-orbit-inspect-demo, hover-particle-dissolve,
+ *               3d-metal-material, interactive-topography, frontend-design
+ * Scope       : 7 Trang Phi Sa Bàn (index, dang-nhap, trang-chinh,
+ *               tang-thu-cac, thao-truong, quan-anh-hoi, video-phat)
+ * ============================================================================
+ */
+
+:root {
+  --nasa-day-bg: #F3F6FA;
+  --nasa-day-surface: #FFFFFF;
+  --nasa-day-surface-alt: #EDF2F8;
+  --nasa-day-ink: #0B132B;
+  --nasa-day-ink-2: #1E293B;
+  --nasa-day-ink-muted: #475569;
+  --nasa-day-border: rgba(15, 23, 42, 0.12);
+  --nasa-day-border-strong: rgba(2, 132, 199, 0.32);
+
+  --nasa-space-deep: #071120;
+  --nasa-space-mid: #0E2240;
+  --nasa-space-glow: #1B3B6B;
+  --nasa-cyan: #0EA5E9;
+  --nasa-cyan-bright: #38BDF8;
+  --nasa-gold: #F59E0B;
+  --nasa-gold-bright: #FBBF24;
+  --nasa-vermilion: #E11D48;
+  --nasa-emerald: #10B981;
+}
+
+/* ==========================================================================
+   1. NASA MISSION TELEMETRY RIBBON (THANH THÔNG SỐ ĐÀI QUAN SÁT ĐẦU TRANG)
+   ========================================================================== */
+.dcls-nasa-telemetry-ribbon {
+  position: relative;
+  z-index: 810;
+  width: 100%;
+  background: linear-gradient(90deg, #071120 0%, #0E2240 50%, #071120 100%);
+  color: #E2E8F0;
+  border-bottom: 1px solid rgba(56, 189, 248, 0.28);
+  font-family: var(--font-mono, "JetBrains Mono", monospace);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 6px clamp(12px, 3vw, 32px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-variant-numeric: tabular-nums;
+  box-shadow: 0 2px 12px rgba(7, 17, 32, 0.18);
+}
+
+.dcls-nasa-telemetry-ribbon__left,
+.dcls-nasa-telemetry-ribbon__right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.dcls-nasa-telemetry-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(14, 165, 233, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  color: #7DD3FC;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.dcls-nasa-telemetry-pill__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #10B981;
+  box-shadow: 0 0 8px #10B981;
+}
+
+.dcls-nasa-telemetry-stat {
+  color: #CBD5E1;
+  white-space: nowrap;
+}
+
+.dcls-nasa-telemetry-stat strong {
+  color: #FBBF24;
+  font-weight: 700;
+}
+
+.dcls-nasa-telemetry-btn {
+  appearance: none;
+  cursor: pointer;
+  background: rgba(245, 158, 11, 0.16);
+  color: #FDE68A;
+  border: 1px solid rgba(251, 191, 36, 0.45);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-family: var(--font-ui, "Be Vietnam Pro", sans-serif);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.dcls-nasa-telemetry-btn:hover {
+  background: rgba(245, 158, 11, 0.28);
+  border-color: #FBBF24;
+  transform: translateY(-1px);
+}
+
+.dcls-nasa-telemetry-btn:focus-visible {
+  outline: 2px solid #38BDF8;
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   2. BUỒNG QUAN SÁT MÔ HÌNH 3D TƯƠNG TÁC (NASA / SMITHSONIAN 3D DECK)
+   ========================================================================== */
+.dcls-nasa-3d-deck {
+  position: relative;
+  z-index: 12;
+  width: min(1440px, calc(100% - clamp(20px, 4vw, 56px)));
+  margin: clamp(14px, 2.2vw, 26px) auto;
+  border-radius: 24px;
+  background:
+    radial-gradient(circle at 74% 46%, rgba(14, 165, 233, 0.24) 0%, rgba(14, 34, 64, 0) 54%),
+    radial-gradient(circle at 22% 18%, rgba(245, 158, 11, 0.16) 0%, rgba(14, 34, 64, 0) 46%),
+    linear-gradient(135deg, #071224 0%, #0D2142 52%, #08152C 100%);
+  color: #F8FAFC;
+  border: 1px solid rgba(56, 189, 248, 0.34);
+  box-shadow:
+    0 24px 60px rgba(7, 17, 32, 0.24),
+    0 0 0 1px rgba(255, 255, 255, 0.06) inset;
+  overflow: hidden;
+  padding: clamp(18px, 2.8vw, 34px);
+}
+
+/* Lưới tọa độ kỹ thuật vũ trụ NASA (Aerospace Blueprint Grid) */
+.dcls-nasa-3d-deck::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, rgba(56, 189, 248, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.07) 1px, transparent 1px);
+  background-size: 36px 36px;
+  mask-image: radial-gradient(ellipse at 65% 50%, rgba(0, 0, 0, 0.95), rgba(0, 0, 0, 0.15) 85%);
+}
+
+.dcls-nasa-3d-deck__grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(300px, 0.92fr) minmax(340px, 1.38fr);
+  gap: clamp(18px, 2.6vw, 32px);
+  align-items: stretch;
+}
+
+/* Cột trái: Thông điệp khoa học - lịch sử & Bảng điều khiển mô hình 3D */
+.dcls-nasa-3d-brief {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.dcls-nasa-3d-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(14, 165, 233, 0.16);
+  border: 1px solid rgba(56, 189, 248, 0.42);
+  color: #7DD3FC;
+  font-family: var(--font-mono, "JetBrains Mono", monospace);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.dcls-nasa-3d-title {
+  margin: 4px 0 0;
+  font-family: var(--font-display, "Playfair Display", serif);
+  font-size: clamp(1.65rem, 2.7vw, 2.55rem);
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  color: #FFFFFF;
+  text-wrap: balance;
+}
+
+.dcls-nasa-3d-title span {
+  background: linear-gradient(90deg, #FDE68A 0%, #38BDF8 55%, #FBBF24 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.dcls-nasa-3d-subtitle {
+  margin: 0;
+  font-family: var(--font-ui, "Be Vietnam Pro", sans-serif);
+  font-size: 0.94rem;
+  line-height: 1.62;
+  color: #CBD5E1;
+  text-wrap: pretty;
+}
+
+/* Bộ chọn 4–6 mô hình 3D tương tác ngay trên sảnh */
+.dcls-nasa-3d-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.dcls-nasa-3d-tab {
+  appearance: none;
+  cursor: pointer;
+  min-height: 40px;
+  padding: 8px 13px;
+  border-radius: 12px;
+  background: rgba(15, 23, 42, 0.68);
+  border: 1px solid rgba(148, 163, 184, 0.26);
+  color: #E2E8F0;
+  font-family: var(--font-ui, "Be Vietnam Pro", sans-serif);
+  font-size: 0.8rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
+}
+
+.dcls-nasa-3d-tab:hover {
+  background: rgba(30, 58, 95, 0.85);
+  border-color: rgba(56, 189, 248, 0.55);
+  transform: translateY(-1px);
+}
+
+.dcls-nasa-3d-tab[aria-selected="true"],
+.dcls-nasa-3d-tab.is-active {
+  background: linear-gradient(135deg, rgba(14, 165, 233, 0.28) 0%, rgba(245, 158, 11, 0.24) 100%);
+  border-color: #38BDF8;
+  color: #FFFFFF;
+  box-shadow: 0 0 18px rgba(14, 165, 233, 0.28);
+}
+
+.dcls-nasa-3d-tab:focus-visible {
+  outline: 2px solid #FBBF24;
+  outline-offset: 2px;
+}
+
+.dcls-nasa-3d-tab__code {
+  font-family: var(--font-mono, "JetBrains Mono", monospace);
+  font-size: 0.7rem;
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #FDE68A;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hộp thông số giải phẫu điểm nóng 3D (Live Telemetry Inspector Card) */
+.dcls-nasa-3d-inspector {
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: rgba(8, 20, 40, 0.78);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.dcls-nasa-3d-inspector__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.dcls-nasa-3d-inspector__tag {
+  font-family: var(--font-mono, "JetBrains Mono", monospace);
+  font-size: 0.7rem;
+  color: #38BDF8;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.dcls-nasa-3d-inspector__era {
+  font-family: var(--font-mono, "JetBrains Mono", monospace);
+  font-size: 0.72rem;
+  color: #FDE68A;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(245, 158, 11, 0.16);
+  border: 1px solid rgba(251, 191, 36, 0.35);
+  font-variant-numeric: tabular-nums;
+}
+
+.dcls-nasa-3d-inspector__title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.dcls-nasa-3d-inspector__desc {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: #CBD5E1;
+}
+
+.dcls-nasa-3d-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  padding-top: 6px;
+  border-top: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.dcls-nasa-3d-metric {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.dcls-nasa-3d-metric__label {
+  font-family: var(--font-mono, "JetBrains Mono", monospace);
+  font-size: 0.65rem;
+  color: #94A3B8;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.dcls-nasa-3d-metric__val {
+  font-family: var(--font-mono, "JetBrains Mono", monospace);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #7DD3FC;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+   3. KHUNG CANVAS 3D TƯƠNG TÁC CHẠM / XOAY / PHÂN RÃ HẠT (RIGHT VIEWPORT)
+   ========================================================================== */
+.dcls-nasa-3d-viewport {
+  position: relative;
+  min-height: clamp(320px, 44vh, 460px);
+  border-radius: 20px;
+  background:
+    radial-gradient(ellipse at 50% 48%, #1D3A64 0%, #0D1F3C 58%, #061020 100%);
+  border: 1px solid rgba(56, 189, 248, 0.38);
+  box-shadow:
+    0 0 40px rgba(14, 165, 233, 0.16) inset,
+    0 14px 34px rgba(3, 8, 18, 0.45);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  user-select: none;
+}
+
+/* Vòng la bàn quỹ đạo trang trí kiểu NASA Eyes */
+.dcls-nasa-3d-viewport::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: min(340px, 74%);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  border: 1px dashed rgba(56, 189, 248, 0.22);
+  pointer-events: none;
+}
+
+.dcls-nasa-3d-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: grab;
+  touch-action: none;
+}
+
+.dcls-nasa-3d-canvas:active {
+  cursor: grabbing;
+}
+
+/* Thanh HUD tọa độ góc trên của khung 3D */
+.dcls-nasa-3d-hud-top {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 14px;
+  pointer-events: none;
+  flex-wrap: wrap;
+}
+
+.dcls-nasa-3d-readout {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(6, 16, 32, 0.78);
+  border: 1px solid rgba(56, 189, 248, 0.32);
+  font-family: var(--font-mono, "JetBrains Mono", monospace);
+  font-size: 0.7rem;
+  color: #7DD3FC;
+  font-variant-numeric: tabular-nums;
+  backdrop-filter: blur(8px);
+}
+
+.dcls-nasa-3d-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  pointer-events: auto;
+  flex-wrap: wrap;
+}
+
+.dcls-nasa-3d-mode-btn {
+  appearance: none;
+  cursor: pointer;
+  min-height: 34px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.82);
+  border: 1px solid rgba(148, 163, 184, 0.32);
+  color: #E2E8F0;
+  font-family: var(--font-ui, "Be Vietnam Pro", sans-serif);
+  font-size: 0.73rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.dcls-nasa-3d-mode-btn:hover {
+  background: rgba(30, 58, 95, 0.92);
+  border-color: #38BDF8;
+}
+
+.dcls-nasa-3d-mode-btn[aria-pressed="true"] {
+  background: rgba(14, 165, 233, 0.28);
+  border-color: #38BDF8;
+  color: #FFFFFF;
+}
+
+.dcls-nasa-3d-mode-btn:focus-visible {
+  outline: 2px solid #FBBF24;
+  outline-offset: 2px;
+}
+
+/* Các nút Điểm nóng giải phẫu 3D (Interactive Hotspots) */
+.dcls-nasa-3d-hotspots {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 14px;
+  background: linear-gradient(to top, rgba(6, 16, 32, 0.88), rgba(6, 16, 32, 0));
+  flex-wrap: wrap;
+}
+
+.dcls-nasa-3d-hotspot-list {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.dcls-nasa-3d-hotspot {
+  appearance: none;
+  cursor: pointer;
+  min-height: 34px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(251, 191, 36, 0.42);
+  color: #FDE68A;
+  font-family: var(--font-ui, "Be Vietnam Pro", sans-serif);
+  font-size: 0.74rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+
+.dcls-nasa-3d-hotspot:hover,
+.dcls-nasa-3d-hotspot.is-active {
+  background: rgba(245, 158, 11, 0.28);
+  border-color: #FBBF24;
+  color: #FFFFFF;
+  transform: translateY(-1px);
+}
+
+.dcls-nasa-3d-hotspot:focus-visible {
+  outline: 2px solid #38BDF8;
+  outline-offset: 2px;
+}
+
+.dcls-nasa-3d-cue {
+  font-family: var(--font-mono, "JetBrains Mono", monospace);
+  font-size: 0.68rem;
+  color: #94A3B8;
+  letter-spacing: 0.05em;
+}
+
+/* Đáp ứng màn hình Tablet & Mobile (390px) không tràn ngang */
+@media (max-width: 980px) {
+  .dcls-nasa-3d-deck__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dcls-nasa-3d-viewport {
+    min-height: 310px;
+  }
+}
+
+@media (max-width: 640px) {
+  .dcls-nasa-telemetry-ribbon {
+    font-size: 0.66rem;
+    padding: 6px 12px;
+  }
+
+  .dcls-nasa-telemetry-stat.hide-mobile {
+    display: none;
+  }
+
+  .dcls-nasa-3d-deck {
+    width: calc(100% - 16px);
+    padding: 14px;
+    border-radius: 18px;
+  }
+
+  .dcls-nasa-3d-metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .dcls-nasa-3d-tab,
+  .dcls-nasa-3d-hotspot,
+  .dcls-nasa-3d-mode-btn {
+    min-height: 44px;
+    touch-action: manipulation;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dcls-nasa-telemetry-btn,
+  .dcls-nasa-3d-tab,
+  .dcls-nasa-3d-mode-btn,
+  .dcls-nasa-3d-hotspot {
+    transition-duration: 0.001s;
+  }
+}

@@ -1,0 +1,227 @@
+/**
+ * ============================================================================
+ * DẤU CHÂN LỊCH SỬ — LUMINOUS NASA & SMITHSONIAN OBSERVATORY ARCHITECTURAL SKIN
+ * File        : ui-system/nasa-observatory-skin.css
+ * Division    : Mục Chính 1, 3, 4, 5 — Quản lý bởi LEAD-01, LEAD-03, LEAD-04, LEAD-05
+ * Agents      : A01–A10, A21–A50 (Gói công việc T0001–T0210 & T0421–T1050)
+ * Purpose     :
+ *   1. Xóa bỏ triệt để nền nâu-đen tối tăm cũ (#140c08, #1a120b, #1E1815) và
+ *      kiến trúc đóng hộp cũ trên toàn bộ 7 trang Phi Sa Bàn.
+ *   2. Thiết lập ngôn ngữ "Luminous NASA Daylight & Aerospace Sapphire Observatory":
+ *      - Chế độ Mặc định (Đài Quan Sát Sáng / truc-thu): Nền Trắng Ngọc Alabaster
+ *        (#F3F6FA) + Lưới kỹ thuật Blueprint mảnh + Thẻ Trắng Tinh Khiết (#FFFFFF)
+ *        + Chữ Xanh Vũ Trụ Sâu (#0B132B) + Điểm nhấn Vàng Thái Dương (#D97706 /
+ *        #F59E0B) & Xanh Telemetry (#0284C7 / #0EA5E9).
+ *      - Chế độ Không Gian Vũ Trụ (dark): Nền Xanh Sapphire Vũ Trụ Sáng Rõ
+ *        (#0B162C -> #132747), tuyệt đối không còn màu nâu tối cũ.
+ * ============================================================================
+ */
+
+/* ==========================================================================
+   1. HỆ BIẾN MÀU ĐÀI QUAN SÁT ÁNH SÁNG NASA (LUMINOUS DAYLIGHT DEFAULT)
+   ========================================================================== */
+:root,
+:root[data-theme="truc-thu"],
+:root[data-theme="light"],
+body.theme-truc-thu {
+  --dcls-bg-canvas: #F3F6FA !important;
+  --dcls-bg-elevated: #FFFFFF !important;
+  --dcls-surface-1: #FFFFFF !important;
+  --dcls-surface-2: #F8FAFC !important;
+  --dcls-surface-3: #EBF1F8 !important;
+  --dcls-surface-glass: rgba(255, 255, 255, 0.88) !important;
+  --dcls-text-primary: #0B132B !important;
+  --dcls-text-secondary: #1E293B !important;
+  --dcls-text-muted: #475569 !important;
+  --dcls-gold: #D97706 !important;
+  --dcls-gold-bright: #F59E0B !important;
+  --dcls-cyan: #0284C7 !important;
+  --dcls-cyan-bright: #0EA5E9 !important;
+  --dcls-vermilion: #E11D48 !important;
+  --dcls-border-subtle: rgba(15, 23, 42, 0.11) !important;
+  --dcls-border-gold: rgba(2, 132, 199, 0.28) !important;
+  --dcls-border-strong: rgba(2, 132, 199, 0.48) !important;
+
+  /* Ghi đè biến cục bộ của các trang cũ sang tông Sáng NASA */
+  --bg: #F3F6FA !important;
+  --paper: #FFFFFF !important;
+  --paper-dark: #EDF2F8 !important;
+  --paper-card: #FFFFFF !important;
+  --ink: #0B132B !important;
+  --ink-light: #1E293B !important;
+  --ink-muted: #475569 !important;
+  --border: #CBD5E1 !important;
+  --border-dark: #94A3B8 !important;
+  --mau-nen-toi: #F3F6FA !important;
+  --mau-go-sam: #FFFFFF !important;
+  --mau-go-nhat: #F8FAFC !important;
+  --mau-chu-sang: #0B132B !important;
+  --qah-bg: #F3F6FA !important;
+  --qah-card-bg: #FFFFFF !important;
+  --qah-card-bg-elevated: #F8FAFC !important;
+  --qah-text-main: #0B132B !important;
+  --qah-text-muted: #475569 !important;
+  --qah-border: rgba(15, 23, 42, 0.12) !important;
+}
+
+/* Chế độ Không Gian Vũ Trụ (Deep Space Sapphire — Sáng rõ, không nâu đen) */
+:root[data-theme="dark"] {
+  --dcls-bg-canvas: #0B162C !important;
+  --dcls-bg-elevated: #112240 !important;
+  --dcls-surface-1: #112240 !important;
+  --dcls-surface-2: #172E54 !important;
+  --dcls-surface-3: #1E3A68 !important;
+  --dcls-surface-glass: rgba(17, 34, 64, 0.86) !important;
+  --dcls-text-primary: #F8FAFC !important;
+  --dcls-text-secondary: #E2E8F0 !important;
+  --dcls-text-muted: #94A3B8 !important;
+  --dcls-gold: #FBBF24 !important;
+  --dcls-gold-bright: #FDE68A !important;
+  --dcls-cyan: #38BDF8 !important;
+  --dcls-cyan-bright: #7DD3FC !important;
+  --dcls-border-subtle: rgba(56, 189, 248, 0.20) !important;
+  --dcls-border-gold: rgba(56, 189, 248, 0.36) !important;
+
+  --bg: #0B162C !important;
+  --mau-nen-toi: #0B162C !important;
+  --mau-go-sam: #112240 !important;
+  --mau-go-nhat: #172E54 !important;
+  --qah-bg: #0B162C !important;
+  --qah-card-bg: #112240 !important;
+  --qah-card-bg-elevated: #172E54 !important;
+}
+
+/* ==========================================================================
+   2. NỀN LƯỚI KỸ THUẬT VŨ TRỤ NASA & BỀ MẶT SÁNG RÕ TRÊN 7 TRANG
+   ========================================================================== */
+:root:not([data-theme="dark"]) body,
+body.theme-truc-thu {
+  background-color: #F3F6FA !important;
+  background-image:
+    radial-gradient(circle at 15% 10%, rgba(14, 165, 233, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 85% 18%, rgba(245, 158, 11, 0.08) 0%, transparent 42%),
+    linear-gradient(to right, rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.035) 1px, transparent 1px) !important;
+  background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px !important;
+  color: #0B132B !important;
+}
+
+:root[data-theme="dark"] body {
+  background-color: #0B162C !important;
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(14, 165, 233, 0.18) 0%, transparent 45%),
+    radial-gradient(circle at 82% 22%, rgba(245, 158, 11, 0.12) 0%, transparent 45%),
+    linear-gradient(to right, rgba(56, 189, 248, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.05) 1px, transparent 1px) !important;
+  background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px !important;
+  color: #F8FAFC !important;
+}
+
+/* ==========================================================================
+   3. THANH ĐIỀU HƯỚNG KÍNH QUANG HỌC NASA (HEADERS & NAVBARS)
+   ========================================================================== */
+:root:not([data-theme="dark"]) .navbar,
+:root:not([data-theme="dark"]) .sub-navbar,
+:root:not([data-theme="dark"]) header.header,
+:root:not([data-theme="dark"]) header.site-header,
+:root:not([data-theme="dark"]) .site-header.qah-header {
+  background: rgba(255, 255, 255, 0.92) !important;
+  backdrop-filter: blur(16px) saturate(180%) !important;
+  border-bottom: 1px solid rgba(2, 132, 199, 0.22) !important;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06) !important;
+  color: #0B132B !important;
+}
+
+:root:not([data-theme="dark"]) .navbar a,
+:root:not([data-theme="dark"]) .sub-navbar a,
+:root:not([data-theme="dark"]) header.header .header-title h1,
+:root:not([data-theme="dark"]) .site-header .brand-link,
+:root:not([data-theme="dark"]) .qah-navbar__brand-title {
+  color: #0B132B !important;
+}
+
+/* ==========================================================================
+   4. CỔNG VŨ TRỤ INDEX.HTML & CỔNG ĐỊNH DANH DANG-NHAP.HTML
+   ========================================================================== */
+.splash {
+  background:
+    radial-gradient(ellipse at 50% 28%, #1B3B6B 0%, #0D2142 52%, #071224 100%) !important;
+}
+
+.splash__overlay {
+  background:
+    radial-gradient(circle at 50% 35%, rgba(14, 165, 233, 0.16) 0%, rgba(7, 18, 36, 0.72) 78%) !important;
+}
+
+:root:not([data-theme="dark"]) .auth-card,
+:root:not([data-theme="dark"]) .login-box,
+:root:not([data-theme="dark"]) .form-container {
+  background: #FFFFFF !important;
+  color: #0B132B !important;
+  border: 1px solid rgba(2, 132, 199, 0.28) !important;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.10) !important;
+}
+
+:root[data-dcls-page="dang-nhap"] body {
+  flex-direction: column !important;
+  justify-content: flex-start !important;
+  align-items: stretch !important;
+  padding-top: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+:root[data-dcls-page="dang-nhap"] .container {
+  margin: 18px auto 32px !important;
+}
+
+/* ==========================================================================
+   5. ĐẠI SẢNH BẢO TÀNG TRANG-CHINH.HTML, TÀNG THƯ CÁC & THAO TRƯỜNG SÁNG RÕ
+   ========================================================================== */
+#welcome-banner-3d,
+.welcome-banner {
+  background:
+    radial-gradient(circle at 75% 32%, rgba(14, 165, 233, 0.26) 0%, transparent 52%),
+    radial-gradient(circle at 22% 70%, rgba(245, 158, 11, 0.18) 0%, transparent 48%),
+    linear-gradient(135deg, #08152C 0%, #102A52 52%, #0A1931 100%) !important;
+  border-bottom: 1px solid rgba(56, 189, 248, 0.35) !important;
+}
+
+:root:not([data-theme="dark"]) .section-block,
+:root:not([data-theme="dark"]) section {
+  color: #0B132B;
+}
+
+:root:not([data-theme="dark"]) .journey-card,
+:root:not([data-theme="dark"]) .bento-card,
+:root:not([data-theme="dark"]) .timeline-content,
+:root:not([data-theme="dark"]) .monument-card,
+:root:not([data-theme="dark"]) .ditich-card,
+:root:not([data-theme="dark"]) .museum-card,
+:root:not([data-theme="dark"]) .tulieu-card,
+:root:not([data-theme="dark"]) .book-card,
+:root:not([data-theme="dark"]) .topic,
+:root:not([data-theme="dark"]) .lesson,
+:root:not([data-theme="dark"]) .catalog-card,
+:root:not([data-theme="dark"]) .random-card,
+:root:not([data-theme="dark"]) .qah-card,
+:root:not([data-theme="dark"]) .post-card,
+:root:not([data-theme="dark"]) .video-player-card,
+:root:not([data-theme="dark"]) .related-card {
+  background: #FFFFFF !important;
+  color: #0B132B !important;
+  border: 1px solid rgba(15, 23, 42, 0.11) !important;
+  box-shadow:
+    0 10px 28px rgba(15, 23, 42, 0.06),
+    0 1px 0 rgba(255, 255, 255, 0.9) inset !important;
+}
+
+:root:not([data-theme="dark"]) .journey-card:hover,
+:root:not([data-theme="dark"]) .topic:hover,
+:root:not([data-theme="dark"]) .catalog-card:hover,
+:root:not([data-theme="dark"]) .related-card:hover {
+  border-color: rgba(2, 132, 199, 0.48) !important;
+  box-shadow:
+    0 16px 36px rgba(2, 132, 199, 0.12),
+    0 0 0 1px rgba(14, 165, 233, 0.22) !important;
+}

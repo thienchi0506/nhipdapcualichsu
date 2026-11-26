@@ -9,7 +9,7 @@
 (function () {
   'use strict';
 
-  const THEME_STORAGE_KEY = 'dcls_theme';
+  const THEME_STORAGE_KEY = 'dcls_theme_v2';
   const LEGACY_QAH_STORAGE_KEY = 'quanAnhHoi_theme';
   const IFRAME_SYNC_MSG_TYPE = 'dcls-theme-sync';
 
@@ -116,6 +116,7 @@
   }
 
   // Xác định theme ban đầu (chạy đồng bộ ngay trong <head> để chống chớp FOUC)
+  // Mặc định v2.0: Đài Quan Sát Sáng NASA ('truc-thu') trên 7 trang chính
   function xacDinhThemeBanDau() {
     const migratedOrSaved = diTruKhoaCuSangChuan();
     const embeddedTheme = layThemeTuNguCanhNhung();
@@ -125,12 +126,7 @@
     if (migratedOrSaved) {
       return migratedOrSaved;
     }
-    try {
-      if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
-        return 'truc-thu';
-      }
-    } catch (_) {}
-    return 'dark';
+    return 'truc-thu';
   }
 
   // Cập nhật các thẻ <meta name="color-scheme"> và <meta name="theme-color">

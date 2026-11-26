@@ -28,8 +28,8 @@
   if (window.__DCLS_QAH_THEME_BRIDGE_READY__) return;
   window.__DCLS_QAH_THEME_BRIDGE_READY__ = true;
 
-  var DCLS_STORAGE_KEY = 'dcls_theme';
-  var QAH_STORAGE_KEY = 'quanAnhHoi_theme';
+  var DCLS_STORAGE_KEY = 'dcls_theme_v2';
+  var QAH_STORAGE_KEY = 'dcls_theme_v2';
   var IFRAME_SYNC_MSG_TYPE = 'dcls-theme-sync';
 
   // Biểu tượng SVG Mặt Trời Trống Đồng Đông Sơn (hiển thị ở chế độ Tối -> bấm sang Trúc Thư Sáng)
@@ -131,13 +131,8 @@
     var qahSaved = normalizeToCanonicalTheme(readStorageSafe(QAH_STORAGE_KEY));
     if (qahSaved) return qahSaved;
 
-    // 4. Khi chưa có khóa nào trong localStorage: khớp chính xác quy tắc mặc định của theme-controller.js
-    try {
-      if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
-        return 'truc-thu';
-      }
-    } catch (_) {}
-    return 'dark';
+    // 4. Khi chưa có khóa nào trong localStorage: mặc định Đài Quan Sát Sáng NASA ('truc-thu')
+    return 'truc-thu';
   }
 
   /* ------------------------------------------------------------------------

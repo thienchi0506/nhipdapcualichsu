@@ -10,14 +10,9 @@
   <script>
     (function () {
       try {
-        var saved = localStorage.getItem('quanAnhHoi_theme');
-        if (saved === 'dark' || saved === 'light') {
-          document.documentElement.dataset.theme = saved;
-        } else {
-          var dcls = localStorage.getItem('dcls_theme');
-          var theme = (dcls === 'dark') ? 'dark' : 'light';
-          document.documentElement.dataset.theme = theme;
-        }
+        var dclsV2 = localStorage.getItem('dcls_theme_v2');
+        var theme = (dclsV2 === 'dark') ? 'dark' : 'truc-thu';
+        document.documentElement.dataset.theme = theme;
       } catch (_) {}
     })();
   </script>
@@ -4875,11 +4870,11 @@
         const unsubscribeBinhLuan = new Map();
         const binhLuanCache = new Map();
 
-        const themeSaved = localStorage.getItem('quanAnhHoi_theme');
+        const themeSaved = localStorage.getItem('dcls_theme_v2');
         if (themeSaved === 'dark') {
             document.documentElement.dataset.theme = 'dark';
-        } else if (themeSaved === 'light') {
-            document.documentElement.dataset.theme = 'light';
+        } else {
+            document.documentElement.dataset.theme = 'truc-thu';
         }
         if (document.body) {
             const isDarkInit = document.documentElement.dataset.theme === 'dark';

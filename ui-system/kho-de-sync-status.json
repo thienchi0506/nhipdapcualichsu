@@ -1,0 +1,19 @@
+{
+  "synced_at": "2026-11-26T06:33:52Z",
+  "source_project": "C:\\Users\\THIEN CHI\\Desktop\\kho tài liệu",
+  "total_verified_questions": 4124,
+  "overlay_from_uncommitted_shards": 0,
+  "total_synced_exams": 44,
+  "by_grade": {
+    "grade_10": 518,
+    "grade_11": 567,
+    "grade_12": 3039
+  },
+  "enriched_in_place": {
+    "grade10_p1": 407,
+    "grade10_p2": 91,
+    "grade11_p1": 418,
+    "grade11_p2": 94
+  },
+  "copied_media_images": 9
+}

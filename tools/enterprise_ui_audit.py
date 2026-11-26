@@ -81,13 +81,7 @@ TARGET_HTML_PAGES: tuple[str, ...] = (
     "tang-thu-cac.html",
     "thao-truong.html",
     "quan-anh-hoi.html",
-    "sanh-game.html",
-    "sa-ban.html",
-    "sa-ban-3d.html",
-    "sa-ban-nhu-nguyet.html",
-    "tran-do-nhap-vai.html",
     "video-phat.html",
-    "game-bach-dang-938/index.html",
 )
 
 CSS_AUDIT_DIRECTORIES: tuple[str, ...] = (

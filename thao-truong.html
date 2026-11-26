@@ -5121,6 +5121,21 @@
               <span class="launch-arrow">➔</span>
             </button>
 
+            <div class="dcls-random-download-row" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 12px;">
+              <button type="button" class="dcls-btn-download-exam" id="btn-random-open-lesson-dl" style="background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%); border-color: #14b8a6;" onclick="moModalTaiDeTheoBai(typeof selectedGrade !== 'undefined' ? selectedGrade : 'all')" title="Tải đề ôn tập theo từng bài học cụ thể của Khối 10, 11, 12 (Word / PDF)">
+                📚 Tải Đề Theo Bài Học (Khối 10 · 11 · 12)
+              </button>
+              <button type="button" class="dcls-btn-download-exam" id="btn-random-download-modal" onclick="moModalTaiDeNgauNhien()" title="Chọn chế độ tải đề ngẫu nhiên ra file Word hoặc PDF">
+                📥 Tải Đề Ngẫu Nhiên (Word / PDF)
+              </button>
+              <button type="button" class="dcls-btn-download-quick dcls-btn-download-quick--word" onclick="taiDeNgauNhienNhanh('word')" title="Tải ngay đề ngẫu nhiên dạng Word (.doc)">
+                📘 Tải Word (.doc)
+              </button>
+              <button type="button" class="dcls-btn-download-quick dcls-btn-download-quick--pdf" onclick="taiDeNgauNhienNhanh('pdf')" title="Xuất ngay đề ngẫu nhiên dạng PDF (.pdf)">
+                📕 Xuất PDF (.pdf)
+              </button>
+            </div>
+
             <!-- THANH TRẠNG THÁI ĐANG CHỌN -->
             <div class="random-status-pill">
               <span>Đang chọn:</span>
@@ -5234,13 +5249,35 @@
 
         </div>
 
-        <!-- THANH THỐNG KÊ & SỐ LƯỢNG ĐỀ HIỂN THỊ -->
-        <div class="catalog-meta-bar">
+        <!-- THANH THỐNG KÊ & SỐ LƯỢNG ĐỀ HIỂN THỊ + NÚT TẢI ĐỀ THEO BÀI HỌC -->
+        <div class="catalog-meta-bar" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
           <div class="catalog-count-info" id="catalog-counter">
             Hiển thị <strong>0 / 0</strong> bộ đề
           </div>
-          <div style="font-size: 13px; color: #c9b7a4;">
-            💡 Bạn có thể nhấp chọn bất kỳ đề nào để khảo thí hoặc luyện lại nhằm nâng cao kỷ lục điểm số.
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px;">
+            <button type="button" class="dcls-btn-download-exam" id="btn-catalog-open-lesson-dl" style="background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%); border-color: #14b8a6; padding: 8px 15px; font-size: 12.8px;" onclick="moModalTaiDeTheoBai()">
+              📚 Tải Đề Theo Bài Học (33 Bài Khối 10 · 11 · 12 — Word / PDF)
+            </button>
+          </div>
+        </div>
+
+        <!-- THANH TẢI NHANH BÀI HỌC ĐANG LỌC TRÊN DROPDOWN (TỰ ĐỘNG HIỆN KHI CHỌN BÀI) -->
+        <div id="dcls-active-topic-dl-bar" class="dcls-active-topic-dl-bar" style="display: none;">
+          <div class="dcls-active-topic-dl-info">
+            <span class="dcls-active-topic-tag">📌 BÀI HỌC ĐANG CHỌN</span>
+            <strong id="dcls-active-topic-name">Bài 1: Liên hợp quốc</strong>
+            <span id="dcls-active-topic-stats">0 câu TN · 0 đoạn Đúng/Sai</span>
+          </div>
+          <div class="dcls-active-topic-dl-actions">
+            <button type="button" class="dcls-card-dl-btn dcls-card-dl-btn--word" id="btn-active-topic-word" onclick="taiNhanhBaiDangLoc('word')">
+              📘 Tải Word Bài Này (.doc)
+            </button>
+            <button type="button" class="dcls-card-dl-btn dcls-card-dl-btn--pdf" id="btn-active-topic-pdf" onclick="taiNhanhBaiDangLoc('pdf')">
+              📕 Xuất PDF Bài Này (.pdf)
+            </button>
+            <button type="button" class="dcls-card-dl-btn dcls-card-dl-btn--modal" id="btn-active-topic-opts" onclick="moTuyChonBaiDangLoc()">
+              ⚙️ Tùy chọn tải
+            </button>
           </div>
         </div>
 
@@ -5662,6 +5699,9 @@
             <span class="paper-badge" id="active-exam-badge">GV Biên Soạn</span>
             <span id="active-exam-specs">24 Câu TN · 4 Đoạn Tư Liệu</span>
             <span>⏱️ Thời gian quy chuẩn: <strong>45 Phút</strong></span>
+            <button type="button" class="dcls-btn-download-exam dcls-btn-download-exam--header" id="btn-paper-download-exam" onclick="moModalTaiDeHienTai()" title="Tải đề này về máy dạng Word (.doc) hoặc PDF (.pdf)">
+              📥 Tải Đề Về (Word / PDF)
+            </button>
           </div>
         </div>
 
@@ -5683,6 +5723,7 @@
 
           <div class="result-actions-row">
             <button class="start-btn" style="padding: 10px 22px; font-size: 13.5px;" id="btn-retake-exam">🔄 Làm Lại Đề Này</button>
+            <button type="button" class="home-btn" style="padding: 10px 22px; font-size: 13.5px; background: linear-gradient(135deg, #0284c7, #0369a1); border-color: #38bdf8; color: #ffffff; font-weight: 800;" id="btn-res-download-exam" onclick="moModalTaiDeHienTai('full_solution')">📥 Tải Đề & Đáp Án (Word / PDF)</button>
             <button class="home-btn" style="padding: 10px 22px; font-size: 13.5px;" id="btn-back-to-catalog">📚 Chọn Đề Thi Khác</button>
             <button class="home-btn" style="padding: 10px 22px; font-size: 13.5px; background: rgba(184, 134, 11, 0.18); border-color: var(--gold); color: #fff8e7;" id="btn-res-view-mistakes" onclick="goToMistakesNotebook()">📖 Sổ Tay Câu Sai (<span id="res-mistakes-count">0</span>)</button>
             <button class="home-btn" style="padding: 10px 22px; font-size: 13.5px; background: rgba(123, 30, 30, 0.25); border-color: var(--gold); color: #fff8e7;" id="btn-res-open-bang-vang" onclick="moModalBangVang()">🏆 Bảng Vàng & Thẻ Tướng</button>
@@ -5801,6 +5842,7 @@
 
         <div class="sidebar-actions">
           <button class="submit-exam-btn" id="btn-sidebar-submit">📜 Nộp Bài Sớm</button>
+          <button type="button" class="sidebar-back-btn dcls-sidebar-download-btn" id="btn-sidebar-download" onclick="moModalTaiDeHienTai()" style="background: rgba(2, 132, 199, 0.14); border-color: rgba(2, 132, 199, 0.45); color: #0369a1; font-weight: 800;">📥 Tải Đề Về (Word / PDF)</button>
           <button class="sidebar-back-btn" id="btn-sidebar-back">⬅ Thoát về Danh mục đề</button>
         </div>
       </aside>
@@ -5835,6 +5877,7 @@
 
 <script src="grade11-exams.js"></script>
 <script src="grade10-exams.js"></script>
+<script src="kho-de-tong-hop.js"></script>
 <script>
 // =========================================================================
 // 1. DATA: 18 BỘ ĐỀ KHẢO THÍ CHUẨN HÓA BỘ GD&ĐT 2025
@@ -53629,6 +53672,7 @@ function buildGrade12ComprehensiveExam() {
     if (!counts.size) return;
     const winner = entries.find(entry => entry.correctText === [...counts.entries()].sort((a, b) => b[1] - a[1])[0][0]);
     entries.forEach(entry => {
+      if (entry.question.isVerifiedFromKhoTaiLieu) return;
       const targetIndex = entry.options.findIndex(option => normalizeQuestionForDedup(option) === winner.correctText);
       if (targetIndex < 0) return;
       if (entry.question.ans !== undefined) entry.question.ans = targetIndex;
@@ -53700,6 +53744,106 @@ function buildGrade12ComprehensiveExam() {
 }
 
 EXAMS_DATA.push(buildGrade12ComprehensiveExam());
+
+// ĐỒNG BỘ NGUYÊN VĂN 100% ĐỀ, ĐÁP ÁN, PHÂN TÍCH PHƯƠNG ÁN & DẪN CHỨNG TỪ PROJECT TỔNG HỢP ĐỀ (kho-de-tong-hop.js)
+function syncVerbatimFromKhoTaiLieu() {
+  const lookup = window.KHO_DE_VERIFIED_LOOKUP;
+  if (lookup && lookup.byFullKey && lookup.byStemUnique) {
+    const cleanStemKey = raw => normalizeQuestionForDedup(String(raw || '').replace(/^(?:câu\s*\d+\s*[\.\:\)]\s*)/i, ''));
+    const cleanOptKey = raw => normalizeQuestionForDedup(String(raw || '').replace(/^[A-D]\s*[\.\:\)]\s*/i, ''));
+
+    EXAMS_DATA.forEach(ex => {
+      (ex.part1 || []).forEach(q => {
+        if (q.isVerifiedFromKhoTaiLieu && q.evidence_citations && q.evidence_citations.length) return;
+        const stKey = cleanStemKey(getQuestionText(q));
+        const rawOpts = getQuestionOptions(q);
+        const optsSorted = rawOpts.map(cleanOptKey).sort().join('|');
+        const fullKey = `${stKey}||${optsSorted}`;
+        const srcQ = lookup.byFullKey[fullKey] || lookup.byStemUnique[stKey];
+        if (!srcQ) return;
+
+        const srcAnsIdx = Number.isInteger(srcQ.ans) ? srcQ.ans : 0;
+        const srcCorrectNorm = cleanOptKey((srcQ.options || [])[srcAnsIdx] || '');
+        let targetIdx = rawOpts.findIndex(opt => cleanOptKey(opt) === srcCorrectNorm);
+        if (targetIdx < 0) targetIdx = srcAnsIdx;
+
+        q.ans = targetIdx;
+        q.answer = targetIdx;
+        q.correct_answer = String.fromCharCode(65 + targetIdx);
+        q.question_id = srcQ.question_id;
+        q.topic = srcQ.topic || q.topic;
+        q.difficulty = srcQ.difficulty || q.difficulty;
+        q.shared_context = srcQ.shared_context || q.shared_context || '';
+        q.images = Array.isArray(srcQ.images) ? srcQ.images : (q.images || []);
+        if (srcQ.image && !q.image) q.image = srcQ.image;
+        q.explain = srcQ.explanation_general;
+        q.explanation_general = srcQ.explanation_general;
+        q.option_explanations = srcQ.option_explanations || {};
+        q.visual_summary_md = srcQ.visual_summary_md || '';
+        q.evidence_citations = Array.isArray(srcQ.evidence_citations) ? srcQ.evidence_citations : [];
+        q.isVerifiedFromKhoTaiLieu = true;
+      });
+    });
+  }
+
+  // Đẩy hoặc cập nhật toàn bộ bộ đề đã kiểm định từ Project Tổng Hợp Đề lên danh mục Thao Trường
+  const syncedExams = window.KHO_DE_TONG_HOP_EXAMS;
+  if (Array.isArray(syncedExams)) {
+    syncedExams.forEach(ex => {
+      if (!ex || !ex.id) return;
+      const idx = EXAMS_DATA.findIndex(existing => existing.id === ex.id);
+      if (idx === -1) {
+        EXAMS_DATA.push(ex);
+      } else {
+        EXAMS_DATA[idx] = ex;
+      }
+    });
+  }
+
+  // Hiển thị & cập nhật thanh trạng thái đồng bộ trực tiếp từ Project Tổng Hợp Đề
+  const meta = window.KHO_DE_SYNC_META;
+  if (meta) {
+    let banner = document.getElementById('dcls-kho-de-live-banner');
+    const catalogScreen = document.getElementById('screen-catalog');
+    if (!banner && catalogScreen) {
+      banner = document.createElement('div');
+      banner.id = 'dcls-kho-de-live-banner';
+      banner.setAttribute('role', 'status');
+      banner.style.cssText = 'margin: 10px auto 16px; padding: 10px 16px; border-radius: 12px; background: linear-gradient(90deg, rgba(2,132,199,0.12), rgba(16,185,129,0.12)); border: 1px solid rgba(2,132,199,0.32); color: var(--ink); font-size: 13px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-variant-numeric: tabular-nums;';
+      catalogScreen.insertBefore(banner, catalogScreen.firstChild);
+    }
+    if (banner) {
+      const g = meta.by_grade || {};
+      banner.innerHTML =
+        `<div><strong>📡 ĐỒNG BỘ TRỰC TIẾP TỪ PROJECT TỔNG HỢP ĐỀ:</strong> Đã nạp nguyên văn <strong>${meta.total_verified_questions}</strong> câu hỏi & dẫn chứng đã kiểm định (<strong>${meta.total_synced_exams}</strong> bộ đề · Khối 10: <strong>${g.grade_10 || 0}</strong> · Khối 11: <strong>${g.grade_11 || 0}</strong> · Khối 12: <strong>${g.grade_12 || 0}</strong>)</div>` +
+        `<span style="font-size: 12px; padding: 3px 10px; border-radius: 999px; background: rgba(16,185,129,0.16); color: #047857; font-weight: 700;">● LIVE SYNC: ${meta.synced_at || 'ACTIVE'}</span>`;
+    }
+  }
+}
+syncVerbatimFromKhoTaiLieu();
+window.applyKhoDeLiveSync = syncVerbatimFromKhoTaiLieu;
+
+// Tự động kiểm tra gói đồng bộ mới mỗi 12 giây (khi đang ở sảnh danh mục) để tự nạp đề mới ngay khi project Tổng Hợp Đề giải xong shard mới
+setInterval(async () => {
+  try {
+    if (typeof isExamRunning !== 'undefined' && isExamRunning) return;
+    const screenCatalog = document.getElementById('screen-catalog');
+    if (screenCatalog && !screenCatalog.classList.contains('active')) return;
+    const res = await fetch('ui-system/kho-de-sync-status.json?t=' + Date.now(), { cache: 'no-store' });
+    if (!res.ok) return;
+    const nextMeta = await res.json();
+    const curTotal = (window.KHO_DE_SYNC_META && window.KHO_DE_SYNC_META.total_verified_questions) || 0;
+    if (nextMeta && nextMeta.total_verified_questions > curTotal) {
+      const s = document.createElement('script');
+      s.src = 'kho-de-tong-hop.js?t=' + Date.now();
+      s.onload = () => {
+        syncVerbatimFromKhoTaiLieu();
+        if (typeof renderCatalog === 'function') renderCatalog();
+      };
+      document.head.appendChild(s);
+    }
+  } catch (_) {}
+}, 12000);
 
 // MAPPING ĐỀ THI SANG BÀI HỌC TẠI TÀNG THƯ CÁC
 const EXAM_LESSON_MAPPING = {
@@ -56839,6 +56983,17 @@ function renderCatalog() {
       <div class="exam-card-actions">
         ${(!isQuestionBank || hasStandardSet) && !ex.practiceOnly ? `<button class="start-btn" onclick="startExam('${ex.id}', 'standard')">${btnText}</button>` : ''}
         ${isQuestionBank ? `<button class="start-btn practice-bank-btn" style="margin-top:8px;background:#f5efe3;color:var(--ink-light);border:1px solid var(--border-dark);" onclick="startExam('${ex.id}', 'practice')">📚 Luyện toàn bộ ngân hàng (${(p1Count + p2StatementCount + p3Count).toLocaleString('vi-VN')} câu/ý)</button>` : ''}
+        <div class="dcls-card-download-bar">
+          <button type="button" class="dcls-card-dl-btn dcls-card-dl-btn--modal" onclick="moModalTaiDe('${ex.id}')" title="Mở tùy chọn tải đề (Chỉ câu hỏi / Kèm đáp án & dẫn chứng)">
+            📥 Tải Đề
+          </button>
+          <button type="button" class="dcls-card-dl-btn dcls-card-dl-btn--word" onclick="taiDeNhanh('${ex.id}', 'word')" title="Tải ngay file Word (.doc) kèm đáp án & lời giải">
+            📘 Word
+          </button>
+          <button type="button" class="dcls-card-dl-btn dcls-card-dl-btn--pdf" onclick="taiDeNhanh('${ex.id}', 'pdf')" title="Tải / Xuất ngay file PDF (.pdf) chuẩn A4">
+            📕 PDF
+          </button>
+        </div>
       </div>
     `;
     frag.appendChild(card);
@@ -56974,12 +57129,25 @@ function renderPart1Continuous() {
       `;
     }).join('');
 
+    const allImages = Array.isArray(q.images) && q.images.length > 0
+      ? q.images
+      : (q.image ? [q.image] : []);
+    const imagesHtml = allImages.map(imgSrc => `
+      <div class="question-image" style="margin: 12px auto; text-align: center;">
+        <img src="${escapeExamHtml(imgSrc)}" alt="Hình ảnh tư liệu câu hỏi" style="max-width: 340px; width: 100%; border-radius: 8px; border: 1.5px solid var(--gold); box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
+      </div>
+    `).join('');
+    const sharedCtxHtml = q.shared_context
+      ? `<div class="passage-box" style="margin-bottom: 12px;"><div class="passage-title">📜 NGỮ LIỆU TƯ LIỆU GỐC:</div><div style="white-space: pre-line;">${escapeExamHtml(q.shared_context)}</div></div>`
+      : '';
+
     card.innerHTML = `
       <div class="question-meta">
-        <span>Câu ${i + 1} / ${currentExam.part1.length} (Trắc nghiệm nhiều lựa chọn)</span>
+        <span>Câu ${i + 1} / ${currentExam.part1.length} (Trắc nghiệm nhiều lựa chọn)${q.topic ? ` · ${escapeExamHtml(q.topic)}` : ''}</span>
         <span>${ptsPerQ} điểm</span>
       </div>
-      <div class="question-stem">${escapeExamHtml(q.q)}${q.image ? `<div class="question-image" style="margin: 12px auto; text-align: center;"><img src="${q.image}" alt="Hình ảnh câu hỏi" style="max-width: 260px; width: 100%; border-radius: 8px; border: 1.5px solid var(--gold); box-shadow: 0 4px 12px rgba(0,0,0,0.15);" /></div>` : ''}</div>
+      ${sharedCtxHtml}
+      <div class="question-stem" style="white-space: pre-line;">${escapeExamHtml(q.q)}${imagesHtml}</div>
       <div class="options-grid">
         ${optsHtml}
       </div>
@@ -57971,9 +58139,54 @@ function applyReviewStylingToQuestions() {
     const correctRawText = q.options[correctAns] || '';
     const cleanCorrectText = escapeExamHtml(cleanImportedExamText(correctRawText).replace(/^[A-D]\s*[\.\:\)]\s*/i, ''));
 
-    // Explanation Box & Tang Thu Cac Widget
+    // Explanation Box & Tang Thu Cac Widget (HIỂN THỊ NGUYÊN VĂN 100% ĐÁP ÁN, PHÂN TÍCH TỪNG PHƯƠNG ÁN, TÓM TẮT & DẪN CHỨNG)
     const feedbackBox = $(`feedback-p1-${i}`);
     if (feedbackBox) {
+      const verbatimGeneral = q.explanation_general || q.explain || 'Căn cứ các sự kiện và bài học trong sách giáo khoa Lịch sử chuẩn Bộ GD&ĐT.';
+      const optExpObj = (q.option_explanations && typeof q.option_explanations === 'object') ? q.option_explanations : {};
+      const optExpKeys = Object.keys(optExpObj).filter(k => String(optExpObj[k] || '').trim().length > 0);
+      const optExplanationsHtml = optExpKeys.length > 0
+        ? `
+          <div class="dcls-verbatim-opt-explanations" style="margin-top: 12px; padding: 10px 14px; border-radius: 10px; background: rgba(2, 132, 199, 0.06); border: 1px solid rgba(2, 132, 199, 0.22);">
+            <div style="font-size: 13px; font-weight: 800; color: #0369a1; margin-bottom: 6px;">🔍 Phân Tích Chi Tiết Từng Phương Án (Nguyên Văn):</div>
+            <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: 13.5px; line-height: 1.55;">
+              ${optExpKeys.map(k => {
+                const isRightKey = k.toUpperCase() === String(questionLetters[correctAns] || '').toUpperCase();
+                return `<li style="padding: 6px 10px; border-radius: 8px; background: ${isRightKey ? 'rgba(21, 128, 61, 0.08)' : 'rgba(255, 255, 255, 0.75)'}; border-left: 3px solid ${isRightKey ? '#15803d' : '#94a3b8'};">
+                  <strong style="color: ${isRightKey ? '#15803d' : '#334155'};">Phương án ${escapeExamHtml(k)}:</strong>
+                  <span style="color: var(--ink); white-space: pre-line;">${escapeExamHtml(optExpObj[k])}</span>
+                </li>`;
+              }).join('')}
+            </ul>
+          </div>
+        `
+        : '';
+
+      const visualSummaryHtml = q.visual_summary_md && String(q.visual_summary_md).trim()
+        ? `
+          <div class="dcls-verbatim-visual-summary" style="margin-top: 10px; padding: 10px 14px; border-radius: 10px; background: rgba(245, 158, 11, 0.08); border: 1px dashed rgba(217, 119, 6, 0.42);">
+            <div style="font-size: 12.5px; font-weight: 800; color: #b45309; margin-bottom: 4px;">📌 Sơ Đồ / Công Thức Ghi Nhớ Nhanh:</div>
+            <div style="font-size: 13.5px; line-height: 1.6; color: var(--ink); white-space: pre-line;">${escapeExamHtml(q.visual_summary_md)}</div>
+          </div>
+        `
+        : '';
+
+      const citationsList = Array.isArray(q.evidence_citations) ? q.evidence_citations : [];
+      const citationsHtml = citationsList.length > 0
+        ? `
+          <div class="dcls-verbatim-citations" style="margin-top: 10px; display: flex; flex-direction: column; gap: 8px;">
+            ${citationsList.map(cit => `
+              <div style="padding: 10px 14px; border-radius: 10px; background: rgba(16, 185, 129, 0.07); border: 1px solid rgba(16, 185, 129, 0.28);">
+                <div style="font-size: 12.5px; font-weight: 800; color: #047857; margin-bottom: 4px;">
+                  📖 Dẫn Chứng Nguyên Văn — Nguồn: ${escapeExamHtml(cit.source_name || cit.source_type || 'Sách giáo khoa GDPT 2018')}
+                </div>
+                <blockquote style="margin: 0; padding-left: 10px; border-left: 3px solid #10b981; font-size: 13.5px; font-style: italic; color: var(--ink); line-height: 1.6; white-space: pre-line;">“${escapeExamHtml(cit.verbatim_quote || '')}”</blockquote>
+              </div>
+            `).join('')}
+          </div>
+        `
+        : '';
+
       let html = `
         <div class="explain-box">
           <div class="explain-title">💡 Giải Thích Chi Tiết & Dẫn Chứng Lịch Sử:</div>
@@ -57982,9 +58195,10 @@ function applyReviewStylingToQuestions() {
             ${!isCorrect && userVal !== null ? `<div style="color: #b91c1c; font-weight: 600; font-size: 12.5px; margin-top: 3px;">(Lựa chọn của bạn là ${questionLetters[userVal]} - chưa chính xác)</div>` : ''}
             ${userVal === null ? `<div style="color: #d97706; font-weight: 600; font-size: 12.5px; margin-top: 3px;">(Bạn chưa chọn đáp án cho câu hỏi này)</div>` : ''}
           </div>
-          <div style="line-height: 1.6; color: var(--ink); font-size: 14px;">
-            ${escapeExamHtml(q.explain || 'Căn cứ các sự kiện và bài học trong sách giáo khoa Lịch sử 12 chuẩn Bộ GD&ĐT.')}
-          </div>
+          <div style="line-height: 1.65; color: var(--ink); font-size: 14px; white-space: pre-line;">${escapeExamHtml(verbatimGeneral)}</div>
+          ${optExplanationsHtml}
+          ${visualSummaryHtml}
+          ${citationsHtml}
         </div>
       `;
 
@@ -58047,13 +58261,17 @@ function applyReviewStylingToQuestions() {
         }
       }
 
-      // Statement explanation
+      // Statement explanation (kèm trích dẫn nguyên văn citation_quote nếu có)
       const stmtFeedback = $(`feedback-stmt-${i}-${letKey}`);
       if (stmtFeedback) {
+        const stmtQuoteHtml = stmt.citation_quote && String(stmt.citation_quote).trim()
+          ? `<div style="margin-top: 5px; padding-left: 10px; border-left: 2.5px solid #0284c7; font-size: 12.8px; font-style: italic; color: var(--ink-light);">📖 Dẫn chứng: “${escapeExamHtml(stmt.citation_quote)}”</div>`
+          : '';
         stmtFeedback.innerHTML = `
           <div class="explain-box" style="margin-top: 5px; margin-bottom: 8px; font-size: 13.5px; padding: 10px 14px; background: ${isStmtCorrect ? '#f0fdf4' : '#fef2f2'}; border-color: ${isStmtCorrect ? '#86efac' : '#fca5a5'};">
             <strong style="color: ${correctVal ? '#15803d' : '#b91c1c'}; font-weight: 800;">Mệnh đề ${stmt.letter.toLowerCase()}) là ${correctVal ? 'ĐÚNG' : 'SAI'}:</strong> 
-            <span style="color: var(--ink); line-height: 1.55;">${escapeExamHtml(stmt.explain || 'Căn cứ các cứ liệu lịch sử trong sách giáo khoa Lịch sử 12.')}</span>
+            <span style="color: var(--ink); line-height: 1.55; white-space: pre-line;">${escapeExamHtml(stmt.explanation || stmt.explain || 'Căn cứ các cứ liệu lịch sử trong sách giáo khoa Lịch sử.')}</span>
+            ${stmtQuoteHtml}
           </div>
         `;
       }
@@ -58065,10 +58283,20 @@ function applyReviewStylingToQuestions() {
       dot.classList.add(passageAllCorrect ? 'dot-correct' : 'dot-wrong');
     }
 
-    // Tang Thu Cac Widget if any statement in passage was wrong
+    // Tổng hợp giải thích chung, sơ đồ trực quan & dẫn chứng cho cả đoạn Đúng/Sai + Widget Tàng Thư Các
     const feedbackBox = $(`feedback-p2-${i}`);
-    if (feedbackBox && !passageAllCorrect) {
-      feedbackBox.innerHTML = `
+    if (feedbackBox) {
+      const pGeneralHtml = (p.explanation_general || p.explain)
+        ? `<div class="explain-box" style="margin-top: 10px;"><div class="explain-title">💡 Tổng Kết Phân Tích Tư Liệu:</div><div style="font-size: 13.8px; line-height: 1.6; color: var(--ink); white-space: pre-line;">${escapeExamHtml(p.explanation_general || p.explain)}</div></div>`
+        : '';
+      const pVisualHtml = (p.visual_summary_md && String(p.visual_summary_md).trim())
+        ? `<div style="margin-top: 8px; padding: 10px 14px; border-radius: 10px; background: rgba(245, 158, 11, 0.08); border: 1px dashed rgba(217, 119, 6, 0.42);"><div style="font-size: 12.5px; font-weight: 800; color: #b45309; margin-bottom: 4px;">📌 Sơ Đồ / Tóm Tắt Trực Quan:</div><div style="font-size: 13.5px; line-height: 1.6; color: var(--ink); white-space: pre-line;">${escapeExamHtml(p.visual_summary_md)}</div></div>`
+        : '';
+      const pCits = Array.isArray(p.evidence_citations) ? p.evidence_citations : [];
+      const pCitsHtml = pCits.length > 0
+        ? `<div style="margin-top: 8px; display: flex; flex-direction: column; gap: 6px;">${pCits.map(cit => `<div style="padding: 9px 13px; border-radius: 10px; background: rgba(16, 185, 129, 0.07); border: 1px solid rgba(16, 185, 129, 0.28);"><div style="font-size: 12.5px; font-weight: 800; color: #047857;">📖 Nguồn dẫn chứng: ${escapeExamHtml(cit.source_name || cit.source_type || 'Tư liệu SGK')}</div><blockquote style="margin: 3px 0 0; padding-left: 10px; border-left: 3px solid #10b981; font-size: 13.2px; font-style: italic; color: var(--ink); white-space: pre-line;">“${escapeExamHtml(cit.verbatim_quote || '')}”</blockquote></div>`).join('')}</div>`
+        : '';
+      const widgetHtml = !passageAllCorrect ? `
         <div class="tang-thu-cac-widget" style="margin-top: 14px;">
           <div class="widget-title">
             <div style="font-size: 13px; font-weight: 800; color: #92400e;">
@@ -58085,7 +58313,8 @@ function applyReviewStylingToQuestions() {
              target="_blank" 
              class="widget-btn">📖 Đến Tàng Thư Các xem tư liệu bài học ➔</a>
         </div>
-      `;
+      ` : '';
+      feedbackBox.innerHTML = pGeneralHtml + pVisualHtml + pCitsHtml + widgetHtml;
     }
   });
 
@@ -58726,6 +58955,1882 @@ function banPhaoHoaKhaiHoan() {
   <div id="card-inspect-overlay" class="bang-vang-overlay" style="display: none;" onclick="dongChiTietThe(event)">
     <div class="card-inspect-modal" onclick="event.stopPropagation()" id="card-inspect-container">
       <!-- Render bởi JS -->
+    </div>
+  </div>
+
+  <!-- ========================================================================= -->
+  <!-- HỆ THỐNG TẢI ĐỀ KHẢO THÍ VỀ MÁY — WORD (.DOC) & PDF (.PDF CHUẨN A4)       -->
+  <!-- ========================================================================= -->
+  <style id="dcls-exam-download-styles">
+    .dcls-btn-download-exam {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 9px 16px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      border: 1.5px solid #0284c7;
+      background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
+      transition: all 0.2s ease;
+    }
+    .dcls-btn-download-exam:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(2, 132, 199, 0.35);
+      filter: brightness(1.06);
+    }
+    .dcls-btn-download-exam--header {
+      padding: 6px 14px;
+      font-size: 12.5px;
+      border-radius: 20px;
+    }
+    .dcls-btn-download-quick {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .dcls-btn-download-quick--word {
+      background: rgba(37, 99, 235, 0.12);
+      border: 1.5px solid rgba(37, 99, 235, 0.45);
+      color: #1d4ed8;
+    }
+    :root[data-dcls-theme="muc-co"] .dcls-btn-download-quick--word {
+      background: rgba(59, 130, 246, 0.2);
+      border-color: rgba(96, 165, 250, 0.55);
+      color: #93c5fd;
+    }
+    .dcls-btn-download-quick--pdf {
+      background: rgba(220, 38, 38, 0.12);
+      border: 1.5px solid rgba(220, 38, 38, 0.45);
+      color: #b91c1c;
+    }
+    :root[data-dcls-theme="muc-co"] .dcls-btn-download-quick--pdf {
+      background: rgba(239, 68, 68, 0.2);
+      border-color: rgba(248, 113, 113, 0.55);
+      color: #fca5a5;
+    }
+    .dcls-btn-download-quick:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.08);
+    }
+    .dcls-card-download-bar {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr 1fr;
+      gap: 7px;
+      margin-top: 8px;
+      width: 100%;
+    }
+    .dcls-card-dl-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      font-size: 12.2px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      white-space: nowrap;
+    }
+    .dcls-card-dl-btn--modal {
+      background: rgba(2, 132, 199, 0.11);
+      border: 1.5px solid rgba(2, 132, 199, 0.4);
+      color: #0369a1;
+    }
+    :root[data-dcls-theme="muc-co"] .dcls-card-dl-btn--modal {
+      background: rgba(14, 165, 233, 0.18);
+      border-color: rgba(56, 189, 248, 0.45);
+      color: #7dd3fc;
+    }
+    .dcls-card-dl-btn--word {
+      background: rgba(37, 99, 235, 0.1);
+      border: 1.5px solid rgba(37, 99, 235, 0.38);
+      color: #1d4ed8;
+    }
+    :root[data-dcls-theme="muc-co"] .dcls-card-dl-btn--word {
+      background: rgba(59, 130, 246, 0.18);
+      border-color: rgba(96, 165, 250, 0.45);
+      color: #93c5fd;
+    }
+    .dcls-card-dl-btn--pdf {
+      background: rgba(220, 38, 38, 0.1);
+      border: 1.5px solid rgba(220, 38, 38, 0.38);
+      color: #b91c1c;
+    }
+    :root[data-dcls-theme="muc-co"] .dcls-card-dl-btn--pdf {
+      background: rgba(239, 68, 68, 0.18);
+      border-color: rgba(248, 113, 113, 0.45);
+      color: #fca5a5;
+    }
+    .dcls-card-dl-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+    }
+
+    /* MODAL TẢI ĐỀ */
+    .dcls-dl-modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 10050;
+      background: rgba(11, 22, 44, 0.72);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+    .dcls-dl-modal-overlay.active {
+      display: flex;
+    }
+    .dcls-dl-modal-box {
+      width: 100%;
+      max-width: 610px;
+      max-height: 92vh;
+      overflow-y: auto;
+      background: #ffffff;
+      color: #0f172a;
+      border: 2px solid #0284c7;
+      border-radius: 18px;
+      padding: 24px 26px;
+      box-shadow: 0 24px 60px rgba(11, 22, 44, 0.45);
+    }
+    :root[data-dcls-theme="muc-co"] .dcls-dl-modal-box {
+      background: #0f1e36;
+      color: #f1f5f9;
+      border-color: #38bdf8;
+    }
+    .dcls-dl-modal-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1.5px solid rgba(2, 132, 199, 0.22);
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+    }
+    .dcls-dl-modal-title {
+      font-size: 19px;
+      font-weight: 900;
+      color: #0369a1;
+      margin: 0 0 4px 0;
+    }
+    :root[data-dcls-theme="muc-co"] .dcls-dl-modal-title {
+      color: #38bdf8;
+    }
+    .dcls-dl-modal-sub {
+      font-size: 13px;
+      color: #475569;
+      line-height: 1.45;
+    }
+    :root[data-dcls-theme="muc-co"] .dcls-dl-modal-sub {
+      color: #94a3b8;
+    }
+    .dcls-dl-close-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      background: transparent;
+      color: inherit;
+      font-size: 16px;
+      font-weight: 800;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .dcls-dl-exam-summary {
+      background: rgba(2, 132, 199, 0.07);
+      border: 1.5px solid rgba(2, 132, 199, 0.28);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-bottom: 16px;
+    }
+    .dcls-dl-exam-summary h4 {
+      margin: 0 0 4px 0;
+      font-size: 15px;
+      font-weight: 800;
+      color: #0f172a;
+    }
+    :root[data-dcls-theme="muc-co"] .dcls-dl-exam-summary h4 {
+      color: #f8fafc;
+    }
+    .dcls-dl-exam-summary p {
+      margin: 0;
+      font-size: 12.8px;
+      color: #0369a1;
+      font-weight: 700;
+    }
+    :root[data-dcls-theme="muc-co"] .dcls-dl-exam-summary p {
+      color: #7dd3fc;
+    }
+    .dcls-dl-section-label {
+      font-size: 12.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #334155;
+      margin: 14px 0 8px;
+      display: block;
+    }
+    :root[data-dcls-theme="muc-co"] .dcls-dl-section-label {
+      color: #cbd5e1;
+    }
+    .dcls-dl-radio-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .dcls-dl-radio-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 11px 14px;
+      border-radius: 10px;
+      border: 1.5px solid rgba(148, 163, 184, 0.38);
+      background: rgba(248, 250, 252, 0.8);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    :root[data-dcls-theme="muc-co"] .dcls-dl-radio-card {
+      background: rgba(15, 23, 42, 0.65);
+      border-color: rgba(148, 163, 184, 0.25);
+    }
+    .dcls-dl-radio-card:hover {
+      border-color: #0284c7;
+    }
+    .dcls-dl-radio-card input[type="radio"] {
+      margin-top: 3px;
+      accent-color: #0284c7;
+      transform: scale(1.15);
+    }
+    .dcls-dl-radio-card strong {
+      display: block;
+      font-size: 13.8px;
+      margin-bottom: 2px;
+    }
+    .dcls-dl-radio-card span {
+      display: block;
+      font-size: 12.2px;
+      color: #64748b;
+      line-height: 1.45;
+    }
+    :root[data-dcls-theme="muc-co"] .dcls-dl-radio-card span {
+      color: #94a3b8;
+    }
+    .dcls-dl-format-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 20px;
+    }
+    @media (max-width: 540px) {
+      .dcls-dl-format-actions {
+        grid-template-columns: 1fr;
+      }
+    }
+    .dcls-dl-exec-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      font-weight: 800;
+      transition: all 0.2s ease;
+      text-align: center;
+    }
+    .dcls-dl-exec-btn--word {
+      background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%);
+      color: #ffffff;
+      box-shadow: 0 6px 18px rgba(29, 78, 216, 0.32);
+    }
+    .dcls-dl-exec-btn--pdf {
+      background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+      color: #ffffff;
+      box-shadow: 0 6px 18px rgba(220, 38, 38, 0.32);
+    }
+    .dcls-dl-exec-btn:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.07);
+    }
+    .dcls-dl-exec-btn strong {
+      font-size: 15px;
+    }
+    .dcls-dl-exec-btn small {
+      font-size: 11.5px;
+      opacity: 0.9;
+      font-weight: 600;
+    }
+
+    /* KHUNG XEM TRƯỚC & XUẤT PDF CHUẨN A4 TRỰC TIẾP TRÊN TRANG */
+    .dcls-pdf-preview-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 10060;
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(6px);
+      display: none;
+      flex-direction: column;
+    }
+    .dcls-pdf-preview-overlay.active {
+      display: flex;
+    }
+    .dcls-pdf-preview-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 12px 20px;
+      background: #0f172a;
+      color: #f8fafc;
+      border-bottom: 2px solid #0284c7;
+      flex-shrink: 0;
+    }
+    .dcls-pdf-preview-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 24px 16px 60px;
+      display: flex;
+      justify-content: center;
+    }
+    .dcls-pdf-a4-sheet {
+      width: 100%;
+      max-width: 210mm;
+      background: #ffffff;
+      color: #000000;
+      padding: 18mm 18mm 20mm 22mm;
+      border-radius: 4px;
+      box-shadow: 0 16px 48px rgba(0, 0, 0, 0.5);
+      font-family: "Times New Roman", Times, serif;
+      font-size: 12pt;
+      line-height: 1.5;
+      box-sizing: border-box;
+    }
+
+    /* KHI IN HOẶC XUẤT PDF TRỰC TIẾP TỪ TRÌNH DUYỆT (CTRL+P / SAVE AS PDF) */
+    @media print {
+      body.dcls-printing-exam-pdf > *:not(#dcls-pdf-preview-overlay) {
+        display: none !important;
+      }
+      body.dcls-printing-exam-pdf {
+        background: #ffffff !important;
+        color: #000000 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+      body.dcls-printing-exam-pdf #dcls-pdf-preview-overlay {
+        position: static !important;
+        display: block !important;
+        background: #ffffff !important;
+        backdrop-filter: none !important;
+      }
+      body.dcls-printing-exam-pdf .dcls-pdf-preview-toolbar {
+        display: none !important;
+      }
+      body.dcls-printing-exam-pdf .dcls-pdf-preview-body {
+        padding: 0 !important;
+        overflow: visible !important;
+        display: block !important;
+      }
+      body.dcls-printing-exam-pdf .dcls-pdf-a4-sheet {
+        max-width: 100% !important;
+        width: 100% !important;
+        padding: 0 !important;
+        box-shadow: none !important;
+        border: none !important;
+      }
+    }
+  </style>
+
+  <!-- MODAL TÙY CHỌN TẢI ĐỀ (WORD / PDF) -->
+  <div id="download-exam-modal-overlay" class="dcls-dl-modal-overlay" onclick="if(event.target===this) dongModalTaiDe()">
+    <div class="dcls-dl-modal-box" role="dialog" aria-modal="true" aria-labelledby="dcls-dl-modal-heading">
+      <div class="dcls-dl-modal-header">
+        <div>
+          <h3 class="dcls-dl-modal-title" id="dcls-dl-modal-heading">📥 Tải Đề Khảo Thí Về Máy (Word & PDF)</h3>
+          <div class="dcls-dl-modal-sub">Định dạng văn bản chuẩn Bộ GD&ĐT (Khổ A4 · Times New Roman 12pt · Nguyên văn 100% câu hỏi, đáp án & dẫn chứng)</div>
+        </div>
+        <button type="button" class="dcls-dl-close-btn" onclick="dongModalTaiDe()" aria-label="Đóng hộp thoại tải đề">✕</button>
+      </div>
+
+      <div class="dcls-dl-exam-summary">
+        <h4 id="dcls-dl-exam-title">Đề Số 01: BÀI 1. LIÊN HỢP QUỐC</h4>
+        <p id="dcls-dl-exam-specs">25 Câu Trắc Nghiệm Phần I · 4 Đoạn Tư Liệu Đúng/Sai Phần II</p>
+      </div>
+
+      <span class="dcls-dl-section-label">1. Chọn Nội Dung Tải Về:</span>
+      <div class="dcls-dl-radio-list">
+        <label class="dcls-dl-radio-card">
+          <input type="radio" name="dcls-dl-content-mode" value="full_solution" checked>
+          <div>
+            <strong>📘 Đề thi + Đáp án + Lời giải chi tiết 4 tầng & Dẫn chứng nguyên văn (Khuyên dùng)</strong>
+            <span>Bao gồm toàn bộ câu hỏi, bảng đáp án chuẩn, lời giải tổng quát, phân tích từng phương án nhiễu, sơ đồ ghi nhớ và trích dẫn nguyên văn SGK.</span>
+          </div>
+        </label>
+        <label class="dcls-dl-radio-card">
+          <input type="radio" name="dcls-dl-content-mode" value="exam_key">
+          <div>
+            <strong>📑 Đề thi chuẩn + Bảng đáp án tra nhanh ở cuối đề</strong>
+            <span>Phần đầu là đề thi sạch để làm bài; trang cuối cùng đính kèm bảng đáp án nhanh (1-A, 2-C... và Đúng/Sai) để tự chấm điểm.</span>
+          </div>
+        </label>
+        <label class="dcls-dl-radio-card">
+          <input type="radio" name="dcls-dl-content-mode" value="exam_only">
+          <div>
+            <strong>📄 Chỉ tải Đề thi trắng (Không kèm đáp án)</strong>
+            <span>Đề thi sạch 100% có khung điền Họ tên, Số báo danh, Điểm & Lời phê — dùng để tự bấm giờ làm trên giấy hoặc giáo viên in phát cho học sinh.</span>
+          </div>
+        </label>
+      </div>
+
+      <div id="dcls-dl-scope-section" style="display: none;">
+        <span class="dcls-dl-section-label">2. Chọn Phạm Vi Câu Hỏi Xuất File:</span>
+        <div class="dcls-dl-radio-list">
+          <label class="dcls-dl-radio-card">
+            <input type="radio" name="dcls-dl-scope-mode" value="standard" checked>
+            <div>
+              <strong id="dcls-dl-scope-standard-label">⚡ Đề tiêu chuẩn (25 câu Phần I + 4 đoạn Phần II)</strong>
+              <span>Cấu trúc chuẩn 45 phút thi Tốt nghiệp THPT 2025.</span>
+            </div>
+          </label>
+          <label class="dcls-dl-radio-card">
+            <input type="radio" name="dcls-dl-scope-mode" value="full_bank">
+            <div>
+              <strong id="dcls-dl-scope-full-label">📚 Toàn bộ ngân hàng câu hỏi của chuyên đề này</strong>
+              <span>Xuất trọn bộ tất cả các câu hỏi có trong bộ đề gốc mà không rút gọn.</span>
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <div class="dcls-dl-format-actions">
+        <button type="button" class="dcls-dl-exec-btn dcls-dl-exec-btn--word" id="btn-exec-download-word" onclick="thucThiTaiDeTuModal('word')">
+          <strong>📘 Tải File Word (.doc)</strong>
+          <small>Mở & chỉnh sửa ngay trên MS Word / Google Docs</small>
+        </button>
+        <button type="button" class="dcls-dl-exec-btn dcls-dl-exec-btn--pdf" id="btn-exec-download-pdf" onclick="thucThiTaiDeTuModal('pdf')">
+          <strong>📕 Xuất / Lưu File PDF (.pdf)</strong>
+          <small>Bản in Vector A4 sắc nét · Lưu thành PDF ngay</small>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- KHUNG XEM TRƯỚC & XUẤT FILE PDF VECTOR A4 -->
+  <div id="dcls-pdf-preview-overlay" class="dcls-pdf-preview-overlay">
+    <div class="dcls-pdf-preview-toolbar">
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <span style="font-size: 20px;">📕</span>
+        <div>
+          <strong style="font-size: 14.5px; display: block;" id="dcls-pdf-toolbar-title">Bản In Chuẩn PDF A4 — Thao Trường Khảo Thí</strong>
+          <span style="font-size: 12px; color: #94a3b8;">Trong hộp thoại In của trình duyệt, chọn Điểm đến (Destination): <strong>"Lưu dưới dạng PDF" (Save as PDF)</strong> để lưu file PDF Vector sắc nét.</span>
+        </div>
+      </div>
+      <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+        <button type="button" class="dcls-btn-download-exam" style="background: linear-gradient(135deg, #dc2626, #b91c1c); border-color: #f87171;" onclick="kichHoatLenhInPdf()">
+          🖨️ Lưu thành PDF / In ngay (Ctrl+P)
+        </button>
+        <button type="button" class="dcls-btn-download-exam" style="background: linear-gradient(135deg, #1d4ed8, #1e40af); border-color: #60a5fa;" onclick="taiBanWordTuKhungPdf()">
+          📘 Tải luôn bản Word (.doc)
+        </button>
+        <button type="button" class="dcls-btn-download-exam" style="background: #334155; border-color: #64748b;" onclick="dongKhungXemTruocPdf()">
+          ✕ Đóng bản xem trước
+        </button>
+      </div>
+    </div>
+    <div class="dcls-pdf-preview-body">
+      <div id="dcls-pdf-a4-sheet" class="dcls-pdf-a4-sheet"></div>
+    </div>
+  </div>
+
+  <script>
+  // =========================================================================
+  // BỘ XỬ LÝ TẢI ĐỀ KHẢO THÍ RA FILE WORD (.DOC) VÀ PDF (.PDF CHUẨN A4)
+  // =========================================================================
+  (function() {
+    let targetDownloadExamSource = null;
+    let targetDownloadActiveSample = null;
+    let lastPdfExportExam = null;
+    let lastPdfExportMode = 'full_solution';
+
+    function sampleQuestionsForStandardExam(items, limit) {
+      const copy = Array.isArray(items) ? items.slice() : [];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy.slice(0, limit);
+    }
+
+    function timBoDeTheoId(examId) {
+      if (typeof currentExam !== 'undefined' && currentExam && currentExam.id === examId) {
+        const fullSource = (typeof EXAMS_DATA !== 'undefined' && Array.isArray(EXAMS_DATA))
+          ? EXAMS_DATA.find(e => e.id === examId)
+          : null;
+        return {
+          sourceExam: fullSource || currentExam,
+          activeSample: currentExam
+        };
+      }
+      const found = (typeof EXAMS_DATA !== 'undefined' && Array.isArray(EXAMS_DATA))
+        ? EXAMS_DATA.find(e => e.id === examId)
+        : null;
+      if (found) {
+        return { sourceExam: found, activeSample: null };
+      }
+      return null;
+    }
+
+    function taoBoDeNgauNhienTamThoi() {
+      const g = typeof selectedGrade !== 'undefined' ? selectedGrade : 12;
+      const d = typeof selectedDifficulty !== 'undefined' ? selectedDifficulty : 'medium';
+      let candidates = (typeof getCandidateExams === 'function')
+        ? getCandidateExams(g, d).filter(ex => !ex.id.startsWith('de-11-bai-') && (ex.part1 || []).length >= 25 && (ex.part2 || []).length >= 4)
+        : [];
+      if (!candidates.length && typeof EXAMS_DATA !== 'undefined') {
+        candidates = EXAMS_DATA.filter(ex => (ex.part1 || []).length > 0);
+      }
+      const chosen = candidates[Math.floor(Math.random() * candidates.length)] || (EXAMS_DATA && EXAMS_DATA[0]);
+      if (!chosen) return null;
+      const sampled = {
+        ...chosen,
+        part1: (chosen.part1 || []).length > 25 ? sampleQuestionsForStandardExam(chosen.part1, 25) : (chosen.part1 || []),
+        part2: (chosen.part2 || []).length > 4 ? sampleQuestionsForStandardExam(chosen.part2, 4) : (chosen.part2 || [])
+      };
+      return { sourceExam: chosen, activeSample: sampled };
+    }
+
+    function chuanBiDuLieuXuat(sourceExam, activeSample, scopeMode) {
+      if (!sourceExam) return null;
+      if (scopeMode === 'full_bank') {
+        return sourceExam;
+      }
+      if (activeSample) {
+        return activeSample;
+      }
+      const preserveCounts = String(sourceExam.id || '').startsWith('de-11-bai-') || String(sourceExam.id || '').startsWith('de-10-chu-de-');
+      const p1 = Array.isArray(sourceExam.part1) ? sourceExam.part1 : [];
+      const p2 = Array.isArray(sourceExam.part2) ? sourceExam.part2 : [];
+      if (!preserveCounts && !sourceExam.practiceOnly && (p1.length > 25 || p2.length > 4)) {
+        return {
+          ...sourceExam,
+          part1: p1.length > 25 ? p1.slice(0, 25) : p1,
+          part2: p2.length > 4 ? p2.slice(0, 4) : p2
+        };
+      }
+      return sourceExam;
+    }
+
+    function capNhatThongTinModalTaiDe(sourceExam, activeSample, defaultContentMode) {
+      targetDownloadExamSource = sourceExam;
+      targetDownloadActiveSample = activeSample;
+
+      const titleEl = document.getElementById('dcls-dl-exam-title');
+      const specsEl = document.getElementById('dcls-dl-exam-specs');
+      const scopeSec = document.getElementById('dcls-dl-scope-section');
+      const stdLabel = document.getElementById('dcls-dl-scope-standard-label');
+      const fullLabel = document.getElementById('dcls-dl-scope-full-label');
+
+      const p1Full = Array.isArray(sourceExam.part1) ? sourceExam.part1.length : 0;
+      const p2Full = Array.isArray(sourceExam.part2) ? sourceExam.part2.length : 0;
+      const p2StmtFull = (sourceExam.part2 || []).reduce((s, g) => s + (Array.isArray(g.statements) ? g.statements.length : 0), 0);
+      const p3Full = Array.isArray(sourceExam.essays) ? sourceExam.essays.length : (Array.isArray(sourceExam.part3) ? sourceExam.part3.length : 0);
+
+      if (titleEl) titleEl.textContent = sourceExam.title || 'Đề Khảo Thí Lịch Sử';
+      if (specsEl) {
+        const parts = [];
+        if (p1Full > 0) parts.push(`${p1Full} Câu TN Phần I`);
+        if (p2Full > 0) parts.push(`${p2Full} Đoạn Đúng/Sai (${p2StmtFull} ý) Phần II`);
+        if (p3Full > 0) parts.push(`${p3Full} Câu Tự luận Phần III`);
+        parts.push(sourceExam.topic || 'Chuẩn Bộ GD&ĐT 2025');
+        specsEl.textContent = parts.join(' · ');
+      }
+
+      if (defaultContentMode) {
+        const radio = document.querySelector(`input[name="dcls-dl-content-mode"][value="${defaultContentMode}"]`);
+        if (radio) radio.checked = true;
+      }
+
+      const isLargeBank = p1Full > 25 || p2Full > 4;
+      if (scopeSec) {
+        if (isLargeBank) {
+          scopeSec.style.display = 'block';
+          const stdP1 = activeSample ? (activeSample.part1 || []).length : Math.min(25, p1Full);
+          const stdP2 = activeSample ? (activeSample.part2 || []).length : Math.min(4, p2Full);
+          if (stdLabel) stdLabel.textContent = `⚡ Đề tiêu chuẩn (${stdP1} câu Phần I + ${stdP2} đoạn Phần II)`;
+          if (fullLabel) fullLabel.textContent = `📚 Toàn bộ ngân hàng của đề này (${p1Full} câu Phần I + ${p2Full} đoạn Phần II)`;
+          const stdRadio = document.querySelector('input[name="dcls-dl-scope-mode"][value="standard"]');
+          if (stdRadio) stdRadio.checked = true;
+        } else {
+          scopeSec.style.display = 'none';
+        }
+      }
+
+      const modal = document.getElementById('download-exam-modal-overlay');
+      if (modal) modal.classList.add('active');
+    }
+
+    window.moModalTaiDe = function(examId, defaultContentMode) {
+      const res = timBoDeTheoId(examId);
+      if (!res || !res.sourceExam) return;
+      capNhatThongTinModalTaiDe(res.sourceExam, res.activeSample, defaultContentMode || 'full_solution');
+    };
+
+    window.moModalTaiDeHienTai = function(defaultContentMode) {
+      if (typeof currentExam !== 'undefined' && currentExam) {
+        const fullSource = (typeof EXAMS_DATA !== 'undefined' && Array.isArray(EXAMS_DATA))
+          ? (EXAMS_DATA.find(e => e.id === currentExam.id) || currentExam)
+          : currentExam;
+        capNhatThongTinModalTaiDe(fullSource, currentExam, defaultContentMode || 'full_solution');
+      } else if (typeof EXAMS_DATA !== 'undefined' && EXAMS_DATA.length > 0) {
+        capNhatThongTinModalTaiDe(EXAMS_DATA[0], null, defaultContentMode || 'full_solution');
+      }
+    };
+
+    window.moModalTaiDeNgauNhien = function() {
+      const res = taoBoDeNgauNhienTamThoi();
+      if (!res) return;
+      capNhatThongTinModalTaiDe(res.sourceExam, res.activeSample, 'full_solution');
+    };
+
+    window.dongModalTaiDe = function() {
+      const modal = document.getElementById('download-exam-modal-overlay');
+      if (modal) modal.classList.remove('active');
+    };
+
+    window.taiDeNhanh = function(examId, format) {
+      const res = timBoDeTheoId(examId);
+      if (!res || !res.sourceExam) return;
+      const examToExport = chuanBiDuLieuXuat(res.sourceExam, res.activeSample, 'standard');
+      if (format === 'word') {
+        xuatVaTaiFileWord(examToExport, 'full_solution');
+      } else {
+        xuatVaMoKhungPdf(examToExport, 'full_solution');
+      }
+    };
+
+    window.taiDeNgauNhienNhanh = function(format) {
+      const res = taoBoDeNgauNhienTamThoi();
+      if (!res || !res.activeSample) return;
+      if (format === 'word') {
+        xuatVaTaiFileWord(res.activeSample, 'full_solution');
+      } else {
+        xuatVaMoKhungPdf(res.activeSample, 'full_solution');
+      }
+    };
+
+    window.thucThiTaiDeTuModal = function(format) {
+      if (!targetDownloadExamSource) return;
+      const contentRadio = document.querySelector('input[name="dcls-dl-content-mode"]:checked');
+      const scopeRadio = document.querySelector('input[name="dcls-dl-scope-mode"]:checked');
+      const contentMode = contentRadio ? contentRadio.value : 'full_solution';
+      const scopeSection = document.getElementById('dcls-dl-scope-section');
+      const scopeMode = (scopeSection && scopeSection.style.display !== 'none' && scopeRadio)
+        ? scopeRadio.value
+        : 'standard';
+
+      const examToExport = chuanBiDuLieuXuat(targetDownloadExamSource, targetDownloadActiveSample, scopeMode);
+      dongModalTaiDe();
+
+      if (format === 'word') {
+        xuatVaTaiFileWord(examToExport, contentMode);
+      } else {
+        xuatVaMoKhungPdf(examToExport, contentMode);
+      }
+    };
+
+    function escDocHtml(str) {
+      if (str === null || str === undefined) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function cleanOptionPrefix(str) {
+      const raw = (typeof cleanImportedExamText === 'function') ? cleanImportedExamText(String(str || '')) : String(str || '');
+      return raw.replace(/^[A-E]\s*[\.\:\)]\s*/i, '').trim();
+    }
+
+    function resolveAbsUrl(relPath) {
+      if (!relPath) return '';
+      try {
+        return new URL(relPath, window.location.href).href;
+      } catch (_) {
+        return relPath;
+      }
+    }
+
+    function taoTenFileChuan(exam, contentMode, ext) {
+      const rawTitle = String((exam && (exam.id || exam.title)) || 'de-lich-su')
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/đ/g, 'd').replace(/Đ/g, 'D')
+        .replace(/[^a-zA-Z0-9]+/g, '-')
+        .replace(/^-+|-+$/g, '')
+        .toLowerCase();
+      const suffix = contentMode === 'exam_only'
+        ? 'de-thi-chuan'
+        : (contentMode === 'exam_key' ? 'de-kem-dap-an' : 'de-dap-an-dan-chung-chi-tiet');
+      return `dau-chan-lich-su_${rawTitle}_${suffix}.${ext}`;
+    }
+
+    // DỰNG NỘI DUNG HTML CHUẨN VĂN BẢN KHẢO THÍ BỘ GD&ĐT CHO CẢ WORD (.DOC) & PDF (.PDF)
+    function dungNoiDungDeThiHtml(exam, contentMode) {
+      const p1 = Array.isArray(exam.part1) ? exam.part1 : [];
+      const p2 = Array.isArray(exam.part2) ? exam.part2 : [];
+      const p3 = Array.isArray(exam.essays) ? exam.essays : (Array.isArray(exam.part3) ? exam.part3 : []);
+      const p2StmtCount = p2.reduce((s, g) => s + (Array.isArray(g.statements) ? g.statements.length : 0), 0);
+      const timeMins = exam.time ? Math.round(exam.time / 60) : 45;
+      const examCode = String(exam.id || 'DCLS-2025').toUpperCase();
+
+      const modeBadgeText = contentMode === 'exam_only'
+        ? 'ĐỀ KHẢO THÍ CHÍNH THỨC (BẢN ĐỀ THI)'
+        : (contentMode === 'exam_key'
+          ? 'ĐỀ KHẢO THÍ KÈM BẢNG ĐÁP ÁN CHUẨN'
+          : 'ĐỀ KHẢO THÍ KÈM ĐÁP ÁN, LỜI GIẢI 4 TẦNG & DẪN CHỨNG NGUYÊN VĂN');
+
+      let html = `
+        <table style="width:100%; border-collapse:collapse; margin-bottom:10pt; font-family:'Times New Roman', Times, serif;">
+          <tr>
+            <td style="width:44%; text-align:center; vertical-align:top; font-size:11pt; line-height:1.35;">
+              <strong>DỰ ÁN SỬ HỌC SỐ ĐẠI VIỆT HÙNG CA</strong><br>
+              <strong>THAO TRƯỜNG KHẢO THÍ THPT</strong><br>
+              <span>--------------------</span><br>
+              <em>(Đề thi có ${p1.length} câu TN &amp; ${p2.length} đoạn Tư liệu)</em>
+            </td>
+            <td style="width:56%; text-align:center; vertical-align:top; font-size:11.5pt; line-height:1.35;">
+              <strong>KỲ KHẢO THÍ LỊCH SỬ CHUẨN BỘ GD&amp;ĐT NĂM 2025</strong><br>
+              <strong>Môn: LỊCH SỬ — ${escDocHtml(exam.topic || 'CHƯƠNG TRÌNH GDPT 2018')}</strong><br>
+              <em>Thời gian làm bài: ${timeMins} phút (không kể thời gian phát đề)</em><br>
+              <span>--------------------</span>
+            </td>
+          </tr>
+        </table>
+
+        <div style="text-align:center; margin: 8pt 0 12pt; padding: 8pt 10pt; border: 1.5pt solid #1e293b; background: #f8fafc;">
+          <div style="font-size:13.5pt; font-weight:bold; text-transform:uppercase; color:#0f172a;">${escDocHtml(exam.title || 'ĐỀ KHẢO THÍ LỊCH SỬ')}</div>
+          <div style="font-size:10.5pt; color:#334155; margin-top:3pt;">
+            <strong>Mã đề: ${escDocHtml(examCode)}</strong> &nbsp;|&nbsp;
+            <strong>Chế độ bản in:</strong> ${modeBadgeText}
+          </div>
+        </div>
+
+        <table style="width:100%; border-collapse:collapse; margin-bottom:14pt; font-size:11.5pt;">
+          <tr>
+            <td style="padding:4pt 0; width:62%;"><strong>Họ và tên thí sinh:</strong> ........................................................................</td>
+            <td style="padding:4pt 0; width:38%;"><strong>Số báo danh / Lớp:</strong> ....................................</td>
+          </tr>
+        </table>
+
+        <table style="width:100%; border-collapse:collapse; border:1pt solid #000000; margin-bottom:16pt; font-size:11pt;">
+          <tr>
+            <td style="width:25%; border:1pt solid #000000; padding:6pt; text-align:center; font-weight:bold; background:#f1f5f9;">ĐIỂM SỐ</td>
+            <td style="width:75%; border:1pt solid #000000; padding:6pt; text-align:center; font-weight:bold; background:#f1f5f9;">LỜI PHÊ CỦA GIÁO VIÊN / HỘI ĐỒNG KHẢO THÍ</td>
+          </tr>
+          <tr>
+            <td style="height:42pt; border:1pt solid #000000; padding:6pt;">&nbsp;</td>
+            <td style="height:42pt; border:1pt solid #000000; padding:6pt;">&nbsp;</td>
+          </tr>
+        </table>
+      `;
+
+      // PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN
+      if (p1.length > 0) {
+        html += `
+          <div style="margin-top:10pt; margin-bottom:8pt; padding:5pt 8pt; background:#e2e8f0; border-left:4pt solid #0f172a; font-weight:bold; font-size:12pt;">
+            PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn (${p1.length} câu — ${p2.length > 0 ? '6,0' : '10,0'} điểm).
+            <div style="font-weight:normal; font-style:italic; font-size:11pt;">Thí sinh trả lời từ câu 1 đến câu ${p1.length}. Mỗi câu hỏi thí sinh chỉ chọn một phương án.</div>
+          </div>
+        `;
+
+        p1.forEach((q, idx) => {
+          const opts = Array.isArray(q.options) ? q.options : (Array.isArray(q.opts) ? q.opts : []);
+          const letters = opts.map((_, oIdx) => String.fromCharCode(65 + oIdx));
+          const allImgs = Array.isArray(q.images) && q.images.length > 0 ? q.images : (q.image ? [q.image] : []);
+          const imgsHtml = allImgs.map(src => `
+            <div style="margin:6pt 0; text-align:center;">
+              <img src="${escDocHtml(resolveAbsUrl(src))}" alt="Hình tư liệu" style="max-width:320pt; height:auto; border:1pt solid #94a3b8;" />
+            </div>
+          `).join('');
+          const sharedCtx = q.shared_context
+            ? `<div style="margin:4pt 0 6pt; padding:6pt 10pt; border-left:2.5pt solid #475569; background:#f8fafc; font-style:italic; font-size:11pt;"><strong>Ngữ liệu tư liệu:</strong><br>${escDocHtml(q.shared_context).replace(/\n/g, '<br>')}</div>`
+            : '';
+
+          html += `
+            <div style="margin-bottom:10pt; page-break-inside:avoid;">
+              <div style="font-size:12pt; line-height:1.45;">
+                <strong>Câu ${idx + 1}:</strong> ${escDocHtml(q.q || '').replace(/\n/g, '<br>')}
+              </div>
+              ${sharedCtx}
+              ${imgsHtml}
+              <table style="width:100%; border-collapse:collapse; margin-top:4pt; font-size:11.5pt;">
+                ${opts.map((optText, oIdx) => `
+                  <tr>
+                    <td style="padding:2pt 0 2pt 12pt; vertical-align:top; line-height:1.4;">
+                      <strong>${letters[oIdx]}.</strong> ${escDocHtml(cleanOptionPrefix(optText))}
+                    </td>
+                  </tr>
+                `).join('')}
+              </table>
+            </div>
+          `;
+        });
+      }
+
+      // PHẦN II: TRẮC NGHIỆM ĐÚNG / SAI TƯ LIỆU
+      if (p2.length > 0) {
+        html += `
+          <div style="margin-top:16pt; margin-bottom:8pt; padding:5pt 8pt; background:#e2e8f0; border-left:4pt solid #0f172a; font-weight:bold; font-size:12pt;">
+            PHẦN II. Câu trắc nghiệm đúng sai (${p2.length} câu / ${p2StmtCount} lệnh hỏi — 4,0 điểm).
+            <div style="font-weight:normal; font-style:italic; font-size:11pt;">Thí sinh trả lời từ câu 1 đến câu ${p2.length}. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn Đúng hoặc Sai.</div>
+          </div>
+        `;
+
+        p2.forEach((p, idx) => {
+          const stmts = Array.isArray(p.statements) ? p.statements : [];
+          html += `
+            <div style="margin-bottom:14pt; page-break-inside:avoid;">
+              <div style="font-size:12pt; font-weight:bold; margin-bottom:4pt;">
+                Câu ${idx + 1} (Phần II): Đọc đoạn tư liệu sau đây:
+              </div>
+              <div style="margin:4pt 0 6pt; padding:8pt 10pt; border:1pt solid #64748b; background:#f8fafc; font-style:italic; font-size:11.5pt; line-height:1.5;">
+                ${escDocHtml(p.passage || '').replace(/\n/g, '<br>')}
+                <div style="text-align:right; font-style:normal; font-size:10.5pt; color:#334155; margin-top:4pt;">
+                  (${escDocHtml(p.source || 'Tư liệu Lịch sử chuẩn GDPT 2018')})
+                </div>
+              </div>
+              <table style="width:100%; border-collapse:collapse; border:1pt solid #000000; font-size:11.5pt; margin-top:4pt;">
+                <tr style="background:#f1f5f9; font-weight:bold;">
+                  <td style="width:76%; border:1pt solid #000000; padding:5pt 8pt;">Mệnh đề nhận định</td>
+                  <td style="width:12%; border:1pt solid #000000; padding:5pt 4pt; text-align:center;">Đúng</td>
+                  <td style="width:12%; border:1pt solid #000000; padding:5pt 4pt; text-align:center;">Sai</td>
+                </tr>
+                ${stmts.map(st => `
+                  <tr>
+                    <td style="border:1pt solid #000000; padding:5pt 8pt; line-height:1.45;">
+                      <strong>${escDocHtml(String(st.letter || '').toLowerCase())})</strong> ${escDocHtml(st.text || '')}
+                    </td>
+                    <td style="border:1pt solid #000000; padding:5pt 4pt; text-align:center;">&#9744;</td>
+                    <td style="border:1pt solid #000000; padding:5pt 4pt; text-align:center;">&#9744;</td>
+                  </tr>
+                `).join('')}
+              </table>
+            </div>
+          `;
+        });
+      }
+
+      // PHẦN III: TỰ LUẬN (NẾU CÓ)
+      if (p3.length > 0) {
+        html += `
+          <div style="margin-top:16pt; margin-bottom:8pt; padding:5pt 8pt; background:#e2e8f0; border-left:4pt solid #0f172a; font-weight:bold; font-size:12pt;">
+            PHẦN III. Câu hỏi tự luận chuyên sâu (${p3.length} câu).
+          </div>
+        `;
+        p3.forEach((es, idx) => {
+          html += `
+            <div style="margin-bottom:12pt; page-break-inside:avoid;">
+              <div style="font-size:12pt; line-height:1.45;">
+                <strong>Câu ${idx + 1} (${escDocHtml(es.points || 'Tự luận')}):</strong> ${escDocHtml(es.q || '').replace(/\n/g, '<br>')}
+              </div>
+            </div>
+          `;
+        });
+      }
+
+      html += `
+        <div style="text-align:center; font-weight:bold; margin: 16pt 0; font-size:11.5pt;">
+          -------------------- HẾT PHẦN ĐỀ THI --------------------
+        </div>
+      `;
+
+      // NẾU CHỈ TẢI ĐỀ TRẮNG THÌ DỪNG TẠI ĐÂY
+      if (contentMode === 'exam_only') {
+        return html;
+      }
+
+      // NGẮT TRANG SANG PHẦN BẢNG ĐÁP ÁN & LỜI GIẢI DẪN CHỨNG NGUYÊN VĂN
+      html += `
+        <br clear="all" style="page-break-before:always; mso-break-type:section-break" />
+        <div style="page-break-before:always; margin-top:10pt;">
+          <div style="text-align:center; padding:8pt 10pt; border:1.5pt solid #0f172a; background:#f1f5f9; margin-bottom:14pt;">
+            <div style="font-size:13.5pt; font-weight:bold; text-transform:uppercase;">BẢNG ĐÁP ÁN CHUẨN &amp; HƯỚNG DẪN GIẢI CHI TIẾT</div>
+            <div style="font-size:11pt; margin-top:2pt;">${escDocHtml(exam.title || '')} (Mã đề: ${escDocHtml(examCode)})</div>
+          </div>
+      `;
+
+      // 1. BẢNG ĐÁP ÁN TRA NHANH PHẦN I
+      if (p1.length > 0) {
+        html += `
+          <div style="font-weight:bold; font-size:12pt; margin-bottom:6pt;">I. BẢNG ĐÁP ÁN NHANH PHẦN I (TRẮC NGHIỆM NHIỀU LỰA CHỌN):</div>
+          <table style="width:100%; border-collapse:collapse; border:1pt solid #000000; margin-bottom:14pt; font-size:11pt; text-align:center;">
+        `;
+        const cols = 10;
+        for (let r = 0; r < p1.length; r += cols) {
+          const slice = p1.slice(r, r + cols);
+          html += `<tr style="background:#f8fafc; font-weight:bold;">`;
+          for (let c = 0; c < cols; c++) {
+            const qNum = r + c + 1;
+            html += `<td style="border:1pt solid #000000; padding:4pt;">${qNum <= p1.length ? 'Câu ' + qNum : ''}</td>`;
+          }
+          html += `</tr><tr>`;
+          for (let c = 0; c < cols; c++) {
+            const item = slice[c];
+            if (item) {
+              const ansIdx = item.ans !== undefined ? item.ans : item.answer;
+              const ansLetter = String.fromCharCode(65 + (typeof ansIdx === 'number' ? ansIdx : 0));
+              html += `<td style="border:1pt solid #000000; padding:4pt; font-weight:bold; color:#15803d;">${ansLetter}</td>`;
+            } else {
+              html += `<td style="border:1pt solid #000000; padding:4pt;">&nbsp;</td>`;
+            }
+          }
+          html += `</tr>`;
+        }
+        html += `</table>`;
+      }
+
+      // 2. BẢNG ĐÁP ÁN TRA NHANH PHẦN II
+      if (p2.length > 0) {
+        html += `
+          <div style="font-weight:bold; font-size:12pt; margin-bottom:6pt;">II. BẢNG ĐÁP ÁN NHANH PHẦN II (TRẮC NGHIỆM ĐÚNG / SAI TƯ LIỆU):</div>
+          <table style="width:100%; border-collapse:collapse; border:1pt solid #000000; margin-bottom:16pt; font-size:11pt; text-align:center;">
+            <tr style="background:#f8fafc; font-weight:bold;">
+              <td style="border:1pt solid #000000; padding:5pt;">Câu / Đoạn tư liệu</td>
+              <td style="border:1pt solid #000000; padding:5pt;">Ý a)</td>
+              <td style="border:1pt solid #000000; padding:5pt;">Ý b)</td>
+              <td style="border:1pt solid #000000; padding:5pt;">Ý c)</td>
+              <td style="border:1pt solid #000000; padding:5pt;">Ý d)</td>
+            </tr>
+            ${p2.map((p, idx) => {
+              const stmts = Array.isArray(p.statements) ? p.statements : [];
+              const getAns = (letChar) => {
+                const found = stmts.find(s => String(s.letter || '').toLowerCase() === letChar);
+                if (!found) return '-';
+                return found.isTrue ? '<strong style="color:#15803d;">ĐÚNG</strong>' : '<strong style="color:#b91c1c;">SAI</strong>';
+              };
+              return `
+                <tr>
+                  <td style="border:1pt solid #000000; padding:5pt; font-weight:bold;">Câu ${idx + 1}</td>
+                  <td style="border:1pt solid #000000; padding:5pt;">${getAns('a')}</td>
+                  <td style="border:1pt solid #000000; padding:5pt;">${getAns('b')}</td>
+                  <td style="border:1pt solid #000000; padding:5pt;">${getAns('c')}</td>
+                  <td style="border:1pt solid #000000; padding:5pt;">${getAns('d')}</td>
+                </tr>
+              `;
+            }).join('')}
+          </table>
+        `;
+      }
+
+      // NẾU CHỈ XUẤT ĐỀ + BẢNG ĐÁP ÁN NHANH THÌ KẾT THÚC TẠI ĐÂY
+      if (contentMode === 'exam_key') {
+        html += `</div>`;
+        return html;
+      }
+
+      // 3. LỜI GIẢI CHI TIẾT 4 TẦNG & DẪN CHỨNG NGUYÊN VĂN (FULL_SOLUTION)
+      if (p1.length > 0) {
+        html += `
+          <div style="font-weight:bold; font-size:12.5pt; margin:14pt 0 8pt; padding:5pt 8pt; background:#e2e8f0; border-left:4pt solid #0f172a;">
+            III. LỜI GIẢI CHI TIẾT &amp; DẪN CHỨNG NGUYÊN VĂN PHẦN I (TRẮC NGHIỆM ABCD):
+          </div>
+        `;
+        p1.forEach((q, idx) => {
+          const opts = Array.isArray(q.options) ? q.options : (Array.isArray(q.opts) ? q.opts : []);
+          const ansIdx = q.ans !== undefined ? q.ans : q.answer;
+          const ansLetter = String.fromCharCode(65 + (typeof ansIdx === 'number' ? ansIdx : 0));
+          const correctText = cleanOptionPrefix(opts[ansIdx] || '');
+          const generalExp = q.explanation_general || q.explain || 'Căn cứ kiến thức chuẩn SGK Lịch sử Chương trình GDPT 2018.';
+          const optExpObj = (q.option_explanations && typeof q.option_explanations === 'object') ? q.option_explanations : {};
+          const optExpKeys = Object.keys(optExpObj).filter(k => String(optExpObj[k] || '').trim().length > 0);
+          const cits = Array.isArray(q.evidence_citations) ? q.evidence_citations : [];
+
+          html += `
+            <div style="margin-bottom:12pt; padding:8pt 10pt; border:1pt solid #cbd5e1; background:#ffffff; page-break-inside:avoid;">
+              <div style="font-size:11.5pt; font-weight:bold; color:#15803d; margin-bottom:4pt;">
+                Câu ${idx + 1}: Chọn đáp án ${ansLetter} (${escDocHtml(correctText)})
+              </div>
+              <div style="font-size:11.5pt; line-height:1.45; margin-bottom:4pt;">
+                <strong>• Giải thích trọng tâm:</strong> ${escDocHtml(generalExp).replace(/\n/g, '<br>')}
+              </div>
+              ${optExpKeys.length > 0 ? `
+                <div style="font-size:11pt; line-height:1.45; margin:4pt 0; padding-left:10pt; border-left:2pt solid #0284c7;">
+                  <strong>• Phân tích từng phương án:</strong><br>
+                  ${optExpKeys.map(k => `<strong>Phương án ${escDocHtml(k)}:</strong> ${escDocHtml(optExpObj[k])}`).join('<br>')}
+                </div>
+              ` : ''}
+              ${q.visual_summary_md ? `
+                <div style="font-size:11pt; line-height:1.45; margin:4pt 0; padding:4pt 8pt; background:#fffbeb; border:1pt dashed #d97706;">
+                  <strong>• Sơ đồ / Ghi nhớ nhanh:</strong> ${escDocHtml(q.visual_summary_md).replace(/\n/g, '<br>')}
+                </div>
+              ` : ''}
+              ${cits.length > 0 ? cits.map(c => `
+                <div style="font-size:11pt; line-height:1.45; margin-top:4pt; padding:5pt 8pt; background:#f0fdf4; border-left:3pt solid #16a34a;">
+                  <strong>• Dẫn chứng nguyên văn (${escDocHtml(c.source_name || c.source_type || 'Sách giáo khoa GDPT 2018')}):</strong><br>
+                  <em>“${escDocHtml(c.verbatim_quote || '').replace(/\n/g, '<br>')}”</em>
+                </div>
+              `).join('') : ''}
+            </div>
+          `;
+        });
+      }
+
+      if (p2.length > 0) {
+        html += `
+          <div style="font-weight:bold; font-size:12.5pt; margin:16pt 0 8pt; padding:5pt 8pt; background:#e2e8f0; border-left:4pt solid #0f172a;">
+            IV. LỜI GIẢI CHI TIẾT &amp; DẪN CHỨNG NGUYÊN VĂN PHẦN II (ĐÚNG / SAI TƯ LIỆU):
+          </div>
+        `;
+        p2.forEach((p, idx) => {
+          const stmts = Array.isArray(p.statements) ? p.statements : [];
+          const pCits = Array.isArray(p.evidence_citations) ? p.evidence_citations : [];
+          html += `
+            <div style="margin-bottom:14pt; padding:8pt 10pt; border:1pt solid #cbd5e1; background:#ffffff; page-break-inside:avoid;">
+              <div style="font-size:12pt; font-weight:bold; margin-bottom:6pt;">
+                Giải chi tiết Câu ${idx + 1} (Phần II — Đúng/Sai):
+              </div>
+              ${(p.explanation_general || p.explain) ? `
+                <div style="font-size:11.5pt; line-height:1.45; margin-bottom:6pt;">
+                  <strong>• Phân tích tổng quát tư liệu:</strong> ${escDocHtml(p.explanation_general || p.explain).replace(/\n/g, '<br>')}
+                </div>
+              ` : ''}
+              ${stmts.map(st => `
+                <div style="font-size:11.5pt; line-height:1.45; margin-bottom:5pt; padding-left:8pt; border-left:2.5pt solid ${st.isTrue ? '#16a34a' : '#dc2626'};">
+                  <strong>Ý ${escDocHtml(String(st.letter || '').toLowerCase())}) — <span style="color:${st.isTrue ? '#15803d' : '#b91c1c'};">${st.isTrue ? 'ĐÚNG' : 'SAI'}</span>:</strong>
+                  ${escDocHtml(st.explanation || st.explain || '')}
+                  ${st.citation_quote ? `<br><em>📖 Dẫn chứng: “${escDocHtml(st.citation_quote)}”</em>` : ''}
+                </div>
+              `).join('')}
+              ${p.visual_summary_md ? `
+                <div style="font-size:11pt; line-height:1.45; margin:5pt 0; padding:4pt 8pt; background:#fffbeb; border:1pt dashed #d97706;">
+                  <strong>• Sơ đồ / Tóm tắt trực quan:</strong> ${escDocHtml(p.visual_summary_md).replace(/\n/g, '<br>')}
+                </div>
+              ` : ''}
+              ${pCits.length > 0 ? pCits.map(c => `
+                <div style="font-size:11pt; line-height:1.45; margin-top:4pt; padding:5pt 8pt; background:#f0fdf4; border-left:3pt solid #16a34a;">
+                  <strong>• Nguồn dẫn chứng (${escDocHtml(c.source_name || c.source_type || 'Tư liệu gốc')}):</strong><br>
+                  <em>“${escDocHtml(c.verbatim_quote || '').replace(/\n/g, '<br>')}”</em>
+                </div>
+              `).join('') : ''}
+            </div>
+          `;
+        });
+      }
+
+      if (p3.length > 0) {
+        html += `
+          <div style="font-weight:bold; font-size:12.5pt; margin:16pt 0 8pt; padding:5pt 8pt; background:#e2e8f0; border-left:4pt solid #0f172a;">
+            V. HƯỚNG DẪN CHẤM PHẦN III (TỰ LUẬN CHUYÊN SÂU):
+          </div>
+        `;
+        p3.forEach((es, idx) => {
+          const guide = es.guide || es.answer || es.explain || '';
+          html += `
+            <div style="margin-bottom:12pt; padding:8pt 10pt; border:1pt solid #cbd5e1; page-break-inside:avoid;">
+              <div style="font-weight:bold; font-size:11.5pt; margin-bottom:4pt;">Hướng dẫn Câu ${idx + 1} (Tự luận):</div>
+              <div style="font-size:11.5pt; line-height:1.5;">${escDocHtml(guide).replace(/\n/g, '<br>')}</div>
+            </div>
+          `;
+        });
+      }
+
+      html += `</div>`;
+      return html;
+    }
+
+    // 1. XUẤT VÀ TẢI FILE WORD (.DOC CHUẨN MICROSOFT WORD PRINT LAYOUT A4)
+    function xuatVaTaiFileWord(exam, contentMode) {
+      if (!exam) return;
+      const bodyHtml = dungNoiDungDeThiHtml(exam, contentMode);
+      const wordDocContent =
+        '\ufeff' +
+        '<html xmlns:o="urn:schemas-microsoft-com:office:office" ' +
+        'xmlns:w="urn:schemas-microsoft-com:office:word" ' +
+        'xmlns="http://www.w3.org/TR/REC-html40">' +
+        '<head><meta charset="utf-8"><title>' + escDocHtml(exam.title || 'Đề Thi Lịch Sử') + '</title>' +
+        '<!--[if gte mso 9]><xml><w:WordDocument><w:View>Print</w:View><w:Zoom>100</w:Zoom><w:DoNotOptimizeForBrowser/></w:WordDocument></xml><![endif]-->' +
+        '<style>' +
+        '@page Section1 { size: 595.3pt 841.9pt; margin: 2.0cm 2.0cm 2.0cm 2.5cm; mso-header-margin: 35.4pt; mso-footer-margin: 35.4pt; mso-paper-source: 0; }' +
+        'div.Section1 { page: Section1; font-family: "Times New Roman", Times, serif; font-size: 12pt; color: #000000; line-height: 1.45; }' +
+        'table { border-collapse: collapse; }' +
+        '</style></head><body><div class="Section1">' +
+        bodyHtml +
+        '</div></body></html>';
+
+      const blob = new Blob([wordDocContent], { type: 'application/msword;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = taoTenFileChuan(exam, contentMode, 'doc');
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(() => {
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      }, 600);
+    }
+
+    // 2. XUẤT VÀ MỞ KHUNG BẢN IN VECTOR PDF CHUẨN A4 (KÈM TỰ ĐỘNG GỌI LỆNH IN / SAVE AS PDF)
+    function xuatVaMoKhungPdf(exam, contentMode) {
+      if (!exam) return;
+      lastPdfExportExam = exam;
+      lastPdfExportMode = contentMode;
+
+      const sheet = document.getElementById('dcls-pdf-a4-sheet');
+      const overlay = document.getElementById('dcls-pdf-preview-overlay');
+      const toolbarTitle = document.getElementById('dcls-pdf-toolbar-title');
+
+      if (sheet) {
+        sheet.innerHTML = dungNoiDungDeThiHtml(exam, contentMode);
+      }
+      if (toolbarTitle) {
+        toolbarTitle.textContent = `📕 Bản In PDF A4: ${exam.title || 'Đề Khảo Thí Lịch Sử'}`;
+      }
+      if (overlay) {
+        overlay.classList.add('active');
+        document.body.classList.add('dcls-printing-exam-pdf');
+      }
+
+      // Tự động kích hoạt hộp thoại Save as PDF của trình duyệt sau 50ms để render đầy đủ DOM
+      setTimeout(() => {
+        kichHoatLenhInPdf();
+      }, 50);
+    }
+
+    window.kichHoatLenhInPdf = function() {
+      document.body.classList.add('dcls-printing-exam-pdf');
+      const prevTitle = document.title;
+      if (lastPdfExportExam) {
+        document.title = taoTenFileChuan(lastPdfExportExam, lastPdfExportMode, 'pdf').replace(/\.pdf$/i, '');
+      }
+      try {
+        window.print();
+      } catch (e) {
+        console.warn('[Thao Trường] Không thể mở hộp thoại in PDF:', e);
+      }
+      setTimeout(() => {
+        document.title = prevTitle;
+      }, 800);
+    };
+
+    window.taiBanWordTuKhungPdf = function() {
+      if (lastPdfExportExam) {
+        xuatVaTaiFileWord(lastPdfExportExam, lastPdfExportMode);
+      }
+    };
+
+    window.dongKhungXemTruocPdf = function() {
+      const overlay = document.getElementById('dcls-pdf-preview-overlay');
+      if (overlay) overlay.classList.remove('active');
+      document.body.classList.remove('dcls-printing-exam-pdf');
+    };
+
+    // =========================================================================
+    // 3. HỆ THỐNG TẢI ĐỀ THEO TỪNG BÀI HỌC / CHỦ ĐỀ (33 BÀI KHỐI 10 · 11 · 12)
+    //    Hỗ trợ tải từng bài riêng lẻ hoặc tích gộp nhiều bài học cùng lúc
+    // =========================================================================
+    function kiemTraDeThuocBaiHoc(ex, topicKey) {
+      if (!ex || !topicKey || topicKey === 'all') return false;
+      const eid = String(ex.id || '');
+      const cat = String(ex.category || '');
+      const src = String(ex.sourceExamId || '');
+
+      if (topicKey.startsWith('g10-')) {
+        if (topicKey === 'g10-chu-de-01') return eid.startsWith('de-10-chu-de-01') || cat === 'g10-chu-de-01';
+        if (topicKey === 'g10-chu-de-02') return eid.startsWith('de-10-chu-de-02') || cat === 'g10-chu-de-02';
+        if (topicKey === 'g10-chu-de-03') return eid.startsWith('de-10-chu-de-03') || cat === 'g10-chu-de-03' || src === 'de-10-chu-de-03';
+        if (topicKey === 'g10-chu-de-04') return eid.startsWith('de-10-chu-de-04') || cat === 'g10-chu-de-04' || src === 'de-10-chu-de-04';
+        if (topicKey === 'g10-chu-de-05') return eid.startsWith('de-10-chu-de-05') || cat === 'g10-chu-de-05';
+        if (topicKey === 'g10-chu-de-06') return eid.startsWith('de-10-chu-de-06') || cat === 'g10-chu-de-06' || src === 'de-10-chu-de-06';
+        if (topicKey === 'g10-tong-on') return eid.startsWith('de-10-tong-on') || cat === 'g10-tong-on';
+        return false;
+      }
+
+      if (topicKey.startsWith('g11-bai-')) {
+        const expectedPrefix = 'de-11-bai-' + topicKey.replace('g11-bai-', '');
+        return cat === topicKey || eid.startsWith(expectedPrefix);
+      }
+
+      if (topicKey === 'bai-01') return ['de-01', 'de-43'].includes(eid);
+      if (topicKey === 'bai-02') return ['de-02', 'de-03', 'de-44'].includes(eid);
+      if (topicKey === 'bai-03') return ['de-04', 'de-45'].includes(eid);
+      if (topicKey === 'bai-04') return (eid >= 'de-05' && eid <= 'de-11') || eid === 'de-46';
+      if (topicKey === 'bai-05') return (eid >= 'de-12' && eid <= 'de-17') || eid === 'de-47';
+      if (topicKey === 'bai-06') return eid >= 'de-18' && eid <= 'de-27';
+      if (topicKey === 'bai-07') return ['de-28', 'de-29'].includes(eid);
+      if (topicKey === 'bai-08') return ['de-30', 'de-31', 'de-32'].includes(eid);
+      if (topicKey === 'bai-09') return eid === 'de-33';
+      if (topicKey === 'bai-10-11') return eid >= 'de-34' && eid <= 'de-37';
+      if (topicKey === 'bai-12-14') return eid >= 'de-39' && eid <= 'de-42';
+      if (topicKey === 'hsg') return eid === 'de-38' || Boolean(ex.level && ex.level.includes('Học Sinh Giỏi'));
+      if (topicKey === 'tong-hop-12') return eid === 'de-12-tong-hop' || eid.startsWith('de-th-12-');
+      return false;
+    }
+
+    function layDanhSachTatCaBaiHoc() {
+      const cfg = (typeof CATALOG_TOPICS_CONFIG !== 'undefined' && CATALOG_TOPICS_CONFIG) ? CATALOG_TOPICS_CONFIG : {};
+      const list = [];
+      [10, 11, 12].forEach(grade => {
+        const items = Array.isArray(cfg[grade]) ? cfg[grade] : [];
+        items.forEach(item => {
+          list.push({
+            grade: grade,
+            value: item.value,
+            label: item.label
+          });
+        });
+      });
+      return list;
+    }
+
+    function chuanHoaKhoaCauHoi(text) {
+      return String(text || '')
+        .toLowerCase()
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    // Tổng hợp & khử trùng lặp câu hỏi của 1 hoặc nhiều bài học thành 1 bộ đề chuẩn
+    function tongHopBoDeTheoBai(topicKeys, scopeMode) {
+      const keys = Array.isArray(topicKeys) ? topicKeys.filter(Boolean) : [topicKeys].filter(Boolean);
+      if (!keys.length || typeof EXAMS_DATA === 'undefined' || !Array.isArray(EXAMS_DATA)) return null;
+
+      const allLessons = layDanhSachTatCaBaiHoc();
+      const matchedLessons = keys.map(k => allLessons.find(l => l.value === k) || { grade: 12, value: k, label: k });
+
+      // Tìm tất cả các đề thuộc các bài học đã chọn (ưu tiên đề gốc trước đề chia nhỏ de-th-*)
+      const matchedExams = EXAMS_DATA.filter(ex => keys.some(k => kiemTraDeThuocBaiHoc(ex, k)));
+      if (!matchedExams.length) return null;
+
+      matchedExams.sort((a, b) => {
+        const aSynth = String(a.id || '').startsWith('de-th-') ? 1 : 0;
+        const bSynth = String(b.id || '').startsWith('de-th-') ? 1 : 0;
+        return aSynth - bSynth;
+      });
+
+      const seenP1 = new Set();
+      const seenP2 = new Set();
+      const seenP3 = new Set();
+      const mergedP1 = [];
+      const mergedP2 = [];
+      const mergedP3 = [];
+
+      matchedExams.forEach(ex => {
+        (Array.isArray(ex.part1) ? ex.part1 : []).forEach(q => {
+          const normKey = chuanHoaKhoaCauHoi(q.q) + '|' + chuanHoaKhoaCauHoi((q.options || q.opts || []).join('|'));
+          if (!seenP1.has(normKey)) {
+            seenP1.add(normKey);
+            mergedP1.push(q);
+          }
+        });
+
+        (Array.isArray(ex.part2) ? ex.part2 : []).forEach(p => {
+          const stText = (Array.isArray(p.statements) ? p.statements : []).map(s => s.text || '').join('|');
+          const normKey = chuanHoaKhoaCauHoi(p.passage) + '|' + chuanHoaKhoaCauHoi(stText);
+          if (!seenP2.has(normKey)) {
+            seenP2.add(normKey);
+            mergedP2.push(p);
+          }
+        });
+
+        const p3Arr = Array.isArray(ex.essays) ? ex.essays : (Array.isArray(ex.part3) ? ex.part3 : []);
+        p3Arr.forEach(es => {
+          const normKey = chuanHoaKhoaCauHoi(es.q);
+          if (normKey && !seenP3.has(normKey)) {
+            seenP3.add(normKey);
+            mergedP3.push(es);
+          }
+        });
+      });
+
+      const gradesSet = Array.from(new Set(matchedLessons.map(l => l.grade)));
+      const gradeLabel = gradesSet.length === 1 ? `Khối ${gradesSet[0]}` : `Khối ${gradesSet.join('-')}`;
+      const mainTitle = matchedLessons.length === 1
+        ? `ĐỀ ÔN TẬP THEO BÀI (${gradeLabel.toUpperCase()}): ${matchedLessons[0].label.toUpperCase()}`
+        : `ĐỀ ÔN TẬP GỘP ${matchedLessons.length} BÀI HỌC (${gradeLabel.toUpperCase()})`;
+      const topicDesc = matchedLessons.map(l => l.label).join(' + ');
+
+      const fullCompiledExam = {
+        id: matchedLessons.length === 1 ? `bai-hoc-${matchedLessons[0].value}` : `gop-${matchedLessons.length}-bai-hoc`,
+        title: mainTitle,
+        topic: topicDesc,
+        grade: gradesSet[0] || 12,
+        badge: `Tải Đề Theo Bài Học · Gộp từ ${matchedExams.length} bộ đề nguồn`,
+        book: 'Dùng chung 3 bộ sách (Kết nối tri thức · Chân trời sáng tạo · Cánh diều)',
+        time: 2700,
+        sourceExamsCount: matchedExams.length,
+        part1: mergedP1,
+        part2: mergedP2,
+        essays: mergedP3
+      };
+
+      if (scopeMode === 'standard') {
+        return {
+          ...fullCompiledExam,
+          part1: mergedP1.length > 25 ? mergedP1.slice(0, 25) : mergedP1,
+          part2: mergedP2.length > 4 ? mergedP2.slice(0, 4) : mergedP2
+        };
+      }
+      return fullCompiledExam;
+    }
+
+    // Cập nhật thanh tải nhanh bài học ngay bên dưới Dropdown lọc Chủ đề / Bài học của Kho Đề Tự Chọn
+    window.capNhatThanhTaiNhanhBaiDangLoc = function() {
+      const bar = document.getElementById('dcls-active-topic-dl-bar');
+      const topicSelect = document.getElementById('select-filter-topic');
+      if (!bar || !topicSelect) return;
+
+      const val = topicSelect.value;
+      if (!val || val === 'all') {
+        bar.style.display = 'none';
+        return;
+      }
+
+      const compiled = tongHopBoDeTheoBai([val], 'full_bank');
+      if (!compiled) {
+        bar.style.display = 'none';
+        return;
+      }
+
+      const p1Count = (compiled.part1 || []).length;
+      const p2Count = (compiled.part2 || []).length;
+      const p2Stmts = (compiled.part2 || []).reduce((s, g) => s + (Array.isArray(g.statements) ? g.statements.length : 0), 0);
+      const p3Count = (compiled.essays || []).length;
+
+      const nameEl = document.getElementById('dcls-active-topic-name');
+      const statsEl = document.getElementById('dcls-active-topic-stats');
+      if (nameEl) nameEl.textContent = compiled.topic;
+      if (statsEl) {
+        const parts = [`Gộp ${compiled.sourceExamsCount} đề`];
+        if (p1Count > 0) parts.push(`${p1Count} câu TN`);
+        if (p2Count > 0) parts.push(`${p2Count} đoạn Đúng/Sai (${p2Stmts} ý)`);
+        if (p3Count > 0) parts.push(`${p3Count} câu Tự luận`);
+        statsEl.textContent = '· ' + parts.join(' · ');
+      }
+      bar.style.display = 'flex';
+    };
+
+    window.taiNhanhBaiDangLoc = function(format) {
+      const topicSelect = document.getElementById('select-filter-topic');
+      const val = topicSelect ? topicSelect.value : 'all';
+      if (!val || val === 'all') {
+        moModalTaiDeTheoBai();
+        return;
+      }
+      const compiled = tongHopBoDeTheoBai([val], 'full_bank');
+      if (!compiled) return;
+      if (format === 'word') {
+        xuatVaTaiFileWord(compiled, 'full_solution');
+      } else {
+        xuatVaMoKhungPdf(compiled, 'full_solution');
+      }
+    };
+
+    window.moTuyChonBaiDangLoc = function() {
+      const topicSelect = document.getElementById('select-filter-topic');
+      const val = topicSelect ? topicSelect.value : 'all';
+      if (!val || val === 'all') {
+        moModalTaiDeTheoBai();
+        return;
+      }
+      moTuyChonDeTheoBai(val);
+    };
+
+    // Tự động lắng nghe thay đổi trên #select-filter-topic & #select-filter-grade
+    const topicSelectEl = document.getElementById('select-filter-topic');
+    const gradeSelectEl = document.getElementById('select-filter-grade');
+    if (topicSelectEl) {
+      topicSelectEl.addEventListener('change', () => setTimeout(capNhatThanhTaiNhanhBaiDangLoc, 20));
+    }
+    if (gradeSelectEl) {
+      gradeSelectEl.addEventListener('change', () => setTimeout(capNhatThanhTaiNhanhBaiDangLoc, 20));
+    }
+
+    // Trạng thái của Modal Kho Tải Đề Theo Bài Học
+    let activeLessonModalGrade = 'all';
+    const selectedLessonKeys = new Set();
+
+    window.moModalTaiDeTheoBai = function(initialGrade) {
+      if (initialGrade !== undefined && initialGrade !== null) {
+        activeLessonModalGrade = String(initialGrade);
+      } else {
+        const gSel = document.getElementById('select-filter-grade');
+        activeLessonModalGrade = (gSel && gSel.value !== 'all') ? String(gSel.value) : 'all';
+      }
+      capNhatTabKhoiModalBaiHoc();
+      renderDanhSachBaiHocModal();
+      const modal = document.getElementById('lesson-download-modal-overlay');
+      if (modal) modal.classList.add('active');
+    };
+
+    window.dongModalTaiDeTheoBai = function() {
+      const modal = document.getElementById('lesson-download-modal-overlay');
+      if (modal) modal.classList.remove('active');
+    };
+
+    window.chonKhoiModalBaiHoc = function(gradeVal) {
+      activeLessonModalGrade = String(gradeVal);
+      capNhatTabKhoiModalBaiHoc();
+      renderDanhSachBaiHocModal();
+    };
+
+    function capNhatTabKhoiModalBaiHoc() {
+      document.querySelectorAll('.dcls-lesson-grade-tab').forEach(btn => {
+        const g = btn.getAttribute('data-grade');
+        btn.classList.toggle('active', g === activeLessonModalGrade);
+      });
+    }
+
+    function layCheDoNoiDungModalBaiHoc() {
+      const sel = document.getElementById('dcls-lesson-dl-content-mode');
+      return sel ? sel.value : 'full_solution';
+    }
+
+    function layPhamViModalBaiHoc() {
+      const sel = document.getElementById('dcls-lesson-dl-scope-mode');
+      return sel ? sel.value : 'full_bank';
+    }
+
+    window.renderDanhSachBaiHocModal = function() {
+      const container = document.getElementById('dcls-lesson-modal-list');
+      if (!container) return;
+
+      const searchInput = document.getElementById('dcls-lesson-modal-search');
+      const query = searchInput ? searchInput.value.trim().toLowerCase() : '';
+
+      const allLessons = layDanhSachTatCaBaiHoc().filter(item => {
+        if (activeLessonModalGrade !== 'all' && String(item.grade) !== activeLessonModalGrade) {
+          return false;
+        }
+        if (query && !item.label.toLowerCase().includes(query)) {
+          return false;
+        }
+        return true;
+      });
+
+      if (!allLessons.length) {
+        container.innerHTML = '<div style="text-align:center; padding:32px 16px; color:#64748b; font-weight:600;">Không tìm thấy bài học nào khớp với từ khóa.</div>';
+        capNhatThanhGopNhieuBai();
+        return;
+      }
+
+      const rowsHtml = allLessons.map(item => {
+        const compiled = tongHopBoDeTheoBai([item.value], 'full_bank');
+        const p1Count = compiled ? (compiled.part1 || []).length : 0;
+        const p2Count = compiled ? (compiled.part2 || []).length : 0;
+        const p2Stmts = compiled ? (compiled.part2 || []).reduce((s, g) => s + (Array.isArray(g.statements) ? g.statements.length : 0), 0) : 0;
+        const p3Count = compiled ? (compiled.essays || []).length : 0;
+        const srcCount = compiled ? compiled.sourceExamsCount : 0;
+        const isChecked = selectedLessonKeys.has(item.value);
+
+        const badgeColor = item.grade === 10 ? '#0284c7' : (item.grade === 11 ? '#d97706' : '#0d9488');
+        const specsParts = [];
+        if (srcCount > 0) specsParts.push(`Gộp từ ${srcCount} đề`);
+        if (p1Count > 0) specsParts.push(`<strong>${p1Count}</strong> câu TN Phần I`);
+        if (p2Count > 0) specsParts.push(`<strong>${p2Count}</strong> đoạn Đúng/Sai (${p2Stmts} ý) Phần II`);
+        if (p3Count > 0) specsParts.push(`<strong>${p3Count}</strong> câu Tự luận`);
+
+        return `
+          <div class="dcls-lesson-dl-row ${isChecked ? 'is-selected' : ''}" data-topic-key="${escDocHtml(item.value)}">
+            <label class="dcls-lesson-dl-check-area">
+              <input type="checkbox" class="dcls-lesson-checkbox" value="${escDocHtml(item.value)}" ${isChecked ? 'checked' : ''} onchange="batTatChonBaiGop('${escDocHtml(item.value)}', this.checked)">
+              <div class="dcls-lesson-dl-meta">
+                <div class="dcls-lesson-dl-title-line">
+                  <span class="dcls-lesson-grade-pill" style="background:${badgeColor};">Khối ${item.grade}</span>
+                  <strong class="dcls-lesson-title-text">${escDocHtml(item.label)}</strong>
+                </div>
+                <div class="dcls-lesson-dl-specs">${specsParts.join(' · ') || 'Đang cập nhật dữ liệu'}</div>
+              </div>
+            </label>
+            <div class="dcls-lesson-dl-actions">
+              <button type="button" class="dcls-card-dl-btn dcls-card-dl-btn--word" onclick="taiDeTheoBaiNhanh('${escDocHtml(item.value)}', 'word')" title="Tải ngay file Word (.doc) của bài học này">
+                📘 Word (.doc)
+              </button>
+              <button type="button" class="dcls-card-dl-btn dcls-card-dl-btn--pdf" onclick="taiDeTheoBaiNhanh('${escDocHtml(item.value)}', 'pdf')" title="Xuất ngay file PDF (.pdf) của bài học này">
+                📕 PDF (.pdf)
+              </button>
+              <button type="button" class="dcls-card-dl-btn dcls-card-dl-btn--modal" onclick="moTuyChonDeTheoBai('${escDocHtml(item.value)}')" title="Mở tùy chọn chi tiết cho bài học này">
+                ⚙️ Tùy chọn
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      container.innerHTML = rowsHtml;
+      capNhatThanhGopNhieuBai();
+    };
+
+    window.batTatChonBaiGop = function(topicKey, checked) {
+      if (checked) {
+        selectedLessonKeys.add(topicKey);
+      } else {
+        selectedLessonKeys.delete(topicKey);
+      }
+      const row = document.querySelector(`.dcls-lesson-dl-row[data-topic-key="${topicKey}"]`);
+      if (row) row.classList.toggle('is-selected', !!checked);
+      capNhatThanhGopNhieuBai();
+    };
+
+    window.chonTatCaBaiTrongKhoiHienTai = function() {
+      const checkboxes = document.querySelectorAll('#dcls-lesson-modal-list .dcls-lesson-checkbox');
+      const allChecked = Array.from(checkboxes).every(cb => cb.checked);
+      checkboxes.forEach(cb => {
+        cb.checked = !allChecked;
+        if (!allChecked) selectedLessonKeys.add(cb.value);
+        else selectedLessonKeys.delete(cb.value);
+        const row = cb.closest('.dcls-lesson-dl-row');
+        if (row) row.classList.toggle('is-selected', !allChecked);
+      });
+      capNhatThanhGopNhieuBai();
+    };
+
+    function capNhatThanhGopNhieuBai() {
+      const bar = document.getElementById('dcls-lesson-multi-footer');
+      const countEl = document.getElementById('dcls-lesson-multi-count');
+      if (!bar || !countEl) return;
+
+      const keys = Array.from(selectedLessonKeys);
+      if (keys.length === 0) {
+        countEl.textContent = 'Tích chọn 1 hoặc nhiều bài học bên trên để gộp thành 1 đề tổng hợp theo bài';
+        bar.classList.remove('has-selection');
+      } else {
+        const compiled = tongHopBoDeTheoBai(keys, 'full_bank');
+        const p1 = compiled ? (compiled.part1 || []).length : 0;
+        const p2 = compiled ? (compiled.part2 || []).length : 0;
+        countEl.innerHTML = `Đã chọn <strong>${keys.length} bài học</strong> (Tổng cộng: <strong>${p1} câu TN</strong> &amp; <strong>${p2} đoạn Đúng/Sai</strong> đã khử trùng lặp)`;
+        bar.classList.add('has-selection');
+      }
+    }
+
+    window.taiDeTheoBaiNhanh = function(topicKey, format) {
+      const contentMode = layCheDoNoiDungModalBaiHoc();
+      const scopeMode = layPhamViModalBaiHoc();
+      const compiled = tongHopBoDeTheoBai([topicKey], scopeMode);
+      if (!compiled) return;
+
+      if (format === 'word') {
+        xuatVaTaiFileWord(compiled, contentMode);
+      } else {
+        dongModalTaiDeTheoBai();
+        xuatVaMoKhungPdf(compiled, contentMode);
+      }
+    };
+
+    window.moTuyChonDeTheoBai = function(topicKey) {
+      const fullCompiled = tongHopBoDeTheoBai([topicKey], 'full_bank');
+      const stdCompiled = tongHopBoDeTheoBai([topicKey], 'standard');
+      if (!fullCompiled) return;
+      dongModalTaiDeTheoBai();
+      capNhatThongTinModalTaiDe(fullCompiled, stdCompiled, layCheDoNoiDungModalBaiHoc());
+    };
+
+    window.taiDeGopCacBaiDaChon = function(format) {
+      const keys = Array.from(selectedLessonKeys);
+      if (!keys.length) {
+        alert('Vui lòng tích chọn ít nhất 1 bài học trong danh sách để tải đề gộp!');
+        return;
+      }
+      const contentMode = layCheDoNoiDungModalBaiHoc();
+      const scopeMode = layPhamViModalBaiHoc();
+      const compiled = tongHopBoDeTheoBai(keys, scopeMode);
+      if (!compiled) return;
+
+      if (format === 'word') {
+        xuatVaTaiFileWord(compiled, contentMode);
+      } else {
+        dongModalTaiDeTheoBai();
+        xuatVaMoKhungPdf(compiled, contentMode);
+      }
+    };
+  })();
+  </script>
+
+  <!-- ========================================================================= -->
+  <!-- MODAL KHO TẢI ĐỀ THEO TỪNG BÀI HỌC & CHỦ ĐỀ (33 BÀI KHỐI 10 · 11 · 12)    -->
+  <!-- ========================================================================= -->
+  <style id="dcls-lesson-download-styles">
+    .dcls-active-topic-dl-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(13, 148, 136, 0.11) 0%, rgba(2, 132, 199, 0.11) 100%);
+      border: 1.5px solid rgba(13, 148, 136, 0.45);
+    }
+    .dcls-active-topic-dl-info {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 13.5px;
+    }
+    .dcls-active-topic-tag {
+      background: #0d9488;
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 6px;
+      letter-spacing: 0.4px;
+    }
+    .dcls-active-topic-dl-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .dcls-lesson-modal-box {
+      width: 100%;
+      max-width: 860px;
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      background: #ffffff;
+      color: #0f172a;
+      border: 2px solid #0d9488;
+      border-radius: 18px;
+      padding: 20px 22px;
+      box-shadow: 0 24px 64px rgba(11, 22, 44, 0.5);
+    }
+    :root[data-dcls-theme="muc-co"] .dcls-lesson-modal-box {
+      background: #0f1e36;
+      color: #f1f5f9;
+      border-color: #14b8a6;
+    }
+    .dcls-lesson-grade-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .dcls-lesson-grade-tab {
+      padding: 8px 14px;
+      border-radius: 10px;
+      border: 1.5px solid rgba(148, 163, 184, 0.35);
+      background: rgba(241, 245, 249, 0.85);
+      color: #334155;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    :root[data-dcls-theme="muc-co"] .dcls-lesson-grade-tab {
+      background: rgba(15, 23, 42, 0.7);
+      color: #cbd5e1;
+      border-color: rgba(148, 163, 184, 0.25);
+    }
+    .dcls-lesson-grade-tab.active {
+      background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%);
+      color: #ffffff;
+      border-color: #14b8a6;
+      box-shadow: 0 4px 12px rgba(13, 148, 136, 0.28);
+    }
+    .dcls-lesson-controls-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1.2fr 1.1fr;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    @media (max-width: 720px) {
+      .dcls-lesson-controls-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .dcls-lesson-input, .dcls-lesson-select {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1.5px solid rgba(148, 163, 184, 0.45);
+      background: #f8fafc;
+      color: #0f172a;
+      font-size: 13px;
+      font-weight: 600;
+      box-sizing: border-box;
+    }
+    :root[data-dcls-theme="muc-co"] .dcls-lesson-input,
+    :root[data-dcls-theme="muc-co"] .dcls-lesson-select {
+      background: #0b1528;
+      color: #f1f5f9;
+      border-color: rgba(148, 163, 184, 0.3);
+    }
+    .dcls-lesson-modal-list {
+      flex: 1;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding-right: 4px;
+      max-height: 48vh;
+      border-top: 1px solid rgba(148, 163, 184, 0.25);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+      padding-top: 10px;
+      padding-bottom: 10px;
+    }
+    .dcls-lesson-dl-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1.5px solid rgba(148, 163, 184, 0.32);
+      background: #f8fafc;
+      transition: all 0.18s ease;
+    }
+    :root[data-dcls-theme="muc-co"] .dcls-lesson-dl-row {
+      background: rgba(15, 23, 42, 0.68);
+      border-color: rgba(148, 163, 184, 0.22);
+    }
+    .dcls-lesson-dl-row.is-selected {
+      border-color: #0d9488;
+      background: rgba(13, 148, 136, 0.08);
+    }
+    @media (max-width: 680px) {
+      .dcls-lesson-dl-row {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .dcls-lesson-dl-actions {
+        width: 100%;
+        justify-content: flex-end;
+      }
+    }
+    .dcls-lesson-dl-check-area {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      cursor: pointer;
+      flex: 1;
+      min-width: 0;
+    }
+    .dcls-lesson-dl-check-area input[type="checkbox"] {
+      margin-top: 4px;
+      transform: scale(1.2);
+      accent-color: #0d9488;
+      flex-shrink: 0;
+    }
+    .dcls-lesson-dl-title-line {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 3px;
+    }
+    .dcls-lesson-grade-pill {
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+    .dcls-lesson-title-text {
+      font-size: 14px;
+      font-weight: 800;
+    }
+    .dcls-lesson-dl-specs {
+      font-size: 12.2px;
+      color: #475569;
+    }
+    :root[data-dcls-theme="muc-co"] .dcls-lesson-dl-specs {
+      color: #94a3b8;
+    }
+    .dcls-lesson-dl-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .dcls-lesson-multi-footer {
+      margin-top: 12px;
+      padding-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .dcls-lesson-multi-count {
+      font-size: 13px;
+      color: #475569;
+    }
+    :root[data-dcls-theme="muc-co"] .dcls-lesson-multi-count {
+      color: #cbd5e1;
+    }
+  </style>
+
+  <div id="lesson-download-modal-overlay" class="dcls-dl-modal-overlay" onclick="if(event.target===this) dongModalTaiDeTheoBai()">
+    <div class="dcls-lesson-modal-box" role="dialog" aria-modal="true" aria-labelledby="dcls-lesson-modal-heading">
+      <div class="dcls-dl-modal-header">
+        <div>
+          <h3 class="dcls-dl-modal-title" id="dcls-lesson-modal-heading" style="color: #0d9488;">📚 Kho Tải Đề Ôn Tập Theo Từng Bài Học (Khối 10 · 11 · 12)</h3>
+          <div class="dcls-dl-modal-sub">Tự động gom &amp; khử trùng lặp toàn bộ câu hỏi, đáp án và dẫn chứng nguyên văn theo đúng từng bài học SGK (hoặc tích gộp nhiều bài học cùng lúc)</div>
+        </div>
+        <button type="button" class="dcls-dl-close-btn" onclick="dongModalTaiDeTheoBai()" aria-label="Đóng kho tải đề theo bài">✕</button>
+      </div>
+
+      <!-- TAB CHỌN KHỐI LỚP -->
+      <div class="dcls-lesson-grade-tabs">
+        <button type="button" class="dcls-lesson-grade-tab active" data-grade="all" onclick="chonKhoiModalBaiHoc('all')">📜 Tất cả (33 Bài học)</button>
+        <button type="button" class="dcls-lesson-grade-tab" data-grade="10" onclick="chonKhoiModalBaiHoc('10')">🏛️ Khối 10 (7 Chủ đề)</button>
+        <button type="button" class="dcls-lesson-grade-tab" data-grade="11" onclick="chonKhoiModalBaiHoc('11')">⚔️ Khối 11 (13 Bài học)</button>
+        <button type="button" class="dcls-lesson-grade-tab" data-grade="12" onclick="chonKhoiModalBaiHoc('12')">⭐ Khối 12 (13 Bài học)</button>
+        <button type="button" class="dcls-lesson-grade-tab" style="margin-left:auto;" onclick="chonTatCaBaiTrongKhoiHienTai()">☑️ Chọn / Bỏ chọn tất cả</button>
+      </div>
+
+      <!-- THANH TÌM KIẾM BÀI HỌC + CHẾ ĐỘ NỘI DUNG + PHẠM VI -->
+      <div class="dcls-lesson-controls-grid">
+        <input type="text" id="dcls-lesson-modal-search" class="dcls-lesson-input" placeholder="🔍 Tìm tên bài học, chủ đề (VD: ASEAN, Điện Biên, Đổi mới...)" oninput="renderDanhSachBaiHocModal()">
+        <select id="dcls-lesson-dl-content-mode" class="dcls-lesson-select" aria-label="Chọn nội dung xuất file">
+          <option value="full_solution" selected>📘 Đề + Đáp án + Lời giải &amp; Dẫn chứng nguyên văn</option>
+          <option value="exam_key">📑 Đề thi + Bảng đáp án tra nhanh cuối đề</option>
+          <option value="exam_only">📄 Chỉ tải Đề thi trắng (Không kèm đáp án)</option>
+        </select>
+        <select id="dcls-lesson-dl-scope-mode" class="dcls-lesson-select" aria-label="Chọn số lượng câu hỏi mỗi bài">
+          <option value="full_bank" selected>📚 Trọn bộ tất cả câu hỏi của bài học</option>
+          <option value="standard">⚡ Rút gọn Đề chuẩn 45 phút (25 câu TN + 4 Đúng/Sai)</option>
+        </select>
+      </div>
+
+      <!-- DANH SÁCH 33 BÀI HỌC / CHỦ ĐỀ -->
+      <div id="dcls-lesson-modal-list" class="dcls-lesson-modal-list"></div>
+
+      <!-- THANH GỘP NHIỀU BÀI HỌC ĐÃ CHỌN -->
+      <div id="dcls-lesson-multi-footer" class="dcls-lesson-multi-footer">
+        <div id="dcls-lesson-multi-count" class="dcls-lesson-multi-count">
+          Tích chọn 1 hoặc nhiều bài học bên trên để gộp thành 1 đề tổng hợp theo bài
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+          <button type="button" class="dcls-btn-download-exam" style="background: linear-gradient(135deg, #1d4ed8, #1e40af); border-color: #60a5fa;" id="btn-multi-lesson-word" onclick="taiDeGopCacBaiDaChon('word')">
+            📘 Tải Word Các Bài Đã Chọn (.doc)
+          </button>
+          <button type="button" class="dcls-btn-download-exam" style="background: linear-gradient(135deg, #dc2626, #b91c1c); border-color: #f87171;" id="btn-multi-lesson-pdf" onclick="taiDeGopCacBaiDaChon('pdf')">
+            📕 Xuất PDF Các Bài Đã Chọn (.pdf)
+          </button>
+        </div>
+      </div>
     </div>
   </div>
 
