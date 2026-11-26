@@ -3,7 +3,7 @@
 // Sinh bởi: tools/sync_kho_tai_lieu_to_web.py — TUYỆT ĐỐI KHÔNG SỬA ĐỔI NỘI DUNG
 // ============================================================================
 window.KHO_DE_SYNC_META = {
-  "synced_at": "2026-11-26T15:49:29Z",
+  "synced_at": "2026-11-26T16:28:26Z",
   "source_project": "C:\\Users\\THIEN CHI\\Desktop\\kho tài liệu",
   "total_verified_questions": 4124,
   "overlay_from_uncommitted_shards": 0,

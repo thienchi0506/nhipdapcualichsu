@@ -48,6 +48,9 @@ import time
 import unicodedata
 from typing import Any
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from tools.sync_sgk_to_tang_thu_cac import compute_sgk_source_signature, sync_sgk_multimedia_to_web
+
 SOURCE_PROJECT_DIR = Path(r"C:\Users\THIEN CHI\Desktop\kho tài liệu")
 WEB_PROJECT_DIR = Path(r"c:\Users\THIEN CHI\Documents\GitHub\nhipdapcualichsu")
 
@@ -570,12 +573,17 @@ def sync_once() -> dict[str, Any]:
     tmp_bundle.replace(TARGET_BUNDLE_JS)
 
     TARGET_STATUS_JSON.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        sgk_meta = sync_sgk_multimedia_to_web()
+        sync_meta["sgk_multimedia"] = sgk_meta
+    except Exception as sgk_err:
+        print(f"[SGK SYNC WARN] {sgk_err}", file=sys.stderr, flush=True)
     TARGET_STATUS_JSON.write_text(json.dumps(sync_meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return sync_meta
 
 
-def compute_source_signature() -> tuple[int, int, int]:
-    """Chữ ký nhẹ của `exam_bank.db`, `exam_bank.db-wal` và thư mục `shards/*.solved.json`."""
+def compute_source_signature() -> tuple[int, int, int, int]:
+    """Chữ ký nhẹ của `exam_bank.db`, `exam_bank.db-wal`, `shards/*.solved.json` và học liệu SGK đa phương tiện."""
     db_mtime = int(DB_PATH.stat().st_mtime_ns) if DB_PATH.exists() else 0
     wal_path = DB_PATH.with_name("exam_bank.db-wal")
     wal_mtime = int(wal_path.stat().st_mtime_ns) if wal_path.exists() else 0
@@ -587,7 +595,8 @@ def compute_source_signature() -> tuple[int, int, int]:
                 shards_sig ^= int(st.st_mtime_ns) ^ int(st.st_size)
             except Exception:
                 pass
-    return (db_mtime, wal_mtime, shards_sig)
+    sgk_sig = compute_sgk_source_signature()
+    return (db_mtime, wal_mtime, shards_sig, sgk_sig)
 
 
 def main() -> int:

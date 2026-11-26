@@ -1,0 +1,554 @@
+/* ==========================================================================
+   TÀNG THƯ CÁC — HỌC LIỆU SGK MÀU, ẢNH TƯ LIỆU, INFOGRAPHIC, AUDIO & VIDEO
+   File: ui-pages/tang-thu-cac-sgk-multimedia.css
+   Description:
+     Giao diện hiển thị nguồn dữ liệu SGK đa phương tiện đồng bộ tự động từ
+     project Tổng Hợp Đề (169 trang SGK màu HD, 43 Poster Infographic 1280x720,
+     130+ Video bài giảng & tư liệu lịch sử, Podcast âm thanh AI, Nội dung
+     SGK chi tiết + Giải bài tập SGK, Đối chiếu 3 bộ sách & Luyện đề).
+   ========================================================================== */
+
+/* 1. BANNER ĐỒNG BỘ SGK ĐA PHƯƠNG TIỆN ĐẦU TRANG TÀNG THƯ CÁC */
+.dcls-sgk-top-banner {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #1d4ed8 100%);
+  color: #f8fafc;
+  border-radius: 14px;
+  padding: 18px 22px;
+  margin-bottom: 22px;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.18);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.dcls-sgk-top-banner__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.dcls-sgk-live-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(16, 185, 129, 0.18);
+  border: 1px solid rgba(52, 211, 153, 0.45);
+  color: #a7f3d0;
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.dcls-sgk-live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+  box-shadow: 0 0 8px #10b981;
+}
+
+.dcls-sgk-top-banner__title {
+  font-size: clamp(1.08rem, 2vw, 1.32rem);
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0;
+  line-height: 1.35;
+}
+
+.dcls-sgk-metrics-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.dcls-sgk-metric-chip {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #e2e8f0;
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 5px 11px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dcls-sgk-actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.dcls-sgk-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: 9px;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+  font-family: inherit;
+}
+
+.dcls-sgk-action-btn--primary {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: #0f172a;
+  border-color: #fde68a;
+  box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);
+}
+
+.dcls-sgk-action-btn--primary:hover {
+  transform: translateY(-1px);
+  background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+}
+
+.dcls-sgk-action-btn--secondary {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.dcls-sgk-action-btn--secondary:hover {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+/* 2. HUY HIỆU ĐA PHƯƠNG TIỆN TRÊN TỪNG DÒNG BÀI HỌC (#topics .lesson) */
+.dcls-lesson-mm-badges {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 5px;
+}
+
+.dcls-lesson-mm-tag {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  line-height: 1.3;
+}
+
+.dcls-lesson-mm-tag--sgk {
+  background: rgba(220, 38, 38, 0.1);
+  color: #b91c1c;
+  border: 1px solid rgba(220, 38, 38, 0.25);
+}
+
+.dcls-lesson-mm-tag--info {
+  background: rgba(2, 132, 199, 0.1);
+  color: #0369a1;
+  border: 1px solid rgba(2, 132, 199, 0.25);
+}
+
+.dcls-lesson-mm-tag--video {
+  background: rgba(147, 51, 234, 0.1);
+  color: #7e22ce;
+  border: 1px solid rgba(147, 51, 234, 0.25);
+}
+
+.dcls-lesson-mm-tag--exam {
+  background: rgba(22, 163, 74, 0.1);
+  color: #15803d;
+  border: 1px solid rgba(22, 163, 74, 0.25);
+}
+
+/* 3. TRUNG TÂM HỌC LIỆU SGK ĐA PHƯƠNG TIỆN TRONG MODAL BÀI HỌC (#dcls-sgk-lesson-hub) */
+.dcls-sgk-lesson-hub {
+  margin: 14px 0 18px;
+  background: #ffffff;
+  border: 2px solid #cbd5e1;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+  color: #0f172a;
+}
+
+:root[data-theme="dark"] .dcls-sgk-lesson-hub {
+  background: #112240;
+  border-color: rgba(56, 189, 248, 0.3);
+  color: #f8fafc;
+}
+
+.dcls-sgk-hub-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 10px 12px;
+  background: #f1f5f9;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+:root[data-theme="dark"] .dcls-sgk-hub-tabs {
+  background: #0b162c;
+  border-bottom-color: rgba(56, 189, 248, 0.22);
+}
+
+.dcls-sgk-hub-tab {
+  padding: 8px 13px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: inherit;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+:root[data-theme="dark"] .dcls-sgk-hub-tab {
+  background: #172e54;
+  border-color: rgba(56, 189, 248, 0.25);
+  color: #e2e8f0;
+}
+
+.dcls-sgk-hub-tab:hover {
+  background: #e2e8f0;
+}
+
+.dcls-sgk-hub-tab.active {
+  background: #1d4ed8;
+  color: #ffffff;
+  border-color: #1d4ed8;
+}
+
+.dcls-sgk-hub-pane {
+  display: none;
+  padding: 16px 18px;
+}
+
+.dcls-sgk-hub-pane.active {
+  display: block;
+}
+
+/* --- Pane 1: Infographic HD & Bộ đọc trang SGK màu --- */
+.dcls-sgk-infographic-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+:root[data-theme="dark"] .dcls-sgk-infographic-card {
+  background: #172e54;
+  border-color: rgba(56, 189, 248, 0.25);
+}
+
+.dcls-sgk-infographic-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  cursor: zoom-in;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.dcls-sgk-page-viewer {
+  background: #0f172a;
+  color: #f8fafc;
+  border-radius: 10px;
+  padding: 14px;
+}
+
+.dcls-sgk-page-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.dcls-sgk-page-nav-btns {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dcls-sgk-page-btn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.dcls-sgk-page-btn:hover {
+  background: #2563eb;
+  border-color: #60a5fa;
+}
+
+.dcls-sgk-page-thumbs {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  margin-bottom: 10px;
+}
+
+.dcls-sgk-page-thumb {
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: #cbd5e1;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.dcls-sgk-page-thumb.active {
+  background: #f59e0b;
+  color: #0f172a;
+  border-color: #fde68a;
+  font-weight: 800;
+}
+
+.dcls-sgk-page-stage {
+  text-align: center;
+  background: #020617;
+  border-radius: 8px;
+  padding: 10px;
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dcls-sgk-page-main-img {
+  max-width: 100%;
+  max-height: 680px;
+  border-radius: 6px;
+  object-fit: contain;
+  cursor: zoom-in;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.6);
+}
+
+/* --- Pane 2: Video Bài Giảng, Rạp Chiếu YouTube & Podcast AI --- */
+.dcls-sgk-video-stage {
+  background: #0f172a;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 14px;
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dcls-sgk-video-stage iframe,
+.dcls-sgk-video-stage video {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.dcls-sgk-video-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.dcls-sgk-video-card {
+  padding: 11px 13px;
+  border-radius: 9px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+:root[data-theme="dark"] .dcls-sgk-video-card {
+  background: #172e54;
+  border-color: rgba(56, 189, 248, 0.25);
+}
+
+.dcls-sgk-video-card.active {
+  border-color: #2563eb;
+  background: #eff6ff;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+:root[data-theme="dark"] .dcls-sgk-video-card.active {
+  background: #1e3a8a;
+  border-color: #60a5fa;
+}
+
+.dcls-sgk-video-card__title {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #1e3a8a;
+  line-height: 1.35;
+}
+
+:root[data-theme="dark"] .dcls-sgk-video-card__title {
+  color: #93c5fd;
+}
+
+.dcls-sgk-video-card__meta {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.dcls-sgk-podcast-box {
+  background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+  border: 1px solid #f59e0b;
+  border-radius: 10px;
+  padding: 14px 16px;
+  color: #78350f;
+}
+
+:root[data-theme="dark"] .dcls-sgk-podcast-box {
+  background: rgba(245, 158, 11, 0.14);
+  color: #fef3c7;
+}
+
+/* --- Pane 3 & 4: Markdown SGK, Đối chiếu 3 bộ sách & Bẫy đề thi --- */
+.dcls-sgk-md-body {
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: inherit;
+}
+
+.dcls-sgk-md-body h3,
+.dcls-sgk-md-body h4 {
+  color: #1e3a8a;
+  margin: 14px 0 6px;
+}
+
+:root[data-theme="dark"] .dcls-sgk-md-body h3,
+:root[data-theme="dark"] .dcls-sgk-md-body h4 {
+  color: #93c5fd;
+}
+
+.dcls-sgk-md-body blockquote {
+  margin: 10px 0;
+  padding: 10px 14px;
+  border-left: 4px solid #f59e0b;
+  background: rgba(245, 158, 11, 0.1);
+  border-radius: 0 8px 8px 0;
+}
+
+.dcls-sgk-traps-list {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.dcls-sgk-trap-item {
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #fef2f2;
+  border-left: 4px solid #dc2626;
+  color: #7f1d1d;
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+
+:root[data-theme="dark"] .dcls-sgk-trap-item {
+  background: rgba(220, 38, 38, 0.16);
+  color: #fecaca;
+}
+
+/* 4. MODAL ĐỌC SÁCH GIÁO KHOA MÀU TOÀN MÀN HÌNH (169 TRANG HD) */
+.dcls-sgk-flipbook-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.92);
+  z-index: 3200;
+  display: none;
+  flex-direction: column;
+  padding: 16px;
+}
+
+.dcls-sgk-flipbook-modal.is-open {
+  display: flex;
+}
+
+.dcls-sgk-flipbook-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px 16px;
+  background: #0f172a;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  border-radius: 10px;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.dcls-sgk-flipbook-body {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 14px;
+}
+
+.dcls-sgk-flipbook-sidebar {
+  background: #0f172a;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  padding: 12px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dcls-sgk-flipbook-stage {
+  background: #020617;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  overflow: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+}
+
+.dcls-sgk-flipbook-stage img {
+  max-width: 100%;
+  max-height: calc(100vh - 120px);
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+@media (max-width: 820px) {
+  .dcls-sgk-flipbook-body {
+    grid-template-columns: 1fr;
+  }
+  .dcls-sgk-flipbook-sidebar {
+    max-height: 150px;
+  }
+}
