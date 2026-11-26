@@ -1,0 +1,780 @@
+/**
+ * ============================================================================
+ * ĐẠI VIỆT CHIẾN CA 3D — AAA REAL-TIME TACTICAL & ACTION WARGAME HUD (v3.0)
+ * File: ui-system/saban-aaa-hud.css
+ * Hỗ trợ: Bạch Đằng Giang (938) · Phòng Tuyến Như Nguyệt (1077) · Ải Chi Lăng (1427)
+ * ============================================================================
+ */
+
+:root {
+  --sb3-gold: #f59e0b;
+  --sb3-gold-bright: #fcd34d;
+  --sb3-gold-soft: rgba(245, 158, 11, 0.25);
+  --sb3-cyan: #0ea5e9;
+  --sb3-cyan-bright: #38bdf8;
+  --sb3-crimson: #dc2626;
+  --sb3-emerald: #10b981;
+  --sb3-bg-deep: #060d1a;
+  --sb3-panel: rgba(8, 17, 34, 0.84);
+  --sb3-panel-strong: rgba(6, 13, 26, 0.94);
+  --sb3-border: rgba(245, 158, 11, 0.42);
+  --sb3-border-cyan: rgba(56, 189, 248, 0.42);
+  --sb3-text: #f8fafc;
+  --sb3-text-muted: #94a3b8;
+}
+
+/* Ẩn hoàn toàn các màn hình khóa cũ trên Mobile & BD938 */
+#mobile-compat-notice,
+.mobile-notice-overlay,
+#bd938-lock-overlay,
+.bd938-lock-overlay,
+#bd938-locked-notice {
+  display: none !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  visibility: hidden !important;
+}
+
+/* KHUNG CHỨA ENGINE 3D AAA TOÀN MÀN HÌNH */
+#dcls-saban-aaa-root {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  z-index: 9000;
+  background: radial-gradient(ellipse at 50% 25%, #0f2442 0%, #050b16 100%);
+  color: var(--sb3-text);
+  font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#dcls-saban-aaa-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  z-index: 1;
+  cursor: crosshair;
+}
+
+/* LỚP HIỆU ỨNG ĐIỆN ẢNH & CẢNH BÁO SÁT THƯƠNG */
+.sb3-damage-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: radial-gradient(circle at center, transparent 58%, rgba(220, 38, 38, 0.45) 100%);
+  opacity: 0;
+  transition: opacity 0.18s ease;
+}
+
+.sb3-damage-vignette.is-active {
+  opacity: 1;
+}
+
+.sb3-reticle-crosshair {
+  position: absolute;
+  width: 36px;
+  height: 36px;
+  margin-left: -18px;
+  margin-top: -18px;
+  border: 1.5px dashed rgba(252, 211, 77, 0.8);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 4;
+  display: none;
+  box-shadow: 0 0 12px rgba(245, 158, 11, 0.45);
+}
+
+.sb3-reticle-crosshair::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  margin-left: -3px;
+  margin-top: -3px;
+  background: #ef4444;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #ef4444;
+}
+
+/* LAYER GIAO DIỆN ĐIỀU KHIỂN CHIẾN TRƯỜNG */
+.sb3-hud-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: max(10px, env(safe-area-inset-top, 0px)) max(12px, env(safe-area-inset-right, 0px)) max(10px, env(safe-area-inset-bottom, 0px)) max(12px, env(safe-area-inset-left, 0px));
+}
+
+.sb3-hud-layer button,
+.sb3-hud-layer a,
+.sb3-hud-layer select,
+.sb3-hud-layer .sb3-interactive {
+  pointer-events: auto;
+  touch-action: manipulation;
+}
+
+/* 1. TOP COMMAND BAR */
+.sb3-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: var(--sb3-panel);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1.5px solid var(--sb3-border);
+  border-radius: 14px;
+  padding: 8px 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+}
+
+.sb3-brand-cluster {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.sb3-btn-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(248, 250, 252, 0.25);
+  color: #f8fafc;
+  font-size: 12.5px;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.sb3-btn-back:hover {
+  background: rgba(245, 158, 11, 0.22);
+  border-color: var(--sb3-gold-bright);
+  transform: translateY(-1px);
+}
+
+.sb3-campaign-tabs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.sb3-camp-tab {
+  padding: 7px 13px;
+  border-radius: 10px;
+  border: 1.5px solid rgba(148, 163, 184, 0.3);
+  background: rgba(15, 23, 42, 0.75);
+  color: #cbd5e1;
+  font-size: 12.2px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.sb3-camp-tab:hover {
+  border-color: var(--sb3-gold);
+  color: #ffffff;
+}
+
+.sb3-camp-tab.active {
+  background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+  border-color: var(--sb3-gold-bright);
+  color: #ffffff;
+  box-shadow: 0 0 16px rgba(245, 158, 11, 0.45);
+}
+
+/* CHỈ SỐ CHIẾN TRƯỜNG TRÊN TOPBAR */
+.sb3-stats-cluster {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.sb3-stat-pill {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 11px;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  font-size: 12px;
+}
+
+.sb3-stat-pill strong {
+  font-size: 13.5px;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+}
+
+.sb3-stat-pill--hp strong { color: #34d399; }
+.sb3-stat-pill--army strong { color: #38bdf8; }
+.sb3-stat-pill--morale strong { color: #fbbf24; }
+.sb3-stat-pill--peace strong { color: #a78bfa; }
+
+.sb3-utility-cluster {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.sb3-util-btn {
+  padding: 7px 11px;
+  border-radius: 9px;
+  border: 1px solid rgba(56, 189, 248, 0.38);
+  background: rgba(14, 165, 233, 0.14);
+  color: #e0f2fe;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.sb3-util-btn:hover {
+  background: rgba(14, 165, 233, 0.3);
+  border-color: #7dd3fc;
+}
+
+/* 2. KHU VỰC GIỮA: ĐỒNG HỒ THỦY TRIỀU ĐỘNG, THANH MÁU SOÁI HẠM ĐỊCH & MINIMAP */
+.sb3-mid-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 8px;
+  flex: 1;
+  min-height: 0;
+}
+
+.sb3-left-telemetry {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 330px;
+}
+
+.sb3-mission-card {
+  background: var(--sb3-panel);
+  backdrop-filter: blur(10px);
+  border: 1.5px solid var(--sb3-border-cyan);
+  border-left: 4px solid var(--sb3-cyan-bright);
+  border-radius: 12px;
+  padding: 11px 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+.sb3-mission-eyebrow {
+  font-size: 10.5px;
+  font-weight: 900;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: var(--sb3-cyan-bright);
+  margin-bottom: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sb3-mission-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.sb3-mission-desc {
+  font-size: 12.2px;
+  color: #cbd5e1;
+  line-height: 1.45;
+}
+
+/* ĐỒNG HỒ THỦY TRIỀU & BÃI CỌC VẬT LÝ */
+.sb3-tide-gauge-card {
+  background: var(--sb3-panel);
+  backdrop-filter: blur(10px);
+  border: 1.5px solid var(--sb3-border);
+  border-radius: 12px;
+  padding: 10px 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+.sb3-tide-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.sb3-tide-state-badge {
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 900;
+  background: rgba(14, 165, 233, 0.22);
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.45);
+}
+
+.sb3-tide-state-badge.is-ebb {
+  background: rgba(239, 68, 68, 0.25);
+  color: #fca5a5;
+  border-color: #f87171;
+  animation: sb3PulseAlert 1s infinite alternate;
+}
+
+@keyframes sb3PulseAlert {
+  from { transform: scale(1); box-shadow: 0 0 0 rgba(239, 68, 68, 0); }
+  to { transform: scale(1.04); box-shadow: 0 0 12px rgba(239, 68, 68, 0.55); }
+}
+
+.sb3-tide-track {
+  width: 100%;
+  height: 10px;
+  border-radius: 6px;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  overflow: hidden;
+  position: relative;
+}
+
+.sb3-tide-fill {
+  height: 100%;
+  width: 85%;
+  background: linear-gradient(90deg, #0284c7 0%, #38bdf8 60%, #f59e0b 100%);
+  transition: width 0.25s linear;
+}
+
+.sb3-tide-sub {
+  margin-top: 5px;
+  font-size: 11.5px;
+  color: #94a3b8;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* THANH MÁU SOÁI HẠM ĐỊCH & CẢNH BÁO TRUNG TÂM */
+.sb3-center-hud {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.sb3-boss-bar-card {
+  width: 100%;
+  background: rgba(20, 10, 14, 0.88);
+  backdrop-filter: blur(10px);
+  border: 1.5px solid rgba(239, 68, 68, 0.55);
+  border-radius: 12px;
+  padding: 8px 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+}
+
+.sb3-boss-bar-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12.2px;
+  font-weight: 900;
+  color: #fca5a5;
+  margin-bottom: 5px;
+}
+
+.sb3-boss-track {
+  width: 100%;
+  height: 11px;
+  border-radius: 6px;
+  background: rgba(15, 23, 42, 0.95);
+  border: 1px solid rgba(239, 68, 68, 0.4);
+  overflow: hidden;
+}
+
+.sb3-boss-fill {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, #991b1b 0%, #ef4444 65%, #fbbf24 100%);
+  transition: width 0.2s ease-out;
+}
+
+.sb3-banner-toast {
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: rgba(6, 13, 26, 0.92);
+  border: 1.5px solid var(--sb3-gold-bright);
+  color: var(--sb3-gold-bright);
+  font-size: 13px;
+  font-weight: 800;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  transform: translateY(-8px);
+  transition: all 0.25s ease;
+  pointer-events: none;
+}
+
+.sb3-banner-toast.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* RADAR MINIMAP CHIẾN THUẬT GÓC PHẢI */
+.sb3-right-radar {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.sb3-radar-box {
+  width: 168px;
+  height: 168px;
+  border-radius: 14px;
+  background: rgba(6, 14, 28, 0.9);
+  border: 1.5px solid var(--sb3-border-cyan);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sb3-radar-title {
+  font-size: 10.5px;
+  font-weight: 800;
+  color: var(--sb3-cyan-bright);
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  margin-bottom: 4px;
+  display: flex;
+  justify-content: space-between;
+}
+
+#sb3-radar-canvas {
+  width: 100%;
+  flex: 1;
+  border-radius: 8px;
+  background: #041022;
+  cursor: pointer;
+}
+
+/* 3. BOTTOM TACTICAL COMMAND DOCK & DIRECT WEAPON CONTROLS */
+.sb3-bottom-bar {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.sb3-controls-guide {
+  background: var(--sb3-panel);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  border-radius: 12px;
+  padding: 8px 12px;
+  font-size: 11.5px;
+  color: #cbd5e1;
+  line-height: 1.5;
+  max-width: 280px;
+}
+
+.sb3-controls-guide kbd {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 4px;
+  padding: 1px 5px;
+  font-size: 10.8px;
+  font-weight: 800;
+  color: var(--sb3-gold-bright);
+}
+
+/* DOCK 6 MỆNH LỆNH CHIẾN THUẬT + 3 VŨ KHÍ TRỰC TIẾP */
+.sb3-command-dock {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+  justify-content: center;
+  background: var(--sb3-panel-strong);
+  backdrop-filter: blur(14px);
+  border: 1.5px solid var(--sb3-border);
+  border-radius: 16px;
+  padding: 8px 12px;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.7);
+  margin: 0 auto;
+}
+
+.sb3-skill-btn {
+  position: relative;
+  width: 78px;
+  min-height: 68px;
+  border-radius: 12px;
+  border: 1.5px solid rgba(245, 158, 11, 0.42);
+  background: linear-gradient(160deg, rgba(15, 27, 50, 0.95) 0%, rgba(8, 15, 28, 0.98) 100%);
+  color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 6px 4px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.16s ease;
+}
+
+.sb3-skill-btn:hover:not(:disabled) {
+  transform: translateY(-3px);
+  border-color: var(--sb3-gold-bright);
+  box-shadow: 0 6px 18px rgba(245, 158, 11, 0.35);
+}
+
+.sb3-skill-btn:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+.sb3-skill-btn--weapon {
+  border-color: rgba(56, 189, 248, 0.55);
+  background: linear-gradient(160deg, rgba(12, 45, 78, 0.95) 0%, rgba(7, 24, 46, 0.98) 100%);
+}
+
+.sb3-skill-btn--ultimate {
+  border-color: #fbbf24;
+  background: linear-gradient(160deg, rgba(120, 53, 15, 0.95) 0%, rgba(69, 26, 3, 0.98) 100%);
+  box-shadow: 0 0 16px rgba(245, 158, 11, 0.3);
+}
+
+.sb3-skill-key {
+  position: absolute;
+  top: 3px;
+  left: 5px;
+  font-size: 9.5px;
+  font-weight: 900;
+  color: var(--sb3-gold-bright);
+  opacity: 0.9;
+}
+
+.sb3-skill-icon {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.sb3-skill-name {
+  font-size: 10.8px;
+  font-weight: 800;
+  text-align: center;
+  line-height: 1.15;
+}
+
+.sb3-skill-sub {
+  font-size: 9.2px;
+  color: #94a3b8;
+}
+
+.sb3-skill-cd-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.82);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 900;
+  color: #38bdf8;
+}
+
+.sb3-skill-btn.on-cooldown .sb3-skill-cd-overlay {
+  display: flex;
+}
+
+/* JOYSTICK CẢM ỨNG CHO MOBILE / TABLET */
+.sb3-mobile-pad {
+  display: none;
+  align-items: center;
+  gap: 8px;
+}
+
+.sb3-dpad-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 42px);
+  grid-template-rows: repeat(2, 42px);
+  gap: 5px;
+}
+
+.sb3-dpad-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  border: 1.5px solid rgba(56, 189, 248, 0.5);
+  background: rgba(15, 23, 42, 0.88);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.sb3-dpad-btn:active {
+  background: #0284c7;
+  transform: scale(0.94);
+}
+
+/* SỐ SÁT THƯƠNG NỔI 3D -> 2D */
+.sb3-floating-numbers {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 6;
+  overflow: hidden;
+}
+
+.sb3-float-num {
+  position: absolute;
+  font-size: 15px;
+  font-weight: 900;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+  pointer-events: none;
+  animation: sb3FloatUp 0.95s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes sb3FloatUp {
+  0% { opacity: 1; transform: translate(-50%, 0) scale(0.85); }
+  25% { opacity: 1; transform: translate(-50%, -14px) scale(1.12); }
+  100% { opacity: 0; transform: translate(-50%, -42px) scale(0.95); }
+}
+
+/* MODAL CHIẾN THẮNG / QUYẾT SÁCH HẬU CHIẾN NHÂN ĐẠO */
+.sb3-victory-modal {
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  background: rgba(4, 9, 20, 0.84);
+  backdrop-filter: blur(12px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+
+.sb3-victory-modal.is-open {
+  display: flex;
+}
+
+.sb3-victory-box {
+  width: 100%;
+  max-width: 640px;
+  background: linear-gradient(160deg, #0f1e38 0%, #071020 100%);
+  border: 2px solid var(--sb3-gold-bright);
+  border-radius: 20px;
+  padding: 26px 28px;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.8), 0 0 40px rgba(245, 158, 11, 0.25);
+  text-align: center;
+}
+
+.sb3-victory-box h2 {
+  font-size: 24px;
+  font-weight: 900;
+  color: var(--sb3-gold-bright);
+  margin: 6px 0 8px;
+}
+
+.sb3-victory-quote {
+  font-size: 13.8px;
+  color: #e2e8f0;
+  font-style: italic;
+  line-height: 1.55;
+  margin-bottom: 18px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: rgba(245, 158, 11, 0.1);
+  border-left: 3px solid var(--sb3-gold);
+}
+
+.sb3-victory-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.sb3-v-metric {
+  background: rgba(15, 23, 42, 0.8);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  border-radius: 10px;
+  padding: 10px 8px;
+}
+
+.sb3-v-metric span {
+  display: block;
+  font-size: 11px;
+  color: #94a3b8;
+  margin-bottom: 3px;
+}
+
+.sb3-v-metric strong {
+  font-size: 17px;
+  font-weight: 900;
+  color: #38bdf8;
+}
+
+.sb3-victory-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.sb3-v-btn {
+  padding: 11px 20px;
+  border-radius: 12px;
+  font-size: 13.5px;
+  font-weight: 800;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+.sb3-v-btn--primary {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: #0f172a;
+}
+
+.sb3-v-btn--secondary {
+  background: rgba(56, 189, 248, 0.16);
+  border: 1.5px solid rgba(56, 189, 248, 0.45);
+  color: #e0f2fe;
+}
+
+@media (max-width: 900px) {
+  .sb3-controls-guide { display: none; }
+  .sb3-mobile-pad { display: flex; }
+  .sb3-radar-box { width: 128px; height: 128px; }
+  .sb3-skill-btn { width: 64px; min-height: 58px; }
+  .sb3-victory-metrics { grid-template-columns: repeat(2, 1fr); }
+}

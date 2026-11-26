@@ -10,6 +10,8 @@
   <script src="su-quan-ao.js"></script>
   <script src="game-runtime.js"></script>
   <link rel="stylesheet" href="game-runtime.css">
+  <link rel="stylesheet" href="ui-system/saban-aaa-hud.css">
+  <script defer src="ui-system/saban-aaa-engine.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="color-scheme" content="dark light">
@@ -4685,22 +4687,25 @@
             </div>
         </section>
 
-        <!-- Banner Nâng Cấp Sa Bàn Trận Đồ Nhập Vai 2D Mới (Thay thế câu hỏi cũ) -->
-        <div class="rpg-mode-feature-banner" style="background: linear-gradient(135deg, rgba(123, 30, 30, 0.9) 0%, rgba(20, 14, 11, 0.95) 100%); border: 2px solid var(--vang-dong); border-radius: 12px; padding: 20px 24px; margin-bottom: 30px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; box-shadow: 0 8px 30px rgba(0,0,0,0.7);">
+        <!-- Banner Nâng Cấp Đại Việt Chiến Ca 3D AAA Mới + Trận Đồ 2D -->
+        <div class="rpg-mode-feature-banner" style="background: linear-gradient(135deg, rgba(15, 36, 66, 0.96) 0%, rgba(123, 30, 30, 0.92) 100%); border: 2px solid #fcd34d; border-radius: 14px; padding: 22px 26px; margin-bottom: 30px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; box-shadow: 0 12px 36px rgba(0,0,0,0.75);">
             <div style="display: flex; align-items: center; gap: 16px;">
-                <span style="font-size: 2.5rem; text-shadow: 0 0 12px rgba(212,175,55,0.6);">⚔️</span>
+                <span style="font-size: 2.6rem; text-shadow: 0 0 14px rgba(252,211,77,0.7);">🐉</span>
                 <div>
-                    <div style="display: inline-block; background: #e74c3c; color: #fff; font-size: 0.7rem; font-weight: 700; padding: 2px 10px; border-radius: 10px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px;">NÂNG CẤP ĐẶC BIỆT</div>
-                    <h3 style="font-family: 'Noto Serif', serif; font-size: 1.25rem; color: var(--vang-sang); margin-bottom: 4px;">SA BÀN TRẬN ĐỒ NHẬP VAI 2D — ĐẠI THẮNG BẠCH ĐẰNG 938</h3>
-                    <p style="font-size: 0.88rem; color: var(--chu-sang); max-width: 720px; margin: 0; line-height: 1.5;">Đã tích hợp Engine Canvas 2D hoàn chỉnh: Tự do khám phá Doanh trại, điều binh thời gian thực trên sông cắm cọc ngầm và Xử trí hậu chiến an dân (Chính thức thay thế chế độ trả lời câu hỏi và chọn đáp án trước đây).</p>
+                    <div style="display: inline-block; background: linear-gradient(90deg, #f59e0b, #dc2626); color: #fff; font-size: 0.72rem; font-weight: 800; padding: 3px 11px; border-radius: 10px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 5px;">SIÊU NÂNG CẤP ENGINE 3D AAA THỜI GIAN THỰC v3.0</div>
+                    <h3 style="font-family: 'Noto Serif', serif; font-size: 1.3rem; color: #fcd34d; margin-bottom: 5px;">ĐẠI VIỆT CHIẾN CA 3D — THỦY CHIẾN &amp; PHỤC KÍCH THỜI GIAN THỰC (938 · 1077 · 1427)</h3>
+                    <p style="font-size: 0.89rem; color: #f1f5f9; max-width: 740px; margin: 0; line-height: 1.55;">Trực tiếp lái Soái Hạm Mông Đồng Đầu Rồng trên mặt nước sóng Gerstner 3D, ngắm bắn Nỏ Liên Châu &amp; Hỏa Tiễn, điều khiển thủy triều rút lộ 360 cọc gỗ lim bọc sắt, thả Bè Lửa Hỏa Công và giáng sấm sét Thần Thi Nam Quốc Sơn Hà!</p>
                 </div>
             </div>
             <div style="display: flex; gap: 10px; flex-wrap: wrap;">
-                <button type="button" onclick="vaoThangSaBanChienDau()" style="cursor: pointer; background: linear-gradient(135deg, #b82525, #7b1e1e); color: #fff; border: 1.5px solid #ffd700; padding: 12px 22px; border-radius: 8px; font-weight: 700; font-size: 0.95rem; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.5); transition: all 0.25s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
-                    <span>🌊 Vào Sa Bàn Chiến Đấu (10s Thủy Triều) ➔</span>
+                <button type="button" onclick="window.DclsSabanAAA && window.DclsSabanAAA.launch('bach-dang-938', true)" style="cursor: pointer; background: linear-gradient(135deg, #f59e0b, #d97706); color: #0f172a; border: 1.5px solid #fef08a; padding: 12px 20px; border-radius: 10px; font-weight: 900; font-size: 0.93rem; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 6px 20px rgba(245,158,11,0.45);">
+                    <span>🌊 Chiến Dịch 3D: Bạch Đằng (938) ➔</span>
                 </button>
-                <button type="button" onclick="vaoAiBachDang()" style="cursor: pointer; background: linear-gradient(135deg, #0e6655, #117864); color: #fff; border: 1.5px solid #48c9b0; padding: 12px 18px; border-radius: 8px; font-weight: 700; font-size: 0.92rem; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.5); transition: all 0.25s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
-                    <span>⛺ Khám Phá Doanh Trại</span>
+                <button type="button" onclick="window.DclsSabanAAA && window.DclsSabanAAA.launch('nhu-nguyet-1077', true)" style="cursor: pointer; background: linear-gradient(135deg, #0284c7, #0369a1); color: #fff; border: 1.5px solid #7dd3fc; padding: 12px 18px; border-radius: 10px; font-weight: 800; font-size: 0.92rem; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 6px 18px rgba(2,132,199,0.4);">
+                    <span>⚡ Chiến Dịch 3D: Như Nguyệt (1077) ➔</span>
+                </button>
+                <button type="button" onclick="window.DclsSabanAAA && window.DclsSabanAAA.launch('chi-lang-1427', true)" style="cursor: pointer; background: linear-gradient(135deg, #dc2626, #991b1b); color: #fff; border: 1.5px solid #fca5a5; padding: 12px 18px; border-radius: 10px; font-weight: 800; font-size: 0.92rem; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 6px 18px rgba(220,38,38,0.4);">
+                    <span>🏹 Chiến Dịch 3D: Ải Chi Lăng (1427) ➔</span>
                 </button>
             </div>
         </div>
@@ -4729,14 +4734,14 @@
                             <span class="stage-meta-tag">✨ Điểm khởi đầu: 100</span>
                         </div>
                         <div style="display: flex; gap: 8px; flex-direction: column;">
+                            <button class="btn-enter-stage" style="background: linear-gradient(135deg, #D4AF37, #AA771C) !important; color: #111 !important; font-weight: 800; border: 1.5px solid #FFE57F !important; box-shadow: 0 4px 18px rgba(212, 175, 55, 0.55); cursor: pointer;" onclick="event.stopPropagation(); if(window.DclsSabanAAA) window.DclsSabanAAA.launch('nhu-nguyet-1077', true); else vaoSaBan3D(2);">
+                                <span>🚀 Chơi Bản 3D AAA Thời Gian Thực (Như Nguyệt) ➔</span>
+                            </button>
                             <button class="btn-enter-stage btn-enter-stage--nhunguyet" style="background: linear-gradient(135deg, #1b633e, #0e3d25) !important; border-color: #2ecc71 !important;" onclick="vaoThangSaBanNhuNguyet()">
-                                <span>⚔️ Vào Sa Bàn Thực Chiến (Sông Như Nguyệt) ➔</span>
+                                <span>⚔️ Vào Sa Bàn 2D Thực Chiến (Sông Như Nguyệt) ➔</span>
                             </button>
                             <button class="btn-enter-stage btn-enter-stage--nhunguyet" onclick="vaoAiNhuNguyet()">
                                 <span>⛺ Khám Phá Doanh Trại & Lũy Tre ➔</span>
-                            </button>
-                            <button class="btn-enter-stage" style="background: linear-gradient(135deg, #D4AF37, #AA771C) !important; color: #111 !important; font-weight: 800; border: 1.5px solid #FFE57F !important; box-shadow: 0 4px 18px rgba(212, 175, 55, 0.55); cursor: pointer;" onclick="event.stopPropagation(); vaoSaBan3D(2);">
-                                <span>🚀 Chơi Bản Sa Bàn 3D Toàn Cảnh ➔</span>
                             </button>
                         </div>
                     </div>
@@ -4749,9 +4754,9 @@
                         <span class="stage-year-pill pill--bachdang">Năm 938</span>
                     </div>
                     <div class="stage-card__content">
-                        <h3 class="stage-card__title">Ải 2: Bạch Đằng Giang (938) — Trận Đồ Nhập Vai</h3>
+                        <h3 class="stage-card__title">Ải 2: Bạch Đằng Giang (938) — Thủy Chiến Cọc Sắt</h3>
                         <p class="stage-card__desc">
-                            Chế độ Trận Đồ Nhập Vai 2D: Khám phá doanh trại đêm, điều binh khiển tướng trên sông Bạch Đằng theo con nước thủy triều và xử trí hậu chiến an dân (Đã thay thế toàn bộ phần câu hỏi trắc nghiệm cũ).
+                            Lái Soái Hạm Mông Đồng Đầu Rồng trên sóng Gerstner 3D, điều khiển thủy triều rút lộ 360 cọc gỗ lim bọc sắt, thả Bè Lửa Hỏa Công đại phá hạm đội Hoằng Tháo!
                         </p>
                         <div class="stage-meta-tags">
                             <span class="stage-meta-tag">🌊 Thủy chiến Bạch Đằng</span>
@@ -4760,38 +4765,40 @@
                             <span class="stage-meta-tag">✨ Điểm khởi đầu: 100</span>
                         </div>
                         <div style="display: flex; gap: 8px; flex-direction: column;">
+                            <button class="btn-enter-stage" style="background: linear-gradient(135deg, #D4AF37, #AA771C) !important; color: #111 !important; font-weight: 800; border: 1.5px solid #FFE57F !important; box-shadow: 0 4px 18px rgba(212, 175, 55, 0.55); cursor: pointer;" onclick="event.stopPropagation(); if(window.DclsSabanAAA) window.DclsSabanAAA.launch('bach-dang-938', true); else vaoSaBan3D(1);">
+                                <span>🚀 Chơi Bản 3D AAA Thời Gian Thực (Bạch Đằng) ➔</span>
+                            </button>
                             <button class="btn-enter-stage btn-enter-stage--bachdang" style="background: linear-gradient(135deg, #b82525, #7b1e1e) !important; border-color: #ffd700 !important;" onclick="vaoThangSaBanChienDau()">
-                                <span>🌊 Vào Sa Bàn Chiến Đấu (10s Thủy Triều) ➔</span>
+                                <span>🌊 Vào Sa Bàn 2D Chiến Đấu ➔</span>
                             </button>
                             <button class="btn-enter-stage btn-enter-stage--bachdang" onclick="vaoAiBachDang()">
                                 <span>⛺ Khám Phá Doanh Trại Nhập Vai ➔</span>
-                            </button>
-                            <button class="btn-enter-stage" style="background: linear-gradient(135deg, #D4AF37, #AA771C) !important; color: #111 !important; font-weight: 800; border: 1.5px solid #FFE57F !important; box-shadow: 0 4px 18px rgba(212, 175, 55, 0.55); cursor: pointer;" onclick="event.stopPropagation(); vaoSaBan3D(1);">
-                                <span>🚀 Chơi Bản Sa Bàn 3D Toàn Cảnh ➔</span>
                             </button>
                         </div>
                     </div>
                 </article>
 
-                <!-- ẢI 3: CHI LĂNG — XƯƠNG GIANG -->
-                <article class="stage-card locked locked--chilang" onclick="baoAiDangPhatTrien('Chi Lăng — Xương Giang (1427)')">
+                <!-- ẢI 3: CHI LĂNG — XƯƠNG GIANG (ĐÃ MỞ KHÓA HOÀN TOÀN TRONG ENGINE 3D AAA!) -->
+                <article class="stage-card unlocked" id="stage-card-3">
                     <div class="stage-card__banner">
-                        <span class="stage-status-badge badge--locked">🔒 ĐANG PHÁT TRIỂN</span>
+                        <span class="stage-status-badge badge--unlocked">🔥 ĐÃ MỞ KHÓA 3D AAA</span>
                         <span class="stage-year-pill">Năm 1427</span>
                     </div>
                     <div class="stage-card__content">
-                        <h3 class="stage-card__title">Ải 3: Chi Lăng — Xương Giang</h3>
+                        <h3 class="stage-card__title">Ải 3: Chi Lăng — Xương Giang (1427)</h3>
                         <p class="stage-card__desc">
-                            Khởi nghĩa Lam Sơn chém Liễu Thăng tại gò Mã Yên, giải phóng giang sơn và kết thúc 20 năm đô hộ tàn bạo của nhà Minh, mở ra triều đại Hậu Lê rực rỡ.
+                            Khởi nghĩa Lam Sơn nhử 10 vạn viện binh Minh vào lòng chảo núi Mã Yên, kích hoạt đá lăn hỏa công, nỏ thần phục kích và tượng binh chém Liễu Thăng!
                         </p>
                         <div class="stage-meta-tags">
                             <span class="stage-meta-tag">🏹 Khởi nghĩa Lam Sơn</span>
+                            <span class="stage-meta-tag">🐘 Tượng binh &amp; Hỏa công</span>
                             <span class="stage-meta-tag">📜 Bình Ngô Đại Cáo</span>
-                            <span class="stage-meta-tag">⏳ Đang điêu khắc sa bàn</span>
                         </div>
-                        <button class="btn-locked-stage">
-                            <span>🔒 Nhấn Để Xem Chi Tiết</span>
-                        </button>
+                        <div style="display: flex; gap: 8px; flex-direction: column;">
+                            <button class="btn-enter-stage" style="background: linear-gradient(135deg, #D4AF37, #AA771C) !important; color: #111 !important; font-weight: 800; border: 1.5px solid #FFE57F !important; box-shadow: 0 4px 18px rgba(212, 175, 55, 0.55); cursor: pointer;" onclick="event.stopPropagation(); if(window.DclsSabanAAA) window.DclsSabanAAA.launch('chi-lang-1427', true); else vaoSaBan3D(3);">
+                                <span>🚀 Chơi Bản 3D AAA Thời Gian Thực (Chi Lăng 1427) ➔</span>
+                            </button>
+                        </div>
                     </div>
                 </article>
             </div>

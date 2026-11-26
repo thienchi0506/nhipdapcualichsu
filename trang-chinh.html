@@ -15289,25 +15289,6 @@ function renderDanhSachDiTichHtml(activeTab) {
                 dongThongBaoBd938Locked();
             }
         });
-
-    // Chặn click vào game Bạch Đằng 3D mới trên TẤT CẢ THIẾT BỊ (đang hoàn thiện dần)
-    // Và GIỮ NGUYÊN KHÓA TRÊN ĐIỆN THOẠI cho tất cả các game Sa Bàn 2D & 3D đã áp dụng trước đó
-    document.addEventListener('click', function(e) {
-        var bdLink = e.target.closest('#bd938-entry, a[href*="game-bach-dang-938"]');
-        if (bdLink) {
-            e.preventDefault();
-            e.stopPropagation();
-            moThongBaoBd938Locked();
-            return;
-        }
-
-        var link = e.target.closest('a[href*="sa-ban.html"], a[href*="sa-ban-3d.html"], a[href*="sa-ban-nhu-nguyet.html"]');
-        if (link && laThietBiDiDong()) {
-            e.preventDefault();
-            e.stopPropagation();
-            moThongBaoMobile();
-        }
-    }, true);
 })();
 </script>
 <script type="module">
