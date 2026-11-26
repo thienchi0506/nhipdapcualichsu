@@ -1,0 +1,1915 @@
+/* ==========================================================================
+   QUẦN ANH HỘI — FACEBOOK WEB UI 95% REPLICA (LIGHT & DARK MODE)
+   File: ui-pages/quan-anh-hoi-facebook.css
+   Description:
+     Biến đổi toàn diện giao diện Quần Anh Hội giống 95% Facebook Web Desktop
+     & Mobile:
+     - Nền chuẩn Facebook (#F0F2F5 sáng / #18191A tối), thẻ (#FFFFFF / #242526),
+       màu nhấn thương hiệu (#1877F2), chữ chính (#050505 / #E4E6EB), chữ phụ
+       (#65676B / #B0B3B8).
+     - Header cố định 56px: Cụm trái (Logo tròn + Ô tìm kiếm pill #F0F2F5),
+       Cụm giữa (5 Tab biểu tượng SVG có gạch chân xanh #1877F2), Cụm phải
+       (Nút tròn 40x40px #E4E6EB: Menu 9 chấm, Messenger, Nhạc, Giao diện, Avatar).
+     - Bố cục 3 cột chuẩn Facebook: Sidebar trái 300px (danh sách phẳng + nút
+       "Xem thêm / Ẩn bớt" thu gọn chức năng thừa), Cột giữa 680px (Khung Stories
+       112x200px + Ô "Bạn đang nghĩ gì?" + Bộ lọc gọn + Thẻ bài viết Facebook),
+       Sidebar phải 300px (Sự kiện lịch sử + Chủ đề thịnh hành + Danh bạ Người
+       liên hệ có chấm xanh trực tuyến + Cửa sổ chat Messenger thu gọn góc phải).
+     - Modal "Tạo bài viết" (500px) thu gọn toàn bộ trường phụ vào khay
+       "Thêm vào bài viết của bạn".
+     - Thanh cảm xúc 6 biểu tượng Facebook (Thích, Yêu thích, Thương thương,
+       Haha, Wow, Buồn, Phẫn nộ) khi rê chuột vào nút Thích.
+   ========================================================================== */
+
+:root,
+:root[data-theme="truc-thu"],
+:root[data-theme="light"],
+body.theme-truc-thu {
+  --fb-bg: #F0F2F5;
+  --fb-card: #FFFFFF;
+  --fb-elevated: #FFFFFF;
+  --fb-input: #F0F2F5;
+  --fb-hover: #E4E6EB;
+  --fb-hover-soft: #F2F3F5;
+  --fb-blue: #1877F2;
+  --fb-blue-hover: #166FE5;
+  --fb-blue-soft: #E7F3FF;
+  --fb-text: #050505;
+  --fb-text-secondary: #65676B;
+  --fb-border: #CED0D4;
+  --fb-divider: #E4E6EB;
+  --fb-green: #31A24C;
+  --fb-red: #F3425F;
+  --fb-yellow: #F7B928;
+  --fb-shadow-card: 0 1px 2px rgba(0, 0, 0, 0.14);
+  --fb-shadow-modal: 0 12px 28px 0 rgba(0, 0, 0, 0.2), 0 2px 4px 0 rgba(0, 0, 0, 0.1);
+  --fb-shadow-header: 0 1px 2px rgba(0, 0, 0, 0.1);
+  --fb-backdrop: rgba(244, 244, 244, 0.82);
+  --fb-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Be Vietnam Pro", Helvetica, Arial, sans-serif;
+
+  /* Ghi đè biến cũ của Quần Anh Hội & toàn cục để đồng bộ 100% Facebook */
+  --bg: #F0F2F5 !important;
+  --ink: #050505 !important;
+  --dcls-bg-canvas: #F0F2F5 !important;
+  --dcls-text-primary: #050505 !important;
+  --qah-bg: #F0F2F5 !important;
+  --qah-bg-gradient: none !important;
+  --qah-card-bg: #FFFFFF !important;
+  --qah-card-bg-elevated: #FFFFFF !important;
+  --qah-text-main: #050505 !important;
+  --qah-text-muted: #65676B !important;
+  --qah-text-highlight: #1877F2 !important;
+  --qah-border: #E4E6EB !important;
+  --qah-border-solid: #CED0D4 !important;
+  --qah-header-height: 56px !important;
+}
+
+:root[data-theme="dark"],
+body.theme-muc-co {
+  --fb-bg: #18191A;
+  --fb-card: #242526;
+  --fb-elevated: #323436;
+  --fb-input: #3A3B3C;
+  --fb-hover: #3A3B3C;
+  --fb-hover-soft: #303031;
+  --fb-blue: #2374E1;
+  --fb-blue-hover: #3982E4;
+  --fb-blue-soft: rgba(45, 136, 255, 0.2);
+  --fb-text: #E4E6EB;
+  --fb-text-secondary: #B0B3B8;
+  --fb-border: #3E4042;
+  --fb-divider: #3E4042;
+  --fb-green: #31A24C;
+  --fb-red: #F3425F;
+  --fb-yellow: #F7B928;
+  --fb-shadow-card: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --fb-shadow-modal: 0 12px 28px 0 rgba(0, 0, 0, 0.55), 0 2px 4px 0 rgba(0, 0, 0, 0.35);
+  --fb-shadow-header: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --fb-backdrop: rgba(11, 11, 11, 0.78);
+
+  --bg: #18191A !important;
+  --ink: #E4E6EB !important;
+  --dcls-bg-canvas: #18191A !important;
+  --dcls-text-primary: #E4E6EB !important;
+  --qah-bg: #18191A !important;
+  --qah-bg-gradient: none !important;
+  --qah-card-bg: #242526 !important;
+  --qah-card-bg-elevated: #3A3B3C !important;
+  --qah-text-main: #E4E6EB !important;
+  --qah-text-muted: #B0B3B8 !important;
+  --qah-text-highlight: #4599FF !important;
+  --qah-border: #3E4042 !important;
+  --qah-border-solid: #4E4F50 !important;
+  --qah-header-height: 56px !important;
+}
+
+/* ==========================================================================
+   1. RESET NỀN & FONT CHUẨN FACEBOOK
+   ========================================================================== */
+html,
+body,
+html body.fb-qah-body,
+html:not([data-dcls-canvas-page="true"]) body.theme-truc-thu,
+html:not([data-dcls-canvas-page="true"]) body.theme-muc-co,
+:root:not([data-theme="dark"]) body.fb-qah-body,
+:root[data-theme="truc-thu"] body.fb-qah-body,
+:root[data-theme="dark"] body.fb-qah-body,
+html[data-dcls-page="quan-anh-hoi"]:not([data-theme="dark"]) body,
+html:not([data-theme="dark"]) body.fb-qah-body,
+body.theme-truc-thu,
+body.theme-muc-co,
+:root[data-theme="dark"] body,
+:root[data-theme="truc-thu"] body {
+  font-family: var(--fb-font) !important;
+  background-color: var(--fb-bg) !important;
+  background-image: none !important;
+  color: var(--fb-text) !important;
+  line-height: 1.34 !important;
+  margin: 0;
+  padding: 0;
+}
+
+/* Ẩn các thành phần rườm rà cũ của giao diện cổ trang & khối NASA 3D trên trang Quần Anh Hội */
+#dcls-nasa-3d-observatory,
+#dcls-nasa-telemetry-ribbon,
+.dcls-nasa-telemetry-ribbon,
+#forum-hero,
+.qah-highlight-topics,
+.feed-header .feed-heading,
+.feed-header .feed-filter-tabs,
+#qah-guidelines-card,
+#qah-help-card,
+.post-royal-seal,
+.forum-footer {
+  display: none !important;
+}
+
+/* ==========================================================================
+   2. THANH HEADER FACEBOOK CỐ ĐỊNH 56PX (3 KHU VỰC: TRÁI - GIỮA - PHẢI)
+   ========================================================================== */
+.site-header.qah-header,
+#qah-header.site-header.qah-header {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  height: 56px !important;
+  background-color: var(--fb-card) !important;
+  background-image: none !important;
+  border-bottom: 1px solid var(--fb-divider) !important;
+  box-shadow: var(--fb-shadow-header) !important;
+  z-index: 1000 !important;
+  padding: 0 !important;
+  backdrop-filter: none !important;
+}
+
+.site-header.qah-header::before,
+.site-header.qah-header::after {
+  display: none !important;
+}
+
+.qah-navbar,
+#qah-header .qah-navbar {
+  max-width: 100% !important;
+  width: 100% !important;
+  height: 56px !important;
+  padding: 0 16px !important;
+  display: grid !important;
+  grid-template-columns: 320px minmax(0, 680px) 320px !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 8px !important;
+}
+
+/* --- 2.1 Cụm Trái: Logo Facebook Tròn 40px + Ô Tìm Kiếm Pill --- */
+.qah-navbar__left {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  min-width: 0;
+}
+
+.qah-navbar__brand {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  text-decoration: none !important;
+  flex-shrink: 0;
+}
+
+.fb-brand-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #18ACFE 0%, #0163E0 100%);
+  color: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 24px;
+  font-family: var(--fb-font);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+  flex-shrink: 0;
+}
+
+.qah-navbar__emblem,
+.qah-navbar__brand-meta {
+  display: none !important;
+}
+
+.fb-search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-color: var(--fb-input);
+  border-radius: 9999px;
+  height: 40px;
+  padding: 0 12px;
+  gap: 8px;
+  flex: 1;
+  max-width: 240px;
+  transition: max-width 0.2s ease, box-shadow 0.15s ease;
+}
+
+.fb-search-box:focus-within {
+  box-shadow: 0 0 0 2px var(--fb-blue);
+  background-color: var(--fb-card);
+}
+
+.fb-search-icon {
+  color: var(--fb-text-secondary);
+  font-size: 15px;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.fb-search-input {
+  border: none !important;
+  outline: none !important;
+  background: transparent !important;
+  color: var(--fb-text) !important;
+  font-family: var(--fb-font) !important;
+  font-size: 15px !important;
+  width: 100%;
+  padding: 0 !important;
+}
+
+.fb-search-input::placeholder {
+  color: var(--fb-text-secondary);
+}
+
+/* --- 2.2 Cụm Giữa: 5 Tab Điều Hướng Kiểu Facebook --- */
+.qah-navbar__center,
+#sub-navbar.qah-navbar__center {
+  height: 56px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100%;
+}
+
+.fb-center-tabs {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(64px, 112px));
+  justify-content: center;
+  align-items: center;
+  height: 56px;
+  width: 100%;
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.fb-center-tab {
+  position: relative;
+  height: 48px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--fb-text-secondary);
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.fb-center-tab:hover {
+  background-color: var(--fb-input);
+}
+
+.fb-center-tab.active {
+  color: var(--fb-blue);
+}
+
+.fb-center-tab.active:hover {
+  background-color: transparent;
+}
+
+.fb-center-tab.active::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: var(--fb-blue);
+  border-radius: 3px 3px 0 0;
+}
+
+.fb-center-tab svg {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+}
+
+.fb-center-tab-badge {
+  position: absolute;
+  top: 4px;
+  right: 18px;
+  background-color: #E41E3F;
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 700;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  padding: 0 5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+/* Ẩn thanh sub-navbar cũ khi đã render fb-center-tabs */
+.qah-nav-tabs.fb-legacy-hidden {
+  display: none !important;
+}
+
+/* --- 2.3 Cụm Phải: Các Nút Tròn 40x40px & Menu 9 Chấm --- */
+.qah-navbar__right {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 8px !important;
+}
+
+.fb-circle-btn,
+.qah-navbar__right .qah-icon-btn {
+  width: 40px !important;
+  height: 40px !important;
+  min-width: 40px !important;
+  min-height: 40px !important;
+  border-radius: 50% !important;
+  background-color: var(--fb-hover) !important;
+  border: none !important;
+  color: var(--fb-text) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+  font-size: 17px !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+  transition: background-color 0.15s ease, transform 0.1s ease !important;
+  position: relative;
+}
+
+.fb-circle-btn:hover,
+.qah-navbar__right .qah-icon-btn:hover {
+  background-color: var(--fb-border) !important;
+  transform: none !important;
+}
+
+.fb-circle-btn.is-active {
+  background-color: var(--fb-blue-soft) !important;
+  color: var(--fb-blue) !important;
+}
+
+.fb-circle-btn svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+/* Popover Menu 9 chấm (Thu gọn toàn bộ lối đi Sảnh Chính / Tài Liệu) */
+.fb-app-menu-popover {
+  position: fixed;
+  top: 58px;
+  right: 16px;
+  width: min(360px, calc(100vw - 24px));
+  max-height: calc(100vh - 76px);
+  overflow-y: auto;
+  background-color: var(--fb-card);
+  border-radius: 12px;
+  box-shadow: var(--fb-shadow-modal);
+  border: 1px solid var(--fb-divider);
+  padding: 16px;
+  z-index: 1200;
+  display: none;
+}
+
+.fb-app-menu-popover.is-open {
+  display: block;
+}
+
+.fb-app-menu-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--fb-text);
+  margin: 0 0 12px;
+}
+
+.fb-app-menu-section-label {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--fb-text-secondary);
+  margin: 12px 0 6px;
+  padding-top: 10px;
+  border-top: 1px solid var(--fb-divider);
+}
+
+.fb-app-menu-section-label:first-of-type {
+  border-top: none;
+  padding-top: 0;
+  margin-top: 0;
+}
+
+.fb-app-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--fb-text);
+  transition: background-color 0.12s ease;
+}
+
+.fb-app-menu-item:hover {
+  background-color: var(--fb-input);
+}
+
+.fb-app-menu-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--fb-input);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.fb-app-menu-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.fb-app-menu-meta strong {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--fb-text);
+}
+
+.fb-app-menu-meta span {
+  font-size: 12px;
+  color: var(--fb-text-secondary);
+}
+
+/* ==========================================================================
+   3. BỐ CỤC 3 CỘT CHUẨN FACEBOOK DESKTOP (300px - 680px - 300px)
+   ========================================================================== */
+.qah-page-wrapper,
+#qah-page-wrapper {
+  padding-top: 56px !important;
+  min-height: 100vh !important;
+  background-color: var(--fb-bg) !important;
+}
+
+.qah-layout-container,
+#qah-layout-container.qah-layout-container {
+  max-width: 1460px !important;
+  margin: 0 auto !important;
+  padding: 16px 16px 64px !important;
+  display: grid !important;
+  grid-template-columns: 300px minmax(0, 680px) 300px !important;
+  justify-content: space-between !important;
+  gap: 24px !important;
+  align-items: start !important;
+}
+
+#qah-main-feed.qah-main-feed {
+  max-width: 680px !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 16px !important;
+}
+
+/* ==========================================================================
+   4. SIDEBAR TRÁI FACEBOOK (DANH SÁCH PHẲNG + NÚT "XEM THÊM / ẨN BỚT")
+   ========================================================================== */
+#qah-sidebar-left.qah-sidebar {
+  position: sticky !important;
+  top: 72px !important;
+  max-height: calc(100vh - 80px) !important;
+  overflow-y: auto !important;
+  padding: 0 4px 16px 0 !important;
+  gap: 4px !important;
+}
+
+/* Bỏ khung thẻ nặng nề ở sidebar trái để giống Facebook 100% */
+#qah-sidebar-left .qah-side-card {
+  background: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+}
+
+#qah-sidebar-left #qah-user-profile-box,
+#qah-sidebar-left #qah-guest-box,
+#qah-sidebar-left #qah-topics-card {
+  display: none !important;
+}
+
+.fb-left-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+}
+
+.fb-nav-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 8px;
+  border-radius: 8px;
+  color: var(--fb-text);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  width: 100%;
+  text-align: left;
+  font-family: var(--fb-font);
+  transition: background-color 0.12s ease;
+}
+
+.fb-nav-row:hover {
+  background-color: var(--fb-hover);
+}
+
+.fb-nav-row.active {
+  background-color: var(--fb-blue-soft);
+  color: var(--fb-blue);
+}
+
+.fb-nav-row-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  flex-shrink: 0;
+  background-color: var(--fb-hover);
+  overflow: hidden;
+}
+
+.fb-nav-row-icon.icon-blue { background: linear-gradient(135deg, #1877F2, #00C6FF); color: #FFF; }
+.fb-nav-row-icon.icon-teal { background: linear-gradient(135deg, #2ABBA7, #0099FF); color: #FFF; }
+.fb-nav-row-icon.icon-purple { background: linear-gradient(135deg, #A033FF, #FF5280); color: #FFF; }
+.fb-nav-row-icon.icon-orange { background: linear-gradient(135deg, #F7B928, #F35369); color: #FFF; }
+.fb-nav-row-icon.icon-green { background: linear-gradient(135deg, #45BD62, #1877F2); color: #FFF; }
+
+.fb-nav-row-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.fb-nav-row-text {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fb-nav-row-count {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--fb-blue);
+  background-color: var(--fb-blue-soft);
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+.fb-left-collapsible {
+  display: none;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.fb-left-collapsible.is-expanded {
+  display: flex;
+}
+
+.fb-left-divider {
+  height: 1px;
+  background-color: var(--fb-border);
+  margin: 10px 8px;
+}
+
+.fb-left-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 8px 6px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--fb-text-secondary);
+}
+
+.fb-left-footer {
+  padding: 12px 8px 4px;
+  font-size: 12px;
+  color: var(--fb-text-secondary);
+  line-height: 1.45;
+}
+
+/* ==========================================================================
+   5. KHUNG STORIES / TIN LỊCH SỬ (112px x 200px) ĐẦU BẢNG TIN
+   ========================================================================== */
+.fb-stories-reel-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 590px;
+  margin: 0 auto;
+}
+
+.fb-stories-reel {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(105px, 1fr));
+  gap: 8px;
+  width: 100%;
+}
+
+.fb-story-card {
+  position: relative;
+  height: 200px;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: var(--fb-card);
+  box-shadow: var(--fb-shadow-card);
+  cursor: pointer;
+  user-select: none;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease;
+}
+
+.fb-story-card:hover .fb-story-bg {
+  transform: scale(1.04);
+}
+
+.fb-story-bg {
+  position: absolute;
+  inset: 0;
+  transition: transform 0.25s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 54px;
+}
+
+.fb-story-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.22) 0%, rgba(0,0,0,0.05) 45%, rgba(0,0,0,0.75) 100%);
+}
+
+/* Thẻ đầu tiên: Tạo tin */
+.fb-story-card--create .fb-story-top-art {
+  height: 138px;
+  background: linear-gradient(135deg, #1877F2 0%, #0A3D91 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 46px;
+  color: #FFF;
+}
+
+.fb-story-card--create .fb-story-create-plus {
+  position: absolute;
+  top: 120px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: var(--fb-blue);
+  border: 4px solid var(--fb-card);
+  color: #FFFFFF;
+  font-size: 22px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.fb-story-card--create .fb-story-create-label {
+  height: 62px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--fb-text);
+  background-color: var(--fb-card);
+}
+
+.fb-story-ring-avatar {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 4px solid var(--fb-blue);
+  background-color: #18191A;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  z-index: 2;
+}
+
+.fb-story-title {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  right: 10px;
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.25;
+  z-index: 2;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7);
+}
+
+/* ==========================================================================
+   6. KHUNG "BẠN ĐANG NGHĨ GÌ?" & MODAL TẠO BÀI VIẾT 500PX CHUẨN FACEBOOK
+   ========================================================================== */
+#qah-main-feed .qah-composer-wrapper {
+  width: 100%;
+  max-width: 590px;
+  margin: 0 auto !important;
+}
+
+#qah-main-feed #qah-composer-collapsed.qah-composer-collapsed {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 10px !important;
+  background-color: var(--fb-card) !important;
+  border: none !important;
+  border-radius: 8px !important;
+  box-shadow: var(--fb-shadow-card) !important;
+  padding: 12px 16px 10px !important;
+  transform: none !important;
+}
+
+.fb-composer-top-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+#qah-main-feed .qah-composer-collapsed__avatar-wrap {
+  width: 40px !important;
+  height: 40px !important;
+  min-width: 40px !important;
+  border-radius: 50% !important;
+  border: none !important;
+  background: var(--fb-hover) !important;
+  color: var(--fb-text) !important;
+  box-shadow: none !important;
+}
+
+#qah-main-feed .qah-composer-collapsed__input-btn {
+  flex: 1 !important;
+  height: 40px !important;
+  min-height: 40px !important;
+  border-radius: 9999px !important;
+  background-color: var(--fb-input) !important;
+  border: none !important;
+  padding: 8px 14px !important;
+  font-family: var(--fb-font) !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  color: var(--fb-text-secondary) !important;
+  text-align: left !important;
+  cursor: pointer !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+#qah-main-feed .qah-composer-collapsed__input-btn:hover {
+  background-color: var(--fb-hover) !important;
+}
+
+.fb-composer-divider {
+  height: 1px;
+  background-color: var(--fb-divider);
+  width: 100%;
+}
+
+#qah-main-feed .qah-composer-collapsed__quick-actions {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 4px !important;
+  width: 100% !important;
+  padding-top: 2px;
+}
+
+#qah-main-feed .qah-composer-quick-btn {
+  height: 40px !important;
+  min-height: 40px !important;
+  border-radius: 8px !important;
+  border: none !important;
+  background: transparent !important;
+  color: var(--fb-text-secondary) !important;
+  font-family: var(--fb-font) !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  cursor: pointer !important;
+  padding: 0 8px !important;
+}
+
+#qah-main-feed .qah-composer-quick-btn:hover {
+  background-color: var(--fb-input) !important;
+}
+
+/* --- Modal Tạo Bài Viết 500px (Khi bấm vào Bạn đang nghĩ gì?) --- */
+.fb-composer-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: var(--fb-backdrop);
+  z-index: 1500;
+  display: none;
+}
+
+.fb-composer-modal-backdrop.is-open {
+  display: block;
+}
+
+#qah-main-feed #post-composer-box.scroll-composer {
+  position: fixed !important;
+  top: 50% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  width: min(500px, calc(100vw - 24px)) !important;
+  max-height: min(88vh, 680px) !important;
+  overflow-y: auto !important;
+  background-color: var(--fb-card) !important;
+  background-image: none !important;
+  border: 1px solid var(--fb-divider) !important;
+  border-radius: 12px !important;
+  box-shadow: var(--fb-shadow-modal) !important;
+  padding: 16px !important;
+  z-index: 1510 !important;
+}
+
+#qah-main-feed #post-composer-box .composer-header {
+  position: relative;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding-bottom: 14px !important;
+  margin-bottom: 12px !important;
+  border-bottom: 1px solid var(--fb-divider) !important;
+}
+
+#qah-main-feed #post-composer-box .composer-title {
+  font-family: var(--fb-font) !important;
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  color: var(--fb-text) !important;
+  margin: 0 !important;
+}
+
+#qah-main-feed #post-composer-box .composer-header-actions {
+  position: absolute;
+  right: 0;
+  top: -2px;
+}
+
+#qah-main-feed #post-composer-box .qah-composer-close-btn {
+  width: 36px !important;
+  height: 36px !important;
+  border-radius: 50% !important;
+  background-color: var(--fb-hover) !important;
+  border: none !important;
+  color: var(--fb-text-secondary) !important;
+  font-size: 22px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+}
+
+#qah-main-feed #post-composer-box #composer-content.composer-textarea {
+  font-family: var(--fb-font) !important;
+  font-size: 18px !important;
+  line-height: 1.4 !important;
+  color: var(--fb-text) !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  min-height: 130px !important;
+  padding: 4px 0 !important;
+}
+
+/* Thu gọn các trường phụ (Nhãn luận điểm, Hashtag, Topic pills) trong modal tạo bài */
+#qah-main-feed #post-composer-box .composer-fact-chips,
+#qah-main-feed #post-composer-box .composer-hashtags-row,
+#qah-main-feed #post-composer-box .composer-tags-preview {
+  display: none !important;
+}
+
+#qah-main-feed #post-composer-box.fb-extras-open .composer-fact-chips,
+#qah-main-feed #post-composer-box.fb-extras-open .composer-hashtags-row {
+  display: flex !important;
+}
+
+.fb-add-to-post-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid var(--fb-border);
+  border-radius: 8px;
+  padding: 8px 14px;
+  margin: 12px 0;
+}
+
+.fb-add-to-post-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--fb-text);
+}
+
+.fb-add-to-post-icons {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.fb-add-icon-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 19px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.12s ease;
+}
+
+.fb-add-icon-btn:hover {
+  background-color: var(--fb-input);
+}
+
+#qah-main-feed #post-composer-box .composer-media-tools {
+  display: none !important;
+}
+
+#qah-main-feed #post-composer-box #btn-submit-post.btn-submit-post {
+  width: 100% !important;
+  height: 38px !important;
+  min-height: 38px !important;
+  border-radius: 6px !important;
+  background: var(--fb-blue) !important;
+  border: none !important;
+  color: #FFFFFF !important;
+  font-family: var(--fb-font) !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  box-shadow: none !important;
+  justify-content: center !important;
+}
+
+#qah-main-feed #post-composer-box #btn-submit-post.btn-submit-post:hover {
+  background: var(--fb-blue-hover) !important;
+}
+
+/* ==========================================================================
+   7. THANH LỌC BẢNG TIN THU GỌN (THAY CHO 3 THANH LỌC TRÙNG LẶP CŨ)
+   ========================================================================== */
+.feed-section {
+  width: 100%;
+  max-width: 590px;
+  margin: 0 auto !important;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#qah-main-feed .feed-controls-bar {
+  background-color: var(--fb-card) !important;
+  border: none !important;
+  border-radius: 8px !important;
+  box-shadow: var(--fb-shadow-card) !important;
+  padding: 8px 12px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 8px !important;
+  flex-wrap: wrap !important;
+}
+
+#qah-main-feed .viewer-topic-label {
+  font-family: var(--fb-font) !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  color: var(--fb-text-secondary) !important;
+}
+
+#qah-main-feed .viewer-topic-select {
+  font-family: var(--fb-font) !important;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
+  color: var(--fb-text) !important;
+  background-color: var(--fb-input) !important;
+  border: none !important;
+  border-radius: 6px !important;
+  padding: 6px 10px !important;
+  min-height: 34px !important;
+}
+
+#qah-main-feed .viewer-feed-stats {
+  display: none !important;
+}
+
+#qah-main-feed .btn-shuffle-feed {
+  background-color: var(--fb-input) !important;
+  color: var(--fb-text) !important;
+  border: none !important;
+  border-radius: 6px !important;
+  font-family: var(--fb-font) !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  padding: 6px 10px !important;
+  min-height: 34px !important;
+}
+
+#qah-main-feed .btn-shuffle-feed:hover {
+  background-color: var(--fb-hover) !important;
+}
+
+/* ==========================================================================
+   8. THẺ BÀI VIẾT CHUẨN FACEBOOK (.scroll-post-card, 590px, BO GÓC 8PX)
+   ========================================================================== */
+#posts-container.feed-list {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 16px !important;
+}
+
+#qah-main-feed .scroll-post-card {
+  background-color: var(--fb-card) !important;
+  background-image: none !important;
+  border: none !important;
+  border-radius: 8px !important;
+  box-shadow: var(--fb-shadow-card) !important;
+  padding: 12px 16px 10px !important;
+  color: var(--fb-text) !important;
+  transition: none !important;
+  transform: none !important;
+}
+
+#qah-main-feed .scroll-post-card::before,
+#qah-main-feed .scroll-post-card::after {
+  display: none !important;
+}
+
+/* Đầu thẻ bài viết: Avatar 40x40 + Tên đậm #050505 + Thời gian · 🌐 + Nút ⋯ */
+#qah-main-feed .post-top-meta {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  margin-bottom: 10px !important;
+  padding-bottom: 0 !important;
+  border-bottom: none !important;
+}
+
+#qah-main-feed .post-author-cluster {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+}
+
+#qah-main-feed .post-seal-avatar {
+  width: 40px !important;
+  height: 40px !important;
+  min-width: 40px !important;
+  border-radius: 50% !important;
+  border: 1px solid rgba(0, 0, 0, 0.08) !important;
+  background: linear-gradient(135deg, #1877F2 0%, #0D47A1 100%) !important;
+  color: #FFFFFF !important;
+  font-size: 18px !important;
+  box-shadow: none !important;
+  position: relative;
+}
+
+#qah-main-feed .post-seal-avatar::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--fb-green);
+  border: 2px solid var(--fb-card);
+}
+
+#qah-main-feed .post-author-name {
+  font-family: var(--fb-font) !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  color: var(--fb-text) !important;
+}
+
+#qah-main-feed .post-author-name:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+#qah-main-feed .post-author-rank {
+  font-family: var(--fb-font) !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  padding: 1px 6px !important;
+  border-radius: 4px !important;
+  background-color: var(--fb-blue-soft) !important;
+  color: var(--fb-blue) !important;
+  border: none !important;
+}
+
+#qah-main-feed .post-unread-badge {
+  background-color: var(--fb-blue) !important;
+  color: #FFFFFF !important;
+  font-size: 10px !important;
+  padding: 1px 6px !important;
+  border-radius: 999px !important;
+}
+
+#qah-main-feed .post-time-line {
+  font-family: var(--fb-font) !important;
+  font-size: 13px !important;
+  color: var(--fb-text-secondary) !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  margin-top: 1px !important;
+}
+
+#qah-main-feed .post-category-tag-inline {
+  font-family: var(--fb-font) !important;
+  font-size: 12.5px !important;
+  font-weight: 500 !important;
+  color: var(--fb-text-secondary) !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+#qah-main-feed .post-category-tag-inline:hover {
+  text-decoration: underline;
+  color: var(--fb-blue) !important;
+}
+
+#qah-main-feed .qah-post-menu-btn {
+  width: 36px !important;
+  height: 36px !important;
+  min-width: 36px !important;
+  min-height: 36px !important;
+  border-radius: 50% !important;
+  border: none !important;
+  background: transparent !important;
+  color: var(--fb-text-secondary) !important;
+  font-size: 20px !important;
+}
+
+#qah-main-feed .qah-post-menu-btn:hover {
+  background-color: var(--fb-input) !important;
+}
+
+/* Thân bài viết: chữ Sans-serif 15px sạch sẽ, dễ đọc như Facebook */
+#qah-main-feed .post-body-content {
+  font-family: var(--fb-font) !important;
+  font-size: 15px !important;
+  line-height: 1.45 !important;
+  color: var(--fb-text) !important;
+  margin-bottom: 10px !important;
+  max-inline-size: none !important;
+}
+
+#qah-main-feed .btn-toggle-expand {
+  font-family: var(--fb-font) !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  color: var(--fb-text-secondary) !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  margin-bottom: 8px !important;
+}
+
+#qah-main-feed .btn-toggle-expand:hover {
+  text-decoration: underline;
+}
+
+#qah-main-feed .post-hashtags-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+#qah-main-feed .post-hashtag-item {
+  font-family: var(--fb-font) !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  color: var(--fb-blue) !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+#qah-main-feed .post-hashtag-item:hover {
+  text-decoration: underline;
+}
+
+/* Ảnh / Video tràn lề chuẩn Facebook (Full-bleed) */
+#qah-main-feed .post-media-container {
+  margin: 8px -16px 10px !important;
+  border-radius: 0 !important;
+  border-top: 1px solid var(--fb-divider);
+  border-bottom: 1px solid var(--fb-divider);
+  background-color: #000000;
+}
+
+#qah-main-feed .post-media {
+  width: 100% !important;
+  max-width: 100% !important;
+  border-radius: 0 !important;
+  border: none !important;
+  margin: 0 !important;
+  display: block;
+}
+
+/* Hàng thống kê lượt thích & bình luận chuẩn Facebook */
+#qah-main-feed .post-stats-row {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 6px 0 10px !important;
+  border-bottom: 1px solid var(--fb-divider) !important;
+  font-family: var(--fb-font) !important;
+  font-size: 14px !important;
+  color: var(--fb-text-secondary) !important;
+}
+
+.fb-reaction-summary-stack {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.fb-reaction-bubbles {
+  display: inline-flex;
+  align-items: center;
+}
+
+.fb-reaction-mini-icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  border: 2px solid var(--fb-card);
+  margin-left: -4px;
+}
+
+.fb-reaction-mini-icon:first-child {
+  margin-left: 0;
+}
+
+/* Thanh 3 nút hành động phẳng: Thích · Bình luận · Chia sẻ */
+#qah-main-feed .post-action-bar {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 4px !important;
+  padding-top: 4px !important;
+  border-top: none !important;
+}
+
+#qah-main-feed .btn-post-action {
+  position: relative;
+  height: 36px !important;
+  min-height: 36px !important;
+  border-radius: 6px !important;
+  border: none !important;
+  background: transparent !important;
+  color: var(--fb-text-secondary) !important;
+  font-family: var(--fb-font) !important;
+  font-size: 14.5px !important;
+  font-weight: 600 !important;
+  box-shadow: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+}
+
+#qah-main-feed .btn-post-action:hover {
+  background-color: var(--fb-input) !important;
+  color: var(--fb-text-secondary) !important;
+  transform: none !important;
+}
+
+#qah-main-feed .btn-post-action.liked {
+  color: var(--fb-blue) !important;
+  background: transparent !important;
+  font-weight: 700 !important;
+}
+
+#qah-main-feed .btn-post-action.liked[data-fb-reaction="love"],
+#qah-main-feed .btn-post-action.liked[data-fb-reaction="care"] {
+  color: #F33E58 !important;
+}
+
+#qah-main-feed .btn-post-action.liked[data-fb-reaction="haha"],
+#qah-main-feed .btn-post-action.liked[data-fb-reaction="wow"],
+#qah-main-feed .btn-post-action.liked[data-fb-reaction="sad"] {
+  color: #E99B13 !important;
+}
+
+#qah-main-feed .btn-post-action.liked[data-fb-reaction="angry"] {
+  color: #E9710F !important;
+}
+
+/* Khay 7 Cảm Xúc Facebook (Hover Pop-up trên nút Thích) */
+.fb-reactions-dock {
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 0;
+  background-color: var(--fb-card);
+  border: 1px solid var(--fb-divider);
+  border-radius: 999px;
+  padding: 4px 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.22);
+  display: none;
+  align-items: center;
+  gap: 6px;
+  z-index: 80;
+}
+
+.fb-like-btn-wrapper {
+  position: relative;
+  display: flex;
+  width: 100%;
+}
+
+.fb-like-btn-wrapper:hover .fb-reactions-dock,
+.fb-like-btn-wrapper:focus-within .fb-reactions-dock {
+  display: inline-flex;
+}
+
+.fb-reaction-choice {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  font-size: 25px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.16s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.fb-reaction-choice:hover {
+  transform: scale(1.32) translateY(-4px);
+}
+
+/* ==========================================================================
+   9. KHU VỰC BÌNH LUẬN CHUẨN FACEBOOK (BONG BÓNG #F0F2F5 BO GÓC 18PX)
+   ========================================================================== */
+#qah-main-feed .comments-drawer {
+  margin-top: 8px !important;
+  padding: 10px 0 2px !important;
+  border-top: 1px solid var(--fb-divider) !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+  gap: 10px !important;
+}
+
+#qah-main-feed .comment-composer-box {
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+#qah-main-feed .comment-current-user-avatar,
+#qah-main-feed .comment-avatar {
+  width: 32px !important;
+  height: 32px !important;
+  min-width: 32px !important;
+  border-radius: 50% !important;
+  border: none !important;
+  background: var(--fb-hover) !important;
+  color: var(--fb-text) !important;
+  font-size: 15px !important;
+}
+
+#qah-main-feed .comment-input-wrap {
+  background-color: var(--fb-input) !important;
+  border: none !important;
+  border-radius: 18px !important;
+  padding: 6px 12px !important;
+  box-shadow: none !important;
+  display: flex;
+  flex-direction: column;
+}
+
+#qah-main-feed .comment-textarea {
+  font-family: var(--fb-font) !important;
+  font-size: 14px !important;
+  font-style: normal !important;
+  color: var(--fb-text) !important;
+  min-height: 24px !important;
+}
+
+#qah-main-feed .comment-textarea::placeholder {
+  font-style: normal !important;
+  color: var(--fb-text-secondary) !important;
+}
+
+#qah-main-feed .comment-tools-bar {
+  border-top: none !important;
+  padding-top: 4px !important;
+  margin-top: 2px !important;
+}
+
+#qah-main-feed .btn-ask-su-quan {
+  font-family: var(--fb-font) !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  background-color: var(--fb-card) !important;
+  color: var(--fb-blue) !important;
+  border: 1px solid var(--fb-divider) !important;
+  border-radius: 999px !important;
+  padding: 3px 10px !important;
+  min-height: 28px !important;
+}
+
+#qah-main-feed .btn-send-comment {
+  font-family: var(--fb-font) !important;
+  font-size: 12.5px !important;
+  font-weight: 600 !important;
+  background-color: var(--fb-blue) !important;
+  border: none !important;
+  color: #FFFFFF !important;
+  border-radius: 999px !important;
+  padding: 4px 12px !important;
+  min-height: 28px !important;
+}
+
+#qah-main-feed .comment-bubble {
+  background-color: var(--fb-input) !important;
+  border: none !important;
+  border-radius: 18px !important;
+  padding: 8px 12px !important;
+  box-shadow: none !important;
+  display: inline-block;
+  max-width: 100%;
+}
+
+#qah-main-feed .comment-author-name {
+  font-family: var(--fb-font) !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  color: var(--fb-text) !important;
+}
+
+#qah-main-feed .comment-text {
+  font-family: var(--fb-font) !important;
+  font-size: 14.5px !important;
+  line-height: 1.38 !important;
+  color: var(--fb-text) !important;
+}
+
+#qah-main-feed .comment-actions-row {
+  border-top: none !important;
+  margin-top: 3px !important;
+  padding-top: 0 !important;
+  gap: 12px !important;
+}
+
+#qah-main-feed .comment-action-btn {
+  font-family: var(--fb-font) !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  color: var(--fb-text-secondary) !important;
+  padding: 0 !important;
+  min-height: 0 !important;
+}
+
+#qah-main-feed .comment-action-btn:hover {
+  text-decoration: underline;
+  background: transparent !important;
+  color: var(--fb-text) !important;
+}
+
+.fb-view-more-comments-btn {
+  border: none;
+  background: transparent;
+  color: var(--fb-text-secondary);
+  font-family: var(--fb-font);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+  padding: 2px 4px;
+}
+
+.fb-view-more-comments-btn:hover {
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   10. SIDEBAR PHẢI FACEBOOK (SỰ KIỆN + THỊNH HÀNH + NGƯỜI LIÊN HỆ TRỰC TUYẾN)
+   ========================================================================== */
+#qah-sidebar-right.qah-sidebar {
+  position: sticky !important;
+  top: 72px !important;
+  max-height: calc(100vh - 80px) !important;
+  overflow-y: auto !important;
+  padding: 0 0 16px 4px !important;
+  gap: 12px !important;
+}
+
+#qah-sidebar-right .qah-side-card {
+  background: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+#qah-sidebar-right .qah-side-card__header {
+  border-bottom: none !important;
+  padding-bottom: 4px !important;
+}
+
+#qah-sidebar-right .qah-side-card__title {
+  font-family: var(--fb-font) !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  color: var(--fb-text-secondary) !important;
+  letter-spacing: 0 !important;
+}
+
+#qah-sidebar-right .qah-trending-item {
+  background: transparent !important;
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 8px !important;
+  box-shadow: none !important;
+}
+
+#qah-sidebar-right .qah-trending-item:hover {
+  background-color: var(--fb-hover) !important;
+}
+
+#qah-sidebar-right .qah-trending-topic {
+  font-family: var(--fb-font) !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  color: var(--fb-text) !important;
+}
+
+#qah-sidebar-right .qah-trending-stats {
+  font-family: var(--fb-font) !important;
+  font-size: 12px !important;
+  color: var(--fb-text-secondary) !important;
+}
+
+/* Danh bạ Người liên hệ Facebook */
+.fb-contacts-section {
+  border-top: 1px solid var(--fb-border);
+  padding-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.fb-contacts-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8px 4px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--fb-text-secondary);
+}
+
+.fb-contact-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 8px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+  color: var(--fb-text);
+  font-family: var(--fb-font);
+  font-size: 14.5px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  text-align: left;
+  transition: background-color 0.12s ease;
+}
+
+.fb-contact-row:hover {
+  background-color: var(--fb-hover);
+}
+
+.fb-contact-avatar {
+  position: relative;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #1877F2, #00C6FF);
+  color: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  flex-shrink: 0;
+}
+
+.fb-contact-avatar::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--fb-green);
+  border: 2px solid var(--fb-bg);
+}
+
+.fb-contact-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.fb-contact-meta span:last-child {
+  font-size: 11.5px;
+  font-weight: 400;
+  color: var(--fb-text-secondary);
+}
+
+/* ==========================================================================
+   11. CỬA SỔ CHAT MESSENGER THU GỌN GÓC PHẢI DƯỚI (328px x 420px)
+   ========================================================================== */
+.fb-messenger-dock {
+  position: fixed;
+  bottom: 0;
+  right: 80px;
+  width: 328px;
+  background-color: var(--fb-card);
+  border-radius: 8px 8px 0 0;
+  box-shadow: 0 12px 28px 0 rgba(0, 0, 0, 0.2), 0 2px 4px 0 rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--fb-divider);
+  border-bottom: none;
+  z-index: 1100;
+  display: none;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.fb-messenger-dock.is-open {
+  display: flex;
+}
+
+.fb-messenger-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--fb-divider);
+  background-color: var(--fb-card);
+}
+
+.fb-messenger-user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.fb-messenger-user-info {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.fb-messenger-user-info strong {
+  font-size: 14px;
+  color: var(--fb-text);
+}
+
+.fb-messenger-user-info span {
+  font-size: 11.5px;
+  color: var(--fb-green);
+}
+
+.fb-messenger-actions button {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: var(--fb-blue);
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.fb-messenger-actions button:hover {
+  background-color: var(--fb-input);
+}
+
+.fb-messenger-body {
+  height: 260px;
+  overflow-y: auto;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: var(--fb-card);
+}
+
+.fb-msg-bubble {
+  max-width: 82%;
+  padding: 8px 12px;
+  border-radius: 18px;
+  font-size: 13.5px;
+  line-height: 1.4;
+}
+
+.fb-msg-bubble.incoming {
+  align-self: flex-start;
+  background-color: var(--fb-input);
+  color: var(--fb-text);
+}
+
+.fb-msg-bubble.outgoing {
+  align-self: flex-end;
+  background-color: var(--fb-blue);
+  color: #FFFFFF;
+}
+
+.fb-messenger-footer {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+  border-top: 1px solid var(--fb-divider);
+}
+
+.fb-messenger-input {
+  flex: 1;
+  height: 34px;
+  border-radius: 999px;
+  border: none;
+  background-color: var(--fb-input);
+  color: var(--fb-text);
+  padding: 0 12px;
+  font-family: var(--fb-font);
+  font-size: 13.5px;
+  outline: none;
+}
+
+.fb-messenger-send {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: var(--fb-blue);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* ==========================================================================
+   12. RESPONSIVE BREAKPOINTS CHUẨN FACEBOOK WEB
+   ========================================================================== */
+@media (max-width: 1180px) {
+  .qah-layout-container,
+  #qah-layout-container.qah-layout-container {
+    grid-template-columns: minmax(0, 680px) 280px !important;
+    justify-content: center !important;
+  }
+  #qah-sidebar-left.qah-sidebar {
+    display: none !important;
+  }
+  .qah-navbar,
+  #qah-header .qah-navbar {
+    grid-template-columns: 240px minmax(0, 1fr) 220px !important;
+  }
+}
+
+@media (max-width: 900px) {
+  .qah-layout-container,
+  #qah-layout-container.qah-layout-container {
+    grid-template-columns: minmax(0, 620px) !important;
+    justify-content: center !important;
+  }
+  #qah-sidebar-right.qah-sidebar {
+    display: none !important;
+  }
+  .fb-stories-reel {
+    grid-template-columns: repeat(4, minmax(95px, 1fr));
+  }
+  .fb-story-card:nth-child(5) {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .qah-navbar,
+  #qah-header .qah-navbar {
+    grid-template-columns: auto 1fr auto !important;
+    padding: 0 8px !important;
+  }
+  .fb-search-box {
+    max-width: 40px;
+    padding: 0;
+    justify-content: center;
+  }
+  .fb-search-input {
+    display: none;
+  }
+  .fb-center-tabs {
+    grid-template-columns: repeat(4, minmax(46px, 1fr));
+  }
+  .fb-center-tab:nth-child(5) {
+    display: none;
+  }
+  .fb-stories-reel {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .fb-story-card:nth-child(4),
+  .fb-story-card:nth-child(5) {
+    display: none;
+  }
+  .fb-messenger-dock {
+    right: 8px;
+    width: calc(100vw - 16px);
+  }
+}
