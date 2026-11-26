@@ -50,6 +50,9 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/OBJLoader.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+    <!-- BẢO TÀNG 56 BẢO VẬT 3D ĐẠI VIỆT & THẾ GIỚI (PBR 3D + SKETCHFAB MUSEUM SCANS + THUYẾT MINH AI) -->
+    <link rel="stylesheet" href="ui-system/museum-3d-treasury.css">
+    <script defer src="ui-system/museum-3d-treasury.js"></script>
     <!-- Tệp dự phòng cho mở trực tiếp file:// được nạp theo yêu cầu, không tải mô hình 3D khổng lồ lúc mở Sảnh Chính. -->
 
     <style>
@@ -11541,7 +11544,7 @@ function renderDanhSachDiTichHtml(activeTab) {
             return `
                 <div class="modal-tabs">
                     <button class="modal-tab-btn ${activeTab === 'tong-quan' ? 'active' : ''}" id="btn-tab-bt-tongquan" onclick="chuyenTabBaoTang('tong-quan')">🏛️ Tổng Quan Bảo Tàng</button>
-                    <button class="modal-tab-btn ${activeTab === '3d-models' ? 'active' : ''}" id="btn-tab-bt-3dmodels" onclick="chuyenTabBaoTang('3d-models')">🏺 Bảo Vật 3D Tương Tác 360°</button>
+                    <button class="modal-tab-btn ${activeTab === '3d-models' ? 'active' : ''}" id="btn-tab-bt-3dmodels" onclick="chuyenTabBaoTang('3d-models')">🏺 56 Bảo Vật 3D Việt Nam & Thế Giới (360°)</button>
                     <button class="modal-tab-btn ${activeTab === '3d' ? 'active' : ''}" id="btn-tab-bt-3d" onclick="chuyenTabBaoTang('3d')">🗺️ Sa Bàn Cổ Vật 3D</button>
                 </div>
 
@@ -11558,7 +11561,7 @@ function renderDanhSachDiTichHtml(activeTab) {
                                 🚀 Trải Nghiệm Sa Bàn 3D Tương Tác ➔
                             </a>
                             <button type="button" class="modal-tab-btn" onclick="chuyenTabBaoTang('3d-models')">
-                                🏺 Xem Phòng Trưng Bày Bảo Vật 3D
+                                🏺 Khám Phá 56 Bảo Vật 3D Việt Nam & Thế Giới
                             </button>
                         </div>
                     </div>
@@ -11585,12 +11588,12 @@ function renderDanhSachDiTichHtml(activeTab) {
 
                         <!-- Card 2: Phòng Trưng Bày Bảo Vật 3D -->
                         <div class="modal-card museum-vitrine-card" data-era="3d-space dong-son" style="cursor: pointer;" onclick="chuyenTabBaoTang('3d-models')">
-                            <span class="vitrine-curator-badge">🏛️ Giám Định Bảo Tàng</span>
+                            <span class="vitrine-curator-badge">🏛️ 56 Bảo Vật 3D Quốc Tế</span>
                             <div class="modal-card__icon">🏺</div>
-                            <span class="modal-card__tag" style="background: rgba(212,175,55,0.18); color: #7B1E1E; padding: 2px 8px; border-radius: 4px; display: inline-block;">Không Gian 3D Tương Tác 360°</span>
-                            <h4 class="modal-card__title" style="color: #7B1E1E;">Phòng Trưng Bày Bảo Vật 3D</h4>
-                            <p class="modal-card__desc">Khám phá mô hình 3D tương tác 360° của các bảo vật quốc gia: xoay lật đa góc độ, phóng to chi tiết chạm khắc, đổi ánh sáng và nạp trực tiếp file 3D (.glb, .gltf, .obj) từ máy tính.</p>
-                            <button type="button" class="modal-tab-btn active" style="margin-top: auto; padding: 6px 14px; text-align: center; border-radius: 6px;">Vào Phòng Trưng Bày 3D ➔</button>
+                            <span class="modal-card__tag" style="background: rgba(212,175,55,0.18); color: #7B1E1E; padding: 2px 8px; border-radius: 4px; display: inline-block;">30 Bảo Vật Việt Nam · 26 Bảo Vật Thế Giới</span>
+                            <h4 class="modal-card__title" style="color: #7B1E1E;">Đại Triển Lãm 56 Bảo Vật 3D Việt Nam & Thế Giới</h4>
+                            <p class="modal-card__desc">Khám phá 56 mô hình 3D tương tác 360° (PBR 3D & Bản Quét Bảo Tàng Quốc Tế): thuyết minh giọng đọc AI, soi tia X-Ray cấu trúc, đối chiếu văn minh Đông - Tây, giám định cổ vật & xuất hồ sơ Word.</p>
+                            <button type="button" class="modal-tab-btn active" style="margin-top: auto; padding: 6px 14px; text-align: center; border-radius: 6px;">Vào Đại Triển Lãm 56 Bảo Vật 3D ➔</button>
                         </div>
 
                         <!-- Card 3: Thơ Thần Nam Quốc Sơn Hà (1077) -->
@@ -12206,7 +12209,12 @@ function renderDanhSachDiTichHtml(activeTab) {
                 }
             });
             if (tabKey === '3d-models') {
-                setTimeout(function() { if (typeof khoiTaoViewerBaoVat3D === 'function') khoiTaoViewerBaoVat3D(); }, 100);
+                setTimeout(function() {
+                    if (window.DclsMuseum3DTreasury && typeof window.DclsMuseum3DTreasury.mount === 'function') {
+                        window.DclsMuseum3DTreasury.mount();
+                    }
+                    if (typeof khoiTaoViewerBaoVat3D === 'function') khoiTaoViewerBaoVat3D();
+                }, 100);
             }
             var bodyEl = document.getElementById('modal-body-content');
             if (bodyEl) bodyEl.scrollTop = 0;
