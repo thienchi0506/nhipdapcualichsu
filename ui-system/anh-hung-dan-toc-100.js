@@ -9951,42 +9951,68 @@
         return sum;
     }
 
-    // Nạp 110 Anh Hùng Dân Tộc mới và làm giàu 12 Anh Hùng gốc
+    // 12 Anh Hùng gốc từ trang-chinh.html để các trang con (Tàng Thư Các, Thao Trường, Quần Anh Hội...) vẫn tra cứu đủ 172 Anh hùng
+    var STANDALONE_BASE_12_HEROES = [
+        { id: 'ngo-quyen', ten: 'Ngô Quyền', danhHieu: 'Tiền Ngô Vương - Vua Tổ Phục Hưng', thoiKy: '898 – 944', theLoai: 'de-vuong', theLoaiText: 'Đế Vương Đại Việt', icon: '👑', cauNoi: '“Hoằng Tháo là đứa trẻ dại, đem quân từ xa đến, quân lính mỏi mệt, lại nghe tin Công Tiễn đã chết, không có người làm nội ứng, khí thế đã mất một nửa rồi. Quân ta lấy sức còn nhàn chờ kẻ địch mỏi mệt, tất phá được!”', monPhai: 'Thủy Chiến Bách Thắng' },
+        { id: 'dinh-bo-linh', ten: 'Đinh Bộ Lĩnh', danhHieu: 'Đinh Tiên Hoàng Đế', thoiKy: '924 – 979', theLoai: 'de-vuong', theLoaiText: 'Đế Vương Đại Việt', icon: '👑', cauNoi: '“Đại trượng phu chỉ mong lập được công danh sự nghiệp cứu nước cứu đời, há lại bắt chước thói đàn bà xót con hay sao!”', monPhai: 'Thống Nhất Sơn Hà' },
+        { id: 'ly-thai-to', ten: 'Lý Công Uẩn', danhHieu: 'Lý Thái Tổ Hoàng Đế', thoiKy: '974 – 1028', theLoai: 'de-vuong', theLoaiText: 'Đế Vương Đại Việt', icon: '👑', cauNoi: '“Thành Đại La ở vào nơi trung tâm trời đất, được thế rồng cuộn hổ ngồi, chính giữa nam bắc đông tây, tiện nghi núi sông sau trước... Thật là chốn tụ hội quan yếu của bốn phương, đúng là nơi thượng đô kinh sư mãi muôn đời!” (Chiếu dời đô)', monPhai: 'Kiến Thiết Kinh Đô' },
+        { id: 'ly-thuong-kiet', ten: 'Lý Thường Kiệt', danhHieu: 'Thái Úy Quốc Công', thoiKy: '1019 – 1105', theLoai: 'danh-tuong', theLoaiText: 'Danh Tướng Lẫy Lừng', icon: '⚔️', cauNoi: '“Nam quốc sơn hà Nam đế cư / Tiệt nhiên định phận tại thiên thư / Như hà nghịch lỗ lai xâm phạm / Nhữ đẳng hành khan thủ bại hư!” (Bài thơ thần Nam Quốc Sơn Hà)', monPhai: 'Tiên Phát Chế Nhân' },
+        { id: 'tran-hung-dao', ten: 'Trần Hưng Đạo', danhHieu: 'Hưng Đạo Đại Vương - Tiết Chế Quốc Công', thoiKy: '1228 – 1300', theLoai: 'danh-tuong', theLoaiText: 'Danh Tướng Lẫy Lừng', icon: '⚔️', cauNoi: '“Nếu Bệ hạ muốn hàng, xin trước hết hãy chém đầu thần rồi hãy hàng!” và “Khoan thư sức dân để làm kế sâu rễ bền gốc, đó là thượng sách giữ nước muôn đời.”', monPhai: 'Binh Thư Yếu Lược' },
+        { id: 'le-loi', ten: 'Lê Lợi', danhHieu: 'Bình Định Vương - Lê Thái Tổ', thoiKy: '1385 – 1433', theLoai: 'de-vuong', theLoaiText: 'Đế Vương Khai Sáng', icon: '👑', cauNoi: '“Trượng phu sinh ở đời, phải cứu nạn lớn, lập công to, để tiếng thơm cho muôn đời, sao lại có thể khúm núm làm đầy tớ cho người khác!”', monPhai: 'Khởi Nghĩa Lam Sơn' },
+        { id: 'nguyen-trai', ten: 'Nguyễn Trãi', danhHieu: 'Ức Trai Tiên Sinh - Á Hầu', thoiKy: '1380 – 1442', theLoai: 'danh-nhan', theLoaiText: 'Danh Nhân Văn Hóa', icon: '📜', cauNoi: '“Đem đại nghĩa để thắng hung tàn, / Lấy chí nhân để thay cường bạo... / Hòa bình là gốc của nhạc, thanh âm là văn của nhạc.”', monPhai: 'Bình Ngô Sách' },
+        { id: 'quang-trung', ten: 'Quang Trung - Nguyễn Huệ', danhHieu: 'Bắc Bình Vương - Quang Trung Hoàng Đế', thoiKy: '1753 – 1792', theLoai: 'de-vuong', theLoaiText: 'Đế Vương Khai Sáng', icon: '🔥', cauNoi: '“Đánh cho để dài tóc / Đánh cho để đen răng / Đánh cho nó chích luân bất phản / Đánh cho nó phiến giáp bất hoàn / Đánh cho sử tri nam quốc anh hùng chi hữu chủ!”', monPhai: 'Võ Phái Tây Sơn - Thần Tốc Quyết Thắng' },
+        { id: 'hai-ba-trung', ten: 'Hai Bà Trưng', danhHieu: 'Trưng Nữ Vương - Trưng Trắc & Trưng Nhị', thoiKy: '14 – 43 SCN', theLoai: 'nu-kiet', theLoaiText: 'Nữ Kiệt Anh Hùng', icon: '🌸', cauNoi: '“Một xin rửa sạch nước thù / Hai xin đem lại nghiệp xưa họ Hùng / Ba kẻo oan ức lòng chồng / Bốn xin vẹn vẹn sở công lênh này!” (Lời thề Hát Môn, năm 40 SCN)', monPhai: 'Khí Phách Mê Linh - Mẫu Hệ Lĩnh Nam' },
+        { id: 'ba-trieu', ten: 'Bà Triệu', danhHieu: 'Triệu Thị Trinh - Nhụy Kiều Tướng Quân', thoiKy: '226 – 248 SCN', theLoai: 'nu-kiet', theLoaiText: 'Nữ Kiệt Anh Hùng', icon: '🌸', cauNoi: '“Tôi chỉ muốn cưỡi cơn gió mạnh, đạp luồng sóng dữ, chém cá trường kình ở biển Đông, lấy lại giang sơn, dựng nền độc lập, cởi ách nô lệ, chứ không chịu khom lưng làm tì thiếp cho người!”', monPhai: 'Đạp Luồng Sóng Dữ - Khí Phách Núi Nưa' },
+        { id: 'ho-chi-minh', ten: 'Chủ tịch Hồ Chí Minh', danhHieu: 'Anh Hùng Giải Phóng Dân Tộc - Danh Nhân Văn Hóa', thoiKy: '1890 – 1969', theLoai: 'danh-nhan', theLoaiText: 'Lãnh Tụ Vĩ Đại', icon: '⭐', cauNoi: '“Không có gì quý hơn độc lập, tự do!”', monPhai: 'Ý Chí Độc Lập' },
+        { id: 'vo-nguyen-giap', ten: 'Đại tướng Võ Nguyên Giáp', danhHieu: 'Đại Tướng Tổng Tư Lệnh Đầu Tiên', thoiKy: '1911 – 2013', theLoai: 'danh-tuong', theLoaiText: 'Danh Tướng Lẫy Lừng', icon: '⚔️', cauNoi: '“Thần tốc, thần tốc hơn nữa; táo bạo, táo bạo hơn nữa; tranh thủ từng phút, từng giờ; xốc tới mặt trận, giải phóng miền Nam; quyết chiến và toàn thắng!”', monPhai: 'Đánh Chắc Tiến Chắc' }
+    ];
+
+    // Nạp 160 Anh Hùng Dân Tộc mở rộng và làm giàu 12 Anh Hùng gốc (= 172 Vị)
     function integrate110NationalHeroes() {
-        if (typeof danhSachNhanVat === 'undefined' || !Array.isArray(danhSachNhanVat)) return;
+        var targetList = null;
+        if (typeof danhSachNhanVat !== 'undefined' && Array.isArray(danhSachNhanVat)) {
+            targetList = danhSachNhanVat;
+        } else if (typeof window !== 'undefined' && Array.isArray(window.danhSachNhanVat) && window.danhSachNhanVat.length > 0) {
+            targetList = window.danhSachNhanVat;
+        } else if (typeof window !== 'undefined') {
+            targetList = STANDALONE_BASE_12_HEROES.map(function (item) { return Object.assign({}, item); });
+        }
+        if (!targetList) return;
 
         // 1. Làm giàu 12 nhân vật gốc
-        danhSachNhanVat.forEach(function (nv) {
+        targetList.forEach(function (nv) {
             var meta = EXISTING_12_META[nv.id];
             if (meta) {
                 nv.kyNguyen = meta.kyNguyen;
                 nv.kyNguyenText = meta.kyNguyenText;
                 nv.cuocDoi = meta.cuocDoi || nv.tieuSu;
                 nv.suNghiep = meta.suNghiep || nv.chienCong;
+                nv.tieuSu = nv.tieuSu || meta.cuocDoi;
+                nv.chienCong = nv.chienCong || meta.suNghiep;
                 nv.facts = meta.facts || [];
                 nv.videos = meta.videos || ['HBmWbe1tFbk'];
                 var sup = ERA_GALLERY_MAP[meta.kyNguyen] || [];
                 nv.gallery = [
                     {
-                        url: nv.hinhAnhOnline || nv.hinhAnh,
+                        url: nv.hinhAnhOnline || nv.hinhAnh || '',
                         caption: 'Chân dung & Tượng đài lịch sử tôn vinh ' + nv.ten + ' (' + nv.thoiKy + ')'
                     }
                 ].concat(sup);
             }
         });
 
-        // 2. Nạp 110 nhân vật mới (không trùng lặp ID)
+        // 2. Nạp danh sách nhân vật mở rộng (không trùng lặp ID)
         var existingIds = {};
-        danhSachNhanVat.forEach(function (nv) { existingIds[nv.id] = true; });
+        targetList.forEach(function (nv) { existingIds[nv.id] = true; });
 
         NEW_HEROES_110.forEach(function (hero) {
             if (!existingIds[hero.id]) {
-                danhSachNhanVat.push(hero);
+                targetList.push(hero);
                 existingIds[hero.id] = true;
             }
         });
         if (typeof window !== 'undefined') {
-            window.danhSachNhanVat = danhSachNhanVat;
+            window.danhSachNhanVat = targetList;
         }
     }
 
@@ -10336,9 +10362,10 @@
         window.apDungBoLocAnhHung();
     };
 
-    // Ghi đè nâng cấp hàm renderDanhSachNhanVatHtml, locNhanVat, xemChiTietNhanVat
+    // Ghi đè nâng cấp hàm renderDanhSachNhanVatHtml, locNhanVat, xemChiTietNhanVat (chỉ gắn UI Đền Thờ trên trang có danhSachNhanVat gốc)
     function installPantheonUpgrades() {
         integrate110NationalHeroes();
+        if (typeof danhSachNhanVat === 'undefined' || !Array.isArray(danhSachNhanVat)) return;
 
         window.locNhanVat = function (cat, btn) {
             currentCatFilter = cat || 'all';
@@ -10807,6 +10834,7 @@
         };
     }
 
+    integrate110NationalHeroes();
     if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', installPantheonUpgrades);
     } else {

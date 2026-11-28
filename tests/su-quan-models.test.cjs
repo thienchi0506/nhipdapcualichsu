@@ -284,3 +284,111 @@ test('live RAG disambiguates multi-hero queries, battle comparisons, and 3D muse
   const treasure = c.xuLyHoiDapAntigravityRAG('Giá trị khảo cổ của Trống đồng Ngọc Lũ?', model, 'medium', persona);
   assert.ok(treasure.text.includes('Trống đồng Ngọc Lũ') && treasure.text.includes('Bảo Vật 3D'));
 });
+
+test('worker aborts oversized chunked POST streams without Content-Length and rejects malformed Content-Length', async () => {
+  const w = makeWorker();
+  // Malformed Content-Length header -> 400
+  const badLen = await w.worker.fetch(new Request('https://example.test/', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'Content-Length': 'invalid-len' },
+    body: JSON.stringify({ prompt: 'Câu hỏi?' })
+  }), env);
+  assert.equal(badLen.status, 400);
+
+  // Chunked stream > 32KB with NO Content-Length header -> 413 without reading infinite stream
+  let pulledChunks = 0;
+  const chunkPayload = new TextEncoder().encode('{"prompt":"' + 'A'.repeat(12000));
+  const stream = new ReadableStream({
+    pull(controller) {
+      pulledChunks += 1;
+      if (pulledChunks <= 10) {
+        controller.enqueue(chunkPayload);
+      } else {
+        controller.close();
+      }
+    }
+  });
+  const chunkedReq = new Request('https://example.test/', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: stream,
+    duplex: 'half'
+  });
+  const chunkedRes = await w.worker.fetch(chunkedReq, env);
+  assert.equal(chunkedRes.status, 413);
+  assert.ok(pulledChunks <= 4, `Expected stream to cancel right after 32KB, pulled ${pulledChunks} chunks`);
+  assert.equal(w.calls.length, 0);
+});
+
+test('zero-level custom model does not fabricate thinking budget in UI note or telemetry bar', async () => {
+  const w = makeWorker();
+  const customCfg = { ...env, GEMINI_MODEL: 'future-custom-model' };
+  const c = makeClient(async () => w.catalog(customCfg));
+  await c.taiDanhSachModel();
+  assert.equal(String(c.elements['dcls-sq-model-note'].innerHTML || '').includes('2.048 tokens'), false);
+  assert.equal(String(c.elements['dcls-sq-model-note'].innerHTML || '').includes('Mặc định của mô hình'), true);
+
+  c.themTinNhan('assistant', {
+    text: 'Phản hồi từ mô hình tùy chỉnh.',
+    plainText: true,
+    modelName: 'future-custom-model',
+    thinkingLevel: '',
+    thinkingBudget: 0,
+    personaName: 'Sử Gia Hàn Lâm'
+  });
+  const rendered = c.elements['dcls-sq-chat-body'].lastChild.innerHTML;
+  assert.equal(rendered.includes('Tư duy: MẶC ĐỊNH'), true);
+  assert.equal(rendered.includes('MEDIUM'), false);
+});
+
+test('live RAG prevents false-positive treasure/exam hijacking on battles, SGK lessons, and non-history queries', async () => {
+  const c = makeClient(async () => new Response('Offline', { status: 503 }));
+  c.window.DclsMuseum3DTreasury = {
+    getTreasures: () => [
+      { id: 'wd-22', title: 'Máy Mật Mã Cơ Điện Tử Enigma (Thế Chiến II)', period: '1918–1945', civilization: 'Thế Chiến II', material: 'Thép & gỗ', dimensions: '34cm', location: 'Bletchley Park', narration: 'Thiết bị mật mã cơ điện tử trong Thế chiến II.' },
+      { id: 'wd-20', title: 'Động Cơ Hơi Nước James Watt (Watt Steam Engine)', period: '1776', civilization: 'Cách mạng Công nghiệp Anh', material: 'Gang thép', dimensions: 'Cao 4.5m', location: 'Science Museum London', narration: 'Động lực của cuộc cách mạng công nghiệp lần thứ nhất.' }
+    ]
+  };
+  c.window.DCLS_SGK_MULTIMEDIA_BUNDLE = {
+    lessonsById: {
+      'su10-cmcn': {
+        id: 'su10-cmcn',
+        grade: '10',
+        web_title: 'Các cuộc cách mạng công nghiệp thời cận đại',
+        title: 'Các cuộc cách mạng công nghiệp thời cận đại',
+        short_summary: 'Thành tựu tiêu biểu của Cách mạng công nghiệp lần thứ nhất và lần thứ hai.',
+        key_pillars: [{ heading: 'Cách mạng công nghiệp lần 1 & 2', detail: 'Máy hơi nước James Watt, điện năng, động cơ đốt trong.' }]
+      }
+    }
+  };
+  c.window.KHO_DE_TONG_HOP_EXAMS = [
+    {
+      title: 'Lịch sử 11 · Biển Đông',
+      part1: [{ q: 'Sự kiện Gạc Ma ngày 14-3-1988 diễn ra như thế nào trên quần đảo Trường Sa?', explain: 'Bảo vệ chủ quyền biển đảo Tổ quốc năm 1988.' }]
+    }
+  ];
+
+  const model = c.layModelHienTai();
+  const persona = c.layNhanCachHienTai();
+
+  // Ngọc Hồi – Đống Đa 1789 must NOT match WWII Enigma Machine
+  const nhdd = c.xuLyHoiDapAntigravityRAG('Chiến thắng Ngọc Hồi – Đống Đa năm 1789 diễn ra như thế nào?', model, 'medium', persona);
+  assert.equal(nhdd.text.includes('Enigma'), false);
+  assert.equal(nhdd.text.includes('Ngọc Hồi – Đống Đa'), true);
+
+  // Rạch Gầm – Xoài Mút 1785 must NOT match Gạc Ma 1988
+  const rgxm = c.xuLyHoiDapAntigravityRAG('Chiến thắng Rạch Gầm – Xoài Mút năm 1785 diễn ra như thế nào?', model, 'medium', persona);
+  assert.equal(rgxm.text.includes('Gạc Ma'), false);
+  assert.equal(rgxm.text.includes('Rạch Gầm – Xoài Mút'), true);
+
+  // Industrial Revolutions 1 & 2 must match SGK Lesson 10 rather than single Steam Engine 3D artifact
+  const cmcn = c.xuLyHoiDapAntigravityRAG('Cách mạng công nghiệp lần thứ nhất và lần thứ hai có thành tựu gì?', model, 'medium', persona);
+  assert.equal(cmcn.text.includes('Chuyên Khảo SGK Lịch Sử Khối 10'), true);
+
+  // Out-of-scope weather/math queries must NOT hallucinate Gạc Ma or historical citations
+  for (const nonHist of ['Hôm nay thời tiết thế nào?', 'Giải phương trình bậc hai giúp tôi với?']) {
+    const out = c.xuLyHoiDapAntigravityRAG(nonHist, model, 'medium', persona);
+    assert.equal(out.text.includes('Gạc Ma'), false);
+    assert.equal(out.text.includes('Phạm Vi Học Thuật Của Sử Quan Ảo'), true);
+  }
+});

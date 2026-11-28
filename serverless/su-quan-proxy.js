@@ -133,21 +133,72 @@ export default {
       });
     }
 
-    const declaredLength = Number(request.headers.get('Content-Length') || '0');
-    if (Number.isFinite(declaredLength) && declaredLength > 32768) {
-      return new Response(JSON.stringify({ error: 'Nội dung yêu cầu vượt quá giới hạn 32KB.' }), {
-        status: 413,
-        headers: jsonHeaders
-      });
+    const MAX_BODY_BYTES = 32768;
+    const rawContentLength = request.headers.get('Content-Length');
+    if (rawContentLength !== null && rawContentLength.trim() !== '') {
+      const declaredLength = Number(rawContentLength.trim());
+      if (!Number.isInteger(declaredLength) || declaredLength < 0) {
+        return new Response(JSON.stringify({ error: 'Header Content-Length không hợp lệ.' }), {
+          status: 400,
+          headers: jsonHeaders
+        });
+      }
+      if (declaredLength > MAX_BODY_BYTES) {
+        return new Response(JSON.stringify({ error: 'Nội dung yêu cầu vượt quá giới hạn 32KB.' }), {
+          status: 413,
+          headers: jsonHeaders
+        });
+      }
     }
 
     try {
-      // 2. Đọc và làm sạch nội dung câu hỏi
+      // 2. Đọc luồng dữ liệu có giới hạn 32KB (chống tràn bộ nhớ trên cả chunked stream không có Content-Length)
       let body;
-      try { body = await request.json(); } catch (_) {
-        return new Response(JSON.stringify({ error: 'Dữ liệu JSON không hợp lệ.' }), {
-          status: 400, headers: jsonHeaders
-        });
+      if (request.body && typeof request.body.getReader === 'function') {
+        const reader = request.body.getReader();
+        const chunks = [];
+        let totalBytes = 0;
+        while (true) {
+          const { done, value } = await reader.read();
+          if (done) break;
+          if (!value) continue;
+          totalBytes += value.byteLength;
+          if (totalBytes > MAX_BODY_BYTES) {
+            try { await reader.cancel(); } catch (_) {}
+            return new Response(JSON.stringify({ error: 'Nội dung yêu cầu vượt quá giới hạn 32KB.' }), {
+              status: 413,
+              headers: jsonHeaders
+            });
+          }
+          chunks.push(value);
+        }
+        if (totalBytes === 0) {
+          return new Response(JSON.stringify({ error: 'Dữ liệu JSON không hợp lệ.' }), {
+            status: 400, headers: jsonHeaders
+          });
+        }
+        const ByteArr = chunks[0].constructor;
+        const merged = chunks.length === 1 ? chunks[0] : (() => {
+          const out = new ByteArr(totalBytes);
+          let offset = 0;
+          for (const chunk of chunks) {
+            out.set(chunk, offset);
+            offset += chunk.byteLength;
+          }
+          return out;
+        })();
+        const rawText = await new Response(merged).text();
+        try { body = JSON.parse(rawText); } catch (_) {
+          return new Response(JSON.stringify({ error: 'Dữ liệu JSON không hợp lệ.' }), {
+            status: 400, headers: jsonHeaders
+          });
+        }
+      } else {
+        try { body = await request.json(); } catch (_) {
+          return new Response(JSON.stringify({ error: 'Dữ liệu JSON không hợp lệ.' }), {
+            status: 400, headers: jsonHeaders
+          });
+        }
       }
       if (!body || typeof body !== 'object' || Array.isArray(body)) {
         return new Response(JSON.stringify({ error: 'Dữ liệu JSON phải là một đối tượng.' }), {

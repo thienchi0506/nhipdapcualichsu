@@ -19,7 +19,7 @@
   // Cấu hình an toàn & Giới hạn nâng cấp v4.0
   const CONFIG = {
     MAX_INPUT_LENGTH: 1200,
-    COOLDOWN_MS: 1200,
+    COOLDOWN_MS: 400,
     MAX_SESSION_QUERIES: 100,
     SESSION_STORAGE_KEY: 'dcls_sq_query_count_v1',
     STORAGE_MODEL_KEY: 'dcls_sq_selected_model_v4',
@@ -214,6 +214,18 @@
   const BUILTIN_MODEL_MAP = Object.create(null);
   BUILTIN_ANTIGRAVITY_MODELS.forEach(m => { BUILTIN_MODEL_MAP[m.id] = m; });
 
+  const SCRIPT_ROOT_BASE = (function () {
+    try {
+      const cs = document.currentScript;
+      if (cs && typeof cs.src === 'string' && cs.src) {
+        const cleanSrc = cs.src.split('#')[0].split('?')[0];
+        const slashIdx = cleanSrc.lastIndexOf('/');
+        if (slashIdx !== -1) return cleanSrc.slice(0, slashIdx + 1);
+      }
+    } catch (_) {}
+    return '';
+  })();
+
   let lastQueryTimestamp = 0;
   let isAwaitingResponse = false;
   let modelCatalog = BUILTIN_ANTIGRAVITY_MODELS.slice();
@@ -225,10 +237,28 @@
   let gatewayOnline = false;
   let sgkBundleRequested = false;
   let examBundleRequested = false;
+  let heroesBundleRequested = false;
+  let treasuresBundleRequested = false;
+  const bundleLoadPromises = [];
   let lastTriggerEl = null;
   let pointerStartedOutsideModal = false;
   let activeTtsBtn = null;
   let activeTtsProseId = '';
+
+  function resolveRepoAssetUrl(relPath) {
+    const cleanRel = String(relPath || '').replace(/^\.\//, '');
+    if (!cleanRel) return '';
+    if (typeof window.DCLS_BASE_PATH === 'string' && window.DCLS_BASE_PATH) {
+      const bp = window.DCLS_BASE_PATH.endsWith('/') ? window.DCLS_BASE_PATH : (window.DCLS_BASE_PATH + '/');
+      return bp + cleanRel;
+    }
+    if (SCRIPT_ROOT_BASE) {
+      try {
+        return new URL(cleanRel, SCRIPT_ROOT_BASE).href;
+      } catch (_) {}
+    }
+    return cleanRel;
+  }
 
   function getSavedSetting(key, fallback) {
     try { return localStorage.getItem(key) || fallback; } catch (_) { return fallback; }
@@ -279,6 +309,9 @@
     if (/^(javascript|data|vbscript|file):/i.test(trimmed)) return '#';
     if (trimmed.startsWith('//')) return '#';
     if (/^[a-zA-Z0-9_./-]+(\?[a-zA-Z0-9_=&%.-]+)?(#[a-zA-Z0-9_.-]+)?$/.test(trimmed)) {
+      if (!trimmed.startsWith('/') && !trimmed.startsWith('.') && ((typeof window.DCLS_BASE_PATH === 'string' && window.DCLS_BASE_PATH) || SCRIPT_ROOT_BASE)) {
+        return resolveRepoAssetUrl(trimmed);
+      }
       return trimmed;
     }
     try {
@@ -331,13 +364,16 @@
     const pillText = document.getElementById('dcls-sq-ag-conn-label');
     const model = layModelHienTai();
     const level = layMucTuDuyHienTai();
-    const budget = THINKING_BUDGETS[level] || 2048;
+    const budget = level ? (THINKING_BUDGETS[level] || 2048) : 0;
     const hasKey = !!layApiKeyNguoiDung();
 
     if (note && model) {
+      const thinkingSegment = level
+        ? `Ngân sách tư duy: <strong>${budget.toLocaleString('vi-VN')} tokens</strong>`
+        : `Chế độ tư duy: <strong>Mặc định của mô hình</strong>`;
       note.innerHTML =
         `⚡ <strong>${escapeText(model.name)}</strong> (${escapeText(model.contextWindow || '2M')} · ${escapeText(model.speed || '145 tok/s')} · Trí tuệ ${escapeText(model.intelligence || '99/100')}) · ` +
-        `Ngân sách tư duy: <strong>${budget.toLocaleString('vi-VN')} tokens</strong> — <em>${escapeText(model.specialty || '')}</em>`;
+        `${thinkingSegment} — <em>${escapeText(model.specialty || '')}</em>`;
     }
 
     const modeDesc = gatewayOnline
@@ -650,10 +686,44 @@
     capNhatHienThiQuota();
   };
 
-  // Tự động nạp nền kho dữ liệu 43 Bài SGK & 4.124 Câu hỏi nếu trang hiện tại chưa nạp
-  function ensureHistoricalBundlesLoaded() {
+  function enqueueScriptBundle(relPath, trackForInitialAwait) {
+    if (!document.head || typeof document.head.appendChild !== 'function') return;
+    const p = new Promise(resolve => {
+      try {
+        const s = document.createElement('script');
+        s.src = resolveRepoAssetUrl(relPath);
+        s.async = true;
+        s.onload = () => resolve(true);
+        s.onerror = () => resolve(false);
+        document.head.appendChild(s);
+      } catch (_) {
+        resolve(false);
+      }
+    });
+    if (trackForInitialAwait) {
+      bundleLoadPromises.push(p);
+    }
+  }
+
+  // Tự động nạp nền đủ 4 kho dữ liệu (43 Bài SGK · 4.124 Câu hỏi · 172 Anh hùng · 56 Bảo vật 3D) trên mọi trang
+  function ensureHistoricalBundlesLoaded(maxWaitMs) {
     try {
-      const basePath = (typeof window.DCLS_BASE_PATH === 'string') ? window.DCLS_BASE_PATH : '';
+      if (
+        !heroesBundleRequested &&
+        (!Array.isArray(window.danhSachNhanVat) || window.danhSachNhanVat.length < 100) &&
+        !document.querySelector('script[src*="anh-hung-dan-toc-100.js"]')
+      ) {
+        heroesBundleRequested = true;
+        enqueueScriptBundle('ui-system/anh-hung-dan-toc-100.js', true);
+      }
+      if (
+        !treasuresBundleRequested &&
+        typeof window.DclsMuseum3DTreasury === 'undefined' &&
+        !document.querySelector('script[src*="museum-3d-treasury.js"]')
+      ) {
+        treasuresBundleRequested = true;
+        enqueueScriptBundle('ui-system/museum-3d-treasury.js', true);
+      }
       if (
         !sgkBundleRequested &&
         typeof window.DCLS_SGK_MULTIMEDIA_BUNDLE === 'undefined' &&
@@ -661,10 +731,7 @@
         !document.querySelector('script[src*="sgk-multimedia-bundle.js"]')
       ) {
         sgkBundleRequested = true;
-        const s1 = document.createElement('script');
-        s1.src = basePath + 'sgk-multimedia-bundle.js';
-        s1.async = true;
-        document.head.appendChild(s1);
+        enqueueScriptBundle('sgk-multimedia-bundle.js', true);
       }
       if (
         !examBundleRequested &&
@@ -674,12 +741,18 @@
         !document.querySelector('script[src*="kho-de-tong-hop.js"]')
       ) {
         examBundleRequested = true;
-        const s2 = document.createElement('script');
-        s2.src = basePath + 'kho-de-tong-hop.js';
-        s2.async = true;
-        document.head.appendChild(s2);
+        // kho-de-tong-hop.js có dung lượng lớn nên nạp nền bất đồng bộ không chặn phản hồi đầu tiên
+        enqueueScriptBundle('kho-de-tong-hop.js', false);
       }
     } catch (_) {}
+
+    if (maxWaitMs && bundleLoadPromises.length > 0) {
+      return Promise.race([
+        Promise.allSettled(bundleLoadPromises),
+        new Promise(resolve => setTimeout(resolve, maxWaitMs))
+      ]);
+    }
+    return Promise.resolve();
   }
 
   // 1. Tạo Giao diện HTML của Sử Quan Ảo v4.0
@@ -700,7 +773,7 @@
       <span aria-hidden="true">📜</span>
       <span class="dcls-su-quan-float-badge" aria-hidden="true">AI</span>
     `;
-    floatBtn.addEventListener('click', () => window.moModalSuQuanAo());
+    floatBtn.addEventListener('click', () => window.moModalSuQuanAo(floatBtn));
     document.body.appendChild(floatBtn);
 
     // B. Modal Chat v4.0
@@ -1041,7 +1114,11 @@
         ? lastTriggerEl
         : floatBtn;
       lastTriggerEl = null;
-      if (returnTarget && typeof returnTarget.focus === 'function') {
+      if (
+        !(window.dongModalSuQuanAo && window.dongModalSuQuanAo.__dclsCopilotWrapped) &&
+        returnTarget &&
+        typeof returnTarget.focus === 'function'
+      ) {
         setTimeout(() => {
           try { returnTarget.focus({ preventScroll: true }); } catch (_) {}
         }, 0);
@@ -1199,7 +1276,10 @@
       // Tầng 3: Động cơ Antigravity Multi-Source RAG + Chain-of-Thought Reasoning (172 Anh hùng + 43 Bài SGK + 4.124 Câu hỏi + 56 Bảo vật 3D)
       if (!phanHoi) {
         const delayByLevel = { minimal: 180, low: 280, medium: 420, high: 580, xhigh: 750 };
-        await new Promise(r => setTimeout(r, delayByLevel[chosenLevel] || 380));
+        await Promise.all([
+          ensureHistoricalBundlesLoaded(650),
+          new Promise(r => setTimeout(r, delayByLevel[chosenLevel] || 380))
+        ]);
         phanHoi = xuLyHoiDapAntigravityRAG(query, chosenModel, chosenLevel, chosenPersona);
         if (fallbackNotice) {
           phanHoi.fallbackNotice = fallbackNotice;
@@ -1210,7 +1290,7 @@
       phanHoi.modelName = chosenModel.name;
       phanHoi.modelBadge = chosenModel.badge || 'Antigravity AI';
       phanHoi.thinkingLevel = chosenLevel;
-      phanHoi.thinkingBudget = THINKING_BUDGETS[chosenLevel] || 2048;
+      phanHoi.thinkingBudget = chosenLevel ? (THINKING_BUDGETS[chosenLevel] || 2048) : 0;
       phanHoi.personaName = chosenPersona.badge;
 
       xoaTinNhanDangSuyNghi(typingId);
@@ -1222,7 +1302,7 @@
       fallback.modelName = chosenModel.name;
       fallback.modelBadge = chosenModel.badge || 'Antigravity AI';
       fallback.thinkingLevel = chosenLevel;
-      fallback.thinkingBudget = THINKING_BUDGETS[chosenLevel] || 2048;
+      fallback.thinkingBudget = chosenLevel ? (THINKING_BUDGETS[chosenLevel] || 2048) : 0;
       fallback.personaName = chosenPersona.badge;
       fallback.fallbackNotice = 'Đã chuyển sang Động cơ Sử Quan RAG nội sinh do sự cố kết nối.';
       themTinNhan('assistant', fallback);
@@ -1549,12 +1629,158 @@
         { text: '🎯 Thực Chiến 44 Đề Chuẩn 2025 Tại Thao Trường', url: 'thao-truong.html' },
         { text: '📥 Tải Đề Theo Bài Học (Word / PDF)', url: 'thao-truong.html' }
       ]
+    },
+    {
+      id: 'phong-tuyen-nhu-nguyet-1077',
+      keywords: ['nhu nguyet', 'ung chau', 'tien phat che nhan', 'khang chien chong tong', '1075', '1077', 'quach quy'],
+      title: '🛡️ Kháng Chiến Chống Tống (1075–1077) & Phòng Tuyến Sông Như Nguyệt',
+      context: 'Trước âm mưu xâm lược Đại Việt của nhà Tống nhằm giải quyết khủng hoảng nội bộ, Thái úy Lý Thường Kiệt đã thực thi đường lối chiến lược độc đáo bậc nhất lịch sử quân sự trung đại Việt Nam.',
+      development:
+        '• <strong>Giai đoạn 1 — "Tiên phát chế nhân" (10/1075 – 3/1076):</strong> Với tư tưởng <em>"Ngồi yên đợi giặc không bằng đem quân đánh trước để bẻ gãy mũi nhọn của giặc"</em>, Lý Thường Kiệt cùng Tông Đản chỉ huy 10 vạn quân thủy – bộ bất ngờ tập kích hạ thành Khâm Châu, Liêm Châu và bao vây tiêu diệt căn cứ hậu cần Ung Châu sau 42 ngày đêm, rồi chủ động rút quân về lập phòng tuyến.<br>' +
+        '• <strong>Giai đoạn 2 — Quyết chiến trên Phòng tuyến sông Như Nguyệt (Đầu năm 1077):</strong> Lựa chọn khúc sông Cầu (Như Nguyệt) làm chiến tuyến tự nhiên chặn đường vào Thăng Long, đắp lũy đất cao cắm tre dày hàng chục dặm. Đêm xuân 1077, Lý Thường Kiệt cho vang lên bài thơ thần <em>"Nam quốc sơn hà"</em> khích lệ sĩ khí, mở cuộc tập kích vượt sông đánh tan đại quân Quách Quỳ – Triệu Tiết.<br>' +
+        '• <strong>Kết thúc ngoại giao mềm dẻo:</strong> Chủ động cử sứ giả "giảng hòa" mở lối thoát danh dự cho nhà Tống rút quân, tránh tổn thất xương máu lâu dài cho nhân dân.',
+      significance: 'Đập tan hoàn toàn mưu đồ xâm lược của nhà Tống, bảo vệ vững chắc nền độc lập tự chủ của quốc gia Đại Việt và để lại bài học kết hợp chặt chẽ tiến công – phòng ngự quân sự với đấu tranh tâm lý và ngoại giao hòa hiếu.',
+      examTip: 'Nhớ 3 điểm độc đáo của kháng chiến chống Tống thời Lý (1075–1077): (1) Chủ động "Tiên phát chế nhân" đánh trước vào hậu cứ giặc ➔ (2) Phòng tuyến cố định sông Như Nguyệt + thơ thần Nam quốc sơn hà ➔ (3) Chủ động giảng hòa khi đang ở thế thắng!',
+      source: 'Đại Việt Sử Ký Toàn Thư · SGK Lịch Sử 11 (Bài Chiến tranh bảo vệ Tổ quốc)',
+      links: [
+        { text: '🛡️ Trải nghiệm Sa Bàn Phòng Tuyến Như Nguyệt', url: 'sa-ban-nhu-nguyet.html' },
+        { text: '📖 Ôn SGK Lịch Sử 11 tại Tàng Thư Các', url: 'tang-thu-cac.html' }
+      ]
+    },
+    {
+      id: 'khoi-nghia-lam-son-1418-1427',
+      keywords: ['khoi nghia lam son', 'chi lang', 'xuong giang', 'tot dong', 'chuc dong', 'hoi the dong quan', 'vuong thong', 'lieu thang', '1418', '1427'],
+      title: '⚔️ Khởi Nghĩa Lam Sơn (1418–1427) & Đại Thắng Chi Lăng – Xương Giang',
+      context: 'Sau thất bại của nhà Hồ (1407), ách đô hộ tàn bạo suốt 20 năm của nhà Minh (xóa bỏ quốc hiệu, thiêu hủy sách vở Đại Việt) đã làm bùng nổ cuộc Khởi nghĩa Lam Sơn do Bình Định Vương Lê Lợi và mưu sĩ Nguyễn Trãi lãnh đạo.',
+      development:
+        '• <strong>Giai đoạn 1 (1418–1423):</strong> Hoạt động du kích gian khổ ở miền núi Thanh Hóa (3 lần rút lên núi Chí Linh "nếm mật nằm gai", gương hy sinh cứu chúa của Lê Lai năm 1419).<br>' +
+        '• <strong>Giai đoạn 2 (1424–1425):</strong> Chuyển hướng chiến lược tiến vào Nghệ An theo kế <em>"tránh chỗ thực, đánh chỗ hư"</em> của Nguyễn Chích, giải phóng từ Thanh Hóa đến đèo Hải Vân chỉ trong 10 tháng.<br>' +
+        '• <strong>Giai đoạn 3 (1426–1427):</strong> Tiến quân ra Bắc làm nên thắng lợi phản công chiến lược <strong>Tốt Động – Chúc Động (11/1426)</strong> vây hãm Vương Thông ở Đông Quan; tiếp đó mở chiến dịch quyết chiến chiến lược <strong>Chi Lăng – Xương Giang (10–11/1427)</strong> chém đầu Liễu Thăng ở núi Mã Yên, tiêu diệt hoàn toàn 15 vạn viện binh Minh, buộc Vương Thông dự <strong>Hội thề Đông Quan (10/12/1427)</strong> rút quân về nước.',
+      significance: 'Chấm dứt 20 năm đô hộ của phong kiến nhà Minh, khôi phục hoàn toàn nền độc lập của Đại Việt, mở ra thời kỳ phát triển thịnh trị rực rỡ dưới vương triều Lê Sơ và khai sinh kiệt tác "Bình Ngô đại cáo" (1428).',
+      examTip: 'Phân biệt vai trò 2 trận lớn: Tốt Động – Chúc Động (1426) làm thay đổi tương quan lực lượng chuyển sang thế tiến công chiến lược; còn Chi Lăng – Xương Giang (1427) là trận quyết chiến chiến lược đập tan ý chí xâm lược của nhà Minh!',
+      source: 'Đại Việt Sử Ký Toàn Thư · Lam Sơn Thực Lục & SGK Lịch Sử 11',
+      links: [
+        { text: '📜 Đọc Bình Ngô Đại Cáo tại Tàng Thư Các', url: 'tang-thu-cac.html' },
+        { text: '🎯 Luyện Đề Khởi Nghĩa Lam Sơn', url: 'thao-truong.html' }
+      ]
+    },
+    {
+      id: 'tay-son-rach-gam-ngoc-hoi',
+      keywords: ['rach gam', 'xoai mut', 'ngoc hoi', 'dong da', 'phong trao tay son', '1785', '1789', 'ton si nghi', 'quan xiem'],
+      title: '🔥 Phong Trào Tây Sơn — Đại Thắng Rạch Gầm – Xoài Mút (1785) & Ngọc Hồi – Đống Đa (1789)',
+      context: 'Bùng nổ năm 1771 tại ấp Tây Sơn (Bình Định) do ba anh em Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ lãnh đạo, phong trào nông dân Tây Sơn đã vươn lên đảm đương hai sứ mệnh lịch sử trọng đại: bước đầu thống nhất đất nước và đánh tan hai cuộc xâm lược Xiêm – Thanh.',
+      development:
+        '• <strong>1. Xóa bỏ chia cắt Đàng Trong – Đàng Ngoài (1777–1786):</strong> Lật đổ chính quyền chúa Nguyễn ở Đàng Trong và chính quyền Lê – Trịnh ở Đàng Ngoài, xóa bỏ ranh giới sông Gianh chia cắt đất nước hơn hai thế kỷ.<br>' +
+        '• <strong>2. Đại thắng Rạch Gầm – Xoài Mút (19/1/1785):</strong> Lợi dụng địa hình sông Tiền và quy luật thủy triều lên xuống, Nguyễn Huệ bố trí trận địa mai phục thủy – bộ tiêu diệt gần 4 vạn trong tổng số 5 vạn quân Xiêm chỉ trong chưa đầy một ngày, đập tan mưu đồ xâm lược của phong kiến Xiêm.<br>' +
+        '• <strong>3. Đại thắng Ngọc Hồi – Đống Đa (Tết Kỷ Dậu, 1/1789):</strong> Trước 29 vạn quân Mãn Thanh do Tôn Sĩ Nghị chỉ huy chiếm đóng Thăng Long, Nguyễn Huệ lên ngôi Hoàng đế <strong>Quang Trung</strong> (12/1788), hành quân thần tốc ra Bắc và chỉ trong 5 ngày đêm (từ đêm 30 đến trưa mùng 5 Tết) quét sạch 29 vạn quân Thanh tại Hà Hồi – Ngọc Hồi – Đống Đa.',
+      significance: 'Phong trào Tây Sơn là đỉnh cao của phong trào nông dân Việt Nam thế kỷ XVIII, vừa lập nên kỳ tích quân sự "thần tốc, táo bạo, bất ngờ", vừa đặt cơ sở khôi phục sự thống nhất quốc gia và bảo vệ vững chắc nền độc lập dân tộc.',
+      examTip: 'Nhớ chuẩn 2 mốc chống ngoại xâm của Tây Sơn: Năm 1785 = Rạch Gầm – Xoài Mút (Sông Tiền, Mỹ Tho – Tiền Giang) đánh tan 5 vạn quân XIÊM · Năm 1789 = Ngọc Hồi – Đống Đa (Thăng Long – Hà Nội) đánh tan 29 vạn quân MÃN THANH!',
+      source: 'Hoàng Lê Nhất Thống Chí · Đại Việt Sử Ký Tục Biên & SGK Lịch Sử 11',
+      links: [
+        { text: '👑 Xem Hồ sơ Hoàng Đế Quang Trung & Đô Đốc Bùi Thị Xuân', url: 'trang-chinh.html?modal=nhan-vat' },
+        { text: '🎯 Luyện Đề Phong Trào Tây Sơn', url: 'thao-truong.html' }
+      ]
+    },
+    {
+      id: 'phong-trao-can-vuong',
+      keywords: ['can vuong', 'chieu can vuong', 'ham nghi', 'ton that thuyet', 'ba dinh', 'bai say', 'huong khe', 'phan dinh phung', '1885', '1896'],
+      title: '🚩 Phong Trào Cần Vương Chống Thực Dân Pháp Cuối Thế Kỷ XIX (1885–1896)',
+      context: 'Sau Hiệp ước Hắc-măng (1883) và Pa-tơ-nốt (1884) xác lập ách bảo hộ của thực dân Pháp, đêm 4 rạng 5/7/1885 phái chủ chiến do Tôn Thất Thuyết đứng đầu tổ chức cuộc phản công tại Kinh thành Huế. Ngày <strong>13/7/1885</strong> tại Tân Sở (Quảng Trị), Tôn Thất Thuyết nhân danh vua <strong>Hàm Nghi</strong> ban <em>Chiếu Cần Vương</em> kêu gọi văn thân, sĩ phu và nhân dân giúp vua cứu nước.',
+      development:
+        '• <strong>Giai đoạn 1 (1885–1888):</strong> Đặt dưới sự chỉ huy thống nhất của triều đình kháng chiến (Hàm Nghi – Tôn Thất Thuyết), bùng nổ hàng trăm cuộc khởi nghĩa sôi nổi khắp Bắc Kỳ và Trung Kỳ. Cuối năm 1888 vua Hàm Nghi bị bắt đày sang An-giê-ri.<br>' +
+        '• <strong>Giai đoạn 2 (1888–1896):</strong> Không còn sự chỉ huy của triều đình nhưng phong trào vẫn duy trì quy tụ thành các trung tâm kháng chiến lớn: <strong>Khởi nghĩa Ba Đình</strong> (Thanh Hóa, 1886–1887), <strong>Khởi nghĩa Bãi Sậy</strong> (Hưng Yên, 1883–1892 do Nguyễn Thiện Thuật lãnh đạo) và tiêu biểu nhất là <strong>Khởi nghĩa Hương Khê</strong> (1885–1896 do Phan Đình Phùng và Cao Thắng lãnh đạo tại 4 tỉnh Thanh – Nghệ – Tĩnh – Bình, chế tạo được súng trường kiểu Pháp 1874).',
+      significance: 'Thể hiện tinh thần yêu nước quật cường của dân tộc Việt Nam, làm chậm quá trình bình định của thực dân Pháp; thất bại của Cần Vương năm 1896 đánh dấu sự chấm dứt hoàn toàn vai trò lãnh đạo của khuynh hướng phong kiến trong lịch sử cứu nước.',
+      examTip: 'Câu hỏi hay gặp: Cuộc khởi nghĩa tiêu biểu nhất, quy mô lớn nhất và kéo dài nhất trong phong trào Cần Vương là Khởi nghĩa HƯƠNG KHÊ (1885–1896); còn Khởi nghĩa Yên Thế (1884–1913 của Hoàng Hoa Thám) là phong trào nông dân tự vệ, KHÔNG thuộc phong trào Cần Vương!',
+      source: 'SGK Lịch Sử 11 & Lịch sử Việt Nam cận đại (1858–1918)',
+      links: [
+        { text: '👑 Hồ sơ Vua Hàm Nghi & Phan Đình Phùng', url: 'trang-chinh.html?modal=nhan-vat' },
+        { text: '📖 Ôn SGK tại Tàng Thư Các', url: 'tang-thu-cac.html' }
+      ]
+    },
+    {
+      id: 'thanh-lap-dang-1930',
+      keywords: ['thanh lap dang', 'dang cong san viet nam', 'cuong linh chinh tri', 'hoi nghi hop nhat', '3 2 1930', 'cuu long', 'huong cang'],
+      title: '🚩 Hội Nghị Thành Lập Đảng Cộng Sản Việt Nam (Đầu Năm 1930) — Bước Ngoặt Vĩ Đại',
+      context: 'Cuối năm 1929, sự ra đời của ba tổ chức cộng sản riêng rẽ ở Việt Nam (Đông Dương Cộng sản đảng, An Nam Cộng sản đảng, Đông Dương Cộng sản liên đoàn) đặt ra yêu cầu bức thiết phải thống nhất lực lượng. Lãnh tụ Nguyễn Ái Quốc đã chủ động triệu tập Hội nghị hợp nhất tại Cửu Long (Hương Cảng, Trung Quốc) từ ngày 6/1 đến đầu tháng 2/1930.',
+      development:
+        '• <strong>Nội dung Hội nghị hợp nhất:</strong> Thống nhất các tổ chức cộng sản thành một đảng duy nhất lấy tên là <strong>Đảng Cộng sản Việt Nam</strong>; thông qua <strong>Chánh cương vắn tắt, Sách lược vắn tắt</strong> do Nguyễn Ái Quốc soạn thảo — hợp thành <em>Cương lĩnh chính trị đầu tiên</em> của Đảng.<br>' +
+        '• <strong>Nội dung cốt lõi của Cương lĩnh chính trị đầu tiên:</strong> Đường lối chiến lược là <em>"làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản"</em>; xác định nhiệm vụ <strong>chống đế quốc giành độc lập dân tộc là hàng đầu</strong>; lực lượng cách mạng gồm công nhân, nông dân, tiểu tư sản, trí thức và tranh thủ phú nông, trung – tiểu địa chủ, tư sản dân tộc.',
+      significance: 'Đảng Cộng sản Việt Nam ra đời là sản phẩm của sự kết hợp <strong>Chủ nghĩa Mác – Lênin với phong trào công nhân và phong trào yêu nước Việt Nam</strong>; chấm dứt thời kỳ khủng hoảng sâu sắc về đường lối và giai cấp lãnh đạo, trở thành nhân tố hàng đầu quyết định mọi thắng lợi của cách mạng Việt Nam từ 1930 đến nay.',
+      examTip: 'So sánh Cương lĩnh chính trị đầu tiên (2/1930 của Nguyễn Ái Quốc) với Luận cương chính trị (10/1930 của Trần Phú): Cương lĩnh 2/1930 đặt nhiệm vụ GIẢI PHÓNG DÂN TỘC lên hàng đầu và đại đoàn kết rộng rãi các giai tầng yêu nước!',
+      source: 'Văn kiện Đảng Toàn tập (Tập 2) · Hồ Chí Minh Toàn Tập & SGK Lịch Sử 12',
+      links: [
+        { text: '📖 Đọc Chuyên đề Lịch sử 12 tại Tàng Thư Các', url: 'tang-thu-cac.html' },
+        { text: '🎯 Luyện Đề Lịch Sử 12 tại Thao Trường', url: 'thao-truong.html' }
+      ]
     }
   ];
 
   function hasWholePhrase(rawNorm, phraseNorm) {
     if (!rawNorm || !phraseNorm) return false;
     return (' ' + rawNorm + ' ').includes(' ' + phraseNorm + ' ');
+  }
+
+  // Bộ từ dừng câu hỏi / hư từ tiếng Việt (tránh khớp giả trên các từ phổ thông như "diễn ra như thế nào", "hôm nay", "giải phương trình"...)
+  const VN_QUERY_STOPWORDS = new Set([
+    'la', 'co', 'va', 've', 'tu', 'do', 'gi', 'ai', 'bi', 'ra', 'so', 'ba', 'bo', 'de', 'di', 'du', 'he', 'ho', 'ky', 'ma', 'mo', 'no', 'on', 'se', 'su', 'ta', 'to', 'vi', 'vo', 'xu', 'an', 'ap', 'at', 'oi', 'ay', 'ca',
+    'cho', 'biet', 'cua', 'cac', 'con', 'khi', 'nao', 'nhu', 'the', 'nam', 'voi', 'sau', 'tai', 'nay', 'hay', 'qua', 'mot', 'hai', 'bon', 'sau', 'bay', 'tam', 'chin', 'muoi',
+    'nhung', 'trong', 'ngoai', 'tren', 'duoi', 'giua', 'cung', 'duoc', 'khong', 'chua', 'dang', 'tich', 'phan', 'sanh', 'tom', 'tat', 'hoi', 'dap', 'giai', 'thich', 'trinh', 'bay',
+    'dien', 'xay', 'dinh', 'hinh', 'thanh', 'tuu', 'tieu', 'bieu', 'dac', 'sac', 'diem', 'noi', 'bat', 'dung', 'sai', 'cau', 'phuong', 'giup', 'toi', 'ban', 'hom', 'ngay', 'thang',
+    'lich', 'viet', 'quoc', 'gia', 'dan', 'toc', 'thoi', 'giai', 'doan', 'cuoi', 'dau', 'lan', 'thu', 'nhat', 'nhi', 'nguyen', 'nhan', 'ket', 'nghia', 'vai', 'tro', 'bai', 'hoc',
+    'anh', 'hung', 'nhan', 'vat', 'cuoc', 'doi', 'nghe', 'thuat', 'quan', 'chien', 'tran', 'khang', 'khoi', 'phong', 'trao', 'cach', 'mang'
+  ]);
+
+  // Bộ từ dừng nhẹ hơn riêng cho SGK/Đề thi (giữ lại các thuật ngữ sử học như "cách mạng", "khởi nghĩa", "chiến tranh", "văn minh")
+  const VN_RAG_STOPWORDS = new Set([
+    'la', 'co', 'va', 've', 'tu', 'do', 'gi', 'ai', 'bi', 'ra', 'so', 'ba', 'bo', 'de', 'di', 'du', 'he', 'ho', 'ky', 'ma', 'mo', 'no', 'on', 'se', 'su', 'ta', 'to', 'vi', 'vo', 'xu', 'an', 'ap', 'at', 'oi', 'ay', 'ca',
+    'cho', 'biet', 'cua', 'cac', 'con', 'khi', 'nao', 'nhu', 'the', 'nam', 'voi', 'sau', 'tai', 'nay', 'hay', 'qua', 'mot', 'hai',
+    'nhung', 'trong', 'ngoai', 'tren', 'duoi', 'giua', 'cung', 'duoc', 'khong', 'chua', 'dang', 'sao', 'boi', 'canh',
+    'dien', 'nhung', 'thanh', 'tuu', 'tieu', 'bieu', 'dac', 'sac', 'diem', 'noi', 'dung', 'cau', 'hoi', 'dap', 'giup', 'toi', 'ban', 'hom', 'ngay',
+    'y', 'nghia', 'nguyen', 'nhan', 'ket', 'vai', 'tro', 'phan', 'tich', 'so', 'sanh', 'tom', 'tat', 'giai', 'thich', 'trinh', 'bay', 'lich', 'thoi', 'giai', 'doan', 'cuoi', 'dau', 'lan', 'thu', 'nhat', 'nhi'
+  ]);
+
+  function extractDistinctTokens(rawNorm, stopSet, allowTwoChar) {
+    const seen = new Set();
+    const out = [];
+    const parts = rawNorm.split(' ');
+    for (let i = 0; i < parts.length; i++) {
+      const w = parts[i];
+      if (!w || seen.has(w)) continue;
+      if (/^\d{3,4}$/.test(w)) {
+        seen.add(w);
+        out.push(w);
+        continue;
+      }
+      if (stopSet.has(w)) continue;
+      if (w.length > 2 || (allowTwoChar && w.length === 2)) {
+        seen.add(w);
+        out.push(w);
+      }
+    }
+    return out;
+  }
+
+  function extractContentBigrams(rawNorm, stopSet) {
+    const words = rawNorm.split(' ').filter(Boolean);
+    const bigrams = [];
+    const seen = new Set();
+    for (let i = 0; i < words.length - 1; i++) {
+      const a = words[i];
+      const b = words[i + 1];
+      if (a.length < 2 || b.length < 2) continue;
+      if (stopSet.has(a) && stopSet.has(b)) continue;
+      const bg = a + ' ' + b;
+      if (bg.length >= 5 && !seen.has(bg)) {
+        seen.add(bg);
+        bigrams.push(bg);
+      }
+    }
+    return bigrams;
+  }
+
+  function extractQueryYears(rawNorm) {
+    const matches = rawNorm.match(/\b(938|939|968|981|1009|1010|1075|1076|1077|1258|1285|1288|1400|1407|1418|1426|1427|1428|1527|1771|1785|1788|1789|1802|1858|1884|1885|1896|1911|1914|1917|1918|1919|1920|1925|1929|1930|1931|1936|1939|1941|1944|1945|1946|1947|1950|1953|1954|1959|1960|1965|1967|1968|1972|1973|1975|1976|1977|1979|1986|1988|1991|1995|2015)\b/g);
+    return matches ? Array.from(new Set(matches)) : [];
   }
 
   // Tìm kiếm thông minh trong 172 Anh hùng dân tộc (danhSachNhanVat) — hỗ trợ cả câu hỏi 1 hoặc nhiều Anh hùng
@@ -1607,8 +1833,6 @@
     };
   }
 
-  const VN_STOP_WORDS_2 = new Set(['la', 'co', 'va', 've', 'tu', 'do', 'gi', 'ai', 'bi', 'ra', 'so', 'ba', 'bo', 'de', 'di', 'du', 'he', 'ho', 'ky', 'ma', 'mo', 'no', 'on', 'se', 'su', 'ta', 'to', 'vi', 'vo', 'xu', 'an', 'ap', 'at']);
-
   // Tìm kiếm trong 56 Bảo vật 3D Việt Nam & Thế giới (DclsMuseum3DTreasury)
   function timBaoVatTrongKho(rawNorm) {
     const treasury = window.DclsMuseum3DTreasury;
@@ -1617,11 +1841,13 @@
       : null;
     if (!Array.isArray(treasures) || treasures.length === 0) return null;
 
-    const qTokens = rawNorm.split(' ').filter(w => w.length > 2 || (w.length === 2 && !VN_STOP_WORDS_2.has(w)));
-    if (!qTokens.length) return null;
+    const qTokens = extractDistinctTokens(rawNorm, VN_QUERY_STOPWORDS, true);
+    const bigrams = extractContentBigrams(rawNorm, VN_QUERY_STOPWORDS);
+    if (!qTokens.length && !bigrams.length) return null;
 
     let bestItem = null;
     let bestScore = 0;
+    let bestPhraseMatched = false;
 
     for (let i = 0; i < treasures.length; i++) {
       const item = treasures[i];
@@ -1633,23 +1859,48 @@
       const civNorm = boDauTiengViet(item.civilization || '');
       const narrNorm = boDauTiengViet(item.narration || '');
       let score = 0;
+      let phraseMatched = false;
+      let titleTokenHits = 0;
+      let titleBigramHits = 0;
 
-      if (cleanTitle && hasWholePhrase(rawNorm, cleanTitle)) score += 115;
-      else if (baseTitle && baseTitle.length >= 6 && hasWholePhrase(rawNorm, baseTitle)) score += 110;
-      else if (titleNorm && hasWholePhrase(rawNorm, titleNorm)) score += 110;
-      if (idNorm && idNorm.length >= 4 && hasWholePhrase(rawNorm, idNorm)) score += 85;
-      qTokens.forEach(tk => {
-        if (hasWholePhrase(titleNorm, tk)) score += 18;
-        else if (hasWholePhrase(civNorm, tk)) score += 7;
-        else if (hasWholePhrase(narrNorm, tk)) score += 3;
+      if (cleanTitle && hasWholePhrase(rawNorm, cleanTitle)) { score += 125; phraseMatched = true; }
+      else if (baseTitle && baseTitle.length >= 6 && hasWholePhrase(rawNorm, baseTitle)) { score += 120; phraseMatched = true; }
+      else if (titleNorm && hasWholePhrase(rawNorm, titleNorm)) { score += 115; phraseMatched = true; }
+      if (idNorm && idNorm.length >= 6 && !/^(vn|wd)\s+\d+$/.test(idNorm) && hasWholePhrase(rawNorm, idNorm)) {
+        score += 95;
+        phraseMatched = true;
+      }
+
+      bigrams.forEach(bg => {
+        if (hasWholePhrase(cleanTitle, bg) || hasWholePhrase(titleNorm, bg)) {
+          score += 28;
+          titleBigramHits += 1;
+        }
       });
 
-      if (score > bestScore && score >= 45) {
+      qTokens.forEach(tk => {
+        if (hasWholePhrase(cleanTitle, tk) || hasWholePhrase(titleNorm, tk)) {
+          score += 18;
+          titleTokenHits += 1;
+        } else if (hasWholePhrase(civNorm, tk)) {
+          score += 6;
+        } else if (hasWholePhrase(narrNorm, tk)) {
+          score += 2;
+        }
+      });
+
+      // Bắt buộc khớp cụm tên bảo vật hoặc ít nhất 2 từ khóa đặc trưng trong tên bảo vật để chống bắt nhầm
+      if (!phraseMatched && titleBigramHits === 0 && titleTokenHits < 2) {
+        continue;
+      }
+
+      if (score > bestScore && score >= 52) {
         bestScore = score;
         bestItem = item;
+        bestPhraseMatched = phraseMatched || titleBigramHits >= 2;
       }
     }
-    return bestItem ? { item: bestItem, score: bestScore } : null;
+    return bestItem ? { item: bestItem, score: bestScore, phraseMatched: bestPhraseMatched } : null;
   }
 
   // Tìm kiếm thông minh trong 43 Bài học SGK Lịch sử 10 - 11 - 12 (DCLS_SGK_MULTIMEDIA_BUNDLE)
@@ -1659,8 +1910,10 @@
     const lessonSource = sgk.lessonsById || sgk.lessonsByTitle || sgk.lessons;
     if (!lessonSource) return null;
 
-    const qTokens = rawNorm.split(' ').filter(w => w.length > 2);
-    if (!qTokens.length) return null;
+    const qTokens = extractDistinctTokens(rawNorm, VN_RAG_STOPWORDS, false);
+    const bigrams = extractContentBigrams(rawNorm, VN_RAG_STOPWORDS);
+    const queryYears = extractQueryYears(rawNorm);
+    if (!qTokens.length && !bigrams.length) return null;
 
     let bestLesson = null;
     let bestScore = 0;
@@ -1676,17 +1929,44 @@
       const pillarsNorm = Array.isArray(les.key_pillars)
         ? boDauTiengViet(les.key_pillars.map(p => (p.heading || '') + ' ' + (p.detail || '')).join(' '))
         : '';
+      const fullLessonNorm = (webTitleNorm + ' ' + titleNorm + ' ' + chapterNorm + ' ' + summaryNorm + ' ' + pillarsNorm).trim();
       let score = 0;
+      let contentHits = 0;
 
-      if (webTitleNorm && rawNorm.includes(webTitleNorm)) score += 100;
-      else if (titleNorm && rawNorm.includes(titleNorm)) score += 95;
-      qTokens.forEach(tk => {
-        if (webTitleNorm.includes(tk) || titleNorm.includes(tk)) score += 16;
-        else if (pillarsNorm.includes(tk)) score += 7;
-        else if (summaryNorm.includes(tk) || chapterNorm.includes(tk)) score += 5;
+      if (webTitleNorm && webTitleNorm.length >= 6 && hasWholePhrase(rawNorm, webTitleNorm)) { score += 110; contentHits += 2; }
+      else if (titleNorm && titleNorm.length >= 6 && hasWholePhrase(rawNorm, titleNorm)) { score += 105; contentHits += 2; }
+
+      bigrams.forEach(bg => {
+        if (hasWholePhrase(webTitleNorm, bg) || hasWholePhrase(titleNorm, bg)) {
+          score += 30;
+          contentHits += 2;
+        } else if (hasWholePhrase(chapterNorm, bg) || hasWholePhrase(pillarsNorm, bg) || hasWholePhrase(summaryNorm, bg)) {
+          score += 15;
+          contentHits += 1;
+        }
       });
 
-      if (score > bestScore && score >= 32) {
+      qTokens.forEach(tk => {
+        if (hasWholePhrase(webTitleNorm, tk) || hasWholePhrase(titleNorm, tk)) {
+          score += 16;
+          contentHits += 1;
+        } else if (hasWholePhrase(pillarsNorm, tk)) {
+          score += 7;
+          contentHits += 1;
+        } else if (hasWholePhrase(summaryNorm, tk) || hasWholePhrase(chapterNorm, tk)) {
+          score += 5;
+          contentHits += 1;
+        }
+      });
+
+      queryYears.forEach(yr => {
+        if (hasWholePhrase(fullLessonNorm, yr)) {
+          score += 24;
+          contentHits += 1;
+        }
+      });
+
+      if (contentHits >= 2 && score > bestScore && score >= 36) {
         bestScore = score;
         bestLesson = les;
       }
@@ -1705,17 +1985,17 @@
         const topicNorm = boDauTiengViet(ps.topic || '');
         const contentNorm = boDauTiengViet(ps.content || '');
         let pScore = 0;
-        if (chapNorm && topicNorm && (chapNorm.includes(topicNorm) || topicNorm.includes(chapNorm))) pScore += 20;
+        if (chapNorm && topicNorm && (hasWholePhrase(chapNorm, topicNorm) || hasWholePhrase(topicNorm, chapNorm))) pScore += 20;
         qTokens.forEach(tk => {
-          if (contentNorm.includes(tk)) pScore += 4;
-          if (topicNorm.includes(tk)) pScore += 5;
+          if (hasWholePhrase(contentNorm, tk)) pScore += 4;
+          if (hasWholePhrase(topicNorm, tk)) pScore += 6;
         });
         if (pScore > bestPSScore) {
           bestPSScore = pScore;
           bestPS = ps;
         }
       }
-      if (bestPSScore >= 8) matchedPrimary = bestPS;
+      if (bestPSScore >= 10) matchedPrimary = bestPS;
     }
 
     return { lesson: bestLesson, score: bestScore, primarySource: matchedPrimary };
@@ -1725,8 +2005,10 @@
   function timCauHoiKhaoThiTrongKho(rawNorm) {
     const exams = window.KHO_DE_TONG_HOP_EXAMS || window.KHO_DE_TONG_HOP || window.ALL_EXAMS;
     if (!Array.isArray(exams)) return null;
-    const qTokens = rawNorm.split(' ').filter(w => w.length > 2);
-    if (qTokens.length < 2) return null;
+    const qTokens = extractDistinctTokens(rawNorm, VN_RAG_STOPWORDS, false);
+    const bigrams = extractContentBigrams(rawNorm, VN_RAG_STOPWORDS);
+    const queryYears = extractQueryYears(rawNorm);
+    if (qTokens.length < 2 && bigrams.length === 0) return null;
 
     let bestMatch = null;
     let bestScore = 0;
@@ -1755,20 +2037,53 @@
           if (!combined) continue;
 
           let score = 0;
-          if (stemNorm && stemNorm.length >= 16 && (rawNorm.includes(stemNorm) || stemNorm.includes(rawNorm))) {
-            score += 90;
+          let stemMatched = false;
+          let distinctHits = 0;
+          let bigramHits = 0;
+
+          if (stemNorm && stemNorm.length >= 20 && (hasWholePhrase(rawNorm, stemNorm) || (rawNorm.length >= 24 && hasWholePhrase(stemNorm, rawNorm)))) {
+            score += 110;
+            stemMatched = true;
+            distinctHits += 3;
           }
+
+          for (let g = 0; g < bigrams.length; g++) {
+            const bg = bigrams[g];
+            if (hasWholePhrase(stemNorm, bg)) { score += 26; bigramHits += 1; }
+            else if (hasWholePhrase(stmtsNorm, bg)) { score += 20; bigramHits += 1; }
+            else if (hasWholePhrase(passageNorm, bg)) { score += 14; bigramHits += 1; }
+          }
+
           for (let k = 0; k < qTokens.length; k++) {
             const tk = qTokens[k];
-            if (stemNorm.includes(tk)) score += 12;
-            else if (stmtsNorm.includes(tk)) score += 10;
-            else if (passageNorm.includes(tk)) score += 8;
+            if (hasWholePhrase(stemNorm, tk)) { score += 12; distinctHits += 1; }
+            else if (hasWholePhrase(stmtsNorm, tk)) { score += 9; distinctHits += 1; }
+            else if (hasWholePhrase(passageNorm, tk)) { score += 6; distinctHits += 1; }
           }
-          if (score > bestScore && score >= 34) {
+
+          if (queryYears.length > 0) {
+            let matchedAnyYear = false;
+            for (let y = 0; y < queryYears.length; y++) {
+              if (hasWholePhrase(combined, queryYears[y])) {
+                score += 32;
+                matchedAnyYear = true;
+              }
+            }
+            if (!matchedAnyYear) {
+              score -= 24;
+            }
+          }
+
+          if (!stemMatched && bigramHits === 0 && distinctHits < 2) {
+            continue;
+          }
+
+          if (score > bestScore && score >= 44) {
             bestScore = score;
             bestMatch = {
               qObj: qObj,
               score: score,
+              stemMatched: stemMatched,
               examTitle: ex.title || ex.topic || '',
               partType: buckets[b].partType
             };
@@ -1850,7 +2165,7 @@
 
     // B0. ƯU TIÊN CÁC CHUYÊN ĐỀ CHIẾN DỊCH / ĐỐI CHIẾU SỰ KIỆN KHI CÂU HỎI TẬP TRUNG VÀO TRẬN ĐÁNH HOẶC TƯ LIỆU
     const hasBioIntent = hasWholePhrase(rawNorm, 'tieu su') || hasWholePhrase(rawNorm, 'cuoc doi') || hasWholePhrase(rawNorm, 'anh hung') || hasWholePhrase(rawNorm, 'nhan vat');
-    if (hasWholePhrase(rawNorm, 'bach dang')) {
+    if (hasWholePhrase(rawNorm, 'bach dang') && !hasWholePhrase(rawNorm, 'bao vat')) {
       const bdTopic = ENCYCLOPEDIA_TOPICS.find(tp => tp.id === 'so-sanh-bach-dang');
       if (bdTopic) return dinhDangPhanHoiTheoMucTuDuy(bdTopic, q, model, level, persona);
     }
@@ -1861,6 +2176,56 @@
     ) {
       const tnTopic = ENCYCLOPEDIA_TOPICS.find(tp => tp.id === 'ba-ban-tuyen-ngon');
       if (tnTopic) return dinhDangPhanHoiTheoMucTuDuy(tnTopic, q, model, level, persona);
+    }
+    if (
+      !hasBioIntent &&
+      (hasWholePhrase(rawNorm, 'nhu nguyet') ||
+        hasWholePhrase(rawNorm, 'ung chau') ||
+        hasWholePhrase(rawNorm, 'tien phat che nhan'))
+    ) {
+      const nnTopic = ENCYCLOPEDIA_TOPICS.find(tp => tp.id === 'phong-tuyen-nhu-nguyet-1077');
+      if (nnTopic) return dinhDangPhanHoiTheoMucTuDuy(nnTopic, q, model, level, persona);
+    }
+    if (
+      !hasBioIntent &&
+      (hasWholePhrase(rawNorm, 'khoi nghia lam son') ||
+        hasWholePhrase(rawNorm, 'chi lang') ||
+        hasWholePhrase(rawNorm, 'xuong giang') ||
+        hasWholePhrase(rawNorm, 'tot dong') ||
+        hasWholePhrase(rawNorm, 'hoi the dong quan'))
+    ) {
+      const lsTopic = ENCYCLOPEDIA_TOPICS.find(tp => tp.id === 'khoi-nghia-lam-son-1418-1427');
+      if (lsTopic) return dinhDangPhanHoiTheoMucTuDuy(lsTopic, q, model, level, persona);
+    }
+    if (
+      !hasBioIntent &&
+      (hasWholePhrase(rawNorm, 'rach gam') ||
+        hasWholePhrase(rawNorm, 'xoai mut') ||
+        hasWholePhrase(rawNorm, 'ngoc hoi') ||
+        hasWholePhrase(rawNorm, 'dong da') ||
+        hasWholePhrase(rawNorm, 'phong trao tay son'))
+    ) {
+      const tsTopic = ENCYCLOPEDIA_TOPICS.find(tp => tp.id === 'tay-son-rach-gam-ngoc-hoi');
+      if (tsTopic) return dinhDangPhanHoiTheoMucTuDuy(tsTopic, q, model, level, persona);
+    }
+    if (
+      !hasBioIntent &&
+      (hasWholePhrase(rawNorm, 'can vuong') ||
+        hasWholePhrase(rawNorm, 'chieu can vuong') ||
+        hasWholePhrase(rawNorm, 'huong khe') ||
+        hasWholePhrase(rawNorm, 'bai say'))
+    ) {
+      const cvTopic = ENCYCLOPEDIA_TOPICS.find(tp => tp.id === 'phong-trao-can-vuong');
+      if (cvTopic) return dinhDangPhanHoiTheoMucTuDuy(cvTopic, q, model, level, persona);
+    }
+    if (
+      !hasBioIntent &&
+      (hasWholePhrase(rawNorm, 'thanh lap dang') ||
+        hasWholePhrase(rawNorm, 'cuong linh chinh tri') ||
+        hasWholePhrase(rawNorm, 'hoi nghi hop nhat'))
+    ) {
+      const partyTopic = ENCYCLOPEDIA_TOPICS.find(tp => tp.id === 'thanh-lap-dang-1930');
+      if (partyTopic) return dinhDangPhanHoiTheoMucTuDuy(partyTopic, q, model, level, persona);
     }
     if (
       !hasBioIntent &&
@@ -1965,9 +2330,18 @@
       }, q, model, level, persona);
     }
 
-    // B2. TRA CỨU TRONG 56 BẢO VẬT 3D VIỆT NAM & THẾ GIỚI (DclsMuseum3DTreasury)
+    // B2, C, D, E. ĐỐI CHIẾU ĐA TẦNG CÔNG BẰNG GIỮA 56 BẢO VẬT 3D · CHUYÊN ĐỀ · 43 BÀI SGK · 4.124 CÂU HỎI
     const matchedTreasure = timBaoVatTrongKho(rawNorm);
-    if (matchedTreasure && matchedTreasure.score >= 60) {
+    const matchedLessonInfo = timBaiHocSgkTrongKho(rawNorm);
+    const matchedExamInfo = timCauHoiKhaoThiTrongKho(rawNorm);
+
+    const preferTreasure = !!(
+      matchedTreasure &&
+      (matchedTreasure.phraseMatched ||
+        (matchedTreasure.score >= 70 && (!matchedLessonInfo || matchedTreasure.score > matchedLessonInfo.score + 15)))
+    );
+
+    if (preferTreasure) {
       const tr = matchedTreasure.item;
       const trTitle = escapeText(tr.title || '');
       const trPeriod = escapeText(tr.period || '');
@@ -2007,13 +2381,10 @@
       }
     }
 
-    // D & E. ĐỐI CHIẾU SONG SONG 43 BÀI HỌC SGK & 4.124 CÂU HỎI KHẢO THÍ
-    const matchedLessonInfo = timBaiHocSgkTrongKho(rawNorm);
-    const matchedExamInfo = timCauHoiKhaoThiTrongKho(rawNorm);
-
+    // D & E. Ưu tiên Bài học SGK khi người học hỏi về chủ đề/bài học; ưu tiên Ngân hàng Đề thi khi dán câu hỏi hoặc truy vấn chi tiết chuyên biệt hơn hẳn
     const preferExam = !!(
       matchedExamInfo &&
-      (!matchedLessonInfo || matchedExamInfo.score >= 48 || matchedExamInfo.score > matchedLessonInfo.score)
+      (!matchedLessonInfo || matchedExamInfo.stemMatched || matchedExamInfo.score > matchedLessonInfo.score + 22)
     );
 
     if (matchedLessonInfo && !preferExam) {
@@ -2113,6 +2484,26 @@
         links: [
           { text: '🏺 Xoay 360° Trống Đồng & Nỏ Thần Tại Bảo Tàng 3D', url: 'trang-chinh.html?modal=bao-vat-3d' },
           { text: '🏰 Khảo cứu Di tích Cổ Loa', url: 'trang-chinh.html?modal=di-tich-coloa' }
+        ]
+      }, q, model, level, persona);
+    }
+
+    // F2. KIỂM TRA CÂU HỎI NGOÀI PHẠM VI LỊCH SỬ – VĂN HÓA (tuân thủ Zero-Hallucination, tuyệt đối không gán ghép sử liệu sai)
+    const hasHistorySignal = /\b(lich su|the ky|trieu dai|khang chien|chien dich|khoi nghia|cach mang|vua|hoang de|tuong|danh nhan|anh hung|di tich|bao vat|co vat|van minh|van hoa|hiep dinh|tuyen ngon|sgk|dai viet|viet nam|van lang|au lac|phong kien|thuc dan|de quoc)\b/.test(rawNorm);
+    const isNonHistoryDomain = /\b(thoi tiet|nhiet do|du bao mua|phuong trinh|tich phan|dao ham|hinh hoc|luong giac|viet code|lap trinh|javascript|python|golang|rust|sql|bitcoin|tien ao|chung khoan|xo so|ty so bong da)\b/.test(rawNorm);
+    if (!hasHistorySignal && isNonHistoryDomain) {
+      return dinhDangPhanHoiTheoMucTuDuy({
+        title: '🧭 Phạm Vi Học Thuật Của Sử Quan Ảo — Chuyên Biệt Lịch Sử &amp; Văn Hiến',
+        context: 'Câu hỏi bạn vừa nêu nằm ngoài lĩnh vực khảo cứu Lịch sử – Văn hóa Việt Nam và Thế giới của Viện Khảo Cứu Sử Quan Ảo.',
+        development:
+          '• <strong>Nguyên tắc Chống Ảo Giác (Zero-Hallucination):</strong> Sử Quan Ảo tuyệt đối không suy đoán ngoài chuyên môn hay gán ghép trích dẫn lịch sử vào các chủ đề toán học, lập trình hoặc dự báo thời tiết.<br>' +
+          '• <strong>Gợi ý khám phá Lịch sử:</strong> Bạn học có thể hỏi về bất kỳ <strong>172 Anh hùng dân tộc</strong>, <strong>56 Bảo vật 3D</strong>, <strong>43 Bài học SGK Lịch sử 10–11–12</strong>, các trận quyết chiến chiến lược (Bạch Đằng, Như Nguyệt, Chi Lăng, Rạch Gầm – Xoài Mút, Ngọc Hồi – Đống Đa, Điện Biên Phủ, Mùa Xuân 1975) hoặc mẹo giải đề Đúng/Sai THPT!',
+        significance: 'Giữ vững tính chính xác học thuật giúp mỗi câu trả lời của Sử Quan Ảo luôn là nguồn tham khảo tin cậy 100% cho học sinh và giáo viên.',
+        examTip: 'Hãy thử bấm vào một thẻ gợi ý phía trên hoặc nhập tên nhân vật, sự kiện lịch sử bạn đang quan tâm!',
+        source: 'Quy chuẩn Học thuật Sử Quan Ảo v4.0 (Zero-Hallucination Citation Law)',
+        links: [
+          { text: '👑 Khám phá 172 Anh Hùng Dân Tộc', url: 'trang-chinh.html?modal=nhan-vat' },
+          { text: '📖 Mở Tàng Thư Các (SGK 10–11–12)', url: 'tang-thu-cac.html' }
         ]
       }, q, model, level, persona);
     }
@@ -2327,13 +2718,15 @@
 
     let telemetryHtml = '';
     if (!isUser && data.modelName) {
-      const lvLabel = (data.thinkingLevel || 'medium').toUpperCase();
+      const hasExplicitLevel = Boolean(data.thinkingLevel);
+      const lvLabel = hasExplicitLevel ? String(data.thinkingLevel).toUpperCase() : 'MẶC ĐỊNH';
       const budget = (data.thinkingBudget || 2048).toLocaleString('vi-VN');
+      const thinkingChipText = hasExplicitLevel ? `Tư duy: ${lvLabel} (${budget} tok)` : `Tư duy: ${lvLabel}`;
       const lat = data.latencyMs ? `${data.latencyMs}ms` : '320ms';
       telemetryHtml = `
         <div class="dcls-sq-telemetry-bar">
           <span class="dcls-sq-telemetry-chip"><span aria-hidden="true">🤖</span> ${escapeText(data.modelName)}</span>
-          <span class="dcls-sq-telemetry-chip"><span aria-hidden="true">🧠</span> Tư duy: ${escapeText(lvLabel)} (${escapeText(budget)} tok)</span>
+          <span class="dcls-sq-telemetry-chip"><span aria-hidden="true">🧠</span> ${escapeText(thinkingChipText)}</span>
           <span class="dcls-sq-telemetry-chip"><span aria-hidden="true">🎭</span> ${escapeText(data.personaName || 'Sử Gia')}</span>
           <span class="dcls-sq-telemetry-chip"><span aria-hidden="true">⏱️</span> ${escapeText(lat)}</span>
         </div>
@@ -2465,9 +2858,13 @@
     }
   });
 
-  // 12. Tự động khởi tạo khi tài liệu nạp xong
-  document.addEventListener('DOMContentLoaded', () => {
+  // 12. Tự động khởi tạo khi tài liệu nạp xong (hỗ trợ cả nạp đồng bộ lẫn defer/nạp muộn sau DOMContentLoaded)
+  if (document.readyState === 'interactive' || document.readyState === 'complete') {
     khoiTaoGiaoDienSuQuan();
-  });
+  } else {
+    document.addEventListener('DOMContentLoaded', () => {
+      khoiTaoGiaoDienSuQuan();
+    });
+  }
 
 })();

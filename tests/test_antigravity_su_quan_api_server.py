@@ -205,7 +205,30 @@ class AntigravitySuQuanApiServerTests(unittest.TestCase):
                 self.kind = "litert"
                 self.kwargs = kwargs
 
+        class FakeLocalOpenAIAgentConfig:
+            def __init__(self, **kwargs):
+                self.kind = "local_openai"
+                self.kwargs = kwargs
+                self.capabilities = kwargs.get("capabilities")
+                self.policies = kwargs.get("policies")
+                self.budget_config = kwargs.get("budget_config")
+
+            def lightweight(self):
+                # Simulate google-antigravity SDK .lightweight() resetting capabilities to BuiltinTools.minimal()
+                self.capabilities = FakeCapabilitiesConfig(
+                    enabled_tools=["view_file", "edit_file", "create_file", "run_command"],
+                    enable_subagents=False,
+                )
+                self.kwargs["capabilities"] = self.capabilities
+                self.policies = ["CONFIRM_RUN_COMMAND_DEFAULT"]
+                self.kwargs["policies"] = self.policies
+                return self
+
         class FakeCapabilitiesConfig:
+            def __init__(self, **kwargs):
+                self.kwargs = kwargs
+
+        class FakeBudgetConfig:
             def __init__(self, **kwargs):
                 self.kwargs = kwargs
 
@@ -217,11 +240,13 @@ class AntigravitySuQuanApiServerTests(unittest.TestCase):
 
         fake_types_mod = py_types.ModuleType("google.antigravity.types")
         fake_types_mod.CapabilitiesConfig = FakeCapabilitiesConfig
+        fake_types_mod.BudgetConfig = FakeBudgetConfig
 
         fake_agy_mod = py_types.ModuleType("google.antigravity")
         fake_agy_mod.Agent = FakeAgent
         fake_agy_mod.LocalAgentConfig = FakeLocalAgentConfig
         fake_agy_mod.LiteRTAgentConfig = FakeLiteRTAgentConfig
+        fake_agy_mod.LocalOpenAIAgentConfig = FakeLocalOpenAIAgentConfig
         fake_agy_mod.types = fake_types_mod
 
         fake_google_mod = py_types.ModuleType("google")
@@ -276,6 +301,27 @@ class AntigravitySuQuanApiServerTests(unittest.TestCase):
                 self.assertEqual(cfg_local.kind, "litert")
                 self.assertEqual(cfg_local.kwargs["model_path"], os.path.abspath(litert_file))
                 self.assertEqual(cfg_local.kwargs["policies"], ["DENY_ALL_TOOLS_SENTINEL"])
+                self.assertEqual(cfg_local.kwargs["budget_config"].kwargs["max_tool_calls"], 0)
+
+                # 3. LocalOpenAIAgentConfig.lightweight() MUST NOT re-enable host tools or overwrite deny_all policy
+                with mock.patch.dict(os.environ, {"DCLS_LOCAL_OPENAI_URL": "http://127.0.0.1:11434/v1"}):
+                    res_oai = asyncio.run(
+                        srv.try_antigravity_sdk_chat(
+                            "Đối chiếu Chiến tranh lạnh?",
+                            "gpt-oss-120b-medium",
+                            "medium",
+                            "han-lam",
+                            api_key="",
+                        )
+                    )
+                    self.assertIsNotNone(res_oai)
+                    self.assertEqual(res_oai["engine"], "google-antigravity-local-openai")
+                    cfg_oai = captured_configs[-1]
+                    self.assertEqual(cfg_oai.kind, "local_openai")
+                    self.assertEqual(cfg_oai.capabilities.kwargs["enabled_tools"], [])
+                    self.assertFalse(cfg_oai.capabilities.kwargs["enable_subagents"])
+                    self.assertEqual(cfg_oai.policies, ["DENY_ALL_TOOLS_SENTINEL"])
+                    self.assertEqual(cfg_oai.budget_config.kwargs["max_tool_calls"], 0)
         finally:
             try:
                 os.unlink(litert_file)

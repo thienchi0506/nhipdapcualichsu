@@ -308,6 +308,8 @@ def _build_locked_down_sdk_kwargs(sys_instructions: str) -> dict:
             enabled_tools=[],
             enable_subagents=False,
         )
+        if hasattr(types, "BudgetConfig"):
+            kwargs["budget_config"] = types.BudgetConfig(max_tool_calls=0)
     except Exception:
         pass
     try:
@@ -317,6 +319,24 @@ def _build_locked_down_sdk_kwargs(sys_instructions: str) -> dict:
     except Exception:
         pass
     return kwargs
+
+
+def _enforce_sdk_lockdown_on_config(cfg, lockdown_kwargs: dict):
+    """
+    Áp đặt lại khóa công cụ sau khi gọi các preset như `.lightweight()` (vốn mặc định nạp lại
+    `BuiltinTools.minimal()` gồm view/edit/write/bash/list_dir/grep trên config).
+    """
+    for key in ("system_instructions", "capabilities", "policies", "budget_config"):
+        if key not in lockdown_kwargs:
+            continue
+        val = list(lockdown_kwargs[key]) if key == "policies" else lockdown_kwargs[key]
+        try:
+            setattr(cfg, key, val)
+        except Exception:
+            pass
+        if hasattr(cfg, "kwargs") and isinstance(getattr(cfg, "kwargs"), dict):
+            cfg.kwargs[key] = val
+    return cfg
 
 
 async def _run_sdk_chat_inner(prompt: str, model_id: str, thinking_level: str, persona: str, effective_key: str):
@@ -337,6 +357,7 @@ async def _run_sdk_chat_inner(prompt: str, model_id: str, thinking_level: str, p
         if LiteRTAgentConfig is None or not os.path.isfile(litert_path):
             return None
         cfg = LiteRTAgentConfig(model_path=litert_path, **common_kwargs)
+        cfg = _enforce_sdk_lockdown_on_config(cfg, common_kwargs)
         engine_name = "google-antigravity-litert"
     elif model_id == "gpt-oss-120b-medium" and os.environ.get("DCLS_LOCAL_OPENAI_URL"):
         LocalOpenAIAgentConfig = getattr(agy, "LocalOpenAIAgentConfig", None)
@@ -348,6 +369,7 @@ async def _run_sdk_chat_inner(prompt: str, model_id: str, thinking_level: str, p
             **common_kwargs,
         )
         cfg = base_cfg.lightweight() if hasattr(base_cfg, "lightweight") else base_cfg
+        cfg = _enforce_sdk_lockdown_on_config(cfg, common_kwargs)
         engine_name = "google-antigravity-local-openai"
     else:
         if not effective_key:
@@ -358,6 +380,7 @@ async def _run_sdk_chat_inner(prompt: str, model_id: str, thinking_level: str, p
             api_key=effective_key,
             **common_kwargs,
         )
+        cfg = _enforce_sdk_lockdown_on_config(cfg, common_kwargs)
 
     async with Agent(config=cfg) as agent:
         resp = await agent.chat(prompt)
@@ -529,12 +552,29 @@ class AntigravitySuQuanHandler(http.server.BaseHTTPRequestHandler):
         self.send_header("Access-Control-Allow-Headers", "Content-Type, Authorization, X-Antigravity-Key")
         self.send_header("Cache-Control", "no-store")
         self.send_header("Content-Length", str(len(body_bytes)))
-        self.end_headers()
-        self.wfile.write(body_bytes)
+        try:
+            self.end_headers()
+            self.wfile.write(body_bytes)
+            self.wfile.flush()
+        except OSError:
+            pass
+
+    def _drain_small_request_body(self):
+        raw_len = self.headers.get("Content-Length")
+        if not raw_len or self.headers.get("Transfer-Encoding"):
+            return
+        try:
+            length = int(raw_len.strip())
+            if 0 < length <= MAX_BODY_BYTES:
+                self.rfile.read(length)
+        except Exception:
+            pass
 
     def _reject_origin_if_needed(self):
         origin, allowed = self._get_allowed_origin()
         if not allowed:
+            if self.command == "POST":
+                self._drain_small_request_body()
             self._send_json_response(403, {"error": "Origin không được phép."})
             return None
         return origin
@@ -551,7 +591,10 @@ class AntigravitySuQuanHandler(http.server.BaseHTTPRequestHandler):
         self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
         self.send_header("Access-Control-Allow-Headers", "Content-Type, Authorization, X-Antigravity-Key")
         self.send_header("Access-Control-Max-Age", "86400")
-        self.end_headers()
+        try:
+            self.end_headers()
+        except OSError:
+            pass
 
     def do_GET(self):
         origin = self._reject_origin_if_needed()
@@ -596,6 +639,7 @@ class AntigravitySuQuanHandler(http.server.BaseHTTPRequestHandler):
         parsed = urllib.parse.urlparse(self.path)
         path_norm = parsed.path.rstrip("/")
         if path_norm != "/api/su-quan":
+            self._drain_small_request_body()
             self._send_json_response(404, {"error": "Không tìm thấy đường dẫn API."}, origin)
             return
 
