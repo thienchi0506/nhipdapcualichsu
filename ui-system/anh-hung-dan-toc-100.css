@@ -1,0 +1,797 @@
+/* ==========================================================================
+   ĐỀN THỜ & BÁCH KHOA 122 ANH HÙNG DÂN TỘC VIỆT NAM (v3.0)
+   Hiệu ứng Hào Quang Hoàng Kim, 3D Specular Relighting, Nghi Thức Dâng Hương,
+   Thắp Hoa Đăng Sen Vàng, Sắc Phong Hoàng Gia, Gallery Đa Ảnh & Rạp Phim Tư Liệu
+   ========================================================================== */
+
+@keyframes heroHaloSpin {
+    0% { transform: translate(-50%, -50%) rotate(0deg); }
+    100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+@keyframes heroHaloPulse {
+    0%, 100% { opacity: 0.72; transform: translate(-50%, -50%) scale(0.98); }
+    50% { opacity: 1; transform: translate(-50%, -50%) scale(1.06); }
+}
+
+@keyframes heroSealStamp {
+    0% { opacity: 0; transform: scale(2.4) rotate(-18deg); }
+    65% { opacity: 1; transform: scale(0.92) rotate(4deg); }
+    85% { transform: scale(1.04) rotate(-2deg); }
+    100% { opacity: 1; transform: scale(1) rotate(-4deg); }
+}
+
+@keyframes heroIncenseSmoke {
+    0% { opacity: 0; transform: translateY(0) scale(0.6) translateX(0); }
+    30% { opacity: 0.75; transform: translateY(-28px) scale(1) translateX(-7px); }
+    70% { opacity: 0.45; transform: translateY(-64px) scale(1.35) translateX(8px); }
+    100% { opacity: 0; transform: translateY(-105px) scale(1.75) translateX(-5px); }
+}
+
+@keyframes heroLotusFloat {
+    0% { opacity: 0; transform: translateY(40px) scale(0.75) rotate(-5deg); }
+    15% { opacity: 1; }
+    85% { opacity: 0.95; }
+    100% { opacity: 0; transform: translateY(-88vh) scale(1.15) rotate(8deg); }
+}
+
+@keyframes heroScrollUnroll {
+    0% { opacity: 0; max-height: 0; transform: scaleY(0.2); }
+    100% { opacity: 1; max-height: 900px; transform: scaleY(1); }
+}
+
+/* 1. BANNER ĐỀN THỜ QUỐC GIA (PANTHEON HEADER) */
+.ahdt-pantheon-banner {
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    padding: 24px 26px 20px;
+    margin-bottom: 18px;
+    background: radial-gradient(ellipse at 50% 0%, #581515 0%, #2C0B0B 55%, #160606 100%);
+    border: 2px solid #D4AF37;
+    box-shadow: 0 14px 36px rgba(44, 11, 11, 0.35), inset 0 0 38px rgba(212, 175, 55, 0.16);
+    color: #FFF8E7;
+}
+
+.ahdt-pantheon-banner__halo {
+    position: absolute;
+    top: 50%;
+    right: -40px;
+    width: 310px;
+    height: 310px;
+    border-radius: 50%;
+    border: 1.5px dashed rgba(212, 175, 55, 0.35);
+    pointer-events: none;
+    animation: heroHaloSpin 36s linear infinite;
+}
+
+.ahdt-pantheon-banner__halo::before {
+    content: "";
+    position: absolute;
+    inset: 24px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 215, 0, 0.25);
+}
+
+.ahdt-pantheon-banner__top {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.ahdt-pantheon-banner__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 4px 14px;
+    border-radius: 999px;
+    background: rgba(212, 175, 55, 0.18);
+    border: 1px solid rgba(255, 215, 0, 0.55);
+    color: #FFE28A;
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.ahdt-pantheon-banner__title {
+    margin: 0 0 6px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.32rem, 2.4vw, 1.85rem);
+    font-weight: 900;
+    color: #FFF6D6;
+    text-shadow: 0 2px 12px rgba(212, 175, 55, 0.45);
+    line-height: 1.25;
+}
+
+.ahdt-pantheon-banner__desc {
+    margin: 0;
+    font-size: 0.92rem;
+    color: #EAD7B7;
+    max-width: 740px;
+    line-height: 1.6;
+}
+
+.ahdt-pantheon-stats {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px dashed rgba(212, 175, 55, 0.35);
+}
+
+.ahdt-stat-pill {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 13px;
+    border-radius: 11px;
+    background: rgba(15, 6, 4, 0.58);
+    border: 1px solid rgba(212, 175, 55, 0.38);
+}
+
+.ahdt-stat-pill__icon {
+    font-size: 1.35rem;
+}
+
+.ahdt-stat-pill__num {
+    display: block;
+    font-weight: 900;
+    font-size: 1.05rem;
+    color: #FFD76A;
+    line-height: 1.15;
+}
+
+.ahdt-stat-pill__label {
+    display: block;
+    font-size: 0.74rem;
+    color: #D8C3A5;
+}
+
+.ahdt-pantheon-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.ahdt-honor-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 10px 16px;
+    border-radius: 999px;
+    border: 1.5px solid #FFD76A;
+    background: linear-gradient(135deg, #B8860B 0%, #D4AF37 50%, #FCE09B 100%);
+    color: #2B0B0B;
+    font-weight: 800;
+    font-size: 0.85rem;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(212, 175, 55, 0.4);
+    transition: all 0.22s ease;
+}
+
+.ahdt-honor-btn:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 6px 22px rgba(255, 215, 0, 0.65);
+}
+
+.ahdt-honor-btn--secondary {
+    background: rgba(255, 248, 231, 0.12);
+    color: #FFF4D0;
+    border-color: rgba(212, 175, 55, 0.65);
+    box-shadow: none;
+}
+
+.ahdt-honor-btn--secondary:hover {
+    background: rgba(212, 175, 55, 0.25);
+    color: #FFFFFF;
+}
+
+/* 2. THANH TÌM KIẾM & BỘ LỌC KỶ NGUYÊN LỊCH SỬ */
+.ahdt-filter-console {
+    background: linear-gradient(180deg, #FFFDF7 0%, #F9F1DF 100%);
+    border: 1.5px solid #D4AF37;
+    border-radius: 14px;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    box-shadow: 0 4px 15px rgba(74, 14, 14, 0.08);
+}
+
+.ahdt-search-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.ahdt-search-input-wrap {
+    flex: 1 1 280px;
+    position: relative;
+}
+
+.ahdt-search-input {
+    width: 100%;
+    height: 44px;
+    padding: 0 38px 0 40px;
+    border-radius: 999px;
+    border: 1.5px solid #C8A248;
+    background: #FFFFFF;
+    color: #2B1810;
+    font-size: 0.92rem;
+    font-weight: 600;
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+}
+
+.ahdt-search-input:focus {
+    outline: none;
+    border-color: #7B1E1E;
+    box-shadow: 0 0 0 3px rgba(123, 30, 30, 0.15);
+}
+
+.ahdt-search-icon {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1rem;
+    pointer-events: none;
+}
+
+.ahdt-result-counter {
+    font-size: 0.84rem;
+    font-weight: 800;
+    color: #7B1E1E;
+    background: rgba(212, 175, 55, 0.22);
+    padding: 8px 14px;
+    border-radius: 999px;
+    border: 1px solid rgba(212, 175, 55, 0.55);
+    white-space: nowrap;
+}
+
+.ahdt-era-pills {
+    display: flex;
+    gap: 7px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    scrollbar-width: thin;
+}
+
+.ahdt-era-pill {
+    flex-shrink: 0;
+    padding: 6px 13px;
+    border-radius: 999px;
+    border: 1px solid #C9A959;
+    background: #FFFDF8;
+    color: #4A2511;
+    font-size: 0.79rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.18s ease;
+}
+
+.ahdt-era-pill:hover {
+    border-color: #7B1E1E;
+    background: #FFF3D1;
+}
+
+.ahdt-era-pill.active {
+    background: linear-gradient(135deg, #7B1E1E 0%, #4A0E0E 100%);
+    color: #FFF8E7;
+    border-color: #D4AF37;
+    box-shadow: 0 2px 8px rgba(123, 30, 30, 0.35);
+}
+
+/* 3. HIỆU ỨNG HÀO QUANG & 3D TILT TRÊN THẺ BÀI NHÂN VẬT */
+.character-card.ahdt-hero-card {
+    position: relative;
+    overflow: hidden;
+    transform-style: preserve-3d;
+    transition: transform 0.22s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.22s ease, border-color 0.22s ease;
+    border: 1.5px solid rgba(212, 175, 55, 0.55);
+}
+
+.character-card.ahdt-hero-card:hover {
+    transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-5px);
+    border-color: #FFD700;
+    box-shadow: 0 14px 32px rgba(123, 30, 30, 0.28), 0 0 22px rgba(212, 175, 55, 0.45);
+}
+
+.character-card.ahdt-hero-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(circle at var(--gx, 50%) var(--gy, 30%), rgba(255, 223, 120, 0.26) 0%, transparent 60%);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+
+.character-card.ahdt-hero-card:hover::after {
+    opacity: 1;
+}
+
+.ahdt-card-halo-ring {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    border: 1.5px dashed rgba(255, 215, 0, 0.45);
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.32);
+    pointer-events: none;
+    z-index: 1;
+    animation: heroHaloSpin 24s linear infinite;
+}
+
+.ahdt-card-tribute-badge {
+    position: absolute;
+    bottom: 8px;
+    left: 8px;
+    z-index: 4;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: rgba(24, 10, 6, 0.86);
+    border: 1px solid #D4AF37;
+    color: #FFE28A;
+    font-size: 0.72rem;
+    font-weight: 700;
+}
+
+.ahdt-card-era-chip {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #7B1E1E;
+    background: rgba(212, 175, 55, 0.2);
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin-bottom: 4px;
+}
+
+/* 4. ĐÀI TÔN VINH & HÀO QUANG TRONG TRANG CHI TIẾT ANH HÙNG */
+.ahdt-sacred-portrait-stage {
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    padding: 16px;
+    background: radial-gradient(circle at 50% 38%, #4E1414 0%, #240909 62%, #110404 100%);
+    border: 2px solid #D4AF37;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35), 0 0 28px rgba(212, 175, 55, 0.28);
+    margin-bottom: 14px;
+}
+
+.ahdt-sacred-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.ahdt-sacred-mandala {
+    position: absolute;
+    top: 44%;
+    left: 50%;
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    border: 2px dashed rgba(255, 215, 0, 0.45);
+    box-shadow: 0 0 45px rgba(255, 200, 50, 0.35), inset 0 0 30px rgba(255, 215, 0, 0.22);
+    pointer-events: none;
+    z-index: 1;
+    animation: heroHaloSpin 28s linear infinite;
+}
+
+.ahdt-sacred-portrait-stage .character-detail__portrait-wrap {
+    position: relative;
+    z-index: 2;
+    margin-bottom: 10px;
+    border: 2.5px solid #FFD76A;
+    box-shadow: 0 0 26px rgba(255, 215, 0, 0.4);
+}
+
+.ahdt-royal-stamp-animated {
+    animation: heroSealStamp 0.55s cubic-bezier(0.2, 0.9, 0.3, 1) both;
+}
+
+/* LƯ ĐỒNG DÂNG HƯƠNG ẢO */
+.ahdt-censer-altar {
+    position: relative;
+    z-index: 3;
+    text-align: center;
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: rgba(20, 8, 5, 0.78);
+    border: 1px solid rgba(212, 175, 55, 0.5);
+    color: #FFF4D0;
+}
+
+.ahdt-incense-holder {
+    position: relative;
+    height: 36px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 4px;
+}
+
+.ahdt-incense-stick {
+    position: relative;
+    width: 3px;
+    height: 26px;
+    background: linear-gradient(180deg, #D9534F 0%, #8B0000 100%);
+    border-radius: 2px;
+}
+
+.ahdt-incense-stick::before {
+    content: "";
+    position: absolute;
+    top: -4px;
+    left: -1.5px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #FF6B00;
+    box-shadow: 0 0 8px 3px #FFD700;
+}
+
+.ahdt-smoke-plume {
+    position: absolute;
+    top: -12px;
+    left: -4px;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255, 245, 215, 0.75) 0%, transparent 70%);
+    animation: heroIncenseSmoke 2.8s ease-out infinite;
+}
+
+.ahdt-censer-count {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #FFE28A;
+}
+
+/* THANH NGHI THỨC TÔN VINH TRONG CHI TIẾT NHÂN VẬT */
+.ahdt-tribute-toolbar {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+    gap: 10px;
+    margin: 14px 0 18px;
+    padding: 14px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #3A1010 0%, #1F0808 100%);
+    border: 1.5px solid #D4AF37;
+    box-shadow: 0 6px 20px rgba(58, 16, 16, 0.25);
+}
+
+.ahdt-tribute-action-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 9px 14px;
+    border-radius: 10px;
+    border: 1.5px solid rgba(255, 215, 106, 0.7);
+    background: rgba(255, 248, 231, 0.1);
+    color: #FFF6D6;
+    font-weight: 800;
+    font-size: 0.84rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.ahdt-tribute-action-btn:hover {
+    background: linear-gradient(135deg, #B8860B 0%, #D4AF37 100%);
+    color: #260808;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 14px rgba(212, 175, 55, 0.45);
+}
+
+.ahdt-tribute-action-btn--primary {
+    background: linear-gradient(135deg, #B8860B 0%, #D4AF37 55%, #FCE09B 100%);
+    color: #2B0909;
+    border-color: #FFF2B2;
+}
+
+/* CUỘN SẮC PHONG HOÀNG GIA */
+.ahdt-imperial-decree-box {
+    display: none;
+    position: relative;
+    margin: 0 0 18px;
+    padding: 22px 24px;
+    border-radius: 14px;
+    background: radial-gradient(circle at 50% 30%, #FFF9E6 0%, #F4E0AE 70%, #E6C77E 100%);
+    border: 3px double #8B0000;
+    box-shadow: 0 12px 32px rgba(123, 30, 30, 0.25), inset 0 0 24px rgba(184, 134, 11, 0.25);
+    color: #3A1208;
+    font-family: 'Noto Serif', serif;
+    animation: heroScrollUnroll 0.42s ease-out both;
+}
+
+.ahdt-imperial-decree-box.is-open {
+    display: block;
+}
+
+.ahdt-decree-header {
+    text-align: center;
+    border-bottom: 2px solid #8B0000;
+    padding-bottom: 10px;
+    margin-bottom: 12px;
+}
+
+.ahdt-decree-title {
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem;
+    font-weight: 900;
+    color: #8B0000;
+    letter-spacing: 0.08em;
+}
+
+.ahdt-decree-seal {
+    position: absolute;
+    bottom: 16px;
+    right: 22px;
+    width: 82px;
+    height: 82px;
+    border: 3px solid #B71C1C;
+    border-radius: 8px;
+    background: rgba(183, 28, 28, 0.12);
+    color: #B71C1C;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 0.72rem;
+    text-align: center;
+    line-height: 1.2;
+    transform: rotate(-6deg);
+    animation: heroSealStamp 0.6s ease-out both;
+}
+
+/* 5. KHỐI FACTS (SỰ THẬT LỊCH SỬ & GIAI THOẠI SỬ SÁCH) */
+.ahdt-facts-showcase {
+    margin: 18px 0;
+    padding: 18px 20px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #FFFDF6 0%, #FAF0D7 100%);
+    border: 2px solid #D4AF37;
+    box-shadow: 0 6px 20px rgba(74, 14, 14, 0.08);
+}
+
+.ahdt-facts-showcase__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1.5px dashed rgba(123, 30, 30, 0.3);
+}
+
+.ahdt-facts-showcase__title {
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    font-weight: 900;
+    color: #7B1E1E;
+}
+
+.ahdt-facts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 12px;
+}
+
+.ahdt-fact-card {
+    position: relative;
+    padding: 14px 16px;
+    border-radius: 12px;
+    background: #FFFFFF;
+    border: 1px solid rgba(212, 175, 55, 0.6);
+    border-left: 4px solid #7B1E1E;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ahdt-fact-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(123, 30, 30, 0.14);
+}
+
+.ahdt-fact-card__badge {
+    display: inline-block;
+    padding: 2px 9px;
+    border-radius: 999px;
+    background: #7B1E1E;
+    color: #FFE8A3;
+    font-size: 0.72rem;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.ahdt-fact-card__text {
+    margin: 0;
+    font-size: 0.92rem;
+    color: #2C1A11;
+    line-height: 1.65;
+}
+
+/* 6. THƯ VIỆN HÌNH ẢNH TƯ LIỆU ĐA GÓC NHÌN (GALLERY) */
+.ahdt-gallery-section {
+    margin: 18px 0;
+    padding: 18px 20px;
+    border-radius: 14px;
+    background: #FFFDF8;
+    border: 1.5px solid #D4AF37;
+}
+
+.ahdt-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 14px;
+    margin-top: 12px;
+}
+
+.ahdt-gallery-item {
+    border-radius: 11px;
+    overflow: hidden;
+    border: 1.5px solid rgba(212, 175, 55, 0.65);
+    background: #1B0F0A;
+    cursor: pointer;
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.ahdt-gallery-item:hover {
+    transform: translateY(-3px) scale(1.015);
+    box-shadow: 0 8px 22px rgba(123, 30, 30, 0.25);
+}
+
+.ahdt-gallery-item__img {
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+    display: block;
+}
+
+.ahdt-gallery-item__cap {
+    padding: 9px 11px;
+    font-size: 0.8rem;
+    color: #FFF4D6;
+    line-height: 1.45;
+}
+
+/* 7. RẠP CHIẾU PHIM TƯ LIỆU ANH HÙNG (IN-MODAL VIDEO CINEMA) */
+.ahdt-video-section {
+    margin: 18px 0;
+    padding: 18px 20px;
+    border-radius: 14px;
+    background: linear-gradient(145deg, #23110C 0%, #140805 100%);
+    border: 2px solid #D4AF37;
+    color: #FFF8E7;
+}
+
+.ahdt-video-player-stage {
+    margin: 12px 0 14px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1.5px solid #D4AF37;
+    background: #000;
+    aspect-ratio: 16 / 9;
+    max-height: 390px;
+    width: 100%;
+}
+
+.ahdt-video-player-stage iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+.ahdt-video-cards-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.ahdt-video-card {
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.ahdt-video-card:hover,
+.ahdt-video-card.active {
+    border-color: #FFD700;
+    background: rgba(212, 175, 55, 0.2);
+    transform: translateY(-2px);
+}
+
+.ahdt-video-card__thumb {
+    width: 100%;
+    height: 122px;
+    object-fit: cover;
+    display: block;
+}
+
+.ahdt-video-card__body {
+    padding: 9px 11px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.ahdt-video-card__title {
+    font-size: 0.83rem;
+    font-weight: 700;
+    color: #FFF6D6;
+    line-height: 1.38;
+}
+
+.ahdt-video-card__meta {
+    font-size: 0.73rem;
+    color: #D4AF37;
+}
+
+/* 8. HIỆU ỨNG HOA ĐĂNG SEN VÀNG & TOAST TRI ÂN TOÀN MÀN HÌNH */
+.ahdt-floating-lantern-layer {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 10000005;
+    overflow: hidden;
+}
+
+.ahdt-lotus-lantern {
+    position: absolute;
+    bottom: -30px;
+    font-size: 2.1rem;
+    filter: drop-shadow(0 0 14px rgba(255, 200, 50, 0.95));
+    animation: heroLotusFloat 5.6s ease-in forwards;
+}
+
+.ahdt-tribute-toast {
+    position: fixed;
+    bottom: 28px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10000006;
+    padding: 13px 22px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #4A0E0E 0%, #7B1E1E 100%);
+    border: 2px solid #FFD700;
+    color: #FFF8E7;
+    font-weight: 800;
+    font-size: 0.92rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55), 0 0 24px rgba(255, 215, 0, 0.5);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
