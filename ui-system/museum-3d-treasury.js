@@ -1989,7 +1989,9 @@
 
   global.DclsMuseum3DTreasury = {
     version: '1.0.0',
-    getTreasures: function () { return TREASURES_56; },
+    getTreasures: function () {
+      return TREASURES_56.map(function (item) { return Object.assign({}, item); });
+    },
     mount: mountIntoMuseumPaneIfNeeded,
     selectTreasure: selectTreasure,
     stepArtifact: stepArtifact,

@@ -12,25 +12,27 @@
  * 2. Giới hạn CORS chỉ cho phép domain chính thức của dự án:
  *    - https://thienchi0506.github.io
  *    - http://localhost / http://127.0.0.1 (để thử nghiệm cục bộ)
- * 3. Chiều dài câu hỏi tối đa 300 ký tự. Giới hạn lượt ở client không thay
+ * 3. Chiều dài câu hỏi tối đa 1.200 ký tự. Giới hạn lượt ở client không thay
  *    thế rate limiting trên máy chủ; triển khai giới hạn Cloudflare riêng.
  * 4. GEMINI_MODEL: model mặc định. GEMINI_ALLOWED_MODELS: danh sách ID
  *    phân cách bằng dấu phẩy; nếu bỏ trống cấu hình này sẽ bật cả danh mục.
  *    Giá và hạn mức phụ thuộc model/dự án, không bảo đảm miễn phí.
  */
 
-// Text-chat catalog, checked against https://aistudio.google.com/docs/thinking
-// on 2026-11-25. Image, embedding, audio and Live-only models are excluded.
+// Text-chat catalog v4.0 synchronized with su-quan-ao.js & antigravity_su_quan_api_server.py (12 models).
 const MODEL_CATALOG = [
-  { id: 'gemini-4-argon', name: 'Gemini 4 Argon', levels: ['low', 'medium', 'high'] },
-  { id: 'gemini-4-carbon', name: 'Gemini 4 Carbon', levels: ['low', 'medium', 'high'] },
-  { id: 'gemini-4-neon', name: 'Gemini 4 Neon', levels: ['low', 'medium', 'high', 'xhigh'] },
-  { id: 'gemini-4-hydrogen', name: 'Gemini 4 Hydrogen', levels: ['low', 'medium', 'high', 'xhigh'] },
-  { id: 'gemini-3.8-flash', name: 'Gemini 3.8 Flash', levels: ['low', 'medium', 'high'] },
-  { id: 'gemini-3.6-flash', name: 'Gemini 3.6 Flash', levels: ['minimal', 'low', 'medium', 'high'] },
-  { id: 'gemini-3.5-flash-lite', name: 'Gemini 3.5 Flash-Lite', levels: ['minimal', 'low', 'medium', 'high'] },
-  { id: 'gemini-3.1-flash-lite', name: 'Gemini 3.1 Flash-Lite', levels: ['minimal', 'low', 'medium', 'high'] },
-  { id: 'gemini-3.1-pro-preview', name: 'Gemini 3.1 Pro (Preview)', levels: ['low', 'medium', 'high'] }
+  { id: 'gemini-4-hydrogen', name: 'Gemini 4 Hydrogen — Antigravity Frontier', levels: ['minimal', 'low', 'medium', 'high', 'xhigh'] },
+  { id: 'gemini-4-neon', name: 'Gemini 4 Neon — Frontier Tốc Độ Cao', levels: ['minimal', 'low', 'medium', 'high', 'xhigh'] },
+  { id: 'gemini-4-carbon', name: 'Gemini 4 Carbon — Suy Luận Logic & Bắt Bẫy Đề Thi', levels: ['low', 'medium', 'high', 'xhigh'] },
+  { id: 'gemini-4-argon', name: 'Gemini 4 Argon — Khảo Chứng Sử Liệu Hàn Lâm', levels: ['low', 'medium', 'high', 'xhigh'] },
+  { id: 'gemini-3.8-flash', name: 'Gemini 3.8 Flash — Antigravity SDK Default', levels: ['minimal', 'low', 'medium', 'high'] },
+  { id: 'gemini-pro-orchestrator', name: 'Antigravity Orchestrator — Hội Đồng 3 Sử Gia AI', levels: ['medium', 'high', 'xhigh'] },
+  { id: 'deep-research-max-preview-04-2026', name: 'Antigravity Deep Research Max — Chuyên Khảo Đa Nguồn', levels: ['high', 'xhigh'] },
+  { id: 'claude-opus-4-6-thinking', name: 'Claude Opus 4.6 (Thinking) — Bình Giảng Hùng Văn', levels: ['medium', 'high', 'xhigh'] },
+  { id: 'claude-sonnet-4-6', name: 'Claude Sonnet 4.6 (Thinking) — Sư Phạm Cấu Trúc', levels: ['low', 'medium', 'high'] },
+  { id: 'gpt-oss-120b-medium', name: 'GPT-OSS 120B — Đối Chiếu Lịch Sử Thế Giới', levels: ['low', 'medium', 'high'] },
+  { id: 'gemini-3.5-flash-lite', name: 'Gemini 3.5 Flash Lite — Tra Cứu Tức Thì', levels: ['minimal', 'low'] },
+  { id: 'gemma-4-26b-litert', name: 'Gemma 4 26B (LiteRT On-Device) — Nội Sinh Bảo Mật', levels: ['minimal', 'low', 'medium'] }
 ];
 
 function getModelConfig(env) {
@@ -68,6 +70,13 @@ QUY TẮC BẮT BUỘC:
    - Nếu hỏi về các chủ đề ngoài lịch sử/văn hóa Việt Nam, từ chối nhã nhặn và hướng người học quay lại chủ đề lịch sử.
 `;
 
+const PERSONA_GUIDANCE = {
+  'han-lam': 'Phong cách Sử Gia Hàn Lâm: Đối chiếu chặt chẽ chính sử (Đại Việt sử ký toàn thư, Khâm định Việt sử Thông giám cương mục) và SGK GDPT 2018.',
+  'luyen-thi': 'Phong cách Gia Sư Luyện Thi THPT: Nhấn mạnh từ khóa trọng tâm và bắt bẫy lượng từ tuyệt đối ("chỉ", "mọi", "hoàn toàn") trong đề ABCD & Đúng/Sai.',
+  'quan-su': 'Phong cách Quân Sư Sa Bàn: Phân tích địa hình, thủy triều, tương quan lực lượng và nghệ thuật chỉ đạo chiến lược.',
+  'ke-chuyen': 'Phong cách Người Kể Chuyện Sử Việt: Truyền cảm, giàu hình ảnh nhân văn dựa trên sử liệu xác thực 100%.'
+};
+
 export default {
   async fetch(request, env) {
     // 1. Kiểm tra CORS
@@ -75,12 +84,22 @@ export default {
     const allowedOrigins = [
       'https://thienchi0506.github.io',
       'http://localhost',
-      'http://127.0.0.1'
+      'http://127.0.0.1',
+      'http://[::1]'
     ];
     let isAllowed = allowedOrigins.includes(origin);
     try {
       const parsed = new URL(origin);
-      isAllowed ||= parsed.protocol === 'http:' && ['localhost', '127.0.0.1'].includes(parsed.hostname);
+      isAllowed ||= (
+        parsed.protocol === 'http:' &&
+        ['localhost', '127.0.0.1', '[::1]'].includes(parsed.hostname) &&
+        !parsed.username &&
+        !parsed.password &&
+        parsed.pathname === '/' &&
+        !origin.endsWith('/') &&
+        !parsed.search &&
+        !parsed.hash
+      );
     } catch (_) { /* No valid browser Origin. */ }
 
     const corsHeaders = {
@@ -90,6 +109,7 @@ export default {
       'Access-Control-Max-Age': '86400',
       'Vary': 'Origin',
     };
+    const jsonHeaders = { ...corsHeaders, 'Content-Type': 'application/json', 'Cache-Control': 'no-store' };
 
     if (origin && !isAllowed) {
       return new Response('Origin không được phép.', { status: 403 });
@@ -103,13 +123,21 @@ export default {
     if (request.method === 'GET' && new URL(request.url).searchParams.get('action') === 'models') {
       return new Response(JSON.stringify(modelConfig || { error: 'Chưa cấu hình GEMINI_MODEL.' }), {
         status: modelConfig ? 200 : 503,
-        headers: { ...corsHeaders, 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }
+        headers: jsonHeaders
       });
     }
     if (request.method !== 'POST') {
       return new Response(JSON.stringify({ error: 'Chỉ chấp nhận phương thức POST' }), {
         status: 405,
-        headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+        headers: jsonHeaders
+      });
+    }
+
+    const declaredLength = Number(request.headers.get('Content-Length') || '0');
+    if (Number.isFinite(declaredLength) && declaredLength > 32768) {
+      return new Response(JSON.stringify({ error: 'Nội dung yêu cầu vượt quá giới hạn 32KB.' }), {
+        status: 413,
+        headers: jsonHeaders
       });
     }
 
@@ -118,22 +146,35 @@ export default {
       let body;
       try { body = await request.json(); } catch (_) {
         return new Response(JSON.stringify({ error: 'Dữ liệu JSON không hợp lệ.' }), {
-          status: 400, headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+          status: 400, headers: jsonHeaders
         });
       }
-      const userPrompt = typeof body?.prompt === 'string' ? body.prompt.trim() : '';
+      if (!body || typeof body !== 'object' || Array.isArray(body)) {
+        return new Response(JSON.stringify({ error: 'Dữ liệu JSON phải là một đối tượng.' }), {
+          status: 400, headers: jsonHeaders
+        });
+      }
+      const userPrompt = typeof body.prompt === 'string' ? body.prompt.trim() : '';
 
       if (!userPrompt) {
         return new Response(JSON.stringify({ error: 'Nội dung câu hỏi không được để trống.' }), {
           status: 400,
-          headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+          headers: jsonHeaders
         });
       }
 
-      if (userPrompt.length > 300) {
-        return new Response(JSON.stringify({ error: 'Câu hỏi quá dài (tối đa 300 ký tự).' }), {
+      if (userPrompt.length > 1200) {
+        return new Response(JSON.stringify({ error: 'Câu hỏi quá dài (tối đa 1.200 ký tự).' }), {
           status: 400,
-          headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+          headers: jsonHeaders
+        });
+      }
+
+      const persona = body.persona === undefined || body.persona === '' ? '' : body.persona;
+      if (typeof persona !== 'string' || (persona && !Object.prototype.hasOwnProperty.call(PERSONA_GUIDANCE, persona))) {
+        return new Response(JSON.stringify({ error: 'Phong cách Sử gia không hợp lệ.' }), {
+          status: 400,
+          headers: jsonHeaders
         });
       }
 
@@ -144,7 +185,7 @@ export default {
           error: 'Chưa cấu hình GEMINI_API_KEY trên máy chủ proxy. Vui lòng thêm secret trong trang quản trị Cloudflare/Vercel.'
         }), {
           status: 500,
-          headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+          headers: jsonHeaders
         });
       }
 
@@ -154,7 +195,7 @@ export default {
           error: 'Chưa cấu hình tên mô hình hợp lệ trong GEMINI_MODEL trên máy chủ.'
         }), {
           status: 500,
-          headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+          headers: jsonHeaders
         });
       }
       const { defaultModel, models } = modelConfig;
@@ -165,15 +206,16 @@ export default {
           error: 'Mô hình này chưa được website cho phép. Hãy chọn Mặc định của website.'
         }), {
           status: 400,
-          headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+          headers: jsonHeaders
         });
       }
       const thinkingLevel = body.thinkingLevel === undefined ? '' : body.thinkingLevel;
       if (typeof thinkingLevel !== 'string' || (thinkingLevel && !selected.levels.includes(thinkingLevel))) {
         return new Response(JSON.stringify({ error: 'Mức suy nghĩ không được mô hình này hỗ trợ.' }), {
-          status: 400, headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+          status: 400, headers: jsonHeaders
         });
       }
+      const personaNote = persona ? `\nHướng dẫn phong cách: ${PERSONA_GUIDANCE[persona]}` : '';
       const geminiEndpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
 
       const geminiResponse = await fetch(geminiEndpoint, {
@@ -184,7 +226,7 @@ export default {
           contents: [
             {
               role: 'user',
-              parts: [{ text: `${SYSTEM_PROMPT}\n\nNgười học hỏi: ${userPrompt}` }]
+              parts: [{ text: `${SYSTEM_PROMPT}${personaNote}\n\nNgười học hỏi: ${userPrompt}` }]
             }
           ],
           generationConfig: {
@@ -204,7 +246,7 @@ export default {
             : 'Không gọi được mô hình đã chọn. Quản trị viên cần kiểm tra quyền truy cập và cấu hình dự án.'
         }), {
           status: 502,
-          headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+          headers: jsonHeaders
         });
       }
 
@@ -216,7 +258,7 @@ export default {
         return new Response(JSON.stringify({ error: candidate?.finishReason === 'MAX_TOKENS'
           ? 'Phản hồi chạm giới hạn độ dài. Hãy giảm mức suy nghĩ hoặc hỏi ngắn hơn.'
           : 'Mô hình chưa trả về câu trả lời. Hãy thử lại hoặc đổi câu hỏi.' }), {
-          status: 502, headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+          status: 502, headers: jsonHeaders
         });
       }
 
@@ -224,16 +266,17 @@ export default {
         status: 'success',
         reply: reply,
         model,
-        thinkingLevel: thinkingLevel || 'default'
+        thinkingLevel: thinkingLevel || 'default',
+        ...(persona ? { persona } : {})
       }), {
-        headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+        headers: jsonHeaders
       });
 
     } catch (err) {
       console.error('Proxy Error:', err.name);
       return new Response(JSON.stringify({ error: 'Không hoàn thành được yêu cầu AI. Vui lòng thử lại sau.' }), {
         status: 500,
-        headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+        headers: jsonHeaders
       });
     }
   }

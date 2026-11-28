@@ -9985,6 +9985,9 @@
                 existingIds[hero.id] = true;
             }
         });
+        if (typeof window !== 'undefined') {
+            window.danhSachNhanVat = danhSachNhanVat;
+        }
     }
 
     // Âm thanh Chuông Đồng Đền Thiêng & Trống Trận bằng Web Audio API

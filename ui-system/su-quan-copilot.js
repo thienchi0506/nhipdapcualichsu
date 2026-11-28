@@ -38,7 +38,7 @@
   global.__DCLS_SU_QUAN_COPILOT_BOOTED__ = true;
 
   var DOCK_STORAGE_KEY = 'dcls_sq_dock_mode_v1';
-  var MAX_PROMPT_LENGTH = 240; // Nhỏ hơn ngưỡng 250 ký tự của su-quan-ao.js
+  var MAX_PROMPT_LENGTH = 1200; // Đồng bộ giới hạn 1200 ký tự của su-quan-ao.js v4.0
   var DESKTOP_MEDIA_QUERY = '(min-width: 768px)';
 
   var proseSeq = 0;
@@ -540,7 +540,8 @@
     var screenExam = document.getElementById('screen-exam');
     if (screenExam && screenExam.classList.contains('active')) {
       var summary = document.getElementById('result-summary-box');
-      if (!summary || summary.style.display === 'none') {
+      var sumStyle = summary && global.getComputedStyle ? global.getComputedStyle(summary) : null;
+      if (!summary || summary.style.display === 'none' || (sumStyle && sumStyle.display === 'none')) {
         return true;
       }
     }
@@ -649,8 +650,8 @@
         tag: '⚔️ Thao Trường Ôn Luyện',
         chips: [
           {
-            label: '🧠 Mẹo nhớ 4 mốc vàng',
-            prompt: 'Mẹo ghi nhớ 4 mốc lịch sử lớn: 1930, 1945, 1954, 1975?'
+            label: '🎯 Mẹo bắt bẫy Đúng/Sai THPT',
+            prompt: 'Mẹo bắt bẫy câu hỏi Đúng/Sai 4 mệnh đề môn Lịch sử THPT và 4 mốc vàng 1930, 1945, 1954, 1975?'
           },
           {
             label: '⭐ Điện Biên Phủ 1954',
@@ -808,6 +809,10 @@
       }
       homeChips.push(
         {
+          label: '👑 Tra cứu 172 Anh hùng',
+          prompt: 'Cuộc đời, sự nghiệp và các fact thú vị về Anh hùng phi công Nguyễn Văn Bảy và Đô đốc Bùi Thị Xuân?'
+        },
+        {
           label: '👑 18 đời Hùng Vương & Văn Lang',
           prompt: 'Khảo cứu về 18 đời Hùng Vương và nền văn minh Đông Sơn thời Văn Lang?'
         },
@@ -817,7 +822,7 @@
         },
         {
           label: '🌊 Bạch Đằng Giang 938 & 1288',
-          prompt: 'Bối cảnh trận Bạch Đằng năm 938 có điểm gì đặc biệt?'
+          prompt: 'So sánh nghệ thuật quân sự trận Bạch Đằng năm 938 của Ngô Quyền và năm 1288 của Trần Hưng Đạo?'
         },
         {
           label: '⭐ Điện Biên Phủ 1954',
@@ -839,12 +844,12 @@
           prompt: 'Bối cảnh trận Bạch Đằng năm 938 có điểm gì đặc biệt?'
         },
         {
-          label: '🏹 Nỏ thần Cổ Loa',
-          prompt: 'Nỏ thần An Dương Vương là truyền thuyết hay có thật?'
+          label: '👑 Tra cứu 172 Anh hùng',
+          prompt: 'Cuộc đời, sự nghiệp và các fact thú vị về Anh hùng phi công Nguyễn Văn Bảy và Đô đốc Bùi Thị Xuân?'
         },
         {
-          label: '🧠 Mẹo nhớ 4 mốc vàng',
-          prompt: 'Mẹo ghi nhớ 4 mốc lịch sử lớn: 1930, 1945, 1954, 1975?'
+          label: '🎯 Mẹo bắt bẫy Đúng/Sai THPT',
+          prompt: 'Mẹo bắt bẫy câu hỏi Đúng/Sai 4 mệnh đề môn Lịch sử THPT và 4 mốc vàng 1930, 1945, 1954, 1975?'
         },
         {
           label: '⚠️ Thử câu sai tiền đề',
@@ -905,8 +910,8 @@
       floatBtn.setAttribute('aria-expanded', 'false');
     }
 
-    // Dùng chung cờ data-dcls-kbd-ready với ui-system/overlays.js để không bao giờ kích hoạt kép
-    if (!floatBtn.hasAttribute('data-dcls-kbd-ready')) {
+    // Chỉ gắn keydown Enter/Space thủ công nếu phần tử KHÔNG phải thẻ <button> gốc (tránh kích hoạt kép)
+    if (floatBtn.tagName !== 'BUTTON' && !floatBtn.hasAttribute('data-dcls-kbd-ready')) {
       floatBtn.setAttribute('data-dcls-kbd-ready', 'true');
       floatBtn.addEventListener('keydown', function (event) {
         if (event.key === 'Enter' || event.key === ' ') {
@@ -917,16 +922,18 @@
     }
   }
 
+  function isElementVisiblyFocusable(el) {
+    if (!el || !(el instanceof HTMLElement) || !el.isConnected) return false;
+    var style = global.getComputedStyle ? global.getComputedStyle(el) : null;
+    if (style && (style.display === 'none' || style.visibility === 'hidden')) return false;
+    return el.offsetParent !== null || Boolean(style && style.position === 'fixed');
+  }
+
   function restoreTriggerFocus() {
     var target = lastTriggerElement;
     lastTriggerElement = null;
 
-    if (
-      target &&
-      target instanceof HTMLElement &&
-      target.isConnected &&
-      typeof target.focus === 'function'
-    ) {
+    if (isElementVisiblyFocusable(target) && typeof target.focus === 'function') {
       target.focus({ preventScroll: true });
       return;
     }
@@ -943,8 +950,8 @@
       !global.moModalSuQuanAo.__dclsCopilotWrapped
     ) {
       var origOpen = global.moModalSuQuanAo;
-      var wrappedOpen = function () {
-        var active = document.activeElement;
+      var wrappedOpen = function (explicitTrigger) {
+        var active = (explicitTrigger instanceof HTMLElement) ? explicitTrigger : document.activeElement;
         var overlayBefore = document.getElementById('dcls-su-quan-modal-overlay');
         if (
           active instanceof HTMLElement &&
@@ -999,10 +1006,12 @@
         var result = origCounter.apply(this, arguments);
         var counter = document.getElementById('dcls-sq-char-counter');
         if (counter) {
-          // Gỡ màu inline cứng của su-quan-ao.js để hệ biến CSS thích ứng cả Sơn Mài & Trúc Thư
+          // Gỡ màu inline cứng nếu có để hệ biến CSS thích ứng cả Sơn Mài & Trúc Thư
           counter.style.removeProperty('color');
+          var inputEl = document.getElementById('dcls-sq-input');
+          var maxLen = parseInt((inputEl && inputEl.getAttribute('maxlength')) || MAX_PROMPT_LENGTH, 10) || MAX_PROMPT_LENGTH;
           var len = String(val == null ? '' : val).length;
-          if (len >= 250) {
+          if (len >= maxLen) {
             counter.setAttribute('data-limit-reached', '');
           } else {
             counter.removeAttribute('data-limit-reached');
