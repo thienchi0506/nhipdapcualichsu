@@ -342,7 +342,41 @@ window.GRADE10_ARCHIVE_EXAMS = [
           "Hiện thực lịch sử và lịch sử được con người nhận thức."
         ],
         "ans": 3,
-        "answer": 3
+        "answer": 3,
+        "opts": [
+          "Tư liệu gốc phục vụ việc nghiên cứu và học tập lịch sử.",
+          "Tất cả những tri thức về lịch sử đã được nhận thức lại.",
+          "Tất cả những trí thức về quy luật lịch sử được đúc kết lại.",
+          "Hiện thực lịch sử và lịch sử được con người nhận thức."
+        ],
+        "correct_answer": "D",
+        "question_id": "ex_72f2cd15b1_q0010",
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "van_dung",
+        "explain": "Phân tích cấu trúc hai câu trong đoạn tư liệu: (1) 'Ngày 2 – 9 – 1945, tại Quảng trường Ba Đình (Hà Nội), Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập, khai sinh ra nước Việt Nam Dân chủ Cộng hòa' là sự kiện có thật đã diễn ra trong quá khứ, phản ánh hiện thực lịch sử; (2) Nhận định sự kiện này là kết quả của Cách mạng tháng Tám năm 1945 – 'cuộc cách mạng giải phóng dân tộc điển hình' là sự nhìn nhận, đánh giá về tính chất lịch sử của con người, phản ánh lịch sử được con người nhận thức. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Phân tích cấu trúc hai câu trong đoạn tư liệu: (1) 'Ngày 2 – 9 – 1945, tại Quảng trường Ba Đình (Hà Nội), Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập, khai sinh ra nước Việt Nam Dân chủ Cộng hòa' là sự kiện có thật đã diễn ra trong quá khứ, phản ánh hiện thực lịch sử; (2) Nhận định sự kiện này là kết quả của Cách mạng tháng Tám năm 1945 – 'cuộc cách mạng giải phóng dân tộc điển hình' là sự nhìn nhận, đánh giá về tính chất lịch sử của con người, phản ánh lịch sử được con người nhận thức. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai. Đây là đoạn thông tin biên soạn tổng thuật lại sự kiện chứ không phải văn bản tư liệu gốc (như toàn văn bản gốc Tuyên ngôn Độc lập).",
+          "B": "Sai vì câu đầu tiên nêu trực tiếp sự kiện thực tế khách quan đã diễn ra ngày 2-9-1945 (hiện thực lịch sử), không chỉ đơn thuần là nhận thức lại.",
+          "C": "Sai. Đoạn tư liệu nêu sự kiện cụ thể và đánh giá tính chất cuộc Cách mạng tháng Tám chứ không đúc kết hệ thống quy luật lịch sử phổ quát.",
+          "D": "Đúng. Câu thứ nhất nêu sự kiện khách quan xảy ra ngày 2-9-1945 tại Quảng trường Ba Đình (phản ánh hiện thực lịch sử); câu thứ hai nêu đánh giá đây là 'cuộc cách mạng giải phóng dân tộc điển hình' (phản ánh lịch sử được con người nhận thức)."
+        },
+        "visual_summary_md": "- **Câu 1 (Sự kiện 2/9/1945 tại Ba Đình):** `Hiện thực lịch sử` (khách quan).\n- **Câu 2 (Đánh giá 'cách mạng giải phóng dân tộc điển hình'):** `Lịch sử được con người nhận thức`.\n=> Kết hợp cả hai nội dung!",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề thi — Chủ đề 1: Lịch sử và Sử học (SGK Lịch sử 10)",
+            "verbatim_quote": "Ngày 2 – 9 – 1945 , tại Quảng trường Ba Đình (Hà Nội), Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập, khai sinh ra nước Việt Nam Dân chủ Cộng hòa. Sự kiện này là kết quả của Cách mạng tháng Tám năm 1945, cuộc cách mạng giải phóng dân tộc điển hình.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 (3 bộ SGK GDPT 2018) — Chủ đề 1",
+            "verbatim_quote": "Hiện thực lịch sử: Là toàn bộ những gì đã diễn ra trong quá khứ, tồn tại một cách khách quan... Nhận thức lịch sử (Lịch sử được con người nhận thức): Là những hiểu biết, suy nghĩ, hình dung và trình bày của con người về hiện thực lịch sử...",
+            "confidence": 0.98
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
       },
       {
         "q": "Nội dung nào sau đây phản ánh đúng khái niệm Sử học?",
@@ -1136,7 +1170,35 @@ window.GRADE10_ARCHIVE_EXAMS = [
           "Sưu tầm sử liệu => Chọn lọc, phân loại => Xác định vấn đề => Xác định, đánh giá."
         ],
         "ans": 0,
-        "answer": 0
+        "answer": 0,
+        "opts": [
+          "Xác định vấn đề => Sưu tầm sử liệu => Chọn lọc, phân loại => Xác định, đánh giá.",
+          "Xác định vấn đề => Chọn lọc, phân loại => Xác định, đánh giá => Sưu tầm sử liệu.",
+          "Sưu tầm sử liệu => Chọn lọc, phân loại => Xác định, đánh giá => Xác định vấn đề.",
+          "Sưu tầm sử liệu => Chọn lọc, phân loại => Xác định vấn đề => Xác định, đánh giá."
+        ],
+        "correct_answer": "A",
+        "question_id": "ex_72f2cd15b1_q0032",
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "thong_hieu",
+        "explain": "Quy trình chuẩn để thu thập và xử lý thông tin, sử liệu trong học tập và nghiên cứu lịch sử phải tuân theo trình tự logic 4 bước: trước hết xác định rõ vấn đề/đối tượng cần tìm hiểu; tiếp theo sưu tầm, tập hợp sử liệu liên quan; sau đó chọn lọc, phân loại sử liệu; cuối cùng xác minh (xác định độ tin cậy) và đánh giá giá trị sử liệu để rút ra nhận thức. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Quy trình chuẩn để thu thập và xử lý thông tin, sử liệu trong học tập và nghiên cứu lịch sử phải tuân theo trình tự logic 4 bước: trước hết xác định rõ vấn đề/đối tượng cần tìm hiểu; tiếp theo sưu tầm, tập hợp sử liệu liên quan; sau đó chọn lọc, phân loại sử liệu; cuối cùng xác minh (xác định độ tin cậy) và đánh giá giá trị sử liệu để rút ra nhận thức. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Trình tự 'Xác định vấn đề -> Sưu tầm sử liệu -> Chọn lọc, phân loại -> Xác định (xác minh), đánh giá' phản ánh chính xác quy trình khoa học của Sử học.",
+          "B": "Sai. Không thể tiến hành chọn lọc, phân loại và đánh giá sử liệu trước khi thực hiện bước sưu tầm sử liệu.",
+          "C": "Sai. Nếu chưa xác định vấn đề nghiên cứu ngay từ đầu thì việc sưu tầm sử liệu sẽ mất phương hướng; bước xác định vấn đề không thể đặt ở cuối cùng.",
+          "D": "Sai. Xác định vấn đề phải là bước khởi đầu định hướng cho toàn bộ quá trình sưu tầm và phân loại sử liệu."
+        },
+        "visual_summary_md": "`Bước 1: Xác định vấn đề` -> `Bước 2: Sưu tầm sử liệu` -> `Bước 3: Chọn lọc, phân loại` -> `Bước 4: Xác minh, đánh giá sử liệu`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 10 — Chủ đề 1: Tri thức lịch sử và cuộc sống (Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo)",
+            "verbatim_quote": "Quy trình thu thập, xử lý thông tin và sử liệu gồm 4 bước tuần tự: Xác định vấn đề cần tìm hiểu -> Sưu tầm, thu thập sử liệu -> Chọn lọc, phân loại sử liệu -> Xác minh, đánh giá độ tin cậy và giá trị của sử liệu.",
+            "confidence": 0.98
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
       },
       {
         "q": "Những bài học kinh nghiệm trong lịch sử có giá trị như thế nào đối với cuộc sống hiện tại và tương lai của con người?",
@@ -1391,7 +1453,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Việc đầu tháng 8 – 1945 quân đội Mỹ ném hai quả bom nguyên tử xuống hai thành phố Hi-rô-si-ma và Na-ga-xa-ki của Nhật Bản là sự kiện có thật đã diễn ra trong quá khứ, tồn tại khách quan độc lập với ý muốn con người — đó là hiện thực lịch sử.",
             "explanation": "Đúng. Việc đầu tháng 8 – 1945 quân đội Mỹ ném hai quả bom nguyên tử xuống hai thành phố Hi-rô-si-ma và Na-ga-xa-ki của Nhật Bản là sự kiện có thật đã diễn ra trong quá khứ, tồn tại khách quan độc lập với ý muốn con người — đó là hiện thực lịch sử.",
-            "citation_quote": "Đầu tháng 8 – 1945, quân đội Mĩ ném hai quả bom nguyên tử xuống thành phố Hi – rô – si – ma và Na – ga – xa – ki của Nhật Bản. Đây là một hiện thực lịch sử"
+            "citation_quote": "Đầu tháng 8 – 1945, quân đội Mĩ ném hai quả bom nguyên tử xuống thành phố Hi – rô – si – ma và Na – ga – xa – ki của Nhật Bản. Đây là một hiện thực lịch sử",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -1400,7 +1463,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'có trước sự kiện'. Mọi nhận thức, đánh giá về sự kiện lịch sử (nhận thức lịch sử) đều chỉ xuất hiện sau khi hiện thực lịch sử đó đã diễn ra trong thực tế, không thể có trước hiện thực lịch sử.",
             "explanation": "Sai ở cụm từ 'có trước sự kiện'. Mọi nhận thức, đánh giá về sự kiện lịch sử (nhận thức lịch sử) đều chỉ xuất hiện sau khi hiện thực lịch sử đó đã diễn ra trong thực tế, không thể có trước hiện thực lịch sử.",
-            "citation_quote": "Nhận thức lịch sử xuất hiện sau hiện thực lịch sử, vừa có tính khách quan vừa mang tính chủ quan."
+            "citation_quote": "Nhận thức lịch sử xuất hiện sau hiện thực lịch sử, vừa có tính khách quan vừa mang tính chủ quan.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -1409,7 +1473,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Luồng ý kiến thứ hai ('Mỹ không cần thiết phải ném bom nguyên tử. Đó là tội ác chiến tranh') là sự nhìn nhận, phán xét của con người về hành động ném bom của Mỹ nên xuất hiện sau khi sự kiện lịch sử đã xảy ra.",
             "explanation": "Đúng. Luồng ý kiến thứ hai ('Mỹ không cần thiết phải ném bom nguyên tử. Đó là tội ác chiến tranh') là sự nhìn nhận, phán xét của con người về hành động ném bom của Mỹ nên xuất hiện sau khi sự kiện lịch sử đã xảy ra.",
-            "citation_quote": "Luồng ý kiến thứ hai: Mỹ không cần thiết phải ném bom nguyên tử. Đó là tội ác chiến tranh, là hành vi tàn bạo chống lại lịch sử loài người."
+            "citation_quote": "Luồng ý kiến thứ hai: Mỹ không cần thiết phải ném bom nguyên tử. Đó là tội ác chiến tranh, là hành vi tàn bạo chống lại lịch sử loài người.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -1418,7 +1483,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'được nhận thức giống nhau và khách quan'. Ngay trong tư liệu khẳng định rõ sự kiện này 'vẫn còn những nhận thức, đánh giá trái chiều' (hai luồng ý kiến đối lập nhau), bởi nhận thức lịch sử luôn đa dạng và chịu chi phối bởi góc nhìn, lập trường chủ quan của người nhận thức.",
             "explanation": "Sai ở cụm từ 'được nhận thức giống nhau và khách quan'. Ngay trong tư liệu khẳng định rõ sự kiện này 'vẫn còn những nhận thức, đánh giá trái chiều' (hai luồng ý kiến đối lập nhau), bởi nhận thức lịch sử luôn đa dạng và chịu chi phối bởi góc nhìn, lập trường chủ quan của người nhận thức.",
-            "citation_quote": "Đây là một hiện thực lịch sử, nhưng đến nay, hiện thực lịch sử này vẫn còn những nhận thức, đánh giá trái chiều"
+            "citation_quote": "Đây là một hiện thực lịch sử, nhưng đến nay, hiện thực lịch sử này vẫn còn những nhận thức, đánh giá trái chiều",
+            "key": "d"
           }
         ],
         "question_id": "ex_72f2cd15b1_q0039",
@@ -1454,7 +1520,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Sự kiện ngày 2/9/1945 tại Quảng trường Ba Đình (Hà Nội), Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập khai sinh nước Việt Nam Dân chủ Cộng hòa là sự thật đã diễn ra trong quá khứ, tồn tại khách quan — thuộc về hiện thực lịch sử.",
             "explanation": "Đúng. Sự kiện ngày 2/9/1945 tại Quảng trường Ba Đình (Hà Nội), Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập khai sinh nước Việt Nam Dân chủ Cộng hòa là sự thật đã diễn ra trong quá khứ, tồn tại khách quan — thuộc về hiện thực lịch sử.",
-            "citation_quote": "Ngày 2/9/1945, tại quảng trường Ba Đình (Hà Nội), trước hàng vạn quần chúng nhân dân, chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn độc lập, khai sinh ra nước VNDCCH"
+            "citation_quote": "Ngày 2/9/1945, tại quảng trường Ba Đình (Hà Nội), trước hàng vạn quần chúng nhân dân, chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn độc lập, khai sinh ra nước VNDCCH",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -1463,7 +1530,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Nhận định giải thích nguyên nhân thành công của Cách mạng tháng Tám là 'kết quả của quá trình kết hợp nhuần nhuyễn những điều kiện chủ quan và khách quan thuận lợi' phản ánh sự hiểu biết, đánh giá của con người về quá khứ — tức lịch sử được con người nhận thức.",
             "explanation": "Đúng. Nhận định giải thích nguyên nhân thành công của Cách mạng tháng Tám là 'kết quả của quá trình kết hợp nhuần nhuyễn những điều kiện chủ quan và khách quan thuận lợi' phản ánh sự hiểu biết, đánh giá của con người về quá khứ — tức lịch sử được con người nhận thức.",
-            "citation_quote": "Luồng ý kiến thứ nhất cho rằng đây là kết quả của quá trình kết hợp nhuần nhuyễn những điều kiện chủ quan và khách quan thuận lợi."
+            "citation_quote": "Luồng ý kiến thứ nhất cho rằng đây là kết quả của quá trình kết hợp nhuần nhuyễn những điều kiện chủ quan và khách quan thuận lợi.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -1472,7 +1540,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Nhận thức lịch sử phụ thuộc vào mục đích, nguồn sử liệu, thái độ và quan điểm tiếp cận của người nghiên cứu, nên về cùng sự kiện Cách mạng tháng Tám năm 1945 đã xuất hiện những luồng ý kiến trái ngược nhau.",
             "explanation": "Đúng. Nhận thức lịch sử phụ thuộc vào mục đích, nguồn sử liệu, thái độ và quan điểm tiếp cận của người nghiên cứu, nên về cùng sự kiện Cách mạng tháng Tám năm 1945 đã xuất hiện những luồng ý kiến trái ngược nhau.",
-            "citation_quote": "Nhận xét về sự kiện lịch sử này, có hai luồng ý kiến trái ngược nhau"
+            "citation_quote": "Nhận xét về sự kiện lịch sử này, có hai luồng ý kiến trái ngược nhau",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -1481,7 +1550,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối 'Tất cả... đều khách quan, trung thực'. Luồng ý kiến thứ hai cho rằng Cách mạng tháng Tám thành công 'nhờ ăn may' là nhận thức chủ quan, xuyên tạc, phủ nhận sự chuẩn bị suốt 15 năm của Đảng và nhân dân Việt Nam, không phản ánh đúng bản chất sự kiện.",
             "explanation": "Sai ở từ khóa tuyệt đối 'Tất cả... đều khách quan, trung thực'. Luồng ý kiến thứ hai cho rằng Cách mạng tháng Tám thành công 'nhờ ăn may' là nhận thức chủ quan, xuyên tạc, phủ nhận sự chuẩn bị suốt 15 năm của Đảng và nhân dân Việt Nam, không phản ánh đúng bản chất sự kiện.",
-            "citation_quote": "Luồng ý kiến thứ hai cho rằng, cách mạng tháng Tám thành công là nhờ ăn may."
+            "citation_quote": "Luồng ý kiến thứ hai cho rằng, cách mạng tháng Tám thành công là nhờ ăn may.",
+            "key": "d"
           }
         ],
         "question_id": "ex_72f2cd15b1_q0040",
@@ -1517,7 +1587,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Cả hai tấm bia tưởng niệm đều ghi nhận cùng một hiện thực lịch sử diễn ra ngày 27 – 4 – 1521 tại Xê-bu (đảo Mác-tan): cuộc giao chiến giữa lực lượng của thủ lĩnh La-pu-la-pu và đoàn của Ma-gien-lăng khiến Ma-gien-lăng thiệt mạng.",
             "explanation": "Đúng. Cả hai tấm bia tưởng niệm đều ghi nhận cùng một hiện thực lịch sử diễn ra ngày 27 – 4 – 1521 tại Xê-bu (đảo Mác-tan): cuộc giao chiến giữa lực lượng của thủ lĩnh La-pu-la-pu và đoàn của Ma-gien-lăng khiến Ma-gien-lăng thiệt mạng.",
-            "citation_quote": "Tại nơi đây, vào ngày 27 – 4 – 1521, La – pu – la – pu và người dân địa phương đã đẩy lui quân xâm lược Tây Ban Nha và giết chết viên chỉ huy là Phéc – đi – năng Ma – gien – lăng."
+            "citation_quote": "Tại nơi đây, vào ngày 27 – 4 – 1521, La – pu – la – pu và người dân địa phương đã đẩy lui quân xâm lược Tây Ban Nha và giết chết viên chỉ huy là Phéc – đi – năng Ma – gien – lăng.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -1526,7 +1597,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Trên tấm bia tưởng niệm La-pu-la-pu (từ góc nhìn dân tộc Phi-líp-pin), quân Tây Ban Nha do Ma-gien-lăng chỉ huy được gọi là 'quân xâm lược' và La-pu-la-pu được tôn vinh là người Phi-líp-pin đầu tiên đánh đuổi quân xâm lược châu Âu.",
             "explanation": "Đúng. Trên tấm bia tưởng niệm La-pu-la-pu (từ góc nhìn dân tộc Phi-líp-pin), quân Tây Ban Nha do Ma-gien-lăng chỉ huy được gọi là 'quân xâm lược' và La-pu-la-pu được tôn vinh là người Phi-líp-pin đầu tiên đánh đuổi quân xâm lược châu Âu.",
-            "citation_quote": "Do đó, La – pu – la – pu đã trở thành người Phi – lip – pin đầu tiên đánh đuổi quân xâm lược châu Âu."
+            "citation_quote": "Do đó, La – pu – la – pu đã trở thành người Phi – lip – pin đầu tiên đánh đuổi quân xâm lược châu Âu.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -1535,7 +1607,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do xuyên tạc nội dung tư liệu. Tấm bia tưởng niệm Ma-gien-lăng không hề gọi lực lượng của La-pu-la-pu là quân xâm lược mà ghi khách quan là 'các chiến binh của La-pu-la-pu – thủ lĩnh đảo Mác-tan', còn đoàn tàu của Ma-gien-lăng được gọi là 'đoàn thám hiểm'.",
             "explanation": "Sai do xuyên tạc nội dung tư liệu. Tấm bia tưởng niệm Ma-gien-lăng không hề gọi lực lượng của La-pu-la-pu là quân xâm lược mà ghi khách quan là 'các chiến binh của La-pu-la-pu – thủ lĩnh đảo Mác-tan', còn đoàn tàu của Ma-gien-lăng được gọi là 'đoàn thám hiểm'.",
-            "citation_quote": "Tại nơi đây, trong cuộc đụng độ với các chiến binh của La – pu – la – pu – thủ lĩnh đảo Mác – tan, Ma – gien – lăng đã chết vào ngày 27 – 4 – 1521."
+            "citation_quote": "Tại nơi đây, trong cuộc đụng độ với các chiến binh của La – pu – la – pu – thủ lĩnh đảo Mác – tan, Ma – gien – lăng đã chết vào ngày 27 – 4 – 1521.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -1544,7 +1617,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở vế 'giống nhau về thế giới quan và quan điểm tiếp cận lịch sử'. Hai tấm bia cùng thuộc loại hình sử liệu thành văn/hiện vật bia kí nhưng lại khác biệt rõ rệt về lập trường và quan điểm tiếp cận lịch sử (góc nhìn kháng chiến chống xâm lược của cư dân bản địa khác với góc nhìn phát kiến địa lí phương Tây).",
             "explanation": "Sai ở vế 'giống nhau về thế giới quan và quan điểm tiếp cận lịch sử'. Hai tấm bia cùng thuộc loại hình sử liệu thành văn/hiện vật bia kí nhưng lại khác biệt rõ rệt về lập trường và quan điểm tiếp cận lịch sử (góc nhìn kháng chiến chống xâm lược của cư dân bản địa khác với góc nhìn phát kiến địa lí phương Tây).",
-            "citation_quote": "La – pu – la – pu đã trở thành người Phi – lip – pin đầu tiên đánh đuổi quân xâm lược châu Âu... một trong những con tàu của đoàn thám hiểm... hoàn thành chuyến đi vòng quanh thế giới đầu tiên bằng đường biển"
+            "citation_quote": "La – pu – la – pu đã trở thành người Phi – lip – pin đầu tiên đánh đuổi quân xâm lược châu Âu... một trong những con tàu của đoàn thám hiểm... hoàn thành chuyến đi vòng quanh thế giới đầu tiên bằng đường biển",
+            "key": "d"
           }
         ],
         "question_id": "ex_72f2cd15b1_q0041",
@@ -1576,24 +1650,65 @@ window.GRADE10_ARCHIVE_EXAMS = [
           {
             "letter": "a",
             "text": "Bài tựa sách của Phạm Công Trứ tóm tắt lại nội dung một tác phẩm văn học.",
-            "isTrue": false
+            "isTrue": false,
+            "key": "a",
+            "is_true": false,
+            "explain": "Sai ở cụm từ 'một tác phẩm văn học'. 'Đại Việt sử ký bản tục biên' là một bộ quốc sử chính thống của Đại Việt thời Lê trung hưng (công trình sử học), và đoạn trích nêu mục đích, ý nghĩa của việc biên soạn lịch sử chứ không phải tóm tắt tác phẩm văn học.",
+            "explanation": "Sai ở cụm từ 'một tác phẩm văn học'. 'Đại Việt sử ký bản tục biên' là một bộ quốc sử chính thống của Đại Việt thời Lê trung hưng (công trình sử học), và đoạn trích nêu mục đích, ý nghĩa của việc biên soạn lịch sử chứ không phải tóm tắt tác phẩm văn học.",
+            "citation_quote": "Vì sao mà làm quốc sử? Vì sử chủ yếu là để ghi chép sự việc."
           },
           {
             "letter": "b",
             "text": "Phạm Công Trứ khẳng định việc viết quốc sử chỉ nhằm giáo dục và nêu gương.",
-            "isTrue": false
+            "isTrue": false,
+            "key": "b",
+            "is_true": false,
+            "explain": "Sai ở từ khóa tuyệt đối 'chỉ nhằm'. Theo Phạm Công Trứ, việc viết quốc sử không chỉ nhằm giáo dục, nêu gương mà trước hết còn nhằm 'ghi chép sự việc' (khôi phục sự thật quá khứ) và phục vụ mật thiết cho công việc chính trị của đất nước.",
+            "explanation": "Sai ở từ khóa tuyệt đối 'chỉ nhằm'. Theo Phạm Công Trứ, việc viết quốc sử không chỉ nhằm giáo dục, nêu gương mà trước hết còn nhằm 'ghi chép sự việc' (khôi phục sự thật quá khứ) và phục vụ mật thiết cho công việc chính trị của đất nước.",
+            "citation_quote": "Vì sử chủ yếu là để ghi chép sự việc... người thiện biết có thể bắt chước, người ác biết có thể tự răn, quan hệ đến việc chính trị không phải là không nhiều."
           },
           {
             "letter": "c",
             "text": "Đoạn trích cung cấp tri thức về chức năng và nhiệm vụ của Sử học.",
-            "isTrue": true
+            "isTrue": true,
+            "key": "c",
+            "is_true": true,
+            "explain": "Đúng. Đoạn trích làm rõ chức năng khoa học (ghi chép sự việc) cùng chức năng xã hội và nhiệm vụ giáo dục, nêu gương, rút bài học phục vụ chính trị của Sử học.",
+            "explanation": "Đúng. Đoạn trích làm rõ chức năng khoa học (ghi chép sự việc) cùng chức năng xã hội và nhiệm vụ giáo dục, nêu gương, rút bài học phục vụ chính trị của Sử học.",
+            "citation_quote": "ca ngợi đời thịnh trị thì sáng tỏ ngang với mặt trời, mặt trăng, lên án kẻ loạn tặc thì gay gắt như sương thu lạnh buốt, người thiện biết có thể bắt chước, người ác biết có thể tự răn"
           },
           {
             "letter": "d",
             "text": "Đoạn trích phản ánh các nội dung khác nhau của khái niệm lịch sử.",
-            "isTrue": false
+            "isTrue": false,
+            "key": "d",
+            "is_true": false,
+            "explain": "Sai do xác định nhầm nội dung tư liệu. Đoạn trích trình bày mục đích làm quốc sử, chức năng, nhiệm vụ và nguyên tắc nghị luận của Sử học, chứ không phân tích các nghĩa khác nhau của khái niệm 'lịch sử'.",
+            "explanation": "Sai do xác định nhầm nội dung tư liệu. Đoạn trích trình bày mục đích làm quốc sử, chức năng, nhiệm vụ và nguyên tắc nghị luận của Sử học, chứ không phân tích các nghĩa khác nhau của khái niệm 'lịch sử'.",
+            "citation_quote": "Vì sao mà làm quốc sử? Vì sử chủ yếu là để ghi chép sự việc... Cho nên làm sử là cốt để cho được như thế."
           }
-        ]
+        ],
+        "question_id": "ex_72f2cd15b1_q0042",
+        "topic": "Chủ đề 1: Lịch sử và Sử học (Chức năng và nhiệm vụ của Sử học)",
+        "difficulty": "thong_hieu",
+        "explain": "Đoạn trích từ 'Bài Tựa sách Đại Việt sử ký bản tục biên' của Phạm Công Trứ bàn trực tiếp về mục đích biên soạn quốc sử, qua đó làm nổi bật cả hai chức năng và nhiệm vụ cơ bản của Sử học: chức năng khoa học ('sử chủ yếu là để ghi chép sự việc') và chức năng xã hội / nhiệm vụ giáo dục, nêu gương, phục vụ trị nước ('người thiện biết có thể bắt chước, người ác biết có thể tự răn, quan hệ đến việc chính trị không phải là không nhiều').",
+        "explanation_general": "Đoạn trích từ 'Bài Tựa sách Đại Việt sử ký bản tục biên' của Phạm Công Trứ bàn trực tiếp về mục đích biên soạn quốc sử, qua đó làm nổi bật cả hai chức năng và nhiệm vụ cơ bản của Sử học: chức năng khoa học ('sử chủ yếu là để ghi chép sự việc') và chức năng xã hội / nhiệm vụ giáo dục, nêu gương, phục vụ trị nước ('người thiện biết có thể bắt chước, người ác biết có thể tự răn, quan hệ đến việc chính trị không phải là không nhiều').",
+        "visual_summary_md": "**Chức năng & nhiệm vụ của Sử học qua Bài Tựa của Phạm Công Trứ:**\n`Chức năng khoa học: Ghi chép sự việc một đời` + `Chức năng xã hội: Ca ngợi thịnh trị, lên án loạn tặc` -> `Nhiệm vụ: Nêu gương thiện, răn điều ác & Phục vụ việc chính trị quốc gia`",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề bài — Phạm Công Trứ, Bài Tựa sách Đại Việt sử ký bản tục biên (Đề minh họa Bộ GD&ĐT năm 2023)",
+            "verbatim_quote": "Vì sao mà làm quốc sử? Vì sử chủ yếu là để ghi chép sự việc... người thiện biết có thể bắt chước, người ác biết có thể tự răn, quan hệ đến việc chính trị không phải là không nhiều.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 (3 bộ SGK GDPT 2018: Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Chủ đề 1",
+            "verbatim_quote": "Chức năng của Sử học: Gồm chức năng khoa học (khôi phục hiện thực lịch sử thật chính xác, khách quan) và chức năng xã hội (giáo dục tư tưởng, tình cảm, đạo đức, lòng yêu nước và rút ra bài học kinh nghiệm). Nhiệm vụ của Sử học: Cung cấp tri thức khoa học và giáo dục, nêu gương.",
+            "confidence": 0.98
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
       },
       {
         "passage": "Đọc đoạn tư liệu sau đây:\nĐại cáo bình Ngô là bài cáo được viết bằng chữ Hán, do Nguyễn Trãi soạn thảo năm 1428, thay lời Lê Lợi để tuyên cáo về việc đã giành thắng lợi trong cuộc khởi nghĩa Lam Sơn, khẳng định nền độc lập của quốc gia Đại Việt. Văn bản này vừa có giá trị đặc biệt đối với Văn học, vừa giúp các nhà sử học tìm hiểu và trình bày lịch sử của cuộc khởi nghĩa Lam Sơn một cách sống động, chi tiết về thời gian, không gian, nhân vật và sự kiện.",
@@ -1606,7 +1721,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở mốc thời gian 'thế kỉ XVI'. Tư liệu nêu rõ 'Đại cáo bình Ngô' được Nguyễn Trãi soạn thảo vào năm 1428, tức là thuộc đầu thế kỉ XV (không phải thế kỉ XVI).",
             "explanation": "Sai ở mốc thời gian 'thế kỉ XVI'. Tư liệu nêu rõ 'Đại cáo bình Ngô' được Nguyễn Trãi soạn thảo vào năm 1428, tức là thuộc đầu thế kỉ XV (không phải thế kỉ XVI).",
-            "citation_quote": "Đại cáo bình Ngô là bài cáo được viết bằng chữ Hán, do Nguyễn Trãi soạn thảo năm 1428"
+            "citation_quote": "Đại cáo bình Ngô là bài cáo được viết bằng chữ Hán, do Nguyễn Trãi soạn thảo năm 1428",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -1615,7 +1731,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Văn bản khẳng định nền độc lập dân tộc và tư tưởng nhân nghĩa (giá trị tư tưởng), là kiệt tác văn chương (giá trị văn học), đồng thời ghi chép sống động nhân vật, sự kiện khởi nghĩa Lam Sơn (giá trị lịch sử).",
             "explanation": "Đúng. Văn bản khẳng định nền độc lập dân tộc và tư tưởng nhân nghĩa (giá trị tư tưởng), là kiệt tác văn chương (giá trị văn học), đồng thời ghi chép sống động nhân vật, sự kiện khởi nghĩa Lam Sơn (giá trị lịch sử).",
-            "citation_quote": "khẳng định nền độc lập của quốc gia Đại Việt. Văn bản này vừa có giá trị đặc biệt đối với văn học, vừa giúp các nhà sử học tìm hiểu và trình bày lịch sử của cuộc khởi nghĩa Lam Sơn"
+            "citation_quote": "khẳng định nền độc lập của quốc gia Đại Việt. Văn bản này vừa có giá trị đặc biệt đối với văn học, vừa giúp các nhà sử học tìm hiểu và trình bày lịch sử của cuộc khởi nghĩa Lam Sơn",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -1624,7 +1741,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối 'chỉ có thể'. Ngoài 'Đại cáo bình Ngô', lịch sử cuộc khởi nghĩa Lam Sơn còn được khôi phục qua nhiều sử liệu và di tích khác như 'Lam Sơn thực lục', 'Quân trung từ mệnh tập', 'Đại Việt sử ký toàn thư', văn bia Vĩnh Lăng, khu di tích Lam Kinh...",
             "explanation": "Sai ở từ khóa tuyệt đối 'chỉ có thể'. Ngoài 'Đại cáo bình Ngô', lịch sử cuộc khởi nghĩa Lam Sơn còn được khôi phục qua nhiều sử liệu và di tích khác như 'Lam Sơn thực lục', 'Quân trung từ mệnh tập', 'Đại Việt sử ký toàn thư', văn bia Vĩnh Lăng, khu di tích Lam Kinh...",
-            "citation_quote": "vừa giúp các nhà sử học tìm hiểu và trình bày lịch sử của cuộc khởi nghĩa Lam Sơn một cách sống động, chi tiết"
+            "citation_quote": "vừa giúp các nhà sử học tìm hiểu và trình bày lịch sử của cuộc khởi nghĩa Lam Sơn một cách sống động, chi tiết",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -1633,7 +1751,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Do mang giá trị đa diện, 'Đại cáo bình Ngô' là đối tượng nghiên cứu của nhiều ngành khoa học xã hội và nhân văn như Sử học, Văn học, Triết học - Lịch sử tư tưởng, Hán Nôm học và Khoa học quân sự.",
             "explanation": "Đúng. Do mang giá trị đa diện, 'Đại cáo bình Ngô' là đối tượng nghiên cứu của nhiều ngành khoa học xã hội và nhân văn như Sử học, Văn học, Triết học - Lịch sử tư tưởng, Hán Nôm học và Khoa học quân sự.",
-            "citation_quote": "Văn bản này vừa có giá trị đặc biệt đối với văn học, vừa giúp các nhà sử học tìm hiểu và trình bày lịch sử của cuộc khởi nghĩa Lam Sơn"
+            "citation_quote": "Văn bản này vừa có giá trị đặc biệt đối với văn học, vừa giúp các nhà sử học tìm hiểu và trình bày lịch sử của cuộc khởi nghĩa Lam Sơn",
+            "key": "d"
           }
         ],
         "question_id": "ex_6e36764072_q0047",
@@ -1669,7 +1788,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'Ngay từ khi xuất hiện, con người đã có nhận thức đúng đắn'. Tư liệu chỉ rõ nhận thức về đối tượng của Sử học chỉ xuất hiện từ khi con người biết ghi chép lịch sử (có chữ viết), và trong thời cổ - trung đại quan niệm này còn hạn chế, phiến diện khi chỉ tập trung vào vua, quan, triều đình.",
             "explanation": "Sai ở cụm từ 'Ngay từ khi xuất hiện, con người đã có nhận thức đúng đắn'. Tư liệu chỉ rõ nhận thức về đối tượng của Sử học chỉ xuất hiện từ khi con người biết ghi chép lịch sử (có chữ viết), và trong thời cổ - trung đại quan niệm này còn hạn chế, phiến diện khi chỉ tập trung vào vua, quan, triều đình.",
-            "citation_quote": "Nhận thức về đối tượng nghiên cứu của Sử học xuất hiện từ khi con người biết ghi chép về lịch sử. Nhưng trong xã hội có giai cấp, quan niệm về đối tượng của Sử học thường có sự khác biệt"
+            "citation_quote": "Nhận thức về đối tượng nghiên cứu của Sử học xuất hiện từ khi con người biết ghi chép về lịch sử. Nhưng trong xã hội có giai cấp, quan niệm về đối tượng của Sử học thường có sự khác biệt",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -1678,7 +1798,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu nêu rõ Sử học phương Đông thời cổ - trung đại chủ yếu ghi chép về hoạt động của vua, quan, triều đình mà ít chú ý đến đời sống và vai trò của quần chúng nhân dân.",
             "explanation": "Đúng. Tư liệu nêu rõ Sử học phương Đông thời cổ - trung đại chủ yếu ghi chép về hoạt động của vua, quan, triều đình mà ít chú ý đến đời sống và vai trò của quần chúng nhân dân.",
-            "citation_quote": "Sử học phương Đông thời cổ - trung đại chủ yếu ghi chép về hoạt động của vua, quan, triều đình,…"
+            "citation_quote": "Sử học phương Đông thời cổ - trung đại chủ yếu ghi chép về hoạt động của vua, quan, triều đình,…",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -1687,7 +1808,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Giữa thời kì cổ - trung đại (chỉ tập trung vào vương triều, tầng lớp thống trị) và thời kì cận - hiện đại (với sự ra đời của Sử học mác-xít đề cao vai trò quần chúng nhân dân và toàn bộ đời sống xã hội) có sự thay đổi căn bản về đối tượng nghiên cứu.",
             "explanation": "Đúng. Giữa thời kì cổ - trung đại (chỉ tập trung vào vương triều, tầng lớp thống trị) và thời kì cận - hiện đại (với sự ra đời của Sử học mác-xít đề cao vai trò quần chúng nhân dân và toàn bộ đời sống xã hội) có sự thay đổi căn bản về đối tượng nghiên cứu.",
-            "citation_quote": "Nhưng trong xã hội có giai cấp, quan niệm về đối tượng của Sử học thường có sự khác biệt"
+            "citation_quote": "Nhưng trong xã hội có giai cấp, quan niệm về đối tượng của Sử học thường có sự khác biệt",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -1696,7 +1818,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Theo quan điểm của Sử học mác-xít và chuẩn kiến thức SGK Lịch sử 10, lịch sử xã hội loài người là lịch sử của quần chúng nhân dân và các phương thức sản xuất kế tiếp nhau, tức đối tượng nghiên cứu của Sử học là toàn bộ những hoạt động của con người diễn ra trong quá khứ trên mọi lĩnh vực.",
             "explanation": "Đúng. Theo quan điểm của Sử học mác-xít và chuẩn kiến thức SGK Lịch sử 10, lịch sử xã hội loài người là lịch sử của quần chúng nhân dân và các phương thức sản xuất kế tiếp nhau, tức đối tượng nghiên cứu của Sử học là toàn bộ những hoạt động của con người diễn ra trong quá khứ trên mọi lĩnh vực.",
-            "citation_quote": "Sử học mác – xít cho rằng lịch sử xã hội loài người là lịch sử của quần chúng, lịch sử của những phương thức sản xuất kế tiếp nhau."
+            "citation_quote": "Sử học mác – xít cho rằng lịch sử xã hội loài người là lịch sử của quần chúng, lịch sử của những phương thức sản xuất kế tiếp nhau.",
+            "key": "d"
           }
         ],
         "question_id": "ex_72f2cd15b1_q0044",
@@ -1732,7 +1855,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do lệch đối tượng và nội dung phản ánh. Đoạn tư liệu kể lại việc Chủ tịch Hồ Chí Minh trao cuốn 'Việt Nam sử lược' cho 'các vị lãnh đạo cuộc kháng chiến đọc' nhằm tiếp thu chí khí và bài học đánh giặc giữ nước của cha ông, chứ không bàn về vị trí của 'bộ môn Lịch sử' (môn học nhà trường) trong giáo dục truyền thống cho nhân dân nói chung.",
             "explanation": "Sai do lệch đối tượng và nội dung phản ánh. Đoạn tư liệu kể lại việc Chủ tịch Hồ Chí Minh trao cuốn 'Việt Nam sử lược' cho 'các vị lãnh đạo cuộc kháng chiến đọc' nhằm tiếp thu chí khí và bài học đánh giặc giữ nước của cha ông, chứ không bàn về vị trí của 'bộ môn Lịch sử' (môn học nhà trường) trong giáo dục truyền thống cho nhân dân nói chung.",
-            "citation_quote": "Bác Hồ sai người đi tìm cuốn Việt Nam sử lược – khi đó là cuốn sách duy nhất biên soạn mạch lạc về lịch sử nước nhà để trao cho các vị lãnh đạo cuộc kháng chiến đọc."
+            "citation_quote": "Bác Hồ sai người đi tìm cuốn Việt Nam sử lược – khi đó là cuốn sách duy nhất biên soạn mạch lạc về lịch sử nước nhà để trao cho các vị lãnh đạo cuộc kháng chiến đọc.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -1741,7 +1865,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối 'chỉ có thể' và sai niên đại lịch sử. Cuốn 'Việt Nam sử lược' (Trần Trọng Kim, xuất bản lần đầu năm 1920) chỉ biên soạn lịch sử Việt Nam từ thời cổ đại đến đầu thời Pháp thuộc, nên hoàn toàn không thể khôi phục toàn bộ cuộc chiến đấu của nhân dân ta trong suốt thế kỉ XX.",
             "explanation": "Sai ở từ khóa tuyệt đối 'chỉ có thể' và sai niên đại lịch sử. Cuốn 'Việt Nam sử lược' (Trần Trọng Kim, xuất bản lần đầu năm 1920) chỉ biên soạn lịch sử Việt Nam từ thời cổ đại đến đầu thời Pháp thuộc, nên hoàn toàn không thể khôi phục toàn bộ cuộc chiến đấu của nhân dân ta trong suốt thế kỉ XX.",
-            "citation_quote": "nhiều bài học về cách đánh và cách thắng của ông cha chúng ta đem lại những tri thức rất bổ ích cho cuộc chiến đấu ở thế kỉ XX."
+            "citation_quote": "nhiều bài học về cách đánh và cách thắng của ông cha chúng ta đem lại những tri thức rất bổ ích cho cuộc chiến đấu ở thế kỉ XX.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -1750,7 +1875,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Việc đúc kết những bài học kinh nghiệm về 'cách đánh và cách thắng của ông cha chúng ta' để phục vụ cuộc chiến đấu chống thực dân ở thế kỉ XX chính là biểu hiện tiêu biểu cho chức năng xã hội của Sử học (phục vụ cuộc sống hiện tại).",
             "explanation": "Đúng. Việc đúc kết những bài học kinh nghiệm về 'cách đánh và cách thắng của ông cha chúng ta' để phục vụ cuộc chiến đấu chống thực dân ở thế kỉ XX chính là biểu hiện tiêu biểu cho chức năng xã hội của Sử học (phục vụ cuộc sống hiện tại).",
-            "citation_quote": "Không chỉ chí khí của người xưa mà nhiều bài học về cách đánh và cách thắng của ông cha chúng ta đem lại những tri thức rất bổ ích cho cuộc chiến đấu ở thế kỉ XX."
+            "citation_quote": "Không chỉ chí khí của người xưa mà nhiều bài học về cách đánh và cách thắng của ông cha chúng ta đem lại những tri thức rất bổ ích cho cuộc chiến đấu ở thế kỉ XX.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -1759,7 +1885,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do đánh tráo hai chức năng của Sử học. Cụm từ 'biên soạn mạch lạc về lịch sử nước nhà' phản ánh chức năng khoa học (khôi phục, trình bày hệ thống hiện thực quá khứ), còn chức năng xã hội là truyền thụ chí khí yêu nước và cung cấp bài học kinh nghiệm đánh giặc giữ nước.",
             "explanation": "Sai do đánh tráo hai chức năng của Sử học. Cụm từ 'biên soạn mạch lạc về lịch sử nước nhà' phản ánh chức năng khoa học (khôi phục, trình bày hệ thống hiện thực quá khứ), còn chức năng xã hội là truyền thụ chí khí yêu nước và cung cấp bài học kinh nghiệm đánh giặc giữ nước.",
-            "citation_quote": "khi đó là cuốn sách duy nhất biên soạn mạch lạc về lịch sử nước nhà... đem lại những tri thức rất bổ ích cho cuộc chiến đấu ở thế kỉ XX"
+            "citation_quote": "khi đó là cuốn sách duy nhất biên soạn mạch lạc về lịch sử nước nhà... đem lại những tri thức rất bổ ích cho cuộc chiến đấu ở thế kỉ XX",
+            "key": "d"
           }
         ],
         "question_id": "ex_72f2cd15b1_q0045",
@@ -1795,7 +1922,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Trong Tư liệu 1, vế 'Sử để ghi việc' phản ánh chức năng khoa học (khôi phục lại sự thật quá khứ), còn vế 'việc hay hoặc dở đều dùng làm gương răn cho đời sau' phản ánh chức năng xã hội (giáo dục, răn dạy, rút bài học kinh nghiệm).",
             "explanation": "Đúng. Trong Tư liệu 1, vế 'Sử để ghi việc' phản ánh chức năng khoa học (khôi phục lại sự thật quá khứ), còn vế 'việc hay hoặc dở đều dùng làm gương răn cho đời sau' phản ánh chức năng xã hội (giáo dục, răn dạy, rút bài học kinh nghiệm).",
-            "citation_quote": "Sử để ghi việc, mà việc hay hoặc dở đều dùng làm gương răn cho đời sau"
+            "citation_quote": "Sử để ghi việc, mà việc hay hoặc dở đều dùng làm gương răn cho đời sau",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -1804,7 +1932,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'nhiệm vụ cung cấp tri thức khoa học'. Vế 'việc hay hoặc dở đều dùng làm gương răn cho đời sau' phản ánh nhiệm vụ giáo dục, nêu gương (hướng con người tới giá trị tốt đẹp) chứ không phải nhiệm vụ cung cấp tri thức khoa học.",
             "explanation": "Sai ở cụm từ 'nhiệm vụ cung cấp tri thức khoa học'. Vế 'việc hay hoặc dở đều dùng làm gương răn cho đời sau' phản ánh nhiệm vụ giáo dục, nêu gương (hướng con người tới giá trị tốt đẹp) chứ không phải nhiệm vụ cung cấp tri thức khoa học.",
-            "citation_quote": "việc hay hoặc dở đều dùng làm gương răn cho đời sau"
+            "citation_quote": "việc hay hoặc dở đều dùng làm gương răn cho đời sau",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -1813,7 +1942,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cách dùng từ làm giảm nhẹ mức độ ('khuyến khích... nên') và đánh tráo hoạt động ('nghiên cứu'). Ở Tư liệu 2, Chủ tịch Hồ Chí Minh dùng từ 'phải' ('Dân ta phải biết sử ta') để khẳng định bổn phận, trách nhiệm thiết yếu bắt buộc của mọi người dân cần biết và hiểu tường tận cội nguồn dân tộc, chứ không đơn thuần 'khuyến khích nên' hay đòi hỏi toàn dân làm công tác 'nghiên cứu' chuyên môn của nhà sử học.",
             "explanation": "Sai ở cách dùng từ làm giảm nhẹ mức độ ('khuyến khích... nên') và đánh tráo hoạt động ('nghiên cứu'). Ở Tư liệu 2, Chủ tịch Hồ Chí Minh dùng từ 'phải' ('Dân ta phải biết sử ta') để khẳng định bổn phận, trách nhiệm thiết yếu bắt buộc của mọi người dân cần biết và hiểu tường tận cội nguồn dân tộc, chứ không đơn thuần 'khuyến khích nên' hay đòi hỏi toàn dân làm công tác 'nghiên cứu' chuyên môn của nhà sử học.",
-            "citation_quote": "Dân ta phải biết sử ta / Cho tường gốc tích nước nhà Việt Nam"
+            "citation_quote": "Dân ta phải biết sử ta / Cho tường gốc tích nước nhà Việt Nam",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -1822,7 +1952,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Dù ra đời ở hai thời đại khác nhau, cả hai đoạn tư liệu đều khẳng định giá trị to lớn và tầm quan trọng không thể thiếu của tri thức lịch sử trong việc giữ gìn cội nguồn, đúc kết bài học trị nước và bồi đắp ý thức dân tộc.",
             "explanation": "Đúng. Dù ra đời ở hai thời đại khác nhau, cả hai đoạn tư liệu đều khẳng định giá trị to lớn và tầm quan trọng không thể thiếu của tri thức lịch sử trong việc giữ gìn cội nguồn, đúc kết bài học trị nước và bồi đắp ý thức dân tộc.",
-            "citation_quote": "Sử để ghi việc, mà việc hay hoặc dở đều dùng làm gương răn cho đời sau... Dân ta phải biết sử ta / Cho tường gốc tích nước nhà Việt Nam"
+            "citation_quote": "Sử để ghi việc, mà việc hay hoặc dở đều dùng làm gương răn cho đời sau... Dân ta phải biết sử ta / Cho tường gốc tích nước nhà Việt Nam",
+            "key": "d"
           }
         ],
         "question_id": "ex_72f2cd15b1_q0046",
@@ -1858,7 +1989,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Cả bốn anh em quan chép sử nước Tề là Thái sử Bá, Trọng, Thúc và Quý đều có hành động thống nhất, giống hệt nhau là kiên quyết chép đúng câu 'Thôi Trữ giết vua Quang' vào thẻ sách.",
             "explanation": "Đúng. Cả bốn anh em quan chép sử nước Tề là Thái sử Bá, Trọng, Thúc và Quý đều có hành động thống nhất, giống hệt nhau là kiên quyết chép đúng câu 'Thôi Trữ giết vua Quang' vào thẻ sách.",
-            "citation_quote": "Trọng và Thúc được gọi đến và cũng chép vào sách sử câu chữ đúng như người anh đã viết... Còn lại Quý cũng cầm lấy thẻ sách viết đúng như câu của ba người anh."
+            "citation_quote": "Trọng và Thúc được gọi đến và cũng chép vào sách sử câu chữ đúng như người anh đã viết... Còn lại Quý cũng cầm lấy thẻ sách viết đúng như câu của ba người anh.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -1867,7 +1999,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'có thể được vận dụng linh hoạt cho từng tình huống'. Câu chuyện chứng minh nguyên tắc trung thực, khách quan trong ghi chép lịch sử là nguyên tắc tối thượng, tuyệt đối không được thỏa hiệp, bóp méo hay thay đổi linh hoạt trước sức ép quyền lực hay hiểm nguy tính mạng.",
             "explanation": "Sai ở cụm từ 'có thể được vận dụng linh hoạt cho từng tình huống'. Câu chuyện chứng minh nguyên tắc trung thực, khách quan trong ghi chép lịch sử là nguyên tắc tối thượng, tuyệt đối không được thỏa hiệp, bóp méo hay thay đổi linh hoạt trước sức ép quyền lực hay hiểm nguy tính mạng.",
-            "citation_quote": "Viết đúng sự thật là chức trách của quan chép sử. Nếu vì cầu sống mà làm chuyện sai trái, vậy thần thà chết còn hơn!"
+            "citation_quote": "Viết đúng sự thật là chức trách của quan chép sử. Nếu vì cầu sống mà làm chuyện sai trái, vậy thần thà chết còn hơn!",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -1876,7 +2009,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'khác với'. Cả bốn người Thái sử Bá, Trọng, Thúc và Quý đều tuân thủ chung một nguyên tắc duy nhất là tôn trọng sự thật khách quan và trung thực tuyệt đối khi chép sử.",
             "explanation": "Sai ở cụm từ 'khác với'. Cả bốn người Thái sử Bá, Trọng, Thúc và Quý đều tuân thủ chung một nguyên tắc duy nhất là tôn trọng sự thật khách quan và trung thực tuyệt đối khi chép sử.",
-            "citation_quote": "Còn lại Quý cũng cầm lấy thẻ sách viết đúng như câu của ba người anh."
+            "citation_quote": "Còn lại Quý cũng cầm lấy thẻ sách viết đúng như câu của ba người anh.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -1885,7 +2019,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tấm gương hi sinh bảo vệ sự thật lịch sử của các quan Thái sử nước Tề có giá trị giáo dục đạo đức nghề nghiệp và nêu gương lớn lao đối với những người nghiên cứu, biên soạn lịch sử ngày nay.",
             "explanation": "Đúng. Tấm gương hi sinh bảo vệ sự thật lịch sử của các quan Thái sử nước Tề có giá trị giáo dục đạo đức nghề nghiệp và nêu gương lớn lao đối với những người nghiên cứu, biên soạn lịch sử ngày nay.",
-            "citation_quote": "Nguyên tắc cơ bản của Sử học: Khách quan, trung thực, nhân văn và tiến bộ (tiêu biểu qua điển tích 'Thôi Trữ giết vua' trong Xuân Thu tam truyện)."
+            "citation_quote": "Nguyên tắc cơ bản của Sử học: Khách quan, trung thực, nhân văn và tiến bộ (tiêu biểu qua điển tích 'Thôi Trữ giết vua' trong Xuân Thu tam truyện).",
+            "key": "d"
           }
         ],
         "question_id": "ex_72f2cd15b1_q0047",
@@ -2250,7 +2385,41 @@ window.GRADE10_ARCHIVE_EXAMS = [
           "Sử học trực tiếp quyết định chính sách bảo tồn, phát huy di sản."
         ],
         "ans": 3,
-        "answer": 3
+        "answer": 3,
+        "opts": [
+          "Sử học nghiên cứu quá trình hình thành, phát triển của di sản.",
+          "Sử học giúp xác định đúng vị trí, vai trò và ý nghĩa của di sản.",
+          "Sử học cung cấp thông tin phục vụ việc bảo tồn, phát huy di sản.",
+          "Sử học trực tiếp quyết định chính sách bảo tồn, phát huy di sản."
+        ],
+        "correct_answer": "D",
+        "question_id": "ex_d4597673b8_q0009",
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "thong_hieu",
+        "explain": "Đối với công tác bảo tồn và phát huy giá trị di sản, Sử học giữ vai trò nghiên cứu quá trình hình thành, phát triển của di sản, xác định đúng vị trí, ý nghĩa của di sản và cung cấp luận cứ thông tin khoa học. Tuy nhiên, việc trực tiếp ban hành, quyết định chính sách bảo tồn di sản thuộc thẩm quyền quản lý nhà nước của Quốc hội, Chính phủ và chính quyền các cấp chứ không do ngành Sử học trực tiếp quyết định. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Đối với công tác bảo tồn và phát huy giá trị di sản, Sử học giữ vai trò nghiên cứu quá trình hình thành, phát triển của di sản, xác định đúng vị trí, ý nghĩa của di sản và cung cấp luận cứ thông tin khoa học. Tuy nhiên, việc trực tiếp ban hành, quyết định chính sách bảo tồn di sản thuộc thẩm quyền quản lý nhà nước của Quốc hội, Chính phủ và chính quyền các cấp chứ không do ngành Sử học trực tiếp quyết định. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai (vì là vai trò đúng của Sử học). Sử học nghiên cứu cội nguồn, tiến trình hình thành và biến đổi của di sản qua các thời kỳ.",
+          "B": "Sai (vì là vai trò đúng của Sử học). Kết quả nghiên cứu lịch sử giúp định vị chính xác tầm vóc, vai trò và ý nghĩa của di sản.",
+          "C": "Sai (vì là vai trò đúng của Sử học). Sử học cung cấp hồ sơ tư liệu xác thực phục vụ trùng tu, bảo tồn và thuyết minh phát huy giá trị di sản.",
+          "D": "Đúng (vì không phải vai trò của Sử học). Sử học chỉ tư vấn, cung cấp cơ sở khoa học; quyền trực tiếp quyết định chính sách thuộc về các cơ quan quản lý nhà nước."
+        },
+        "visual_summary_md": "| Chủ thể | Chức năng đối với di sản |\n| :--- | :--- |\n| **Ngành Sử học** | Nghiên cứu quá trình hình thành, xác định giá trị, cung cấp cơ sở khoa học |\n| **Cơ quan Nhà nước** | Trực tiếp ban hành pháp luật và quyết định chính sách bảo tồn, phát huy di sản |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018, Chủ đề 2: Vai trò của Sử học",
+            "verbatim_quote": "Bảo tồn di sản phải đảm bảo tính nguyên trạng, giá trị xác thực lịch sử; Sử học là cơ sở khoa học xác định giá trị di sản để lập hồ sơ công nhận và khai thác bền vững.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Cánh diều, tr. 14 (Tư liệu chuẩn #8)",
+            "verbatim_quote": "Ngày 13 – 7 – 2021, Chính phủ I – ta – li – a ra lệnh cấm các tàu du lịch lớn vào trung tâm thành phố Vơ – ni – dơ để bảo tồn hệ sinh thái và di sản vùng đầm phá này.",
+            "confidence": 0.98
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
       },
       {
         "q": "Điều cốt lõi trong hoạt động bảo tồn di sản văn hóa là phải đảm bảo tính",
@@ -2887,7 +3056,41 @@ window.GRADE10_ARCHIVE_EXAMS = [
           "Là yếu tố quyết định duy nhất sự phát triển du lịch."
         ],
         "ans": 3,
-        "answer": 3
+        "answer": 3,
+        "opts": [
+          "Là di sản, tài nguyên quý giá để phát triển du lịch.",
+          "Tạo sức hấp dẫn to lớn để thu hút khách du lịch.",
+          "Giúp con người hưởng thụ giá trị của di sản văn hóa.",
+          "Là yếu tố quyết định duy nhất sự phát triển du lịch."
+        ],
+        "correct_answer": "D",
+        "question_id": "ex_d4597673b8_q0027",
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "thong_hieu",
+        "explain": "Lịch sử - văn hóa đóng vai trò rất lớn đối với du lịch: là nguồn di sản, tài nguyên quý giá để phát triển du lịch, tạo sức hấp dẫn thu hút du khách và đáp ứng nhu cầu hưởng thụ giá trị văn hóa tinh thần của con người. Tuy nhiên, nhận định lịch sử - văn hóa là 'yếu tố quyết định duy nhất' sự phát triển du lịch là sai, bởi du lịch còn phụ thuộc vào tài nguyên thiên nhiên, cơ sở hạ tầng giao thông - lưu trú, chất lượng dịch vụ, môi trường an ninh và chính sách quảng bá. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Lịch sử - văn hóa đóng vai trò rất lớn đối với du lịch: là nguồn di sản, tài nguyên quý giá để phát triển du lịch, tạo sức hấp dẫn thu hút du khách và đáp ứng nhu cầu hưởng thụ giá trị văn hóa tinh thần của con người. Tuy nhiên, nhận định lịch sử - văn hóa là 'yếu tố quyết định duy nhất' sự phát triển du lịch là sai, bởi du lịch còn phụ thuộc vào tài nguyên thiên nhiên, cơ sở hạ tầng giao thông - lưu trú, chất lượng dịch vụ, môi trường an ninh và chính sách quảng bá. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai (vì phản ánh đúng vai trò). Di tích lịch sử - văn hóa là tài nguyên du lịch nhân văn quý giá để xây dựng các tuyến, điểm du lịch.",
+          "B": "Sai (vì phản ánh đúng vai trò). Chiều sâu lịch sử và nét độc đáo văn hóa tạo sức hấp dẫn mạnh mẽ thu hút du khách trong và ngoài nước.",
+          "C": "Sai (vì phản ánh đúng vai trò). Thông qua du lịch văn hóa, du khách được tìm hiểu, trải nghiệm và hưởng thụ các giá trị tinh hoa của di sản.",
+          "D": "Đúng (vì phản ánh không đúng vai trò). Từ khóa bẫy 'quyết định duy nhất' là sai lầm tuyệt đối hóa, bỏ qua vai trò của tài nguyên tự nhiên, hạ tầng và dịch vụ du lịch."
+        },
+        "visual_summary_md": "`Các yếu tố phát triển Du lịch` = `Tài nguyên Lịch sử - Văn hóa` + `Tài nguyên Thiên nhiên` + `Hạ tầng, Dịch vụ & Chính sách` -> **Loại trừ bẫy \"yếu tố quyết định duy nhất\"**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Cánh diều, tr. 15 (Tư liệu chuẩn #9)",
+            "verbatim_quote": "Việt Nam được bầu chọn là “Điểm đến hàng đầu châu Á về di sản, ẩm thực và văn hóa” (2020) và “Điểm đến du lịch bền vững hàng đầu châu Á” (2021) là nhờ có hệ thống di tích lịch sử - văn hóa, di sản văn hóa và di sản thiên nhiên đa dạng phân bố trên khắp cả nước",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018, Chủ đề 2: Vai trò của Sử học",
+            "verbatim_quote": "Mối quan hệ giữa Sử học, Di sản và Du lịch: Di sản văn hóa - lịch sử là tài nguyên cốt lõi tạo sức hấp dẫn cho du lịch văn hóa; ngược lại, phát triển du lịch bền vững tạo nguồn lực tài chính, quảng bá hình ảnh đất nước và thúc đẩy bảo tồn di sản.",
+            "confidence": 0.98
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
       },
       {
         "q": "Sự phát triển của du lịch có ý nghĩa nào sau đây đối với công tác bảo tồn di tích lịch sử - văn hóa?",
@@ -3021,7 +3224,41 @@ window.GRADE10_ARCHIVE_EXAMS = [
           "Làm mới hoàn toàn các di sản văn hóa bị xuống cấp."
         ],
         "ans": 3,
-        "answer": 3
+        "answer": 3,
+        "opts": [
+          "Tăng cường tuyên truyền, phổ biến, giáo dục pháp luật.",
+          "Nâng cao hiệu quả quản lý nhà nước về di sản văn hóa.",
+          "Phát huy vai trò của cộng đồng trong bảo tồn di sản.",
+          "Làm mới hoàn toàn các di sản văn hóa bị xuống cấp."
+        ],
+        "correct_answer": "D",
+        "question_id": "ex_d4597673b8_q0031",
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "thong_hieu",
+        "explain": "Để bảo tồn và phát huy hiệu quả giá trị di sản văn hóa, cần kết hợp đồng bộ các biện pháp như tuyên truyền, phổ biến pháp luật về di sản, nâng cao hiệu quả quản lý nhà nước, đầu tư nghiên cứu khoa học và phát huy vai trò chủ thể của cộng đồng. Ngược lại, 'làm mới hoàn toàn các di sản văn hóa bị xuống cấp' là hành động sai trái vì vi phạm nguyên tắc cốt lõi bảo vệ tính nguyên trạng và xóa bỏ yếu tố gốc lịch sử của di sản. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Để bảo tồn và phát huy hiệu quả giá trị di sản văn hóa, cần kết hợp đồng bộ các biện pháp như tuyên truyền, phổ biến pháp luật về di sản, nâng cao hiệu quả quản lý nhà nước, đầu tư nghiên cứu khoa học và phát huy vai trò chủ thể của cộng đồng. Ngược lại, 'làm mới hoàn toàn các di sản văn hóa bị xuống cấp' là hành động sai trái vì vi phạm nguyên tắc cốt lõi bảo vệ tính nguyên trạng và xóa bỏ yếu tố gốc lịch sử của di sản. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai (vì là biện pháp đúng). Tuyên truyền, giáo dục pháp luật về di sản văn hóa giúp nâng cao nhận thức và ngăn ngừa hành vi xâm hại di sản.",
+          "B": "Sai (vì là biện pháp đúng). Nâng cao hiệu lực quản lý nhà nước giúp quy hoạch, thanh tra và bảo vệ di sản một cách bài bản, bền vững.",
+          "C": "Sai (vì là biện pháp đúng). Cộng đồng địa phương là chủ thể trực tiếp sáng tạo, thực hành và gìn giữ di sản hằng ngày.",
+          "D": "Đúng (vì không phải là biện pháp bảo tồn). Khi di sản xuống cấp phải trùng tu khoa học trên cơ sở giữ tối đa yếu tố gốc; làm mới hoàn toàn sẽ phá hủy giá trị lịch sử của di sản."
+        },
+        "visual_summary_md": "`Biện pháp bảo tồn & phát huy di sản` = `Giáo dục pháp luật` + `Quản lý nhà nước` + `Vai trò cộng đồng` + `Tu bổ giữ nguyên trạng` != **Làm mới hoàn toàn di sản (Sai nguyên tắc)**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018, Chủ đề 2: Vai trò của Sử học",
+            "verbatim_quote": "Bảo tồn di sản phải đảm bảo tính nguyên trạng, giá trị xác thực lịch sử; Sử học là cơ sở khoa học xác định giá trị di sản để lập hồ sơ công nhận và khai thác bền vững.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Kết nối tri thức với cuộc sống, tr. 20 (Tư liệu chuẩn #12)",
+            "verbatim_quote": "Nhu cầu tham quan, tìm hiểu, trải nghiệm của du khách thôi thúc các cấp chính quyền và nhân dân quan tâm hơn đến việc giữ gìn, bảo tồn, phục dựng và phát huy những giá trị của di tích, di sản.",
+            "confidence": 0.98
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
       },
       {
         "q": "Câu điền khuyết · Chỗ trống (1): Yếu tố hàng đầu của (1) chính là sức hấp dẫn của (2), bao gồm các yếu tố về (3), văn hoá truyền thống, (4), tín ngưỡng, (5), giải trí, sản phẩm thủ công mĩ nghệ,…",
@@ -3029,11 +3266,33 @@ window.GRADE10_ARCHIVE_EXAMS = [
           "địa danh",
           "tôn giáo",
           "ẩm thực",
-          "sản phẩm du lịch",
-          "lịch sử"
+          "sản phẩm du lịch"
         ],
         "ans": 3,
-        "answer": 3
+        "answer": 3,
+        "opts": [
+          "địa danh",
+          "tôn giáo",
+          "ẩm thực",
+          "sản phẩm du lịch"
+        ],
+        "correct_answer": "D",
+        "explain": "Trong đoạn văn nói về mối quan hệ giữa di sản lịch sử - văn hóa và du lịch, cụm từ 'Yếu tố hàng đầu của (1)' chỉ 'sản phẩm du lịch' — đối tượng cốt lõi đáp ứng nhu cầu trải nghiệm của du khách. Vì vậy, đáp án đúng cho chỗ trống (1) là D.",
+        "explanation_general": "Trong đoạn văn nói về mối quan hệ giữa di sản lịch sử - văn hóa và du lịch, cụm từ 'Yếu tố hàng đầu của (1)' chỉ 'sản phẩm du lịch' — đối tượng cốt lõi đáp ứng nhu cầu trải nghiệm của du khách. Vì vậy, đáp án đúng cho chỗ trống (1) là D.",
+        "option_explanations": {
+          "A": "Sai. 'Địa danh' chỉ tên gọi địa lí cụ thể, không phải danh từ khái quát đứng sau 'Yếu tố hàng đầu của...' bao trùm toàn bộ cấu thành sức hấp dẫn du lịch.",
+          "B": "Sai. 'Tôn giáo' là một thành tố văn hóa tinh thần bên trong sức hấp dẫn, không phải khái niệm bao trùm ở vị trí (1).",
+          "C": "Sai. 'Ẩm thực' là một yếu tố cụ thể trong chuỗi liệt kê 'bao gồm các yếu tố về...'.",
+          "D": "Đúng. Yếu tố hàng đầu của 'sản phẩm du lịch' chính là sức hấp dẫn của các tài nguyên lịch sử, văn hóa truyền thống và trải nghiệm địa phương."
+        },
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Lich_Su_10_Tong_Hop_3_Bo_Sach.md — Chủ đề 2: Mối quan hệ giữa Sử học, Di sản và Du lịch",
+            "verbatim_quote": "Di sản văn hóa - lịch sử là tài nguyên cốt lõi tạo sức hấp dẫn cho du lịch văn hóa; ngược lại, phát triển du lịch bền vững tạo nguồn lực tài chính, quảng bá hình ảnh đất nước và thúc đẩy bảo tồn di sản.",
+            "confidence": 0.97
+          }
+        ]
       },
       {
         "q": "Câu điền khuyết · Chỗ trống (2): Yếu tố hàng đầu của (1) chính là sức hấp dẫn của (2), bao gồm các yếu tố về (3), văn hoá truyền thống, (4), tín ngưỡng, (5), giải trí, sản phẩm thủ công mĩ nghệ,…",
@@ -3041,11 +3300,33 @@ window.GRADE10_ARCHIVE_EXAMS = [
           "địa danh",
           "tôn giáo",
           "ẩm thực",
-          "sản phẩm du lịch",
-          "lịch sử"
+          "sản phẩm du lịch"
         ],
         "ans": 0,
-        "answer": 0
+        "answer": 0,
+        "opts": [
+          "địa danh",
+          "tôn giáo",
+          "ẩm thực",
+          "sản phẩm du lịch"
+        ],
+        "correct_answer": "A",
+        "explain": "Cụm từ 'sức hấp dẫn của (2), bao gồm các yếu tố về (3), văn hóa truyền thống, (4), tín ngưỡng, (5), giải trí...' mô tả sức hút từ các 'địa danh' (điểm đến du lịch cụ thể) nơi hội tụ các giá trị lịch sử - văn hóa. Vì vậy, chỗ trống (2) là A ('địa danh').",
+        "explanation_general": "Cụm từ 'sức hấp dẫn của (2), bao gồm các yếu tố về (3), văn hóa truyền thống, (4), tín ngưỡng, (5), giải trí...' mô tả sức hút từ các 'địa danh' (điểm đến du lịch cụ thể) nơi hội tụ các giá trị lịch sử - văn hóa. Vì vậy, chỗ trống (2) là A ('địa danh').",
+        "option_explanations": {
+          "A": "Đúng. 'Sức hấp dẫn của địa danh' được cấu thành từ các yếu tố lịch sử, văn hóa truyền thống, tôn giáo, tín ngưỡng, ẩm thực, giải trí và sản phẩm thủ công mĩ nghệ.",
+          "B": "Sai. 'Tôn giáo' đi liền với cặp 'tín ngưỡng' ở vị trí (4).",
+          "C": "Sai. 'Ẩm thực' là một yếu tố trải nghiệm nằm trong danh sách liệt kê ở vị trí (5).",
+          "D": "Sai. 'Sản phẩm du lịch' đã được điền ở vị trí (1) ngay trước đó."
+        },
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Ngữ liệu câu điền khuyết — Chủ đề 2: Vai trò của Sử học đối với du lịch",
+            "verbatim_quote": "Yếu tố hàng đầu của (1) chính là sức hấp dẫn của (2), bao gồm các yếu tố về (3), văn hoá truyền thống, (4), tín ngưỡng, (5), giải trí, sản phẩm thủ công mĩ nghệ,…",
+            "confidence": 0.97
+          }
+        ]
       },
       {
         "q": "Câu điền khuyết · Chỗ trống (3): Yếu tố hàng đầu của (1) chính là sức hấp dẫn của (2), bao gồm các yếu tố về (3), văn hoá truyền thống, (4), tín ngưỡng, (5), giải trí, sản phẩm thủ công mĩ nghệ,…",
@@ -3053,11 +3334,33 @@ window.GRADE10_ARCHIVE_EXAMS = [
           "địa danh",
           "tôn giáo",
           "ẩm thực",
-          "sản phẩm du lịch",
           "lịch sử"
         ],
-        "ans": 4,
-        "answer": 4
+        "ans": 3,
+        "answer": 3,
+        "opts": [
+          "địa danh",
+          "tôn giáo",
+          "ẩm thực",
+          "lịch sử"
+        ],
+        "correct_answer": "D",
+        "explain": "Đứng đầu danh sách liệt kê các yếu tố tạo nên sức hấp dẫn của địa danh bên cạnh 'văn hóa truyền thống' là yếu tố 'lịch sử' — nền tảng giá trị di tích, sự kiện quá khứ gắn với vùng đất đó. Sau khi chuẩn hóa bộ 4 phương án (loại từ 'sản phẩm du lịch' đã dùng ở câu 1), đáp án đúng cho chỗ trống (3) là D ('lịch sử').",
+        "explanation_general": "Đứng đầu danh sách liệt kê các yếu tố tạo nên sức hấp dẫn của địa danh bên cạnh 'văn hóa truyền thống' là yếu tố 'lịch sử' — nền tảng giá trị di tích, sự kiện quá khứ gắn với vùng đất đó. Sau khi chuẩn hóa bộ 4 phương án (loại từ 'sản phẩm du lịch' đã dùng ở câu 1), đáp án đúng cho chỗ trống (3) là D ('lịch sử').",
+        "option_explanations": {
+          "A": "Sai. 'Địa danh' đứng ở vị trí (2) chỉ điểm đến chứa đựng các yếu tố liệt kê.",
+          "B": "Sai. 'Tôn giáo' phù hợp với vị trí (4) đứng ngay trước 'tín ngưỡng'.",
+          "C": "Sai. 'Ẩm thực' phù hợp với vị trí (5) gắn với sinh hoạt văn hóa - giải trí.",
+          "D": "Đúng. 'Lịch sử' và 'văn hóa truyền thống' là cặp yếu tố nền tảng đầu tiên tạo nên sức hấp dẫn đặc trưng của di sản và địa danh du lịch."
+        },
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Lich_Su_10_Tong_Hop_3_Bo_Sach.md — Chủ đề 2: Vai trò của Sử học với du lịch",
+            "verbatim_quote": "Di sản văn hóa - lịch sử là tài nguyên cốt lõi tạo sức hấp dẫn cho du lịch văn hóa",
+            "confidence": 0.97
+          }
+        ]
       },
       {
         "q": "Câu điền khuyết · Chỗ trống (4): Yếu tố hàng đầu của (1) chính là sức hấp dẫn của (2), bao gồm các yếu tố về (3), văn hoá truyền thống, (4), tín ngưỡng, (5), giải trí, sản phẩm thủ công mĩ nghệ,…",
@@ -3065,11 +3368,33 @@ window.GRADE10_ARCHIVE_EXAMS = [
           "địa danh",
           "tôn giáo",
           "ẩm thực",
-          "sản phẩm du lịch",
           "lịch sử"
         ],
         "ans": 1,
-        "answer": 1
+        "answer": 1,
+        "opts": [
+          "địa danh",
+          "tôn giáo",
+          "ẩm thực",
+          "lịch sử"
+        ],
+        "correct_answer": "B",
+        "explain": "Trong cụm liệt kê '..., (4), tín ngưỡng, ...', thuật ngữ đi cặp song hành trực tiếp với 'tín ngưỡng' về đời sống tâm linh là 'tôn giáo'. Vì vậy, đáp án đúng cho chỗ trống (4) là B ('tôn giáo').",
+        "explanation_general": "Trong cụm liệt kê '..., (4), tín ngưỡng, ...', thuật ngữ đi cặp song hành trực tiếp với 'tín ngưỡng' về đời sống tâm linh là 'tôn giáo'. Vì vậy, đáp án đúng cho chỗ trống (4) là B ('tôn giáo').",
+        "option_explanations": {
+          "A": "Sai. 'Địa danh' là từ điền vào chỗ trống (2).",
+          "B": "Đúng. 'Tôn giáo' kết hợp với 'tín ngưỡng' tạo thành cặp yếu tố văn hóa tinh thần thu hút du lịch tâm linh và khám phá di sản.",
+          "C": "Sai. 'Ẩm thực' thuộc về trải nghiệm ăn uống đặc sản ở chỗ trống (5).",
+          "D": "Sai. 'Lịch sử' đã đứng ở vị trí (3) cạnh 'văn hóa truyền thống'."
+        },
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Ngữ liệu câu điền khuyết — Chủ đề 2: Vai trò của Sử học đối với du lịch",
+            "verbatim_quote": "bao gồm các yếu tố về (3), văn hoá truyền thống, (4), tín ngưỡng, (5), giải trí, sản phẩm thủ công mĩ nghệ,…",
+            "confidence": 0.97
+          }
+        ]
       },
       {
         "q": "Câu điền khuyết · Chỗ trống (5): Yếu tố hàng đầu của (1) chính là sức hấp dẫn của (2), bao gồm các yếu tố về (3), văn hoá truyền thống, (4), tín ngưỡng, (5), giải trí, sản phẩm thủ công mĩ nghệ,…",
@@ -3077,11 +3402,33 @@ window.GRADE10_ARCHIVE_EXAMS = [
           "địa danh",
           "tôn giáo",
           "ẩm thực",
-          "sản phẩm du lịch",
           "lịch sử"
         ],
         "ans": 2,
-        "answer": 2
+        "answer": 2,
+        "opts": [
+          "địa danh",
+          "tôn giáo",
+          "ẩm thực",
+          "lịch sử"
+        ],
+        "correct_answer": "C",
+        "explain": "Ở cuối chuỗi liệt kê '(5), giải trí, sản phẩm thủ công mĩ nghệ,…', yếu tố văn hóa vật chất gắn với trải nghiệm thưởng thức đặc sản địa phương bên cạnh giải trí và thủ công mĩ nghệ là 'ẩm thực'. Vì vậy, đáp án đúng cho chỗ trống (5) là C.",
+        "explanation_general": "Ở cuối chuỗi liệt kê '(5), giải trí, sản phẩm thủ công mĩ nghệ,…', yếu tố văn hóa vật chất gắn với trải nghiệm thưởng thức đặc sản địa phương bên cạnh giải trí và thủ công mĩ nghệ là 'ẩm thực'. Vì vậy, đáp án đúng cho chỗ trống (5) là C.",
+        "option_explanations": {
+          "A": "Sai. 'Địa danh' là danh từ chỉ địa điểm ở chỗ trống (2).",
+          "B": "Sai. 'Tôn giáo' đi cặp với 'tín ngưỡng' ở chỗ trống (4).",
+          "C": "Đúng. 'Ẩm thực' là một trong những yếu tố trải nghiệm hấp dẫn nhất đối với du khách bên cạnh giải trí và thủ công mĩ nghệ.",
+          "D": "Sai. 'Lịch sử' nằm ở vị trí (3) cùng với 'văn hóa truyền thống'."
+        },
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Ngữ liệu câu điền khuyết — Chủ đề 2: Vai trò của Sử học đối với du lịch",
+            "verbatim_quote": "tín ngưỡng, (5), giải trí, sản phẩm thủ công mĩ nghệ,…",
+            "confidence": 0.97
+          }
+        ]
       }
     ],
     "part2": [
@@ -3096,7 +3443,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định Dân ca Quan họ đã được UNESCO ghi danh là Di sản Văn hóa phi vật thể đại diện của nhân loại vào năm 2009.",
             "explanation": "Đúng. Tư liệu khẳng định Dân ca Quan họ đã được UNESCO ghi danh là Di sản Văn hóa phi vật thể đại diện của nhân loại vào năm 2009.",
-            "citation_quote": "Dân ca Quan họ đã được UNESCO ghi danh là Di sản Văn hóa phi vật thể đại diện của nhân loại (2009)."
+            "citation_quote": "Dân ca Quan họ đã được UNESCO ghi danh là Di sản Văn hóa phi vật thể đại diện của nhân loại (2009).",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -3105,7 +3453,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Nghiên cứu của Sử học cung cấp cơ sở khoa học xác thực nguồn gốc, lịch sử hình thành và giá trị đặc sắc của Dân ca Quan họ, qua đó góp phần quan trọng vào việc bảo tồn và phát huy giá trị di sản.",
             "explanation": "Đúng. Nghiên cứu của Sử học cung cấp cơ sở khoa học xác thực nguồn gốc, lịch sử hình thành và giá trị đặc sắc của Dân ca Quan họ, qua đó góp phần quan trọng vào việc bảo tồn và phát huy giá trị di sản.",
-            "citation_quote": "Sử học đã góp phần quan trọng vào bảo tồn và phát huy giá trị của Dân ca quan họ."
+            "citation_quote": "Sử học đã góp phần quan trọng vào bảo tồn và phát huy giá trị của Dân ca quan họ.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -3114,7 +3463,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Sự phát triển từ 49 làng Quan họ cổ lên 369 làng thực hành, 381 câu lạc bộ với trên 10.000 người tham gia và hơn 600 nghệ nhân truyền dạy cho thế hệ trẻ là minh chứng sống động cho thành công của công tác bảo tồn và phát huy di sản.",
             "explanation": "Đúng. Sự phát triển từ 49 làng Quan họ cổ lên 369 làng thực hành, 381 câu lạc bộ với trên 10.000 người tham gia và hơn 600 nghệ nhân truyền dạy cho thế hệ trẻ là minh chứng sống động cho thành công của công tác bảo tồn và phát huy di sản.",
-            "citation_quote": "Từ 49 làng Quan họ cổ, đến nay đã có 369 làng Quan họ thực hành, 381 câu lạc bộ Dân ca Quan họ với trên 10 000 người ở các độ tuổi tham gia"
+            "citation_quote": "Từ 49 làng Quan họ cổ, đến nay đã có 369 làng Quan họ thực hành, 381 câu lạc bộ Dân ca Quan họ với trên 10 000 người ở các độ tuổi tham gia",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -3123,7 +3473,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối 'nhiệm vụ duy nhất'. Việc quảng bá giá trị Dân ca Quan họ trong nước và quốc tế không chỉ là trách nhiệm của riêng giới sử học mà là sự chung tay của Nhà nước, ngành văn hóa - du lịch - ngoại giao, các nghệ nhân, câu lạc bộ và cộng đồng nhân dân, kiều bào; đồng thời các nhà sử học còn đảm nhiệm nhiều nhiệm vụ nghiên cứu khoa học khác.",
             "explanation": "Sai ở từ khóa tuyệt đối 'nhiệm vụ duy nhất'. Việc quảng bá giá trị Dân ca Quan họ trong nước và quốc tế không chỉ là trách nhiệm của riêng giới sử học mà là sự chung tay của Nhà nước, ngành văn hóa - du lịch - ngoại giao, các nghệ nhân, câu lạc bộ và cộng đồng nhân dân, kiều bào; đồng thời các nhà sử học còn đảm nhiệm nhiều nhiệm vụ nghiên cứu khoa học khác.",
-            "citation_quote": "Dân ca Quan họ là biểu tượng văn hóa trong quá trình hội nhập văn hóa quốc tế, đã lan ra khắp vùng Kinh Bắc và nhiều địa phương trên cả nước, phát triển mạnh trong cộng đồng kiều bào ở Đức, Pháp, Séc, Nga,…"
+            "citation_quote": "Dân ca Quan họ là biểu tượng văn hóa trong quá trình hội nhập văn hóa quốc tế, đã lan ra khắp vùng Kinh Bắc và nhiều địa phương trên cả nước, phát triển mạnh trong cộng đồng kiều bào ở Đức, Pháp, Séc, Nga,…",
+            "key": "d"
           }
         ],
         "question_id": "ex_d4597673b8_q0032",
@@ -3159,7 +3510,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'di sản văn hóa phi vật thể'. Thành phố Vơ-ni-dơ (quần thể kiến trúc đô thị cổ) và đầm phá Vơ-ni-dơ thuộc loại hình di sản văn hóa vật thể (gắn với cảnh quan thiên nhiên đầm phá) trong Danh mục Di sản Thế giới của UNESCO, không phải di sản văn hóa phi vật thể.",
             "explanation": "Sai ở cụm từ 'di sản văn hóa phi vật thể'. Thành phố Vơ-ni-dơ (quần thể kiến trúc đô thị cổ) và đầm phá Vơ-ni-dơ thuộc loại hình di sản văn hóa vật thể (gắn với cảnh quan thiên nhiên đầm phá) trong Danh mục Di sản Thế giới của UNESCO, không phải di sản văn hóa phi vật thể.",
-            "citation_quote": "Năm 1987, Ủy ban Di sản Thế giới của UNESCO ghi danh thành phố Vơ – ni – dơ và đầm phá Vơ – ni – dơ (I – ta – li – a) vào Danh mục Di sản Thế giới."
+            "citation_quote": "Năm 1987, Ủy ban Di sản Thế giới của UNESCO ghi danh thành phố Vơ – ni – dơ và đầm phá Vơ – ni – dơ (I – ta – li – a) vào Danh mục Di sản Thế giới.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -3168,7 +3520,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Sự kết hợp hài hòa giữa quần thể di sản kiến trúc lịch sử - văn hóa lâu đời và cảnh quan đầm phá độc đáo đã đưa Vơ-ni-dơ trở thành điểm đến du lịch biểu tượng, nổi tiếng bậc nhất của I-ta-li-a và châu Âu.",
             "explanation": "Đúng. Sự kết hợp hài hòa giữa quần thể di sản kiến trúc lịch sử - văn hóa lâu đời và cảnh quan đầm phá độc đáo đã đưa Vơ-ni-dơ trở thành điểm đến du lịch biểu tượng, nổi tiếng bậc nhất của I-ta-li-a và châu Âu.",
-            "citation_quote": "Vơ – ni – dơ là một trong những điểm đến du lịch phổ biến và nổi tiếng của châu Âu, là thành phố mang tính biểu tượng, có giá trị lớn đối với sự phát triển kinh tế, xã hội và hình ảnh đất nước I – ta – li – a."
+            "citation_quote": "Vơ – ni – dơ là một trong những điểm đến du lịch phổ biến và nổi tiếng của châu Âu, là thành phố mang tính biểu tượng, có giá trị lớn đối với sự phát triển kinh tế, xã hội và hình ảnh đất nước I – ta – li – a.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -3177,7 +3530,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Năm 2021, trước những tác động tiêu cực từ du lịch đại trà lên kết cấu đô thị cổ và môi trường đầm phá, UNESCO đã đưa ra khuyến cáo chính quyền Vơ-ni-dơ cần 'quản lý du lịch bền vững hơn'.",
             "explanation": "Đúng. Năm 2021, trước những tác động tiêu cực từ du lịch đại trà lên kết cấu đô thị cổ và môi trường đầm phá, UNESCO đã đưa ra khuyến cáo chính quyền Vơ-ni-dơ cần 'quản lý du lịch bền vững hơn'.",
-            "citation_quote": "Năm 2021, UNESCO đưa ra khuyến cáo đối với chính quyền thành phố Vơ – ni – dơ cần “quản lý du lịch bền vững hơn”."
+            "citation_quote": "Năm 2021, UNESCO đưa ra khuyến cáo đối với chính quyền thành phố Vơ – ni – dơ cần “quản lý du lịch bền vững hơn”.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -3186,7 +3540,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Hưởng ứng khuyến cáo bảo tồn bền vững, ngày 13 – 7 – 2021 Chính phủ I-ta-li-a đã ra lệnh cấm các tàu du lịch cỡ lớn đi vào khu vực trung tâm thành phố Vơ-ni-dơ nhằm giảm thiểu tác động xấu tới hệ sinh thái và di sản vùng đầm phá.",
             "explanation": "Đúng. Hưởng ứng khuyến cáo bảo tồn bền vững, ngày 13 – 7 – 2021 Chính phủ I-ta-li-a đã ra lệnh cấm các tàu du lịch cỡ lớn đi vào khu vực trung tâm thành phố Vơ-ni-dơ nhằm giảm thiểu tác động xấu tới hệ sinh thái và di sản vùng đầm phá.",
-            "citation_quote": "Ngày 13 – 7 – 2021, Chính phủ I – ta – li – a ra lệnh cấm các tàu du lịch lớn vào trung tâm thành phố Vơ – ni – dơ để bảo tồn hệ sinh thái và di sản vùng đầm phá này."
+            "citation_quote": "Ngày 13 – 7 – 2021, Chính phủ I – ta – li – a ra lệnh cấm các tàu du lịch lớn vào trung tâm thành phố Vơ – ni – dơ để bảo tồn hệ sinh thái và di sản vùng đầm phá này.",
+            "key": "d"
           }
         ],
         "question_id": "ex_d4597673b8_q0033",
@@ -3222,7 +3577,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do xác định lệch trọng tâm đoạn tư liệu. Đoạn tư liệu không bàn trực tiếp về vai trò nghiên cứu của ngành Sử học đối với bảo tồn di sản, mà phản ánh vai trò của hệ thống di tích lịch sử - văn hóa, di sản văn hóa và di sản thiên nhiên đối với sự phát triển của ngành du lịch Việt Nam (giúp Việt Nam đạt các giải thưởng du lịch châu Á năm 2020, 2021).",
             "explanation": "Sai do xác định lệch trọng tâm đoạn tư liệu. Đoạn tư liệu không bàn trực tiếp về vai trò nghiên cứu của ngành Sử học đối với bảo tồn di sản, mà phản ánh vai trò của hệ thống di tích lịch sử - văn hóa, di sản văn hóa và di sản thiên nhiên đối với sự phát triển của ngành du lịch Việt Nam (giúp Việt Nam đạt các giải thưởng du lịch châu Á năm 2020, 2021).",
-            "citation_quote": "Việt Nam được bầu chọn là “Điểm đến hàng đầu châu Á về di sản, ẩm thực và văn hóa” (2020) và “Điểm đến du lịch bền vững hàng đầu châu Á” (2021) là nhờ có hệ thống di tích lịch sử - văn hóa, di sản văn hóa và di sản thiên nhiên đa dạng"
+            "citation_quote": "Việt Nam được bầu chọn là “Điểm đến hàng đầu châu Á về di sản, ẩm thực và văn hóa” (2020) và “Điểm đến du lịch bền vững hàng đầu châu Á” (2021) là nhờ có hệ thống di tích lịch sử - văn hóa, di sản văn hóa và di sản thiên nhiên đa dạng",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -3231,7 +3587,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Hệ thống di tích lịch sử - văn hóa phong phú trải dài khắp cả nước là nguồn tài nguyên du lịch cốt lõi giúp Việt Nam được bầu chọn là 'Điểm đến hàng đầu châu Á về di sản, ẩm thực và văn hóa' vào năm 2020.",
             "explanation": "Đúng. Hệ thống di tích lịch sử - văn hóa phong phú trải dài khắp cả nước là nguồn tài nguyên du lịch cốt lõi giúp Việt Nam được bầu chọn là 'Điểm đến hàng đầu châu Á về di sản, ẩm thực và văn hóa' vào năm 2020.",
-            "citation_quote": "Việt Nam được bầu chọn là “Điểm đến hàng đầu châu Á về di sản, ẩm thực và văn hóa” (2020)... là nhờ có hệ thống di tích lịch sử - văn hóa, di sản văn hóa và di sản thiên nhiên đa dạng phân bố trên khắp cả nước"
+            "citation_quote": "Việt Nam được bầu chọn là “Điểm đến hàng đầu châu Á về di sản, ẩm thực và văn hóa” (2020)... là nhờ có hệ thống di tích lịch sử - văn hóa, di sản văn hóa và di sản thiên nhiên đa dạng phân bố trên khắp cả nước",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -3240,7 +3597,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'đều là các di tích lịch sử - văn hóa'. Trong các địa danh được liệt kê, Phố cổ Hà Nội, Cố đô Hoa Lư, Phố cổ Hội An là di tích lịch sử - văn hóa / di sản văn hóa, còn Vịnh Hạ Long (Quảng Ninh) là di sản thiên nhiên thế giới chứ không phải di tích lịch sử - văn hóa.",
             "explanation": "Sai ở cụm từ 'đều là các di tích lịch sử - văn hóa'. Trong các địa danh được liệt kê, Phố cổ Hà Nội, Cố đô Hoa Lư, Phố cổ Hội An là di tích lịch sử - văn hóa / di sản văn hóa, còn Vịnh Hạ Long (Quảng Ninh) là di sản thiên nhiên thế giới chứ không phải di tích lịch sử - văn hóa.",
-            "citation_quote": "nhờ có hệ thống di tích lịch sử - văn hóa, di sản văn hóa và di sản thiên nhiên đa dạng phân bố trên khắp cả nước, như Phố cổ (Hà Nội), Cố đô Hoa Lư (Ninh Bình), Cố đô Huế (Thừa Thiên Huế), Phố cổ Hội An (Quảng Nam), Vịnh Hạ Long (Quảng Ninh)"
+            "citation_quote": "nhờ có hệ thống di tích lịch sử - văn hóa, di sản văn hóa và di sản thiên nhiên đa dạng phân bố trên khắp cả nước, như Phố cổ (Hà Nội), Cố đô Hoa Lư (Ninh Bình), Cố đô Huế (Thừa Thiên Huế), Phố cổ Hội An (Quảng Nam), Vịnh Hạ Long (Quảng Ninh)",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -3249,7 +3607,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định các di sản này được Chính phủ và chính quyền địa phương quan tâm kết hợp hài hòa giữa bảo tồn và khai thác khoa học, qua đó phát huy giá trị bền vững trong quảng bá hình ảnh đất nước và phát triển du lịch.",
             "explanation": "Đúng. Tư liệu khẳng định các di sản này được Chính phủ và chính quyền địa phương quan tâm kết hợp hài hòa giữa bảo tồn và khai thác khoa học, qua đó phát huy giá trị bền vững trong quảng bá hình ảnh đất nước và phát triển du lịch.",
-            "citation_quote": "Đây cũng là những nơi còn lưu giữ được dấu ấn lịch sử, văn hóa truyền thống một cách có hệ thống, được chính phủ và chính quyền địa phương quan tâm kết hợp bảo tồn và khai thác khoa học."
+            "citation_quote": "Đây cũng là những nơi còn lưu giữ được dấu ấn lịch sử, văn hóa truyền thống một cách có hệ thống, được chính phủ và chính quyền địa phương quan tâm kết hợp bảo tồn và khai thác khoa học.",
+            "key": "d"
           }
         ],
         "question_id": "ex_d4597673b8_q0034",
@@ -3285,7 +3644,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"và thế giới xếp hạng, ghi danh\". Theo đoạn tư liệu và thực tế lịch sử, Quần thể di tích Chiến trường Điện Biên Phủ được Thủ tướng Chính phủ Việt Nam xếp hạng là Di tích Quốc gia đặc biệt năm 2009, chưa được UNESCO xếp hạng là Di sản thế giới.",
             "explanation": "Sai ở cụm từ \"và thế giới xếp hạng, ghi danh\". Theo đoạn tư liệu và thực tế lịch sử, Quần thể di tích Chiến trường Điện Biên Phủ được Thủ tướng Chính phủ Việt Nam xếp hạng là Di tích Quốc gia đặc biệt năm 2009, chưa được UNESCO xếp hạng là Di sản thế giới.",
-            "citation_quote": "Quần thể di tích Chiến trường Điện Biên Phủ có 45 điểm di tích thành phần, được Thủ tướng Chính phủ xếp hạng là Di tích Quốc gia đặc biệt năm 2009."
+            "citation_quote": "Quần thể di tích Chiến trường Điện Biên Phủ có 45 điểm di tích thành phần, được Thủ tướng Chính phủ xếp hạng là Di tích Quốc gia đặc biệt năm 2009.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -3294,7 +3654,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu khẳng định rõ Điện Biên Phủ có nhiều lợi thế phát triển du lịch nhờ sự kết hợp giữa giá trị lịch sử của quần thể di tích Chiến trường Điện Biên Phủ với các lễ hội đặc sắc mang bản sắc dân tộc vùng Tây Bắc (Lễ hội Hoa Ban, Lễ hội thành Bản Phủ, Lễ hội Hạn Khuổng).",
             "explanation": "Đúng. Đoạn tư liệu khẳng định rõ Điện Biên Phủ có nhiều lợi thế phát triển du lịch nhờ sự kết hợp giữa giá trị lịch sử của quần thể di tích Chiến trường Điện Biên Phủ với các lễ hội đặc sắc mang bản sắc dân tộc vùng Tây Bắc (Lễ hội Hoa Ban, Lễ hội thành Bản Phủ, Lễ hội Hạn Khuổng).",
-            "citation_quote": "Với quần thể di tích Chiến trường Điện Biên Phủ và các lễ hội đặc sắc (Lễ hội Hoa Ban, Lễ hội thành Bản Phủ, Lễ hội Hạn Khuổng,…), Điện Biên Phủ có nhiều lợi thế để phát triển du lịch"
+            "citation_quote": "Với quần thể di tích Chiến trường Điện Biên Phủ và các lễ hội đặc sắc (Lễ hội Hoa Ban, Lễ hội thành Bản Phủ, Lễ hội Hạn Khuổng,…), Điện Biên Phủ có nhiều lợi thế để phát triển du lịch",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -3303,7 +3664,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"với đế quốc Mĩ\". Các cứ điểm đồi A1, C1, C2, D1 trong Chiến dịch Điện Biên Phủ năm 1954 là nơi diễn ra những trận chiến đấu quyết liệt giữa quân đội Việt Nam với quân viễn chinh thực dân Pháp (Mỹ lúc đó mới can thiệp viện trợ cho Pháp), cần sửa lại là \"với thực dân Pháp\".",
             "explanation": "Sai ở cụm từ \"với đế quốc Mĩ\". Các cứ điểm đồi A1, C1, C2, D1 trong Chiến dịch Điện Biên Phủ năm 1954 là nơi diễn ra những trận chiến đấu quyết liệt giữa quân đội Việt Nam với quân viễn chinh thực dân Pháp (Mỹ lúc đó mới can thiệp viện trợ cho Pháp), cần sửa lại là \"với thực dân Pháp\".",
-            "citation_quote": "Các điểm di tích được nhiều du khách tham quan là đồi A1, C1, C2, D1, hầm chỉ huy tập đoàn cứ điểm Điện Biên Phủ, cứ điểm Hồng Cúm, cứ điểm Him Lam, đồi Độc Lập"
+            "citation_quote": "Các điểm di tích được nhiều du khách tham quan là đồi A1, C1, C2, D1, hầm chỉ huy tập đoàn cứ điểm Điện Biên Phủ, cứ điểm Hồng Cúm, cứ điểm Him Lam, đồi Độc Lập",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -3312,7 +3674,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Khai thác du lịch gắn với quần thể di tích Chiến trường Điện Biên Phủ và lễ hội địa phương vừa giáo dục truyền thống yêu nước, lòng tự hào dân tộc cho các thế hệ, vừa góp phần duy trì kí ức lịch sử, bản sắc văn hóa dân tộc và thúc đẩy phát triển kinh tế - xã hội bền vững.",
             "explanation": "Đúng. Khai thác du lịch gắn với quần thể di tích Chiến trường Điện Biên Phủ và lễ hội địa phương vừa giáo dục truyền thống yêu nước, lòng tự hào dân tộc cho các thế hệ, vừa góp phần duy trì kí ức lịch sử, bản sắc văn hóa dân tộc và thúc đẩy phát triển kinh tế - xã hội bền vững.",
-            "citation_quote": "Điện Biên Phủ có nhiều lợi thế để phát triển du lịch, kết hợp việc duy trì kí ức và bản sắc dân tộc với thúc đẩy phát triển kinh tế - xã hội bền vững."
+            "citation_quote": "Điện Biên Phủ có nhiều lợi thế để phát triển du lịch, kết hợp việc duy trì kí ức và bản sắc dân tộc với thúc đẩy phát triển kinh tế - xã hội bền vững.",
+            "key": "d"
           }
         ],
         "question_id": "ex_d4597673b8_q0035",
@@ -3348,7 +3711,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"di tích lịch sử - cách mạng\". Khu di tích trung tâm Hoàng thành Thăng Long là quần thể di tích lịch sử - văn hóa, kiến trúc và khảo cổ tiêu biểu gắn liền với lịch sử kinh thành Thăng Long qua các triều đại quân chủ, được UNESCO ghi danh là Di sản Văn hóa thế giới năm 2010.",
             "explanation": "Sai ở cụm từ \"di tích lịch sử - cách mạng\". Khu di tích trung tâm Hoàng thành Thăng Long là quần thể di tích lịch sử - văn hóa, kiến trúc và khảo cổ tiêu biểu gắn liền với lịch sử kinh thành Thăng Long qua các triều đại quân chủ, được UNESCO ghi danh là Di sản Văn hóa thế giới năm 2010.",
-            "citation_quote": "Với những giá trị lịch sử, văn hóa mà công trình kiến trúc đặc biệt này mang lại, năm 2010, UNESCO đã ghi danh Khu di tích trung tâm Hoàng thành Thăng Long là Di sản Văn hóa thế giới"
+            "citation_quote": "Với những giá trị lịch sử, văn hóa mà công trình kiến trúc đặc biệt này mang lại, năm 2010, UNESCO đã ghi danh Khu di tích trung tâm Hoàng thành Thăng Long là Di sản Văn hóa thế giới",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -3357,7 +3721,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"trong suốt các triều đại Lý, Trần, Hậu Lê, Nguyễn\". Dưới triều Nguyễn (1802 - 1945), quốc hiệu không còn là Đại Việt (đổi là Việt Nam rồi Đại Nam) và kinh đô được đặt ở Phú Xuân (Huế), còn vùng đất Thăng Long cũ chỉ là \"tỉnh thành Hà Nội\" như đoạn tư liệu đã nêu rõ.",
             "explanation": "Sai ở cụm từ \"trong suốt các triều đại Lý, Trần, Hậu Lê, Nguyễn\". Dưới triều Nguyễn (1802 - 1945), quốc hiệu không còn là Đại Việt (đổi là Việt Nam rồi Đại Nam) và kinh đô được đặt ở Phú Xuân (Huế), còn vùng đất Thăng Long cũ chỉ là \"tỉnh thành Hà Nội\" như đoạn tư liệu đã nêu rõ.",
-            "citation_quote": "Đây là quần thể di tích gắn với lịch sử kinh thành Thăng Long (thời Lý – Trần), Đông Kinh (thời Hậu Lê) và tỉnh thành Hà Nội (thời Nguyễn)"
+            "citation_quote": "Đây là quần thể di tích gắn với lịch sử kinh thành Thăng Long (thời Lý – Trần), Đông Kinh (thời Hậu Lê) và tỉnh thành Hà Nội (thời Nguyễn)",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -3366,7 +3731,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Hoàng thành Thăng Long hình thành từ năm 1010 (hơn 1000 năm tuổi), hội tụ giá trị lịch sử và văn hóa đặc sắc được UNESCO vinh danh năm 2010, tạo sức hút lớn trở thành điểm tham quan, du lịch nổi tiếng của Thủ đô Hà Nội.",
             "explanation": "Đúng. Hoàng thành Thăng Long hình thành từ năm 1010 (hơn 1000 năm tuổi), hội tụ giá trị lịch sử và văn hóa đặc sắc được UNESCO vinh danh năm 2010, tạo sức hút lớn trở thành điểm tham quan, du lịch nổi tiếng của Thủ đô Hà Nội.",
-            "citation_quote": "Hoàng thành Thăng Long được hình thành vào năm 1010... năm 2010, UNESCO đã ghi danh Khu di tích trung tâm Hoàng thành Thăng Long là Di sản Văn hóa thế giới và nơi đây đã trở thành một trong những địa điểm nghiên cứu khoa học cũng như tham quan, du lịch nổi tiếng của Hà Nội."
+            "citation_quote": "Hoàng thành Thăng Long được hình thành vào năm 1010... năm 2010, UNESCO đã ghi danh Khu di tích trung tâm Hoàng thành Thăng Long là Di sản Văn hóa thế giới và nơi đây đã trở thành một trong những địa điểm nghiên cứu khoa học cũng như tham quan, du lịch nổi tiếng của Hà Nội.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -3375,7 +3741,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Với hệ thống phế tích kiến trúc cung đình và hàng vạn di vật khảo cổ qua các thời Lý, Trần, Lê sơ, Khu di tích trung tâm Hoàng thành Thăng Long không chỉ phục vụ du lịch mà còn là nguồn sử liệu hiện vật vô giá để nghiên cứu khoa học về nền văn minh Đại Việt.",
             "explanation": "Đúng. Với hệ thống phế tích kiến trúc cung đình và hàng vạn di vật khảo cổ qua các thời Lý, Trần, Lê sơ, Khu di tích trung tâm Hoàng thành Thăng Long không chỉ phục vụ du lịch mà còn là nguồn sử liệu hiện vật vô giá để nghiên cứu khoa học về nền văn minh Đại Việt.",
-            "citation_quote": "nơi đây đã trở thành một trong những địa điểm nghiên cứu khoa học cũng như tham quan, du lịch nổi tiếng của Hà Nội."
+            "citation_quote": "nơi đây đã trở thành một trong những địa điểm nghiên cứu khoa học cũng như tham quan, du lịch nổi tiếng của Hà Nội.",
+            "key": "d"
           }
         ],
         "question_id": "ex_d4597673b8_q0036",
@@ -3411,7 +3778,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Xuyên suốt đoạn tư liệu, tác giả phân tích lợi thế và số liệu tăng trưởng du lịch Quảng Nam nhằm làm rõ vai trò nền tảng của các di sản lịch sử - văn hóa và nghệ thuật truyền thống đối với sự phát triển ngành du lịch, dịch vụ.",
             "explanation": "Đúng. Xuyên suốt đoạn tư liệu, tác giả phân tích lợi thế và số liệu tăng trưởng du lịch Quảng Nam nhằm làm rõ vai trò nền tảng của các di sản lịch sử - văn hóa và nghệ thuật truyền thống đối với sự phát triển ngành du lịch, dịch vụ.",
-            "citation_quote": "các địa phương có di sản văn hóa được UNESCO vinh danh, các loại hình nghệ thuật truyền thống mang những giá trị đặc sắc đã tạo cơ sở nền tảng quan trọng để phát triển ngành du lịch, dịch vụ"
+            "citation_quote": "các địa phương có di sản văn hóa được UNESCO vinh danh, các loại hình nghệ thuật truyền thống mang những giá trị đặc sắc đã tạo cơ sở nền tảng quan trọng để phát triển ngành du lịch, dịch vụ",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -3420,7 +3788,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Quảng Nam sở hữu cả di sản văn hóa vật thể thế giới (Phố cổ Hội An, Khu đền tháp Mỹ Sơn) và di sản văn hóa phi vật thể đại diện của nhân loại (nghệ thuật Bài chòi Trung Bộ), tạo lợi thế đặc sắc để phát triển du lịch.",
             "explanation": "Đúng. Quảng Nam sở hữu cả di sản văn hóa vật thể thế giới (Phố cổ Hội An, Khu đền tháp Mỹ Sơn) và di sản văn hóa phi vật thể đại diện của nhân loại (nghệ thuật Bài chòi Trung Bộ), tạo lợi thế đặc sắc để phát triển du lịch.",
-            "citation_quote": "Quảng Nam có nhiều lợi thế để phát huy du lịch gắn liền với việc khai thác giá trị văn hóa của phố cổ Hội An, di sản Mỹ Sơn, nghệ thuật bài chòi."
+            "citation_quote": "Quảng Nam có nhiều lợi thế để phát huy du lịch gắn liền với việc khai thác giá trị văn hóa của phố cổ Hội An, di sản Mỹ Sơn, nghệ thuật bài chòi.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -3429,7 +3798,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Theo số liệu trong tư liệu, năm 2018 tổng lượt khách đạt 6,5 triệu lượt, trong đó khách quốc tế đạt 3,8 triệu lượt; tỉ trọng khách quốc tế là (3,8 / 6,5) x 100% ≈ 58,46%, lớn hơn 58%.",
             "explanation": "Đúng. Theo số liệu trong tư liệu, năm 2018 tổng lượt khách đạt 6,5 triệu lượt, trong đó khách quốc tế đạt 3,8 triệu lượt; tỉ trọng khách quốc tế là (3,8 / 6,5) x 100% ≈ 58,46%, lớn hơn 58%.",
-            "citation_quote": "năm 2018, tổng lượt khách tham quan, lưu trú du lịch đạt 6,5 triệu lượt, tăng 21,5 %; trong đó khách quốc tế đạt 3,8 triệu lượt"
+            "citation_quote": "năm 2018, tổng lượt khách tham quan, lưu trú du lịch đạt 6,5 triệu lượt, tăng 21,5 %; trong đó khách quốc tế đạt 3,8 triệu lượt",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -3438,7 +3808,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối \"chỉ có... thì mới\". Tác giả chỉ khẳng định di sản văn hóa UNESCO và nghệ thuật truyền thống \"tạo cơ sở nền tảng quan trọng\" cho du lịch ở những địa phương sở hữu chúng; trên thực tế nhiều địa phương khác vẫn phát triển mạnh du lịch, dịch vụ dựa vào tài nguyên thiên nhiên (biển đảo, sinh thái, nghỉ dưỡng).",
             "explanation": "Sai ở từ khóa tuyệt đối \"chỉ có... thì mới\". Tác giả chỉ khẳng định di sản văn hóa UNESCO và nghệ thuật truyền thống \"tạo cơ sở nền tảng quan trọng\" cho du lịch ở những địa phương sở hữu chúng; trên thực tế nhiều địa phương khác vẫn phát triển mạnh du lịch, dịch vụ dựa vào tài nguyên thiên nhiên (biển đảo, sinh thái, nghỉ dưỡng).",
-            "citation_quote": "các địa phương có di sản văn hóa được UNESCO vinh danh, các loại hình nghệ thuật truyền thống mang những giá trị đặc sắc đã tạo cơ sở nền tảng quan trọng để phát triển ngành du lịch, dịch vụ"
+            "citation_quote": "các địa phương có di sản văn hóa được UNESCO vinh danh, các loại hình nghệ thuật truyền thống mang những giá trị đặc sắc đã tạo cơ sở nền tảng quan trọng để phát triển ngành du lịch, dịch vụ",
+            "key": "d"
           }
         ],
         "question_id": "ex_d4597673b8_q0037",
@@ -3474,7 +3845,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Bảo tồn di sản là giữ gìn, bảo vệ sự tồn tại nguyên gốc của di tích, di sản do thế hệ trước sáng tạo và để lại; phát huy giá trị di sản là kế thừa, khai thác hợp lý và lan tỏa các giá trị tốt đẹp đó phục vụ đời sống hiện tại và tương lai.",
             "explanation": "Đúng. Bảo tồn di sản là giữ gìn, bảo vệ sự tồn tại nguyên gốc của di tích, di sản do thế hệ trước sáng tạo và để lại; phát huy giá trị di sản là kế thừa, khai thác hợp lý và lan tỏa các giá trị tốt đẹp đó phục vụ đời sống hiện tại và tương lai.",
-            "citation_quote": "Di sản lịch sử - văn hóa là cầu nối quá khứ - hiện tại – tương lai... việc bảo tồn và phát huy giá trị của các di tích, di sản là việc làm quan trọng, cần thiết."
+            "citation_quote": "Di sản lịch sử - văn hóa là cầu nối quá khứ - hiện tại – tương lai... việc bảo tồn và phát huy giá trị của các di tích, di sản là việc làm quan trọng, cần thiết.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -3483,7 +3855,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ giới hạn \"thuộc về hai đối tượng là các cấp chính quyền và những nhà nghiên cứu lịch sử, văn hóa\". Di sản là nền tảng tinh thần và vật chất chung của cộng đồng, dân tộc nên trách nhiệm bảo tồn và phát huy thuộc về Nhà nước, các cấp chính quyền, giới khoa học, cộng đồng địa phương và mọi người dân.",
             "explanation": "Sai ở cụm từ giới hạn \"thuộc về hai đối tượng là các cấp chính quyền và những nhà nghiên cứu lịch sử, văn hóa\". Di sản là nền tảng tinh thần và vật chất chung của cộng đồng, dân tộc nên trách nhiệm bảo tồn và phát huy thuộc về Nhà nước, các cấp chính quyền, giới khoa học, cộng đồng địa phương và mọi người dân.",
-            "citation_quote": "Đó là nền tảng tinh thần và vật chất của mỗi địa phương, cộng đồng, góp phần quan trọng vào việc giáo dục lịch sử, vun đắp truyền thống tốt đẹp của dân tộc"
+            "citation_quote": "Đó là nền tảng tinh thần và vật chất của mỗi địa phương, cộng đồng, góp phần quan trọng vào việc giáo dục lịch sử, vun đắp truyền thống tốt đẹp của dân tộc",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -3492,7 +3865,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ tuyệt đối \"cách duy nhất\". Đoạn tư liệu chỉ nêu di sản \"góp phần quan trọng\" vào việc quảng bá hình ảnh đất nước và con người Việt Nam ra thế giới; bên cạnh bảo tồn di sản còn có nhiều con đường khác như ngoại giao, giao lưu văn hóa - thể thao, ẩm thực, thương mại và truyền thông quốc tế.",
             "explanation": "Sai ở cụm từ tuyệt đối \"cách duy nhất\". Đoạn tư liệu chỉ nêu di sản \"góp phần quan trọng\" vào việc quảng bá hình ảnh đất nước và con người Việt Nam ra thế giới; bên cạnh bảo tồn di sản còn có nhiều con đường khác như ngoại giao, giao lưu văn hóa - thể thao, ẩm thực, thương mại và truyền thông quốc tế.",
-            "citation_quote": "góp phần quan trọng vào việc giáo dục lịch sử, vun đắp truyền thống tốt đẹp của dân tộc, quảng bá hình ảnh đất nước và con người Việt Nam ra thế giới"
+            "citation_quote": "góp phần quan trọng vào việc giáo dục lịch sử, vun đắp truyền thống tốt đẹp của dân tộc, quảng bá hình ảnh đất nước và con người Việt Nam ra thế giới",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -3501,7 +3875,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định di sản vừa là \"nền tảng tinh thần và vật chất của mỗi địa phương, cộng đồng\", vừa có ý nghĩa giáo dục lịch sử, bồi đắp truyền thống dân tộc, vừa tạo nguồn lực phát triển du lịch và kinh tế - xã hội.",
             "explanation": "Đúng. Tư liệu khẳng định di sản vừa là \"nền tảng tinh thần và vật chất của mỗi địa phương, cộng đồng\", vừa có ý nghĩa giáo dục lịch sử, bồi đắp truyền thống dân tộc, vừa tạo nguồn lực phát triển du lịch và kinh tế - xã hội.",
-            "citation_quote": "Đó là nền tảng tinh thần và vật chất của mỗi địa phương, cộng đồng, góp phần quan trọng vào việc giáo dục lịch sử, vun đắp truyền thống tốt đẹp của dân tộc"
+            "citation_quote": "Đó là nền tảng tinh thần và vật chất của mỗi địa phương, cộng đồng, góp phần quan trọng vào việc giáo dục lịch sử, vun đắp truyền thống tốt đẹp của dân tộc",
+            "key": "d"
           }
         ],
         "question_id": "ex_d4597673b8_q0038",
@@ -3537,7 +3912,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Câu chủ đề và toàn bộ đoạn tư liệu tập trung phân tích vai trò thúc đẩy của hoạt động du lịch đối với việc giữ gìn, bảo tồn, phục dựng và phát huy giá trị di sản văn hóa, di tích lịch sử của các quốc gia.",
             "explanation": "Đúng. Câu chủ đề và toàn bộ đoạn tư liệu tập trung phân tích vai trò thúc đẩy của hoạt động du lịch đối với việc giữ gìn, bảo tồn, phục dựng và phát huy giá trị di sản văn hóa, di tích lịch sử của các quốc gia.",
-            "citation_quote": "Trong mối quan hệ tương tác hai chiều, du lịch phát triển góp phần thúc đẩy việc bảo vệ di sản văn hóa, di tích lịch sử của các quốc gia."
+            "citation_quote": "Trong mối quan hệ tương tác hai chiều, du lịch phát triển góp phần thúc đẩy việc bảo vệ di sản văn hóa, di tích lịch sử của các quốc gia.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -3546,7 +3922,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu chỉ rõ các di tích lịch sử, di sản văn hóa chính là \"nguồn lực cốt lõi\" quyết định sự phát triển bền vững, hiệu quả của ngành du lịch nói chung và loại hình du lịch văn hóa nói riêng.",
             "explanation": "Đúng. Đoạn tư liệu chỉ rõ các di tích lịch sử, di sản văn hóa chính là \"nguồn lực cốt lõi\" quyết định sự phát triển bền vững, hiệu quả của ngành du lịch nói chung và loại hình du lịch văn hóa nói riêng.",
-            "citation_quote": "Đó là sự chăm lo bảo tồn và phát huy nguồn lực cốt lõi cho sự phát triển bền vững, hiệu quả của ngành du lịch nói chung và du lịch văn hóa nói riêng."
+            "citation_quote": "Đó là sự chăm lo bảo tồn và phát huy nguồn lực cốt lõi cho sự phát triển bền vững, hiệu quả của ngành du lịch nói chung và du lịch văn hóa nói riêng.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -3555,7 +3932,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ tuyệt đối \"nguyên nhân duy nhất\". Tư liệu chỉ nêu nhu cầu của du khách \"thôi thúc các cấp chính quyền và nhân dân quan tâm hơn\" đến việc bảo tồn; ngoài mục tiêu du lịch, việc bảo tồn di sản còn xuất phát từ trách nhiệm gìn giữ bản sắc dân tộc, nghiên cứu sử học và giáo dục truyền thống.",
             "explanation": "Sai ở cụm từ tuyệt đối \"nguyên nhân duy nhất\". Tư liệu chỉ nêu nhu cầu của du khách \"thôi thúc các cấp chính quyền và nhân dân quan tâm hơn\" đến việc bảo tồn; ngoài mục tiêu du lịch, việc bảo tồn di sản còn xuất phát từ trách nhiệm gìn giữ bản sắc dân tộc, nghiên cứu sử học và giáo dục truyền thống.",
-            "citation_quote": "Nhu cầu tham quan, tìm hiểu, trải nghiệm của du khách thôi thúc các cấp chính quyền và nhân dân quan tâm hơn đến việc giữ gìn, bảo tồn, phục dựng và phát huy những giá trị của di tích, di sản."
+            "citation_quote": "Nhu cầu tham quan, tìm hiểu, trải nghiệm của du khách thôi thúc các cấp chính quyền và nhân dân quan tâm hơn đến việc giữ gìn, bảo tồn, phục dựng và phát huy những giá trị của di tích, di sản.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -3564,7 +3942,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"quan hệ tỉ lệ nghịch với nhau\". Đoạn tư liệu khẳng định hai lĩnh vực này có \"mối quan hệ tương tác hai chiều\" và hỗ trợ tích cực lẫn nhau: du lịch phát triển bền vững tạo động lực và nguồn lực thúc đẩy bảo vệ di sản, ngược lại di sản được bảo tồn tốt là nguồn lực cốt lõi giúp du lịch phát triển.",
             "explanation": "Sai ở cụm từ \"quan hệ tỉ lệ nghịch với nhau\". Đoạn tư liệu khẳng định hai lĩnh vực này có \"mối quan hệ tương tác hai chiều\" và hỗ trợ tích cực lẫn nhau: du lịch phát triển bền vững tạo động lực và nguồn lực thúc đẩy bảo vệ di sản, ngược lại di sản được bảo tồn tốt là nguồn lực cốt lõi giúp du lịch phát triển.",
-            "citation_quote": "Trong mối quan hệ tương tác hai chiều, du lịch phát triển góp phần thúc đẩy việc bảo vệ di sản văn hóa, di tích lịch sử của các quốc gia."
+            "citation_quote": "Trong mối quan hệ tương tác hai chiều, du lịch phát triển góp phần thúc đẩy việc bảo vệ di sản văn hóa, di tích lịch sử của các quốc gia.",
+            "key": "d"
           }
         ],
         "question_id": "ex_d4597673b8_q0039",
@@ -3600,7 +3979,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu 1 xác định phạm vi các giá trị lịch sử - văn hóa cấu thành tài nguyên phục vụ mục đích du lịch, còn Tư liệu 2 chứng minh sức hút của hệ thống di sản lịch sử - văn hóa giúp châu Âu trở thành điểm đến du lịch chính.",
             "explanation": "Đúng. Tư liệu 1 xác định phạm vi các giá trị lịch sử - văn hóa cấu thành tài nguyên phục vụ mục đích du lịch, còn Tư liệu 2 chứng minh sức hút của hệ thống di sản lịch sử - văn hóa giúp châu Âu trở thành điểm đến du lịch chính.",
-            "citation_quote": "Tài nguyên du lịch văn hóa bao gồm di tích lịch sử - văn hóa... có thể được sử dụng cho mục đích du lịch... Các khía cạnh văn hóa chiếm khoảng 40% trong giá trị du lịch ở châu Âu."
+            "citation_quote": "Tài nguyên du lịch văn hóa bao gồm di tích lịch sử - văn hóa... có thể được sử dụng cho mục đích du lịch... Các khía cạnh văn hóa chiếm khoảng 40% trong giá trị du lịch ở châu Âu.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -3609,7 +3989,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Theo Tư liệu 1, tài nguyên du lịch văn hóa bao gồm cả nhóm di sản vật thể (di tích lịch sử - văn hóa, cách mạng, khảo cổ, kiến trúc, công trình lao động sáng tạo) và nhóm di sản phi vật thể (giá trị văn hóa truyền thống, lễ hội, văn nghệ dân gian).",
             "explanation": "Đúng. Theo Tư liệu 1, tài nguyên du lịch văn hóa bao gồm cả nhóm di sản vật thể (di tích lịch sử - văn hóa, cách mạng, khảo cổ, kiến trúc, công trình lao động sáng tạo) và nhóm di sản phi vật thể (giá trị văn hóa truyền thống, lễ hội, văn nghệ dân gian).",
-            "citation_quote": "Tài nguyên du lịch văn hóa bao gồm di tích lịch sử - văn hóa, di tích lịch sử cách mạng, khảo cổ, kiến trúc; giá trị văn hóa truyền thống, lễ hội, văn nghệ dân gian"
+            "citation_quote": "Tài nguyên du lịch văn hóa bao gồm di tích lịch sử - văn hóa, di tích lịch sử cách mạng, khảo cổ, kiến trúc; giá trị văn hóa truyền thống, lễ hội, văn nghệ dân gian",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -3618,7 +3999,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Vận dụng quy định tại Tư liệu 1, chùa Bái Đính (Ninh Bình) và chùa Tam Chúc (Hà Nam) là các quần thể công trình kiến trúc văn hóa - tâm linh, kết tinh lao động sáng tạo của con người gắn với sinh hoạt lễ hội truyền thống phục vụ tham quan du lịch, nên thuộc tài nguyên du lịch văn hóa.",
             "explanation": "Đúng. Vận dụng quy định tại Tư liệu 1, chùa Bái Đính (Ninh Bình) và chùa Tam Chúc (Hà Nam) là các quần thể công trình kiến trúc văn hóa - tâm linh, kết tinh lao động sáng tạo của con người gắn với sinh hoạt lễ hội truyền thống phục vụ tham quan du lịch, nên thuộc tài nguyên du lịch văn hóa.",
-            "citation_quote": "kiến trúc; giá trị văn hóa truyền thống, lễ hội, văn nghệ dân gian và các giá trị văn hóa khác, công trình lao động sáng tạo của con người có thể được sử dụng cho mục đích du lịch."
+            "citation_quote": "kiến trúc; giá trị văn hóa truyền thống, lễ hội, văn nghệ dân gian và các giá trị văn hóa khác, công trình lao động sáng tạo của con người có thể được sử dụng cho mục đích du lịch.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -3627,7 +4009,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"chiếm tỉ trọng gần như tuyệt đối\". Theo Tư liệu 2, các khía cạnh văn hóa chỉ chiếm \"khoảng 40%\" trong giá trị du lịch ở châu Âu (60% còn lại thuộc các loại hình du lịch thiên nhiên, nghỉ dưỡng, thương mại, thể thao...), không phải tỉ trọng gần như tuyệt đối.",
             "explanation": "Sai ở cụm từ \"chiếm tỉ trọng gần như tuyệt đối\". Theo Tư liệu 2, các khía cạnh văn hóa chỉ chiếm \"khoảng 40%\" trong giá trị du lịch ở châu Âu (60% còn lại thuộc các loại hình du lịch thiên nhiên, nghỉ dưỡng, thương mại, thể thao...), không phải tỉ trọng gần như tuyệt đối.",
-            "citation_quote": "Các khía cạnh văn hóa chiếm khoảng 40% trong giá trị du lịch ở châu Âu."
+            "citation_quote": "Các khía cạnh văn hóa chiếm khoảng 40% trong giá trị du lịch ở châu Âu.",
+            "key": "d"
           }
         ],
         "question_id": "ex_d4597673b8_q0040",
@@ -3663,7 +4046,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ tuyệt đối \"quần thể di tích duy nhất\". Ngoài Quần thể di tích Cố đô Huế (ghi danh năm 1993), Việt Nam còn có nhiều di tích, quần thể di tích văn hóa khác được UNESCO ghi danh là Di sản thế giới như Phố cổ Hội An, Khu đền tháp Mỹ Sơn (1999), Khu trung tâm Hoàng thành Thăng Long (2010), Thành nhà Hồ (2011), Quần thể danh thắng Tràng An (2014)...",
             "explanation": "Sai ở cụm từ tuyệt đối \"quần thể di tích duy nhất\". Ngoài Quần thể di tích Cố đô Huế (ghi danh năm 1993), Việt Nam còn có nhiều di tích, quần thể di tích văn hóa khác được UNESCO ghi danh là Di sản thế giới như Phố cổ Hội An, Khu đền tháp Mỹ Sơn (1999), Khu trung tâm Hoàng thành Thăng Long (2010), Thành nhà Hồ (2011), Quần thể danh thắng Tràng An (2014)...",
-            "citation_quote": "Được UNESCO ghi danh là Di sản văn hoá thế giới từ năm 1993 nhưng quần thể di tích Cố đô Huế thường xuyên phải đối mặt với nạn xâm hại."
+            "citation_quote": "Được UNESCO ghi danh là Di sản văn hoá thế giới từ năm 1993 nhưng quần thể di tích Cố đô Huế thường xuyên phải đối mặt với nạn xâm hại.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -3672,7 +4056,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"nguy cơ Cố đô Huế có thể bị xâm hại\" (hàm ý giả định chưa xảy ra). Theo đoạn tư liệu, nạn xâm hại tại Cố đô Huế không còn dừng ở mức nguy cơ có thể xảy ra mà đã và đang diễn ra trực tiếp, thường xuyên và nghiêm trọng trên thực tế ở nhiều di tích, hiện vật (lăng mộ bà Trần Thị Nga bị đập phá, đào bới; lăng Khải Định, Quốc Tử Giám, Cửu vị thần công, Phu Văn Lâu, Chùa Thiên Mụ... đã bị tàn phá nghiêm trọng, dẫn đến nguy cơ biến mất di tích).",
             "explanation": "Sai ở cụm từ \"nguy cơ Cố đô Huế có thể bị xâm hại\" (hàm ý giả định chưa xảy ra). Theo đoạn tư liệu, nạn xâm hại tại Cố đô Huế không còn dừng ở mức nguy cơ có thể xảy ra mà đã và đang diễn ra trực tiếp, thường xuyên và nghiêm trọng trên thực tế ở nhiều di tích, hiện vật (lăng mộ bà Trần Thị Nga bị đập phá, đào bới; lăng Khải Định, Quốc Tử Giám, Cửu vị thần công, Phu Văn Lâu, Chùa Thiên Mụ... đã bị tàn phá nghiêm trọng, dẫn đến nguy cơ biến mất di tích).",
-            "citation_quote": "quần thể di tích Cố đô Huế thường xuyên phải đối mặt với nạn xâm hại... nhiều di tích, hiện vật khác như lăng Khải Định, Trường Quốc Tử Giám, bia Quốc học, Cửu vị thần công, Phu Văn Lâu, Chùa Thiên Mụ,... cũng bị tàn phá nghiêm trọng"
+            "citation_quote": "quần thể di tích Cố đô Huế thường xuyên phải đối mặt với nạn xâm hại... nhiều di tích, hiện vật khác như lăng Khải Định, Trường Quốc Tử Giám, bia Quốc học, Cửu vị thần công, Phu Văn Lâu, Chùa Thiên Mụ,... cũng bị tàn phá nghiêm trọng",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -3681,7 +4066,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở nội dung giải thích nguồn gốc số tiền \"thu được thông qua hoạt động du lịch tại Cố đô Huế và được sử dụng một phần\". Đoạn tư liệu nêu rõ 1.274 tỉ đồng là \"tổng mức đầu tư dự kiến cho dự án bảo tồn, tu bổ, phục hồi và phát huy giá trị di tích Cố đô Huế trong giai đoạn 2016 - 2020\", hoàn toàn không nói đây là doanh thu từ du lịch.",
             "explanation": "Sai ở nội dung giải thích nguồn gốc số tiền \"thu được thông qua hoạt động du lịch tại Cố đô Huế và được sử dụng một phần\". Đoạn tư liệu nêu rõ 1.274 tỉ đồng là \"tổng mức đầu tư dự kiến cho dự án bảo tồn, tu bổ, phục hồi và phát huy giá trị di tích Cố đô Huế trong giai đoạn 2016 - 2020\", hoàn toàn không nói đây là doanh thu từ du lịch.",
-            "citation_quote": "tổng mức đầu tư dự kiến cho dự án bảo tồn, tu bổ, phục hồi và phát huy giá trị di tích Cố đô Huế trong giai đoạn 2016 - 2020 lên đến 1274 tỉ đồng."
+            "citation_quote": "tổng mức đầu tư dự kiến cho dự án bảo tồn, tu bổ, phục hồi và phát huy giá trị di tích Cố đô Huế trong giai đoạn 2016 - 2020 lên đến 1274 tỉ đồng.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -3690,7 +4076,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu chỉ rõ nguyên nhân khiến nhiều công trình, hiện vật quý ở Cố đô Huế bị tàn phá nghiêm trọng \"chủ yếu là do ý thức kém của người dân cũng như khách tham quan\", khiến kinh phí tu bổ lớn cũng chỉ như \"muối bỏ bể\" nếu không nâng cao ý thức bảo vệ.",
             "explanation": "Đúng. Đoạn tư liệu chỉ rõ nguyên nhân khiến nhiều công trình, hiện vật quý ở Cố đô Huế bị tàn phá nghiêm trọng \"chủ yếu là do ý thức kém của người dân cũng như khách tham quan\", khiến kinh phí tu bổ lớn cũng chỉ như \"muối bỏ bể\" nếu không nâng cao ý thức bảo vệ.",
-            "citation_quote": "cũng bị tàn phá nghiêm trọng, chủ yếu là do ý thức kém của người dân cũng như khách tham quan."
+            "citation_quote": "cũng bị tàn phá nghiêm trọng, chủ yếu là do ý thức kém của người dân cũng như khách tham quan.",
+            "key": "d"
           }
         ],
         "question_id": "ex_d4597673b8_q0041",
@@ -4367,7 +4754,35 @@ window.GRADE10_ARCHIVE_EXAMS = [
           "Kiến trúc"
         ],
         "ans": 1,
-        "answer": 1
+        "answer": 1,
+        "opts": [
+          "Thiên văn",
+          "Y học",
+          "Văn học",
+          "Kiến trúc"
+        ],
+        "correct_answer": "B",
+        "question_id": "ex_22d86288e9_q0018",
+        "topic": "CHỦ ĐỀ 3: MỘT SỐ NỀN VĂN MINH THẾ GIỚI THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "thong_hieu",
+        "explain": "Kĩ thuật ướp xác là thành tựu tiêu biểu của cư dân Ai Cập cổ đại (gắn với tín ngưỡng linh hồn bất tử), đòi hỏi hiểu biết sâu sắc về giải phẫu cơ thể người (xử lí nội tạng, não bộ, mạch máu) và dược liệu chống phân hủy, nên thuộc lĩnh vực Y học. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Kĩ thuật ướp xác là thành tựu tiêu biểu của cư dân Ai Cập cổ đại (gắn với tín ngưỡng linh hồn bất tử), đòi hỏi hiểu biết sâu sắc về giải phẫu cơ thể người (xử lí nội tạng, não bộ, mạch máu) và dược liệu chống phân hủy, nên thuộc lĩnh vực Y học. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Thiên văn là lĩnh vực quan sát sự vận động của Mặt Trời, Mặt Trăng và các vì sao để tính lịch pháp, không liên quan đến kĩ thuật ướp xác.",
+          "B": "Đúng. Kĩ thuật ướp xác đòi hỏi hiểu biết sâu sắc về giải phẫu cơ thể người, nội tạng và các hợp chất thảo dược khử khuẩn bảo quản thi hài, nên được xếp vào thành tựu tiêu biểu thuộc lĩnh vực Y học.",
+          "C": "Sai. Văn học là nghệ thuật ngôn từ (thơ ca, thần thoại, sử thi, kịch), không bao gồm kĩ thuật xử lý và bảo quản thi hài.",
+          "D": "Sai. Kiến trúc gắn với việc thiết kế và xây dựng lăng mộ, đền tháp (như kim tự tháp để đặt xác ướp), còn bản thân kĩ thuật ướp xác thuộc về Y học."
+        },
+        "visual_summary_md": "`Tín ngưỡng linh hồn bất tử` -> `Thực hành kĩ thuật ướp xác` -> `Hiểu rõ giải phẫu cơ thể & dược chất bảo quản = Thành tựu lĩnh vực Y học (Ai Cập cổ đại)`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — Đối chiếu 3 bộ SGK GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 3",
+            "verbatim_quote": "Văn minh Ai Cập cổ đại: Hình thành lưu vực sông Nin (\"Ai Cập là tặng phẩm của sông Nin\" - Hê-rô-đốt). Thành tựu tiêu biểu: Chữ tượng hình viết trên giấy Pa-pi-rút; Tín ngưỡng đa thần, ướp xác; Toán học (hệ đếm thập phân, số pi xấp xỉ 3,16, hình học đo đạc ruộng đất); Kiến trúc - Điêu khắc (Kim tự tháp Kê-ốp, tượng Nhân sư Sphinx); Thiên văn học và Nông lịch (1 năm 365 ngày chia 12 tháng).",
+            "confidence": 0.98
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
       },
       {
         "q": "Kim tự tháp là công trình kiến trúc tiêu biểu của nền văn minh cổ đại nào sau đây?",
@@ -4454,7 +4869,30 @@ window.GRADE10_ARCHIVE_EXAMS = [
           "Sông Trường Giang"
         ],
         "ans": 1,
-        "answer": 1
+        "answer": 1,
+        "opts": [
+          "Sông Hằng",
+          "Sông Ấn",
+          "Sông Hoàng Hà",
+          "Sông Trường Giang"
+        ],
+        "correct_answer": "B",
+        "explain": "Văn minh Ha-ráp-pa (Harappa - Mô-hen-giô Đa-rô) là nền văn minh cổ đại đầu tiên ở Ấn Độ (khoảng thiên niên kỉ III - II TCN), hình thành và phát triển chủ yếu trên lưu vực sông Ấn (Indus) ở vùng Tây Bắc tiểu lục địa Ấn Độ. Sông Hằng là địa bàn phát triển ở giai đoạn sau, còn Hoàng Hà và Trường Giang thuộc về văn minh Trung Hoa. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Văn minh Ha-ráp-pa (Harappa - Mô-hen-giô Đa-rô) là nền văn minh cổ đại đầu tiên ở Ấn Độ (khoảng thiên niên kỉ III - II TCN), hình thành và phát triển chủ yếu trên lưu vực sông Ấn (Indus) ở vùng Tây Bắc tiểu lục địa Ấn Độ. Sông Hằng là địa bàn phát triển ở giai đoạn sau, còn Hoàng Hà và Trường Giang thuộc về văn minh Trung Hoa. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Lưu vực sông Hằng là trung tâm phát triển văn minh Ấn Độ ở các giai đoạn kế tiếp (thời kì Vê-đa và các vương triều sau), không phải nơi hình thành văn minh Harappa đầu tiên.",
+          "B": "Đúng. Văn minh Harappa (cùng đô thị Mô-hen-giô Đa-rô) hình thành chủ yếu ở lưu vực sông Ấn.",
+          "C": "Sai. Sông Hoàng Hà là cái nôi của văn minh Trung Hoa cổ đại.",
+          "D": "Sai. Sông Trường Giang là dòng sông lớn của văn minh Trung Hoa, không thuộc Ấn Độ."
+        },
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Lich_Su_10_Tong_Hop_3_Bo_Sach.md — Chủ đề 3: Văn minh Ấn Độ thời cổ - trung đại",
+            "verbatim_quote": "Văn minh Ấn Độ thời cổ - trung đại: Hình thành lưu vực sông Ấn (Indus) và sông Hằng (Ganga).",
+            "confidence": 0.98
+          }
+        ]
       },
       {
         "q": "Nền văn minh Ấn Độ cổ - trung đại được hình thành ở châu lục nào sau đây?",
@@ -4623,24 +5061,65 @@ window.GRADE10_ARCHIVE_EXAMS = [
           {
             "letter": "a",
             "text": "Đoạn tư liệu cung cấp thông tin về thành tựu của văn minh Ấn Độ trên các lĩnh vực tôn giáo, kiến trúc và điêu khắc.",
-            "isTrue": true
+            "isTrue": false,
+            "key": "a",
+            "is_true": false,
+            "explain": "Sai ở cụm từ \"trên các lĩnh vực tôn giáo, kiến trúc và điêu khắc\". Đoạn tư liệu tập trung giới thiệu về công trình chùa hang (tiêu biểu là chùa hang A-gian-ta) — thành tựu kết hợp giữa kiến trúc, điêu khắc và hội họa (tranh bích họa), chứ không trình bày thành tựu trên lĩnh vực tôn giáo (như giáo lý, kinh điển) và còn bỏ sót lĩnh vực hội họa.",
+            "explanation": "Sai ở cụm từ \"trên các lĩnh vực tôn giáo, kiến trúc và điêu khắc\". Đoạn tư liệu tập trung giới thiệu về công trình chùa hang (tiêu biểu là chùa hang A-gian-ta) — thành tựu kết hợp giữa kiến trúc, điêu khắc và hội họa (tranh bích họa), chứ không trình bày thành tựu trên lĩnh vực tôn giáo (như giáo lý, kinh điển) và còn bỏ sót lĩnh vực hội họa.",
+            "citation_quote": "chùa hang là một loại công trình đặc biệt của Ấn Độ thời cổ - trung đại, thường là những công trình nghệ thuật kết hợp kiến trúc với điêu khắc, hội họa."
           },
           {
             "letter": "b",
             "text": "Bà – la – môn giáo, Phật giáo, Giai – na giáo là những tôn giáo được du nhập từ bên ngoài và nhanh chóng phát triển mạnh mẽ ở Ấn Độ.",
-            "isTrue": false
+            "isTrue": false,
+            "key": "b",
+            "is_true": false,
+            "explain": "Sai ở cụm từ \"được du nhập từ bên ngoài\". Bà-la-môn giáo, Phật giáo và Giai-na giáo đều là những tôn giáo bản địa ra đời ngay trên đất nước Ấn Độ thời cổ đại, không phải tôn giáo du nhập từ bên ngoài (tôn giáo lớn du nhập từ bên ngoài vào Ấn Độ thời trung đại là Hồi giáo).",
+            "explanation": "Sai ở cụm từ \"được du nhập từ bên ngoài\". Bà-la-môn giáo, Phật giáo và Giai-na giáo đều là những tôn giáo bản địa ra đời ngay trên đất nước Ấn Độ thời cổ đại, không phải tôn giáo du nhập từ bên ngoài (tôn giáo lớn du nhập từ bên ngoài vào Ấn Độ thời trung đại là Hồi giáo).",
+            "citation_quote": "Văn minh Ấn Độ là quê hương của Bà-la-môn giáo (sau là Ấn Độ giáo/Hin-đu giáo), Phật giáo và Giai-na giáo."
           },
           {
             "letter": "c",
             "text": "Chùa hang là một loại công trình kiến trúc tiêu biểu của Ấn Độ thuộc dòng kiến trúc tôn giáo.",
-            "isTrue": true
+            "isTrue": true,
+            "key": "c",
+            "is_true": true,
+            "explain": "Đúng. Đoạn tư liệu khẳng định chùa hang nằm trong số các đền chùa của Bà-la-môn giáo, Phật giáo, Giai-na giáo và là loại công trình đặc biệt tiêu biểu của Ấn Độ thời cổ - trung đại, tức thuộc dòng kiến trúc tôn giáo.",
+            "explanation": "Đúng. Đoạn tư liệu khẳng định chùa hang nằm trong số các đền chùa của Bà-la-môn giáo, Phật giáo, Giai-na giáo và là loại công trình đặc biệt tiêu biểu của Ấn Độ thời cổ - trung đại, tức thuộc dòng kiến trúc tôn giáo.",
+            "citation_quote": "Trong số các đền chùa của các tôn giáo như Bà – la – môn giáo, Phật giáo, Giai – na giáo, chùa hang là một loại công trình đặc biệt của Ấn Độ thời cổ - trung đại"
           },
           {
             "letter": "d",
             "text": "Một trong những yếu tố làm nên giá trị đặc sắc của chùa hang là sự kết hợp hài hòa giữa nghệ thuật kiến trúc với nghệ thuật điêu khắc và hội họa.",
-            "isTrue": true
+            "isTrue": true,
+            "key": "d",
+            "is_true": true,
+            "explain": "Đúng. Tư liệu chỉ rõ chùa hang thường được khoét sâu vào vách núi đá, có nhiều cột chống (kiến trúc) kết hợp trang trí bằng nhiều bức chạm tinh vi (điêu khắc) và những tranh bích họa rất đẹp (hội họa).",
+            "explanation": "Đúng. Tư liệu chỉ rõ chùa hang thường được khoét sâu vào vách núi đá, có nhiều cột chống (kiến trúc) kết hợp trang trí bằng nhiều bức chạm tinh vi (điêu khắc) và những tranh bích họa rất đẹp (hội họa).",
+            "citation_quote": "thường là những công trình nghệ thuật kết hợp kiến trúc với điêu khắc, hội họa... được trang trí bằng nhiều bức chạm tinh vi và những tranh bích họa rất đẹp."
           }
-        ]
+        ],
+        "question_id": "ex_22d86288e9_q0075",
+        "topic": "CHỦ ĐỀ 3: MỘT SỐ NỀN VĂN MINH THẾ GIỚI THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "thong_hieu",
+        "explain": "Đoạn tư liệu giới thiệu về loại hình chùa hang (tiêu biểu là chùa hang A-gian-ta xây dựng từ thế kỉ II TCN đến thế kỉ VIII) — một thành tựu nghệ thuật đặc sắc thuộc dòng kiến trúc tôn giáo của văn minh Ấn Độ thời cổ - trung đại. Giá trị nổi bật của chùa hang nằm ở kỹ thuật khoét vách núi đá kết hợp hài hòa giữa kiến trúc, điêu khắc chạm trổ tinh vi và hội họa bích họa. Bà-la-môn giáo, Phật giáo và Giai-na giáo đều là các tôn giáo bản địa khởi nguồn tại Ấn Độ nên nhận định cho rằng các tôn giáo này du nhập từ bên ngoài là sai.",
+        "explanation_general": "Đoạn tư liệu giới thiệu về loại hình chùa hang (tiêu biểu là chùa hang A-gian-ta xây dựng từ thế kỉ II TCN đến thế kỉ VIII) — một thành tựu nghệ thuật đặc sắc thuộc dòng kiến trúc tôn giáo của văn minh Ấn Độ thời cổ - trung đại. Giá trị nổi bật của chùa hang nằm ở kỹ thuật khoét vách núi đá kết hợp hài hòa giữa kiến trúc, điêu khắc chạm trổ tinh vi và hội họa bích họa. Bà-la-môn giáo, Phật giáo và Giai-na giáo đều là các tôn giáo bản địa khởi nguồn tại Ấn Độ nên nhận định cho rằng các tôn giáo này du nhập từ bên ngoài là sai.",
+        "visual_summary_md": "**Chùa hang Ấn Độ (tiêu biểu: A-gian-ta, thế kỉ II TCN – VIII)**\n- **Dòng kiến trúc**: Kiến trúc tôn giáo bản địa (Bà-la-môn giáo, Phật giáo, Giai-na giáo).\n- **Kỹ thuật & Nghệ thuật**: Khoét sâu vào vách núi đá $\\rightarrow$ Kết hợp hài hòa **Kiến trúc** (cột chống) + **Điêu khắc** (chạm khắc tinh vi) + **Hội họa** (tranh bích họa).",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề bài — Vũ Dương Ninh (Chủ biên), Lịch sử văn minh thế giới, NXB Giáo dục, Hà Nội, 1991, tr.81",
+            "verbatim_quote": "Trong số các đền chùa của các tôn giáo như Bà – la – môn giáo, Phật giáo, Giai – na giáo, chùa hang là một loại công trình đặc biệt của Ấn Độ thời cổ - trung đại, thường là những công trình nghệ thuật kết hợp kiến trúc với điêu khắc, hội họa.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 10 (Bộ Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo) — Chủ đề Văn minh Ấn Độ thời cổ - trung đại",
+            "verbatim_quote": "Ấn Độ là quê hương của nhiều tôn giáo lớn như Bà-la-môn giáo (Hin-đu giáo), Phật giáo; kiến trúc và điêu khắc gắn liền với tôn giáo, tiêu biểu là chùa hang A-gian-ta, đại bảo tháp San-chi.",
+            "confidence": 0.98
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
       },
       {
         "passage": "Đọc đoạn tư liệu sau đây:\nVào thế kỉ VIII, người Ả Rập nhờ dịch tác phẩm Sít – han – ta mà học tập được chữ số Ấn Độ. Từ Ả Rập, hệ thống chữ số này được truyền sang châu Âu, do đó những chữ số này thường bị gọi nhầm là chữ số Ả Rập. Tư liệu sớm nhất về những chữ số này là các bia đá của A – sô – ca khắc từ thế kỉ III TCN. Tuy nhiên, con số 0 được thấy sớm nhất trong một tài liệu Ả rập năm 873, sau đó 3 năm mới thấy trong tài liệu Ấn Độ. Mặc dầu vậy, người ta vẫn cho rằng, số 0 cũng do người Ấn Độ sáng tạo.\n(Theo Vũ Dương Ninh (Chủ biên), Lịch sử văn minh thế giới, NXB Giáo dục, Hà Nội, 1991, tr.81)",
@@ -4653,7 +5132,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Cư dân Ấn Độ cổ đại đã sáng tạo ra hệ thống 10 chữ số tự nhiên (bao gồm cả chữ số 0), đây là đóng góp vĩ đại của văn minh Ấn Độ đối với nền Toán học nhân loại.",
             "explanation": "Đúng. Cư dân Ấn Độ cổ đại đã sáng tạo ra hệ thống 10 chữ số tự nhiên (bao gồm cả chữ số 0), đây là đóng góp vĩ đại của văn minh Ấn Độ đối với nền Toán học nhân loại.",
-            "citation_quote": "Vào thế kỉ VIII, người Ả Rập nhờ dịch tác phẩm Sít – han – ta mà học tập được chữ số Ấn Độ... người ta vẫn cho rằng, số 0 cũng do người Ấn Độ sáng tạo."
+            "citation_quote": "Vào thế kỉ VIII, người Ả Rập nhờ dịch tác phẩm Sít – han – ta mà học tập được chữ số Ấn Độ... người ta vẫn cho rằng, số 0 cũng do người Ấn Độ sáng tạo.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -4662,7 +5142,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở mốc thời gian \"vào khoảng thế kỉ VIII\". Theo tư liệu, thế kỉ VIII là thời điểm người Ả Rập học tập được chữ số Ấn Độ qua dịch thuật, còn tư liệu sớm nhất về hệ thống chữ số Ấn Độ đã xuất hiện trên các bia đá của vua A-sô-ca khắc từ thế kỉ III TCN.",
             "explanation": "Sai ở mốc thời gian \"vào khoảng thế kỉ VIII\". Theo tư liệu, thế kỉ VIII là thời điểm người Ả Rập học tập được chữ số Ấn Độ qua dịch thuật, còn tư liệu sớm nhất về hệ thống chữ số Ấn Độ đã xuất hiện trên các bia đá của vua A-sô-ca khắc từ thế kỉ III TCN.",
-            "citation_quote": "Tư liệu sớm nhất về những chữ số này là các bia đá của A – sô – ca khắc từ thế kỉ III TCN."
+            "citation_quote": "Tư liệu sớm nhất về những chữ số này là các bia đá của A – sô – ca khắc từ thế kỉ III TCN.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -4671,7 +5152,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"do người Ả Rập sáng tạo nên\". Dù con số 0 được tìm thấy sớm trên một tài liệu Ả Rập năm 873, giới nghiên cứu lịch sử vẫn thống nhất khẳng định số 0 là do cư dân Ấn Độ sáng tạo ra, người Ả Rập chỉ tiếp thu và truyền bá sang châu Âu.",
             "explanation": "Sai ở cụm từ \"do người Ả Rập sáng tạo nên\". Dù con số 0 được tìm thấy sớm trên một tài liệu Ả Rập năm 873, giới nghiên cứu lịch sử vẫn thống nhất khẳng định số 0 là do cư dân Ấn Độ sáng tạo ra, người Ả Rập chỉ tiếp thu và truyền bá sang châu Âu.",
-            "citation_quote": "Mặc dầu vậy, người ta vẫn cho rằng, số 0 cũng do người Ấn Độ sáng tạo."
+            "citation_quote": "Mặc dầu vậy, người ta vẫn cho rằng, số 0 cũng do người Ấn Độ sáng tạo.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -4680,7 +5162,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Hệ thống chữ số tự nhiên do cư dân Ấn Độ (phương Đông) sáng tạo, đến thế kỉ VIII được người Ả Rập học tập rồi truyền bá rộng rãi sang châu Âu (phương Tây).",
             "explanation": "Đúng. Hệ thống chữ số tự nhiên do cư dân Ấn Độ (phương Đông) sáng tạo, đến thế kỉ VIII được người Ả Rập học tập rồi truyền bá rộng rãi sang châu Âu (phương Tây).",
-            "citation_quote": "Vào thế kỉ VIII, người Ả Rập nhờ dịch tác phẩm Sít – han – ta mà học tập được chữ số Ấn Độ. Từ Ả Rập, hệ thống chữ số này được truyền sang châu Âu"
+            "citation_quote": "Vào thế kỉ VIII, người Ả Rập nhờ dịch tác phẩm Sít – han – ta mà học tập được chữ số Ấn Độ. Từ Ả Rập, hệ thống chữ số này được truyền sang châu Âu",
+            "key": "d"
           }
         ],
         "question_id": "ex_22d86288e9_q0076",
@@ -4716,7 +5199,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"còn tồn tại nguyên vẹn đến ngày nay\". Đoạn tư liệu nêu rõ trải qua thời gian dài, kim tự tháp Kheops từng bị tàn phá và hư hỏng, bề mặt và kích thước đã thay đổi một phần chứ không còn nguyên vẹn hoàn toàn.",
             "explanation": "Sai ở cụm từ \"còn tồn tại nguyên vẹn đến ngày nay\". Đoạn tư liệu nêu rõ trải qua thời gian dài, kim tự tháp Kheops từng bị tàn phá và hư hỏng, bề mặt và kích thước đã thay đổi một phần chứ không còn nguyên vẹn hoàn toàn.",
-            "citation_quote": "Kheops là đại kim tự tháp, lớn nhất Ai Cập. Qua thời gian, nó từng bị tàn phá và hư hỏng, bề mặt và kích thước thay đổi một phần."
+            "citation_quote": "Kheops là đại kim tự tháp, lớn nhất Ai Cập. Qua thời gian, nó từng bị tàn phá và hư hỏng, bề mặt và kích thước thay đổi một phần.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -4725,7 +5209,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Để lắp ghép chuẩn xác hơn 2,3 triệu khối đá nặng từ 2 đến hơn 50 tấn thành khối chóp tứ giác đều khổng lồ và bền vững, cư dân Ai Cập cổ đại đã phải vận dụng trình độ toán học (nhất là hình học và số học) rất cao.",
             "explanation": "Đúng. Để lắp ghép chuẩn xác hơn 2,3 triệu khối đá nặng từ 2 đến hơn 50 tấn thành khối chóp tứ giác đều khổng lồ và bền vững, cư dân Ai Cập cổ đại đã phải vận dụng trình độ toán học (nhất là hình học và số học) rất cao.",
-            "citation_quote": "Kim tự tháp này được làm từ hơn 2,3 triệu khối đá... Kim tự tháp Ai Cập phản ánh trí tuệ, năng lực của con người cổ đại trong hành trình chinh phục thiên nhiên"
+            "citation_quote": "Kim tự tháp này được làm từ hơn 2,3 triệu khối đá... Kim tự tháp Ai Cập phản ánh trí tuệ, năng lực của con người cổ đại trong hành trình chinh phục thiên nhiên",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -4734,7 +5219,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"Điểm khác biệt của kim tự tháp Kheops so với các kim tự tháp khác\". Việc làm lăng mộ cho các pha-ra-ông (nhà vua) là chức năng chung của các kim tự tháp ở Ai Cập cổ đại chứ không phải điểm khác biệt riêng của kim tự tháp Kheops (điểm nổi bật của Kheops là quy mô lớn nhất Ai Cập).",
             "explanation": "Sai ở cụm từ \"Điểm khác biệt của kim tự tháp Kheops so với các kim tự tháp khác\". Việc làm lăng mộ cho các pha-ra-ông (nhà vua) là chức năng chung của các kim tự tháp ở Ai Cập cổ đại chứ không phải điểm khác biệt riêng của kim tự tháp Kheops (điểm nổi bật của Kheops là quy mô lớn nhất Ai Cập).",
-            "citation_quote": "Kheops là đại kim tự tháp, lớn nhất Ai Cập... Kim tự tháp là lăng mộ của pharaoh, ẩn chứa những thông tin về tôn giáo, tín ngưỡng"
+            "citation_quote": "Kheops là đại kim tự tháp, lớn nhất Ai Cập... Kim tự tháp là lăng mộ của pharaoh, ẩn chứa những thông tin về tôn giáo, tín ngưỡng",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -4743,7 +5229,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định kim tự tháp đến nay vẫn chưa được giải mã hoàn toàn (tiếp tục là đối tượng khám phá, nghiên cứu khoa học) đồng thời khơi gợi cảm hứng sáng tạo bất tận cho điện ảnh, thời trang, hội họa, kiến trúc.",
             "explanation": "Đúng. Tư liệu khẳng định kim tự tháp đến nay vẫn chưa được giải mã hoàn toàn (tiếp tục là đối tượng khám phá, nghiên cứu khoa học) đồng thời khơi gợi cảm hứng sáng tạo bất tận cho điện ảnh, thời trang, hội họa, kiến trúc.",
-            "citation_quote": "Các khám phá về kim tự tháp đã gợi mở những tri thức khoa học phong phú và khơi gợi niềm cảm hứng sáng tạo bất tận cho con người (điện ảnh, thời trang, hội họa, kiến trúc,…)."
+            "citation_quote": "Các khám phá về kim tự tháp đã gợi mở những tri thức khoa học phong phú và khơi gợi niềm cảm hứng sáng tạo bất tận cho con người (điện ảnh, thời trang, hội họa, kiến trúc,…).",
+            "key": "d"
           }
         ],
         "question_id": "ex_22d86288e9_q0077",
@@ -4779,7 +5266,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Lăng Ta-giơ Ma-han được ví như \"viên trân châu của Ấn Độ\" và là hình mẫu hoàn hảo nhất của kiến trúc thời vương triều Mô-gôn, tiêu biểu cho thành tựu kiến trúc và điêu khắc của văn minh Ấn Độ thời trung đại.",
             "explanation": "Đúng. Lăng Ta-giơ Ma-han được ví như \"viên trân châu của Ấn Độ\" và là hình mẫu hoàn hảo nhất của kiến trúc thời vương triều Mô-gôn, tiêu biểu cho thành tựu kiến trúc và điêu khắc của văn minh Ấn Độ thời trung đại.",
-            "citation_quote": "Lăng Ta – giơ Ma – han được xây dựng từ thế kỉ XVII ở A – gra và được ví như “viên trân châu của Ấn Độ”... được coi là hình mẫu hoàn hảo nhất của kiến trúc Mô – gôn ở Ấn Độ"
+            "citation_quote": "Lăng Ta – giơ Ma – han được xây dựng từ thế kỉ XVII ở A – gra và được ví như “viên trân châu của Ấn Độ”... được coi là hình mẫu hoàn hảo nhất của kiến trúc Mô – gôn ở Ấn Độ",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -4788,7 +5276,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"với mục đích ban đầu là làm lăng mộ cho nhà vua Sa – gia – han sau khi ông qua đời\". Theo tư liệu, hoàng đế Sa-gia-han ra lệnh xây dựng lăng Ta-giơ Ma-han để dành cho người vợ của ông là hoàng hậu Mum-ta Ma-han sau khi bà qua đời.",
             "explanation": "Sai ở cụm từ \"với mục đích ban đầu là làm lăng mộ cho nhà vua Sa – gia – han sau khi ông qua đời\". Theo tư liệu, hoàng đế Sa-gia-han ra lệnh xây dựng lăng Ta-giơ Ma-han để dành cho người vợ của ông là hoàng hậu Mum-ta Ma-han sau khi bà qua đời.",
-            "citation_quote": "Hoàng đế Sa – gia – han của vương triều Mô – gôn đã ra lệnh xây dựng lăng Ta – giơ Ma – han cho vợ của ông là Mum – ta – Ma – han sau khi bà qua đời."
+            "citation_quote": "Hoàng đế Sa – gia – han của vương triều Mô – gôn đã ra lệnh xây dựng lăng Ta – giơ Ma – han cho vợ của ông là Mum – ta – Ma – han sau khi bà qua đời.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -4797,7 +5286,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu cho biết kiến trúc lăng Ta-giơ Ma-han tổng hợp các phong cách và yếu tố kiến trúc Ấn Độ, Ba Tư, Hồi giáo (phương Đông) cùng kiến trúc Thổ Nhĩ Kì (Đế quốc Ottoman vắt qua Á - Âu, kế thừa kiến trúc mái vòm phương Tây và kỹ thuật khảm đá cẩm thạch châu Âu thời cận đại sớm).",
             "explanation": "Đúng. Tư liệu cho biết kiến trúc lăng Ta-giơ Ma-han tổng hợp các phong cách và yếu tố kiến trúc Ấn Độ, Ba Tư, Hồi giáo (phương Đông) cùng kiến trúc Thổ Nhĩ Kì (Đế quốc Ottoman vắt qua Á - Âu, kế thừa kiến trúc mái vòm phương Tây và kỹ thuật khảm đá cẩm thạch châu Âu thời cận đại sớm).",
-            "citation_quote": "là sự tổng hợp từ các phong cách và yếu tố của kiến trúc Ba Tư, Thổ Nhĩ Kì, Ấn Độ và Hồi giáo."
+            "citation_quote": "là sự tổng hợp từ các phong cách và yếu tố của kiến trúc Ba Tư, Thổ Nhĩ Kì, Ấn Độ và Hồi giáo.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -4806,7 +5296,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Lăng hoàn thành vào năm 1653 và được UNESCO ghi danh là Di sản thế giới vào năm 1983, tức sau 330 năm (hơn 300 năm) tồn tại.",
             "explanation": "Đúng. Lăng hoàn thành vào năm 1653 và được UNESCO ghi danh là Di sản thế giới vào năm 1983, tức sau 330 năm (hơn 300 năm) tồn tại.",
-            "citation_quote": "Quá trình xây dựng lăng kéo dài trong 22 năm (từ năm 1631 đến năm 1653)... Lăng Ta – giơ Ma – han được UNESCO ghi danh là di sản thế giới năm 1983."
+            "citation_quote": "Quá trình xây dựng lăng kéo dài trong 22 năm (từ năm 1631 đến năm 1653)... Lăng Ta – giơ Ma – han được UNESCO ghi danh là di sản thế giới năm 1983.",
+            "key": "d"
           }
         ],
         "question_id": "ex_22d86288e9_q0078",
@@ -5827,7 +6318,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở nội dung khái quát \"sự phát triển văn học Đông Nam Á theo nhiều dòng văn học khác nhau\". Đoạn tư liệu không phân loại các dòng văn học Đông Nam Á mà phản ánh tầm ảnh hưởng sâu rộng của bộ sử thi Ấn Độ Ra-ma-y-a-na và quá trình bản địa hóa tác phẩm này tại các nước Đông Nam Á.",
             "explanation": "Sai ở nội dung khái quát \"sự phát triển văn học Đông Nam Á theo nhiều dòng văn học khác nhau\". Đoạn tư liệu không phân loại các dòng văn học Đông Nam Á mà phản ánh tầm ảnh hưởng sâu rộng của bộ sử thi Ấn Độ Ra-ma-y-a-na và quá trình bản địa hóa tác phẩm này tại các nước Đông Nam Á.",
-            "citation_quote": "Sử thi Ra – ma – y – a – na có ảnh hưởng lớn ở các quốc gia Đông Nam Á. Hầu như mỗi nước đều có một phiên bản Ra – ma – y – a – na được bản địa hóa"
+            "citation_quote": "Sử thi Ra – ma – y – a – na có ảnh hưởng lớn ở các quốc gia Đông Nam Á. Hầu như mỗi nước đều có một phiên bản Ra – ma – y – a – na được bản địa hóa",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -5836,7 +6328,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"văn minh Ai Cập\". Sử thi Ra-ma-y-a-na (cùng với Ma-ha-bha-ra-ta) là tác phẩm văn học vĩ đại của văn minh Ấn Độ thời cổ - trung đại, không phải của văn minh Ai Cập.",
             "explanation": "Sai ở cụm từ \"văn minh Ai Cập\". Sử thi Ra-ma-y-a-na (cùng với Ma-ha-bha-ra-ta) là tác phẩm văn học vĩ đại của văn minh Ấn Độ thời cổ - trung đại, không phải của văn minh Ai Cập.",
-            "citation_quote": "Văn học Ấn Độ có Kinh Vê-đa và hai bộ sử thi đồ sộ là Ma-ha-bha-ra-ta và Ra-ma-ya-na."
+            "citation_quote": "Văn học Ấn Độ có Kinh Vê-đa và hai bộ sử thi đồ sộ là Ma-ha-bha-ra-ta và Ra-ma-ya-na.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -5845,7 +6338,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Khi truyền bá sang Đông Nam Á, sử thi Ra-ma-y-a-na đã đi sâu vào đời sống tinh thần và văn học dân gian (truyện kể dân gian, trường ca, kịch hát truyền thống) của nhiều dân tộc như Riêm Kê (Cam-pu-chia), Phạ-lắc Phạ-lam (Lào), Dạ Thoa Vương (Việt Nam).",
             "explanation": "Đúng. Khi truyền bá sang Đông Nam Á, sử thi Ra-ma-y-a-na đã đi sâu vào đời sống tinh thần và văn học dân gian (truyện kể dân gian, trường ca, kịch hát truyền thống) của nhiều dân tộc như Riêm Kê (Cam-pu-chia), Phạ-lắc Phạ-lam (Lào), Dạ Thoa Vương (Việt Nam).",
-            "citation_quote": "truyện Ra – ma – kiên của Thái Lan; truyện Ra – ma – y – a – na của In – đô – nê – xi – a; kịch Ra – ma của Mi – an – ma; trường ca Riêm Kê của Cam – pu – chia; trường ca Phạ - lắc Phạ - lam và Xỉn – xay của Lào; truyện Ra – ma – y – a – na, Dạ Thoa Vương của Việt Nam."
+            "citation_quote": "truyện Ra – ma – kiên của Thái Lan; truyện Ra – ma – y – a – na của In – đô – nê – xi – a; kịch Ra – ma của Mi – an – ma; trường ca Riêm Kê của Cam – pu – chia; trường ca Phạ - lắc Phạ - lam và Xỉn – xay của Lào; truyện Ra – ma – y – a – na, Dạ Thoa Vương của Việt Nam.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -5854,7 +6348,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"bản chuyển thể nguyên vẹn\". Tư liệu khẳng định rõ các tác phẩm như trường ca Phạ-lắc Phạ-lam của Lào là những phiên bản đã \"được bản địa hóa\" (cải biên sáng tạo mang đậm bản sắc văn hóa, phong tục bản địa Lào chứ không sao chép hay dịch thuật nguyên vẹn).",
             "explanation": "Sai ở cụm từ \"bản chuyển thể nguyên vẹn\". Tư liệu khẳng định rõ các tác phẩm như trường ca Phạ-lắc Phạ-lam của Lào là những phiên bản đã \"được bản địa hóa\" (cải biên sáng tạo mang đậm bản sắc văn hóa, phong tục bản địa Lào chứ không sao chép hay dịch thuật nguyên vẹn).",
-            "citation_quote": "Hầu như mỗi nước đều có một phiên bản Ra – ma – y – a – na được bản địa hóa... trường ca Phạ - lắc Phạ - lam và Xỉn – xay của Lào"
+            "citation_quote": "Hầu như mỗi nước đều có một phiên bản Ra – ma – y – a – na được bản địa hóa... trường ca Phạ - lắc Phạ - lam và Xỉn – xay của Lào",
+            "key": "d"
           }
         ],
         "question_id": "ex_22d86288e9_q0079",
@@ -5886,24 +6381,65 @@ window.GRADE10_ARCHIVE_EXAMS = [
           {
             "letter": "a",
             "text": "Thời cổ đại, ở phương Đông hình thành được tất cả bốn nền văn minh, bao gồm Ai Cập, Lưỡng Hà, Ấn Độ, Trung Hoa.",
-            "isTrue": true
+            "isTrue": false,
+            "key": "a",
+            "is_true": false,
+            "explain": "Sai ở từ khóa tuyệt đối \"tất cả bốn nền văn minh\". Tư liệu chỉ nêu phương Đông hình thành \"bốn trung tâm văn minh lớn\" là Ai Cập, Lưỡng Hà, Ấn Độ, Trung Hoa; ngoài bốn trung tâm lớn này, phương Đông cổ đại còn có những nền văn minh khác như Ba Tư, Phê-ni-xi hay các nền văn minh cổ ở Đông Nam Á.",
+            "explanation": "Sai ở từ khóa tuyệt đối \"tất cả bốn nền văn minh\". Tư liệu chỉ nêu phương Đông hình thành \"bốn trung tâm văn minh lớn\" là Ai Cập, Lưỡng Hà, Ấn Độ, Trung Hoa; ngoài bốn trung tâm lớn này, phương Đông cổ đại còn có những nền văn minh khác như Ba Tư, Phê-ni-xi hay các nền văn minh cổ ở Đông Nam Á.",
+            "citation_quote": "Thời cổ đại, phương Đông hình thành bốn trung tâm văn minh lớn là Ai Cập, Lưỡng Hà, Ấn Độ, Trung Hoa."
           },
           {
             "letter": "b",
             "text": "Trung Hoa là nền văn minh duy nhất ở phương Đông phát triển liên tục từ thời cổ đại đến thời trung đại.",
-            "isTrue": false
+            "isTrue": false,
+            "key": "b",
+            "is_true": false,
+            "explain": "Sai ở từ khóa tuyệt đối \"duy nhất\". Tư liệu ghi rõ \"Một số nền văn minh phát triển rực rỡ đến thời trung đại\" — ngoài văn minh Trung Hoa còn có văn minh Ấn Độ cũng phát triển lâu dài từ thời cổ đại sang thời trung đại.",
+            "explanation": "Sai ở từ khóa tuyệt đối \"duy nhất\". Tư liệu ghi rõ \"Một số nền văn minh phát triển rực rỡ đến thời trung đại\" — ngoài văn minh Trung Hoa còn có văn minh Ấn Độ cũng phát triển lâu dài từ thời cổ đại sang thời trung đại.",
+            "citation_quote": "Một số nền văn minh phát triển rực rỡ đến thời trung đại."
           },
           {
             "letter": "c",
             "text": "Đặc điểm chung của các nền văn minh ở phương Đông là đều được hình thành trên lưu vực các con sông lớn.",
-            "isTrue": true
+            "isTrue": true,
+            "key": "c",
+            "is_true": true,
+            "explain": "Đúng. Các nền văn minh lớn ở phương Đông cổ đại đều hình thành gắn với lưu vực các dòng sông lớn (sông Nin ở Ai Cập, sông Ti-grơ và Ơ-phrát ở Lưỡng Hà, sông Ấn và sông Hằng ở Ấn Độ, sông Hoàng Hà và Trường Giang ở Trung Hoa), thuận lợi cho nông nghiệp tưới tiêu.",
+            "explanation": "Đúng. Các nền văn minh lớn ở phương Đông cổ đại đều hình thành gắn với lưu vực các dòng sông lớn (sông Nin ở Ai Cập, sông Ti-grơ và Ơ-phrát ở Lưỡng Hà, sông Ấn và sông Hằng ở Ấn Độ, sông Hoàng Hà và Trường Giang ở Trung Hoa), thuận lợi cho nông nghiệp tưới tiêu.",
+            "citation_quote": "Do điều kiện tự nhiên thuận lợi, cư dân phương Đông cổ đại đã sớm hình thành những nền văn minh ở lưu vực các con sông lớn."
           },
           {
             "letter": "d",
             "text": "Văn minh phương Tây ra đời muộn hơn văn minh phương Đông và kế thừa toàn bộ những thành tựu của văn minh phương Đông.",
-            "isTrue": false
+            "isTrue": false,
+            "key": "d",
+            "is_true": false,
+            "explain": "Sai ở cụm từ tuyệt đối \"kế thừa toàn bộ\". Văn minh phương Tây (Hi Lạp – La Mã) ra đời muộn hơn ở khu vực Địa Trung Hải, chỉ tiếp thu có chọn lọc một số thành tựu của phương Đông rồi phát triển sáng tạo trên nền tảng kinh tế thủ công nghiệp, thương nghiệp biển và thể chế dân chủ cổ đại.",
+            "explanation": "Sai ở cụm từ tuyệt đối \"kế thừa toàn bộ\". Văn minh phương Tây (Hi Lạp – La Mã) ra đời muộn hơn ở khu vực Địa Trung Hải, chỉ tiếp thu có chọn lọc một số thành tựu của phương Đông rồi phát triển sáng tạo trên nền tảng kinh tế thủ công nghiệp, thương nghiệp biển và thể chế dân chủ cổ đại.",
+            "citation_quote": "Văn minh phương Tây ở khu vực Địa Trung Hải ra đời muộn hơn, đầu tiên ở Hi Lạp và sau đó ở La Mã. Nền văn minh Hi Lạp – La Mã cổ đại đạt được nhiều thành tựu to lớn"
           }
-        ]
+        ],
+        "question_id": "ex_22d86288e9_q0080",
+        "topic": "CHỦ ĐỀ 3: MỘT SỐ NỀN VĂN MINH THẾ GIỚI THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "thong_hieu",
+        "explain": "Đoạn tư liệu khái quát tiến trình hình thành và phát triển của các nền văn minh phương Đông và phương Tây thời cổ - trung đại. Ở phương Đông, nhờ điều kiện tự nhiên thuận lợi trên lưu vực các con sông lớn, bốn trung tâm văn minh lớn (Ai Cập, Lưỡng Hà, Ấn Độ, Trung Hoa) đã sớm ra đời, trong đó Ấn Độ và Trung Hoa tiếp tục phát triển rực rỡ đến thời trung đại. Cần loại bỏ các mệnh đề chứa lượng từ tuyệt đối sai sự thật như \"tất cả bốn nền văn minh\", \"duy nhất\" và \"kế thừa toàn bộ\".",
+        "explanation_general": "Đoạn tư liệu khái quát tiến trình hình thành và phát triển của các nền văn minh phương Đông và phương Tây thời cổ - trung đại. Ở phương Đông, nhờ điều kiện tự nhiên thuận lợi trên lưu vực các con sông lớn, bốn trung tâm văn minh lớn (Ai Cập, Lưỡng Hà, Ấn Độ, Trung Hoa) đã sớm ra đời, trong đó Ấn Độ và Trung Hoa tiếp tục phát triển rực rỡ đến thời trung đại. Cần loại bỏ các mệnh đề chứa lượng từ tuyệt đối sai sự thật như \"tất cả bốn nền văn minh\", \"duy nhất\" và \"kế thừa toàn bộ\".",
+        "visual_summary_md": "| Tiêu chí | Văn minh phương Đông | Văn minh phương Tây |\n| --- | --- | --- |\n| **Không gian hình thành** | Lưu vực các con sông lớn | Khu vực ven biển Địa Trung Hải |\n| **Trung tâm lớn tiêu biểu** | Ai Cập, Lưỡng Hà, Ấn Độ, Trung Hoa (Ấn Độ & Trung Hoa kéo dài sang trung đại) | Hi Lạp, La Mã (tạo nền tảng cho văn minh châu Âu) |\n| **Thời điểm ra đời** | Sớm hơn | Muộn hơn, tiếp thu có chọn lọc và sáng tạo mới |",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề bài — Sách giáo khoa Lịch sử 10, bộ Chân trời sáng tạo, tr. 17",
+            "verbatim_quote": "Thời cổ đại, phương Đông hình thành bốn trung tâm văn minh lớn là Ai Cập, Lưỡng Hà, Ấn Độ, Trung Hoa. Do điều kiện tự nhiên thuận lợi, cư dân phương Đông cổ đại đã sớm hình thành những nền văn minh ở lưu vực các con sông lớn. Một số nền văn minh phát triển rực rỡ đến thời trung đại.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề bài — Sách giáo khoa Lịch sử 10, bộ Chân trời sáng tạo, tr. 17",
+            "verbatim_quote": "Văn minh phương Tây ở khu vực Địa Trung Hải ra đời muộn hơn, đầu tiên ở Hi Lạp và sau đó ở La Mã. Nền văn minh Hi Lạp – La Mã cổ đại đạt được nhiều thành tựu to lớn, tiếp tục phát triển ở thời Phục hưng, tạo nền tảng cho văn minh châu Âu sau này.",
+            "confidence": 0.98
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
       },
       {
         "passage": "Đọc đoạn tư liệu sau đây:\nNgười Ai Cập cổ đại viết chữ trên giấy pa – pi – rút, người Lưỡng Hà cổ đại viết trên các phiến đất sét ướt rồi đem nung hoặc phơi khô. Người Trung Quốc lại khắc chữ trên các mai rùa, xương thú hoặc thẻ tre. Đến đời Thương, chữ viết của người Trung Quốc mới ra đời. Loại chữ đầu tiên này khắc trên mai rùa và xương thú, được phát hiện lần đầu tiên vào năm 1899 và được gọi là văn tự giáp cốt….\nCho đến nay, người ta đã phát hiện được hơn 100 000 mảnh mai rùa và xương thú có khắc chữ giáp cốt. Tổng số chữ giáp cốt đã phát hiện khoảng 4500 chữ, trong đó đã đọc được 1700 chữ. Chữ giáp cốt đã ghép được những đoạn văn tương đối dài, có đoạn lên tới 100 chữ.\n(Nguyễn Thị Côi, Trịnh Đình Tùng, Nguyễn Mạnh Hưởng, Hướng dẫn sử dụng kênh hình trong sách giáo khoa Lịch sử lớp 10 Trung học phổ thông, NXB Giáo dục, 2009, tr. 17)",
@@ -5916,7 +6452,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"thành tựu về văn học\". Chữ giáp cốt là loại hình văn tự cổ nhất ra đời vào đời Thương, thuộc lĩnh vực chữ viết chứ không phải là một thành tựu về văn học.",
             "explanation": "Sai ở cụm từ \"thành tựu về văn học\". Chữ giáp cốt là loại hình văn tự cổ nhất ra đời vào đời Thương, thuộc lĩnh vực chữ viết chứ không phải là một thành tựu về văn học.",
-            "citation_quote": "Đến đời Thương, chữ viết của người Trung Quốc mới ra đời. Loại chữ đầu tiên này khắc trên mai rùa và xương thú, được phát hiện lần đầu tiên vào năm 1899 và được gọi là văn tự giáp cốt"
+            "citation_quote": "Đến đời Thương, chữ viết của người Trung Quốc mới ra đời. Loại chữ đầu tiên này khắc trên mai rùa và xương thú, được phát hiện lần đầu tiên vào năm 1899 và được gọi là văn tự giáp cốt",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -5925,7 +6462,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu chứng minh cư dân Ai Cập, Lưỡng Hà và Trung Quốc thời cổ đại đều tự sáng tạo ra hệ thống chữ viết riêng gắn với chất liệu sẵn có trong tự nhiên (chữ tượng hình trên pa-pi-rút, chữ trên đất sét, chữ giáp cốt trên mai rùa và xương thú).",
             "explanation": "Đúng. Đoạn tư liệu chứng minh cư dân Ai Cập, Lưỡng Hà và Trung Quốc thời cổ đại đều tự sáng tạo ra hệ thống chữ viết riêng gắn với chất liệu sẵn có trong tự nhiên (chữ tượng hình trên pa-pi-rút, chữ trên đất sét, chữ giáp cốt trên mai rùa và xương thú).",
-            "citation_quote": "Người Ai Cập cổ đại viết chữ trên giấy pa – pi – rút, người Lưỡng Hà cổ đại viết trên các phiến đất sét ướt... Người Trung Quốc lại khắc chữ trên các mai rùa, xương thú hoặc thẻ tre."
+            "citation_quote": "Người Ai Cập cổ đại viết chữ trên giấy pa – pi – rút, người Lưỡng Hà cổ đại viết trên các phiến đất sét ướt... Người Trung Quốc lại khắc chữ trên các mai rùa, xương thú hoặc thẻ tre.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -5934,7 +6472,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"trên các chất liệu giấy khác nhau\". Thời cổ đại, lúc đầu chỉ người Ai Cập viết trên giấy pa-pi-rút, còn người Lưỡng Hà viết trên phiến đất sét và người Trung Quốc khắc trên mai rùa, xương thú hoặc thẻ tre (chưa phải chất liệu giấy).",
             "explanation": "Sai ở cụm từ \"trên các chất liệu giấy khác nhau\". Thời cổ đại, lúc đầu chỉ người Ai Cập viết trên giấy pa-pi-rút, còn người Lưỡng Hà viết trên phiến đất sét và người Trung Quốc khắc trên mai rùa, xương thú hoặc thẻ tre (chưa phải chất liệu giấy).",
-            "citation_quote": "người Lưỡng Hà cổ đại viết trên các phiến đất sét ướt rồi đem nung hoặc phơi khô. Người Trung Quốc lại khắc chữ trên các mai rùa, xương thú hoặc thẻ tre."
+            "citation_quote": "người Lưỡng Hà cổ đại viết trên các phiến đất sét ướt rồi đem nung hoặc phơi khô. Người Trung Quốc lại khắc chữ trên các mai rùa, xương thú hoặc thẻ tre.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -5943,7 +6482,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"và các tác phẩm văn học đồ sộ viết bằng chữ giáp cốt\". Tư liệu nêu rõ chữ giáp cốt mới ghép được những đoạn văn tương đối dài (có đoạn lên tới 100 chữ, chủ yếu là văn bói toán), không hề có các tác phẩm văn học đồ sộ viết bằng loại chữ này.",
             "explanation": "Sai ở cụm từ \"và các tác phẩm văn học đồ sộ viết bằng chữ giáp cốt\". Tư liệu nêu rõ chữ giáp cốt mới ghép được những đoạn văn tương đối dài (có đoạn lên tới 100 chữ, chủ yếu là văn bói toán), không hề có các tác phẩm văn học đồ sộ viết bằng loại chữ này.",
-            "citation_quote": "Tổng số chữ giáp cốt đã phát hiện khoảng 4500 chữ, trong đó đã đọc được 1700 chữ. Chữ giáp cốt đã ghép được những đoạn văn tương đối dài, có đoạn lên tới 100 chữ."
+            "citation_quote": "Tổng số chữ giáp cốt đã phát hiện khoảng 4500 chữ, trong đó đã đọc được 1700 chữ. Chữ giáp cốt đã ghép được những đoạn văn tương đối dài, có đoạn lên tới 100 chữ.",
+            "key": "d"
           }
         ],
         "question_id": "ex_22d86288e9_q0081",
@@ -5979,7 +6519,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở việc gán ghép chất liệu \"trên mai rùa hoặc xương thú\" cho cư dân Ai Cập. Theo bảng dữ kiện và kiến thức lịch sử, viết chữ tượng hình trên mai rùa, xương thú là thành tựu của cư dân Trung Hoa, còn cư dân Ai Cập cổ đại viết chữ tượng hình trên giấy pa-pi-rút.",
             "explanation": "Sai ở việc gán ghép chất liệu \"trên mai rùa hoặc xương thú\" cho cư dân Ai Cập. Theo bảng dữ kiện và kiến thức lịch sử, viết chữ tượng hình trên mai rùa, xương thú là thành tựu của cư dân Trung Hoa, còn cư dân Ai Cập cổ đại viết chữ tượng hình trên giấy pa-pi-rút.",
-            "citation_quote": "Trung Hoa: Chữ tượng hình được viết trên mai rùa, xương thú"
+            "citation_quote": "Trung Hoa: Chữ tượng hình được viết trên mai rùa, xương thú",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -5988,7 +6529,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Ấn Độ là quê hương của Bà-la-môn giáo/Hin-đu giáo và Phật giáo; Trung Quốc là quê hương của Đạo giáo (cùng Nho giáo). Các tôn giáo, học thuyết này đều lan truyền và ảnh hưởng rộng rãi sang các nước láng giềng châu Á.",
             "explanation": "Đúng. Ấn Độ là quê hương của Bà-la-môn giáo/Hin-đu giáo và Phật giáo; Trung Quốc là quê hương của Đạo giáo (cùng Nho giáo). Các tôn giáo, học thuyết này đều lan truyền và ảnh hưởng rộng rãi sang các nước láng giềng châu Á.",
-            "citation_quote": "Trung Hoa: tư tưởng, tôn giáo (Nho giáo, Đạo giáo…); Ấn Độ: tôn giáo (Bà – la – môn giáo, Hin – đu giáo…)"
+            "citation_quote": "Trung Hoa: tư tưởng, tôn giáo (Nho giáo, Đạo giáo…); Ấn Độ: tôn giáo (Bà – la – môn giáo, Hin – đu giáo…)",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -5997,7 +6539,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Việc kiến tạo các công trình kiến trúc đồ sộ thời cổ đại (như Kim tự tháp ở Ai Cập, Vạn Lý Trường Thành ở Trung Hoa, đền tháp ở Ấn Độ) gắn liền mật thiết với việc ứng dụng các thành tựu khoa học tự nhiên, đặc biệt là toán học (hình học, hệ đếm thập phân, chữ số tự nhiên), thiên văn học và vật lý cơ học.",
             "explanation": "Đúng. Việc kiến tạo các công trình kiến trúc đồ sộ thời cổ đại (như Kim tự tháp ở Ai Cập, Vạn Lý Trường Thành ở Trung Hoa, đền tháp ở Ấn Độ) gắn liền mật thiết với việc ứng dụng các thành tựu khoa học tự nhiên, đặc biệt là toán học (hình học, hệ đếm thập phân, chữ số tự nhiên), thiên văn học và vật lý cơ học.",
-            "citation_quote": "Ai Cập: Toán học (nhất là hình học); kiến trúc và điêu khắc... Trung Hoa: toán học (sử dụng hệ số đếm thập phân); kiến trúc và điêu khắc"
+            "citation_quote": "Ai Cập: Toán học (nhất là hình học); kiến trúc và điêu khắc... Trung Hoa: toán học (sử dụng hệ số đếm thập phân); kiến trúc và điêu khắc",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -6006,7 +6549,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"cả ba nền văn minh (Ai Cập, Ấn Độ, Trung Hoa) đều có ảnh hưởng đến văn hóa Việt Nam\". Trong thời cổ - trung đại, văn hóa trên lãnh thổ Việt Nam chịu ảnh hưởng trực tiếp từ văn minh Trung Hoa và văn minh Ấn Độ, còn văn minh Ai Cập ở Bắc Phi không có ảnh hưởng trực tiếp tới văn hóa Việt Nam thời cổ đại.",
             "explanation": "Sai ở cụm từ \"cả ba nền văn minh (Ai Cập, Ấn Độ, Trung Hoa) đều có ảnh hưởng đến văn hóa Việt Nam\". Trong thời cổ - trung đại, văn hóa trên lãnh thổ Việt Nam chịu ảnh hưởng trực tiếp từ văn minh Trung Hoa và văn minh Ấn Độ, còn văn minh Ai Cập ở Bắc Phi không có ảnh hưởng trực tiếp tới văn hóa Việt Nam thời cổ đại.",
-            "citation_quote": "Trong quá trình hình thành và phát triển, người Việt tiếp thu tinh hoa văn minh Trung Hoa và văn minh Ấn Độ."
+            "citation_quote": "Trong quá trình hình thành và phát triển, người Việt tiếp thu tinh hoa văn minh Trung Hoa và văn minh Ấn Độ.",
+            "key": "d"
           }
         ],
         "question_id": "ex_22d86288e9_q0082",
@@ -7081,7 +7625,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"tác động toàn diện... đối với đời sống con người\". Đoạn trích chỉ tập trung phản ánh tác động của hai cuộc cách mạng công nghiệp trên lĩnh vực kinh tế và kĩ thuật sản xuất (thay đổi nguồn động lực, phương thức sản xuất và cơ cấu kinh tế tư bản chủ nghĩa), chưa đề cập tới các mặt xã hội, văn hóa, lối sống hay môi trường.",
             "explanation": "Sai ở cụm từ \"tác động toàn diện... đối với đời sống con người\". Đoạn trích chỉ tập trung phản ánh tác động của hai cuộc cách mạng công nghiệp trên lĩnh vực kinh tế và kĩ thuật sản xuất (thay đổi nguồn động lực, phương thức sản xuất và cơ cấu kinh tế tư bản chủ nghĩa), chưa đề cập tới các mặt xã hội, văn hóa, lối sống hay môi trường.",
-            "citation_quote": "Các cuộc cách mạng công nghiệp lần thứ nhất và lần thứ hai đã làm thay đổi diện mạo các nước tư bản... làm thay đổi căn bản nền sản xuất và cơ cấu kinh tế tư bản chủ nghĩa"
+            "citation_quote": "Các cuộc cách mạng công nghiệp lần thứ nhất và lần thứ hai đã làm thay đổi diện mạo các nước tư bản... làm thay đổi căn bản nền sản xuất và cơ cấu kinh tế tư bản chủ nghĩa",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -7090,7 +7635,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"lần đầu tiên\". Trước khi máy hơi nước của Giêm Oát ra đời (năm 1784), lao động máy móc đã bước đầu thay thế lao động tay chân trong ngành dệt ở Anh với sự ra đời của máy kéo sợi Gien-ni (1764), máy kéo sợi chạy bằng sức nước của Ác-crai-tơ (1769)... Còn máy hơi nước tạo ra \"nguồn động lực mới\" giúp phổ biến máy móc rộng khắp và khởi đầu quá trình công nghiệp hóa.",
             "explanation": "Sai ở cụm từ \"lần đầu tiên\". Trước khi máy hơi nước của Giêm Oát ra đời (năm 1784), lao động máy móc đã bước đầu thay thế lao động tay chân trong ngành dệt ở Anh với sự ra đời của máy kéo sợi Gien-ni (1764), máy kéo sợi chạy bằng sức nước của Ác-crai-tơ (1769)... Còn máy hơi nước tạo ra \"nguồn động lực mới\" giúp phổ biến máy móc rộng khắp và khởi đầu quá trình công nghiệp hóa.",
-            "citation_quote": "Máy hơi nước đã tạo ra nguồn động lực mới, dùng máy móc thay thế sức lao động của con người, khởi đầu quá trình công nghiệp hóa."
+            "citation_quote": "Máy hơi nước đã tạo ra nguồn động lực mới, dùng máy móc thay thế sức lao động của con người, khởi đầu quá trình công nghiệp hóa.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -7099,7 +7645,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"và tự động hóa nền sản xuất\". Theo tư liệu và kiến thức lịch sử, Cách mạng công nghiệp lần thứ nhất chuyển từ thủ công sang cơ khí hóa, Cách mạng công nghiệp lần thứ hai chuyển từ cơ khí hóa sang điện khí hóa; còn tự động hóa nền sản xuất là thành tựu của Cách mạng công nghiệp lần thứ ba (nửa sau thế kỉ XX).",
             "explanation": "Sai ở cụm từ \"và tự động hóa nền sản xuất\". Theo tư liệu và kiến thức lịch sử, Cách mạng công nghiệp lần thứ nhất chuyển từ thủ công sang cơ khí hóa, Cách mạng công nghiệp lần thứ hai chuyển từ cơ khí hóa sang điện khí hóa; còn tự động hóa nền sản xuất là thành tựu của Cách mạng công nghiệp lần thứ ba (nửa sau thế kỉ XX).",
-            "citation_quote": "Cuộc cách mạng công nghiệp lần thứ hai đã chuyển nền sản xuất từ cơ khí hóa sang điện khí hóa"
+            "citation_quote": "Cuộc cách mạng công nghiệp lần thứ hai đã chuyển nền sản xuất từ cơ khí hóa sang điện khí hóa",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -7108,7 +7655,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Cả hai cuộc cách mạng công nghiệp thời cận đại đều tạo ra bước ngoặt căn bản trong phương thức sản xuất tạo ra của cải vật chất: lần thứ nhất chuyển từ lao động thủ công sang cơ khí hóa, lần thứ hai chuyển từ cơ khí hóa sang điện khí hóa.",
             "explanation": "Đúng. Cả hai cuộc cách mạng công nghiệp thời cận đại đều tạo ra bước ngoặt căn bản trong phương thức sản xuất tạo ra của cải vật chất: lần thứ nhất chuyển từ lao động thủ công sang cơ khí hóa, lần thứ hai chuyển từ cơ khí hóa sang điện khí hóa.",
-            "citation_quote": "Với thành tựu của cuộc cách mạng công nghiệp lần thứ nhất, máy móc đã thay thế cho lao động tay chân của con người và chuyển nền sản xuất từ thủ công sang cơ khí hóa. Cuộc cách mạng công nghiệp lần thứ hai đã chuyển nền sản xuất từ cơ khí hóa sang điện khí hóa"
+            "citation_quote": "Với thành tựu của cuộc cách mạng công nghiệp lần thứ nhất, máy móc đã thay thế cho lao động tay chân của con người và chuyển nền sản xuất từ thủ công sang cơ khí hóa. Cuộc cách mạng công nghiệp lần thứ hai đã chuyển nền sản xuất từ cơ khí hóa sang điện khí hóa",
+            "key": "d"
           }
         ],
         "question_id": "ex_720a97d854_q0037",
@@ -7144,7 +7692,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"cuộc cách mạng công nghiệp lần thứ nhất\". Giai đoạn cuối thế kỉ XIX – đầu thế kỉ XX (1880–1913) cùng những tiến bộ luyện kim mới (lò Bét-xơ-me, lò Mác-tanh, phương pháp Tô-mát) làm sản lượng thép tăng vọt là thành tựu của cuộc Cách mạng công nghiệp lần thứ hai, không phải lần thứ nhất.",
             "explanation": "Sai ở cụm từ \"cuộc cách mạng công nghiệp lần thứ nhất\". Giai đoạn cuối thế kỉ XIX – đầu thế kỉ XX (1880–1913) cùng những tiến bộ luyện kim mới (lò Bét-xơ-me, lò Mác-tanh, phương pháp Tô-mát) làm sản lượng thép tăng vọt là thành tựu của cuộc Cách mạng công nghiệp lần thứ hai, không phải lần thứ nhất.",
-            "citation_quote": "Cách mạng công nghiệp lần thứ hai (nửa sau thế kỉ XIX – đầu thế kỉ XX) gắn liền với điện năng, động cơ đốt trong, dầu mỏ và kĩ thuật luyện thép mới."
+            "citation_quote": "Cách mạng công nghiệp lần thứ hai (nửa sau thế kỉ XIX – đầu thế kỉ XX) gắn liền với điện năng, động cơ đốt trong, dầu mỏ và kĩ thuật luyện thép mới.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -7153,7 +7702,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu chỉ rõ sự đảo chiều ngôi thứ công nghiệp thế giới: năm 1860 Anh đứng đầu và Pháp đứng thứ hai, nhưng đến năm 1913 Mỹ và Đức đã vươn lên chiếm vị trí thứ nhất và thứ hai (đẩy Anh, Pháp tụt xuống sau).",
             "explanation": "Đúng. Tư liệu chỉ rõ sự đảo chiều ngôi thứ công nghiệp thế giới: năm 1860 Anh đứng đầu và Pháp đứng thứ hai, nhưng đến năm 1913 Mỹ và Đức đã vươn lên chiếm vị trí thứ nhất và thứ hai (đẩy Anh, Pháp tụt xuống sau).",
-            "citation_quote": "Năm 1860, Anh và Pháp đứng đầu và thứ hai trong nền sản xuất công nghiệp thế giới, nhưng đến năm 1913, Mỹ và Đức lại chiếm hai vị trí đó."
+            "citation_quote": "Năm 1860, Anh và Pháp đứng đầu và thứ hai trong nền sản xuất công nghiệp thế giới, nhưng đến năm 1913, Mỹ và Đức lại chiếm hai vị trí đó.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -7162,7 +7712,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Theo SGK Lịch sử 10, Anh, Mỹ và Đức đều là những quốc gia khởi đầu và đi tiên phong trong cuộc Cách mạng công nghiệp lần thứ hai, song tốc độ tăng trưởng sản lượng thép giai đoạn 1880–1900 chênh lệch rõ rệt: Đức tăng 910%, Mỹ tăng 850%, trong khi Anh chỉ tăng 377%.",
             "explanation": "Đúng. Theo SGK Lịch sử 10, Anh, Mỹ và Đức đều là những quốc gia khởi đầu và đi tiên phong trong cuộc Cách mạng công nghiệp lần thứ hai, song tốc độ tăng trưởng sản lượng thép giai đoạn 1880–1900 chênh lệch rõ rệt: Đức tăng 910%, Mỹ tăng 850%, trong khi Anh chỉ tăng 377%.",
-            "citation_quote": "Anh: Tỉ lệ tăng 377% | Mỹ: Tỉ lệ tăng 850% | Đức: Tỉ lệ tăng 910%"
+            "citation_quote": "Anh: Tỉ lệ tăng 377% | Mỹ: Tỉ lệ tăng 850% | Đức: Tỉ lệ tăng 910%",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -7171,7 +7722,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở phép so sánh \"gấp hơn 9 lần tốc độ tăng trưởng sản lượng thép của nước Anh\". Giai đoạn 1880–1900, sản lượng thép của Đức tăng 910% (gấp hơn 9 lần so với chính nước Đức năm 1880: từ 0,7 lên 6,4 triệu tấn), còn so với tốc độ tăng trưởng của Anh (377%) thì tốc độ tăng trưởng của Đức chỉ gấp 910 / 377 xấp xỉ 2,41 lần.",
             "explanation": "Sai ở phép so sánh \"gấp hơn 9 lần tốc độ tăng trưởng sản lượng thép của nước Anh\". Giai đoạn 1880–1900, sản lượng thép của Đức tăng 910% (gấp hơn 9 lần so với chính nước Đức năm 1880: từ 0,7 lên 6,4 triệu tấn), còn so với tốc độ tăng trưởng của Anh (377%) thì tốc độ tăng trưởng của Đức chỉ gấp 910 / 377 xấp xỉ 2,41 lần.",
-            "citation_quote": "Anh: 1,3 triệu tấn (1880) -> 4,9 triệu tấn (1900), tỉ lệ tăng 377% | Đức: 0,7 triệu tấn (1880) -> 6,4 triệu tấn (1900), tỉ lệ tăng 910%."
+            "citation_quote": "Anh: 1,3 triệu tấn (1880) -> 4,9 triệu tấn (1900), tỉ lệ tăng 377% | Đức: 0,7 triệu tấn (1880) -> 6,4 triệu tấn (1900), tỉ lệ tăng 910%.",
+            "key": "d"
           }
         ],
         "question_id": "ex_720a97d854_q0038",
@@ -7207,7 +7759,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu tập trung phản ánh những biến chuyển về dân số, tỉ lệ cư dân đô thị (gần 50%), diện mạo đô thị và sự hình thành xã hội công nghiệp ở phương Tây cuối thế kỉ XIX - đầu thế kỉ XX, tức tác động về mặt xã hội của cuộc Cách mạng công nghiệp lần thứ hai.",
             "explanation": "Đúng. Đoạn tư liệu tập trung phản ánh những biến chuyển về dân số, tỉ lệ cư dân đô thị (gần 50%), diện mạo đô thị và sự hình thành xã hội công nghiệp ở phương Tây cuối thế kỉ XIX - đầu thế kỉ XX, tức tác động về mặt xã hội của cuộc Cách mạng công nghiệp lần thứ hai.",
-            "citation_quote": "Làn sóng công nghiệp hóa, mức tăng dân số cao, quá trình đô thị hóa tăng tốc đã làm thay đổi hoàn toàn bộ mặt các nước tư bản phương Tây những năm đầu thế kỉ XX."
+            "citation_quote": "Làn sóng công nghiệp hóa, mức tăng dân số cao, quá trình đô thị hóa tăng tốc đã làm thay đổi hoàn toàn bộ mặt các nước tư bản phương Tây những năm đầu thế kỉ XX.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -7216,7 +7769,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Sự phát triển mạnh mẽ của sản xuất công nghiệp cuối thế kỉ XIX - đầu thế kỉ XX đã thúc đẩy làn sóng di cư từ nông thôn ra thành thị, làm biến đổi cơ cấu dân cư khi lần đầu tiên trong lịch sử có khoảng gần 50% dân số các nước phương Tây sinh sống tại các đô thị.",
             "explanation": "Đúng. Sự phát triển mạnh mẽ của sản xuất công nghiệp cuối thế kỉ XIX - đầu thế kỉ XX đã thúc đẩy làn sóng di cư từ nông thôn ra thành thị, làm biến đổi cơ cấu dân cư khi lần đầu tiên trong lịch sử có khoảng gần 50% dân số các nước phương Tây sinh sống tại các đô thị.",
-            "citation_quote": "Lần đầu tiên trong lịch sử nhân loại, khoảng gần 50% dân số các nước phương Tây sống trong các đô thị."
+            "citation_quote": "Lần đầu tiên trong lịch sử nhân loại, khoảng gần 50% dân số các nước phương Tây sống trong các đô thị.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -7225,7 +7779,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'do sự suy giảm của nông nghiệp' và 'đã chiếm một nửa tổng dân số đất nước'. Theo đoạn tư liệu, dân số đô thị ở phương Tây mới chiếm 'khoảng gần 50%' (chưa đạt đúng một nửa ở mọi nước), và nguyên nhân là do 'làn sóng công nghiệp hóa, mức tăng dân số cao, quá trình đô thị hóa tăng tốc' chứ không phải do nông nghiệp suy giảm.",
             "explanation": "Sai ở cụm từ 'do sự suy giảm của nông nghiệp' và 'đã chiếm một nửa tổng dân số đất nước'. Theo đoạn tư liệu, dân số đô thị ở phương Tây mới chiếm 'khoảng gần 50%' (chưa đạt đúng một nửa ở mọi nước), và nguyên nhân là do 'làn sóng công nghiệp hóa, mức tăng dân số cao, quá trình đô thị hóa tăng tốc' chứ không phải do nông nghiệp suy giảm.",
-            "citation_quote": "Lần đầu tiên trong lịch sử nhân loại, khoảng gần 50% dân số các nước phương Tây sống trong các đô thị."
+            "citation_quote": "Lần đầu tiên trong lịch sử nhân loại, khoảng gần 50% dân số các nước phương Tây sống trong các đô thị.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -7234,7 +7789,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Sự vươn lên của các siêu đô thị, trung tâm kinh tế - tài chính với những tòa nhà chọc trời như Chicagô (1885) và New York (1913) tại Mỹ chính là hệ quả tất yếu và biểu trưng cho sự phồn vinh của quá trình công nghiệp hóa, đô thị hóa.",
             "explanation": "Đúng. Sự vươn lên của các siêu đô thị, trung tâm kinh tế - tài chính với những tòa nhà chọc trời như Chicagô (1885) và New York (1913) tại Mỹ chính là hệ quả tất yếu và biểu trưng cho sự phồn vinh của quá trình công nghiệp hóa, đô thị hóa.",
-            "citation_quote": "Những tòa nhà chọc trời bắt đầu được xây dựng như một biểu trưng cho sự phồn vinh của nền kinh tế tư bản chủ nghĩa, mà Mĩ là nước đi đầu. Năm 1885, tòa nhà 10 tầng đầu tiên được xây dựng ở Chicagô, sau đó là tòa nhà cao 57 tầng được khánh thành ở New York năm 1913."
+            "citation_quote": "Những tòa nhà chọc trời bắt đầu được xây dựng như một biểu trưng cho sự phồn vinh của nền kinh tế tư bản chủ nghĩa, mà Mĩ là nước đi đầu. Năm 1885, tòa nhà 10 tầng đầu tiên được xây dựng ở Chicagô, sau đó là tòa nhà cao 57 tầng được khánh thành ở New York năm 1913.",
+            "key": "d"
           }
         ],
         "question_id": "ex_720a97d854_q0039",
@@ -7270,7 +7826,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định các nghiên cứu về điện đã xuất hiện từ thời cổ đại, nhưng động cơ điện đầu tiên — phát minh kĩ thuật đầu tiên ứng dụng điện — mới được Mai-cơn Pha-ra-đây chế tạo vào năm 1821 (đầu thế kỉ XIX).",
             "explanation": "Đúng. Tư liệu khẳng định các nghiên cứu về điện đã xuất hiện từ thời cổ đại, nhưng động cơ điện đầu tiên — phát minh kĩ thuật đầu tiên ứng dụng điện — mới được Mai-cơn Pha-ra-đây chế tạo vào năm 1821 (đầu thế kỉ XIX).",
-            "citation_quote": "Các nghiên cứu về điện có từ thời cổ đại, tuy nhiên động cơ điện đầu tiên được phát minh bởi Mai – cơn Pha – ra – đây (1821)."
+            "citation_quote": "Các nghiên cứu về điện có từ thời cổ đại, tuy nhiên động cơ điện đầu tiên được phát minh bởi Mai – cơn Pha – ra – đây (1821).",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -7279,7 +7836,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'cuộc cách mạng công nghiệp lần thứ nhất'. Động cơ điện, đèn điện và mạng lưới điện xoay chiều (quá trình điện khí hóa) là những thành tựu tiêu biểu của cuộc Cách mạng công nghiệp lần thứ hai (nửa sau thế kỉ XIX - đầu thế kỉ XX), còn Cách mạng công nghiệp lần thứ nhất đặc trưng bởi máy hơi nước (cơ khí hóa).",
             "explanation": "Sai ở cụm từ 'cuộc cách mạng công nghiệp lần thứ nhất'. Động cơ điện, đèn điện và mạng lưới điện xoay chiều (quá trình điện khí hóa) là những thành tựu tiêu biểu của cuộc Cách mạng công nghiệp lần thứ hai (nửa sau thế kỉ XIX - đầu thế kỉ XX), còn Cách mạng công nghiệp lần thứ nhất đặc trưng bởi máy hơi nước (cơ khí hóa).",
-            "citation_quote": "Cuộc cách mạng công nghiệp lần thứ hai đã chuyển nền sản xuất từ cơ khí hóa sang điện khí hóa, làm thay đổi căn bản nền sản xuất và cơ cấu kinh tế tư bản chủ nghĩa."
+            "citation_quote": "Cuộc cách mạng công nghiệp lần thứ hai đã chuyển nền sản xuất từ cơ khí hóa sang điện khí hóa, làm thay đổi căn bản nền sản xuất và cơ cấu kinh tế tư bản chủ nghĩa.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -7288,7 +7846,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Chuỗi phát minh về động cơ điện (Pha-ra-đây), đèn điện sợi đốt (Ê-đi-xơn) và mạng lưới điện xoay chiều (Tét-la) đã trực tiếp đưa nguồn năng lượng điện ứng dụng rộng rãi vào nhà xưởng sản xuất cũng như sinh hoạt đô thị.",
             "explanation": "Đúng. Chuỗi phát minh về động cơ điện (Pha-ra-đây), đèn điện sợi đốt (Ê-đi-xơn) và mạng lưới điện xoay chiều (Tét-la) đã trực tiếp đưa nguồn năng lượng điện ứng dụng rộng rãi vào nhà xưởng sản xuất cũng như sinh hoạt đô thị.",
-            "citation_quote": "Năm 1879, Ê – đi – xơn đã hoàn thiện phát minh ra bóng đèn sợi đốt trong và cùng với Giô – dép Goan thương mại hóa đèn điện giúp thắp sáng các nhà ở, thành phố, nhà xưởng. Ni – cô – lai Tét – la đã thúc đẩy sự phát triển của mạng lưới điện xoay chiều được dùng phổ biến ngày nay."
+            "citation_quote": "Năm 1879, Ê – đi – xơn đã hoàn thiện phát minh ra bóng đèn sợi đốt trong và cùng với Giô – dép Goan thương mại hóa đèn điện giúp thắp sáng các nhà ở, thành phố, nhà xưởng. Ni – cô – lai Tét – la đã thúc đẩy sự phát triển của mạng lưới điện xoay chiều được dùng phổ biến ngày nay.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -7297,7 +7856,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Sau khi hoàn thiện bóng đèn sợi đốt năm 1879 (cuối thế kỉ XIX), Ê-đi-xơn cùng Giô-dép Goan đã thương mại hóa (sản xuất hàng loạt để cung ứng ra thị trường) giúp chiếu sáng rộng rãi nhà ở, thành phố và nhà xưởng.",
             "explanation": "Đúng. Sau khi hoàn thiện bóng đèn sợi đốt năm 1879 (cuối thế kỉ XIX), Ê-đi-xơn cùng Giô-dép Goan đã thương mại hóa (sản xuất hàng loạt để cung ứng ra thị trường) giúp chiếu sáng rộng rãi nhà ở, thành phố và nhà xưởng.",
-            "citation_quote": "Năm 1879, Ê – đi – xơn đã hoàn thiện phát minh ra bóng đèn sợi đốt trong và cùng với Giô – dép Goan thương mại hóa đèn điện giúp thắp sáng các nhà ở, thành phố, nhà xưởng."
+            "citation_quote": "Năm 1879, Ê – đi – xơn đã hoàn thiện phát minh ra bóng đèn sợi đốt trong và cùng với Giô – dép Goan thương mại hóa đèn điện giúp thắp sáng các nhà ở, thành phố, nhà xưởng.",
+            "key": "d"
           }
         ],
         "question_id": "ex_720a97d854_q0040",
@@ -8267,7 +8827,30 @@ window.GRADE10_ARCHIVE_EXAMS = [
           "Đức"
         ],
         "ans": 3,
-        "answer": 3
+        "answer": 3,
+        "opts": [
+          "Mĩ",
+          "Nhật Bản",
+          "Anh",
+          "Đức"
+        ],
+        "correct_answer": "D",
+        "explain": "Khái niệm 'Cách mạng công nghiệp lần thứ tư' (Industrie 4.0 / Công nghiệp 4.0) được chính thức khởi xướng đầu tiên tại Cộng hòa Liên bang Đức (năm 2011–2013) gắn với chiến lược công nghệ cao hóa nền sản xuất công nghiệp. Nước Anh gắn với Cách mạng công nghiệp lần thứ nhất, Mỹ ở châu Mỹ không thuộc châu Âu, còn Nhật Bản thuộc châu Á. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Khái niệm 'Cách mạng công nghiệp lần thứ tư' (Industrie 4.0 / Công nghiệp 4.0) được chính thức khởi xướng đầu tiên tại Cộng hòa Liên bang Đức (năm 2011–2013) gắn với chiến lược công nghệ cao hóa nền sản xuất công nghiệp. Nước Anh gắn với Cách mạng công nghiệp lần thứ nhất, Mỹ ở châu Mỹ không thuộc châu Âu, còn Nhật Bản thuộc châu Á. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai. Mỹ đi đầu về công nghệ cao nhưng nằm ở châu Mỹ, không phải quốc gia ở châu Âu.",
+          "B": "Sai. Nhật Bản nằm ở khu vực Đông Á, không thuộc châu Âu.",
+          "C": "Sai. Nước Anh là quê hương khởi đầu cuộc Cách mạng công nghiệp lần thứ nhất (thế kỉ XVIII), không phải lần thứ tư.",
+          "D": "Đúng. Đức là quốc gia ở châu Âu khởi xướng khái niệm và chiến lược Công nghiệp 4.0 (Cách mạng công nghiệp lần thứ tư)."
+        },
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Lich_Su_10_Tong_Hop_3_Bo_Sach.md — Chủ đề 4: Cách mạng công nghiệp lần thứ tư",
+            "verbatim_quote": "Cách mạng công nghiệp lần thứ tư (từ đầu thế kỉ XXI đến nay - Công nghiệp 4.0): Hợp nhất thế giới thực, thế giới số (ảo) và thế giới sinh học dựa trên các trụ cột: Trí tuệ nhân tạo (AI), Internet vạn vật (IoT), Dữ liệu lớn (Big Data)...",
+            "confidence": 0.97
+          }
+        ]
       }
     ],
     "part2": [
@@ -8278,24 +8861,65 @@ window.GRADE10_ARCHIVE_EXAMS = [
           {
             "letter": "a",
             "text": "Động cơ hơi nước là một trong những phát minh tiêu biểu của cách mạng công nghiệp lần thứ nhất.",
-            "isTrue": true
+            "isTrue": true,
+            "key": "a",
+            "is_true": true,
+            "explain": "Đúng. Động cơ hơi nước (do Giêm Oát hoàn thiện năm 1784) là phát minh quan trọng và tiêu biểu bậc nhất của cuộc Cách mạng công nghiệp lần thứ nhất, tạo nguồn động lực mới thúc đẩy cơ khí hóa sản xuất.",
+            "explanation": "Đúng. Động cơ hơi nước (do Giêm Oát hoàn thiện năm 1784) là phát minh quan trọng và tiêu biểu bậc nhất của cuộc Cách mạng công nghiệp lần thứ nhất, tạo nguồn động lực mới thúc đẩy cơ khí hóa sản xuất.",
+            "citation_quote": "Máy hơi nước đã tạo ra nguồn động lực mới, dùng máy móc thay thế sức lao động của con người, khởi đầu quá trình công nghiệp hóa."
           },
           {
             "letter": "b",
             "text": "Động cơ hơi nước bắt đầu được sử dụng trong các nhà máy từ cuối thế kỉ XVII.",
-            "isTrue": false
+            "isTrue": false,
+            "key": "b",
+            "is_true": false,
+            "explain": "Sai ở mốc thời gian 'cuối thế kỉ XVII'. Theo tư liệu, động cơ hơi nước được sử dụng trong các nhà máy 'từ thập niên 1780 trở đi' (các mốc 1785, 1789), tức là vào cuối thế kỉ XVIII chứ không phải cuối thế kỉ XVII.",
+            "explanation": "Sai ở mốc thời gian 'cuối thế kỉ XVII'. Theo tư liệu, động cơ hơi nước được sử dụng trong các nhà máy 'từ thập niên 1780 trở đi' (các mốc 1785, 1789), tức là vào cuối thế kỉ XVIII chứ không phải cuối thế kỉ XVII.",
+            "citation_quote": "Từ thập niên 1780 trở đi, động cơ hơi nước đã được sử dụng ở các nhà máy."
           },
           {
             "letter": "c",
             "text": "Không chỉ được ứng dụng trong các lĩnh vực sản xuất vật chất, động cơ hơi nước còn được ứng dụng rộng rãi trong các ngành luyện kim, khai mỏ.",
-            "isTrue": true
+            "isTrue": true,
+            "key": "c",
+            "is_true": true,
+            "explain": "Đúng. Bên cạnh ngành công nghiệp nhẹ sản xuất hàng tiêu dùng (dệt len nỉ, dệt vải), động cơ hơi nước còn được ứng dụng rộng rãi trong ngành luyện kim (chạy máy bơm hơi cho lò cao nấu sắt) và khai mỏ (bơm hút nước từ hầm lò mỏ than đá).",
+            "explanation": "Đúng. Bên cạnh ngành công nghiệp nhẹ sản xuất hàng tiêu dùng (dệt len nỉ, dệt vải), động cơ hơi nước còn được ứng dụng rộng rãi trong ngành luyện kim (chạy máy bơm hơi cho lò cao nấu sắt) và khai mỏ (bơm hút nước từ hầm lò mỏ than đá).",
+            "citation_quote": "Những xưởng nấu sắt sử dụng máy hơi nước để chạy máy bơm hơi, giúp cho các lò cao có đầy đủ sức gió; các mỏ than đá dùng máy hơi nước để chạy máy bơm hút nước từ các hầm lò lên, ngành dệt dùng máy hơi nước để tạo ra động lực chuyển các công cụ."
           },
           {
             "letter": "d",
             "text": "Trong vòng 25 năm (1800 – 1825), tổng số máy hơi nước của nước Anh đã tăng hơn 46 lần.",
-            "isTrue": true
+            "isTrue": true,
+            "key": "d",
+            "is_true": true,
+            "explain": "Đúng. Theo số liệu trong tư liệu, năm 1800 toàn nước Anh có 321 cỗ máy hơi nước, đến năm 1825 tăng lên 15.000 cỗ máy. Thực hiện phép chia 15.000 : 321 ta được xấp xỉ 46,73 lần, tức là đã tăng hơn 46 lần trong vòng 25 năm.",
+            "explanation": "Đúng. Theo số liệu trong tư liệu, năm 1800 toàn nước Anh có 321 cỗ máy hơi nước, đến năm 1825 tăng lên 15.000 cỗ máy. Thực hiện phép chia 15.000 : 321 ta được xấp xỉ 46,73 lần, tức là đã tăng hơn 46 lần trong vòng 25 năm.",
+            "citation_quote": "Đến năm 1800, toàn nước Anh đã có 321 cỗ máy hơi nước, với tổng công suất 5210 mã lực. Đến năm 1825 tăng lên 15000 cỗ máy hơi nước với tổng công suất 375000 mã lực."
           }
-        ]
+        ],
+        "question_id": "ex_720a97d854_q0041",
+        "topic": "Chủ đề 4: Các cuộc cách mạng công nghiệp trong lịch sử thế giới (Thời kì cận đại)",
+        "difficulty": "van_dung",
+        "explain": "Đoạn tư liệu làm rõ vai trò bước ngoặt của động cơ hơi nước trong cuộc Cách mạng công nghiệp lần thứ nhất ở nước Anh từ thập niên 1780 (cuối thế kỉ XVIII) đến đầu thế kỉ XIX. Với ưu thế công suất vượt trội và có thể lắp đặt ở mọi nơi không phụ thuộc sức gió hay dòng nước, máy hơi nước được ứng dụng mạnh mẽ trong dệt, luyện kim, khai mỏ. Trong 25 năm (1800 – 1825), số lượng máy hơi nước ở Anh tăng từ 321 lên 15.000 cỗ máy (tăng xấp xỉ 46,73 lần, tức hơn 46 lần).",
+        "explanation_general": "Đoạn tư liệu làm rõ vai trò bước ngoặt của động cơ hơi nước trong cuộc Cách mạng công nghiệp lần thứ nhất ở nước Anh từ thập niên 1780 (cuối thế kỉ XVIII) đến đầu thế kỉ XIX. Với ưu thế công suất vượt trội và có thể lắp đặt ở mọi nơi không phụ thuộc sức gió hay dòng nước, máy hơi nước được ứng dụng mạnh mẽ trong dệt, luyện kim, khai mỏ. Trong 25 năm (1800 – 1825), số lượng máy hơi nước ở Anh tăng từ 321 lên 15.000 cỗ máy (tăng xấp xỉ 46,73 lần, tức hơn 46 lần).",
+        "visual_summary_md": "**Sự bùng nổ ứng dụng động cơ hơi nước ở Anh (Cách mạng công nghiệp lần thứ nhất):**\n`Thập niên 1780 (cuối TK XVIII): Ứng dụng vào nhà máy dệt, luyện kim, khai mỏ` -> `Năm 1800: 321 máy (5.210 mã lực)` -> `Năm 1825: 15.000 máy (375.000 mã lực)` -> `Tăng ~46,73 lần (hơn 46 lần) sau 25 năm`",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề bài — Lưu Tộ Xương, Quang Nhân Hồng, Hàn Thừa Văn, Lịch sử thế giới cận đại (1640 – 1900), NXB TP. Hồ Chí Minh, 2002",
+            "verbatim_quote": "Từ thập niên 1780 trở đi, động cơ hơi nước đã được sử dụng ở các nhà máy... Đến năm 1800, toàn nước Anh đã có 321 cỗ máy hơi nước, với tổng công suất 5210 mã lực. Đến năm 1825 tăng lên 15000 cỗ máy hơi nước với tổng công suất 375000 mã lực.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Cánh diều & Tổng hợp 3 bộ sách GDPT 2018 — Chủ đề 4",
+            "verbatim_quote": "Với thành tựu của cuộc cách mạng công nghiệp lần thứ nhất, máy móc đã thay thế cho lao động tay chân của con người và chuyển nền sản xuất từ thủ công sang cơ khí hóa.",
+            "confidence": 0.98
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
       },
       {
         "passage": "Đọc đoạn tư liệu sau đây:\nSự săn sóc duy nhất của giai cấp tư sản đối với công nhân là pháp luật. Chúng dùng để đối phó khi công nhân bức chúng quá, cũng như đối với động vật không lí tính, chúng chỉ có một công cụ giáo dục đối với công nhân, tức là cái roi, tức là sức mạnh thô bạo. Không thể thuyết phục mà chỉ khiến họ sợ hãi. Vì vậy, không lấy gì làm lạ là những người công nhân bị đối xử như súc vật, nếu không thực sự trở thành súc vật thì chỉ có thể giữ được ý thức là tình cảm của con người nhờ cái lòng căm thù sôi sục và nỗi phấn khích không gì tắt được đối với giai cấp tư sản cầm quyền.\n(Ph. Ăng – ghen, Tình cảnh giai cấp công nhân Anh, NXB Sử học, Hà Nội, 1962, tr.20)",
@@ -8308,7 +8932,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'tác phẩm văn học nghệ thuật' và 'cuối thế kỉ XIX'. 'Tình cảnh giai cấp công nhân Anh' của Ph. Ăng-ghen (viết và xuất bản giữa thế kỉ XIX, năm 1845) là một công trình nghiên cứu lí luận chính trị - kinh tế - xã hội học chứ không phải tác phẩm văn học nghệ thuật cuối thế kỉ XIX.",
             "explanation": "Sai ở cụm từ 'tác phẩm văn học nghệ thuật' và 'cuối thế kỉ XIX'. 'Tình cảnh giai cấp công nhân Anh' của Ph. Ăng-ghen (viết và xuất bản giữa thế kỉ XIX, năm 1845) là một công trình nghiên cứu lí luận chính trị - kinh tế - xã hội học chứ không phải tác phẩm văn học nghệ thuật cuối thế kỉ XIX.",
-            "citation_quote": "Ph. Ăng – ghen, Tình cảnh giai cấp công nhân Anh, NXB Sử học, Hà Nội, 1962"
+            "citation_quote": "Ph. Ăng – ghen, Tình cảnh giai cấp công nhân Anh, NXB Sử học, Hà Nội, 1962",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -8317,7 +8942,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'hai giai cấp đồng minh'. Giai cấp tư sản công nghiệp và giai cấp công nhân (vô sản) hình thành từ các cuộc cách mạng công nghiệp thời cận đại là hai giai cấp có lợi ích đối kháng gay gắt (giai cấp bóc lột và giai cấp bị bóc lột).",
             "explanation": "Sai ở cụm từ 'hai giai cấp đồng minh'. Giai cấp tư sản công nghiệp và giai cấp công nhân (vô sản) hình thành từ các cuộc cách mạng công nghiệp thời cận đại là hai giai cấp có lợi ích đối kháng gay gắt (giai cấp bóc lột và giai cấp bị bóc lột).",
-            "citation_quote": "Hình thành hai giai cấp cơ bản đối kháng là tư sản công nghiệp và vô sản công nghiệp (công nhân)."
+            "citation_quote": "Hình thành hai giai cấp cơ bản đối kháng là tư sản công nghiệp và vô sản công nghiệp (công nhân).",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -8326,7 +8952,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu của Ph. Ăng-ghen chỉ rõ giai cấp tư sản dùng 'pháp luật' để đối phó công nhân và dùng 'cái roi, tức là sức mạnh thô bạo' để đàn áp, bóc lột khiến người công nhân rơi vào tình cảnh khốn cùng.",
             "explanation": "Đúng. Tư liệu của Ph. Ăng-ghen chỉ rõ giai cấp tư sản dùng 'pháp luật' để đối phó công nhân và dùng 'cái roi, tức là sức mạnh thô bạo' để đàn áp, bóc lột khiến người công nhân rơi vào tình cảnh khốn cùng.",
-            "citation_quote": "Sự săn sóc duy nhất của giai cấp tư sản đối với công nhân là pháp luật. Chúng dùng để đối phó khi công nhân bức chúng quá, cũng như đối với động vật không lí tính, chúng chỉ có một công cụ giáo dục đối với công nhân, tức là cái roi, tức là sức mạnh thô bạo."
+            "citation_quote": "Sự săn sóc duy nhất của giai cấp tư sản đối với công nhân là pháp luật. Chúng dùng để đối phó khi công nhân bức chúng quá, cũng như đối với động vật không lí tính, chúng chỉ có một công cụ giáo dục đối với công nhân, tức là cái roi, tức là sức mạnh thô bạo.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -8335,7 +8962,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'các cuộc cách mạng tư sản'. Mâu thuẫn đối kháng giữa giai cấp công nhân và giai cấp tư sản là tiền đề dẫn tới phong trào đấu tranh của công nhân và cách mạng vô sản (cách mạng xã hội chủ nghĩa), còn cách mạng tư sản diễn ra trước đó để lật đổ chế độ phong kiến/thực dân.",
             "explanation": "Sai ở cụm từ 'các cuộc cách mạng tư sản'. Mâu thuẫn đối kháng giữa giai cấp công nhân và giai cấp tư sản là tiền đề dẫn tới phong trào đấu tranh của công nhân và cách mạng vô sản (cách mạng xã hội chủ nghĩa), còn cách mạng tư sản diễn ra trước đó để lật đổ chế độ phong kiến/thực dân.",
-            "citation_quote": "chỉ có thể giữ được ý thức là tình cảm của con người nhờ cái lòng căm thù sôi sục và nỗi phấn khích không gì tắt được đối với giai cấp tư sản cầm quyền."
+            "citation_quote": "chỉ có thể giữ được ý thức là tình cảm của con người nhờ cái lòng căm thù sôi sục và nỗi phấn khích không gì tắt được đối với giai cấp tư sản cầm quyền.",
+            "key": "d"
           }
         ],
         "question_id": "ex_720a97d854_q0042",
@@ -8367,24 +8995,65 @@ window.GRADE10_ARCHIVE_EXAMS = [
           {
             "letter": "a",
             "text": "Ô tô, máy bay là những thành tựu tiêu biểu trong lĩnh vực giao thông vận tải của các cuộc cách mạng công nghiệp thời kì hiện đại.",
-            "isTrue": false
+            "isTrue": false,
+            "key": "a",
+            "is_true": false,
+            "explain": "Sai ở cụm từ 'thời kì hiện đại'. Ô tô và máy bay ra đời cuối thế kỉ XIX - đầu thế kỉ XX là những thành tựu tiêu biểu của cuộc Cách mạng công nghiệp lần thứ hai thuộc thời kì cận đại (còn các cuộc cách mạng công nghiệp thời kì hiện đại là lần thứ ba và lần thứ tư).",
+            "explanation": "Sai ở cụm từ 'thời kì hiện đại'. Ô tô và máy bay ra đời cuối thế kỉ XIX - đầu thế kỉ XX là những thành tựu tiêu biểu của cuộc Cách mạng công nghiệp lần thứ hai thuộc thời kì cận đại (còn các cuộc cách mạng công nghiệp thời kì hiện đại là lần thứ ba và lần thứ tư).",
+            "citation_quote": "Cách mạng công nghiệp lần thứ hai (nửa sau thế kỉ XIX - đầu thế kỉ XX): Đặc trưng gắn liền với việc sử dụng điện năng, động cơ đốt trong, dây chuyền sản xuất hàng loạt (Hăng-ri Pho), ô tô, máy bay."
           },
           {
             "letter": "b",
             "text": "Sự ra đời của máy bay đầu thế kỉ XX đã mở ra khả năng phát triển một loại hình giao thông vận tải hoàn toàn mới lúc bấy giờ.",
-            "isTrue": false
+            "isTrue": true,
+            "key": "b",
+            "is_true": true,
+            "explain": "Đúng. Sự ra đời của máy bay vào đầu thế kỉ XX đã tạo nên cuộc cách mạng trong giao thông vận tải khi mở ra loại hình vận tải đường hàng không hoàn toàn mới bên cạnh đường bộ và đường thủy, đường sắt.",
+            "explanation": "Đúng. Sự ra đời của máy bay vào đầu thế kỉ XX đã tạo nên cuộc cách mạng trong giao thông vận tải khi mở ra loại hình vận tải đường hàng không hoàn toàn mới bên cạnh đường bộ và đường thủy, đường sắt.",
+            "citation_quote": "Bên cạnh đó, sự ra đời của máy bay vào đầu thế kỉ XX cũng tạo nên một cuộc cách mạng trong lĩnh vực giao thông vận tải."
           },
           {
             "letter": "c",
             "text": "Hen – ri Pho là người đầu tiên đã áp dụng máy móc để xây dựng dây chuyền lắp ráp sản xuất ô tô hàng loạt ở nước Mĩ.",
-            "isTrue": true
+            "isTrue": true,
+            "key": "c",
+            "is_true": true,
+            "explain": "Đúng. Tư liệu khẳng định Hen-ri Pho tại Mỹ đã đi đầu áp dụng hệ thống máy móc sản xuất hàng loạt xe ô tô Pho mẫu T (1914), đánh dấu sự ra đời của dây chuyền lắp ráp sản xuất hàng loạt trên quy mô lớn.",
+            "explanation": "Đúng. Tư liệu khẳng định Hen-ri Pho tại Mỹ đã đi đầu áp dụng hệ thống máy móc sản xuất hàng loạt xe ô tô Pho mẫu T (1914), đánh dấu sự ra đời của dây chuyền lắp ráp sản xuất hàng loạt trên quy mô lớn.",
+            "citation_quote": "Năm 1914, Hen – ri Pho sản xuất hàng loạt xe ô tô Pho mẫu T với động cơ đốt trong, đánh dấu sự ra đời dây chuyền sản xuất hàng loạt trên quy mô lớn."
           },
           {
             "letter": "d",
             "text": "CÁCH MẠNG CÔNG NGHIỆP THỜI HIỆN ĐẠI",
-            "isTrue": false
+            "isTrue": true,
+            "key": "d",
+            "is_true": true,
+            "explain": "Đúng. Tư liệu khẳng định Hen-ri Pho tại Mỹ đã đi đầu áp dụng hệ thống máy móc sản xuất hàng loạt xe ô tô Pho mẫu T (1914), đánh dấu sự ra đời của dây chuyền lắp ráp sản xuất hàng loạt trên quy mô lớn.",
+            "explanation": "Đúng. Tư liệu khẳng định Hen-ri Pho tại Mỹ đã đi đầu áp dụng hệ thống máy móc sản xuất hàng loạt xe ô tô Pho mẫu T (1914), đánh dấu sự ra đời của dây chuyền lắp ráp sản xuất hàng loạt trên quy mô lớn.",
+            "citation_quote": "Năm 1914, Hen – ri Pho sản xuất hàng loạt xe ô tô Pho mẫu T với động cơ đốt trong, đánh dấu sự ra đời dây chuyền sản xuất hàng loạt trên quy mô lớn."
           }
-        ]
+        ],
+        "question_id": "ex_720a97d854_q0043",
+        "topic": "Chủ đề 4: Các cuộc cách mạng công nghiệp trong lịch sử thế giới (Thời kì cận đại)",
+        "difficulty": "thong_hieu",
+        "explain": "Đoạn tư liệu trích từ SGK Lịch sử 10 (bộ Chân trời sáng tạo) phản ánh bước tiến vượt bậc trong giao thông vận tải và tổ chức sản xuất của cuộc Cách mạng công nghiệp lần thứ hai (cuối thế kỉ XIX - đầu thế kỉ XX, thời kì cận đại). Việc ứng dụng động cơ đốt trong đã thúc đẩy sự ra đời của ô tô (Pho mẫu T năm 1908), máy bay và đặc biệt là dây chuyền sản xuất hàng loạt trên quy mô lớn của Hen-ri Pho tại Mỹ (1914).",
+        "explanation_general": "Đoạn tư liệu trích từ SGK Lịch sử 10 (bộ Chân trời sáng tạo) phản ánh bước tiến vượt bậc trong giao thông vận tải và tổ chức sản xuất của cuộc Cách mạng công nghiệp lần thứ hai (cuối thế kỉ XIX - đầu thế kỉ XX, thời kì cận đại). Việc ứng dụng động cơ đốt trong đã thúc đẩy sự ra đời của ô tô (Pho mẫu T năm 1908), máy bay và đặc biệt là dây chuyền sản xuất hàng loạt trên quy mô lớn của Hen-ri Pho tại Mỹ (1914).",
+        "visual_summary_md": "**Đột phá giao thông & sản xuất đầu thế kỉ XX (Cách mạng công nghiệp lần thứ hai):**\n`Cải tiến động cơ đốt trong` -> `Ra đời ô tô (Pho mẫu T - 1908) & Máy bay (vận tải hàng không)` -> `Hen-ri Pho áp dụng dây chuyền sản xuất hàng loạt quy mô lớn (1914)`",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề bài — SGK Lịch sử 10, bộ Chân trời sáng tạo (Chủ đề 4)",
+            "verbatim_quote": "Năm 1908, Công ty Pho ở Mĩ cho ra đời loại xe ô tô mẫu T và sau đó phổ biến ra nhiều nước Âu – Mỹ... Năm 1914, Hen – ri Pho sản xuất hàng loạt xe ô tô Pho mẫu T với động cơ đốt trong, đánh dấu sự ra đời dây chuyền sản xuất hàng loạt trên quy mô lớn.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 (3 bộ SGK GDPT 2018: Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Chủ đề 4",
+            "verbatim_quote": "Cách mạng công nghiệp lần thứ hai (nửa sau thế kỉ XIX - đầu thế kỉ XX): Đặc trưng gắn liền với việc sử dụng điện năng, động cơ đốt trong, dầu mỏ, thép, hóa chất, dây chuyền sản xuất hàng loạt (Hăng-ri Pho) và phương tiện thông tin - giao thông mới.",
+            "confidence": 0.98
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
       },
       {
         "passage": "Đọc đoạn tư liệu sau đây:\n“Liên quan tới cách mạng công nghiệp 4.0, rất nhiều người đã đưa ra những “dự đoán tương lai” phong phú. Phổ biến nhất là dự đoán cho rằng lao động hiện tại sẽ bị AI, Robot và IoT thay thế. Một trong những dự đoán thuộc kiểu này cho rằng đến năm 2035, 34% lao động tại Anh, 42% lao động tại Mĩ, 49% lao động tại Nhật Bản sẽ bị AI và Robot thay thế. Năm 2035, tức là sau 15 năm nữa, người ta cũng dự đoán rằng do lái xe tự động mà 98% lao động trong ngành vận tải (taxi, xe buýt, vận chuyển bằng xe tải) sẽ thất nghiệp, các cửa hàng sẽ dần không còn người phục vụ và số lượng người lao động trong lĩnh vực tài chính, bác sĩ, luật sư cũng giảm mạnh”\n(Manabu Sato, (Nguyễn Quốc Vương dịch), Cách mạng công nghiệp 4.0 và tương lai giáo dục, NXB Dân trí, Hà Nội, 2023, tr.12)",
@@ -8397,7 +9066,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu tập trung trình bày các 'dự đoán tương lai' về tỉ lệ và các nhóm ngành lao động sẽ bị AI, Robot và IoT thay thế đến năm 2035 dưới tác động của Cách mạng công nghiệp 4.0 (lần thứ tư).",
             "explanation": "Đúng. Đoạn tư liệu tập trung trình bày các 'dự đoán tương lai' về tỉ lệ và các nhóm ngành lao động sẽ bị AI, Robot và IoT thay thế đến năm 2035 dưới tác động của Cách mạng công nghiệp 4.0 (lần thứ tư).",
-            "citation_quote": "Liên quan tới cách mạng công nghiệp 4.0, rất nhiều người đã đưa ra những “dự đoán tương lai” phong phú. Phổ biến nhất là dự đoán cho rằng lao động hiện tại sẽ bị AI, Robot và IoT thay thế."
+            "citation_quote": "Liên quan tới cách mạng công nghiệp 4.0, rất nhiều người đã đưa ra những “dự đoán tương lai” phong phú. Phổ biến nhất là dự đoán cho rằng lao động hiện tại sẽ bị AI, Robot và IoT thay thế.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -8406,7 +9076,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối 'chỉ'. Cuộc Cách mạng công nghiệp lần thứ tư không chỉ gây ra thách thức mất việc làm đối với lao động truyền thống mà còn mang lại nhiều tác động tích cực to lớn như tăng năng suất lao động, giải phóng con người khỏi lao động nặng nhọc, độc hại và mở ra nhiều ngành nghề công nghệ mới.",
             "explanation": "Sai ở từ khóa tuyệt đối 'chỉ'. Cuộc Cách mạng công nghiệp lần thứ tư không chỉ gây ra thách thức mất việc làm đối với lao động truyền thống mà còn mang lại nhiều tác động tích cực to lớn như tăng năng suất lao động, giải phóng con người khỏi lao động nặng nhọc, độc hại và mở ra nhiều ngành nghề công nghệ mới.",
-            "citation_quote": "Cuộc cách mạng công nghiệp thời hiện đại cũng gây ra những tác động tiêu cực đối với cuộc sống con người như: khiến nhiều người lao động đối diện với nguy cơ mất việc làm"
+            "citation_quote": "Cuộc cách mạng công nghiệp thời hiện đại cũng gây ra những tác động tiêu cực đối với cuộc sống con người như: khiến nhiều người lao động đối diện với nguy cơ mất việc làm",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -8415,7 +9086,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu chỉ rõ dự báo đến năm 2035 có tới 34% lao động tại Anh, 42% tại Mỹ, 49% tại Nhật Bản bị AI và Robot thay thế, 98% lao động ngành vận tải có nguy cơ thất nghiệp, cho thấy nguy cơ thất nghiệp gia tăng trên phạm vi toàn cầu.",
             "explanation": "Đúng. Tư liệu chỉ rõ dự báo đến năm 2035 có tới 34% lao động tại Anh, 42% tại Mỹ, 49% tại Nhật Bản bị AI và Robot thay thế, 98% lao động ngành vận tải có nguy cơ thất nghiệp, cho thấy nguy cơ thất nghiệp gia tăng trên phạm vi toàn cầu.",
-            "citation_quote": "Một trong những dự đoán thuộc kiểu này cho rằng đến năm 2035, 34% lao động tại Anh, 42% lao động tại Mĩ, 49% lao động tại Nhật Bản sẽ bị AI và Robot thay thế."
+            "citation_quote": "Một trong những dự đoán thuộc kiểu này cho rằng đến năm 2035, 34% lao động tại Anh, 42% lao động tại Mĩ, 49% lao động tại Nhật Bản sẽ bị AI và Robot thay thế.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -8424,7 +9096,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối 'chỉ có thể'. Theo tư liệu, AI và Robot không chỉ thay thế sức lao động trong sản xuất vật chất mà còn thay thế mạnh mẽ lao động trong lĩnh vực dịch vụ và lao động trí óc như vận tải (taxi, xe buýt), nhân viên cửa hàng, tài chính, bác sĩ, luật sư.",
             "explanation": "Sai ở từ khóa tuyệt đối 'chỉ có thể'. Theo tư liệu, AI và Robot không chỉ thay thế sức lao động trong sản xuất vật chất mà còn thay thế mạnh mẽ lao động trong lĩnh vực dịch vụ và lao động trí óc như vận tải (taxi, xe buýt), nhân viên cửa hàng, tài chính, bác sĩ, luật sư.",
-            "citation_quote": "do lái xe tự động mà 98% lao động trong ngành vận tải (taxi, xe buýt, vận chuyển bằng xe tải) sẽ thất nghiệp, các cửa hàng sẽ dần không còn người phục vụ và số lượng người lao động trong lĩnh vực tài chính, bác sĩ, luật sư cũng giảm mạnh"
+            "citation_quote": "do lái xe tự động mà 98% lao động trong ngành vận tải (taxi, xe buýt, vận chuyển bằng xe tải) sẽ thất nghiệp, các cửa hàng sẽ dần không còn người phục vụ và số lượng người lao động trong lĩnh vực tài chính, bác sĩ, luật sư cũng giảm mạnh",
+            "key": "d"
           }
         ],
         "question_id": "ex_720a97d854_q0078",
@@ -8619,7 +9292,30 @@ window.GRADE10_ARCHIVE_EXAMS = [
           "Ma – lay – u"
         ],
         "ans": 2,
-        "answer": 2
+        "answer": 2,
+        "opts": [
+          "Chao – Phray – a .",
+          "Ta – ru – ma .",
+          "Phù Nam.",
+          "Ma – lay – u"
+        ],
+        "correct_answer": "C",
+        "explain": "Từ đầu Công nguyên đến thế kỉ VII, trên vùng đất Nam Bộ của Việt Nam ngày nay đã hình thành và phát triển vương quốc cổ Phù Nam (gắn với nền văn hóa Óc Eo rực rỡ). Các tiểu quốc Chao-Phray-a (lưu vực sông Mê Nam - Thái Lan), Ta-ru-ma và Ma-lay-u (ở quần đảo In-đô-nê-xi-a) không nằm trên lãnh thổ Việt Nam. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Từ đầu Công nguyên đến thế kỉ VII, trên vùng đất Nam Bộ của Việt Nam ngày nay đã hình thành và phát triển vương quốc cổ Phù Nam (gắn với nền văn hóa Óc Eo rực rỡ). Các tiểu quốc Chao-Phray-a (lưu vực sông Mê Nam - Thái Lan), Ta-ru-ma và Ma-lay-u (ở quần đảo In-đô-nê-xi-a) không nằm trên lãnh thổ Việt Nam. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. Các tiểu quốc lưu vực sông Chao-Phray-a hình thành trên lãnh thổ Thái Lan ngày nay.",
+          "B": "Sai. Vương quốc cổ Ta-ru-ma hình thành trên đảo Gia-va (In-đô-nê-xi-a ngày nay).",
+          "C": "Đúng. Vương quốc cổ Phù Nam hình thành từ thế kỉ I đến thế kỉ VII trên vùng đất Nam Bộ của Việt Nam ngày nay.",
+          "D": "Sai. Ma-lay-u hình thành trên đảo Xu-ma-tơ-ra (In-đô-nê-xi-a) và bán đảo Mã Lai."
+        },
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Lich_Su_10_Tong_Hop_3_Bo_Sach.md — Chủ đề 5: Văn minh Đông Nam Á thời cổ - trung đại",
+            "verbatim_quote": "Từ trước Công nguyên / đầu Công nguyên đến thế kỉ VII: Giai đoạn hình thành và bước đầu phát triển của các quốc gia cổ đại đầu tiên ở Đông Nam Á (Văn Lang - Âu Lạc, Chăm-pa, Phù Nam trên lãnh thổ Việt Nam; Ta-ru-ma, Ma-lay-u, các tiểu quốc lưu vực sông Chao Phray-a, I-ra-oa-đi...).",
+            "confidence": 0.98
+          }
+        ]
       },
       {
         "q": "Văn minh Đông Nam Á giai đoạn đầu Công nguyên đến thế kỉ VII có điểm tương đồng nào sau đây so với văn minh Đông Nam Á giai đoạn thế kỉ VII đến thế kỉ XV?",
@@ -8630,7 +9326,35 @@ window.GRADE10_ARCHIVE_EXAMS = [
           "Chịu ảnh hưởng sâu sắc của văn minh phương Tây"
         ],
         "ans": 2,
-        "answer": 2
+        "answer": 2,
+        "opts": [
+          "Có sự xâm nhập và lan tỏa của Hồi giáo",
+          "Có sự xâm nhập và lan tỏa của Thiên chúa giáo",
+          "Chịu ảnh hưởng sâu sắc của văn minh Ấn Độ",
+          "Chịu ảnh hưởng sâu sắc của văn minh phương Tây"
+        ],
+        "correct_answer": "C",
+        "question_id": "ex_329f87ea09_q0005",
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "van_dung",
+        "explain": "So sánh hai chặng đường đầu của văn minh Đông Nam Á (đầu Công nguyên – thế kỉ VII và thế kỉ VII – thế kỉ XV), điểm tương đồng nổi bật là cả hai giai đoạn đều diễn ra quá trình giao lưu, tiếp thu sâu sắc những thành tựu của văn minh Ấn Độ (Phật giáo, Ấn Độ giáo, chữ Phạn – Pa-li, sử thi, nghệ thuật đền tháp) và văn minh Trung Hoa trên nền tảng văn hóa bản địa. Còn Hồi giáo chỉ truyền vào ở giai đoạn sau và văn minh phương Tây đến từ thế kỉ XVI. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "So sánh hai chặng đường đầu của văn minh Đông Nam Á (đầu Công nguyên – thế kỉ VII và thế kỉ VII – thế kỉ XV), điểm tương đồng nổi bật là cả hai giai đoạn đều diễn ra quá trình giao lưu, tiếp thu sâu sắc những thành tựu của văn minh Ấn Độ (Phật giáo, Ấn Độ giáo, chữ Phạn – Pa-li, sử thi, nghệ thuật đền tháp) và văn minh Trung Hoa trên nền tảng văn hóa bản địa. Còn Hồi giáo chỉ truyền vào ở giai đoạn sau và văn minh phương Tây đến từ thế kỉ XVI. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai vì Hồi giáo mới ra đời vào thế kỉ VII ở Ả Rập và chỉ du nhập mạnh vào Đông Nam Á từ khoảng thế kỉ XII – XIII (thuộc giai đoạn hai, không có ở giai đoạn đầu CN – thế kỉ VII).",
+          "B": "Sai vì Thiên Chúa giáo mới bắt đầu du nhập vào Đông Nam Á từ thế kỉ XVI (giai đoạn thứ ba).",
+          "C": "Đúng vì xuyên suốt cả hai giai đoạn (đầu Công nguyên – thế kỉ VII và thế kỉ VII – thế kỉ XV), văn minh Đông Nam Á đều chịu ảnh hưởng sâu sắc, toàn diện từ văn minh Ấn Độ về tôn giáo, chữ viết, văn học, kiến trúc.",
+          "D": "Sai vì văn minh phương Tây chỉ bắt đầu ảnh hưởng tới Đông Nam Á từ thế kỉ XVI trở đi."
+        },
+        "visual_summary_md": "| Giai đoạn | Điểm tương đồng nổi bật |\n|---|---|\n| Đầu CN -> Thế kỉ VII | Đều chịu ảnh hưởng sâu sắc của văn minh Ấn Độ (và Trung Hoa) trên nền văn hóa bản địa |\n| Thế kỉ VII -> Thế kỉ XV | Tiếp thu chọn lọc văn minh Ấn Độ - Trung Hoa để định hình bản sắc dân tộc rực rỡ |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ sách GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 5",
+            "verbatim_quote": "1. Từ trước Công nguyên / đầu Công nguyên đến thế kỉ VII: Chịu ảnh hưởng mạnh của văn minh Ấn Độ và Trung Hoa. 2. Từ thế kỉ VII đến cuối thế kỉ XV: văn hóa dân tộc định hình bản sắc rõ nét trên cơ sở tiếp thu có chọn lọc Ấn Độ - Trung Hoa.",
+            "confidence": 0.98
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
       },
       {
         "q": "Văn minh Đông Nam Á từ thế kỉ XVI đến thế kỉ XIX có điểm khác biệt nào sau đây so với văn minh Đông Nam Á giai đoạn thế kỉ VII đến thế kỉ XV?",
@@ -8822,7 +9546,41 @@ window.GRADE10_ARCHIVE_EXAMS = [
           "Tín ngưỡng phồn thực."
         ],
         "ans": 2,
-        "answer": 2
+        "answer": 2,
+        "opts": [
+          "Thờ thần động vật.",
+          "Thờ thần tự nhiên.",
+          "Thờ cúng tổ tiên.",
+          "Tín ngưỡng phồn thực."
+        ],
+        "correct_answer": "C",
+        "question_id": "ex_329f87ea09_q0011",
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "thong_hieu",
+        "explain": "Câu ca dao 'Dù ai đi ngược về xuôi / Nhớ ngày giỗ Tổ mùng mười tháng Ba' nhắc nhở con cháu đất Việt hướng về cội nguồn dân tộc, tưởng nhớ công lao dựng nước của các Vua Hùng. Đây là biểu hiện tiêu biểu ở tầm quốc gia của tín ngưỡng thờ cúng tổ tiên — một nét đẹp văn hóa bản địa lâu đời ở Việt Nam và Đông Nam Á, đã được UNESCO ghi danh là Di sản văn hóa phi vật thể đại diện của nhân loại năm 2012. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Câu ca dao 'Dù ai đi ngược về xuôi / Nhớ ngày giỗ Tổ mùng mười tháng Ba' nhắc nhở con cháu đất Việt hướng về cội nguồn dân tộc, tưởng nhớ công lao dựng nước của các Vua Hùng. Đây là biểu hiện tiêu biểu ở tầm quốc gia của tín ngưỡng thờ cúng tổ tiên — một nét đẹp văn hóa bản địa lâu đời ở Việt Nam và Đông Nam Á, đã được UNESCO ghi danh là Di sản văn hóa phi vật thể đại diện của nhân loại năm 2012. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai vì Giỗ Tổ Hùng Vương tưởng nhớ các vị Vua Hùng có công dựng nước Văn Lang, không phải tục thờ động vật.",
+          "B": "Sai vì thờ thần tự nhiên gắn với thần Mặt Trời, thần Sông, thần Núi, thần Lúa; còn Vua Hùng được tôn kính với tư cách Tổ tiên chung của dân tộc.",
+          "C": "Đúng vì lễ Giỗ Tổ Hùng Vương (mùng 10 tháng Ba âm lịch) là biểu hiện cao đẹp và tập trung nhất của tín ngưỡng thờ cúng tổ tiên của người Việt Nam.",
+          "D": "Sai vì tín ngưỡng phồn thực hướng tới ước vọng sinh sôi nảy nở qua các biểu tượng âm – dương, không phải lễ giỗ tưởng niệm tổ tiên dựng nước."
+        },
+        "visual_summary_md": "Giỗ Tổ Hùng Vương (10/3 âm lịch) -> Tưởng nhớ công ơn các Vua Hùng dựng nước ('Uống nước nhớ nguồn') -> Biểu hiện tiêu biểu của Tín ngưỡng thờ cúng tổ tiên",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Sách giáo khoa Lịch sử 10, Bộ Cánh diều, tr. 55 (Tư liệu chuẩn #32)",
+            "verbatim_quote": "Lễ hội đền Hùng tại Phú Thọ được tổ chức vào ngày 10 tháng Ba âm lịch hằng năm. Đây là dịp người dân Việt Nam tưởng nhớ công lao dựng nước của các Vua Hùng, thể hiện đạo lý truyền thống 'uống nước nhớ nguồn' và tinh thần đại đoàn kết. Năm 2012, UNESCO đã ghi danh Tín ngưỡng thờ cúng Hùng Vương là Di sản Văn hóa phi vật thể đại diện của nhân loại",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ sách GDPT 2018, Chủ đề 5",
+            "verbatim_quote": "Tín ngưỡng bản địa: Tín ngưỡng thờ cúng tổ tiên (như Giỗ Tổ Hùng Vương ở Việt Nam)",
+            "confidence": 0.98
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
       },
       {
         "q": "Nội dung nào sau đây phản ánh đúng đặc điểm của các hình thức tín ngưỡng bản địa của cư dân Đông Nam Á ?",
@@ -8944,7 +9702,41 @@ window.GRADE10_ARCHIVE_EXAMS = [
           "Thiên chúa giáo"
         ],
         "ans": 3,
-        "answer": 3
+        "answer": 3,
+        "opts": [
+          "Phật giáo",
+          "Đạo giáo",
+          "Hồi giáo",
+          "Thiên chúa giáo"
+        ],
+        "correct_answer": "D",
+        "question_id": "ex_329f87ea09_q0015",
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "nhan_biet",
+        "explain": "Từ đầu thế kỉ XVI, sau các cuộc phát kiến địa lí mở ra tuyến đường biển nối liền Tây Âu với châu Á, các giáo sĩ phương Tây đã theo các thương thuyền đến truyền đạo tại Đông Nam Á (mở đầu bằng thánh lễ năm 1521 tại Phi-líp-pin, sau đó lan rộng sang Ma-lắc-ca, In-đô-nê-xi-a, Việt Nam...), đưa Thiên Chúa giáo từng bước du nhập và phát triển ở khu vực. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Từ đầu thế kỉ XVI, sau các cuộc phát kiến địa lí mở ra tuyến đường biển nối liền Tây Âu với châu Á, các giáo sĩ phương Tây đã theo các thương thuyền đến truyền đạo tại Đông Nam Á (mở đầu bằng thánh lễ năm 1521 tại Phi-líp-pin, sau đó lan rộng sang Ma-lắc-ca, In-đô-nê-xi-a, Việt Nam...), đưa Thiên Chúa giáo từng bước du nhập và phát triển ở khu vực. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai vì Phật giáo du nhập vào Đông Nam Á từ những thế kỉ đầu Công nguyên qua các nhà sư Ấn Độ và Trung Hoa.",
+          "B": "Sai vì Đạo giáo du nhập từ Trung Hoa từ đầu Công nguyên (tiêu biểu ở Việt Nam thời Bắc thuộc và độc lập tự chủ), không gắn với giáo sĩ phương Tây thế kỉ XVI.",
+          "C": "Sai vì Hồi giáo được truyền bá vào Đông Nam Á chủ yếu qua các thương nhân Ả Rập và Ấn Độ từ khoảng thế kỉ XII – XIII.",
+          "D": "Đúng vì từ thế kỉ XVI, theo chân các đoàn tàu buôn và hoạt động truyền đạo của các giáo sĩ phương Tây (Bồ Đào Nha, Tây Ban Nha, Pháp...), Thiên Chúa giáo đã từng bước du nhập vào Đông Nam Á."
+        },
+        "visual_summary_md": "Thế kỉ XVI -> Hoạt động truyền giáo của các giáo sĩ phương Tây (Tây Ban Nha, Bồ Đào Nha, Pháp...) -> Thiên Chúa giáo từng bước du nhập vào Đông Nam Á",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ sách GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 5",
+            "verbatim_quote": "Từ thế kỉ XVI đến thế kỉ XIX: đánh dấu sự du nhập văn hóa phương Tây (Thiên Chúa giáo — như thánh lễ đầu tiên ở Phi-líp-pin năm 1521, chữ viết La-tinh như chữ Quốc ngữ ở Việt Nam, kiến trúc phương Tây).",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Sách giáo khoa Lịch sử 10, Bộ Cánh diều, tr. 48 (Tư liệu chuẩn #26)",
+            "verbatim_quote": "Thánh lễ Thiên chúa giáo đầu tiên diễn ra ở Phi – lip – pin vào ngày 31/3/1521... đánh dấu việc Thiên chúa giáo lần đầu tiên xuất hiện ở Phi – lip – pin và cũng là thánh lễ đầu tiên ở Đông Nam Á.",
+            "confidence": 0.98
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
       },
       {
         "q": "Từ khoảng thế kỉ XIII, tôn giáo nào theo chân các thương nhân A-rập và Ấn Độ du nhập vào Đông Nam Á?",
@@ -8996,7 +9788,35 @@ window.GRADE10_ARCHIVE_EXAMS = [
           "Hin-đu giáo, Công giáo."
         ],
         "ans": 0,
-        "answer": 0
+        "answer": 0,
+        "opts": [
+          "Phật giáo, Hin-đu giáo.",
+          "Phật giáo, Hồi giáo",
+          "Hồi giáo, Hin-đu giáo.",
+          "Hin-đu giáo, Công giáo."
+        ],
+        "correct_answer": "A",
+        "question_id": "ex_329f87ea09_q0014",
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "nhan_biet",
+        "explain": "Thông qua con đường giao thương hàng hải và hoạt động truyền giáo hòa bình của các tăng lữ, hai tôn giáo lớn khởi nguồn từ Ấn Độ là Phật giáo và Ấn Độ giáo (Bà La Môn giáo / Hin-đu giáo) đã sớm truyền bá mạnh mẽ vào khu vực Đông Nam Á ngay từ những thế kỉ đầu Công nguyên, để lại dấu ấn sâu đậm trong đời sống tâm linh và kiến trúc – điêu khắc của khu vực. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Thông qua con đường giao thương hàng hải và hoạt động truyền giáo hòa bình của các tăng lữ, hai tôn giáo lớn khởi nguồn từ Ấn Độ là Phật giáo và Ấn Độ giáo (Bà La Môn giáo / Hin-đu giáo) đã sớm truyền bá mạnh mẽ vào khu vực Đông Nam Á ngay từ những thế kỉ đầu Công nguyên, để lại dấu ấn sâu đậm trong đời sống tâm linh và kiến trúc – điêu khắc của khu vực. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng vì Phật giáo ra đời tại Ấn Độ vào thế kỉ VI TCN và được truyền bá hòa bình, sâu rộng vào các nước Đông Nam Á từ những thế kỉ đầu Công nguyên.",
+          "B": "Sai vì Đạo giáo có nguồn gốc từ Trung Quốc (ra đời cuối thế kỉ II), chủ yếu ảnh hưởng tới Việt Nam và cộng đồng người Hoa.",
+          "C": "Sai vì Hồi giáo có nguồn gốc từ bán đảo Ả Rập (Tây Á), du nhập vào Đông Nam Á từ khoảng thế kỉ XII – XIII.",
+          "D": "Sai vì Thiên Chúa giáo có nguồn gốc từ vùng Tây Á thuộc Đế quốc La Mã và được các giáo sĩ phương Tây truyền vào Đông Nam Á từ thế kỉ XVI."
+        },
+        "visual_summary_md": "Ấn Độ cổ đại (Quê hương Phật giáo & Ấn Độ giáo) -> Con đường buôn bán biển & truyền giáo hòa bình -> Truyền bá mạnh mẽ vào Đông Nam Á từ đầu Công nguyên",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ sách GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 3 & Chủ đề 5",
+            "verbatim_quote": "Văn minh Ấn Độ thời cổ - trung đại: Tôn giáo (quê hương của Bà La Môn giáo / Ấn Độ giáo (Hindu giáo) và Phật giáo do Thích Ca Mâu Ni sáng lập thế kỉ VI TCN)... Ảnh hưởng hòa bình, sâu rộng sang Đông Nam Á qua con đường buôn bán và truyền giáo.",
+            "confidence": 0.98
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
       },
       {
         "q": "Ở khu vực Đông Nam Á, quốc gia nào sau đây chịu ảnh hưởng sâu sắc nhất của văn minh Trung Hoa?",
@@ -9007,7 +9827,30 @@ window.GRADE10_ARCHIVE_EXAMS = [
           "Mi-an-ma."
         ],
         "ans": 0,
-        "answer": 0
+        "answer": 0,
+        "opts": [
+          "Việt Nam.",
+          "Thái Lan.",
+          "Ma-lai-xi-a.",
+          "Mi-an-ma."
+        ],
+        "correct_answer": "A",
+        "explain": "Trong khu vực Đông Nam Á, Việt Nam có vị trí địa lí tiếp giáp trực tiếp với Trung Quốc ở phía Bắc nên tiếp thu ảnh hưởng sâu sắc nhất của văn minh Trung Hoa (về chữ Hán - tạo cơ sở sáng tạo chữ Nôm, Nho giáo, thể chế nhà nước, khoa cử...) bên cạnh nền văn hóa bản địa. Thái Lan và Mi-an-ma chịu ảnh hưởng chủ yếu của văn minh Ấn Độ; Ma-lai-xi-a chịu ảnh hưởng Ấn Độ và Hồi giáo. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Trong khu vực Đông Nam Á, Việt Nam có vị trí địa lí tiếp giáp trực tiếp với Trung Quốc ở phía Bắc nên tiếp thu ảnh hưởng sâu sắc nhất của văn minh Trung Hoa (về chữ Hán - tạo cơ sở sáng tạo chữ Nôm, Nho giáo, thể chế nhà nước, khoa cử...) bên cạnh nền văn hóa bản địa. Thái Lan và Mi-an-ma chịu ảnh hưởng chủ yếu của văn minh Ấn Độ; Ma-lai-xi-a chịu ảnh hưởng Ấn Độ và Hồi giáo. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Việt Nam là quốc gia ở Đông Nam Á chịu ảnh hưởng sâu sắc nhất của văn minh Trung Hoa trên nhiều phương diện (chữ viết, tư tưởng Nho giáo, thể chế).",
+          "B": "Sai. Thái Lan chịu ảnh hưởng đậm nét của văn minh Ấn Độ (Phật giáo Nam tông, chữ viết gốc Phạn/Pali).",
+          "C": "Sai. Ma-lai-xi-a chịu ảnh hưởng của văn minh Ấn Độ và sau đó là văn minh Ả Rập - Hồi giáo.",
+          "D": "Sai. Mi-an-ma chịu ảnh hưởng chủ yếu từ văn minh Ấn Độ."
+        },
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 10 (Chương trình GDPT 2018) — Chủ đề 5: Văn minh Đông Nam Á thời cổ - trung đại",
+            "verbatim_quote": "Trong khu vực Đông Nam Á, các quốc gia tiếp thu ảnh hưởng văn minh Ấn Độ và Trung Hoa theo mức độ khác nhau; Việt Nam là quốc gia chịu ảnh hưởng sâu sắc nhất của văn minh Trung Hoa.",
+            "confidence": 0.98
+          }
+        ]
       },
       {
         "q": "Nội dung nào sau đây phản ánh đúng đặc điểm của các tôn giáo ở khu vực Đông Nam Á thời kì cổ - trung đại?",
@@ -9620,7 +10463,41 @@ window.GRADE10_ARCHIVE_EXAMS = [
           "đấu trường La Mã"
         ],
         "ans": 0,
-        "answer": 0
+        "answer": 0,
+        "opts": [
+          "trống đồng Đông Sơn",
+          "tượng lực sĩ ném đĩa",
+          "tượng thần vệ nữ Mi – lô",
+          "đấu trường La Mã"
+        ],
+        "correct_answer": "A",
+        "question_id": "ex_329f87ea09_q0033",
+        "topic": "Chủ đề 5: Văn minh Đông Nam Á thời cổ - trung đại",
+        "difficulty": "nhan_biet",
+        "explain": "Trước khi tiếp thu ảnh hưởng từ văn minh Ấn Độ và Trung Hoa, cư dân Đông Nam Á đã đạt trình độ cao về kĩ thuật đúc đồng và nghệ thuật chạm khắc hoa văn tạo hình, tiêu biểu nhất là trống đồng Đông Sơn. Các phương án B, C, D đều là thành tựu của nền văn minh Hy Lạp – La Mã cổ đại ở phương Tây. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Trước khi tiếp thu ảnh hưởng từ văn minh Ấn Độ và Trung Hoa, cư dân Đông Nam Á đã đạt trình độ cao về kĩ thuật đúc đồng và nghệ thuật chạm khắc hoa văn tạo hình, tiêu biểu nhất là trống đồng Đông Sơn. Các phương án B, C, D đều là thành tựu của nền văn minh Hy Lạp – La Mã cổ đại ở phương Tây. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Trống đồng Đông Sơn với nghệ thuật đúc đồng và chạm khắc hoa văn tinh xảo là thành tựu điêu khắc - tạo hình bản địa tiêu biểu của cư dân Việt cổ và khu vực Đông Nam Á thời cổ đại.",
+          "B": "Sai. Tượng 'Lực sĩ ném đĩa' (của nhà điêu khắc Mi-rôn) là kiệt tác điêu khắc của văn minh Hy Lạp cổ đại.",
+          "C": "Sai. Tượng 'Thần Vệ nữ Mi-lô' là tác phẩm điêu khắc nổi tiếng của văn minh Hy Lạp cổ đại.",
+          "D": "Sai. Đấu trường La Mã (Cô-li-dê) là công trình kiến trúc của văn minh La Mã cổ đại ở phương Tây."
+        },
+        "visual_summary_md": "**Điêu khắc & Chạm khắc Đông Nam Á**: Trống đồng Đông Sơn, phù điêu Bô-rô-bu-đua, phù điêu Ăng-co, điêu khắc Chăm-pa ≠ **Hy Lạp - La Mã**: Lực sĩ ném đĩa, Thần Vệ nữ Mi-lô, Đấu trường La Mã",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, Bộ Chân trời sáng tạo, tr. 67 (Tư liệu chuẩn #33)",
+            "verbatim_quote": "Trống đồng Đông Sơn là đỉnh cao của kĩ thuật chế tác đồng thau của người Việt cổ. Hoa văn trên trống khắc họa những sinh hoạt kinh tế, xã hội, văn hóa đương thời. Trống đồng không chỉ là nhạc khí mà còn là biểu tượng cho quyền lực, tôn giáo,… Trống đồng Đông Sơn tiêu biểu cho nền văn minh Văn Lang – Âu Lạc, là một trong những biểu tượng của văn hóa Việt Nam.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, Bộ Kết nối tri thức với cuộc sống, tr. 57 (Tư liệu chuẩn #30)",
+            "verbatim_quote": "Trên nền tảng văn hóa bản địa, cư dân các quốc gia Đông Nam Á tiếp thu có chọn lọc những thành tựu từ bên ngoài, để sáng tạo nên một nền nghệ thuật kiến trúc và điêu khắc đặc sắc, mang đậm bản sắc của riêng mình. Kiến trúc và điêu khắc Đông Nam Á đạt đến đỉnh cao rực rỡ với nhiều công trình đặc sắc, tiêu biểu là: quần thể kiến trúc đền Bô – rô – bu – đua (In – đô – nê – xi – a), Ăng – co Vát và Ăng – co Thom (Cam – pu – chia), chùa Phật Ngọc (Thái Lan), chùa Vàng (Mi – an – ma), khu đền tháp Mĩ Sơn (Việt Nam).",
+            "confidence": 0.98
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
       },
       {
         "q": "Nội dung nào sau đây là điểm tương đồng giữa văn minh Đông Nam Á thời kì cổ - trung đại với văn minh phương Tây thời kì cổ đại?",
@@ -9799,7 +10676,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Vương quốc Pa-gan phát triển thịnh vượng từ thế kỉ X đến thế kỉ XIII (thời trung đại ở Đông Nam Á), và quần thể di tích thành phố cổ Pa-gan hiện nay là minh chứng sinh động cho sự hưng thịnh của vương quốc này.",
             "explanation": "Đúng. Vương quốc Pa-gan phát triển thịnh vượng từ thế kỉ X đến thế kỉ XIII (thời trung đại ở Đông Nam Á), và quần thể di tích thành phố cổ Pa-gan hiện nay là minh chứng sinh động cho sự hưng thịnh của vương quốc này.",
-            "citation_quote": "Vương quốc Pa – gan tồn tại trong khoảng thế kỉ X – XIII, từng là một vương quốc thịnh vượng ở Đông Nam Á... Hiện nay, thành cổ Pa – gan còn lại di tích của gần 2000 ngôi chùa, tháp"
+            "citation_quote": "Vương quốc Pa – gan tồn tại trong khoảng thế kỉ X – XIII, từng là một vương quốc thịnh vượng ở Đông Nam Á... Hiện nay, thành cổ Pa – gan còn lại di tích của gần 2000 ngôi chùa, tháp",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -9808,7 +10686,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"Đạo giáo và Hin – đu giáo rất phát triển\". Đoạn tư liệu chỉ khẳng định các quốc vương Pa-gan rất tôn sùng Phật giáo và thành cổ Pa-gan là một trung tâm Phật giáo lớn, không có thông tin nào cho thấy Đạo giáo phát triển mạnh tại đây.",
             "explanation": "Sai ở cụm từ \"Đạo giáo và Hin – đu giáo rất phát triển\". Đoạn tư liệu chỉ khẳng định các quốc vương Pa-gan rất tôn sùng Phật giáo và thành cổ Pa-gan là một trung tâm Phật giáo lớn, không có thông tin nào cho thấy Đạo giáo phát triển mạnh tại đây.",
-            "citation_quote": "Các quốc vương của Pa – gan rất tôn sùng Phật giáo nên đã cho xây dựng khoảng 5000 ngôi chùa, tháp... cho thấy đây từng là một trung tâm Phật giáo lớn"
+            "citation_quote": "Các quốc vương của Pa – gan rất tôn sùng Phật giáo nên đã cho xây dựng khoảng 5000 ngôi chùa, tháp... cho thấy đây từng là một trung tâm Phật giáo lớn",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -9817,7 +10696,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"hầu hết vẫn còn lại di tích đến ngày nay\". Tư liệu cho biết trước kia xây dựng khoảng 5000 ngôi chùa, tháp nhưng hiện nay chỉ còn lại di tích của gần 2000 ngôi (chưa tới 40%, hơn 3000 công trình đã mất theo thời gian), do đó không thể nói là \"hầu hết\".",
             "explanation": "Sai ở cụm từ \"hầu hết vẫn còn lại di tích đến ngày nay\". Tư liệu cho biết trước kia xây dựng khoảng 5000 ngôi chùa, tháp nhưng hiện nay chỉ còn lại di tích của gần 2000 ngôi (chưa tới 40%, hơn 3000 công trình đã mất theo thời gian), do đó không thể nói là \"hầu hết\".",
-            "citation_quote": "đã cho xây dựng khoảng 5000 ngôi chùa, tháp dọc theo bờ sông I – ra – oa – đi. Hiện nay, thành cổ Pa – gan còn lại di tích của gần 2000 ngôi chùa, tháp"
+            "citation_quote": "đã cho xây dựng khoảng 5000 ngôi chùa, tháp dọc theo bờ sông I – ra – oa – đi. Hiện nay, thành cổ Pa – gan còn lại di tích của gần 2000 ngôi chùa, tháp",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -9826,7 +10706,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Năm 2019, UNESCO công nhận thành phố cổ Pa-gan là Di sản văn hóa thế giới, góp mặt cùng nhiều di sản văn hóa thế giới khác ở Đông Nam Á như Ăng-co (Cam-pu-chia), Bô-rô-bu-đua (In-đô-nê-xi-a), Mỹ Sơn và Hoàng thành Thăng Long (Việt Nam).",
             "explanation": "Đúng. Năm 2019, UNESCO công nhận thành phố cổ Pa-gan là Di sản văn hóa thế giới, góp mặt cùng nhiều di sản văn hóa thế giới khác ở Đông Nam Á như Ăng-co (Cam-pu-chia), Bô-rô-bu-đua (In-đô-nê-xi-a), Mỹ Sơn và Hoàng thành Thăng Long (Việt Nam).",
-            "citation_quote": "Năm 2019, Tổ chức UNESCO đã công nhận thành phố cổ Pagan là Di sản văn hóa thế giới."
+            "citation_quote": "Năm 2019, Tổ chức UNESCO đã công nhận thành phố cổ Pagan là Di sản văn hóa thế giới.",
+            "key": "d"
           }
         ],
         "question_id": "ex_329f87ea09_q0038",
@@ -9862,7 +10743,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"quá trình hình thành và phát triển của Thiên chúa giáo tại tỉnh Nam Lây – tê\". Thiên Chúa giáo hình thành từ thế kỉ I ở phương Tây/Cận Đông; đoạn tư liệu chỉ cung cấp thông tin về sự kiện Thánh lễ Thiên Chúa giáo đầu tiên đánh dấu sự xuất hiện lần đầu của tôn giáo này ở Phi-líp-pin và Đông Nam Á.",
             "explanation": "Sai ở cụm từ \"quá trình hình thành và phát triển của Thiên chúa giáo tại tỉnh Nam Lây – tê\". Thiên Chúa giáo hình thành từ thế kỉ I ở phương Tây/Cận Đông; đoạn tư liệu chỉ cung cấp thông tin về sự kiện Thánh lễ Thiên Chúa giáo đầu tiên đánh dấu sự xuất hiện lần đầu của tôn giáo này ở Phi-líp-pin và Đông Nam Á.",
-            "citation_quote": "Sự kiện này đã đánh dấu việc Thiên chúa giáo lần đầu tiên xuất hiện ở Phi – lip – pin và cũng là thánh lễ đầu tiên ở Đông Nam Á"
+            "citation_quote": "Sự kiện này đã đánh dấu việc Thiên chúa giáo lần đầu tiên xuất hiện ở Phi – lip – pin và cũng là thánh lễ đầu tiên ở Đông Nam Á",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -9871,7 +10753,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở mốc thời gian \"thế kỉ XV\". Ngày 31/3/1521 thuộc nửa đầu thế kỉ XVI (giai đoạn 1501–1600), không phải thế kỉ XV.",
             "explanation": "Sai ở mốc thời gian \"thế kỉ XV\". Ngày 31/3/1521 thuộc nửa đầu thế kỉ XVI (giai đoạn 1501–1600), không phải thế kỉ XV.",
-            "citation_quote": "Thánh lễ Thiên chúa giáo đầu tiên diễn ra ở Phi – lip – pin vào ngày 31/3/1521"
+            "citation_quote": "Thánh lễ Thiên chúa giáo đầu tiên diễn ra ở Phi – lip – pin vào ngày 31/3/1521",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -9880,7 +10763,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"thông qua các giáo sĩ người Tây Ban Nha\". Theo đoạn tư liệu, thánh lễ Thiên Chúa giáo đầu tiên đánh dấu sự xuất hiện của tôn giáo này tại Phi-líp-pin do hạm đội tàu thám hiểm của Phéc-đi-năng Ma-gien-lăng (nhà hàng hải người Bồ Đào Nha phục vụ triều đình Tây Ban Nha trong cuộc phát kiến địa lý) cử hành, không phải do đoàn truyền giáo của các giáo sĩ Tây Ban Nha khởi xướng riêng lẻ.",
             "explanation": "Sai ở cụm từ \"thông qua các giáo sĩ người Tây Ban Nha\". Theo đoạn tư liệu, thánh lễ Thiên Chúa giáo đầu tiên đánh dấu sự xuất hiện của tôn giáo này tại Phi-líp-pin do hạm đội tàu thám hiểm của Phéc-đi-năng Ma-gien-lăng (nhà hàng hải người Bồ Đào Nha phục vụ triều đình Tây Ban Nha trong cuộc phát kiến địa lý) cử hành, không phải do đoàn truyền giáo của các giáo sĩ Tây Ban Nha khởi xướng riêng lẻ.",
-            "citation_quote": "do hạm đội tàu của Phéc – đi – năng Ma – gien – lăng cử hành."
+            "citation_quote": "do hạm đội tàu của Phéc – đi – năng Ma – gien – lăng cử hành.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -9889,7 +10773,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu khẳng định sự kiện ngày 31/3/1521 tại Phi-líp-pin không chỉ đánh dấu lần đầu tiên Thiên Chúa giáo xuất hiện ở Phi-líp-pin mà còn là thánh lễ Thiên Chúa giáo đầu tiên ở toàn khu vực Đông Nam Á.",
             "explanation": "Đúng. Đoạn tư liệu khẳng định sự kiện ngày 31/3/1521 tại Phi-líp-pin không chỉ đánh dấu lần đầu tiên Thiên Chúa giáo xuất hiện ở Phi-líp-pin mà còn là thánh lễ Thiên Chúa giáo đầu tiên ở toàn khu vực Đông Nam Á.",
-            "citation_quote": "Sự kiện này đã đánh dấu việc Thiên chúa giáo lần đầu tiên xuất hiện ở Phi – lip – pin và cũng là thánh lễ đầu tiên ở Đông Nam Á"
+            "citation_quote": "Sự kiện này đã đánh dấu việc Thiên chúa giáo lần đầu tiên xuất hiện ở Phi – lip – pin và cũng là thánh lễ đầu tiên ở Đông Nam Á",
+            "key": "d"
           }
         ],
         "question_id": "ex_329f87ea09_q0039",
@@ -9925,7 +10810,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Lễ hội té nước bắt nguồn từ tín ngưỡng nông nghiệp bản địa (sùng bái nước, cầu mưa thuận gió hòa, mùa màng bội thu, cuộc sống ấm no) rất đặc sắc của cư dân trồng lúa nước Đông Nam Á.",
             "explanation": "Đúng. Lễ hội té nước bắt nguồn từ tín ngưỡng nông nghiệp bản địa (sùng bái nước, cầu mưa thuận gió hòa, mùa màng bội thu, cuộc sống ấm no) rất đặc sắc của cư dân trồng lúa nước Đông Nam Á.",
-            "citation_quote": "những lễ hội té nước mang đậm bản sắc văn hóa truyền thống xuất hiện nhằm mục đích cầu mong mùa màng tươi tốt, quốc thái dân an, cuộc sống ấm no, hạnh phúc."
+            "citation_quote": "những lễ hội té nước mang đậm bản sắc văn hóa truyền thống xuất hiện nhằm mục đích cầu mong mùa màng tươi tốt, quốc thái dân an, cuộc sống ấm no, hạnh phúc.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -9934,7 +10820,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu chỉ rõ vì nước có ý nghĩa sống còn đối với nền nông nghiệp lúa nước ở Đông Nam Á nên cư dân bản địa đã hình thành lễ hội té nước để cầu mùa màng tươi tốt.",
             "explanation": "Đúng. Đoạn tư liệu chỉ rõ vì nước có ý nghĩa sống còn đối với nền nông nghiệp lúa nước ở Đông Nam Á nên cư dân bản địa đã hình thành lễ hội té nước để cầu mùa màng tươi tốt.",
-            "citation_quote": "Từ xa xưa, nước có ý nghĩa đặc biệt quan trọng đối với các quốc gia có nền nông nghiệp lúa nước ở Đông Nam Á. Từ đó, những lễ hội té nước mang đậm bản sắc văn hóa truyền thống xuất hiện"
+            "citation_quote": "Từ xa xưa, nước có ý nghĩa đặc biệt quan trọng đối với các quốc gia có nền nông nghiệp lúa nước ở Đông Nam Á. Từ đó, những lễ hội té nước mang đậm bản sắc văn hóa truyền thống xuất hiện",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -9943,7 +10830,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"được tổ chức ở nhiều thời điểm khác nhau\". Tư liệu khẳng định dù tên gọi ở mỗi nước khác nhau nhưng các lễ hội té nước này đều \"được tổ chức cùng một mốc thời gian\" (vào khoảng giữa tháng 4 dương lịch hằng năm).",
             "explanation": "Sai ở cụm từ \"được tổ chức ở nhiều thời điểm khác nhau\". Tư liệu khẳng định dù tên gọi ở mỗi nước khác nhau nhưng các lễ hội té nước này đều \"được tổ chức cùng một mốc thời gian\" (vào khoảng giữa tháng 4 dương lịch hằng năm).",
-            "citation_quote": "Lễ hội ở mỗi đất nước có tên gọi khác nhau (Thinh – an ở Mi – an – ma, Song - kơ – ran ở Thái Lan, Bun – pi – mây ở Lào, Chôl Chnăm Thmây ở Cam – pu – chia) nhưng được tổ chức cùng một mốc thời gian"
+            "citation_quote": "Lễ hội ở mỗi đất nước có tên gọi khác nhau (Thinh – an ở Mi – an – ma, Song - kơ – ran ở Thái Lan, Bun – pi – mây ở Lào, Chôl Chnăm Thmây ở Cam – pu – chia) nhưng được tổ chức cùng một mốc thời gian",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -9952,7 +10840,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở lượng từ tuyệt đối \"tất cả các quốc gia Đông Nam Á\". Tư liệu ghi rõ lễ hội té nước chỉ là nghi thức đón năm mới ở \"một số nước Đông Nam Á\" (như Mi-an-ma, Thái Lan, Lào, Cam-pu-chia; trong khi Việt Nam đón Tết Nguyên đán, Phi-líp-pin đón Tết Dương lịch...).",
             "explanation": "Sai ở lượng từ tuyệt đối \"tất cả các quốc gia Đông Nam Á\". Tư liệu ghi rõ lễ hội té nước chỉ là nghi thức đón năm mới ở \"một số nước Đông Nam Á\" (như Mi-an-ma, Thái Lan, Lào, Cam-pu-chia; trong khi Việt Nam đón Tết Nguyên đán, Phi-líp-pin đón Tết Dương lịch...).",
-            "citation_quote": "Lễ hội té nước còn là nghi thức đón năm mới ở một số nước Đông Nam Á."
+            "citation_quote": "Lễ hội té nước còn là nghi thức đón năm mới ở một số nước Đông Nam Á.",
+            "key": "d"
           }
         ],
         "question_id": "ex_329f87ea09_q0040",
@@ -9988,7 +10877,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định lễ Ba-xi có nguồn gốc lịch sử lâu đời và cho tới nay vẫn giữ vị trí quan trọng trong đời sống tín ngưỡng, văn hóa ở Lào.",
             "explanation": "Đúng. Tư liệu khẳng định lễ Ba-xi có nguồn gốc lịch sử lâu đời và cho tới nay vẫn giữ vị trí quan trọng trong đời sống tín ngưỡng, văn hóa ở Lào.",
-            "citation_quote": "Buổi lễ Ba – xi có nguồn gốc giao thoa giữa đạo Phật, đạo Bà – la – môn và thuyết vạn vật hữu linh, tới nay vẫn giữ vị trí quan trọng trong đời sống tín ngưỡng, văn hóa ở Lào."
+            "citation_quote": "Buổi lễ Ba – xi có nguồn gốc giao thoa giữa đạo Phật, đạo Bà – la – môn và thuyết vạn vật hữu linh, tới nay vẫn giữ vị trí quan trọng trong đời sống tín ngưỡng, văn hóa ở Lào.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -9997,7 +10887,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa giới hạn \"chỉ\". Tư liệu nêu rõ người Lào tổ chức lễ Ba-xi trong nhiều dịp đa dạng như lễ đính hôn, tiệc mừng nhà mới và đặc biệt là khi ốm đau..., chứ không chỉ giới hạn khi đón năm mới và lễ cưới.",
             "explanation": "Sai ở từ khóa giới hạn \"chỉ\". Tư liệu nêu rõ người Lào tổ chức lễ Ba-xi trong nhiều dịp đa dạng như lễ đính hôn, tiệc mừng nhà mới và đặc biệt là khi ốm đau..., chứ không chỉ giới hạn khi đón năm mới và lễ cưới.",
-            "citation_quote": "Trong những dịp như lễ đính hôn, tiệc mừng nhà mới và đặc biệt là khi ốm đau…, người Lào đều tổ chức lễ Ba – xi"
+            "citation_quote": "Trong những dịp như lễ đính hôn, tiệc mừng nhà mới và đặc biệt là khi ốm đau…, người Lào đều tổ chức lễ Ba – xi",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -10006,7 +10897,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Lễ Ba-xi dung hợp hài hòa giữa các tôn giáo du nhập từ Ấn Độ (đạo Phật, đạo Bà-la-môn) với tín ngưỡng dân gian bản địa (thuyết vạn vật hữu linh).",
             "explanation": "Đúng. Lễ Ba-xi dung hợp hài hòa giữa các tôn giáo du nhập từ Ấn Độ (đạo Phật, đạo Bà-la-môn) với tín ngưỡng dân gian bản địa (thuyết vạn vật hữu linh).",
-            "citation_quote": "Buổi lễ Ba – xi có nguồn gốc giao thoa giữa đạo Phật, đạo Bà – la – môn và thuyết vạn vật hữu linh"
+            "citation_quote": "Buổi lễ Ba – xi có nguồn gốc giao thoa giữa đạo Phật, đạo Bà – la – môn và thuyết vạn vật hữu linh",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -10015,7 +10907,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ tuyệt đối \"chỉ có ý nghĩa duy nhất\" và \"trong gia đình\". Bên cạnh việc cầu chúc sức khỏe, may mắn, lễ Ba-xi còn mang ý nghĩa sâu sắc là bày tỏ sự đoàn kết, tương thân tương ái và gắn kết mối quan hệ trong cả gia đình lẫn cộng đồng.",
             "explanation": "Sai ở cụm từ tuyệt đối \"chỉ có ý nghĩa duy nhất\" và \"trong gia đình\". Bên cạnh việc cầu chúc sức khỏe, may mắn, lễ Ba-xi còn mang ý nghĩa sâu sắc là bày tỏ sự đoàn kết, tương thân tương ái và gắn kết mối quan hệ trong cả gia đình lẫn cộng đồng.",
-            "citation_quote": "người Lào đều tổ chức lễ Ba – xi để bày tỏ sự đoàn kết, tương thân tương ái trong gia đình và cộng đồng... để bày tỏ sự gắn kết mối quan hệ."
+            "citation_quote": "người Lào đều tổ chức lễ Ba – xi để bày tỏ sự đoàn kết, tương thân tương ái trong gia đình và cộng đồng... để bày tỏ sự gắn kết mối quan hệ.",
+            "key": "d"
           }
         ],
         "question_id": "ex_329f87ea09_q0041",
@@ -10051,7 +10944,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đền Ăng-co Vát là kiệt tác kiến trúc tôn giáo nổi tiếng của vương quốc Ăng-co (Cam-pu-chia), được xây dựng dưới thời vua Xuy-ri-a-vác-man II và hoàn thành năm 1150 (thuộc thế kỉ XII).",
             "explanation": "Đúng. Đền Ăng-co Vát là kiệt tác kiến trúc tôn giáo nổi tiếng của vương quốc Ăng-co (Cam-pu-chia), được xây dựng dưới thời vua Xuy-ri-a-vác-man II và hoàn thành năm 1150 (thuộc thế kỉ XII).",
-            "citation_quote": "Đền Ăngco Vát được xây dựng dưới thời vua Suryavácman II, hoàn thành vào năm 1150 đúng vào năm vua mất."
+            "citation_quote": "Đền Ăngco Vát được xây dựng dưới thời vua Suryavácman II, hoàn thành vào năm 1150 đúng vào năm vua mất.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -10060,7 +10954,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"và Ai Cập\". Các bức phù điêu tại Ăng-co Vát khắc họa đề tài từ sử thi Ra-ma-ya-na là minh chứng cho ảnh hưởng sâu sắc của văn hóa Ấn Độ (Hin-đu giáo và văn học Ấn Độ) tới Cam-pu-chia, hoàn toàn không chịu ảnh hưởng của văn hóa Ai Cập.",
             "explanation": "Sai ở cụm từ \"và Ai Cập\". Các bức phù điêu tại Ăng-co Vát khắc họa đề tài từ sử thi Ra-ma-ya-na là minh chứng cho ảnh hưởng sâu sắc của văn hóa Ấn Độ (Hin-đu giáo và văn học Ấn Độ) tới Cam-pu-chia, hoàn toàn không chịu ảnh hưởng của văn hóa Ai Cập.",
-            "citation_quote": "Gần 1200m2 phù điêu dọc tường hồi lang của ngôi đền thể hiện các cảnh lấy từ sử thi Ramayana hoặc các cảnh nói về chiến tích của Suryavácman II."
+            "citation_quote": "Gần 1200m2 phù điêu dọc tường hồi lang của ngôi đền thể hiện các cảnh lấy từ sử thi Ramayana hoặc các cảnh nói về chiến tích của Suryavácman II.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -10069,7 +10964,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Không gian kiến trúc đồ sộ của ngôi đền gắn liền hữu cơ với gần 1200 mét vuông phù điêu chạm khắc liên hoàn dọc tường hồi lang, thể hiện sự hòa quyện chặt chẽ giữa kiến trúc và điêu khắc.",
             "explanation": "Đúng. Không gian kiến trúc đồ sộ của ngôi đền gắn liền hữu cơ với gần 1200 mét vuông phù điêu chạm khắc liên hoàn dọc tường hồi lang, thể hiện sự hòa quyện chặt chẽ giữa kiến trúc và điêu khắc.",
-            "citation_quote": "Gần 1200m2 phù điêu dọc tường hồi lang của ngôi đền thể hiện các cảnh lấy từ sử thi Ramayana hoặc các cảnh nói về chiến tích của Suryavácman II."
+            "citation_quote": "Gần 1200m2 phù điêu dọc tường hồi lang của ngôi đền thể hiện các cảnh lấy từ sử thi Ramayana hoặc các cảnh nói về chiến tích của Suryavácman II.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -10078,7 +10974,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Bên cạnh nguồn cảm hứng từ sử thi tôn giáo, nghệ thuật điêu khắc phù điêu ở Ăng-co Vát còn khai thác trực tiếp từ thực tiễn lịch sử và đời sống đương thời như cảnh vua thiết triều, xung trận, cảnh sinh hoạt thường ngày và lễ hội sống động.",
             "explanation": "Đúng. Bên cạnh nguồn cảm hứng từ sử thi tôn giáo, nghệ thuật điêu khắc phù điêu ở Ăng-co Vát còn khai thác trực tiếp từ thực tiễn lịch sử và đời sống đương thời như cảnh vua thiết triều, xung trận, cảnh sinh hoạt thường ngày và lễ hội sống động.",
-            "citation_quote": "Ở đây, chúng ta gặp chân dung dức vua hai lần: một lần đang thiết triều, một lần đang xung trận... Trong khi đó, các cảnh sinh hoạt và lễ hội lại êm đềm và sống động."
+            "citation_quote": "Ở đây, chúng ta gặp chân dung dức vua hai lần: một lần đang thiết triều, một lần đang xung trận... Trong khi đó, các cảnh sinh hoạt và lễ hội lại êm đềm và sống động.",
+            "key": "d"
           }
         ],
         "question_id": "ex_329f87ea09_q0042",
@@ -10114,7 +11011,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"được một vị hoàng hậu xây dựng vào nửa đầu thế kỉ XV\". Theo tư liệu, ngôi chùa đã được xây dựng từ trước đó rất lâu (lúc đầu cao 66 thước Anh); vào nửa đầu thế kỉ XV, vị hoàng hậu chỉ cung tiến dát vàng lên nóc chùa một lượng vàng nặng bằng bà chứ không phải người khởi công xây dựng chùa.",
             "explanation": "Sai ở cụm từ \"được một vị hoàng hậu xây dựng vào nửa đầu thế kỉ XV\". Theo tư liệu, ngôi chùa đã được xây dựng từ trước đó rất lâu (lúc đầu cao 66 thước Anh); vào nửa đầu thế kỉ XV, vị hoàng hậu chỉ cung tiến dát vàng lên nóc chùa một lượng vàng nặng bằng bà chứ không phải người khởi công xây dựng chùa.",
-            "citation_quote": "Lúc đầu chùa chỉ cao 66 thước Anh... Các vua đời sau xây đắp thêm mãi, nay chùa cao 326 thước Anh. Hồi nửa đầu thế kỉ XV, một hoàng hậu dát vào nóc chùa một số vàng cân nặng bàng bà ta."
+            "citation_quote": "Lúc đầu chùa chỉ cao 66 thước Anh... Các vua đời sau xây đắp thêm mãi, nay chùa cao 326 thước Anh. Hồi nửa đầu thế kỉ XV, một hoàng hậu dát vào nóc chùa một số vàng cân nặng bàng bà ta.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -10123,7 +11021,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"sự du nhập đạo Hin – đu\". Chùa Vàng (Suê Đa-gôn) là công trình kiến trúc Phật giáo tiêu biểu bậc nhất của Mi-an-ma, minh chứng cho sự du nhập và hưng thịnh của đạo Phật chứ không phải đạo Hin-đu.",
             "explanation": "Sai ở cụm từ \"sự du nhập đạo Hin – đu\". Chùa Vàng (Suê Đa-gôn) là công trình kiến trúc Phật giáo tiêu biểu bậc nhất của Mi-an-ma, minh chứng cho sự du nhập và hưng thịnh của đạo Phật chứ không phải đạo Hin-đu.",
-            "citation_quote": "Kiến trúc Phật giáo tiêu biểu ở Đông Nam Á gồm đền Bô-rô-bu-đua (In-đô-nê-xi-a), chùa Phật Ngọc (Thái Lan), chùa Vàng Suê Đa-gôn (Mi-an-ma)."
+            "citation_quote": "Kiến trúc Phật giáo tiêu biểu ở Đông Nam Á gồm đền Bô-rô-bu-đua (In-đô-nê-xi-a), chùa Phật Ngọc (Thái Lan), chùa Vàng Suê Đa-gôn (Mi-an-ma).",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -10132,7 +11031,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Chùa được hoàng hậu và nhà vua Miến Điện dát rất nhiều vàng; về chiều cao, ban đầu chùa cao 66 thước Anh, nay cao 326 thước Anh, tức gấp 326 chia 66 xấp xỉ 4,94 lần (gần 5 lần) so với lúc đầu.",
             "explanation": "Đúng. Chùa được hoàng hậu và nhà vua Miến Điện dát rất nhiều vàng; về chiều cao, ban đầu chùa cao 66 thước Anh, nay cao 326 thước Anh, tức gấp 326 chia 66 xấp xỉ 4,94 lần (gần 5 lần) so với lúc đầu.",
-            "citation_quote": "Lúc đầu chùa chỉ cao 66 thước Anh... Các vua đời sau xây đắp thêm mãi, nay chùa cao 326 thước Anh. Hồi nửa đầu thế kỉ XV, một hoàng hậu dát vào nóc chùa một số vàng cân nặng bàng bà ta. Tiếp theo đó, một vua Miến Điện lại dát thêm một số vàng cân nặng bằng hai vợ chồng ông ta."
+            "citation_quote": "Lúc đầu chùa chỉ cao 66 thước Anh... Các vua đời sau xây đắp thêm mãi, nay chùa cao 326 thước Anh. Hồi nửa đầu thế kỉ XV, một hoàng hậu dát vào nóc chùa một số vàng cân nặng bàng bà ta. Tiếp theo đó, một vua Miến Điện lại dát thêm một số vàng cân nặng bằng hai vợ chồng ông ta.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -10141,7 +11041,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"có trọng lượng và niên đại giống hệt như nhau\". Đoạn tư liệu cho thấy các đại hồng chung trong chùa có trọng lượng và niên đại hoàn toàn khác nhau: loại nặng 25 tấn (180 tuổi) và một quả nặng hơn 42 tấn (117 tuổi).",
             "explanation": "Sai ở cụm từ \"có trọng lượng và niên đại giống hệt như nhau\". Đoạn tư liệu cho thấy các đại hồng chung trong chùa có trọng lượng và niên đại hoàn toàn khác nhau: loại nặng 25 tấn (180 tuổi) và một quả nặng hơn 42 tấn (117 tuổi).",
-            "citation_quote": "Trong chùa có 2 quả chuông đồng, mỗi quả nặng 25 tấn, già 180 tuổi. Một quả nặng hơn 42 tấn, già 117 tuổi."
+            "citation_quote": "Trong chùa có 2 quả chuông đồng, mỗi quả nặng 25 tấn, già 180 tuổi. Một quả nặng hơn 42 tấn, già 117 tuổi.",
+            "key": "d"
           }
         ],
         "question_id": "ex_329f87ea09_q0043",
@@ -10177,7 +11078,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"thuộc dòng kiến trúc cung đình\". Tư liệu khẳng định rõ Thạt Luổng là \"tháp Phật giáo lớn nhất ở Lào\", tức thuộc dòng kiến trúc tôn giáo (Phật giáo) chứ không phải kiến trúc cung đình.",
             "explanation": "Sai ở cụm từ \"thuộc dòng kiến trúc cung đình\". Tư liệu khẳng định rõ Thạt Luổng là \"tháp Phật giáo lớn nhất ở Lào\", tức thuộc dòng kiến trúc tôn giáo (Phật giáo) chứ không phải kiến trúc cung đình.",
-            "citation_quote": "Tháp Thạt Luổng được xây dựng vào thế kỉ XVI dưới triều vua Xẹt – tha – thi – lạt là tháp Phật giáo lớn nhất ở Lào"
+            "citation_quote": "Tháp Thạt Luổng được xây dựng vào thế kỉ XVI dưới triều vua Xẹt – tha – thi – lạt là tháp Phật giáo lớn nhất ở Lào",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -10186,7 +11088,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Phật giáo khởi nguồn từ Ấn Độ rồi truyền bá sâu rộng vào Đông Nam Á; việc vương quốc Lan Xang (Lào) xây dựng ngôi đại tháp Phật giáo Thạt Luổng vào thế kỉ XVI là minh chứng tiêu biểu cho sự tiếp thu và phát triển rực rỡ của Phật giáo tại Lào.",
             "explanation": "Đúng. Phật giáo khởi nguồn từ Ấn Độ rồi truyền bá sâu rộng vào Đông Nam Á; việc vương quốc Lan Xang (Lào) xây dựng ngôi đại tháp Phật giáo Thạt Luổng vào thế kỉ XVI là minh chứng tiêu biểu cho sự tiếp thu và phát triển rực rỡ của Phật giáo tại Lào.",
-            "citation_quote": "là tháp Phật giáo lớn nhất ở Lào và cũng là một trong những công trình tháp Phật giáo lớn nhất ở Đông Nam Á."
+            "citation_quote": "là tháp Phật giáo lớn nhất ở Lào và cũng là một trong những công trình tháp Phật giáo lớn nhất ở Đông Nam Á.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -10195,7 +11098,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ \"quốc kì\". Đoạn tư liệu nêu rõ tháp Thạt Luổng được in trên \"tiền giấy và quốc huy của Lào\", không phải in trên quốc kì của Lào.",
             "explanation": "Sai ở từ \"quốc kì\". Đoạn tư liệu nêu rõ tháp Thạt Luổng được in trên \"tiền giấy và quốc huy của Lào\", không phải in trên quốc kì của Lào.",
-            "citation_quote": "Ngôi chùa tháp này đã trở thành biểu tượng quốc gia, được in trên tiền giấy và quốc huy của Lào"
+            "citation_quote": "Ngôi chùa tháp này đã trở thành biểu tượng quốc gia, được in trên tiền giấy và quốc huy của Lào",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -10204,7 +11108,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Thạt Luổng là công trình kiến trúc - điêu khắc tiêu biểu của văn minh Đông Nam Á thời cổ - trung đại vẫn được bảo tồn đến ngày nay và giữ vai trò biểu tượng quốc gia của Lào.",
             "explanation": "Đúng. Thạt Luổng là công trình kiến trúc - điêu khắc tiêu biểu của văn minh Đông Nam Á thời cổ - trung đại vẫn được bảo tồn đến ngày nay và giữ vai trò biểu tượng quốc gia của Lào.",
-            "citation_quote": "Ngôi chùa tháp này đã trở thành biểu tượng quốc gia... đồng thời cũng là một trong những công trình kiến trúc, điêu khắc thể hiện sự phát triển rực rỡ của văn minh Đông Nam Á thời kì cổ - trung đại."
+            "citation_quote": "Ngôi chùa tháp này đã trở thành biểu tượng quốc gia... đồng thời cũng là một trong những công trình kiến trúc, điêu khắc thể hiện sự phát triển rực rỡ của văn minh Đông Nam Á thời kì cổ - trung đại.",
+            "key": "d"
           }
         ],
         "question_id": "ex_329f87ea09_q0044",
@@ -10240,7 +11145,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"hệ thống các văn bia cổ của vương quốc Chămpa\". Đoạn tư liệu chỉ dẫn ra bia Võ Cạnh như bằng chứng khảo cổ sớm nhất để làm rõ quá trình du nhập chữ Phạn từ Ấn Độ vào Đông Nam Á/Chăm-pa và sự sáng tạo chữ viết riêng của người Chăm, chứ không giới thiệu hệ thống các văn bia cổ của Chăm-pa.",
             "explanation": "Sai ở cụm từ \"hệ thống các văn bia cổ của vương quốc Chămpa\". Đoạn tư liệu chỉ dẫn ra bia Võ Cạnh như bằng chứng khảo cổ sớm nhất để làm rõ quá trình du nhập chữ Phạn từ Ấn Độ vào Đông Nam Á/Chăm-pa và sự sáng tạo chữ viết riêng của người Chăm, chứ không giới thiệu hệ thống các văn bia cổ của Chăm-pa.",
-            "citation_quote": "Qua các văn bia, người ta biết rằng chữ Phạn của Ấn Độ đã được du nhập vào Đông Nam Á từ rất sớm. Bia Võ Cạnh có niên đại thế kỉ III – IV là bia chữ Phạn cổ nhất ở Đông Nam Á"
+            "citation_quote": "Qua các văn bia, người ta biết rằng chữ Phạn của Ấn Độ đã được du nhập vào Đông Nam Á từ rất sớm. Bia Võ Cạnh có niên đại thế kỉ III – IV là bia chữ Phạn cổ nhất ở Đông Nam Á",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -10249,7 +11155,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ tuyệt đối \"sử dụng duy nhất chữ viết của Ấn Độ\". Cư dân nhiều nước Đông Nam Á không chỉ dùng chữ Phạn trong triều đình/tôn giáo mà còn sớm cải biên để sáng tạo ra chữ viết riêng của dân tộc mình (chữ Chăm cổ, Khơ-me cổ, Thái cổ...); ngoài ra Việt Nam tiếp thu chữ Hán tạo chữ Nôm.",
             "explanation": "Sai ở cụm từ tuyệt đối \"sử dụng duy nhất chữ viết của Ấn Độ\". Cư dân nhiều nước Đông Nam Á không chỉ dùng chữ Phạn trong triều đình/tôn giáo mà còn sớm cải biên để sáng tạo ra chữ viết riêng của dân tộc mình (chữ Chăm cổ, Khơ-me cổ, Thái cổ...); ngoài ra Việt Nam tiếp thu chữ Hán tạo chữ Nôm.",
-            "citation_quote": "Song cũng như nhiều dân tộc khác ở Đông Nam Á, người Chăm đã sớm tiếp thu văn tự cổ Ấn Độ để sáng tạo ra chữ viết của chính mình"
+            "citation_quote": "Song cũng như nhiều dân tộc khác ở Đông Nam Á, người Chăm đã sớm tiếp thu văn tự cổ Ấn Độ để sáng tạo ra chữ viết của chính mình",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -10258,7 +11165,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Bia Võ Cạnh (niên đại thế kỉ III – IV) được khắc bằng chữ Phạn của Ấn Độ, là bằng chứng vật chất trực tiếp và cổ xưa nhất chứng minh ảnh hưởng chữ viết Ấn Độ tới vương quốc Chăm-pa.",
             "explanation": "Đúng. Bia Võ Cạnh (niên đại thế kỉ III – IV) được khắc bằng chữ Phạn của Ấn Độ, là bằng chứng vật chất trực tiếp và cổ xưa nhất chứng minh ảnh hưởng chữ viết Ấn Độ tới vương quốc Chăm-pa.",
-            "citation_quote": "Bia Võ Cạnh có niên đại thế kỉ III – IV là bia chữ Phạn cổ nhất ở Đông Nam Á và cũng là bằng chứng đầu tiên về sự du nhập chữ Phạn vào Chămpa."
+            "citation_quote": "Bia Võ Cạnh có niên đại thế kỉ III – IV là bia chữ Phạn cổ nhất ở Đông Nam Á và cũng là bằng chứng đầu tiên về sự du nhập chữ Phạn vào Chămpa.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -10267,7 +11175,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối \"duy nhất\". Tư liệu nêu rõ \"cũng như nhiều dân tộc khác ở Đông Nam Á, người Chăm đã sớm tiếp thu văn tự cổ Ấn Độ để sáng tạo ra chữ viết của chính mình\" (bên cạnh người Chăm còn có người Khơ-me, người Thái, người Lào, người Miến...).",
             "explanation": "Sai ở từ khóa tuyệt đối \"duy nhất\". Tư liệu nêu rõ \"cũng như nhiều dân tộc khác ở Đông Nam Á, người Chăm đã sớm tiếp thu văn tự cổ Ấn Độ để sáng tạo ra chữ viết của chính mình\" (bên cạnh người Chăm còn có người Khơ-me, người Thái, người Lào, người Miến...).",
-            "citation_quote": "Song cũng như nhiều dân tộc khác ở Đông Nam Á, người Chăm đã sớm tiếp thu văn tự cổ Ấn Độ để sáng tạo ra chữ viết của chính mình"
+            "citation_quote": "Song cũng như nhiều dân tộc khác ở Đông Nam Á, người Chăm đã sớm tiếp thu văn tự cổ Ấn Độ để sáng tạo ra chữ viết của chính mình",
+            "key": "d"
           }
         ],
         "question_id": "ex_329f87ea09_q0045",
@@ -10303,7 +11212,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ phủ định \"không liên quan\". Câu mở đầu của đoạn tư liệu khẳng định rõ Hin-đu giáo và Phật giáo được truyền bá vào Đông Nam Á chính là \"qua con đường thương mại và truyền giáo\".",
             "explanation": "Sai ở cụm từ phủ định \"không liên quan\". Câu mở đầu của đoạn tư liệu khẳng định rõ Hin-đu giáo và Phật giáo được truyền bá vào Đông Nam Á chính là \"qua con đường thương mại và truyền giáo\".",
-            "citation_quote": "Hinđu giáo và Phật giáo đã được truyền bá vào Đông Nam Á từ những thế kỉ tiếp giáp Công nguyên qua con đường thương mại và truyền giáo."
+            "citation_quote": "Hinđu giáo và Phật giáo đã được truyền bá vào Đông Nam Á từ những thế kỉ tiếp giáp Công nguyên qua con đường thương mại và truyền giáo.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -10312,7 +11222,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"nhưng không phát triển bằng đạo Phật\". Theo tư liệu, trong thời kì đầu du nhập vào Đông Nam Á, \"Hinđu giáo có phần thịnh hành hơn\" so với Phật giáo.",
             "explanation": "Sai ở cụm từ \"nhưng không phát triển bằng đạo Phật\". Theo tư liệu, trong thời kì đầu du nhập vào Đông Nam Á, \"Hinđu giáo có phần thịnh hành hơn\" so với Phật giáo.",
-            "citation_quote": "Nhưng trong thời kì đầu, Hinđu giáo có phần thịnh hành hơn."
+            "citation_quote": "Nhưng trong thời kì đầu, Hinđu giáo có phần thịnh hành hơn.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -10321,7 +11232,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ gộp \"và đạo Phật\". Ba vị thần Bra-ma, Vi-snu và Si-va là bộ ba vị thần tối cao (Tam vị nhất thể) của đạo Hin-đu (Ấn Độ giáo), không phải là các vị thần của đạo Phật.",
             "explanation": "Sai ở cụm từ gộp \"và đạo Phật\". Ba vị thần Bra-ma, Vi-snu và Si-va là bộ ba vị thần tối cao (Tam vị nhất thể) của đạo Hin-đu (Ấn Độ giáo), không phải là các vị thần của đạo Phật.",
-            "citation_quote": "Nhưng trong thời kì đầu, Hinđu giáo có phần thịnh hành hơn. Người ta thờ thần Bra – ma (thần Sáng tạo), thần Vi – snu (thần Bảo hộ) và thần Si – va (thần Hủy diệt)"
+            "citation_quote": "Nhưng trong thời kì đầu, Hinđu giáo có phần thịnh hành hơn. Người ta thờ thần Bra – ma (thần Sáng tạo), thần Vi – snu (thần Bảo hộ) và thần Si – va (thần Hủy diệt)",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -10330,7 +11242,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"thần Si – va là vị thần Sáng tạo\". Theo tư liệu, vị thần Sáng tạo là thần Bra-ma, còn thần Si-va là thần Hủy diệt (ngọn lửa đốt cháy, hủy diệt những gì vô ích trên Trái Đất).",
             "explanation": "Sai ở cụm từ \"thần Si – va là vị thần Sáng tạo\". Theo tư liệu, vị thần Sáng tạo là thần Bra-ma, còn thần Si-va là thần Hủy diệt (ngọn lửa đốt cháy, hủy diệt những gì vô ích trên Trái Đất).",
-            "citation_quote": "Người ta thờ thần Bra – ma (thần Sáng tạo), thần Vi – snu (thần Bảo hộ) và thần Si – va (thần Hủy diệt)... Theo truyền thuyết Cham – pa và Cam – pu – chia, Si – va là sức mạnh của vũ trụ, là ngọn lửa đốt cháy, có sức hủy diệt những gì vô ích trên Trái Đất."
+            "citation_quote": "Người ta thờ thần Bra – ma (thần Sáng tạo), thần Vi – snu (thần Bảo hộ) và thần Si – va (thần Hủy diệt)... Theo truyền thuyết Cham – pa và Cam – pu – chia, Si – va là sức mạnh của vũ trụ, là ngọn lửa đốt cháy, có sức hủy diệt những gì vô ích trên Trái Đất.",
+            "key": "d"
           }
         ],
         "question_id": "ex_329f87ea09_q0046",
@@ -10366,7 +11279,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Toàn bộ đoạn tư liệu khái quát quá trình tiếp nhận văn tự bên ngoài và sáng tạo hệ thống chữ viết riêng của các quốc gia Đông Nam Á thời kì cổ - trung đại.",
             "explanation": "Đúng. Toàn bộ đoạn tư liệu khái quát quá trình tiếp nhận văn tự bên ngoài và sáng tạo hệ thống chữ viết riêng của các quốc gia Đông Nam Á thời kì cổ - trung đại.",
-            "citation_quote": "Các nước Đông Nam Á tiếp nhận nhiều chữ viết từ bên ngoài và sáng tạo thành chữ viết của mình"
+            "citation_quote": "Các nước Đông Nam Á tiếp nhận nhiều chữ viết từ bên ngoài và sáng tạo thành chữ viết của mình",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -10375,7 +11289,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Trên cơ sở tiếp thu chữ Hán (Trung Quốc), chữ Phạn và Pa-li (Ấn Độ), chữ Ả Rập, chữ La-tinh, cư dân Đông Nam Á đã cải biên và sáng tạo thành chữ viết riêng (chữ Nôm, chữ Chăm-pa cổ, chữ Thái cổ, chữ Khơ-me cổ...).",
             "explanation": "Đúng. Trên cơ sở tiếp thu chữ Hán (Trung Quốc), chữ Phạn và Pa-li (Ấn Độ), chữ Ả Rập, chữ La-tinh, cư dân Đông Nam Á đã cải biên và sáng tạo thành chữ viết riêng (chữ Nôm, chữ Chăm-pa cổ, chữ Thái cổ, chữ Khơ-me cổ...).",
-            "citation_quote": "Việt Nam tiếp nhận chữ Hán (Trung Quốc) từ đầu Công nguyên để tạo thành chữ Nôm; chữ Phạn, chữ Pa – li (Ấn Độ) du nhập vào các nước Đông Nam Á từ thế kỉ III – IV, là cơ sở để hình thành chữ Chămpa cổ, chữ Thái cổ, chữ Khơme cổ"
+            "citation_quote": "Việt Nam tiếp nhận chữ Hán (Trung Quốc) từ đầu Công nguyên để tạo thành chữ Nôm; chữ Phạn, chữ Pa – li (Ấn Độ) du nhập vào các nước Đông Nam Á từ thế kỉ III – IV, là cơ sở để hình thành chữ Chămpa cổ, chữ Thái cổ, chữ Khơme cổ",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -10384,7 +11299,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"tiếp thu chữ viết từ Ấn Độ\". Theo đoạn tư liệu, Việt Nam tiếp nhận chữ Hán (từ Trung Quốc) từ đầu Công nguyên để sáng tạo thành chữ Nôm (và từ thế kỉ XVI–XVII tiếp nhận chữ La-tinh tạo chữ Quốc ngữ), chứ người Việt không tạo chữ Nôm từ chữ viết Ấn Độ.",
             "explanation": "Sai ở cụm từ \"tiếp thu chữ viết từ Ấn Độ\". Theo đoạn tư liệu, Việt Nam tiếp nhận chữ Hán (từ Trung Quốc) từ đầu Công nguyên để sáng tạo thành chữ Nôm (và từ thế kỉ XVI–XVII tiếp nhận chữ La-tinh tạo chữ Quốc ngữ), chứ người Việt không tạo chữ Nôm từ chữ viết Ấn Độ.",
-            "citation_quote": "Việt Nam tiếp nhận chữ Hán (Trung Quốc) từ đầu Công nguyên để tạo thành chữ Nôm"
+            "citation_quote": "Việt Nam tiếp nhận chữ Hán (Trung Quốc) từ đầu Công nguyên để tạo thành chữ Nôm",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -10393,7 +11309,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở lượng từ tuyệt đối \"tất cả các quốc gia Đông Nam Á\". Tư liệu ghi rõ từ thế kỉ XVI chỉ \"nhiều quốc gia Đông Nam Á\" được La-tinh hóa chữ viết (như Việt Nam, Phi-líp-pin, In-đô-nê-xi-a, Ma-lai-xi-a), trong khi Thái Lan, Lào, Cam-pu-chia, Mi-an-ma vẫn duy trì hệ chữ bắt nguồn từ chữ cổ Ấn Độ.",
             "explanation": "Sai ở lượng từ tuyệt đối \"tất cả các quốc gia Đông Nam Á\". Tư liệu ghi rõ từ thế kỉ XVI chỉ \"nhiều quốc gia Đông Nam Á\" được La-tinh hóa chữ viết (như Việt Nam, Phi-líp-pin, In-đô-nê-xi-a, Ma-lai-xi-a), trong khi Thái Lan, Lào, Cam-pu-chia, Mi-an-ma vẫn duy trì hệ chữ bắt nguồn từ chữ cổ Ấn Độ.",
-            "citation_quote": "Từ thế kỉ XVI, chữ viết của nhiều quốc gia Đông Nam Á được Latinh hóa và được sử dụng đến ngày nay."
+            "citation_quote": "Từ thế kỉ XVI, chữ viết của nhiều quốc gia Đông Nam Á được Latinh hóa và được sử dụng đến ngày nay.",
+            "key": "d"
           }
         ],
         "question_id": "ex_329f87ea09_q0047",
@@ -10429,7 +11346,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ số nhiều \"các đô thị cổ\". Đoạn tư liệu chỉ giới thiệu tập trung về một kinh đô kiêm đô thị cổ tiêu biểu là A-giút-thay-a chứ không trình bày hệ thống các đô thị cổ của Thái Lan.",
             "explanation": "Sai ở cụm từ số nhiều \"các đô thị cổ\". Đoạn tư liệu chỉ giới thiệu tập trung về một kinh đô kiêm đô thị cổ tiêu biểu là A-giút-thay-a chứ không trình bày hệ thống các đô thị cổ của Thái Lan.",
-            "citation_quote": "A – giút – thay – a (Thái Lan) được vua U – thong xây dựng làm kinh đô năm 1350... là biểu tượng của một đô thị thịnh vượng bậc nhất Đông Nam Á"
+            "citation_quote": "A – giút – thay – a (Thái Lan) được vua U – thong xây dựng làm kinh đô năm 1350... là biểu tượng của một đô thị thịnh vượng bậc nhất Đông Nam Á",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -10438,7 +11356,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở mốc thời gian \"vào thế kỉ XIII\". Theo tư liệu, A-giút-thay-a mới được vua U-thong xây dựng làm kinh đô vào năm 1350, tức giữa thế kỉ XIV (không phải thế kỉ XIII).",
             "explanation": "Sai ở mốc thời gian \"vào thế kỉ XIII\". Theo tư liệu, A-giút-thay-a mới được vua U-thong xây dựng làm kinh đô vào năm 1350, tức giữa thế kỉ XIV (không phải thế kỉ XIII).",
-            "citation_quote": "A – giút – thay – a (Thái Lan) được vua U – thong xây dựng làm kinh đô năm 1350."
+            "citation_quote": "A – giút – thay – a (Thái Lan) được vua U – thong xây dựng làm kinh đô năm 1350.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -10447,7 +11366,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Việc kinh đô A-giút-thay-a quy tụ hơn 300 ngôi chùa, những bảo tháp dát vàng và hàng nghìn pho tượng điêu khắc là bằng chứng rõ nét cho sự phát triển cực thịnh của Phật giáo tại đây.",
             "explanation": "Đúng. Việc kinh đô A-giút-thay-a quy tụ hơn 300 ngôi chùa, những bảo tháp dát vàng và hàng nghìn pho tượng điêu khắc là bằng chứng rõ nét cho sự phát triển cực thịnh của Phật giáo tại đây.",
-            "citation_quote": "A – giút – thay – a được coi là một “thành phố vĩ đại” với hoàng cung rộng lớn, hơn 300 ngôi chùa và những tháp dát vàng cùng hàng nghìn bức tượng điêu khắc."
+            "citation_quote": "A – giút – thay – a được coi là một “thành phố vĩ đại” với hoàng cung rộng lớn, hơn 300 ngôi chùa và những tháp dát vàng cùng hàng nghìn bức tượng điêu khắc.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -10456,7 +11376,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Trong phân loại kiến trúc Đông Nam Á thời cổ - trung đại (SGK Lịch sử 10, bộ Cánh diều, tr.52), kinh đô A-giút-thay-a được vua U-thong xây dựng với hoàng cung rộng lớn là đại diện tiêu biểu thuộc dòng kiến trúc cung đình (kinh đô, hoàng thành).",
             "explanation": "Đúng. Trong phân loại kiến trúc Đông Nam Á thời cổ - trung đại (SGK Lịch sử 10, bộ Cánh diều, tr.52), kinh đô A-giút-thay-a được vua U-thong xây dựng với hoàng cung rộng lớn là đại diện tiêu biểu thuộc dòng kiến trúc cung đình (kinh đô, hoàng thành).",
-            "citation_quote": "A – giút – thay – a (Thái Lan) được vua U – thong xây dựng làm kinh đô năm 1350. Vào thời kì cực thịnh, A – giút – thay – a được coi là một “thành phố vĩ đại” với hoàng cung rộng lớn"
+            "citation_quote": "A – giút – thay – a (Thái Lan) được vua U – thong xây dựng làm kinh đô năm 1350. Vào thời kì cực thịnh, A – giút – thay – a được coi là một “thành phố vĩ đại” với hoàng cung rộng lớn",
+            "key": "d"
           }
         ],
         "question_id": "ex_329f87ea09_q0048",
@@ -10492,7 +11413,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu khái quát đặc trưng và liệt kê các công trình tiêu biểu trên lĩnh vực kiến trúc và điêu khắc của các quốc gia Đông Nam Á thời cổ - trung đại.",
             "explanation": "Đúng. Đoạn tư liệu khái quát đặc trưng và liệt kê các công trình tiêu biểu trên lĩnh vực kiến trúc và điêu khắc của các quốc gia Đông Nam Á thời cổ - trung đại.",
-            "citation_quote": "Kiến trúc và điêu khắc Đông Nam Á đạt đến đỉnh cao rực rỡ với nhiều công trình đặc sắc, tiêu biểu là: quần thể kiến trúc đền Bô – rô – bu – đua (In – đô – nê – xi – a), Ăng – co Vát và Ăng – co Thom (Cam – pu – chia)..."
+            "citation_quote": "Kiến trúc và điêu khắc Đông Nam Á đạt đến đỉnh cao rực rỡ với nhiều công trình đặc sắc, tiêu biểu là: quần thể kiến trúc đền Bô – rô – bu – đua (In – đô – nê – xi – a), Ăng – co Vát và Ăng – co Thom (Cam – pu – chia)...",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -10501,7 +11423,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đền Bô-rô-bu-đua (In-đô-nê-xi-a), chùa Phật Ngọc (Thái Lan) và chùa Vàng (Mi-an-ma) đều là những công trình kiến trúc tôn giáo gắn liền với Phật giáo tiêu biểu bậc nhất ở Đông Nam Á.",
             "explanation": "Đúng. Đền Bô-rô-bu-đua (In-đô-nê-xi-a), chùa Phật Ngọc (Thái Lan) và chùa Vàng (Mi-an-ma) đều là những công trình kiến trúc tôn giáo gắn liền với Phật giáo tiêu biểu bậc nhất ở Đông Nam Á.",
-            "citation_quote": "quần thể kiến trúc đền Bô – rô – bu – đua (In – đô – nê – xi – a)... chùa Phật Ngọc (Thái Lan), chùa Vàng (Mi – an – ma)"
+            "citation_quote": "quần thể kiến trúc đền Bô – rô – bu – đua (In – đô – nê – xi – a)... chùa Phật Ngọc (Thái Lan), chùa Vàng (Mi – an – ma)",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -10510,7 +11433,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"thuộc dòng kiến trúc cung đình\". Quần thể Ăng-co Vát, Ăng-co Thom (Cam-pu-chia) và khu đền tháp Mĩ Sơn (Việt Nam) đều là các công trình đền tháp thờ thần/Phật thuộc dòng kiến trúc tôn giáo (Hin-đu giáo và Phật giáo), không phải kiến trúc cung đình.",
             "explanation": "Sai ở cụm từ \"thuộc dòng kiến trúc cung đình\". Quần thể Ăng-co Vát, Ăng-co Thom (Cam-pu-chia) và khu đền tháp Mĩ Sơn (Việt Nam) đều là các công trình đền tháp thờ thần/Phật thuộc dòng kiến trúc tôn giáo (Hin-đu giáo và Phật giáo), không phải kiến trúc cung đình.",
-            "citation_quote": "Ấn Độ giáo/Hin-đu giáo và Phật giáo tiêu biểu có quần thể Ăng-co Vát, Ăng-co Thom ở Cam-pu-chia, khu đền tháp Mỹ Sơn ở Việt Nam (thuộc dòng kiến trúc tôn giáo)."
+            "citation_quote": "Ấn Độ giáo/Hin-đu giáo và Phật giáo tiêu biểu có quần thể Ăng-co Vát, Ăng-co Thom ở Cam-pu-chia, khu đền tháp Mỹ Sơn ở Việt Nam (thuộc dòng kiến trúc tôn giáo).",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -10519,7 +11443,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định ngay ở câu đầu: trên nền tảng văn hóa bản địa, cư dân Đông Nam Á tiếp thu có chọn lọc thành tựu bên ngoài để sáng tạo nên nền nghệ thuật kiến trúc, điêu khắc đặc sắc, mang đậm bản sắc riêng.",
             "explanation": "Đúng. Tư liệu khẳng định ngay ở câu đầu: trên nền tảng văn hóa bản địa, cư dân Đông Nam Á tiếp thu có chọn lọc thành tựu bên ngoài để sáng tạo nên nền nghệ thuật kiến trúc, điêu khắc đặc sắc, mang đậm bản sắc riêng.",
-            "citation_quote": "Trên nền tảng văn hóa bản địa, cư dân các quốc gia Đông Nam Á tiếp thu có chọn lọc những thành tựu từ bên ngoài, để sáng tạo nên một nền nghệ thuật kiến trúc và điêu khắc đặc sắc, mang đậm bản sắc của riêng mình."
+            "citation_quote": "Trên nền tảng văn hóa bản địa, cư dân các quốc gia Đông Nam Á tiếp thu có chọn lọc những thành tựu từ bên ngoài, để sáng tạo nên một nền nghệ thuật kiến trúc và điêu khắc đặc sắc, mang đậm bản sắc của riêng mình.",
+            "key": "d"
           }
         ],
         "question_id": "ex_329f87ea09_q0049",
@@ -10555,7 +11480,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"lần đầu tiên được xây dựng vào cuối thế kỉ XIX bởi người Hà Lan\". Theo tư liệu, công trình do người Hà Lan xây năm 1881 chỉ là để thay thế cho một nhà thờ Hồi giáo vốn đã được xây dựng từ thế kỉ XII nhưng bị chiến tranh phá hủy.",
             "explanation": "Sai ở cụm từ \"lần đầu tiên được xây dựng vào cuối thế kỉ XIX bởi người Hà Lan\". Theo tư liệu, công trình do người Hà Lan xây năm 1881 chỉ là để thay thế cho một nhà thờ Hồi giáo vốn đã được xây dựng từ thế kỉ XII nhưng bị chiến tranh phá hủy.",
-            "citation_quote": "Ngôi đền còn tồn tại đến nay là công trình do người Hà Lan xây dựng từ năm 1881 để thay thế một nhà thờ Hồi giáo thế kỉ XII đã bị chiến tranh phá hủy."
+            "citation_quote": "Ngôi đền còn tồn tại đến nay là công trình do người Hà Lan xây dựng từ năm 1881 để thay thế một nhà thờ Hồi giáo thế kỉ XII đã bị chiến tranh phá hủy.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -10564,7 +11490,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Hồi giáo ra đời ở bán đảo Ả Rập (Tây Á) rồi du nhập vào Đông Nam Á hải đảo qua thương mại biển; sự hiện diện của Thánh đường Hồi giáo Bai-tu-ra-man từ thế kỉ XII tại A-chê là minh chứng tiêu biểu cho sự tiếp nhận tôn giáo ngoại nhập này ở In-đô-nê-xi-a.",
             "explanation": "Đúng. Hồi giáo ra đời ở bán đảo Ả Rập (Tây Á) rồi du nhập vào Đông Nam Á hải đảo qua thương mại biển; sự hiện diện của Thánh đường Hồi giáo Bai-tu-ra-man từ thế kỉ XII tại A-chê là minh chứng tiêu biểu cho sự tiếp nhận tôn giáo ngoại nhập này ở In-đô-nê-xi-a.",
-            "citation_quote": "Thánh đường Hồi giáo Bai – tu – ra – man (In – đô – nê – xi - a) nằm ở vị trí trung tâm của thành phố Ban – da A – chê, là biểu tượng cho nền văn hóa Hồi giáo của A – chê."
+            "citation_quote": "Thánh đường Hồi giáo Bai – tu – ra – man (In – đô – nê – xi - a) nằm ở vị trí trung tâm của thành phố Ban – da A – chê, là biểu tượng cho nền văn hóa Hồi giáo của A – chê.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -10573,7 +11500,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"thuộc dòng kiến trúc dân gian\". Thánh đường Hồi giáo Bai-tu-ra-man là nơi hành lễ của hàng nghìn tín đồ Hồi giáo, thuộc dòng kiến trúc tôn giáo chứ không phải kiến trúc dân gian.",
             "explanation": "Sai ở cụm từ \"thuộc dòng kiến trúc dân gian\". Thánh đường Hồi giáo Bai-tu-ra-man là nơi hành lễ của hàng nghìn tín đồ Hồi giáo, thuộc dòng kiến trúc tôn giáo chứ không phải kiến trúc dân gian.",
-            "citation_quote": "là biểu tượng cho nền văn hóa Hồi giáo của A – chê... đủ để cho 9000 tín đồ hành lễ cùng một lúc."
+            "citation_quote": "là biểu tượng cho nền văn hóa Hồi giáo của A – chê... đủ để cho 9000 tín đồ hành lễ cùng một lúc.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -10582,7 +11510,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu nhấn mạnh nhà thờ nổi bật với thiết kế mái vòm màu đen lấp lánh (biểu trưng cho sự kiên định trước thiên tai) và không gian nội thất rộng khoảng 4760 mét vuông chứa được 9000 tín đồ hành lễ cùng lúc.",
             "explanation": "Đúng. Đoạn tư liệu nhấn mạnh nhà thờ nổi bật với thiết kế mái vòm màu đen lấp lánh (biểu trưng cho sự kiên định trước thiên tai) và không gian nội thất rộng khoảng 4760 mét vuông chứa được 9000 tín đồ hành lễ cùng lúc.",
-            "citation_quote": "Nhà thờ này nổi bật với thiết kế màu đen lấp lánh... Diện tích bên trong của Thánh đường rộng khoảng 4760m2, đủ để cho 9000 tín đồ hành lễ cùng một lúc."
+            "citation_quote": "Nhà thờ này nổi bật với thiết kế màu đen lấp lánh... Diện tích bên trong của Thánh đường rộng khoảng 4760m2, đủ để cho 9000 tín đồ hành lễ cùng một lúc.",
+            "key": "d"
           }
         ],
         "question_id": "ex_329f87ea09_q0050",
@@ -10618,7 +11547,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"thành tựu về chữ viết\". Đoạn tư liệu tập trung phản ánh ảnh hưởng của các nền văn học bên ngoài đối với văn học Đông Nam Á, không trình bày thành tựu sáng tạo trên lĩnh vực chữ viết (chữ Phạn và chữ Khmer cổ chỉ được nêu như phương tiện ghi chép văn học Cam-pu-chia).",
             "explanation": "Sai ở cụm từ \"thành tựu về chữ viết\". Đoạn tư liệu tập trung phản ánh ảnh hưởng của các nền văn học bên ngoài đối với văn học Đông Nam Á, không trình bày thành tựu sáng tạo trên lĩnh vực chữ viết (chữ Phạn và chữ Khmer cổ chỉ được nêu như phương tiện ghi chép văn học Cam-pu-chia).",
-            "citation_quote": "Văn học Đông Nam Á chịu ảnh hưởng sâu sắc của văn học Ấn Độ, Trung Hoa, Ả Rập và phương Tây."
+            "citation_quote": "Văn học Đông Nam Á chịu ảnh hưởng sâu sắc của văn học Ấn Độ, Trung Hoa, Ả Rập và phương Tây.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -10627,7 +11557,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định rõ văn học Đông Nam Á tiếp nhận ảnh hưởng sâu sắc từ cả văn học phương Đông (Ấn Độ, Trung Hoa, Ả Rập) lẫn văn học phương Tây.",
             "explanation": "Đúng. Tư liệu khẳng định rõ văn học Đông Nam Á tiếp nhận ảnh hưởng sâu sắc từ cả văn học phương Đông (Ấn Độ, Trung Hoa, Ả Rập) lẫn văn học phương Tây.",
-            "citation_quote": "Văn học Đông Nam Á chịu ảnh hưởng sâu sắc của văn học Ấn Độ, Trung Hoa, Ả Rập và phương Tây."
+            "citation_quote": "Văn học Đông Nam Á chịu ảnh hưởng sâu sắc của văn học Ấn Độ, Trung Hoa, Ả Rập và phương Tây.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -10636,7 +11567,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"ảnh hưởng đến văn học của hầu hết các quốc gia trong khu vực Đông Nam Á\". Văn học Trung Hoa ảnh hưởng đậm nét nhất tới văn học Việt Nam thời quân chủ, còn đa số các quốc gia Đông Nam Á khác chịu ảnh hưởng sâu sắc hơn từ văn học Ấn Độ (như Cam-pu-chia, Thái Lan, Lào) hoặc văn học Ả Rập và phương Tây (như In-đô-nê-xi-a, Ma-lai-xi-a).",
             "explanation": "Sai ở cụm từ \"ảnh hưởng đến văn học của hầu hết các quốc gia trong khu vực Đông Nam Á\". Văn học Trung Hoa ảnh hưởng đậm nét nhất tới văn học Việt Nam thời quân chủ, còn đa số các quốc gia Đông Nam Á khác chịu ảnh hưởng sâu sắc hơn từ văn học Ấn Độ (như Cam-pu-chia, Thái Lan, Lào) hoặc văn học Ả Rập và phương Tây (như In-đô-nê-xi-a, Ma-lai-xi-a).",
-            "citation_quote": "Văn học Việt Nam thời quân chủ chịu ảnh hưởng của văn học Trung Hoa cả về hình thức và nội dung, trong khi văn học In – đô – nê – xi – a và Ma – lai – xi – a chịu ảnh hưởng của văn học Ả rập và phương Tây"
+            "citation_quote": "Văn học Việt Nam thời quân chủ chịu ảnh hưởng của văn học Trung Hoa cả về hình thức và nội dung, trong khi văn học In – đô – nê – xi – a và Ma – lai – xi – a chịu ảnh hưởng của văn học Ả rập và phương Tây",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -10645,7 +11577,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Các sáng tác văn học cổ của Cam-pu-chia được khắc bằng chữ Phạn và chữ Khmer cổ (bắt nguồn từ chữ Phạn) đồng thời sử dụng nhiều điển tích Hin-đu giáo — những yếu tố đặc trưng của văn hóa, văn học Ấn Độ.",
             "explanation": "Đúng. Các sáng tác văn học cổ của Cam-pu-chia được khắc bằng chữ Phạn và chữ Khmer cổ (bắt nguồn từ chữ Phạn) đồng thời sử dụng nhiều điển tích Hin-đu giáo — những yếu tố đặc trưng của văn hóa, văn học Ấn Độ.",
-            "citation_quote": "Các sáng tác văn học của Cam – pu – chia được viết bằng chữ Phạn và chữ Khmer cổ trên các văn bia và có sử dụng nhiều điển tích Hin – đu giáo."
+            "citation_quote": "Các sáng tác văn học của Cam – pu – chia được viết bằng chữ Phạn và chữ Khmer cổ trên các văn bia và có sử dụng nhiều điển tích Hin – đu giáo.",
+            "key": "d"
           }
         ],
         "question_id": "ex_329f87ea09_q0051",
@@ -11726,7 +12659,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"quá trình xác lập\". Đoạn tư liệu chỉ khái quát bản chất, trình độ và vai trò đặt nền móng của văn minh người Việt cổ (nêu kết quả là \"xác lập lối sống Việt Nam, truyền thống Việt Nam\"), chứ không trình bày diễn biến hay quá trình hình thành cụ thể của các truyền thống đó.",
             "explanation": "Sai ở cụm từ \"quá trình xác lập\". Đoạn tư liệu chỉ khái quát bản chất, trình độ và vai trò đặt nền móng của văn minh người Việt cổ (nêu kết quả là \"xác lập lối sống Việt Nam, truyền thống Việt Nam\"), chứ không trình bày diễn biến hay quá trình hình thành cụ thể của các truyền thống đó.",
-            "citation_quote": "Nền văn minh của người Việt cổ với biểu tượng trống đồng Đông Sơn thực chất là một nền văn minh nông nghiệp trồng lúa nước dựa trên nền tảng cộng đồng xóm làng và một cơ cấu chính trị nhà nước phôi thai"
+            "citation_quote": "Nền văn minh của người Việt cổ với biểu tượng trống đồng Đông Sơn thực chất là một nền văn minh nông nghiệp trồng lúa nước dựa trên nền tảng cộng đồng xóm làng và một cơ cấu chính trị nhà nước phôi thai",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -11735,7 +12669,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Nền văn minh đầu tiên của người Việt cổ hình thành trên cơ sở văn hóa Đông Sơn với biểu tượng tiêu biểu là trống đồng Đông Sơn chính là nền văn minh Văn Lang – Âu Lạc (còn gọi là văn minh sông Hồng).",
             "explanation": "Đúng. Nền văn minh đầu tiên của người Việt cổ hình thành trên cơ sở văn hóa Đông Sơn với biểu tượng tiêu biểu là trống đồng Đông Sơn chính là nền văn minh Văn Lang – Âu Lạc (còn gọi là văn minh sông Hồng).",
-            "citation_quote": "Nền văn minh của người Việt cổ với biểu tượng trống đồng Đông Sơn thực chất là một nền văn minh nông nghiệp trồng lúa nước"
+            "citation_quote": "Nền văn minh của người Việt cổ với biểu tượng trống đồng Đông Sơn thực chất là một nền văn minh nông nghiệp trồng lúa nước",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -11744,7 +12679,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định rõ thực chất của nền văn minh này là \"nền văn minh nông nghiệp trồng lúa nước\" (kinh tế nông nghiệp lúa nước giữ vai trò chủ đạo) gắn với \"một cơ cấu chính trị nhà nước phôi thai\" (tức bộ máy nhà nước còn đơn giản, sơ khai).",
             "explanation": "Đúng. Tư liệu khẳng định rõ thực chất của nền văn minh này là \"nền văn minh nông nghiệp trồng lúa nước\" (kinh tế nông nghiệp lúa nước giữ vai trò chủ đạo) gắn với \"một cơ cấu chính trị nhà nước phôi thai\" (tức bộ máy nhà nước còn đơn giản, sơ khai).",
-            "citation_quote": "thực chất là một nền văn minh nông nghiệp trồng lúa nước dựa trên nền tảng cộng đồng xóm làng và một cơ cấu chính trị nhà nước phôi thai"
+            "citation_quote": "thực chất là một nền văn minh nông nghiệp trồng lúa nước dựa trên nền tảng cộng đồng xóm làng và một cơ cấu chính trị nhà nước phôi thai",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -11753,7 +12689,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ tuyệt đối \"phụ thuộc hoàn toàn vào\". Đoạn tư liệu chỉ khẳng định nền văn minh người Việt cổ \"đặt cơ sở vững chắc\" ban đầu; sự tồn tại và phát triển của quốc gia - dân tộc Việt Nam các thời kì sau còn dựa vào cuộc đấu tranh bảo vệ độc lập dân tộc, sự phát triển nội sinh của văn minh Đại Việt và tiếp thu có chọn lọc tinh hoa văn minh nhân loại.",
             "explanation": "Sai ở cụm từ tuyệt đối \"phụ thuộc hoàn toàn vào\". Đoạn tư liệu chỉ khẳng định nền văn minh người Việt cổ \"đặt cơ sở vững chắc\" ban đầu; sự tồn tại và phát triển của quốc gia - dân tộc Việt Nam các thời kì sau còn dựa vào cuộc đấu tranh bảo vệ độc lập dân tộc, sự phát triển nội sinh của văn minh Đại Việt và tiếp thu có chọn lọc tinh hoa văn minh nhân loại.",
-            "citation_quote": "đặt cơ sở vững chắc cho toàn bộ sự tồn tại và phát triển của quốc gia - dân tộc sau đó"
+            "citation_quote": "đặt cơ sở vững chắc cho toàn bộ sự tồn tại và phát triển của quốc gia - dân tộc sau đó",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0032",
@@ -11789,7 +12726,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"tóm tắt lại một tác phẩm văn học dân gian\". Đoạn tư liệu chỉ dẫn hai câu ca dao mở đầu rồi thuyết minh về thời gian, địa điểm, ý nghĩa của Lễ hội Đền Hùng và sự kiện UNESCO ghi danh Tín ngưỡng thờ cúng Hùng Vương, không phải bản tóm tắt cốt truyện một tác phẩm văn học dân gian.",
             "explanation": "Sai ở cụm từ \"tóm tắt lại một tác phẩm văn học dân gian\". Đoạn tư liệu chỉ dẫn hai câu ca dao mở đầu rồi thuyết minh về thời gian, địa điểm, ý nghĩa của Lễ hội Đền Hùng và sự kiện UNESCO ghi danh Tín ngưỡng thờ cúng Hùng Vương, không phải bản tóm tắt cốt truyện một tác phẩm văn học dân gian.",
-            "citation_quote": "Lễ hội đền Hùng tại Phú Thọ được tổ chức vào ngày 10 tháng Ba âm lịch hằng năm. Đây là dịp người dân Việt Nam tưởng nhớ công lao dựng nước của các Vua Hùng"
+            "citation_quote": "Lễ hội đền Hùng tại Phú Thọ được tổ chức vào ngày 10 tháng Ba âm lịch hằng năm. Đây là dịp người dân Việt Nam tưởng nhớ công lao dựng nước của các Vua Hùng",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -11798,7 +12736,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Ngày Giỗ Tổ Hùng Vương (mùng 10 tháng Ba âm lịch hằng năm) là ngày Quốc giỗ thiêng liêng của toàn thể dân tộc Việt Nam nhằm tri ân công lao dựng nước của các Vua Hùng và củng cố khối đại đoàn kết dân tộc.",
             "explanation": "Đúng. Ngày Giỗ Tổ Hùng Vương (mùng 10 tháng Ba âm lịch hằng năm) là ngày Quốc giỗ thiêng liêng của toàn thể dân tộc Việt Nam nhằm tri ân công lao dựng nước của các Vua Hùng và củng cố khối đại đoàn kết dân tộc.",
-            "citation_quote": "Lễ hội đền Hùng tại Phú Thọ được tổ chức vào ngày 10 tháng Ba âm lịch hằng năm. Đây là dịp người dân Việt Nam tưởng nhớ công lao dựng nước của các Vua Hùng, thể hiện đạo lý truyền thống “uống nước nhớ nguồn” và tinh thần đại đoàn kết."
+            "citation_quote": "Lễ hội đền Hùng tại Phú Thọ được tổ chức vào ngày 10 tháng Ba âm lịch hằng năm. Đây là dịp người dân Việt Nam tưởng nhớ công lao dựng nước của các Vua Hùng, thể hiện đạo lý truyền thống “uống nước nhớ nguồn” và tinh thần đại đoàn kết.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -11807,7 +12746,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"lần đầu tiên được tổ chức vào năm 2012\". Tín ngưỡng thờ cúng Hùng Vương và Lễ hội Đền Hùng mùng 10 tháng Ba âm lịch đã hình thành và được duy trì từ hàng nghìn năm trong lịch sử dân tộc; năm 2012 là năm UNESCO chính thức ghi danh tín ngưỡng này là Di sản Văn hóa phi vật thể đại diện của nhân loại.",
             "explanation": "Sai ở cụm từ \"lần đầu tiên được tổ chức vào năm 2012\". Tín ngưỡng thờ cúng Hùng Vương và Lễ hội Đền Hùng mùng 10 tháng Ba âm lịch đã hình thành và được duy trì từ hàng nghìn năm trong lịch sử dân tộc; năm 2012 là năm UNESCO chính thức ghi danh tín ngưỡng này là Di sản Văn hóa phi vật thể đại diện của nhân loại.",
-            "citation_quote": "Năm 2012, UNESCO đã ghi danh Tín ngưỡng thờ cúng Hùng Vương là Di sản Văn hóa phi vật thể đại diện của nhân loại"
+            "citation_quote": "Năm 2012, UNESCO đã ghi danh Tín ngưỡng thờ cúng Hùng Vương là Di sản Văn hóa phi vật thể đại diện của nhân loại",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -11816,7 +12756,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối \"tín ngưỡng duy nhất\". Bên cạnh Tín ngưỡng thờ cúng Hùng Vương (Quốc Tổ), người Việt Nam còn có nhiều tín ngưỡng truyền thống khác phát huy sâu sắc đạo lý \"uống nước nhớ nguồn\" như thờ cúng tổ tiên trong gia đình, dòng họ, thờ Thành hoàng làng, thờ các anh hùng dân tộc và tín ngưỡng thờ Mẫu.",
             "explanation": "Sai ở từ khóa tuyệt đối \"tín ngưỡng duy nhất\". Bên cạnh Tín ngưỡng thờ cúng Hùng Vương (Quốc Tổ), người Việt Nam còn có nhiều tín ngưỡng truyền thống khác phát huy sâu sắc đạo lý \"uống nước nhớ nguồn\" như thờ cúng tổ tiên trong gia đình, dòng họ, thờ Thành hoàng làng, thờ các anh hùng dân tộc và tín ngưỡng thờ Mẫu.",
-            "citation_quote": "Đây là dịp người dân Việt Nam tưởng nhớ công lao dựng nước của các Vua Hùng, thể hiện đạo lý truyền thống “uống nước nhớ nguồn”"
+            "citation_quote": "Đây là dịp người dân Việt Nam tưởng nhớ công lao dựng nước của các Vua Hùng, thể hiện đạo lý truyền thống “uống nước nhớ nguồn”",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0033",
@@ -11852,7 +12793,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ tuyệt đối \"hiện vật duy nhất\". Ngoài trống đồng Đông Sơn là thành tựu đỉnh cao tiêu biểu nhất, kĩ thuật luyện kim đồng thau của người Việt cổ còn được chứng minh qua hàng vạn hiện vật đặc sắc khác như thạp đồng Đào Thịnh, lưỡi cày đồng, rìu đồng gót vuông, tượng đồng, giáo đồng, mũi tên đồng Cổ Loa...",
             "explanation": "Sai ở cụm từ tuyệt đối \"hiện vật duy nhất\". Ngoài trống đồng Đông Sơn là thành tựu đỉnh cao tiêu biểu nhất, kĩ thuật luyện kim đồng thau của người Việt cổ còn được chứng minh qua hàng vạn hiện vật đặc sắc khác như thạp đồng Đào Thịnh, lưỡi cày đồng, rìu đồng gót vuông, tượng đồng, giáo đồng, mũi tên đồng Cổ Loa...",
-            "citation_quote": "Trống đồng Đông Sơn là đỉnh cao của kĩ thuật chế tác đồng thau của người Việt cổ."
+            "citation_quote": "Trống đồng Đông Sơn là đỉnh cao của kĩ thuật chế tác đồng thau của người Việt cổ.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -11861,7 +12803,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Trên mặt và tang trống đồng Đông Sơn khắc họa sinh động cảnh giã gạo, nhà sàn, chèo thuyền, đánh trống, múa hóa trang..., cung cấp nguồn sử liệu hiện vật quý giá giúp các nhà sử học phục dựng đời sống vật chất và tinh thần của cư dân Văn Lang – Âu Lạc.",
             "explanation": "Đúng. Trên mặt và tang trống đồng Đông Sơn khắc họa sinh động cảnh giã gạo, nhà sàn, chèo thuyền, đánh trống, múa hóa trang..., cung cấp nguồn sử liệu hiện vật quý giá giúp các nhà sử học phục dựng đời sống vật chất và tinh thần của cư dân Văn Lang – Âu Lạc.",
-            "citation_quote": "Hoa văn trên trống khắc họa những sinh hoạt kinh tế, xã hội, văn hóa đương thời."
+            "citation_quote": "Hoa văn trên trống khắc họa những sinh hoạt kinh tế, xã hội, văn hóa đương thời.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -11870,7 +12813,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu khẳng định rõ trống đồng là nhạc khí quan trọng được cư dân Văn Lang – Âu Lạc sử dụng phổ biến trong các lễ hội cộng đồng (lễ tết, cầu mùa), các nghi lễ tôn giáo cũng như làm hiệu lệnh trong chiến đấu.",
             "explanation": "Đúng. Đoạn tư liệu khẳng định rõ trống đồng là nhạc khí quan trọng được cư dân Văn Lang – Âu Lạc sử dụng phổ biến trong các lễ hội cộng đồng (lễ tết, cầu mùa), các nghi lễ tôn giáo cũng như làm hiệu lệnh trong chiến đấu.",
-            "citation_quote": "Trống đồng không chỉ là nhạc khí mà còn là biểu tượng cho quyền lực, tôn giáo,… Trống được dùng trong các lễ hội, nghi lễ tôn giáo và trong chiến đấu."
+            "citation_quote": "Trống đồng không chỉ là nhạc khí mà còn là biểu tượng cho quyền lực, tôn giáo,… Trống được dùng trong các lễ hội, nghi lễ tôn giáo và trong chiến đấu.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -11879,7 +12823,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ tuyệt đối \"biểu tượng duy nhất của văn hóa Việt Nam\". Câu cuối đoạn tư liệu ghi rất chuẩn xác: trống đồng Đông Sơn \"là một trong những biểu tượng của văn hóa Việt Nam\", bên cạnh nhiều biểu tượng văn hóa truyền thống khác của dân tộc.",
             "explanation": "Sai ở cụm từ tuyệt đối \"biểu tượng duy nhất của văn hóa Việt Nam\". Câu cuối đoạn tư liệu ghi rất chuẩn xác: trống đồng Đông Sơn \"là một trong những biểu tượng của văn hóa Việt Nam\", bên cạnh nhiều biểu tượng văn hóa truyền thống khác của dân tộc.",
-            "citation_quote": "Trống đồng Đông Sơn tiêu biểu cho nền văn minh Văn Lang – Âu Lạc, là một trong những biểu tượng của văn hóa Việt Nam"
+            "citation_quote": "Trống đồng Đông Sơn tiêu biểu cho nền văn minh Văn Lang – Âu Lạc, là một trong những biểu tượng của văn hóa Việt Nam",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0034",
@@ -11915,7 +12860,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"độc lập hoàn toàn so với nhà nước Văn Lang\". Tư liệu khẳng định rõ kinh tế, chính trị, văn hóa, xã hội thời Âu Lạc \"tiếp tục phát triển trên cơ sở những thành tựu đã đạt được của nước Văn Lang trước đây\" và cùng chung cơ sở văn hóa Đông Sơn, tức có sự kế thừa trực tiếp chứ không tách rời độc lập hoàn toàn.",
             "explanation": "Sai ở cụm từ \"độc lập hoàn toàn so với nhà nước Văn Lang\". Tư liệu khẳng định rõ kinh tế, chính trị, văn hóa, xã hội thời Âu Lạc \"tiếp tục phát triển trên cơ sở những thành tựu đã đạt được của nước Văn Lang trước đây\" và cùng chung cơ sở văn hóa Đông Sơn, tức có sự kế thừa trực tiếp chứ không tách rời độc lập hoàn toàn.",
-            "citation_quote": "Kinh tế, chính trị, văn hóa, xã hội thời Âu Lạc đều tiếp tục phát triển trên cơ sở những thành tựu đã đạt được của nước Văn Lang trước đây. Văn hóa Đông Sơn vẫn là cơ sở văn hóa chung của nước Văn Lang và Âu Lạc."
+            "citation_quote": "Kinh tế, chính trị, văn hóa, xã hội thời Âu Lạc đều tiếp tục phát triển trên cơ sở những thành tựu đã đạt được của nước Văn Lang trước đây. Văn hóa Đông Sơn vẫn là cơ sở văn hóa chung của nước Văn Lang và Âu Lạc.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -11924,7 +12870,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Kinh đô nhà nước Văn Lang đặt ở Phong Châu (Việt Trì, Phú Thọ thuộc vùng trung du Bắc Bộ), đến thời Âu Lạc vua An Dương Vương chuyển kinh đô xuống Cổ Loa (Đông Anh, Hà Nội thuộc vùng đồng bằng châu thổ sông Hồng).",
             "explanation": "Đúng. Kinh đô nhà nước Văn Lang đặt ở Phong Châu (Việt Trì, Phú Thọ thuộc vùng trung du Bắc Bộ), đến thời Âu Lạc vua An Dương Vương chuyển kinh đô xuống Cổ Loa (Đông Anh, Hà Nội thuộc vùng đồng bằng châu thổ sông Hồng).",
-            "citation_quote": "việc xây dựng kinh đô Cổ Loa (Đông Anh, Hà Nội), hình ảnh tập trung sự phát triển nhiều mặt của nước Âu Lạc"
+            "citation_quote": "việc xây dựng kinh đô Cổ Loa (Đông Anh, Hà Nội), hình ảnh tập trung sự phát triển nhiều mặt của nước Âu Lạc",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -11933,7 +12880,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở vế \"đều được hình thành sau một cuộc kháng chiến chống ngoại xâm\". Chỉ có nhà nước Âu Lạc (cuối thế kỉ III TCN) ra đời gắn trực tiếp với thắng lợi của cuộc kháng chiến chống quân Tần xâm lược; còn nhà nước Văn Lang (khoảng thế kỉ VII TCN) ra đời trên cơ sở phân hóa xã hội, yêu cầu liên kết trị thủy làm nông nghiệp và tự vệ của các bộ lạc Lạc Việt.",
             "explanation": "Sai ở vế \"đều được hình thành sau một cuộc kháng chiến chống ngoại xâm\". Chỉ có nhà nước Âu Lạc (cuối thế kỉ III TCN) ra đời gắn trực tiếp với thắng lợi của cuộc kháng chiến chống quân Tần xâm lược; còn nhà nước Văn Lang (khoảng thế kỉ VII TCN) ra đời trên cơ sở phân hóa xã hội, yêu cầu liên kết trị thủy làm nông nghiệp và tự vệ của các bộ lạc Lạc Việt.",
-            "citation_quote": "Văn hóa Đông Sơn vẫn là cơ sở văn hóa chung của nước Văn Lang và Âu Lạc. Do yêu cầu bức thiết của cuộc chiến đấu chống ngoại xâm, trong thời Âu Lạc, kĩ thuật quân sự có những tiến bộ vượt bậc."
+            "citation_quote": "Văn hóa Đông Sơn vẫn là cơ sở văn hóa chung của nước Văn Lang và Âu Lạc. Do yêu cầu bức thiết của cuộc chiến đấu chống ngoại xâm, trong thời Âu Lạc, kĩ thuật quân sự có những tiến bộ vượt bậc.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -11942,7 +12890,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu chỉ rõ do yêu cầu bức thiết của cuộc chiến đấu chống giặc ngoại xâm bảo vệ đất nước, cư dân Âu Lạc đã đạt tiến bộ vượt bậc về kĩ thuật quân sự với việc chế tạo nỏ Liên Châu và xây dựng thành Cổ Loa.",
             "explanation": "Đúng. Đoạn tư liệu chỉ rõ do yêu cầu bức thiết của cuộc chiến đấu chống giặc ngoại xâm bảo vệ đất nước, cư dân Âu Lạc đã đạt tiến bộ vượt bậc về kĩ thuật quân sự với việc chế tạo nỏ Liên Châu và xây dựng thành Cổ Loa.",
-            "citation_quote": "Do yêu cầu bức thiết của cuộc chiến đấu chống ngoại xâm, trong thời Âu Lạc, kĩ thuật quân sự có những tiến bộ vượt bậc. Đó là việc sáng chế ra nỏ Liên Châu... và việc xây dựng kinh đô Cổ Loa"
+            "citation_quote": "Do yêu cầu bức thiết của cuộc chiến đấu chống ngoại xâm, trong thời Âu Lạc, kĩ thuật quân sự có những tiến bộ vượt bậc. Đó là việc sáng chế ra nỏ Liên Châu... và việc xây dựng kinh đô Cổ Loa",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0035",
@@ -12322,7 +13271,30 @@ window.GRADE10_ARCHIVE_EXAMS = [
           "Vùng ven biển Nam Trung Bộ và các tỉnh Nam Bộ."
         ],
         "ans": 0,
-        "answer": 0
+        "answer": 0,
+        "opts": [
+          "Vùng duyên hải và một phần cao nguyên miền Trung.",
+          "Các tỉnh vùng đồng bằng Bắc Bộ và Bắc Trung Bộ.",
+          "Các tỉnh vùng duyên hải miền Trung và Tây Nguyên",
+          "Vùng ven biển Nam Trung Bộ và các tỉnh Nam Bộ."
+        ],
+        "correct_answer": "A",
+        "explain": "Nền văn minh Chăm-pa (thế kỉ II – XVII) hình thành trên cơ sở nền văn hóa Sa Huỳnh, phân bố chủ yếu ở vùng duyên hải và một phần cao nguyên miền Trung Việt Nam ngày nay (từ phía nam dãy Hoành Sơn/Quảng Bình đến Bình Thuận). Bắc Bộ gắn với văn minh Văn Lang – Âu Lạc và Đại Việt; Nam Bộ gắn với văn minh Phù Nam. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Nền văn minh Chăm-pa (thế kỉ II – XVII) hình thành trên cơ sở nền văn hóa Sa Huỳnh, phân bố chủ yếu ở vùng duyên hải và một phần cao nguyên miền Trung Việt Nam ngày nay (từ phía nam dãy Hoành Sơn/Quảng Bình đến Bình Thuận). Bắc Bộ gắn với văn minh Văn Lang – Âu Lạc và Đại Việt; Nam Bộ gắn với văn minh Phù Nam. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Không gian địa lí hình thành và phát triển của văn minh Chăm-pa là vùng duyên hải và một phần cao nguyên miền Trung Việt Nam.",
+          "B": "Sai. Đồng bằng Bắc Bộ và Bắc Trung Bộ là địa bàn hình thành nền văn minh Văn Lang – Âu Lạc.",
+          "C": "Sai. Tây Nguyên nói chung là địa bàn sinh tụ truyền thống của các dân tộc Trường Sơn – Tây Nguyên, trong khi cốt lõi của văn minh Chăm-pa là dải đồng bằng duyên hải miền Trung và một phần cao nguyên liền kề.",
+          "D": "Sai. Các tỉnh Nam Bộ là không gian hình thành của nền văn minh Phù Nam (văn hóa Óc Eo)."
+        },
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Lich_Su_10_Tong_Hop_3_Bo_Sach.md — Chủ đề 6: Văn minh Chăm-pa",
+            "verbatim_quote": "Văn minh Chăm-pa (thế kỉ II - XVII, miền Trung Việt Nam, trên cơ sở văn hóa Sa Huỳnh): Nhà nước ra đời năm 192 (Khu Liên), tổ chức quân chủ chuyên chế chịu ảnh hưởng Ấn Độ kết hợp bản địa.",
+            "confidence": 0.98
+          }
+        ]
       },
       {
         "q": "Những cánh đồng màu mỡ ven sông Thu Bồn đã tạo điều kiện thuận lợi để cư dân cổ Chăm – pa phát triển ngành kinh tế nào sau đây?",
@@ -12993,7 +13965,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"còn tồn tại nguyên vẹn đến ngày nay\". Đoạn tư liệu chỉ ghi \"Đến nay, nhiều lớp tường cổ của tòa thành vẫn còn\" (trên thực tế qua hơn hai thiên niên kỉ, di tích Cổ Loa hiện chỉ còn dấu tích của 3 vòng thành đất là thành Nội, thành Trung và thành Ngoại, không còn nguyên vẹn như lúc mới xây dựng).",
             "explanation": "Sai ở cụm từ \"còn tồn tại nguyên vẹn đến ngày nay\". Đoạn tư liệu chỉ ghi \"Đến nay, nhiều lớp tường cổ của tòa thành vẫn còn\" (trên thực tế qua hơn hai thiên niên kỉ, di tích Cổ Loa hiện chỉ còn dấu tích của 3 vòng thành đất là thành Nội, thành Trung và thành Ngoại, không còn nguyên vẹn như lúc mới xây dựng).",
-            "citation_quote": "Đến nay, nhiều lớp tường cổ của tòa thành vẫn còn và được xem như là di tích lịch sử quý báu nhất."
+            "citation_quote": "Đến nay, nhiều lớp tường cổ của tòa thành vẫn còn và được xem như là di tích lịch sử quý báu nhất.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -13002,7 +13975,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Dưới thời An Dương Vương, trước nguy cơ xâm lược từ phương Bắc (Triệu Đà), nhà nước Âu Lạc đã huy động sức dân xây dựng thành Cổ Loa kết hợp tổ chức quân đội thường trực thao luyện và rèn đúc vũ khí để bảo vệ đất nước.",
             "explanation": "Đúng. Dưới thời An Dương Vương, trước nguy cơ xâm lược từ phương Bắc (Triệu Đà), nhà nước Âu Lạc đã huy động sức dân xây dựng thành Cổ Loa kết hợp tổ chức quân đội thường trực thao luyện và rèn đúc vũ khí để bảo vệ đất nước.",
-            "citation_quote": "Vừa xây Loa thành, An Dương Vương vừa lo tổ chức quân đội. Tướng lĩnh và binh lính hàng ngày cần mẫn thao luyện."
+            "citation_quote": "Vừa xây Loa thành, An Dương Vương vừa lo tổ chức quân đội. Tướng lĩnh và binh lính hàng ngày cần mẫn thao luyện.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -13011,7 +13985,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Thành Cổ Loa được xây dựng gồm nhiều vòng thành lũy đất cao dày theo hình xoáy trôn ốc kết hợp hệ thống hào nước tự nhiên và nhân tạo, tạo thành căn cứ phòng ngự vững chắc và cơ động phản công (thế công thủ toàn diện).",
             "explanation": "Đúng. Thành Cổ Loa được xây dựng gồm nhiều vòng thành lũy đất cao dày theo hình xoáy trôn ốc kết hợp hệ thống hào nước tự nhiên và nhân tạo, tạo thành căn cứ phòng ngự vững chắc và cơ động phản công (thế công thủ toàn diện).",
-            "citation_quote": "Thành Cổ Loa là một công trình văn hóa và quân sự vào loại phi thường nhất lịch sử văn minh cổ đại của người Việt. Thành có 9 vòng, chu vi vòng ngoài cùng 8km, vòng giữa 6,5km, vòng trong cùng 1,6km."
+            "citation_quote": "Thành Cổ Loa là một công trình văn hóa và quân sự vào loại phi thường nhất lịch sử văn minh cổ đại của người Việt. Thành có 9 vòng, chu vi vòng ngoài cùng 8km, vòng giữa 6,5km, vòng trong cùng 1,6km.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -13020,7 +13995,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"trở thành ngành kinh tế chủ đạo\". Dưới thời An Dương Vương, kĩ thuật đúc đồng và chế tạo vũ khí tuy được khuyến khích phát triển mạnh (thuộc thủ công nghiệp) nhưng ngành kinh tế chủ đạo của cư dân Văn Lang – Âu Lạc vẫn luôn là nông nghiệp trồng lúa nước.",
             "explanation": "Sai ở cụm từ \"trở thành ngành kinh tế chủ đạo\". Dưới thời An Dương Vương, kĩ thuật đúc đồng và chế tạo vũ khí tuy được khuyến khích phát triển mạnh (thuộc thủ công nghiệp) nhưng ngành kinh tế chủ đạo của cư dân Văn Lang – Âu Lạc vẫn luôn là nông nghiệp trồng lúa nước.",
-            "citation_quote": "Kĩ thuật đúc đồng được An Dương Vương khuyến khích phát triển"
+            "citation_quote": "Kĩ thuật đúc đồng được An Dương Vương khuyến khích phát triển",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0036",
@@ -13056,7 +14032,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở vế \"mâu thuẫn giai cấp đã trở nên gay gắt\". Đoạn tư liệu khẳng định rõ xã hội Văn Lang tuy có sự phân hóa sâu sắc về của cải và địa vị nhưng \"chưa hình thành giai cấp đối kháng gay gắt\".",
             "explanation": "Sai ở vế \"mâu thuẫn giai cấp đã trở nên gay gắt\". Đoạn tư liệu khẳng định rõ xã hội Văn Lang tuy có sự phân hóa sâu sắc về của cải và địa vị nhưng \"chưa hình thành giai cấp đối kháng gay gắt\".",
-            "citation_quote": "đây là một hình thái xã hội đã có sự phân hóa sâu sắc nhưng chưa hình thành giai cấp đối kháng gay gắt"
+            "citation_quote": "đây là một hình thái xã hội đã có sự phân hóa sâu sắc nhưng chưa hình thành giai cấp đối kháng gay gắt",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -13065,7 +14042,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"và trên thế giới\". Tư liệu chỉ ghi nhận nhà nước Văn Lang là nhà nước cổ đại đầu tiên ở Việt Nam và \"vào loại sớm nhất ở vùng Đông Nam Á\" (khoảng thế kỉ VII TCN); còn trên thế giới, các nhà nước cổ đại ở Ai Cập, Lưỡng Hà đã ra đời từ thiên niên kỉ IV - III TCN, sớm hơn hàng nghìn năm.",
             "explanation": "Sai ở cụm từ \"và trên thế giới\". Tư liệu chỉ ghi nhận nhà nước Văn Lang là nhà nước cổ đại đầu tiên ở Việt Nam và \"vào loại sớm nhất ở vùng Đông Nam Á\" (khoảng thế kỉ VII TCN); còn trên thế giới, các nhà nước cổ đại ở Ai Cập, Lưỡng Hà đã ra đời từ thiên niên kỉ IV - III TCN, sớm hơn hàng nghìn năm.",
-            "citation_quote": "Đó là một hình thái nhà nước cổ đại ra đời đầu tiên trong lịch sử Việt Nam và cũng vào loại sớm nhất ở vùng Đông Nam Á"
+            "citation_quote": "Đó là một hình thái nhà nước cổ đại ra đời đầu tiên trong lịch sử Việt Nam và cũng vào loại sớm nhất ở vùng Đông Nam Á",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -13074,7 +14052,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"và tầng lớp dân tự do là tầng lớp thống trị\". Trong ba tầng lớp xã hội Văn Lang, chỉ có tầng lớp quý tộc (Vua, Lạc hầu, Lạc tướng) là tầng lớp thống trị; còn tầng lớp dân tự do (Lạc dân - thành viên công xã nông thôn) là lực lượng sản xuất chính bị trị, cùng với tầng lớp thấp nhất là nô tì.",
             "explanation": "Sai ở cụm từ \"và tầng lớp dân tự do là tầng lớp thống trị\". Trong ba tầng lớp xã hội Văn Lang, chỉ có tầng lớp quý tộc (Vua, Lạc hầu, Lạc tướng) là tầng lớp thống trị; còn tầng lớp dân tự do (Lạc dân - thành viên công xã nông thôn) là lực lượng sản xuất chính bị trị, cùng với tầng lớp thấp nhất là nô tì.",
-            "citation_quote": "đó là tầng lớp quý tộc, tầng lớp nô tì tức nô lệ gia trưởng và tầng lớp dân tự do tức thành viên công xã nông thôn kiểu Á châu"
+            "citation_quote": "đó là tầng lớp quý tộc, tầng lớp nô tì tức nô lệ gia trưởng và tầng lớp dân tự do tức thành viên công xã nông thôn kiểu Á châu",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -13083,7 +14062,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu chỉ rõ bên cạnh sự phân hóa xã hội, yêu cầu phát triển nông nghiệp lúa nước gắn liền với công tác thủy lợi (trị thủy) và yêu cầu tự vệ (chống ngoại xâm) là những nhân tố trực tiếp thúc đẩy sự ra đời sớm của nhà nước Văn Lang – Âu Lạc.",
             "explanation": "Đúng. Tư liệu chỉ rõ bên cạnh sự phân hóa xã hội, yêu cầu phát triển nông nghiệp lúa nước gắn liền với công tác thủy lợi (trị thủy) và yêu cầu tự vệ (chống ngoại xâm) là những nhân tố trực tiếp thúc đẩy sự ra đời sớm của nhà nước Văn Lang – Âu Lạc.",
-            "citation_quote": "Trên cơ sở phân hóa xã hội đó, kết hợp với yêu cầu phát triển nông nghiệp lúa nước gắn liền với yêu cầu thủy lợi và cả yêu cầu tự vệ, một nhà nước sơ khai đã ra đời."
+            "citation_quote": "Trên cơ sở phân hóa xã hội đó, kết hợp với yêu cầu phát triển nông nghiệp lúa nước gắn liền với yêu cầu thủy lợi và cả yêu cầu tự vệ, một nhà nước sơ khai đã ra đời.",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0037",
@@ -13119,7 +14099,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu giới thiệu các hình thức tín ngưỡng dân gian (sùng bái tự nhiên, tín ngưỡng phồn thực) và quan niệm tâm linh trên mặt trống đồng Đông Sơn, phản ánh đời sống văn hóa tinh thần của cư dân Văn Lang – Âu Lạc.",
             "explanation": "Đúng. Đoạn tư liệu giới thiệu các hình thức tín ngưỡng dân gian (sùng bái tự nhiên, tín ngưỡng phồn thực) và quan niệm tâm linh trên mặt trống đồng Đông Sơn, phản ánh đời sống văn hóa tinh thần của cư dân Văn Lang – Âu Lạc.",
-            "citation_quote": "Trong thời đại kim khí gắn liền với yêu cầu phát triển nông nghiệp lúa nước, tín ngưỡng chủ yếu và phổ biến lúc bấy giờ là sùng bái tự nhiên... và phồn thực"
+            "citation_quote": "Trong thời đại kim khí gắn liền với yêu cầu phát triển nông nghiệp lúa nước, tín ngưỡng chủ yếu và phổ biến lúc bấy giờ là sùng bái tự nhiên... và phồn thực",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -13128,7 +14109,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do đánh tráo khái niệm ở cụm từ \"tín ngưỡng sùng bái tự nhiên\". Các \"hình tượng sinh thực khí nam, nữ cách điệu hóa\" trên mặt trống đồng là biểu hiện đặc trưng của tín ngưỡng phồn thực (cầu mong vạn vật và con người sinh sôi nảy nở), còn hình ngôi sao nhiều cánh (thần Mặt Trời) mới là biểu hiện của tín ngưỡng sùng bái tự nhiên.",
             "explanation": "Sai do đánh tráo khái niệm ở cụm từ \"tín ngưỡng sùng bái tự nhiên\". Các \"hình tượng sinh thực khí nam, nữ cách điệu hóa\" trên mặt trống đồng là biểu hiện đặc trưng của tín ngưỡng phồn thực (cầu mong vạn vật và con người sinh sôi nảy nở), còn hình ngôi sao nhiều cánh (thần Mặt Trời) mới là biểu hiện của tín ngưỡng sùng bái tự nhiên.",
-            "citation_quote": "phồn thực với những nghi lễ cầu mong được mùa, các giống loài sinh sôi nảy nở, con lũ cháu đàn… Chính giữa mặt trống đồng Đông Sơn là hình tượng Mặt Trời như ngôi sao nhiều cánh và đan xen gữa các cánh là hình tượng sinh thực khí nam, nữ cách điệu hóa."
+            "citation_quote": "phồn thực với những nghi lễ cầu mong được mùa, các giống loài sinh sôi nảy nở, con lũ cháu đàn… Chính giữa mặt trống đồng Đông Sơn là hình tượng Mặt Trời như ngôi sao nhiều cánh và đan xen gữa các cánh là hình tượng sinh thực khí nam, nữ cách điệu hóa.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -13137,7 +14119,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định rõ gắn liền với yêu cầu phát triển nông nghiệp lúa nước (cần mùa màng tươi tốt, nhân lực đông đúc), cư dân Việt cổ phổ biến thực hành tín ngưỡng sùng bái tự nhiên và tín ngưỡng phồn thực.",
             "explanation": "Đúng. Tư liệu khẳng định rõ gắn liền với yêu cầu phát triển nông nghiệp lúa nước (cần mùa màng tươi tốt, nhân lực đông đúc), cư dân Việt cổ phổ biến thực hành tín ngưỡng sùng bái tự nhiên và tín ngưỡng phồn thực.",
-            "citation_quote": "gắn liền với yêu cầu phát triển nông nghiệp lúa nước, tín ngưỡng chủ yếu và phổ biến lúc bấy giờ là sùng bái tự nhiên... và phồn thực với những nghi lễ cầu mong được mùa, các giống loài sinh sôi nảy nở"
+            "citation_quote": "gắn liền với yêu cầu phát triển nông nghiệp lúa nước, tín ngưỡng chủ yếu và phổ biến lúc bấy giờ là sùng bái tự nhiên... và phồn thực với những nghi lễ cầu mong được mùa, các giống loài sinh sôi nảy nở",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -13146,7 +14129,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ tuyệt đối \"đều giống hệt như nhau\". Ngay trong đoạn tư liệu đã chỉ rõ chỉ \"trên mặt một số trống có tượng cóc\" (không phải tất cả các trống đều có); thực tế mỗi chiếc trống đồng Đông Sơn có kích thước, số cánh sao Mặt Trời và chi tiết hoa văn trang trí đa dạng, phong phú khác nhau.",
             "explanation": "Sai ở cụm từ tuyệt đối \"đều giống hệt như nhau\". Ngay trong đoạn tư liệu đã chỉ rõ chỉ \"trên mặt một số trống có tượng cóc\" (không phải tất cả các trống đều có); thực tế mỗi chiếc trống đồng Đông Sơn có kích thước, số cánh sao Mặt Trời và chi tiết hoa văn trang trí đa dạng, phong phú khác nhau.",
-            "citation_quote": "trên mặt một số trống có tượng cóc gắn liền với quan niệm cổ truyền “con cóc là cậu ông trời”"
+            "citation_quote": "trên mặt một số trống có tượng cóc gắn liền với quan niệm cổ truyền “con cóc là cậu ông trời”",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0038",
@@ -13182,7 +14166,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở mốc thời gian \"ra đời vào thế kỉ III TCN\". Theo tư liệu và SGK Lịch sử 10, nhà nước Văn Lang ra đời vào khoảng thế kỉ VII TCN và tồn tại đến thế kỉ III TCN (thế kỉ III TCN là thời điểm nước Văn Lang kết thúc và nước Âu Lạc thành lập).",
             "explanation": "Sai ở mốc thời gian \"ra đời vào thế kỉ III TCN\". Theo tư liệu và SGK Lịch sử 10, nhà nước Văn Lang ra đời vào khoảng thế kỉ VII TCN và tồn tại đến thế kỉ III TCN (thế kỉ III TCN là thời điểm nước Văn Lang kết thúc và nước Âu Lạc thành lập).",
-            "citation_quote": "sự ra đời của nước Văn Lang trên cơ sở nền văn hóa Đông Sơn rực rỡ - thời đại đồng thau phát triển đến đỉnh cao và bước sang thời đại sắt sớm tồn tại vào khoảng thế kỉ thứ VII đến thế kỉ thứ III TCN."
+            "citation_quote": "sự ra đời của nước Văn Lang trên cơ sở nền văn hóa Đông Sơn rực rỡ - thời đại đồng thau phát triển đến đỉnh cao và bước sang thời đại sắt sớm tồn tại vào khoảng thế kỉ thứ VII đến thế kỉ thứ III TCN.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -13191,7 +14176,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Nhà nước Văn Lang hình thành trên cơ sở văn hóa Đông Sơn — giai đoạn kĩ thuật chế tác công cụ, vũ khí bằng đồng thau đạt đến đỉnh cao phổ biến và cư dân đã bước đầu chế tác, sử dụng công cụ bằng sắt.",
             "explanation": "Đúng. Nhà nước Văn Lang hình thành trên cơ sở văn hóa Đông Sơn — giai đoạn kĩ thuật chế tác công cụ, vũ khí bằng đồng thau đạt đến đỉnh cao phổ biến và cư dân đã bước đầu chế tác, sử dụng công cụ bằng sắt.",
-            "citation_quote": "nền văn hóa Đông Sơn rực rỡ - thời đại đồng thau phát triển đến đỉnh cao và bước sang thời đại sắt sớm"
+            "citation_quote": "nền văn hóa Đông Sơn rực rỡ - thời đại đồng thau phát triển đến đỉnh cao và bước sang thời đại sắt sớm",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -13200,7 +14186,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tồn tại từ khoảng thế kỉ VII TCN đến thế kỉ III TCN (kéo dài khoảng 4 thế kỉ), nhà nước Văn Lang được xác nhận là nhà nước sơ khai cổ đại đầu tiên trong lịch sử dân tộc Việt Nam.",
             "explanation": "Đúng. Tồn tại từ khoảng thế kỉ VII TCN đến thế kỉ III TCN (kéo dài khoảng 4 thế kỉ), nhà nước Văn Lang được xác nhận là nhà nước sơ khai cổ đại đầu tiên trong lịch sử dân tộc Việt Nam.",
-            "citation_quote": "tồn tại vào khoảng thế kỉ thứ VII đến thế kỉ thứ III TCN... Có thể coi nhà nước Văn Lang là nhà nước đầu tiên trong lịch sử của dân tộc Việt Nam."
+            "citation_quote": "tồn tại vào khoảng thế kỉ thứ VII đến thế kỉ thứ III TCN... Có thể coi nhà nước Văn Lang là nhà nước đầu tiên trong lịch sử của dân tộc Việt Nam.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -13209,7 +14196,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu nhấn mạnh sự ra đời của nhà nước Văn Lang đánh dấu \"một bước chuyển cách mạng từ thời đại hoang sơ nguyên thủy sang thời đại văn minh hơn\", tức chấm dứt thời kì nguyên thủy và mở ra thời kì cổ đại dựng nước đầu tiên của lịch sử Việt Nam.",
             "explanation": "Đúng. Đoạn tư liệu nhấn mạnh sự ra đời của nhà nước Văn Lang đánh dấu \"một bước chuyển cách mạng từ thời đại hoang sơ nguyên thủy sang thời đại văn minh hơn\", tức chấm dứt thời kì nguyên thủy và mở ra thời kì cổ đại dựng nước đầu tiên của lịch sử Việt Nam.",
-            "citation_quote": "một bước chuyển “cách mạng” từ thời đại hoang sơ nguyên thủy sang thời đại văn minh hơn. Có thể coi nhà nước Văn Lang là nhà nước đầu tiên trong lịch sử của dân tộc Việt Nam."
+            "citation_quote": "một bước chuyển “cách mạng” từ thời đại hoang sơ nguyên thủy sang thời đại văn minh hơn. Có thể coi nhà nước Văn Lang là nhà nước đầu tiên trong lịch sử của dân tộc Việt Nam.",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0039",
@@ -14260,7 +15248,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"chữ viết,\". Đoạn tư liệu chỉ cung cấp thông tin về thành tựu văn học truyền miệng (thần thoại, truyền thuyết, cổ tích), hoàn toàn không đề cập đến chữ viết; đồng thời theo khoa học lịch sử (3 bộ SGK Lịch sử 10 GDPT 2018), cư dân Văn Lang – Âu Lạc chưa có hệ thống chữ viết riêng.",
             "explanation": "Sai ở cụm từ \"chữ viết,\". Đoạn tư liệu chỉ cung cấp thông tin về thành tựu văn học truyền miệng (thần thoại, truyền thuyết, cổ tích), hoàn toàn không đề cập đến chữ viết; đồng thời theo khoa học lịch sử (3 bộ SGK Lịch sử 10 GDPT 2018), cư dân Văn Lang – Âu Lạc chưa có hệ thống chữ viết riêng.",
-            "citation_quote": "Cư dân Văn Lang – Âu Lạc có nền văn học truyền miệng phát triển, với nhiều truyện thần thoại, truyền thuyết, cổ tích kể về các vị thần, các nhân vật anh hùng, sự tích."
+            "citation_quote": "Cư dân Văn Lang – Âu Lạc có nền văn học truyền miệng phát triển, với nhiều truyện thần thoại, truyền thuyết, cổ tích kể về các vị thần, các nhân vật anh hùng, sự tích.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -14269,7 +15258,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở toàn bộ nhận định \"có chữ viết riêng và sớm tạo dựng được một nền văn học viết phát triển rực rỡ\". Thời Văn Lang – Âu Lạc chưa xuất hiện hệ thống chữ viết riêng của người Việt cổ nên chưa có văn học viết, mà chỉ có nền văn học dân gian truyền miệng phong phú.",
             "explanation": "Sai ở toàn bộ nhận định \"có chữ viết riêng và sớm tạo dựng được một nền văn học viết phát triển rực rỡ\". Thời Văn Lang – Âu Lạc chưa xuất hiện hệ thống chữ viết riêng của người Việt cổ nên chưa có văn học viết, mà chỉ có nền văn học dân gian truyền miệng phong phú.",
-            "citation_quote": "Cư dân Văn Lang – Âu Lạc có nền văn học truyền miệng phát triển"
+            "citation_quote": "Cư dân Văn Lang – Âu Lạc có nền văn học truyền miệng phát triển",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -14278,7 +15268,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"truyện ngắn, kí sự\". Truyện ngắn và kí sự là các thể loại thuộc văn học viết (đặc biệt phát triển ở thời cận - hiện đại); còn kho tàng văn học dân gian truyền miệng thời Văn Lang – Âu Lạc bao gồm thần thoại, truyền thuyết, cổ tích, ca dao, tục ngữ.",
             "explanation": "Sai ở cụm từ \"truyện ngắn, kí sự\". Truyện ngắn và kí sự là các thể loại thuộc văn học viết (đặc biệt phát triển ở thời cận - hiện đại); còn kho tàng văn học dân gian truyền miệng thời Văn Lang – Âu Lạc bao gồm thần thoại, truyền thuyết, cổ tích, ca dao, tục ngữ.",
-            "citation_quote": "với nhiều truyện thần thoại, truyền thuyết, cổ tích kể về các vị thần, các nhân vật anh hùng, sự tích."
+            "citation_quote": "với nhiều truyện thần thoại, truyền thuyết, cổ tích kể về các vị thần, các nhân vật anh hùng, sự tích.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -14287,7 +15278,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"đều kể về các nhân vật anh hùng có thật trong lịch sử\". Các truyện Lạc Long Quân và Âu Cơ, Sơn Tinh – Thủy Tinh, Thánh Gióng là các thần thoại, truyền thuyết dân gian có cốt lõi phản ánh ước mơ chinh phục tự nhiên, chống ngoại xâm và nguồn gốc cộng đồng nhưng được xây dựng bằng trí tưởng tượng, hư cấu kì ảo, không phải các nhân vật lịch sử có thật hoàn toàn.",
             "explanation": "Sai ở cụm từ \"đều kể về các nhân vật anh hùng có thật trong lịch sử\". Các truyện Lạc Long Quân và Âu Cơ, Sơn Tinh – Thủy Tinh, Thánh Gióng là các thần thoại, truyền thuyết dân gian có cốt lõi phản ánh ước mơ chinh phục tự nhiên, chống ngoại xâm và nguồn gốc cộng đồng nhưng được xây dựng bằng trí tưởng tượng, hư cấu kì ảo, không phải các nhân vật lịch sử có thật hoàn toàn.",
-            "citation_quote": "Các truyện Lạc Long Quân và Âu Cơ, Sơn Tinh – Thủy Tinh, Tháng Gióng, Bánh chưng, bánh giầy, Trầu cau,… là những viên ngọc quý trong kho tàng văn học thời dựng nước."
+            "citation_quote": "Các truyện Lạc Long Quân và Âu Cơ, Sơn Tinh – Thủy Tinh, Tháng Gióng, Bánh chưng, bánh giầy, Trầu cau,… là những viên ngọc quý trong kho tàng văn học thời dựng nước.",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0040",
@@ -14318,20 +15310,66 @@ window.GRADE10_ARCHIVE_EXAMS = [
         "statements": [
           {
             "letter": "a",
-            "text": "Nước Văn Lang được chia thành 15 bộ, đứng đầu các bộ là Lạc hầu và Lạc tướng. Vua Hùng chỉ trực tiếp cai quản bộ Văn Lang.",
-            "isTrue": false
+            "key": "a",
+            "text": "Nhà nước Văn Lang do vua Hùng sáng lập nên có địa giới thuộc khu vực Bắc Bộ và Bắc Trung Bộ Việt Nam hiện nay.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Mặc dù truyền thuyết chép trong Đại Việt sử kí toàn thư nêu phạm vi rộng mang tính ước lệ, kết quả nghiên cứu lịch sử và khảo cổ học trong 3 bộ SGK Lịch sử 10 khẳng định lãnh thổ thực tế của nhà nước Văn Lang do Hùng Vương dựng nên nằm ở khu vực Bắc Bộ và Bắc Trung Bộ Việt Nam hiện nay (lưu vực sông Hồng, sông Mã, sông Cả).",
+            "explanation": "Đúng. Mặc dù truyền thuyết chép trong Đại Việt sử kí toàn thư nêu phạm vi rộng mang tính ước lệ, kết quả nghiên cứu lịch sử và khảo cổ học trong 3 bộ SGK Lịch sử 10 khẳng định lãnh thổ thực tế của nhà nước Văn Lang do Hùng Vương dựng nên nằm ở khu vực Bắc Bộ và Bắc Trung Bộ Việt Nam hiện nay (lưu vực sông Hồng, sông Mã, sông Cả).",
+            "citation_quote": "Hùng vương lên ngôi, đặt quốc hiệu là Văn Lang... chia nước làm 15 bộ"
           },
           {
             "letter": "b",
-            "text": "“Phụ đạo” được nhắc đến trong đoạn tư liệu trên chính là tục lệ cha truyền con nối đối với tất cả các chức quan trong triều đình.",
-            "isTrue": false
+            "key": "b",
+            "text": "Nước Văn Lang được chia thành 15 bộ, đứng đầu các bộ là Lạc hầu và Lạc tướng. Vua Hùng chỉ trực tiếp cai quản bộ Văn Lang.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở hai chi tiết \"đứng đầu các bộ là Lạc hầu và Lạc tướng\" và \"Vua Hùng chỉ trực tiếp cai quản bộ Văn Lang\". Trong bộ máy nhà nước Văn Lang, Lạc hầu là tướng văn giúp việc cho Vua Hùng ở trung ương, đứng đầu các bộ chỉ là Lạc tướng; đồng thời Vua Hùng là nguyên thủ đứng đầu cai quản toàn bộ 15 bộ của cả nước (bộ Văn Lang là nơi nhà vua đóng đô).",
+            "explanation": "Sai ở hai chi tiết \"đứng đầu các bộ là Lạc hầu và Lạc tướng\" và \"Vua Hùng chỉ trực tiếp cai quản bộ Văn Lang\". Trong bộ máy nhà nước Văn Lang, Lạc hầu là tướng văn giúp việc cho Vua Hùng ở trung ương, đứng đầu các bộ chỉ là Lạc tướng; đồng thời Vua Hùng là nguyên thủ đứng đầu cai quản toàn bộ 15 bộ của cả nước (bộ Văn Lang là nơi nhà vua đóng đô).",
+            "citation_quote": "chia nước làm 15 bộ….; còn bộ gọi là Văn Lang là nơi vua đóng đô. Đặt tướng văn gọi là Lạc hầu, tướng võ gọi là Lạc tướng"
           },
           {
             "letter": "c",
+            "key": "c",
+            "text": "“Phụ đạo” được nhắc đến trong đoạn tư liệu trên chính là tục lệ cha truyền con nối đối với tất cả các chức quan trong triều đình.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ tuyệt đối \"đối với tất cả các chức quan trong triều đình\". Khái niệm \"phụ đạo\" gắn với chế độ cha truyền con nối của vua Hùng và tầng lớp thủ lĩnh quý tộc thị tộc, bộ lạc (Lạc tướng), không phải quy chế áp dụng cho tất cả mọi chức quan trong triều đình (ví dụ Bồ chính ở cơ sở là già làng có uy tín đứng đầu công xã nông thôn).",
+            "explanation": "Sai ở cụm từ tuyệt đối \"đối với tất cả các chức quan trong triều đình\". Khái niệm \"phụ đạo\" gắn với chế độ cha truyền con nối của vua Hùng và tầng lớp thủ lĩnh quý tộc thị tộc, bộ lạc (Lạc tướng), không phải quy chế áp dụng cho tất cả mọi chức quan trong triều đình (ví dụ Bồ chính ở cơ sở là già làng có uy tín đứng đầu công xã nông thôn).",
+            "citation_quote": "Quan coi việc gọi là Bồ chính, đời đời cha truyền con nối, gọi là phụ đạo. Vua các đời đều gọi là Hùng vương"
+          },
+          {
+            "letter": "d",
+            "key": "d",
             "text": "Lạc hầu, Lạc tướng, Bồ chính, Quan lang, Mị nương là tên gọi các chức quan dưới thời kì nhà nước Văn Lang.",
-            "isTrue": false
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở việc xếp \"Quan lang, Mị nương\" vào tên gọi các chức quan. Theo đoạn tư liệu, Quan lang là danh xưng gọi con trai vua và Mị nương là danh xưng gọi con gái vua trong hoàng tộc, không phải tên các chức quan cai trị (các chức quan coi việc nước gồm Lạc hầu, Lạc tướng, Bồ chính).",
+            "explanation": "Sai ở việc xếp \"Quan lang, Mị nương\" vào tên gọi các chức quan. Theo đoạn tư liệu, Quan lang là danh xưng gọi con trai vua và Mị nương là danh xưng gọi con gái vua trong hoàng tộc, không phải tên các chức quan cai trị (các chức quan coi việc nước gồm Lạc hầu, Lạc tướng, Bồ chính).",
+            "citation_quote": "Con trai vua gọi là Quan lang, con gái vua gọi là Mị nương."
           }
-        ]
+        ],
+        "question_id": "ex_fddcbf507a_q0041",
+        "topic": "Chủ đề 6: Một số nền văn minh trên đất nước Việt Nam (trước năm 1858) — Tổ chức bộ máy nhà nước Văn Lang",
+        "difficulty": "thong_hieu",
+        "explain": "Đoạn trích từ Đại Việt sử kí toàn thư phản ánh tổ chức bộ máy nhà nước sơ khai thời Văn Lang đứng đầu là Hùng Vương, giúp việc có Lạc hầu (tướng văn), đứng đầu 15 bộ là Lạc tướng (tướng võ) và đứng đầu chiềng, chạ là Bồ chính. Cần phân biệt rõ chức vụ cai trị của từng cấp với danh xưng con vua (Quan lang, Mị nương) và tránh tuyệt đối hóa khái niệm \"phụ đạo\".",
+        "explanation_general": "Đoạn trích từ Đại Việt sử kí toàn thư phản ánh tổ chức bộ máy nhà nước sơ khai thời Văn Lang đứng đầu là Hùng Vương, giúp việc có Lạc hầu (tướng văn), đứng đầu 15 bộ là Lạc tướng (tướng võ) và đứng đầu chiềng, chạ là Bồ chính. Cần phân biệt rõ chức vụ cai trị của từng cấp với danh xưng con vua (Quan lang, Mị nương) và tránh tuyệt đối hóa khái niệm \"phụ đạo\".",
+        "visual_summary_md": "**Trung ương (Đóng đô ở bộ Văn Lang): Hùng Vương đứng đầu cả nước + Lạc hầu (tướng văn) giúp việc** (Con trai vua: Quan lang; Con gái vua: Mị nương) -> **Cấp Bộ (15 bộ): Lạc tướng (tướng võ) đứng đầu** -> **Cấp Chiềng, Chạ (công xã nông thôn): Bồ chính (già làng) coi việc**",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề thi — Ngô Sĩ Liên và các sử thần triều Hậu Lê, Đại Việt sử kí toàn thư, NXB Khoa học xã hội, 1998, tr.83",
+            "verbatim_quote": "chia nước làm 15 bộ….; còn bộ gọi là Văn Lang là nơi vua đóng đô. Đặt tướng văn gọi là Lạc hầu, tướng võ gọi là Lạc tướng… Con trai vua gọi là Quan lang, con gái vua gọi là Mị nương. Quan coi việc gọi là Bồ chính",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Chuẩn kiến thức Lịch sử 10 — 3 bộ sách GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 6",
+            "verbatim_quote": "Văn minh Văn Lang - Âu Lạc (Văn minh sông Hồng, gắn với văn hóa Đông Sơn, thiên niên kỉ I TCN): Nhà nước Văn Lang (Hùng Vương, kinh đô Phong Châu - Phú Thọ)",
+            "confidence": 0.98
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
       },
       {
         "passage": "Đọc đoạn tư liệu sau đây:\n“Chăm – pa là một trong những nền văn hóa chịu ảnh hưởng mạnh mẽ của văn hóa Ấn Độ trên hầu hết các lĩnh vực chính trị, tôn giáo và văn hóa – nghệ thuật. Nghệ thuật kiến trúc đền tháp cũng như các tác phẩm điêu khắc Chăm – pa ở Thừa Thiên Huế đều nằm trong truyền thống chung của nghệ thuật Chăm – pa ở miền Trung…..; đề tài thể hiện trên các tác phẩm điêu khắc Chăm – pa ở khu vực phản ánh một cách đậm nét nội dung tư tưởng trong thần thoại Ấn Độ. Đó là hệ thống thần linh trong Hin – đu giáo như Si – va, Bra – ma, Vít – xnu, Pa – va – ti, các vị thần tám phương bốn hướng, Ra – va – na hay các con vật huyền thoại như bò thần Nan – đin, chim thần Ga – ru – đa, thủy quái Ma – ka – ra”.\n(Nguyễn Văn Quảng, “Các di tích đền tháp Chăm – pa ở Thừa Thiên Huế: Tư liệu và nhận thức”, in trong Những vấn đề lịch sử và văn hóa Chăm – pa, NXB Thế giới, Hà Nội, 2021, tr.81 – 82)",
@@ -14344,7 +15382,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở lượng từ tuyệt đối \"tất cả các lĩnh vực chính trị, tôn giáo, văn hóa – nghệ thuật\". Câu đầu tư liệu chỉ nhận xét khái quát là \"trên hầu hết các lĩnh vực\", và toàn bộ nội dung cụ thể của đoạn trích chỉ đi sâu phân tích đề tài tôn giáo - thần thoại Ấn Độ trong nghệ thuật kiến trúc, điêu khắc Chăm-pa chứ không trình bày thông tin về lĩnh vực chính trị.",
             "explanation": "Sai ở lượng từ tuyệt đối \"tất cả các lĩnh vực chính trị, tôn giáo, văn hóa – nghệ thuật\". Câu đầu tư liệu chỉ nhận xét khái quát là \"trên hầu hết các lĩnh vực\", và toàn bộ nội dung cụ thể của đoạn trích chỉ đi sâu phân tích đề tài tôn giáo - thần thoại Ấn Độ trong nghệ thuật kiến trúc, điêu khắc Chăm-pa chứ không trình bày thông tin về lĩnh vực chính trị.",
-            "citation_quote": "Chăm – pa là một trong những nền văn hóa chịu ảnh hưởng mạnh mẽ của văn hóa Ấn Độ trên hầu hết các lĩnh vực chính trị, tôn giáo và văn hóa – nghệ thuật."
+            "citation_quote": "Chăm – pa là một trong những nền văn hóa chịu ảnh hưởng mạnh mẽ của văn hóa Ấn Độ trên hầu hết các lĩnh vực chính trị, tôn giáo và văn hóa – nghệ thuật.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -14353,7 +15392,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối \"Chỉ có\". Đoạn tư liệu khẳng định rõ nghệ thuật kiến trúc đền tháp và điêu khắc Chăm-pa ở Thừa Thiên Huế \"đều nằm trong truyền thống chung của nghệ thuật Chăm – pa ở miền Trung\", tức toàn bộ hệ thống đền tháp, điêu khắc Chăm-pa dọc miền Trung đều chịu ảnh hưởng sâu sắc của văn minh Ấn Độ.",
             "explanation": "Sai ở từ khóa tuyệt đối \"Chỉ có\". Đoạn tư liệu khẳng định rõ nghệ thuật kiến trúc đền tháp và điêu khắc Chăm-pa ở Thừa Thiên Huế \"đều nằm trong truyền thống chung của nghệ thuật Chăm – pa ở miền Trung\", tức toàn bộ hệ thống đền tháp, điêu khắc Chăm-pa dọc miền Trung đều chịu ảnh hưởng sâu sắc của văn minh Ấn Độ.",
-            "citation_quote": "Nghệ thuật kiến trúc đền tháp cũng như các tác phẩm điêu khắc Chăm – pa ở Thừa Thiên Huế đều nằm trong truyền thống chung của nghệ thuật Chăm – pa ở miền Trung"
+            "citation_quote": "Nghệ thuật kiến trúc đền tháp cũng như các tác phẩm điêu khắc Chăm – pa ở Thừa Thiên Huế đều nằm trong truyền thống chung của nghệ thuật Chăm – pa ở miền Trung",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -14362,7 +15402,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu chỉ rõ đề tài trên các tác phẩm điêu khắc Chăm-pa phản ánh đậm nét thần thoại Ấn Độ với hệ thống các vị thần Hin-đu giáo (Si-va, Bra-ma, Vít-xnu, Pa-va-ti...) và các con vật huyền thoại (bò thần Nan-đin, chim thần Ga-ru-đa, thủy quái Ma-ka-ra).",
             "explanation": "Đúng. Tư liệu chỉ rõ đề tài trên các tác phẩm điêu khắc Chăm-pa phản ánh đậm nét thần thoại Ấn Độ với hệ thống các vị thần Hin-đu giáo (Si-va, Bra-ma, Vít-xnu, Pa-va-ti...) và các con vật huyền thoại (bò thần Nan-đin, chim thần Ga-ru-đa, thủy quái Ma-ka-ra).",
-            "citation_quote": "đề tài thể hiện trên các tác phẩm điêu khắc Chăm – pa ở khu vực phản ánh một cách đậm nét nội dung tư tưởng trong thần thoại Ấn Độ."
+            "citation_quote": "đề tài thể hiện trên các tác phẩm điêu khắc Chăm – pa ở khu vực phản ánh một cách đậm nét nội dung tư tưởng trong thần thoại Ấn Độ.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -14371,7 +15412,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"và đạo Phật\". Ba vị thần Bra-ma (thần Sáng tạo), Vít-xnu (thần Bảo tồn) và Si-va (thần Hủy diệt) là bộ ba vị thần tối cao thuộc hệ thống thần linh của đạo Hin-đu (Ấn Độ giáo / Bà La Môn giáo), không phải các vị thần của đạo Phật.",
             "explanation": "Sai ở cụm từ \"và đạo Phật\". Ba vị thần Bra-ma (thần Sáng tạo), Vít-xnu (thần Bảo tồn) và Si-va (thần Hủy diệt) là bộ ba vị thần tối cao thuộc hệ thống thần linh của đạo Hin-đu (Ấn Độ giáo / Bà La Môn giáo), không phải các vị thần của đạo Phật.",
-            "citation_quote": "Đó là hệ thống thần linh trong Hin – đu giáo như Si – va, Bra – ma, Vít – xnu, Pa – va – ti"
+            "citation_quote": "Đó là hệ thống thần linh trong Hin – đu giáo như Si – va, Bra – ma, Vít – xnu, Pa – va – ti",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0106",
@@ -14407,7 +15449,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"kinh tế, xã hội\". Đoạn tư liệu chỉ mô tả đặc điểm điều kiện tự nhiên (khí hậu, địa hình núi - đồng bằng hẹp - biển) và sự chi phối của địa hình tới giao thông đường biển, hoàn toàn không cung cấp thông tin về cơ sở kinh tế và xã hội.",
             "explanation": "Sai ở cụm từ \"kinh tế, xã hội\". Đoạn tư liệu chỉ mô tả đặc điểm điều kiện tự nhiên (khí hậu, địa hình núi - đồng bằng hẹp - biển) và sự chi phối của địa hình tới giao thông đường biển, hoàn toàn không cung cấp thông tin về cơ sở kinh tế và xã hội.",
-            "citation_quote": "Vùng đất này (Chăm – pa) được coi là vùng có khí hậu khô hạn nhất miền Trung, đồng bằng hẹp, khô hạn, cồn cát chiếm tỉ lệ cao."
+            "citation_quote": "Vùng đất này (Chăm – pa) được coi là vùng có khí hậu khô hạn nhất miền Trung, đồng bằng hẹp, khô hạn, cồn cát chiếm tỉ lệ cao.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -14416,7 +15459,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"đồng bằng thấp trũng\" (và chi tiết cao nguyên không nêu trong đoạn tư liệu). Theo tư liệu và thực tế địa lí miền Trung, đồng bằng của Chăm-pa là các dải đồng bằng ven biển \"hẹp, khô hạn, cồn cát chiếm tỉ lệ cao\", không phải địa hình đồng bằng thấp trũng ngập nước (vốn là đặc trưng của vùng đồng bằng sông Cửu Long - Phù Nam).",
             "explanation": "Sai ở cụm từ \"đồng bằng thấp trũng\" (và chi tiết cao nguyên không nêu trong đoạn tư liệu). Theo tư liệu và thực tế địa lí miền Trung, đồng bằng của Chăm-pa là các dải đồng bằng ven biển \"hẹp, khô hạn, cồn cát chiếm tỉ lệ cao\", không phải địa hình đồng bằng thấp trũng ngập nước (vốn là đặc trưng của vùng đồng bằng sông Cửu Long - Phù Nam).",
-            "citation_quote": "đồng bằng hẹp, khô hạn, cồn cát chiếm tỉ lệ cao. Trong những vùng ngăn cách bởi dải Hoành Sơn, có không gian khép kín, ba mặt là núi, hướng đông mở ra biển"
+            "citation_quote": "đồng bằng hẹp, khô hạn, cồn cát chiếm tỉ lệ cao. Trong những vùng ngăn cách bởi dải Hoành Sơn, có không gian khép kín, ba mặt là núi, hướng đông mở ra biển",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -14425,7 +15469,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ tuyệt đối \"hoàn toàn không thuận lợi\". Tuy khí hậu khô hạn và đồng bằng nhỏ hẹp, lưu vực các sông ngắn miền Trung vẫn bồi đắp những dải phù sa ven sông giúp cư dân Chăm-pa canh tác nông nghiệp trồng lúa nước (nổi tiếng với giống lúa chiêm chịu hạn 2 vụ/năm và kĩ thuật làm guồng xe nước tưới ruộng).",
             "explanation": "Sai ở cụm từ tuyệt đối \"hoàn toàn không thuận lợi\". Tuy khí hậu khô hạn và đồng bằng nhỏ hẹp, lưu vực các sông ngắn miền Trung vẫn bồi đắp những dải phù sa ven sông giúp cư dân Chăm-pa canh tác nông nghiệp trồng lúa nước (nổi tiếng với giống lúa chiêm chịu hạn 2 vụ/năm và kĩ thuật làm guồng xe nước tưới ruộng).",
-            "citation_quote": "Vùng đất này (Chăm – pa) được coi là vùng có khí hậu khô hạn nhất miền Trung, đồng bằng hẹp, khô hạn, cồn cát chiếm tỉ lệ cao."
+            "citation_quote": "Vùng đất này (Chăm – pa) được coi là vùng có khí hậu khô hạn nhất miền Trung, đồng bằng hẹp, khô hạn, cồn cát chiếm tỉ lệ cao.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -14434,7 +15479,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Do địa hình các vùng bị núi và đèo cao hiểm trở chia cắt còn phía đông mở rộng ra biển kèm mạng lưới sông ngòi đổ ra cửa biển, cư dân Chăm-pa sử dụng thuyền đi lại trên sông, ven biển làm phương thức di chuyển liên vùng chủ yếu.",
             "explanation": "Đúng. Do địa hình các vùng bị núi và đèo cao hiểm trở chia cắt còn phía đông mở rộng ra biển kèm mạng lưới sông ngòi đổ ra cửa biển, cư dân Chăm-pa sử dụng thuyền đi lại trên sông, ven biển làm phương thức di chuyển liên vùng chủ yếu.",
-            "citation_quote": "Mối liên hệ giữa các vùng với nhau chủ yếu là giao thông đường biển, bởi đường bộ phải vượt qua những đèo khá hiểm trở gian nan"
+            "citation_quote": "Mối liên hệ giữa các vùng với nhau chủ yếu là giao thông đường biển, bởi đường bộ phải vượt qua những đèo khá hiểm trở gian nan",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0107",
@@ -15473,7 +16519,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"trải rộng từ miền Bắc vào miền Nam Việt Nam\". Lãnh thổ vương quốc Chăm-pa chỉ nằm ở dải đất miền Trung (từ nam đèo Ngang/Quảng Bình đến Bình Thuận), không bao gồm miền Bắc Việt Nam (địa bàn của quốc gia Văn Lang – Âu Lạc và Đại Việt) hay vùng Nam Bộ.",
             "explanation": "Sai ở cụm từ \"trải rộng từ miền Bắc vào miền Nam Việt Nam\". Lãnh thổ vương quốc Chăm-pa chỉ nằm ở dải đất miền Trung (từ nam đèo Ngang/Quảng Bình đến Bình Thuận), không bao gồm miền Bắc Việt Nam (địa bàn của quốc gia Văn Lang – Âu Lạc và Đại Việt) hay vùng Nam Bộ.",
-            "citation_quote": "các di tích văn hóa Chăm tìm được ở miền Trung trải dọc từ Quảng Bình (di tích Cao Lao Hạ) ở phía bắc đến Ninh Thuận, Bình Thuận, Đồng Nai ở phía nam."
+            "citation_quote": "các di tích văn hóa Chăm tìm được ở miền Trung trải dọc từ Quảng Bình (di tích Cao Lao Hạ) ở phía bắc đến Ninh Thuận, Bình Thuận, Đồng Nai ở phía nam.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -15482,7 +16529,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu khẳng định văn minh Chăm-pa hình thành trên một không gian tương đối rộng lớn hội tụ cả ba dạng địa hình và cảnh quan sinh thái tự nhiên là núi rừng, đồng bằng châu thổ và vùng duyên hải ven biển.",
             "explanation": "Đúng. Đoạn tư liệu khẳng định văn minh Chăm-pa hình thành trên một không gian tương đối rộng lớn hội tụ cả ba dạng địa hình và cảnh quan sinh thái tự nhiên là núi rừng, đồng bằng châu thổ và vùng duyên hải ven biển.",
-            "citation_quote": "Hình thành trên một không gian tương đối rộng lớn với cả ba vùng cảnh quan đồng thời là ba không gian sinh thái tự nhiên: núi rừng, châu thổ và duyên hải"
+            "citation_quote": "Hình thành trên một không gian tương đối rộng lớn với cả ba vùng cảnh quan đồng thời là ba không gian sinh thái tự nhiên: núi rừng, châu thổ và duyên hải",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -15491,7 +16539,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu ghi rõ bên cạnh dải đất miền Trung, dấu tích văn hóa Chăm còn được phát hiện tại nhiều tỉnh thuộc khu vực Tây Nguyên hiện nay như Gia Lai, Kon Tum, Đắk Lắk, Lâm Đồng.",
             "explanation": "Đúng. Tư liệu ghi rõ bên cạnh dải đất miền Trung, dấu tích văn hóa Chăm còn được phát hiện tại nhiều tỉnh thuộc khu vực Tây Nguyên hiện nay như Gia Lai, Kon Tum, Đắk Lắk, Lâm Đồng.",
-            "citation_quote": "dấu tích văn hóa Chăm còn được phát hiện trên vùng cao nguyên hiện nay như các tỉnh: Gia Lai, Kon Tum, Đắk Lắk, Lâm Đồng,…"
+            "citation_quote": "dấu tích văn hóa Chăm còn được phát hiện trên vùng cao nguyên hiện nay như các tỉnh: Gia Lai, Kon Tum, Đắk Lắk, Lâm Đồng,…",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -15500,7 +16549,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ xác định vùng \"thuộc khu vực Nam Trung Bộ\". Theo đoạn tư liệu, di tích Cao Lao Hạ nằm ở tỉnh Quảng Bình (phía bắc dải di tích Chăm), mà Quảng Bình thuộc khu vực Bắc Trung Bộ chứ không phải Nam Trung Bộ.",
             "explanation": "Sai ở cụm từ xác định vùng \"thuộc khu vực Nam Trung Bộ\". Theo đoạn tư liệu, di tích Cao Lao Hạ nằm ở tỉnh Quảng Bình (phía bắc dải di tích Chăm), mà Quảng Bình thuộc khu vực Bắc Trung Bộ chứ không phải Nam Trung Bộ.",
-            "citation_quote": "các di tích văn hóa Chăm tìm được ở miền Trung trải dọc từ Quảng Bình (di tích Cao Lao Hạ) ở phía bắc"
+            "citation_quote": "các di tích văn hóa Chăm tìm được ở miền Trung trải dọc từ Quảng Bình (di tích Cao Lao Hạ) ở phía bắc",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0108",
@@ -15536,7 +16586,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Ngay câu mở đầu tư liệu khẳng định: \"Cũng như nhiều nước phương Đông, nước Chăm – pa theo thể chế quân chủ chuyên chế\", thể hiện sự tương đồng về mô hình chính trị với các quốc gia cổ - trung đại phương Đông đương thời.",
             "explanation": "Đúng. Ngay câu mở đầu tư liệu khẳng định: \"Cũng như nhiều nước phương Đông, nước Chăm – pa theo thể chế quân chủ chuyên chế\", thể hiện sự tương đồng về mô hình chính trị với các quốc gia cổ - trung đại phương Đông đương thời.",
-            "citation_quote": "Cũng như nhiều nước phương Đông, nước Chăm – pa theo thể chế quân chủ chuyên chế."
+            "citation_quote": "Cũng như nhiều nước phương Đông, nước Chăm – pa theo thể chế quân chủ chuyên chế.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -15545,7 +16596,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ so sánh \"Giống như quốc gia Văn Lang – Âu Lạc\". Thể chế chính trị vương quốc Chăm-pa chịu ảnh hưởng sâu sắc của văn minh Ấn Độ, còn nhà nước Văn Lang – Âu Lạc là nhà nước sơ khai mang tính bản địa của cư dân Việt cổ ở lưu vực sông Hồng, không chịu ảnh hưởng mô hình chính trị Ấn Độ.",
             "explanation": "Sai ở cụm từ so sánh \"Giống như quốc gia Văn Lang – Âu Lạc\". Thể chế chính trị vương quốc Chăm-pa chịu ảnh hưởng sâu sắc của văn minh Ấn Độ, còn nhà nước Văn Lang – Âu Lạc là nhà nước sơ khai mang tính bản địa của cư dân Việt cổ ở lưu vực sông Hồng, không chịu ảnh hưởng mô hình chính trị Ấn Độ.",
-            "citation_quote": "nước Chăm – pa theo thể chế quân chủ chuyên chế... Chịu ảnh hưởng sâu sắc của văn hóa Ấn Độ."
+            "citation_quote": "nước Chăm – pa theo thể chế quân chủ chuyên chế... Chịu ảnh hưởng sâu sắc của văn hóa Ấn Độ.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -15554,7 +16606,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Theo tư liệu và chuẩn kiến thức SGK Lịch sử 10, vua Chăm-pa đứng đầu vương quốc, nắm mọi quyền hành chính trị, kinh tế, văn hóa, tôn giáo và theo truyền thống vương quyền Ấn Độ giáo thường được đồng nhất với một vị thần tối cao (Thần - Vua).",
             "explanation": "Đúng. Theo tư liệu và chuẩn kiến thức SGK Lịch sử 10, vua Chăm-pa đứng đầu vương quốc, nắm mọi quyền hành chính trị, kinh tế, văn hóa, tôn giáo và theo truyền thống vương quyền Ấn Độ giáo thường được đồng nhất với một vị thần tối cao (Thần - Vua).",
-            "citation_quote": "Vua đứng đầu, nắm mọi quyền hành về chính trị, kinh tế, văn hóa, tôn giáo. Chịu ảnh hưởng sâu sắc của văn hóa Ấn Độ."
+            "citation_quote": "Vua đứng đầu, nắm mọi quyền hành về chính trị, kinh tế, văn hóa, tôn giáo. Chịu ảnh hưởng sâu sắc của văn hóa Ấn Độ.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -15563,7 +16616,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu nêu rõ vua nắm mọi quyền hành trên các mặt và \"là người duy nhất có quyền ban cấp đất đai cho đền chùa\", chứng tỏ trên danh nghĩa pháp lý nhà vua là người nắm quyền sở hữu tối cao đối với ruộng đất trong cả nước.",
             "explanation": "Đúng. Tư liệu nêu rõ vua nắm mọi quyền hành trên các mặt và \"là người duy nhất có quyền ban cấp đất đai cho đền chùa\", chứng tỏ trên danh nghĩa pháp lý nhà vua là người nắm quyền sở hữu tối cao đối với ruộng đất trong cả nước.",
-            "citation_quote": "Vua đứng đầu, nắm mọi quyền hành về chính trị, kinh tế, văn hóa, tôn giáo... Vua là người duy nhất có quyền ban cấp đất đai cho đền chùa."
+            "citation_quote": "Vua đứng đầu, nắm mọi quyền hành về chính trị, kinh tế, văn hóa, tôn giáo... Vua là người duy nhất có quyền ban cấp đất đai cho đền chùa.",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0109",
@@ -15599,7 +16653,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ mở rộng ngoài tư liệu \"và thế giới\". Đoạn tư liệu chỉ khái quát sự hiện diện của hệ thống di tích Chăm-pa (trong đó Mỹ Sơn được UNESCO ghi danh) và khẳng định đóng góp của văn minh Chăm-pa \"đối với sự phát triển của lịch sử và văn hóa Việt Nam\", không trình bày các thông tin về đóng góp đối với thế giới.",
             "explanation": "Sai ở cụm từ mở rộng ngoài tư liệu \"và thế giới\". Đoạn tư liệu chỉ khái quát sự hiện diện của hệ thống di tích Chăm-pa (trong đó Mỹ Sơn được UNESCO ghi danh) và khẳng định đóng góp của văn minh Chăm-pa \"đối với sự phát triển của lịch sử và văn hóa Việt Nam\", không trình bày các thông tin về đóng góp đối với thế giới.",
-            "citation_quote": "Văn minh Chăm – pa có đóng góp trên nhiều phương diện đối với sự phát triển của lịch sử và văn hóa Việt Nam."
+            "citation_quote": "Văn minh Chăm – pa có đóng góp trên nhiều phương diện đối với sự phát triển của lịch sử và văn hóa Việt Nam.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -15608,7 +16663,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối \"công trình kiến trúc duy nhất\". Ngay câu đầu đoạn tư liệu đã khẳng định \"Hằng trăm di tích lịch sử - văn hóa Chăm – pa vẫn đang hiện diện trên dải đất miền Trung và Tây Nguyên\" (ngoài Mỹ Sơn còn có tháp Bà Pô Na-ga, tháp Đôi, tháp Bánh Ít, tháp Nhạn, tháp Pô Klong Ga-rai...).",
             "explanation": "Sai ở từ khóa tuyệt đối \"công trình kiến trúc duy nhất\". Ngay câu đầu đoạn tư liệu đã khẳng định \"Hằng trăm di tích lịch sử - văn hóa Chăm – pa vẫn đang hiện diện trên dải đất miền Trung và Tây Nguyên\" (ngoài Mỹ Sơn còn có tháp Bà Pô Na-ga, tháp Đôi, tháp Bánh Ít, tháp Nhạn, tháp Pô Klong Ga-rai...).",
-            "citation_quote": "Hằng trăm di tích lịch sử - văn hóa Chăm – pa vẫn đang hiện diện trên dải đất miền Trung và Tây Nguyên. Khu di tích thánh địa Mỹ Sơn (Quảng Nam) đã được UNESCO ghi danh là di sản văn hóa thế giới."
+            "citation_quote": "Hằng trăm di tích lịch sử - văn hóa Chăm – pa vẫn đang hiện diện trên dải đất miền Trung và Tây Nguyên. Khu di tích thánh địa Mỹ Sơn (Quảng Nam) đã được UNESCO ghi danh là di sản văn hóa thế giới.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -15617,7 +16673,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ so sánh tuyệt đối \"trình độ phát triển cao nhất\". Đoạn tư liệu chỉ đánh giá văn minh Chăm-pa \"có trình độ phát triển không thua kém bất kì nền văn minh nào ở Đông Nam Á thời cổ - trung đại\" (tức ngang tầm các nền văn minh lớn trong khu vực như Đại Việt, Ăng-co, Pa-gan...), chứ không phải cao nhất.",
             "explanation": "Sai ở cụm từ so sánh tuyệt đối \"trình độ phát triển cao nhất\". Đoạn tư liệu chỉ đánh giá văn minh Chăm-pa \"có trình độ phát triển không thua kém bất kì nền văn minh nào ở Đông Nam Á thời cổ - trung đại\" (tức ngang tầm các nền văn minh lớn trong khu vực như Đại Việt, Ăng-co, Pa-gan...), chứ không phải cao nhất.",
-            "citation_quote": "có trình độ phát triển không thua kém bất kì nền văn minh nào ở Đông Nam Á thời cổ - trung đại."
+            "citation_quote": "có trình độ phát triển không thua kém bất kì nền văn minh nào ở Đông Nam Á thời cổ - trung đại.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -15626,7 +16683,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Văn minh Chăm-pa là một bộ phận quan trọng cấu thành nền văn minh trên đất nước Việt Nam trước năm 1858, có đóng góp đặc sắc trên nhiều phương diện (kiến trúc, điêu khắc, âm nhạc, tín ngưỡng, kinh tế biển...) cho lịch sử và văn hóa dân tộc Việt Nam.",
             "explanation": "Đúng. Văn minh Chăm-pa là một bộ phận quan trọng cấu thành nền văn minh trên đất nước Việt Nam trước năm 1858, có đóng góp đặc sắc trên nhiều phương diện (kiến trúc, điêu khắc, âm nhạc, tín ngưỡng, kinh tế biển...) cho lịch sử và văn hóa dân tộc Việt Nam.",
-            "citation_quote": "Văn minh Chăm – pa có đóng góp trên nhiều phương diện đối với sự phát triển của lịch sử và văn hóa Việt Nam."
+            "citation_quote": "Văn minh Chăm – pa có đóng góp trên nhiều phương diện đối với sự phát triển của lịch sử và văn hóa Việt Nam.",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0110",
@@ -15662,7 +16720,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"tổ chức xã hội\". Đoạn tư liệu chỉ giới thiệu về thể chế nhà nước, hệ thống quan lại và luật tục xử phạt của Chăm-pa, hoàn toàn không cung cấp thông tin về cơ cấu các giai cấp, đẳng cấp trong tổ chức xã hội.",
             "explanation": "Sai ở cụm từ \"tổ chức xã hội\". Đoạn tư liệu chỉ giới thiệu về thể chế nhà nước, hệ thống quan lại và luật tục xử phạt của Chăm-pa, hoàn toàn không cung cấp thông tin về cơ cấu các giai cấp, đẳng cấp trong tổ chức xã hội.",
-            "citation_quote": "Thể chế nhà nước (Chăm – pa) là quân chủ chuyên chế, vua có toàn quyền đối với đất nước và cư dân; thường dùng vương hiệu Ấn: Varman."
+            "citation_quote": "Thể chế nhà nước (Chăm – pa) là quân chủ chuyên chế, vua có toàn quyền đối với đất nước và cư dân; thường dùng vương hiệu Ấn: Varman.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -15671,7 +16730,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Việc nhà vua Chăm-pa sử dụng vương hiệu Ấn Độ \"Varman\" và đặt tên các chức đại thần bằng tiếng Phạn như \"Senapati\", \"Tapatica\" chứng tỏ mô hình tổ chức nhà nước Chăm-pa đã tiếp thu, học hỏi sâu sắc mô hình nhà nước Ấn Độ.",
             "explanation": "Đúng. Việc nhà vua Chăm-pa sử dụng vương hiệu Ấn Độ \"Varman\" và đặt tên các chức đại thần bằng tiếng Phạn như \"Senapati\", \"Tapatica\" chứng tỏ mô hình tổ chức nhà nước Chăm-pa đã tiếp thu, học hỏi sâu sắc mô hình nhà nước Ấn Độ.",
-            "citation_quote": "vua có toàn quyền đối với đất nước và cư dân; thường dùng vương hiệu Ấn: Varman. Giúp vua trị nước có hai tôn quan (Đại thần): Senapati (Tây na bà đế) phụ trách dân sự và Tapatica (Tát bà địa ca) phụ trách quân sự."
+            "citation_quote": "vua có toàn quyền đối với đất nước và cư dân; thường dùng vương hiệu Ấn: Varman. Giúp vua trị nước có hai tôn quan (Đại thần): Senapati (Tây na bà đế) phụ trách dân sự và Tapatica (Tát bà địa ca) phụ trách quân sự.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -15680,7 +16740,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Theo đoạn tư liệu, dưới nhà vua, hệ thống quan lại Chăm-pa được tổ chức thành ba cấp rõ rệt gồm: tôn quan (hai vị đại thần phụ trách dân sự và quân sự), thuộc quan và ngoại quan.",
             "explanation": "Đúng. Theo đoạn tư liệu, dưới nhà vua, hệ thống quan lại Chăm-pa được tổ chức thành ba cấp rõ rệt gồm: tôn quan (hai vị đại thần phụ trách dân sự và quân sự), thuộc quan và ngoại quan.",
-            "citation_quote": "Giúp vua trị nước có hai tôn quan (Đại thần)... Bên dưới là hệ thống thuộc quan và ngoại quan."
+            "citation_quote": "Giúp vua trị nước có hai tôn quan (Đại thần)... Bên dưới là hệ thống thuộc quan và ngoại quan.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -15689,7 +16750,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"trung ương tập quyền theo đường lối pháp trị\". Đoạn tư liệu nêu rõ \"Chăm pa chưa có luật thành văn\" và quan lại địa phương tự sống bằng sự cung cấp của dân vùng mình cai quản (tính phân quyền còn lớn); hơn nữa \"pháp trị\" là học thuyết Pháp gia của văn minh Trung Hoa chứ không phải mô hình vương quyền gắn với thần quyền Ấn Độ giáo của Chăm-pa.",
             "explanation": "Sai ở cụm từ \"trung ương tập quyền theo đường lối pháp trị\". Đoạn tư liệu nêu rõ \"Chăm pa chưa có luật thành văn\" và quan lại địa phương tự sống bằng sự cung cấp của dân vùng mình cai quản (tính phân quyền còn lớn); hơn nữa \"pháp trị\" là học thuyết Pháp gia của văn minh Trung Hoa chứ không phải mô hình vương quyền gắn với thần quyền Ấn Độ giáo của Chăm-pa.",
-            "citation_quote": "Quan lại nói chung không có lương, cũng không được cấp ruộng đất. Họ sống chủ yếu bằng cung cấp của dân vùng mình cai quản. Chăm pa chưa có luật thành văn."
+            "citation_quote": "Quan lại nói chung không có lương, cũng không được cấp ruộng đất. Họ sống chủ yếu bằng cung cấp của dân vùng mình cai quản. Chăm pa chưa có luật thành văn.",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0111",
@@ -16662,7 +17724,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"nông nghiệp, thủ công nghiệp\". Đoạn tư liệu chỉ tập trung phản ánh hoạt động thương nghiệp đường biển (buôn bán quốc tế qua các cảng thị và di vật thương mại tại Cù Lao Chàm), không trình bày tình hình sản xuất nông nghiệp và thủ công nghiệp của cư dân Chăm-pa.",
             "explanation": "Sai ở cụm từ \"nông nghiệp, thủ công nghiệp\". Đoạn tư liệu chỉ tập trung phản ánh hoạt động thương nghiệp đường biển (buôn bán quốc tế qua các cảng thị và di vật thương mại tại Cù Lao Chàm), không trình bày tình hình sản xuất nông nghiệp và thủ công nghiệp của cư dân Chăm-pa.",
-            "citation_quote": "Người Chăm – pa rất giỏi buôn bán bằng đường biển. Nằm trên tuyến đường buôn bán quốc tế qua biển Đông, Chăm – pa được biết đến là cầu nối buôn bán quốc tế quan trọng."
+            "citation_quote": "Người Chăm – pa rất giỏi buôn bán bằng đường biển. Nằm trên tuyến đường buôn bán quốc tế qua biển Đông, Chăm – pa được biết đến là cầu nối buôn bán quốc tế quan trọng.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -16671,7 +17734,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Nhờ vị trí địa lí nằm ngay trên tuyến giao thương hàng hải quốc tế nhộn nhịp qua Biển Đông cùng đường bờ biển dài miền Trung có nhiều vũng, vịnh sâu lập cảng thị, cư dân Chăm-pa có điều kiện rất thuận lợi để phát triển thương nghiệp đường biển.",
             "explanation": "Đúng. Nhờ vị trí địa lí nằm ngay trên tuyến giao thương hàng hải quốc tế nhộn nhịp qua Biển Đông cùng đường bờ biển dài miền Trung có nhiều vũng, vịnh sâu lập cảng thị, cư dân Chăm-pa có điều kiện rất thuận lợi để phát triển thương nghiệp đường biển.",
-            "citation_quote": "Nằm trên tuyến đường buôn bán quốc tế qua biển Đông, Chăm – pa được biết đến là cầu nối buôn bán quốc tế quan trọng. Qua các cảng thị, cư dân Chăm – pa bán những sản phẩm nổi tiếng"
+            "citation_quote": "Nằm trên tuyến đường buôn bán quốc tế qua biển Đông, Chăm – pa được biết đến là cầu nối buôn bán quốc tế quan trọng. Qua các cảng thị, cư dân Chăm – pa bán những sản phẩm nổi tiếng",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -16680,7 +17744,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ \"và phương Tây như Trung Quốc, Ấn Độ, A – rập\". Trung Quốc (Đông Á), Ấn Độ (Nam Á) và A-rập (Tây Á) đều là các quốc gia và nền văn minh thuộc khu vực châu Á / phương Đông, không có nước nào là quốc gia phương Tây; đoạn tư liệu cũng không đề cập hoạt động buôn bán với các nước phương Tây.",
             "explanation": "Sai ở cụm từ \"và phương Tây như Trung Quốc, Ấn Độ, A – rập\". Trung Quốc (Đông Á), Ấn Độ (Nam Á) và A-rập (Tây Á) đều là các quốc gia và nền văn minh thuộc khu vực châu Á / phương Đông, không có nước nào là quốc gia phương Tây; đoạn tư liệu cũng không đề cập hoạt động buôn bán với các nước phương Tây.",
-            "citation_quote": "mua các mặt hàng như thủy tinh (Ấn Độ), mã não (Thái Lan), gương đồng (Trung Quốc), đồ gốm màu xanh lam cô – ban (A – rập)."
+            "citation_quote": "mua các mặt hàng như thủy tinh (Ấn Độ), mã não (Thái Lan), gương đồng (Trung Quốc), đồ gốm màu xanh lam cô – ban (A – rập).",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -16689,7 +17754,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu chỉ rõ qua các cảng thị, cư dân Chăm-pa xuất bán cho thương nhân nước ngoài những sản vật quý nổi tiếng của rừng nhiệt đới (ngành khai thác lâm thổ sản) như trầm hương, kì nam cùng hải sản quý như ngọc trai.",
             "explanation": "Đúng. Tư liệu chỉ rõ qua các cảng thị, cư dân Chăm-pa xuất bán cho thương nhân nước ngoài những sản vật quý nổi tiếng của rừng nhiệt đới (ngành khai thác lâm thổ sản) như trầm hương, kì nam cùng hải sản quý như ngọc trai.",
-            "citation_quote": "Qua các cảng thị, cư dân Chăm – pa bán những sản phẩm nổi tiếng của miền nhiệt đới như trầm hương, kì nam, ngọc trai"
+            "citation_quote": "Qua các cảng thị, cư dân Chăm – pa bán những sản phẩm nổi tiếng của miền nhiệt đới như trầm hương, kì nam, ngọc trai",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0112",
@@ -16725,7 +17791,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu đề cập trực tiếp sự ra đời sớm của chữ viết (chữ Phạn, chữ Chăm cổ trên bia kí) và thống kê chi tiết các thể loại, tác phẩm tiêu biểu của nền văn học dân gian lẫn văn học viết Chăm-pa.",
             "explanation": "Đúng. Đoạn tư liệu đề cập trực tiếp sự ra đời sớm của chữ viết (chữ Phạn, chữ Chăm cổ trên bia kí) và thống kê chi tiết các thể loại, tác phẩm tiêu biểu của nền văn học dân gian lẫn văn học viết Chăm-pa.",
-            "citation_quote": "Chữ viết ra đời sớm đã thúc đẩy văn học dân gian Chăm phát triển song hành với văn học viết tạo nên nền văn học Chăm phong phú, đa dạng."
+            "citation_quote": "Chữ viết ra đời sớm đã thúc đẩy văn học dân gian Chăm phát triển song hành với văn học viết tạo nên nền văn học Chăm phong phú, đa dạng.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -16734,7 +17801,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở việc xếp \"sử thi\" và \"văn bia kí\" vào bộ phận văn học dân gian. Theo đoạn tư liệu, 250 minh văn (văn bia kí) và 5 sử thi thuộc bộ phận văn học viết của Chăm-pa; còn văn học dân gian bao gồm ca dao, tục ngữ, câu đố, truyện cổ, truyền thuyết và bài ca lịch sử (tụng ca).",
             "explanation": "Sai ở việc xếp \"sử thi\" và \"văn bia kí\" vào bộ phận văn học dân gian. Theo đoạn tư liệu, 250 minh văn (văn bia kí) và 5 sử thi thuộc bộ phận văn học viết của Chăm-pa; còn văn học dân gian bao gồm ca dao, tục ngữ, câu đố, truyện cổ, truyền thuyết và bài ca lịch sử (tụng ca).",
-            "citation_quote": "Văn học dân gian có gần 50 bài ca dao; khoảng 1500 câu tục ngữ, câu đố; hơn 100 truyện cổ, truyền thuyết... Văn học viết đã tìm hiểu được các thể loại: Văn bia kí có 250 minh văn... 5 sử thi"
+            "citation_quote": "Văn học dân gian có gần 50 bài ca dao; khoảng 1500 câu tục ngữ, câu đố; hơn 100 truyện cổ, truyền thuyết... Văn học viết đã tìm hiểu được các thể loại: Văn bia kí có 250 minh văn... 5 sử thi",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -16743,7 +17811,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu ghi rõ hệ thống 250 minh văn (văn bia kí) từ thế kỉ II đến thế kỉ XV cùng các tác phẩm văn học viết được cư dân Chăm-pa sáng tác bằng cả tiếng Phạn (chữ viết Ấn Độ) lẫn tiếng Chăm cổ (chữ viết riêng cải biên từ chữ Phạn).",
             "explanation": "Đúng. Tư liệu ghi rõ hệ thống 250 minh văn (văn bia kí) từ thế kỉ II đến thế kỉ XV cùng các tác phẩm văn học viết được cư dân Chăm-pa sáng tác bằng cả tiếng Phạn (chữ viết Ấn Độ) lẫn tiếng Chăm cổ (chữ viết riêng cải biên từ chữ Phạn).",
-            "citation_quote": "Văn bia kí có 250 minh văn sáng tác từ thế kỉ II đến thế kỉ XV bằng cả tiếng Phạn lẫn tiếng Chăm cổ"
+            "citation_quote": "Văn bia kí có 250 minh văn sáng tác từ thế kỉ II đến thế kỉ XV bằng cả tiếng Phạn lẫn tiếng Chăm cổ",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -16752,7 +17821,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Sự kết hợp song hành giữa văn học dân gian và văn học viết tạo nên nền văn học Chăm-pa đa dạng về thể loại, trong đó trường ca tình yêu Ariya Bini – Cam được đánh giá là một trong những truyện tình hay nhất đóng góp vào kho tàng văn chương nhân loại.",
             "explanation": "Đúng. Sự kết hợp song hành giữa văn học dân gian và văn học viết tạo nên nền văn học Chăm-pa đa dạng về thể loại, trong đó trường ca tình yêu Ariya Bini – Cam được đánh giá là một trong những truyện tình hay nhất đóng góp vào kho tàng văn chương nhân loại.",
-            "citation_quote": "tạo nên nền văn học Chăm phong phú, đa dạng... Đặc biệt Ariya Bini – Cam được xem là một trong những truyện tình hay nhất của văn chương nhân loại."
+            "citation_quote": "tạo nên nền văn học Chăm phong phú, đa dạng... Đặc biệt Ariya Bini – Cam được xem là một trong những truyện tình hay nhất của văn chương nhân loại.",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0113",
@@ -16788,7 +17858,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu trực tiếp khẳng định Chăm-pa sản sinh những nhạc sĩ, nhạc công, vũ sư, vũ công kiệt xuất với các vũ khúc điêu luyện (múa tôn giáo, tập thể, độc diễn, đạo cụ, múa bóng) gắn liền với sinh hoạt cộng đồng và lễ hội.",
             "explanation": "Đúng. Đoạn tư liệu trực tiếp khẳng định Chăm-pa sản sinh những nhạc sĩ, nhạc công, vũ sư, vũ công kiệt xuất với các vũ khúc điêu luyện (múa tôn giáo, tập thể, độc diễn, đạo cụ, múa bóng) gắn liền với sinh hoạt cộng đồng và lễ hội.",
-            "citation_quote": "Chăm – pa là nơi sản sinh những nhạc sĩ, nhạc công, vũ sư, vũ công kiệt xuất với những vũ khúc điêu luyện, lôi cuốn"
+            "citation_quote": "Chăm – pa là nơi sản sinh những nhạc sĩ, nhạc công, vũ sư, vũ công kiệt xuất với những vũ khúc điêu luyện, lôi cuốn",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -16797,7 +17868,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu nêu rõ những vũ khúc điêu luyện của cư dân Chăm-pa còn để lại dấu tích sinh động trên các bức phù điêu và tượng tròn tại hệ thống đền tháp Chăm.",
             "explanation": "Đúng. Tư liệu nêu rõ những vũ khúc điêu luyện của cư dân Chăm-pa còn để lại dấu tích sinh động trên các bức phù điêu và tượng tròn tại hệ thống đền tháp Chăm.",
-            "citation_quote": "với những vũ khúc điêu luyện, lôi cuốn, còn để lại dấu tích trên các phù điêu và tượng tròn của các đền tháp."
+            "citation_quote": "với những vũ khúc điêu luyện, lôi cuốn, còn để lại dấu tích trên các phù điêu và tượng tròn của các đền tháp.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -16806,7 +17878,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Theo đoạn tư liệu, lễ hội Katê (ở làng hay trên tháp) là lễ hội truyền thống để người Chăm tưởng nhớ những người có công xây dựng đất nước và các vị vua được thần hóa.",
             "explanation": "Đúng. Theo đoạn tư liệu, lễ hội Katê (ở làng hay trên tháp) là lễ hội truyền thống để người Chăm tưởng nhớ những người có công xây dựng đất nước và các vị vua được thần hóa.",
-            "citation_quote": "các dịp lễ hội truyền thống như Rija Nưgar (mừng năm mới), Katê ở làng hay trên tháp. Đó là các dịp mà người Chăm thể hiện sự tưởng nhớ của mình đối với những người có công xây dựng đất nước"
+            "citation_quote": "các dịp lễ hội truyền thống như Rija Nưgar (mừng năm mới), Katê ở làng hay trên tháp. Đó là các dịp mà người Chăm thể hiện sự tưởng nhớ của mình đối với những người có công xây dựng đất nước",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -16815,7 +17888,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ phủ định 'Hầu hết... không còn được bảo tồn đến ngày nay'. Trái ngược với nhận định này, đoạn tư liệu khẳng định rõ nhiều điệu múa nghi lễ, dân gian độc đáo (múa âm dương, múa quạt, múa đội nước, múa khăn...) và lễ hội Katê, Rija Nưgar của người Chăm hiện nay vẫn còn lưu truyền và bảo tồn.",
             "explanation": "Sai ở cụm từ phủ định 'Hầu hết... không còn được bảo tồn đến ngày nay'. Trái ngược với nhận định này, đoạn tư liệu khẳng định rõ nhiều điệu múa nghi lễ, dân gian độc đáo (múa âm dương, múa quạt, múa đội nước, múa khăn...) và lễ hội Katê, Rija Nưgar của người Chăm hiện nay vẫn còn lưu truyền và bảo tồn.",
-            "citation_quote": "Các điệu múa nghi lễ và dân gian phong phú, độc đáo của người Chăm hiện nay vẫn còn lưu truyền là múa âm dương (tiêu biểu cho tín ngưỡng phồn thực), múa roi, múa đạp lửa, múa quạt, múa đội nước"
+            "citation_quote": "Các điệu múa nghi lễ và dân gian phong phú, độc đáo của người Chăm hiện nay vẫn còn lưu truyền là múa âm dương (tiêu biểu cho tín ngưỡng phồn thực), múa roi, múa đạp lửa, múa quạt, múa đội nước",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0114",
@@ -16851,7 +17925,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'đời sống vật chất'. Đoạn tư liệu chỉ cung cấp thông tin về đời sống tinh thần của cư dân Chăm-pa (gồm phong tục ăn trầu, nhuộm răng đen, việc tang lễ và tín ngưỡng thờ cúng tổ tiên), không đề cập đến đời sống vật chất (nhà ở, ăn mặc, đi lại).",
             "explanation": "Sai ở cụm từ 'đời sống vật chất'. Đoạn tư liệu chỉ cung cấp thông tin về đời sống tinh thần của cư dân Chăm-pa (gồm phong tục ăn trầu, nhuộm răng đen, việc tang lễ và tín ngưỡng thờ cúng tổ tiên), không đề cập đến đời sống vật chất (nhà ở, ăn mặc, đi lại).",
-            "citation_quote": "Người Chăm giữ rất lâu một số phong tục của mình... Người Chăm cũng bảo lưu khá nguyên vẹn tục lệ thờ cúng tổ tiên và việc tang lễ."
+            "citation_quote": "Người Chăm giữ rất lâu một số phong tục của mình... Người Chăm cũng bảo lưu khá nguyên vẹn tục lệ thờ cúng tổ tiên và việc tang lễ.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -16860,7 +17935,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu nhấn mạnh người Chăm giữ rất lâu các phong tục truyền thống và bảo lưu khá nguyên vẹn tục lệ thờ cúng tổ tiên cùng việc tang lễ trong đời sống cộng đồng.",
             "explanation": "Đúng. Tư liệu nhấn mạnh người Chăm giữ rất lâu các phong tục truyền thống và bảo lưu khá nguyên vẹn tục lệ thờ cúng tổ tiên cùng việc tang lễ trong đời sống cộng đồng.",
-            "citation_quote": "Người Chăm cũng bảo lưu khá nguyên vẹn tục lệ thờ cúng tổ tiên và việc tang lễ."
+            "citation_quote": "Người Chăm cũng bảo lưu khá nguyên vẹn tục lệ thờ cúng tổ tiên và việc tang lễ.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -16869,7 +17945,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Điểm tương đồng với cư dân Văn Lang – Âu Lạc là đều coi trọng thờ cúng tổ tiên, gắn bó cội nguồn dòng họ; điểm khác biệt đặc trưng là người Chăm chịu ảnh hưởng tôn giáo Ấn Độ nên thường đồng nhất tổ tiên với các vị thần để thờ phụng, sùng kính.",
             "explanation": "Đúng. Điểm tương đồng với cư dân Văn Lang – Âu Lạc là đều coi trọng thờ cúng tổ tiên, gắn bó cội nguồn dòng họ; điểm khác biệt đặc trưng là người Chăm chịu ảnh hưởng tôn giáo Ấn Độ nên thường đồng nhất tổ tiên với các vị thần để thờ phụng, sùng kính.",
-            "citation_quote": "Dòng họ gắn liền với tổ tiên và trên hết tổ tiên còn được người Chăm đồng nhất với những vị thần nào đó để thờ phụng và sùng kính"
+            "citation_quote": "Dòng họ gắn liền với tổ tiên và trên hết tổ tiên còn được người Chăm đồng nhất với những vị thần nào đó để thờ phụng và sùng kính",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -16878,7 +17955,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu dẫn thư tịch cổ Trung Hoa chỉ rõ người Chăm có quan niệm thẩm mỹ 'cho màu đen là đẹp', từ đó hình thành tục nhuộm răng đen gắn liền với tục ăn trầu.",
             "explanation": "Đúng. Tư liệu dẫn thư tịch cổ Trung Hoa chỉ rõ người Chăm có quan niệm thẩm mỹ 'cho màu đen là đẹp', từ đó hình thành tục nhuộm răng đen gắn liền với tục ăn trầu.",
-            "citation_quote": "Họ “cho màu đen là đẹp” như các thư tịch cổ Trung Hoa đều ghi, trong đó đặc biệt gắn liền với tục ăn trầu là tục nhuộm răng đen."
+            "citation_quote": "Họ “cho màu đen là đẹp” như các thư tịch cổ Trung Hoa đều ghi, trong đó đặc biệt gắn liền với tục ăn trầu là tục nhuộm răng đen.",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0115",
@@ -17869,7 +18947,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở mục đích và nội dung dẫn chứng ('chứng minh Phù Nam là một cường quốc kinh tế - xã hội'). Đoạn tư liệu đưa ra dẫn chứng về tín ngưỡng đặt mảnh vàng và hệ thống tượng thờ tôn giáo nhằm chứng minh đỉnh cao của nền văn hóa - nghệ thuật Phù Nam (tương xứng với vị thế kinh tế - xã hội), chứ không cung cấp số liệu hay dẫn chứng kinh tế - xã hội.",
             "explanation": "Sai ở mục đích và nội dung dẫn chứng ('chứng minh Phù Nam là một cường quốc kinh tế - xã hội'). Đoạn tư liệu đưa ra dẫn chứng về tín ngưỡng đặt mảnh vàng và hệ thống tượng thờ tôn giáo nhằm chứng minh đỉnh cao của nền văn hóa - nghệ thuật Phù Nam (tương xứng với vị thế kinh tế - xã hội), chứ không cung cấp số liệu hay dẫn chứng kinh tế - xã hội.",
-            "citation_quote": "làm thành trường phái nghệ thuật Phù Nam trong khung niên đại Phù Nam, tượng trưng cho đỉnh cao văn hóa Phù Nam độc đáo, đặc sắc, vượt trội trong toàn khu vực"
+            "citation_quote": "làm thành trường phái nghệ thuật Phù Nam trong khung niên đại Phù Nam, tượng trưng cho đỉnh cao văn hóa Phù Nam độc đáo, đặc sắc, vượt trội trong toàn khu vực",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -17878,7 +18957,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu ghi nhận rõ tập quán tín chủ thành kính đặt hàng ngàn mảnh vàng nhỏ mỏng vào đáy trụ giới (si-ma) của mỗi ngôi đền với mong mỏi góp công đức và cầu xin thần thánh phù hộ.",
             "explanation": "Đúng. Tư liệu ghi nhận rõ tập quán tín chủ thành kính đặt hàng ngàn mảnh vàng nhỏ mỏng vào đáy trụ giới (si-ma) của mỗi ngôi đền với mong mỏi góp công đức và cầu xin thần thánh phù hộ.",
-            "citation_quote": "Có hàng ngàn mảnh vàng nhỏ mỏng được các cá nhân hay tập thể tín chủ thành kính đặt vào đáy trụ giới (si – ma) của mỗi ngôi đền, là giới hạn lãnh địa của thần thánh với mong mỏi góp công đức và cầu xin được phù hộ"
+            "citation_quote": "Có hàng ngàn mảnh vàng nhỏ mỏng được các cá nhân hay tập thể tín chủ thành kính đặt vào đáy trụ giới (si – ma) của mỗi ngôi đền, là giới hạn lãnh địa của thần thánh với mong mỏi góp công đức và cầu xin được phù hộ",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -17887,7 +18967,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'và Trung Hoa'. Nghệ thuật điêu khắc tượng thờ Phù Nam gắn liền với Phật giáo và Hin-đu giáo (nhánh Vít-xnu) — đây đều là các tôn giáo có nguồn gốc từ Ấn Độ, không phải từ Trung Hoa.",
             "explanation": "Sai ở cụm từ 'và Trung Hoa'. Nghệ thuật điêu khắc tượng thờ Phù Nam gắn liền với Phật giáo và Hin-đu giáo (nhánh Vít-xnu) — đây đều là các tôn giáo có nguồn gốc từ Ấn Độ, không phải từ Trung Hoa.",
-            "citation_quote": "Một hệ thống tượng thờ Phật giáo và Hin – đu giáo, chủ yếu là nhánh Vít – xnu xuất hiện, làm thành trường phái nghệ thuật Phù Nam"
+            "citation_quote": "Một hệ thống tượng thờ Phật giáo và Hin – đu giáo, chủ yếu là nhánh Vít – xnu xuất hiện, làm thành trường phái nghệ thuật Phù Nam",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -17896,7 +18977,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu trực tiếp đánh giá trường phái nghệ thuật và văn hóa Phù Nam là đỉnh cao độc đáo, đặc sắc, vượt trội trong toàn khu vực Đông Nam Á.",
             "explanation": "Đúng. Đoạn tư liệu trực tiếp đánh giá trường phái nghệ thuật và văn hóa Phù Nam là đỉnh cao độc đáo, đặc sắc, vượt trội trong toàn khu vực Đông Nam Á.",
-            "citation_quote": "tượng trưng cho đỉnh cao văn hóa Phù Nam độc đáo, đặc sắc, vượt trội trong toàn khu vực"
+            "citation_quote": "tượng trưng cho đỉnh cao văn hóa Phù Nam độc đáo, đặc sắc, vượt trội trong toàn khu vực",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0116",
@@ -17932,7 +19014,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'và tinh thần'. Đoạn tư liệu chỉ phản ánh hoạt động quân sự, trao đổi kinh tế, phân hóa xã hội và đời sống vật chất (trang phục, đồ dùng bát đĩa, nhà ở) của cư dân cổ Phù Nam, hoàn toàn không đề cập đến đời sống tinh thần (như tín ngưỡng, tôn giáo, lễ hội hay chữ viết).",
             "explanation": "Sai ở cụm từ 'và tinh thần'. Đoạn tư liệu chỉ phản ánh hoạt động quân sự, trao đổi kinh tế, phân hóa xã hội và đời sống vật chất (trang phục, đồ dùng bát đĩa, nhà ở) của cư dân cổ Phù Nam, hoàn toàn không đề cập đến đời sống tinh thần (như tín ngưỡng, tôn giáo, lễ hội hay chữ viết).",
-            "citation_quote": "Con trai nhà giầu sang thì cắt gấm làm quần, con gái thì quấn tóc, người nghèo thì lấy vải mà che. Họ dùng vàng bạc để nạm khảm bát đĩa. Họ biết đẵn gỗ làm nhà."
+            "citation_quote": "Con trai nhà giầu sang thì cắt gấm làm quần, con gái thì quấn tóc, người nghèo thì lấy vải mà che. Họ dùng vàng bạc để nạm khảm bát đĩa. Họ biết đẵn gỗ làm nhà.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -17941,7 +19024,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu cho biết người Phù Nam đánh chiếm các nước láng giềng không thần phục, qua đó mở rộng thế lực và lãnh thổ ra bên ngoài.",
             "explanation": "Đúng. Tư liệu cho biết người Phù Nam đánh chiếm các nước láng giềng không thần phục, qua đó mở rộng thế lực và lãnh thổ ra bên ngoài.",
-            "citation_quote": "Người Phù Nam khôn khéo kiệt hiệt, đánh chiếm các nước láng giềng không thần phục, bắt dân họ làm nô tì"
+            "citation_quote": "Người Phù Nam khôn khéo kiệt hiệt, đánh chiếm các nước láng giềng không thần phục, bắt dân họ làm nô tì",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -17950,7 +19034,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu mô tả cư dân Phù Nam biết đẵn gỗ làm nhà, dân thường cũng làm nhà gác (nhà sàn) để ở và bện lá cây đại nhược dài ở bờ biển để lợp mái nhà.",
             "explanation": "Đúng. Tư liệu mô tả cư dân Phù Nam biết đẵn gỗ làm nhà, dân thường cũng làm nhà gác (nhà sàn) để ở và bện lá cây đại nhược dài ở bờ biển để lợp mái nhà.",
-            "citation_quote": "Họ biết đẵn gỗ làm nhà... Bờ bể nước họ có một loại cây gọi là đại nhược, lá dài tới 8 – 9 thước. Người ta bện lại để lợp nhà. Dân thường cũng làm nhà gác để ở"
+            "citation_quote": "Họ biết đẵn gỗ làm nhà... Bờ bể nước họ có một loại cây gọi là đại nhược, lá dài tới 8 – 9 thước. Người ta bện lại để lợp nhà. Dân thường cũng làm nhà gác để ở",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -17959,7 +19044,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu thể hiện rõ sự phân biệt trang phục theo tầng lớp xã hội: con trai nhà giàu sang dùng gấm may quần, trong khi người nghèo dùng vải thường để che thân.",
             "explanation": "Đúng. Tư liệu thể hiện rõ sự phân biệt trang phục theo tầng lớp xã hội: con trai nhà giàu sang dùng gấm may quần, trong khi người nghèo dùng vải thường để che thân.",
-            "citation_quote": "Con trai nhà giầu sang thì cắt gấm làm quần, con gái thì quấn tóc, người nghèo thì lấy vải mà che."
+            "citation_quote": "Con trai nhà giầu sang thì cắt gấm làm quần, con gái thì quấn tóc, người nghèo thì lấy vải mà che.",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0117",
@@ -17995,7 +19081,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định trên cơ sở nền văn hóa Óc Eo, quốc gia cổ Phù Nam đã hình thành ở vùng đồng bằng sông Cửu Long (thuộc khu vực Nam Bộ Việt Nam ngày nay).",
             "explanation": "Đúng. Tư liệu khẳng định trên cơ sở nền văn hóa Óc Eo, quốc gia cổ Phù Nam đã hình thành ở vùng đồng bằng sông Cửu Long (thuộc khu vực Nam Bộ Việt Nam ngày nay).",
-            "citation_quote": "Trên cơ sở nền văn hóa Óc Eo, quốc gia cổ Phù Nam của cư dân cổ Nam Á và Nam Đảo sống ở đồng bằng sông Cửu Long đã hình thành vào khoảng thế kỉ I"
+            "citation_quote": "Trên cơ sở nền văn hóa Óc Eo, quốc gia cổ Phù Nam của cư dân cổ Nam Á và Nam Đảo sống ở đồng bằng sông Cửu Long đã hình thành vào khoảng thế kỉ I",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -18004,7 +19091,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu xác định chủ nhân của quốc gia và nền văn minh Phù Nam là cư dân cổ thuộc ngữ hệ Nam Á và Nam Đảo sinh sống ở đồng bằng sông Cửu Long.",
             "explanation": "Đúng. Đoạn tư liệu xác định chủ nhân của quốc gia và nền văn minh Phù Nam là cư dân cổ thuộc ngữ hệ Nam Á và Nam Đảo sinh sống ở đồng bằng sông Cửu Long.",
-            "citation_quote": "quốc gia cổ Phù Nam của cư dân cổ Nam Á và Nam Đảo sống ở đồng bằng sông Cửu Long"
+            "citation_quote": "quốc gia cổ Phù Nam của cư dân cổ Nam Á và Nam Đảo sống ở đồng bằng sông Cửu Long",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -18013,7 +19101,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Phù Nam đã mở rộng ảnh hưởng, làm chủ một khu vực rộng lớn gồm hạ lưu sông Mê Công – Tôn-lê-Sáp, châu thổ Nam Bộ và trở thành một cường quốc, đế quốc cổ đại ở Đông Nam Á giai đoạn thế kỉ III – VI.",
             "explanation": "Đúng. Phù Nam đã mở rộng ảnh hưởng, làm chủ một khu vực rộng lớn gồm hạ lưu sông Mê Công – Tôn-lê-Sáp, châu thổ Nam Bộ và trở thành một cường quốc, đế quốc cổ đại ở Đông Nam Á giai đoạn thế kỉ III – VI.",
-            "citation_quote": "Quốc gia cổ Phù Nam trước khi bị Chân Lạp thôn tính, trong giai đoạn phát triển (thế kỉ III – VI) là một cường quốc, một đế quốc cổ đại ở Đông Nam Á"
+            "citation_quote": "Quốc gia cổ Phù Nam trước khi bị Chân Lạp thôn tính, trong giai đoạn phát triển (thế kỉ III – VI) là một cường quốc, một đế quốc cổ đại ở Đông Nam Á",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -18022,7 +19111,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'ra đời muộn hơn' và 'tồn tại trong một khoảng thời gian dài' (khi so với Chăm-pa). Thực tế, vương quốc Phù Nam ra đời vào khoảng thế kỉ I (sớm hơn Chăm-pa ra đời cuối thế kỉ II - năm 192) và tồn tại đến đầu thế kỉ VII (khoảng 6 thế kỉ, ngắn hơn nhiều so với Chăm-pa tồn tại từ thế kỉ II đến thế kỉ XVII).",
             "explanation": "Sai ở cụm từ 'ra đời muộn hơn' và 'tồn tại trong một khoảng thời gian dài' (khi so với Chăm-pa). Thực tế, vương quốc Phù Nam ra đời vào khoảng thế kỉ I (sớm hơn Chăm-pa ra đời cuối thế kỉ II - năm 192) và tồn tại đến đầu thế kỉ VII (khoảng 6 thế kỉ, ngắn hơn nhiều so với Chăm-pa tồn tại từ thế kỉ II đến thế kỉ XVII).",
-            "citation_quote": "quốc gia cổ Phù Nam của cư dân cổ Nam Á và Nam Đảo sống ở đồng bằng sông Cửu Long đã hình thành vào khoảng thế kỉ I... trước khi bị Chân Lạp thôn tính"
+            "citation_quote": "quốc gia cổ Phù Nam của cư dân cổ Nam Á và Nam Đảo sống ở đồng bằng sông Cửu Long đã hình thành vào khoảng thế kỉ I... trước khi bị Chân Lạp thôn tính",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0118",
@@ -18058,7 +19148,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở trọng tâm nội dung ('thành tựu của ngành khảo cổ học'). Đoạn tư liệu không trình bày các thành tựu chuyên môn của ngành khảo cổ học, mà mượn kết quả khai quật di tích văn hóa Óc Eo để khẳng định vị trí, sức lan tỏa của văn hóa Óc Eo – Phù Nam và ý nghĩa của việc khám phá nền văn minh này đối với nhận thức lịch sử Việt Nam, Đông Nam Á và thế giới.",
             "explanation": "Sai ở trọng tâm nội dung ('thành tựu của ngành khảo cổ học'). Đoạn tư liệu không trình bày các thành tựu chuyên môn của ngành khảo cổ học, mà mượn kết quả khai quật di tích văn hóa Óc Eo để khẳng định vị trí, sức lan tỏa của văn hóa Óc Eo – Phù Nam và ý nghĩa của việc khám phá nền văn minh này đối với nhận thức lịch sử Việt Nam, Đông Nam Á và thế giới.",
-            "citation_quote": "Văn hóa Óc Eo và Vương quốc Phù Nam là một bộ phận của văn hóa, lịch sử Việt Nam. Khám phá nền văn minh Phù Nam sẽ giúp nhận thức đầy đủ hơn về Nam Bộ Việt Nam thời cổ đại"
+            "citation_quote": "Văn hóa Óc Eo và Vương quốc Phù Nam là một bộ phận của văn hóa, lịch sử Việt Nam. Khám phá nền văn minh Phù Nam sẽ giúp nhận thức đầy đủ hơn về Nam Bộ Việt Nam thời cổ đại",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -18067,7 +19158,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở lượng từ tuyệt đối 'chỉ có thể'. Ngoài nguồn tư liệu hiện vật từ các di chỉ khảo cổ học thuộc văn hóa Óc Eo, thành tựu của văn minh Phù Nam còn được phục dựng qua các nguồn sử liệu thành văn như bi ký chữ Phạn và thư tịch cổ Trung Hoa.",
             "explanation": "Sai ở lượng từ tuyệt đối 'chỉ có thể'. Ngoài nguồn tư liệu hiện vật từ các di chỉ khảo cổ học thuộc văn hóa Óc Eo, thành tựu của văn minh Phù Nam còn được phục dựng qua các nguồn sử liệu thành văn như bi ký chữ Phạn và thư tịch cổ Trung Hoa.",
-            "citation_quote": "Cùng với quần thể di tích văn hóa Óc Eo, hàng trăm di tích thuộc nền văn hóa này với nhiều loại hình di chỉ khác nhau... ở Nam Bộ đã được khai quật, nghiên cứu."
+            "citation_quote": "Cùng với quần thể di tích văn hóa Óc Eo, hàng trăm di tích thuộc nền văn hóa này với nhiều loại hình di chỉ khác nhau... ở Nam Bộ đã được khai quật, nghiên cứu.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -18076,7 +19168,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định rõ văn hóa Óc Eo và vương quốc Phù Nam vừa là một bộ phận khăng khít của lịch sử, văn hóa Việt Nam, vừa có sức lan tỏa rộng lớn đến toàn khu vực Đông Nam Á cổ đại.",
             "explanation": "Đúng. Tư liệu khẳng định rõ văn hóa Óc Eo và vương quốc Phù Nam vừa là một bộ phận khăng khít của lịch sử, văn hóa Việt Nam, vừa có sức lan tỏa rộng lớn đến toàn khu vực Đông Nam Á cổ đại.",
-            "citation_quote": "mà còn cho thấy sức lan tỏa rộng lớn của văn hóa Óc Eo đến toàn khu vực Đông Nam Á cổ đại. Văn hóa Óc Eo và Vương quốc Phù Nam là một bộ phận của văn hóa, lịch sử Việt Nam."
+            "citation_quote": "mà còn cho thấy sức lan tỏa rộng lớn của văn hóa Óc Eo đến toàn khu vực Đông Nam Á cổ đại. Văn hóa Óc Eo và Vương quốc Phù Nam là một bộ phận của văn hóa, lịch sử Việt Nam.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -18085,7 +19178,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu chỉ rõ việc khám phá nền văn minh Phù Nam không chỉ giúp nhận thức đầy đủ hơn về Nam Bộ Việt Nam thời cổ đại mà còn mở ra những khám phá có giá trị về lịch sử cổ đại Đông Nam Á và thế giới.",
             "explanation": "Đúng. Tư liệu chỉ rõ việc khám phá nền văn minh Phù Nam không chỉ giúp nhận thức đầy đủ hơn về Nam Bộ Việt Nam thời cổ đại mà còn mở ra những khám phá có giá trị về lịch sử cổ đại Đông Nam Á và thế giới.",
-            "citation_quote": "Khám phá nền văn minh Phù Nam sẽ giúp nhận thức đầy đủ hơn về Nam Bộ Việt Nam thời cổ đại; đồng thời, mở ra những khám phá thú vị về lịch sử cổ đại Đông Nam Á và thế giới"
+            "citation_quote": "Khám phá nền văn minh Phù Nam sẽ giúp nhận thức đầy đủ hơn về Nam Bộ Việt Nam thời cổ đại; đồng thời, mở ra những khám phá thú vị về lịch sử cổ đại Đông Nam Á và thế giới",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0119",
@@ -18773,13 +19867,13 @@ window.GRADE10_ARCHIVE_EXAMS = [
         "difficulty": "nhan_biet",
         "shared_context": "",
         "images": [],
-        "explain": "Người Trung Hoa thời cổ - trung đại đã đóng góp cho nhân loại bốn phát minh kĩ thuật vĩ đại (Tứ đại phát minh): kĩ thuật làm giấy, kĩ thuật in, thuốc súng và la bàn. Trong khi đó, máy tính điện tử và động cơ điện là thành tựu của các cuộc cách mạng công nghiệp thời cận - hiện đại ở phương Tây. Vì vậy, đáp án đúng là B.",
-        "explanation_general": "Người Trung Hoa thời cổ - trung đại đã đóng góp cho nhân loại bốn phát minh kĩ thuật vĩ đại (Tứ đại phát minh): kĩ thuật làm giấy, kĩ thuật in, thuốc súng và la bàn. Trong khi đó, máy tính điện tử và động cơ điện là thành tựu của các cuộc cách mạng công nghiệp thời cận - hiện đại ở phương Tây. Vì vậy, đáp án đúng là B.",
+        "explain": "Người Trung Hoa thời cổ - trung đại đã đóng góp cho nhân loại bốn phát minh kĩ thuật vĩ đại (Tứ đại phát minh): kĩ thuật làm giấy, kĩ thuật in, thuốc súng và la bàn. Trong khi đó, động cơ hơi nước, động cơ điện và máy tính điện tử là thành tựu của các cuộc cách mạng công nghiệp thời cận - hiện đại ở phương Tây. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Người Trung Hoa thời cổ - trung đại đã đóng góp cho nhân loại bốn phát minh kĩ thuật vĩ đại (Tứ đại phát minh): kĩ thuật làm giấy, kĩ thuật in, thuốc súng và la bàn. Trong khi đó, động cơ hơi nước, động cơ điện và máy tính điện tử là thành tựu của các cuộc cách mạng công nghiệp thời cận - hiện đại ở phương Tây. Vì vậy, đáp án đúng là B.",
         "option_explanations": {
           "A": "Sai vì máy tính điện tử (ENIAC năm 1946 tại Mỹ) là thành tựu của cuộc Cách mạng công nghiệp lần thứ ba trong thế kỉ XX.",
           "B": "Đúng vì kĩ thuật in (cùng nghề làm giấy, thuốc súng và la bàn) là một trong Tứ đại phát minh về kĩ thuật của văn minh Trung Hoa thời cổ - trung đại.",
-          "C": "Sai vì động cơ điện là phát minh của thời kì cận đại ở phương Tây (Mai-cơn Pha-ra-đây năm 1821, ứng dụng rộng rãi trong Cách mạng công nghiệp lần thứ hai).",
-          "D": "Phương án D bị khuyết trong bản chế bản gốc của đề nguồn; đối chiếu ba phương án hiện có, phương án B (kĩ thuật in) là đáp án hoàn toàn chính xác theo chuẩn kiến thức SGK."
+          "C": "Sai vì động cơ hơi nước là thành tựu tiêu biểu của cuộc Cách mạng công nghiệp lần thứ nhất (do Giêm Oát hoàn thiện năm 1784 ở Anh), không phải phát minh của Trung Hoa cổ đại.",
+          "D": "Sai vì động cơ điện là thành tựu của cuộc Cách mạng công nghiệp lần thứ hai cuối thế kỉ XIX ở phương Tây (gắn với các phát minh của Pha-ra-đây, Xi-men...), không phải phát minh của Trung Hoa cổ đại."
         },
         "visual_summary_md": "Tứ đại phát minh kĩ thuật Trung Hoa -> 1. Làm giấy | 2. Kĩ thuật in | 3. Thuốc súng | 4. La bàn",
         "evidence_citations": [
@@ -19992,8 +21086,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
         "explanation_general": "Trong kỉ nguyên văn minh Đại Việt, hệ thống giáo dục và khoa cử từng bước phát triển hoàn chỉnh từ trung ương đến địa phương với quan điểm 'Hiền tài là nguyên khí của quốc gia' (Thân Nhân Trung, 1484). Vai trò to lớn nhất của giáo dục và khoa cử thời phong kiến là đào tạo, tuyển chọn được đội ngũ quan lại có học thức cùng nhiều danh nhân, nhân tài kiệt xuất đóng góp cho sự nghiệp xây dựng và bảo vệ Tổ quốc. Vì vậy, đáp án đúng là A.",
         "option_explanations": {
           "A": "Đúng vì giáo dục và khoa cử thời phong kiến đã nâng cao dân trí, bồi dưỡng nhiều nhà văn hóa lớn và trực tiếp đào tạo đội ngũ quan lại, nhân tài phục vụ công cuộc xây dựng và bảo vệ đất nước.",
-          "B": "Sai vì giáo dục Nho học truyền thống thiên về kinh điển, đạo đức, văn chương và phép trị nước, ít chú trọng khoa học tự nhiên nên không thúc đẩy kĩ thuật hiện đại.",
-          "C": "Phương án C bị khuyết trong văn bản đề gốc do định dạng tài liệu nguồn; xét theo nội dung chuẩn kiến thức lịch sử thì phương án A đã phản ánh đầy đủ và chính xác nhất vai trò của giáo dục, khoa cử.",
+          "B": "Sai vì giáo dục Nho học truyền thống tập trung vào kinh điển Nho giáo, văn chương, đạo đức và phép trị nước, không trực tiếp truyền thụ kĩ thuật canh tác để trực tiếp thúc đẩy nông nghiệp phát triển.",
+          "C": "Sai vì giáo dục khoa cử thời phong kiến thiên về kinh điển, văn chương, ít chú trọng khoa học tự nhiên và kĩ thuật thực nghiệm nên không thúc đẩy sự phát triển của kĩ thuật hiện đại.",
           "D": "Sai vì tăng cường vai trò quản lí tập trung của triều đình trung ương là vai trò trực tiếp của các cuộc cải cách hành chính - chính trị chứ không phải vai trò đặc thù của giáo dục, khoa cử."
         },
         "visual_summary_md": "`Giáo dục & Khoa cử Đại Việt` -> `Tuyển chọn hiền tài ('Nguyên khí quốc gia')` -> `Đào tạo nhân tài, quan lại phục vụ đất nước`",
@@ -20576,7 +21670,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Bảng dữ kiện cho thấy Ấn Độ là quê hương của Hin-đu giáo, Phật giáo đồng thời tiếp nhận Hồi giáo từ bên ngoài; Trung Hoa là quê hương của Đạo giáo (cùng học thuyết Nho giáo) đồng thời du nhập và phát triển mạnh Phật giáo từ Ấn Độ.",
             "explanation": "Đúng. Bảng dữ kiện cho thấy Ấn Độ là quê hương của Hin-đu giáo, Phật giáo đồng thời tiếp nhận Hồi giáo từ bên ngoài; Trung Hoa là quê hương của Đạo giáo (cùng học thuyết Nho giáo) đồng thời du nhập và phát triển mạnh Phật giáo từ Ấn Độ.",
-            "citation_quote": "Văn minh Ấn Độ: Là nơi ra đời nhiều tôn giáo lớn như Hin – đu giáo, Phật giáo, đồng thời cũng là nơi du nhập và phát triển của Hồi giáo | Văn minh Trung Hoa: Nho giáo, Đạo giáo, Mặc gia, Pháp gia, Phật giáo…"
+            "citation_quote": "Văn minh Ấn Độ: Là nơi ra đời nhiều tôn giáo lớn như Hin – đu giáo, Phật giáo, đồng thời cũng là nơi du nhập và phát triển của Hồi giáo | Văn minh Trung Hoa: Nho giáo, Đạo giáo, Mặc gia, Pháp gia, Phật giáo…",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -20585,7 +21680,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa \"khép kín\". Văn minh Ấn Độ không hề khép kín mà mang tính cởi mở và giao lưu mạnh mẽ: vừa tiếp thu văn hóa bên ngoài (như Hồi giáo), vừa lan tỏa hòa bình chữ viết (Bra-mi, Phạn) và tôn giáo (Phật giáo, Hin-đu giáo) sang Đông Nam Á và nhiều nước châu Á.",
             "explanation": "Sai ở từ khóa \"khép kín\". Văn minh Ấn Độ không hề khép kín mà mang tính cởi mở và giao lưu mạnh mẽ: vừa tiếp thu văn hóa bên ngoài (như Hồi giáo), vừa lan tỏa hòa bình chữ viết (Bra-mi, Phạn) và tôn giáo (Phật giáo, Hin-đu giáo) sang Đông Nam Á và nhiều nước châu Á.",
-            "citation_quote": "Chữ Bra – mi, chữ San – krít (Phạn) - Ảnh hưởng đến chữ viết của nhiều quốc gia như Thái Lan, Lào, Cam – pu - chia... đồng thời cũng là nơi du nhập và phát triển của Hồi giáo"
+            "citation_quote": "Chữ Bra – mi, chữ San – krít (Phạn) - Ảnh hưởng đến chữ viết của nhiều quốc gia như Thái Lan, Lào, Cam – pu - chia... đồng thời cũng là nơi du nhập và phát triển của Hồi giáo",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -20594,7 +21690,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Chữ viết Ấn Độ ảnh hưởng tới chữ viết Thái Lan, Lào, Cam-pu-chia (Đông Nam Á); chữ viết Trung Hoa ảnh hưởng tới chữ viết Nhật Bản, Triều Tiên, Việt Nam (Đông Bắc Á và Đông Nam Á) — tất cả đều thuộc châu Á.",
             "explanation": "Đúng. Chữ viết Ấn Độ ảnh hưởng tới chữ viết Thái Lan, Lào, Cam-pu-chia (Đông Nam Á); chữ viết Trung Hoa ảnh hưởng tới chữ viết Nhật Bản, Triều Tiên, Việt Nam (Đông Bắc Á và Đông Nam Á) — tất cả đều thuộc châu Á.",
-            "citation_quote": "Văn minh Ấn Độ: Ảnh hưởng đến chữ viết của nhiều quốc gia như Thái Lan, Lào, Cam – pu - chia | Văn minh Trung Hoa: Ảnh hưởng đến chữ viết của nhiều nước lân cận như Nhật Bản, Việt Nam…"
+            "citation_quote": "Văn minh Ấn Độ: Ảnh hưởng đến chữ viết của nhiều quốc gia như Thái Lan, Lào, Cam – pu - chia | Văn minh Trung Hoa: Ảnh hưởng đến chữ viết của nhiều nước lân cận như Nhật Bản, Việt Nam…",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -20603,7 +21700,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Cư dân Ấn Độ phát triển từ chữ Bra-mi lên chữ San-krít (Phạn) hoàn chỉnh; cư dân Trung Hoa chỉnh lý, phát triển liên tục từ chữ Giáp cốt sang Đại triện, Tiểu triện, Lệ thư, Khải thư ngày càng quy chuẩn và tiện dụng.",
             "explanation": "Đúng. Cư dân Ấn Độ phát triển từ chữ Bra-mi lên chữ San-krít (Phạn) hoàn chỉnh; cư dân Trung Hoa chỉnh lý, phát triển liên tục từ chữ Giáp cốt sang Đại triện, Tiểu triện, Lệ thư, Khải thư ngày càng quy chuẩn và tiện dụng.",
-            "citation_quote": "Chữ Bra – mi, chữ San – krít (Phạn)... Chữ Giáp cốt, Tiểu triện, Đại triện, Lệ thư, Khải thư…"
+            "citation_quote": "Chữ Bra – mi, chữ San – krít (Phạn)... Chữ Giáp cốt, Tiểu triện, Đại triện, Lệ thư, Khải thư…",
+            "key": "d"
           }
         ],
         "question_id": "ex_22d86288e9_q0083",
@@ -20639,7 +21737,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'thời kì cận đại'. Ngay câu mở đầu của đoạn tư liệu và SGK Lịch sử 10 đều khẳng định: Cách mạng công nghiệp lần thứ ba và lần thứ tư là hai cuộc cách mạng công nghiệp thời kì hiện đại (còn lần thứ nhất và lần thứ hai mới thuộc thời kì cận đại).",
             "explanation": "Sai ở cụm từ 'thời kì cận đại'. Ngay câu mở đầu của đoạn tư liệu và SGK Lịch sử 10 đều khẳng định: Cách mạng công nghiệp lần thứ ba và lần thứ tư là hai cuộc cách mạng công nghiệp thời kì hiện đại (còn lần thứ nhất và lần thứ hai mới thuộc thời kì cận đại).",
-            "citation_quote": "Động lực chính của hai cuộc cách mạng công nghiệp thời kì hiện đại là khoa học và công nghệ số."
+            "citation_quote": "Động lực chính của hai cuộc cách mạng công nghiệp thời kì hiện đại là khoa học và công nghệ số.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -20648,7 +21747,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu chỉ rõ các thành tựu bán dẫn, chip mạch tích hợp (IC), máy tính, bộ vi xử lí, điện thoại di động và Internet của cuộc Cách mạng công nghiệp lần thứ ba chính là động lực thúc đẩy cho cuộc Cách mạng công nghiệp lần thứ tư.",
             "explanation": "Đúng. Tư liệu chỉ rõ các thành tựu bán dẫn, chip mạch tích hợp (IC), máy tính, bộ vi xử lí, điện thoại di động và Internet của cuộc Cách mạng công nghiệp lần thứ ba chính là động lực thúc đẩy cho cuộc Cách mạng công nghiệp lần thứ tư.",
-            "citation_quote": "Công nghệ logic kĩ thuật số, MOSFET (bóng bán dẫn MOS), chip mạch tích hợp (IC) và các công nghệ dẫn xuất của chúng bao gồm máy tính, bộ vi xử lý, điện thoại di động và internet đã làm thay đổi các kĩ thuật sản xuất và kinh doanh truyền thống, tăng năng suất và là động lực thúc đẩy cho cuộc cách mạng công nghiệp lần thứ tư."
+            "citation_quote": "Công nghệ logic kĩ thuật số, MOSFET (bóng bán dẫn MOS), chip mạch tích hợp (IC) và các công nghệ dẫn xuất của chúng bao gồm máy tính, bộ vi xử lý, điện thoại di động và internet đã làm thay đổi các kĩ thuật sản xuất và kinh doanh truyền thống, tăng năng suất và là động lực thúc đẩy cho cuộc cách mạng công nghiệp lần thứ tư.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -20657,7 +21757,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu nêu rõ ba động lực chính hợp thành cuộc Cách mạng công nghiệp lần thứ tư gồm: vật lí/hữu hình, công nghệ số và công nghệ sinh học.",
             "explanation": "Đúng. Đoạn tư liệu nêu rõ ba động lực chính hợp thành cuộc Cách mạng công nghiệp lần thứ tư gồm: vật lí/hữu hình, công nghệ số và công nghệ sinh học.",
-            "citation_quote": "Cách mạng công nghiệp lần thứ tư có động lực là sự kết hợp của vật lý/hữu hình (trí tuệ nhân tạo AI, in 3D, vật liệu thông minh, robot AI, xe tự lái…), công nghệ số (trí tuệ nhân tạo – AI, vạn vật kết nối – IoT) và công nghệ sinh học (biến đổi gen, liệu pháp gen, công nghệ nano)."
+            "citation_quote": "Cách mạng công nghiệp lần thứ tư có động lực là sự kết hợp của vật lý/hữu hình (trí tuệ nhân tạo AI, in 3D, vật liệu thông minh, robot AI, xe tự lái…), công nghệ số (trí tuệ nhân tạo – AI, vạn vật kết nối – IoT) và công nghệ sinh học (biến đổi gen, liệu pháp gen, công nghệ nano).",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -20666,7 +21767,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đặc trưng cốt lõi của Cách mạng công nghiệp lần thứ tư là 'sự kết hợp' liên ngành, đa ngành mật thiết giữa vật lí/hữu hình, công nghệ số và công nghệ sinh học cũng như kế thừa các công nghệ nền tảng trước đó.",
             "explanation": "Đúng. Đặc trưng cốt lõi của Cách mạng công nghiệp lần thứ tư là 'sự kết hợp' liên ngành, đa ngành mật thiết giữa vật lí/hữu hình, công nghệ số và công nghệ sinh học cũng như kế thừa các công nghệ nền tảng trước đó.",
-            "citation_quote": "Cách mạng công nghiệp lần thứ tư có động lực là sự kết hợp của vật lý/hữu hình..., công nghệ số... và công nghệ sinh học..."
+            "citation_quote": "Cách mạng công nghiệp lần thứ tư có động lực là sự kết hợp của vật lý/hữu hình..., công nghệ số... và công nghệ sinh học...",
+            "key": "d"
           }
         ],
         "question_id": "ex_720a97d854_q0079",
@@ -20702,7 +21804,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở mốc thời gian 'thế kỉ XIX'. Theo đoạn tư liệu, máy tính cá nhân ra đời đầu tiên ở Mỹ vào các năm 1972 – 1973, tức là thập niên 70 của thế kỉ XX chứ không phải thế kỉ XIX.",
             "explanation": "Sai ở mốc thời gian 'thế kỉ XIX'. Theo đoạn tư liệu, máy tính cá nhân ra đời đầu tiên ở Mỹ vào các năm 1972 – 1973, tức là thập niên 70 của thế kỉ XX chứ không phải thế kỉ XIX.",
-            "citation_quote": "Năm 1972, tiến sĩ A – lan Kay, một nhà khoa học máy tính ở Mỹ, đã trình bày khái niệm về máy tính cá nhân. Năm 1973, máy tính Alto được ra mắt, được trang bị một giao diện đồ họa (GUI) và là thế hệ đầu tiên của máy tính cá nhân."
+            "citation_quote": "Năm 1972, tiến sĩ A – lan Kay, một nhà khoa học máy tính ở Mỹ, đã trình bày khái niệm về máy tính cá nhân. Năm 1973, máy tính Alto được ra mắt, được trang bị một giao diện đồ họa (GUI) và là thế hệ đầu tiên của máy tính cá nhân.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -20711,7 +21814,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Máy tính điện tử và máy tính cá nhân (phát triển mạnh trong thập niên 1970 – 1980) là một trong những thành tựu cốt lõi, tiêu biểu nhất của cuộc Cách mạng công nghiệp lần thứ ba.",
             "explanation": "Đúng. Máy tính điện tử và máy tính cá nhân (phát triển mạnh trong thập niên 1970 – 1980) là một trong những thành tựu cốt lõi, tiêu biểu nhất của cuộc Cách mạng công nghiệp lần thứ ba.",
-            "citation_quote": "Cách mạng công nghiệp lần thứ ba (từ những năm 40 của thế kỉ XX - cuối thế kỉ XX): Thành tựu cốt lõi là máy tính điện tử, chất bán dẫn, vi mạch, mạng Internet."
+            "citation_quote": "Cách mạng công nghiệp lần thứ ba (từ những năm 40 của thế kỉ XX - cuối thế kỉ XX): Thành tựu cốt lõi là máy tính điện tử, chất bán dẫn, vi mạch, mạng Internet.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -20720,7 +21824,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Máy tính 'Alto' (ra mắt năm 1973) là thế hệ đầu tiên của máy tính cá nhân có giao diện đồ họa, còn 'Ma-xin-tốt' (ra mắt năm 1984 bởi Apple) là thế hệ phát triển tiếp theo hoàn thiện cả hệ điều hành và giao diện đồ họa cho người dùng phổ thông.",
             "explanation": "Đúng. Máy tính 'Alto' (ra mắt năm 1973) là thế hệ đầu tiên của máy tính cá nhân có giao diện đồ họa, còn 'Ma-xin-tốt' (ra mắt năm 1984 bởi Apple) là thế hệ phát triển tiếp theo hoàn thiện cả hệ điều hành và giao diện đồ họa cho người dùng phổ thông.",
-            "citation_quote": "Năm 1973, máy tính Alto được ra mắt, được trang bị một giao diện đồ họa (GUI) và là thế hệ đầu tiên của máy tính cá nhân... Năm 1984, Ma – xin – tốt, một máy tính cá nhân được trang bị hệ điều hành và giao diện đồ họa được phát triển bởi công ty máy tính Apple tại Mỹ."
+            "citation_quote": "Năm 1973, máy tính Alto được ra mắt, được trang bị một giao diện đồ họa (GUI) và là thế hệ đầu tiên của máy tính cá nhân... Năm 1984, Ma – xin – tốt, một máy tính cá nhân được trang bị hệ điều hành và giao diện đồ họa được phát triển bởi công ty máy tính Apple tại Mỹ.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -20729,7 +21834,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định bên cạnh giao diện thân thiện với người dùng, việc 'giá thiết bị giảm xuống' (nhờ tiến bộ kĩ thuật giúp chi phí sản xuất rẻ hơn) là nguyên nhân quan trọng làm cho máy tính cá nhân trở nên cực kì phổ biến.",
             "explanation": "Đúng. Tư liệu khẳng định bên cạnh giao diện thân thiện với người dùng, việc 'giá thiết bị giảm xuống' (nhờ tiến bộ kĩ thuật giúp chi phí sản xuất rẻ hơn) là nguyên nhân quan trọng làm cho máy tính cá nhân trở nên cực kì phổ biến.",
-            "citation_quote": "Những năm sau đó, giá thiết bị giảm xuống làm cho việc sử dụng máy tính cá nhân trở nên cực kì phổ biến."
+            "citation_quote": "Những năm sau đó, giá thiết bị giảm xuống làm cho việc sử dụng máy tính cá nhân trở nên cực kì phổ biến.",
+            "key": "d"
           }
         ],
         "question_id": "ex_720a97d854_q0080",
@@ -20765,7 +21871,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối 'chỉ'. Tư liệu dùng từ 'cũng gây ra những tác động tiêu cực', nghĩa là bên cạnh những tác động tích cực to lớn (tăng năng suất lao động, nâng cao chất lượng sống, kết nối tri thức toàn cầu), các cuộc cách mạng công nghiệp thời hiện đại mới kéo theo một số mặt trái tiêu cực.",
             "explanation": "Sai ở từ khóa tuyệt đối 'chỉ'. Tư liệu dùng từ 'cũng gây ra những tác động tiêu cực', nghĩa là bên cạnh những tác động tích cực to lớn (tăng năng suất lao động, nâng cao chất lượng sống, kết nối tri thức toàn cầu), các cuộc cách mạng công nghiệp thời hiện đại mới kéo theo một số mặt trái tiêu cực.",
-            "citation_quote": "Cuộc cách mạng công nghiệp thời hiện đại cũng gây ra những tác động tiêu cực đối với cuộc sống con người"
+            "citation_quote": "Cuộc cách mạng công nghiệp thời hiện đại cũng gây ra những tác động tiêu cực đối với cuộc sống con người",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -20774,7 +21881,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'tác động tích cực'. Theo đoạn tư liệu, việc 'làm gia tăng sự xung đột giữa giá trị văn hóa truyền thống và hiện đại, xuất hiện nguy cơ đánh mất bản sắc văn hóa dân tộc' là tác động tiêu cực trên lĩnh vực văn hóa.",
             "explanation": "Sai ở cụm từ 'tác động tích cực'. Theo đoạn tư liệu, việc 'làm gia tăng sự xung đột giữa giá trị văn hóa truyền thống và hiện đại, xuất hiện nguy cơ đánh mất bản sắc văn hóa dân tộc' là tác động tiêu cực trên lĩnh vực văn hóa.",
-            "citation_quote": "làm gia tăng sự xung đột giữa giá trị văn hóa truyền thống và hiện đại, xuất hiện nguy cơ đánh mất bản sắc văn hóa dân tộc"
+            "citation_quote": "làm gia tăng sự xung đột giữa giá trị văn hóa truyền thống và hiện đại, xuất hiện nguy cơ đánh mất bản sắc văn hóa dân tộc",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -20783,7 +21891,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tình trạng nhiều người lao động đối diện với nguy cơ mất việc làm (do tự động hóa, AI, robot thay thế) cùng sự nới rộng khoảng cách giàu – nghèo chính là tác động tiêu cực điển hình trên lĩnh vực xã hội.",
             "explanation": "Đúng. Tình trạng nhiều người lao động đối diện với nguy cơ mất việc làm (do tự động hóa, AI, robot thay thế) cùng sự nới rộng khoảng cách giàu – nghèo chính là tác động tiêu cực điển hình trên lĩnh vực xã hội.",
-            "citation_quote": "khiến nhiều người lao động đối diện với nguy cơ mất việc làm, nới rộng khoảng cách giàu – nghèo"
+            "citation_quote": "khiến nhiều người lao động đối diện với nguy cơ mất việc làm, nới rộng khoảng cách giàu – nghèo",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -20792,7 +21901,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ tuyệt đối 'Tất cả mọi thông tin... đều có độ tin cậy cao'. Ngay trong đoạn tư liệu đã chỉ rõ mặt trái là 'phát sinh các vấn đề liên quan đến bảo mật thông tin cá nhân, tính chính xác của thông tin được chia sẻ' — trên Internet tồn tại rất nhiều tin giả, thông tin sai sự thật, chưa được kiểm chứng nên không thể đều có độ tin cậy cao.",
             "explanation": "Sai ở cụm từ tuyệt đối 'Tất cả mọi thông tin... đều có độ tin cậy cao'. Ngay trong đoạn tư liệu đã chỉ rõ mặt trái là 'phát sinh các vấn đề liên quan đến bảo mật thông tin cá nhân, tính chính xác của thông tin được chia sẻ' — trên Internet tồn tại rất nhiều tin giả, thông tin sai sự thật, chưa được kiểm chứng nên không thể đều có độ tin cậy cao.",
-            "citation_quote": "phát sinh các vấn đề liên quan đến bảo mật thông tin cá nhân, tính chính xác của thông tin được chia sẻ"
+            "citation_quote": "phát sinh các vấn đề liên quan đến bảo mật thông tin cá nhân, tính chính xác của thông tin được chia sẻ",
+            "key": "d"
           }
         ],
         "question_id": "ex_720a97d854_q0081",
@@ -20828,7 +21938,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Trong lịch sử phát triển từ nửa sau thế kỉ XVIII đến nay, nhân loại đã trải qua ba cuộc cách mạng công nghiệp (lần thứ nhất, lần thứ hai, lần thứ ba) và từ đầu thế kỉ XXI đang bước vào cuộc Cách mạng công nghiệp lần thứ tư.",
             "explanation": "Đúng. Trong lịch sử phát triển từ nửa sau thế kỉ XVIII đến nay, nhân loại đã trải qua ba cuộc cách mạng công nghiệp (lần thứ nhất, lần thứ hai, lần thứ ba) và từ đầu thế kỉ XXI đang bước vào cuộc Cách mạng công nghiệp lần thứ tư.",
-            "citation_quote": "Cuộc cách mạng công nghiệp lần thứ tư (Cách mạng công nghiệp 4.0) bắt đầu từ đầu thế kỉ XXI."
+            "citation_quote": "Cuộc cách mạng công nghiệp lần thứ tư (Cách mạng công nghiệp 4.0) bắt đầu từ đầu thế kỉ XXI.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -20837,7 +21948,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Theo chuẩn kiến thức SGK Lịch sử 10, Mỹ là quốc gia khởi đầu cuộc Cách mạng công nghiệp lần thứ ba (từ thập niên 1940), đồng thời theo tư liệu Mỹ tiếp tục là một trong những quốc gia đi đầu trong cuộc Cách mạng công nghiệp lần thứ tư.",
             "explanation": "Đúng. Theo chuẩn kiến thức SGK Lịch sử 10, Mỹ là quốc gia khởi đầu cuộc Cách mạng công nghiệp lần thứ ba (từ thập niên 1940), đồng thời theo tư liệu Mỹ tiếp tục là một trong những quốc gia đi đầu trong cuộc Cách mạng công nghiệp lần thứ tư.",
-            "citation_quote": "Mỹ, Đức, Nhật Bản, Anh, Pháp, Trung Quốc,…là những quốc gia đi đầu trong cuộc cách mạng này."
+            "citation_quote": "Mỹ, Đức, Nhật Bản, Anh, Pháp, Trung Quốc,…là những quốc gia đi đầu trong cuộc cách mạng này.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -20846,7 +21958,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối 'duy nhất'. Đoạn tư liệu liệt kê rõ các quốc gia đi đầu trong cuộc Cách mạng công nghiệp lần thứ tư bao gồm cả Nhật Bản và Trung Quốc ('Mỹ, Đức, Nhật Bản, Anh, Pháp, Trung Quốc,…'), nên Nhật Bản không phải quốc gia duy nhất ở châu Á.",
             "explanation": "Sai ở từ khóa tuyệt đối 'duy nhất'. Đoạn tư liệu liệt kê rõ các quốc gia đi đầu trong cuộc Cách mạng công nghiệp lần thứ tư bao gồm cả Nhật Bản và Trung Quốc ('Mỹ, Đức, Nhật Bản, Anh, Pháp, Trung Quốc,…'), nên Nhật Bản không phải quốc gia duy nhất ở châu Á.",
-            "citation_quote": "Mỹ, Đức, Nhật Bản, Anh, Pháp, Trung Quốc,…là những quốc gia đi đầu trong cuộc cách mạng này."
+            "citation_quote": "Mỹ, Đức, Nhật Bản, Anh, Pháp, Trung Quốc,…là những quốc gia đi đầu trong cuộc cách mạng này.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -20855,7 +21968,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định ba yếu tố cốt lõi của kĩ thuật số (công nghệ số) trong Cách mạng công nghiệp 4.0 là Trí tuệ nhân tạo (AI), Internet kết nối vạn vật (IoT) và Dữ liệu lớn (Big Data).",
             "explanation": "Đúng. Tư liệu khẳng định ba yếu tố cốt lõi của kĩ thuật số (công nghệ số) trong Cách mạng công nghiệp 4.0 là Trí tuệ nhân tạo (AI), Internet kết nối vạn vật (IoT) và Dữ liệu lớn (Big Data).",
-            "citation_quote": "Những yếu tố cốt lõi của kĩ thuật số trong cuộc Cách mạng công nghiệp 4.0 là Trí tuệ nhân tạo (AI), Internet kết nối vạn vật (Internet of Things – IoT) và Dữ liệu lớn (Big Data)."
+            "citation_quote": "Những yếu tố cốt lõi của kĩ thuật số trong cuộc Cách mạng công nghiệp 4.0 là Trí tuệ nhân tạo (AI), Internet kết nối vạn vật (Internet of Things – IoT) và Dữ liệu lớn (Big Data).",
+            "key": "d"
           }
         ],
         "question_id": "ex_720a97d854_q0082",
@@ -20891,7 +22005,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Công nghệ sinh học là một lĩnh vực mũi nhọn phát triển mạnh từ cuộc Cách mạng công nghiệp lần thứ ba và trở thành một trong ba thành tựu trụ cột của cuộc Cách mạng công nghiệp lần thứ tư (thời kì hiện đại).",
             "explanation": "Đúng. Công nghệ sinh học là một lĩnh vực mũi nhọn phát triển mạnh từ cuộc Cách mạng công nghiệp lần thứ ba và trở thành một trong ba thành tựu trụ cột của cuộc Cách mạng công nghiệp lần thứ tư (thời kì hiện đại).",
-            "citation_quote": "Thành tựu cơ bản của cuộc Cách mạng công nghiệp lần thứ tư là kĩ thuật số, công nghệ sinh học và công nghệ liên ngành, đa ngành."
+            "citation_quote": "Thành tựu cơ bản của cuộc Cách mạng công nghiệp lần thứ tư là kĩ thuật số, công nghệ sinh học và công nghệ liên ngành, đa ngành.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -20900,7 +22015,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'có tính độc lập hoàn toàn'. Ngay câu mở đầu của đoạn tư liệu khẳng định: 'Công nghệ sinh học là lĩnh vực đa ngành và liên ngành, gắn kết với nhiều lĩnh vực trong sản xuất và cuộc sống', kết hợp chặt chẽ với công nghệ số, y học, hóa học...",
             "explanation": "Sai ở cụm từ 'có tính độc lập hoàn toàn'. Ngay câu mở đầu của đoạn tư liệu khẳng định: 'Công nghệ sinh học là lĩnh vực đa ngành và liên ngành, gắn kết với nhiều lĩnh vực trong sản xuất và cuộc sống', kết hợp chặt chẽ với công nghệ số, y học, hóa học...",
-            "citation_quote": "Công nghệ sinh học là lĩnh vực đa ngành và liên ngành, gắn kết với nhiều lĩnh vực trong sản xuất và cuộc sống"
+            "citation_quote": "Công nghệ sinh học là lĩnh vực đa ngành và liên ngành, gắn kết với nhiều lĩnh vực trong sản xuất và cuộc sống",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -20909,7 +22025,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Việc chọn tạo giống cây trồng, vật nuôi mang các đặc tính mới (năng suất cao, kháng sâu bệnh, thích ứng biến đổi khí hậu) là biểu hiện trực tiếp của việc ứng dụng công nghệ sinh học vào sản xuất nông nghiệp (lĩnh vực sản xuất vật chất).",
             "explanation": "Đúng. Việc chọn tạo giống cây trồng, vật nuôi mang các đặc tính mới (năng suất cao, kháng sâu bệnh, thích ứng biến đổi khí hậu) là biểu hiện trực tiếp của việc ứng dụng công nghệ sinh học vào sản xuất nông nghiệp (lĩnh vực sản xuất vật chất).",
-            "citation_quote": "gắn kết với nhiều lĩnh vực trong sản xuất và cuộc sống như chọn tạo giống cây trồng, vật nuôi mang các đặc tính mới; chế biến và bảo quản thực phẩm"
+            "citation_quote": "gắn kết với nhiều lĩnh vực trong sản xuất và cuộc sống như chọn tạo giống cây trồng, vật nuôi mang các đặc tính mới; chế biến và bảo quản thực phẩm",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -20918,7 +22035,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu nêu rõ ba công nghệ chủ yếu trong lĩnh vực sinh học tác động trực tiếp đến sự thay đổi cuộc sống con người là công nghệ gen (công nghệ di truyền), nuôi cấy mô và nhân bản.",
             "explanation": "Đúng. Tư liệu nêu rõ ba công nghệ chủ yếu trong lĩnh vực sinh học tác động trực tiếp đến sự thay đổi cuộc sống con người là công nghệ gen (công nghệ di truyền), nuôi cấy mô và nhân bản.",
-            "citation_quote": "Ba công nghệ chủ yếu tác động đến sự thay đổi cuộc sống con người là công nghệ gen (công nghệ di truyền), nuôi cấy mô và nhân bản."
+            "citation_quote": "Ba công nghệ chủ yếu tác động đến sự thay đổi cuộc sống con người là công nghệ gen (công nghệ di truyền), nuôi cấy mô và nhân bản.",
+            "key": "d"
           }
         ],
         "question_id": "ex_720a97d854_q0083",
@@ -20954,7 +22072,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'trên mọi lĩnh vực'. Đoạn tư liệu chỉ đề cập đến thành tựu trong lĩnh vực công nghệ thông tin, máy tính cá nhân, phần mềm và mạng Internet (số hóa thông tin), không bao quát mọi lĩnh vực khác như năng lượng mới, vật liệu mới, vũ trụ hay sinh học.",
             "explanation": "Sai ở cụm từ 'trên mọi lĩnh vực'. Đoạn tư liệu chỉ đề cập đến thành tựu trong lĩnh vực công nghệ thông tin, máy tính cá nhân, phần mềm và mạng Internet (số hóa thông tin), không bao quát mọi lĩnh vực khác như năng lượng mới, vật liệu mới, vũ trụ hay sinh học.",
-            "citation_quote": "Một khi cuộc cách mạng của Apple – máy tính cá nhân – Windows chứng tỏ cho mọi người thấy giá trị của khả năng số hóa thông tin và kiểm soát thông tin trên máy tính"
+            "citation_quote": "Một khi cuộc cách mạng của Apple – máy tính cá nhân – Windows chứng tỏ cho mọi người thấy giá trị của khả năng số hóa thông tin và kiểm soát thông tin trên máy tính",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -20963,7 +22082,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'cuộc cách mạng công nghiệp lần thứ tư'. Máy tính cá nhân, hệ điều hành Windows và mạng Internet đều là những thành tựu tiêu biểu khởi nguồn từ cuộc Cách mạng công nghiệp lần thứ ba (nửa sau thế kỉ XX).",
             "explanation": "Sai ở cụm từ 'cuộc cách mạng công nghiệp lần thứ tư'. Máy tính cá nhân, hệ điều hành Windows và mạng Internet đều là những thành tựu tiêu biểu khởi nguồn từ cuộc Cách mạng công nghiệp lần thứ ba (nửa sau thế kỉ XX).",
-            "citation_quote": "Cách mạng công nghiệp lần thứ ba (từ những năm 40 của thế kỉ XX - cuối thế kỉ XX): Thành tựu cốt lõi là máy tính điện tử, chất bán dẫn, vi mạch, mạng Internet."
+            "citation_quote": "Cách mạng công nghiệp lần thứ ba (từ những năm 40 của thế kỉ XX - cuối thế kỉ XX): Thành tựu cốt lõi là máy tính điện tử, chất bán dẫn, vi mạch, mạng Internet.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -20972,7 +22092,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Sự ra đời của máy tính cá nhân, hệ điều hành đồ họa (Windows, Apple) và mạng Internet đã thúc đẩy quá trình chuyển đổi dữ liệu sang dạng số, đánh dấu sự ra đời của cuộc cách mạng số hóa.",
             "explanation": "Đúng. Sự ra đời của máy tính cá nhân, hệ điều hành đồ họa (Windows, Apple) và mạng Internet đã thúc đẩy quá trình chuyển đổi dữ liệu sang dạng số, đánh dấu sự ra đời của cuộc cách mạng số hóa.",
-            "citation_quote": "chứng tỏ cho mọi người thấy giá trị của khả năng số hóa thông tin và kiểm soát thông tin trên máy tính... tất cả mọi người đều muốn số hóa mọi thứ càng nhiều càng tốt"
+            "citation_quote": "chứng tỏ cho mọi người thấy giá trị của khả năng số hóa thông tin và kiểm soát thông tin trên máy tính... tất cả mọi người đều muốn số hóa mọi thứ càng nhiều càng tốt",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -20981,7 +22102,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối 'Chỉ khi... mới...'. Nhu cầu trao đổi và chia sẻ thông tin của con người đã tồn tại từ thuở sơ khai (qua tiếng nói, chữ viết, thư tín, báo chí, điện báo, điện thoại...); sự xuất hiện của Internet chỉ giúp việc chia sẻ thông tin dạng số trở nên tức thời và rộng khắp toàn cầu.",
             "explanation": "Sai ở từ khóa tuyệt đối 'Chỉ khi... mới...'. Nhu cầu trao đổi và chia sẻ thông tin của con người đã tồn tại từ thuở sơ khai (qua tiếng nói, chữ viết, thư tín, báo chí, điện báo, điện thoại...); sự xuất hiện của Internet chỉ giúp việc chia sẻ thông tin dạng số trở nên tức thời và rộng khắp toàn cầu.",
-            "citation_quote": "tất cả mọi người đều muốn số hóa mọi thứ càng nhiều càng tốt để họ có thể gửi những thông tin này tới người khác qua internet."
+            "citation_quote": "tất cả mọi người đều muốn số hóa mọi thứ càng nhiều càng tốt để họ có thể gửi những thông tin này tới người khác qua internet.",
+            "key": "d"
           }
         ],
         "question_id": "ex_720a97d854_q0084",
@@ -21017,7 +22139,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do đánh tráo dữ kiện. Theo tư liệu, Xô-phi-a là 'rô-bốt đầu tiên trong lịch sử được A-rập Xê-út cấp quyền công dân như con người' (năm 2017), chứ không phải rô-bốt đầu tiên mà nhân loại chế tạo ra (rô-bốt đã xuất hiện từ thế kỉ XX).",
             "explanation": "Sai do đánh tráo dữ kiện. Theo tư liệu, Xô-phi-a là 'rô-bốt đầu tiên trong lịch sử được A-rập Xê-út cấp quyền công dân như con người' (năm 2017), chứ không phải rô-bốt đầu tiên mà nhân loại chế tạo ra (rô-bốt đã xuất hiện từ thế kỉ XX).",
-            "citation_quote": "Xô – phi – a là rô – bốt đầu tiên trong lịch sử được A – rập Xê – út cấp quyền công dân như con người vào ngày 25 - 10 – 2017."
+            "citation_quote": "Xô – phi – a là rô – bốt đầu tiên trong lịch sử được A – rập Xê – út cấp quyền công dân như con người vào ngày 25 - 10 – 2017.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21026,7 +22149,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Rô-bốt Xô-phi-a ra đời đầu thế kỉ XXI (2015), tích hợp công nghệ trí tuệ nhân tạo (AI), nhận diện khuôn mặt, giọng nói và xử lí dữ liệu hình ảnh — là thành tựu tiêu biểu của cuộc Cách mạng công nghiệp lần thứ tư.",
             "explanation": "Đúng. Rô-bốt Xô-phi-a ra đời đầu thế kỉ XXI (2015), tích hợp công nghệ trí tuệ nhân tạo (AI), nhận diện khuôn mặt, giọng nói và xử lí dữ liệu hình ảnh — là thành tựu tiêu biểu của cuộc Cách mạng công nghiệp lần thứ tư.",
-            "citation_quote": "Xô – phi – a được kích hoạt vào ngày 19 – 4 – 2015 tại Mỹ, được trang bị công nghệ trí tuệ nhân tạo, công nghệ nhận diện khuôn mặt, giọng nói và khả năng xử lý dữ liệu bằng hình ảnh."
+            "citation_quote": "Xô – phi – a được kích hoạt vào ngày 19 – 4 – 2015 tại Mỹ, được trang bị công nghệ trí tuệ nhân tạo, công nghệ nhận diện khuôn mặt, giọng nói và khả năng xử lý dữ liệu bằng hình ảnh.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21035,7 +22159,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'lĩnh vực công nghệ sinh học'. Rô-bốt thông minh Xô-phi-a được trang bị trí tuệ nhân tạo (AI) và xử lí dữ liệu số là thành tựu thuộc lĩnh vực kĩ thuật số / trí tuệ nhân tạo và rô-bốt thông minh (vật lí - công nghệ số), không phải công nghệ sinh học.",
             "explanation": "Sai ở cụm từ 'lĩnh vực công nghệ sinh học'. Rô-bốt thông minh Xô-phi-a được trang bị trí tuệ nhân tạo (AI) và xử lí dữ liệu số là thành tựu thuộc lĩnh vực kĩ thuật số / trí tuệ nhân tạo và rô-bốt thông minh (vật lí - công nghệ số), không phải công nghệ sinh học.",
-            "citation_quote": "được trang bị công nghệ trí tuệ nhân tạo, công nghệ nhận diện khuôn mặt, giọng nói và khả năng xử lý dữ liệu bằng hình ảnh."
+            "citation_quote": "được trang bị công nghệ trí tuệ nhân tạo, công nghệ nhận diện khuôn mặt, giọng nói và khả năng xử lý dữ liệu bằng hình ảnh.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21044,7 +22169,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Xô-phi-a được sáng chế và kích hoạt năm 2015 (đầu thế kỉ XXI) nhằm phục vụ trực tiếp đời sống con người trên nhiều lĩnh vực như chăm sóc sức khỏe, dịch vụ khách hàng và giáo dục.",
             "explanation": "Đúng. Xô-phi-a được sáng chế và kích hoạt năm 2015 (đầu thế kỉ XXI) nhằm phục vụ trực tiếp đời sống con người trên nhiều lĩnh vực như chăm sóc sức khỏe, dịch vụ khách hàng và giáo dục.",
-            "citation_quote": "Rô – bốt này có khả năng trò chuyện và được kì vọng có thể phục vụ trong các lĩnh vực chăm sóc sức khỏe, dịch vụ khách hàng hay giáo dục."
+            "citation_quote": "Rô – bốt này có khả năng trò chuyện và được kì vọng có thể phục vụ trong các lĩnh vực chăm sóc sức khỏe, dịch vụ khách hàng hay giáo dục.",
+            "key": "d"
           }
         ],
         "question_id": "ex_720a97d854_q0085",
@@ -21080,7 +22206,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định việc phát hiện tấm bia đá khắc chữ Phạn cổ (thế kỉ II – III) tại Đồng Tháp là minh chứng khảo cổ xác thực cho sự xuất hiện chữ viết từ rất sớm của cư dân cổ Phù Nam.",
             "explanation": "Đúng. Tư liệu khẳng định việc phát hiện tấm bia đá khắc chữ Phạn cổ (thế kỉ II – III) tại Đồng Tháp là minh chứng khảo cổ xác thực cho sự xuất hiện chữ viết từ rất sớm của cư dân cổ Phù Nam.",
-            "citation_quote": "Việc phát hiện ra tấm bia đá là minh chứng cho sự xuất hiện chữ viết từ rất sớm của cư dân cổ Phù Nam."
+            "citation_quote": "Việc phát hiện ra tấm bia đá là minh chứng cho sự xuất hiện chữ viết từ rất sớm của cư dân cổ Phù Nam.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21089,7 +22216,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tấm bia được khắc bằng chữ Phạn cổ (Sanskrit) có nguồn gốc từ Ấn Độ, cho thấy giống với văn minh Chăm-pa, chữ viết của cư dân Phù Nam chịu ảnh hưởng sâu sắc từ văn minh Ấn Độ.",
             "explanation": "Đúng. Tấm bia được khắc bằng chữ Phạn cổ (Sanskrit) có nguồn gốc từ Ấn Độ, cho thấy giống với văn minh Chăm-pa, chữ viết của cư dân Phù Nam chịu ảnh hưởng sâu sắc từ văn minh Ấn Độ.",
-            "citation_quote": "Bia đá khắc chữ Phạn cổ phát hiện ở Đồng Tháp, được tạo tác vào thời Phù Nam (khoảng thế kỷ 2 đến thế kỷ 3)"
+            "citation_quote": "Bia đá khắc chữ Phạn cổ phát hiện ở Đồng Tháp, được tạo tác vào thời Phù Nam (khoảng thế kỷ 2 đến thế kỷ 3)",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21098,7 +22226,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Là hiện vật khảo cổ có khắc minh văn cổ đang lưu giữ tại bảo tàng, bia đá Đồng Tháp là đối tượng nghiên cứu liên ngành của Sử học, Khảo cổ học, Văn tự học (Bi ký học) và Bảo tàng học.",
             "explanation": "Đúng. Là hiện vật khảo cổ có khắc minh văn cổ đang lưu giữ tại bảo tàng, bia đá Đồng Tháp là đối tượng nghiên cứu liên ngành của Sử học, Khảo cổ học, Văn tự học (Bi ký học) và Bảo tàng học.",
-            "citation_quote": "Hiện vật đang được trưng bày trong Bảo tàng lịch sử Việt Nam tại thành phố Hồ Chí Minh."
+            "citation_quote": "Hiện vật đang được trưng bày trong Bảo tàng lịch sử Việt Nam tại thành phố Hồ Chí Minh.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21107,7 +22236,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'trong công cuộc chống giặc ngoại xâm'. Theo đoạn tư liệu, nội dung minh văn trên bia ca ngợi phẩm hạnh, trí thông minh của Thái tử Gu-na-var-man khi được chỉ định 'lãnh đạo một địa phương sùng đạo chinh phục trên bùn lầy' (tức khai hoang, trị thủy cải tạo đầm lầy và xây dựng cơ sở tôn giáo), không phải chống ngoại xâm.",
             "explanation": "Sai ở cụm từ 'trong công cuộc chống giặc ngoại xâm'. Theo đoạn tư liệu, nội dung minh văn trên bia ca ngợi phẩm hạnh, trí thông minh của Thái tử Gu-na-var-man khi được chỉ định 'lãnh đạo một địa phương sùng đạo chinh phục trên bùn lầy' (tức khai hoang, trị thủy cải tạo đầm lầy và xây dựng cơ sở tôn giáo), không phải chống ngoại xâm.",
-            "citation_quote": "dù còn nhỏ tuổi, đã được chỉ định lãnh đạo một địa phương sùng đạo chinh phục trên bùn lầy, nhờ Ngài là người có đạo đức và phẩm hạnh"
+            "citation_quote": "dù còn nhỏ tuổi, đã được chỉ định lãnh đạo một địa phương sùng đạo chinh phục trên bùn lầy, nhờ Ngài là người có đạo đức và phẩm hạnh",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0120",
@@ -21143,7 +22273,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'cuộc chiến tranh giành giật lãnh thổ'. Đoạn trích không mô tả sự tranh chấp, giành giật biên giới qua lại, mà phản ánh quá trình suy sụp của Phù Nam, sự thôn tính và sáp nhập hoàn toàn Phù Nam vào Chân Lạp cùng việc Chân Lạp không phát huy được ưu thế hàng hải, trị thủy của Phù Nam.",
             "explanation": "Sai ở cụm từ 'cuộc chiến tranh giành giật lãnh thổ'. Đoạn trích không mô tả sự tranh chấp, giành giật biên giới qua lại, mà phản ánh quá trình suy sụp của Phù Nam, sự thôn tính và sáp nhập hoàn toàn Phù Nam vào Chân Lạp cùng việc Chân Lạp không phát huy được ưu thế hàng hải, trị thủy của Phù Nam.",
-            "citation_quote": "Từ đó Phù Nam suy sụp không gượng dậy nổi... phải đến thế kỷ thứ VIII (tức 2 thế kỷ sau) Chân Lạp mới dần dần chiếm trọn Phù Nam và sáp nhập vào Chân Lạp."
+            "citation_quote": "Từ đó Phù Nam suy sụp không gượng dậy nổi... phải đến thế kỷ thứ VIII (tức 2 thế kỷ sau) Chân Lạp mới dần dần chiếm trọn Phù Nam và sáp nhập vào Chân Lạp.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21152,7 +22283,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở mốc thời gian 'sụp đổ vào thế kỉ VI'. Theo đoạn tư liệu, năm 550 (thế kỉ VI) Phù Nam mới suy sụp chứ chưa bị tiêu diệt ngay; phải đến thế kỉ VIII Chân Lạp mới chiếm trọn và sáp nhập hoàn toàn Phù Nam.",
             "explanation": "Sai ở mốc thời gian 'sụp đổ vào thế kỉ VI'. Theo đoạn tư liệu, năm 550 (thế kỉ VI) Phù Nam mới suy sụp chứ chưa bị tiêu diệt ngay; phải đến thế kỉ VIII Chân Lạp mới chiếm trọn và sáp nhập hoàn toàn Phù Nam.",
-            "citation_quote": "Tuy nhiên Phù Nam vốn là đế quốc có nền văn minh lâu đời nên không bị diệt ngay, phải đến thế kỷ thứ VIII (tức 2 thế kỷ sau) Chân Lạp mới dần dần chiếm trọn Phù Nam"
+            "citation_quote": "Tuy nhiên Phù Nam vốn là đế quốc có nền văn minh lâu đời nên không bị diệt ngay, phải đến thế kỷ thứ VIII (tức 2 thế kỷ sau) Chân Lạp mới dần dần chiếm trọn Phù Nam",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21161,7 +22293,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu cho biết quá trình Chân Lạp thôn tính hoàn toàn Phù Nam kéo dài khoảng hai thế kỉ, từ cuộc tấn công năm 550 (thế kỉ VI) cho đến thế kỉ VIII.",
             "explanation": "Đúng. Tư liệu cho biết quá trình Chân Lạp thôn tính hoàn toàn Phù Nam kéo dài khoảng hai thế kỉ, từ cuộc tấn công năm 550 (thế kỉ VI) cho đến thế kỉ VIII.",
-            "citation_quote": "phải đến thế kỷ thứ VIII (tức 2 thế kỷ sau) Chân Lạp mới dần dần chiếm trọn Phù Nam và sáp nhập vào Chân Lạp."
+            "citation_quote": "phải đến thế kỷ thứ VIII (tức 2 thế kỷ sau) Chân Lạp mới dần dần chiếm trọn Phù Nam và sáp nhập vào Chân Lạp.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21170,7 +22303,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định Phù Nam hưng thịnh nhờ giao thương hàng hải và giỏi trị thủy, song Chân Lạp không giỏi lĩnh vực này nên không kế tục và phát huy được lợi thế mà Phù Nam để lại.",
             "explanation": "Đúng. Tư liệu khẳng định Phù Nam hưng thịnh nhờ giao thương hàng hải và giỏi trị thủy, song Chân Lạp không giỏi lĩnh vực này nên không kế tục và phát huy được lợi thế mà Phù Nam để lại.",
-            "citation_quote": "Phù Nam phát triển rực rỡ nhờ giao thương hàng hải và giỏi trị thủy, nhưng người Khơ - me lại không giỏi việc này vì thế không kế tục được nhưng ưu thế vốn có mà Phù Nam để lại."
+            "citation_quote": "Phù Nam phát triển rực rỡ nhờ giao thương hàng hải và giỏi trị thủy, nhưng người Khơ - me lại không giỏi việc này vì thế không kế tục được nhưng ưu thế vốn có mà Phù Nam để lại.",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0121",
@@ -21201,20 +22335,66 @@ window.GRADE10_ARCHIVE_EXAMS = [
         "statements": [
           {
             "letter": "a",
-            "text": "Cư dân Phù Nam đã sớm có quan hệ buôn bán với nhiều nước phương Đông và phương Tây.",
-            "isTrue": true
+            "key": "a",
+            "text": "Văn minh Phù Nam là một nền văn minh mang dấu ấn biển sâu sắc.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Tư liệu khẳng định văn hóa Phù Nam nổi bật lên tính cách của một nền văn hóa biển, văn hóa thương mại và trở nên giàu mạnh nhờ kinh tế biển.",
+            "explanation": "Đúng. Tư liệu khẳng định văn hóa Phù Nam nổi bật lên tính cách của một nền văn hóa biển, văn hóa thương mại và trở nên giàu mạnh nhờ kinh tế biển.",
+            "citation_quote": "Văn hóa Phù Nam nổi bật lên tính cách của một nền văn hóa biển và văn hóa thương mại."
           },
           {
             "letter": "b",
-            "text": "Trong số các vị vua của vương quốc Phù Nam, có một số vị vua là người Ấn Độ.",
-            "isTrue": true
+            "key": "b",
+            "text": "Cư dân Phù Nam đã sớm có quan hệ buôn bán với nhiều nước phương Đông và phương Tây.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Di tích văn hóa Óc Eo chứng minh cư dân Phù Nam sớm có quan hệ giao lưu, buôn bán rộng rãi với cả phương Đông (Đông Á, Nam Á) lẫn phương Tây (Tây Á, La Mã).",
+            "explanation": "Đúng. Di tích văn hóa Óc Eo chứng minh cư dân Phù Nam sớm có quan hệ giao lưu, buôn bán rộng rãi với cả phương Đông (Đông Á, Nam Á) lẫn phương Tây (Tây Á, La Mã).",
+            "citation_quote": "Văn hóa Óc Eo chứng tỏ Phù Nam đã có quan hệ giao lưu rộng rãi với thế giới Đông Á, Nam Á và cả Tây Á, La Mã"
           },
           {
             "letter": "c",
+            "key": "c",
+            "text": "Trong số các vị vua của vương quốc Phù Nam, có một số vị vua là người Ấn Độ.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Tư liệu chỉ rõ trong phổ hệ vua Phù Nam có hai vị vua người Ấn Độ theo đạo Bà La Môn là Thiên Trúc Chiên Đàn và Kiều Trấn Như.",
+            "explanation": "Đúng. Tư liệu chỉ rõ trong phổ hệ vua Phù Nam có hai vị vua người Ấn Độ theo đạo Bà La Môn là Thiên Trúc Chiên Đàn và Kiều Trấn Như.",
+            "citation_quote": "còn có hai vua người Ấn Độ theo Bà La Môn là Thiên Trúc Chiên Đàn và Kiều Trấn Như"
+          },
+          {
+            "letter": "d",
+            "key": "d",
             "text": "Các sản phẩm từ nông nghiệp và khai thác lâm thổ sản của cư dân Phù Nam chỉ phục vụ cho nhu cầu của người dân chứ không buôn bán với bên ngoài.",
-            "isTrue": false
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở lượng từ tuyệt đối 'chỉ phục vụ cho nhu cầu của người dân chứ không buôn bán với bên ngoài'. Đoạn tư liệu nêu vai trò cung cấp lương thực, lâm thổ sản của nông nghiệp và vùng núi nhưng không hề phủ nhận việc trao đổi hàng hóa; thực tế lịch sử, nông sản và hương liệu, lâm thổ sản chính là nguồn hàng quan trọng để cư dân Phù Nam trao đổi với thương thuyền nước ngoài tại các cảng thị như Óc Eo.",
+            "explanation": "Sai ở lượng từ tuyệt đối 'chỉ phục vụ cho nhu cầu của người dân chứ không buôn bán với bên ngoài'. Đoạn tư liệu nêu vai trò cung cấp lương thực, lâm thổ sản của nông nghiệp và vùng núi nhưng không hề phủ nhận việc trao đổi hàng hóa; thực tế lịch sử, nông sản và hương liệu, lâm thổ sản chính là nguồn hàng quan trọng để cư dân Phù Nam trao đổi với thương thuyền nước ngoài tại các cảng thị như Óc Eo.",
+            "citation_quote": "Nông nghiệp trồng lúa nước vùng đầm lầy giữ vai trò cung cấp lương thực cho cộng đồng cư dân, vùng núi phía đông bắc cung cấp lâm thổ sản, nhưng Phù Nam trở nên giàu mạnh là từ kinh tế biển và thương mại"
           }
-        ]
+        ],
+        "question_id": "ex_fddcbf507a_q0122",
+        "topic": "CHỦ ĐỀ 6: MỘT SỐ NỀN VĂN MINH TRÊN ĐẤT NƯỚC VIỆT NAM (TRƯỚC NĂM 1858)",
+        "difficulty": "thong_hieu",
+        "explain": "Đoạn tư liệu của GS. Phan Huy Lê làm nổi bật đặc trưng văn hóa biển, thương mại hàng hải và giao lưu quốc tế rộng mở của Phù Nam (với Đông Á, Nam Á, Tây Á, La Mã, đậm nét nhất là Ấn Độ với cả các vị vua gốc Ấn theo Bà La Môn). Bên cạnh nông nghiệp lúa nước và khai thác lâm thổ sản, kinh tế biển và ngoại thương là động lực đưa Phù Nam trở nên giàu mạnh.",
+        "explanation_general": "Đoạn tư liệu của GS. Phan Huy Lê làm nổi bật đặc trưng văn hóa biển, thương mại hàng hải và giao lưu quốc tế rộng mở của Phù Nam (với Đông Á, Nam Á, Tây Á, La Mã, đậm nét nhất là Ấn Độ với cả các vị vua gốc Ấn theo Bà La Môn). Bên cạnh nông nghiệp lúa nước và khai thác lâm thổ sản, kinh tế biển và ngoại thương là động lực đưa Phù Nam trở nên giàu mạnh.",
+        "visual_summary_md": "**Đặc trưng văn minh Phù Nam**:\n- **Đối ngoại & Văn hóa**: Giao lưu Đông Á, Nam Á, Tây Á, La Mã; ảnh hưởng Ấn Độ sâu đậm nhất.\n- **Kinh tế**: Nông nghiệp đầm lầy + Lâm thổ sản + **Kinh tế biển & thương mại** (nguồn làm giàu chủ đạo).",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Phan Huy Lê, Lịch sử và văn hóa Việt Nam tiếp cận bộ phận, NXB Giáo dục, 2007, tr. 193",
+            "verbatim_quote": "Văn hóa Phù Nam nổi bật lên tính cách của một nền văn hóa biển và văn hóa thương mại. Nông nghiệp trồng lúa nước vùng đầm lầy giữ vai trò cung cấp lương thực cho cộng đồng cư dân, vùng núi phía đông bắc cung cấp lâm thổ sản, nhưng Phù Nam trở nên giàu mạnh là từ kinh tế biển và thương mại.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018, Chủ đề 6",
+            "verbatim_quote": "Quốc gia cổ phát triển mạnh thương mại hàng hải quốc tế (cảng thị Óc Eo - An Giang tìm thấy đồng tiền La Mã, gương đồng Hán, trang sức vàng/đá quý Ấn Độ).",
+            "confidence": 0.98
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
       },
       {
         "passage": "Đọc đoạn tư liệu sau đây:\n“Khu trung tâm Hoàng thành Thăng Long là quần thể di tích gắn với lịch sử kinh thành Thăng Long, bắt đầu từ thời kì tiền Thăng Long (An Nam đô hộ phủ, thế kỉ VII) qua thời Đinh, Tiền Lê, phát triển mạnh dưới thời Lý, Trần, Lê sơ. Đây là quần thể kiến trúc đồ sộ, được các triều đại xây dựng trong nhiều giai đoạn lịch sử, là minh chứng cho sự phát triển rực rỡ của văn minh Đại Việt trên các lĩnh vực chính trị, kinh tế, văn hóa, giáo dục. Năm 2010, Khu di tích trung tâm Hoàng thành Thăng Long được UNESCO ghi danh là Di sản văn hóa Thế giới.\n(Sách giáo khoa Lịch sử 10, bộ cánh diều, tr.68)",
@@ -21227,7 +22407,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở dữ kiện 'kinh đô của nước Đại Việt... từ Đinh, Tiền Lê'. Dưới thời Đinh và Tiền Lê (968 – 1009), tên nước là Đại Cồ Việt và kinh đô đóng tại Hoa Lư (Ninh Bình); phải đến năm 1010 vua Lý Thái Tổ mới dời đô ra Đại La và đổi tên là Thăng Long (năm 1054 nhà Lý mới đặt quốc hiệu Đại Việt).",
             "explanation": "Sai ở dữ kiện 'kinh đô của nước Đại Việt... từ Đinh, Tiền Lê'. Dưới thời Đinh và Tiền Lê (968 – 1009), tên nước là Đại Cồ Việt và kinh đô đóng tại Hoa Lư (Ninh Bình); phải đến năm 1010 vua Lý Thái Tổ mới dời đô ra Đại La và đổi tên là Thăng Long (năm 1054 nhà Lý mới đặt quốc hiệu Đại Việt).",
-            "citation_quote": "bắt đầu từ thời kì tiền Thăng Long (An Nam đô hộ phủ, thế kỉ VII) qua thời Đinh, Tiền Lê, phát triển mạnh dưới thời Lý, Trần, Lê sơ."
+            "citation_quote": "bắt đầu từ thời kì tiền Thăng Long (An Nam đô hộ phủ, thế kỉ VII) qua thời Đinh, Tiền Lê, phát triển mạnh dưới thời Lý, Trần, Lê sơ.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21236,7 +22417,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định quần thể di tích Hoàng thành Thăng Long là minh chứng xác thực cho sự phát triển rực rỡ của văn minh Đại Việt, qua đó cung cấp cơ sở khoa học quý giá để nghiên cứu nền văn minh này.",
             "explanation": "Đúng. Tư liệu khẳng định quần thể di tích Hoàng thành Thăng Long là minh chứng xác thực cho sự phát triển rực rỡ của văn minh Đại Việt, qua đó cung cấp cơ sở khoa học quý giá để nghiên cứu nền văn minh này.",
-            "citation_quote": "là minh chứng cho sự phát triển rực rỡ của văn minh Đại Việt trên các lĩnh vực chính trị, kinh tế, văn hóa, giáo dục."
+            "citation_quote": "là minh chứng cho sự phát triển rực rỡ của văn minh Đại Việt trên các lĩnh vực chính trị, kinh tế, văn hóa, giáo dục.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21245,7 +22427,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'còn nguyên vẹn đến ngày nay'. Trải qua biến thiên lịch sử và chiến tranh, hầu hết cung điện cổ của Hoàng thành Thăng Long đã bị hủy hoại, ngày nay chỉ còn lại một số hạng mục kiến trúc và hệ thống di tích khảo cổ dưới lòng đất chứ không còn nguyên vẹn.",
             "explanation": "Sai ở cụm từ 'còn nguyên vẹn đến ngày nay'. Trải qua biến thiên lịch sử và chiến tranh, hầu hết cung điện cổ của Hoàng thành Thăng Long đã bị hủy hoại, ngày nay chỉ còn lại một số hạng mục kiến trúc và hệ thống di tích khảo cổ dưới lòng đất chứ không còn nguyên vẹn.",
-            "citation_quote": "Khu trung tâm Hoàng thành Thăng Long là quần thể di tích gắn với lịch sử kinh thành Thăng Long"
+            "citation_quote": "Khu trung tâm Hoàng thành Thăng Long là quần thể di tích gắn với lịch sử kinh thành Thăng Long",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21254,7 +22437,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Là trung tâm đầu não của đất nước suốt nhiều thế kỉ, kinh thành Thăng Long hội tụ những thành tựu tiêu biểu nhất của văn minh Đại Việt trên các mặt chính trị, kinh tế, văn hóa và giáo dục.",
             "explanation": "Đúng. Là trung tâm đầu não của đất nước suốt nhiều thế kỉ, kinh thành Thăng Long hội tụ những thành tựu tiêu biểu nhất của văn minh Đại Việt trên các mặt chính trị, kinh tế, văn hóa và giáo dục.",
-            "citation_quote": "Đây là quần thể kiến trúc đồ sộ, được các triều đại xây dựng trong nhiều giai đoạn lịch sử, là minh chứng cho sự phát triển rực rỡ của văn minh Đại Việt trên các lĩnh vực chính trị, kinh tế, văn hóa, giáo dục."
+            "citation_quote": "Đây là quần thể kiến trúc đồ sộ, được các triều đại xây dựng trong nhiều giai đoạn lịch sử, là minh chứng cho sự phát triển rực rỡ của văn minh Đại Việt trên các lĩnh vực chính trị, kinh tế, văn hóa, giáo dục.",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0198",
@@ -21290,7 +22474,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu nêu rõ năm 1048 (thuộc thế kỉ XI), vương triều nhà Lý bắt đầu cho dựng đàn Xã Tắc tại kinh thành Thăng Long.",
             "explanation": "Đúng. Tư liệu nêu rõ năm 1048 (thuộc thế kỉ XI), vương triều nhà Lý bắt đầu cho dựng đàn Xã Tắc tại kinh thành Thăng Long.",
-            "citation_quote": "Năm 1048, nhà Lý bắt đầu dựng đàn Xã Tắc ở Thăng Long"
+            "citation_quote": "Năm 1048, nhà Lý bắt đầu dựng đàn Xã Tắc ở Thăng Long",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21299,7 +22484,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'kiến trúc tôn giáo'. Đàn Xã Tắc là đàn tế lễ quốc gia gắn với tín ngưỡng nông nghiệp cổ truyền (thờ thần Đất và thần Lúa) và nghi lễ cung đình của nhà nước quân chủ, không phải là công trình kiến trúc tôn giáo (như chùa, tháp Phật giáo hay đạo quán Đạo giáo).",
             "explanation": "Sai ở cụm từ 'kiến trúc tôn giáo'. Đàn Xã Tắc là đàn tế lễ quốc gia gắn với tín ngưỡng nông nghiệp cổ truyền (thờ thần Đất và thần Lúa) và nghi lễ cung đình của nhà nước quân chủ, không phải là công trình kiến trúc tôn giáo (như chùa, tháp Phật giáo hay đạo quán Đạo giáo).",
-            "citation_quote": "Việc tôn thờ thần Đất (Xã) và thần Lúa (Tắc) cho thấy triều đình rất coi trọng sản xuất nông nghiệp."
+            "citation_quote": "Việc tôn thờ thần Đất (Xã) và thần Lúa (Tắc) cho thấy triều đình rất coi trọng sản xuất nông nghiệp.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21308,7 +22494,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định việc lập đàn Xã Tắc tôn thờ thần Đất và thần Lúa chứng tỏ triều đình đặc biệt coi trọng sản xuất nông nghiệp.",
             "explanation": "Đúng. Tư liệu khẳng định việc lập đàn Xã Tắc tôn thờ thần Đất và thần Lúa chứng tỏ triều đình đặc biệt coi trọng sản xuất nông nghiệp.",
-            "citation_quote": "Việc tôn thờ thần Đất (Xã) và thần Lúa (Tắc) cho thấy triều đình rất coi trọng sản xuất nông nghiệp."
+            "citation_quote": "Việc tôn thờ thần Đất (Xã) và thần Lúa (Tắc) cho thấy triều đình rất coi trọng sản xuất nông nghiệp.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21317,7 +22504,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Theo đoạn tư liệu, đàn Xã Tắc là nơi tôn thờ thần Đất (Xã) và thần Lúa (Tắc), nơi nhà vua đích thân cử hành nghi lễ cầu mưa thuận gió hòa, mùa màng bội thu.",
             "explanation": "Đúng. Theo đoạn tư liệu, đàn Xã Tắc là nơi tôn thờ thần Đất (Xã) và thần Lúa (Tắc), nơi nhà vua đích thân cử hành nghi lễ cầu mưa thuận gió hòa, mùa màng bội thu.",
-            "citation_quote": "nhà vua đích thân làm lễ để cầu mưa thuận gió hòa, mùa màng bội thu."
+            "citation_quote": "nhà vua đích thân làm lễ để cầu mưa thuận gió hòa, mùa màng bội thu.",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0199",
@@ -21353,7 +22541,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu khẳng định độc lập, tự chủ quốc gia là nhân tố quan trọng tạo điều kiện thuận lợi cho việc hình thành và phát triển nền văn minh Đại Việt.",
             "explanation": "Đúng. Đoạn tư liệu khẳng định độc lập, tự chủ quốc gia là nhân tố quan trọng tạo điều kiện thuận lợi cho việc hình thành và phát triển nền văn minh Đại Việt.",
-            "citation_quote": "Độc lập, tự chủ là nhân tố quan trọng của việc hình thành và phát triển nền văn minh Đại Việt."
+            "citation_quote": "Độc lập, tự chủ là nhân tố quan trọng của việc hình thành và phát triển nền văn minh Đại Việt.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21362,7 +22551,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở lượng từ tuyệt đối 'Tất cả'. Trong lịch sử phong kiến Việt Nam, nhiều vương triều (Ngô, Đinh, Tiền Lê, Lý, Trần, Lê sơ, Tây Sơn) có công lớn bảo vệ độc lập dân tộc, song cũng có triều đại để mất nước hoặc thất bại trước ngoại xâm (như nhà Hồ năm 1407, triều Nguyễn năm 1884).",
             "explanation": "Sai ở lượng từ tuyệt đối 'Tất cả'. Trong lịch sử phong kiến Việt Nam, nhiều vương triều (Ngô, Đinh, Tiền Lê, Lý, Trần, Lê sơ, Tây Sơn) có công lớn bảo vệ độc lập dân tộc, song cũng có triều đại để mất nước hoặc thất bại trước ngoại xâm (như nhà Hồ năm 1407, triều Nguyễn năm 1884).",
-            "citation_quote": "Trải qua các triều đại Ngô, Đinh – Tiền Lê, Lý, Trần, Lê sơ,…, nền độc lập, tự chủ quốc gia tiếp tục được củng cố vững chắc."
+            "citation_quote": "Trải qua các triều đại Ngô, Đinh – Tiền Lê, Lý, Trần, Lê sơ,…, nền độc lập, tự chủ quốc gia tiếp tục được củng cố vững chắc.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21371,7 +22561,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Bên cạnh sự kế thừa văn minh Văn Lang – Âu Lạc và tiếp thu tinh hoa văn minh bên ngoài, nền độc lập, tự chủ được củng cố là một nhân tố quan trọng thúc đẩy văn minh Đại Việt phát triển rực rỡ, toàn diện.",
             "explanation": "Đúng. Bên cạnh sự kế thừa văn minh Văn Lang – Âu Lạc và tiếp thu tinh hoa văn minh bên ngoài, nền độc lập, tự chủ được củng cố là một nhân tố quan trọng thúc đẩy văn minh Đại Việt phát triển rực rỡ, toàn diện.",
-            "citation_quote": "Độc lập, tự chủ là nhân tố quan trọng của việc hình thành và phát triển nền văn minh Đại Việt... tạo nên nền văn minh Đại Việt phát triển rực rỡ và toàn diện."
+            "citation_quote": "Độc lập, tự chủ là nhân tố quan trọng của việc hình thành và phát triển nền văn minh Đại Việt... tạo nên nền văn minh Đại Việt phát triển rực rỡ và toàn diện.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21380,7 +22571,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở lượng từ tuyệt đối 'Chỉ khi... mới có'. Ngay trong hơn một nghìn năm Bắc thuộc khi chưa giành lại độc lập chính trị, người Việt đã có ý thức bền bỉ bảo tồn bản sắc văn hóa dân tộc chống đồng hóa; khi giành được độc lập chính trị, ý thức độc lập về văn hóa càng được khẳng định mạnh mẽ hơn.",
             "explanation": "Sai ở lượng từ tuyệt đối 'Chỉ khi... mới có'. Ngay trong hơn một nghìn năm Bắc thuộc khi chưa giành lại độc lập chính trị, người Việt đã có ý thức bền bỉ bảo tồn bản sắc văn hóa dân tộc chống đồng hóa; khi giành được độc lập chính trị, ý thức độc lập về văn hóa càng được khẳng định mạnh mẽ hơn.",
-            "citation_quote": "Vị thế độc lập về chính trị dẫn đến ý thức độc lập về văn hóa."
+            "citation_quote": "Vị thế độc lập về chính trị dẫn đến ý thức độc lập về văn hóa.",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0200",
@@ -21416,7 +22608,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Trên nền tảng văn hóa bản địa lâu đời, người Việt đã tiếp thu có chọn lọc tinh hoa từ Trung Hoa, Ấn Độ và phương Tây, kết hợp hài hòa để làm phong phú nền văn minh Đại Việt.",
             "explanation": "Đúng. Trên nền tảng văn hóa bản địa lâu đời, người Việt đã tiếp thu có chọn lọc tinh hoa từ Trung Hoa, Ấn Độ và phương Tây, kết hợp hài hòa để làm phong phú nền văn minh Đại Việt.",
-            "citation_quote": "Trong quá trình hình thành và phát triển, người Việt đã tiếp thu có chọn lọc tinh hoa văn minh từ bên ngoài... góp phần làm phong phú nền văn minh Đại Việt."
+            "citation_quote": "Trong quá trình hình thành và phát triển, người Việt đã tiếp thu có chọn lọc tinh hoa văn minh từ bên ngoài... góp phần làm phong phú nền văn minh Đại Việt.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21425,7 +22618,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'nhân tố quan trọng hàng đầu'. Tiếp thu có chọn lọc tinh hoa văn minh bên ngoài chỉ là nhân tố 'góp phần làm phong phú nền văn minh Đại Việt', còn nền tảng cốt lõi và nhân tố quyết định là cội nguồn văn minh bản địa Văn Lang – Âu Lạc, nền độc lập tự chủ và sức sáng tạo của cư dân Đại Việt.",
             "explanation": "Sai ở cụm từ 'nhân tố quan trọng hàng đầu'. Tiếp thu có chọn lọc tinh hoa văn minh bên ngoài chỉ là nhân tố 'góp phần làm phong phú nền văn minh Đại Việt', còn nền tảng cốt lõi và nhân tố quyết định là cội nguồn văn minh bản địa Văn Lang – Âu Lạc, nền độc lập tự chủ và sức sáng tạo của cư dân Đại Việt.",
-            "citation_quote": "góp phần làm phong phú nền văn minh Đại Việt."
+            "citation_quote": "góp phần làm phong phú nền văn minh Đại Việt.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21434,7 +22628,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu cho thấy Đại Việt đã tiếp thu cả tôn giáo phương Đông (Phật giáo từ Ấn Độ, cùng Nho giáo/Đạo giáo từ Trung Hoa) và tôn giáo phương Tây (Thiên Chúa giáo).",
             "explanation": "Đúng. Tư liệu cho thấy Đại Việt đã tiếp thu cả tôn giáo phương Đông (Phật giáo từ Ấn Độ, cùng Nho giáo/Đạo giáo từ Trung Hoa) và tôn giáo phương Tây (Thiên Chúa giáo).",
-            "citation_quote": "văn minh Ấn Độ (Phật giáo, nghệ thuật, kiến trúc,…); văn minh phương Tây (chữ viết, Thiên Chúa giáo,…)"
+            "citation_quote": "văn minh Ấn Độ (Phật giáo, nghệ thuật, kiến trúc,…); văn minh phương Tây (chữ viết, Thiên Chúa giáo,…)",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21443,7 +22638,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở lượng từ tuyệt đối 'duy nhất'. Theo đoạn tư liệu, cư dân Đại Việt tiếp thu thành tựu chữ viết từ cả văn minh Trung Hoa (chữ Hán, cơ sở sáng tạo chữ Nôm) và văn minh phương Tây (bảng chữ cái La-tinh để hình thành chữ Quốc ngữ).",
             "explanation": "Sai ở lượng từ tuyệt đối 'duy nhất'. Theo đoạn tư liệu, cư dân Đại Việt tiếp thu thành tựu chữ viết từ cả văn minh Trung Hoa (chữ Hán, cơ sở sáng tạo chữ Nôm) và văn minh phương Tây (bảng chữ cái La-tinh để hình thành chữ Quốc ngữ).",
-            "citation_quote": "văn minh Trung Hoa (thể chế chính trị, luật pháp, chữ viết...); văn minh phương Tây (chữ viết, Thiên Chúa giáo,…)"
+            "citation_quote": "văn minh Trung Hoa (thể chế chính trị, luật pháp, chữ viết...); văn minh phương Tây (chữ viết, Thiên Chúa giáo,…)",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0201",
@@ -21479,7 +22675,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'xuất hiện trước chữ Hán'. Theo đoạn tư liệu, chữ Nôm được người Việt sáng tạo ra 'trên cơ sở tiếp thu chữ Hán của người Trung Hoa', do đó chữ Nôm ra đời sau khi chữ Hán được truyền bá vào Việt Nam.",
             "explanation": "Sai ở cụm từ 'xuất hiện trước chữ Hán'. Theo đoạn tư liệu, chữ Nôm được người Việt sáng tạo ra 'trên cơ sở tiếp thu chữ Hán của người Trung Hoa', do đó chữ Nôm ra đời sau khi chữ Hán được truyền bá vào Việt Nam.",
-            "citation_quote": "Về chữ viết, trên cơ sở tiếp thu chữ Hán của người Trung Hoa, người Việt đã sáng tạo ra chữ Nôm để ghi lại tiếng nói của dân tộc."
+            "citation_quote": "Về chữ viết, trên cơ sở tiếp thu chữ Hán của người Trung Hoa, người Việt đã sáng tạo ra chữ Nôm để ghi lại tiếng nói của dân tộc.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21488,7 +22685,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Chữ viết chính thức của người Việt hiện nay là chữ Quốc ngữ; theo đoạn tư liệu, chữ Quốc ngữ đã được hình thành từ thế kỉ XVII trên cơ sở sử dụng, cải biến bảng chữ cái La-tinh.",
             "explanation": "Đúng. Chữ viết chính thức của người Việt hiện nay là chữ Quốc ngữ; theo đoạn tư liệu, chữ Quốc ngữ đã được hình thành từ thế kỉ XVII trên cơ sở sử dụng, cải biến bảng chữ cái La-tinh.",
-            "citation_quote": "Đến thế kỉ XVII, chữ Quốc ngữ được hình thành từ việc sử dụng, cải biến bảng chữ cái La – tinh để ghi âm tiếng Việt và từng bước phát triển, trở thành chữ viết chính thức của người Việt"
+            "citation_quote": "Đến thế kỉ XVII, chữ Quốc ngữ được hình thành từ việc sử dụng, cải biến bảng chữ cái La – tinh để ghi âm tiếng Việt và từng bước phát triển, trở thành chữ viết chính thức của người Việt",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21497,7 +22695,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu nêu rõ bên cạnh chữ Hán, một số vương triều như nhà Hồ và nhà Tây Sơn đã có chính sách khuyến khích, đề cao chữ Nôm nhằm khẳng định tiếng nói và tinh thần tự tôn dân tộc.",
             "explanation": "Đúng. Tư liệu nêu rõ bên cạnh chữ Hán, một số vương triều như nhà Hồ và nhà Tây Sơn đã có chính sách khuyến khích, đề cao chữ Nôm nhằm khẳng định tiếng nói và tinh thần tự tôn dân tộc.",
-            "citation_quote": "một số triều đại đã có những chính sách khuyến khích và đề cao chữ Nôm (nhà Hồ, nhà Tây Sơn)."
+            "citation_quote": "một số triều đại đã có những chính sách khuyến khích và đề cao chữ Nôm (nhà Hồ, nhà Tây Sơn).",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21506,7 +22705,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Chữ Nôm được sáng tạo trên cơ sở tiếp thu chữ Hán của văn minh Trung Hoa, còn chữ Quốc ngữ hình thành trên cơ sở cải biến bảng chữ cái La-tinh của văn minh phương Tây.",
             "explanation": "Đúng. Chữ Nôm được sáng tạo trên cơ sở tiếp thu chữ Hán của văn minh Trung Hoa, còn chữ Quốc ngữ hình thành trên cơ sở cải biến bảng chữ cái La-tinh của văn minh phương Tây.",
-            "citation_quote": "trên cơ sở tiếp thu chữ Hán của người Trung Hoa, người Việt đã sáng tạo ra chữ Nôm... chữ Quốc ngữ được hình thành từ việc sử dụng, cải biến bảng chữ cái La – tinh"
+            "citation_quote": "trên cơ sở tiếp thu chữ Hán của người Trung Hoa, người Việt đã sáng tạo ra chữ Nôm... chữ Quốc ngữ được hình thành từ việc sử dụng, cải biến bảng chữ cái La – tinh",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0202",
@@ -21538,24 +22738,65 @@ window.GRADE10_ARCHIVE_EXAMS = [
           {
             "letter": "a",
             "text": "Đoạn tư liệu cung cấp thông tin về một số biện pháp của vương triều nhà Trần nhằm phát triển sản xuất nông nghiệp và thủ công nghiệp.",
-            "isTrue": false
+            "isTrue": false,
+            "key": "a",
+            "is_true": false,
+            "explain": "Sai ở cụm từ 'và thủ công nghiệp'. Đoạn tư liệu chỉ phản ánh chính sách đắp đê trị thủy, phòng chống lũ lụt nhằm bảo vệ và phát triển sản xuất nông nghiệp của nhà Trần, không đề cập đến lĩnh vực thủ công nghiệp.",
+            "explanation": "Sai ở cụm từ 'và thủ công nghiệp'. Đoạn tư liệu chỉ phản ánh chính sách đắp đê trị thủy, phòng chống lũ lụt nhằm bảo vệ và phát triển sản xuất nông nghiệp của nhà Trần, không đề cập đến lĩnh vực thủ công nghiệp.",
+            "citation_quote": "Tháng 3 [năm 1248], [nhà Trần] lệnh các lộ đắp đê phòng lụt, gọi là đê quai vạc, từ đầu nguồn đến bờ biển, để ngăn nước lũ tràn ngập."
           },
           {
             "letter": "b",
             "text": "Điểm độc đáo của nhà Trần so với các triều đại phong kiến khác là đặc biệt quan tâm đến công tác đắp đê, trị thủy.",
-            "isTrue": false
+            "isTrue": false,
+            "key": "b",
+            "is_true": false,
+            "explain": "Sai ở nhận định so sánh 'Điểm độc đáo của nhà Trần so với các triều đại phong kiến khác'. Chăm lo đắp đê, trị thủy bảo vệ nông nghiệp là chính sách chung xuyên suốt của hầu hết các triều đại phong kiến Đại Việt (như nhà Lý đắp đê Cơ Xá, nhà Trần đắp đê quai vạc, nhà Lê sơ và nhà Nguyễn đều củng cố hệ thống đê điều), không phải chỉ riêng nhà Trần mới quan tâm.",
+            "explanation": "Sai ở nhận định so sánh 'Điểm độc đáo của nhà Trần so với các triều đại phong kiến khác'. Chăm lo đắp đê, trị thủy bảo vệ nông nghiệp là chính sách chung xuyên suốt của hầu hết các triều đại phong kiến Đại Việt (như nhà Lý đắp đê Cơ Xá, nhà Trần đắp đê quai vạc, nhà Lê sơ và nhà Nguyễn đều củng cố hệ thống đê điều), không phải chỉ riêng nhà Trần mới quan tâm.",
+            "citation_quote": "lệnh các lộ đắp đê phòng lụt, gọi là đê quai vạc, từ đầu nguồn đến bờ biển, để ngăn nước lũ tràn ngập."
           },
           {
             "letter": "c",
             "text": "Hà đê chánh phó sứ dưới thời Trần là một cơ quan chuyên môn giúp nhà vua và triều đình quản lý việc đắp đê phòng lụt.",
-            "isTrue": true
+            "isTrue": false,
+            "key": "c",
+            "is_true": false,
+            "explain": "Sai ở khái niệm 'một cơ quan chuyên môn'. Theo nguyên văn đoạn tư liệu ('Đặt chức Hà đê chánh phó sứ để quản đốc'), Hà đê chánh phó sứ (Hà đê chánh sứ và Hà đê phó sứ) là chức quan chuyên trách trông coi đê điều, không phải tên một cơ quan.",
+            "explanation": "Sai ở khái niệm 'một cơ quan chuyên môn'. Theo nguyên văn đoạn tư liệu ('Đặt chức Hà đê chánh phó sứ để quản đốc'), Hà đê chánh phó sứ (Hà đê chánh sứ và Hà đê phó sứ) là chức quan chuyên trách trông coi đê điều, không phải tên một cơ quan.",
+            "citation_quote": "Đặt chức Hà đê chánh phó sứ để quản đốc."
           },
           {
             "letter": "d",
             "text": "Việc đắp đê quai vạc từ đầu nguồn đến tận bờ biển lần đầu tiên được tổ chức dưới vương triều nhà Trần",
-            "isTrue": true
+            "isTrue": true,
+            "key": "d",
+            "is_true": true,
+            "explain": "Đúng. Tư liệu khẳng định rõ năm 1248 nhà Trần lệnh đắp đê quai vạc từ đầu nguồn đến bờ biển và ghi nhận 'Đắp đê quai vạc là bắt đầu từ đó'.",
+            "explanation": "Đúng. Tư liệu khẳng định rõ năm 1248 nhà Trần lệnh đắp đê quai vạc từ đầu nguồn đến bờ biển và ghi nhận 'Đắp đê quai vạc là bắt đầu từ đó'.",
+            "citation_quote": "lệnh các lộ đắp đê phòng lụt, gọi là đê quai vạc, từ đầu nguồn đến bờ biển, để ngăn nước lũ tràn ngập... Đắp đê quai vạc là bắt đầu từ đó"
           }
-        ]
+        ],
+        "question_id": "ex_fddcbf507a_q0203",
+        "topic": "CHỦ ĐỀ 6: MỘT SỐ NỀN VĂN MINH TRÊN ĐẤT NƯỚC VIỆT NAM (TRƯỚC NĂM 1858)",
+        "difficulty": "thong_hieu",
+        "explain": "Đoạn tư liệu trích từ 'Đại Việt sử kí toàn thư' ghi chép sự kiện tháng 3 năm 1248, nhà Trần ban lệnh cho các lộ đắp đê phòng lụt từ đầu nguồn ra đến bờ biển (gọi là đê quai vạc), đặt chức quan Hà đê chánh phó sứ để quản đốc và bồi hoàn tiền ruộng đất cho dân. Đây là chính sách trị thủy tiêu biểu nhằm bảo vệ sản xuất nông nghiệp.",
+        "explanation_general": "Đoạn tư liệu trích từ 'Đại Việt sử kí toàn thư' ghi chép sự kiện tháng 3 năm 1248, nhà Trần ban lệnh cho các lộ đắp đê phòng lụt từ đầu nguồn ra đến bờ biển (gọi là đê quai vạc), đặt chức quan Hà đê chánh phó sứ để quản đốc và bồi hoàn tiền ruộng đất cho dân. Đây là chính sách trị thủy tiêu biểu nhằm bảo vệ sản xuất nông nghiệp.",
+        "visual_summary_md": "**Tháng 3 năm 1248 (nhà Trần)**: Lệnh đắp **đê quai vạc** từ đầu nguồn đến bờ biển + Đặt **chức quan Hà đê chánh phó sứ** + Đền tiền đất cho dân -> Ngăn lũ lụt, bảo vệ sản xuất **nông nghiệp**.",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Ngô Sĩ Liên và các sử thần triều Hậu Lê, Đại Việt sử kí toàn thư, Tập 2, NXB Khoa học xã hội, Hà Nội, 1998, tr. 21",
+            "verbatim_quote": "Tháng 3 [năm 1248], [nhà Trần] lệnh các lộ đắp đê phòng lụt, gọi là đê quai vạc, từ đầu nguồn đến bờ biển, để ngăn nước lũ tràn ngập. Đặt chức Hà đê chánh phó sứ để quản đốc.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018, Chủ đề 6",
+            "verbatim_quote": "Kinh tế: Nông nghiệp lúa nước là gốc (\"Dĩ nông vi bản\", phép quân điền, lễ cày tịch điền, đắp đê Quai Vạc/Cơ Xá, đặt chức Hà đê sứ, Khuyến nông sứ).",
+            "confidence": 0.98
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
       },
       {
         "passage": "Đọc đoạn tư liệu sau đây\n“Nhâm Ngọ, năm thứ tư [1042]… Ban “Hình thư”. Trước kia, việc kiện tụng trong nước phiền nhiễu, quan lại giữ luật pháp câu nệ luật văn, cốt làm cho khắc nghiệt, thậm chí có người bị oan uổng quá đáng. Vua lấy làm thương xót, sai Trung tư san định luật lệnh, châm chước cho thích dụng với thời thế, chia ra môn loại, biên thành điều khoản, làm thành sách “Hình thư” của một triều đại, để cho người xem dễ hiểu. Sách làm xong, xuống chiếu ban hành, dân lấy làm tiện”.\n(Ngô Sĩ Liên và các sử thần triều Hậu Lê, Đại Việt sử kí toàn thư, Tập 1, NXB Khoa học xã hội, HN, 1998, tr.263)",
@@ -21568,7 +22809,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu chỉ rõ trước năm 1042 việc kiện tụng phiền nhiễu, quan lại câu nệ luật văn làm cho khắc nghiệt, gây oan uổng, nên nhà vua cho san định luật lệnh làm thành sách 'Hình thư' để khắc phục tình trạng đó.",
             "explanation": "Đúng. Tư liệu chỉ rõ trước năm 1042 việc kiện tụng phiền nhiễu, quan lại câu nệ luật văn làm cho khắc nghiệt, gây oan uổng, nên nhà vua cho san định luật lệnh làm thành sách 'Hình thư' để khắc phục tình trạng đó.",
-            "citation_quote": "Trước kia, việc kiện tụng trong nước phiền nhiễu, quan lại giữ luật pháp câu nệ luật văn, cốt làm cho khắc nghiệt, thậm chí có người bị oan uổng quá đáng."
+            "citation_quote": "Trước kia, việc kiện tụng trong nước phiền nhiễu, quan lại giữ luật pháp câu nệ luật văn, cốt làm cho khắc nghiệt, thậm chí có người bị oan uổng quá đáng.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21577,7 +22819,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở tên vương triều 'nhà Trần'. Bộ luật Hình thư được ban hành năm 1042 (thế kỉ XI) dưới vương triều nhà Lý (đời vua Lý Thái Tông), không phải nhà Trần (thành lập năm 1226).",
             "explanation": "Sai ở tên vương triều 'nhà Trần'. Bộ luật Hình thư được ban hành năm 1042 (thế kỉ XI) dưới vương triều nhà Lý (đời vua Lý Thái Tông), không phải nhà Trần (thành lập năm 1226).",
-            "citation_quote": "Nhâm Ngọ, năm thứ tư [1042]… Ban “Hình thư”."
+            "citation_quote": "Nhâm Ngọ, năm thứ tư [1042]… Ban “Hình thư”.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21586,7 +22829,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở vế 'còn được lưu giữ nguyên vẹn đến ngày nay'. Hình thư (1042) đúng là bộ luật thành văn đầu tiên của nước ta, nhưng văn bản gốc của bộ luật này đã bị thất truyền qua chiến tranh và thời gian, không còn lưu giữ đến ngày nay.",
             "explanation": "Sai ở vế 'còn được lưu giữ nguyên vẹn đến ngày nay'. Hình thư (1042) đúng là bộ luật thành văn đầu tiên của nước ta, nhưng văn bản gốc của bộ luật này đã bị thất truyền qua chiến tranh và thời gian, không còn lưu giữ đến ngày nay.",
-            "citation_quote": "làm thành sách “Hình thư” của một triều đại, để cho người xem dễ hiểu."
+            "citation_quote": "làm thành sách “Hình thư” của một triều đại, để cho người xem dễ hiểu.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21595,7 +22839,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Theo đoạn tư liệu, bộ luật Hình thư được chia môn loại, biên thành điều khoản rõ ràng, dễ hiểu nên khi ban hành giúp việc xử án thuận lợi, 'dân lấy làm tiện'.",
             "explanation": "Đúng. Theo đoạn tư liệu, bộ luật Hình thư được chia môn loại, biên thành điều khoản rõ ràng, dễ hiểu nên khi ban hành giúp việc xử án thuận lợi, 'dân lấy làm tiện'.",
-            "citation_quote": "chia ra môn loại, biên thành điều khoản, làm thành sách “Hình thư” của một triều đại, để cho người xem dễ hiểu. Sách làm xong, xuống chiếu ban hành, dân lấy làm tiện"
+            "citation_quote": "chia ra môn loại, biên thành điều khoản, làm thành sách “Hình thư” của một triều đại, để cho người xem dễ hiểu. Sách làm xong, xuống chiếu ban hành, dân lấy làm tiện",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0204",
@@ -21631,7 +22876,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'bước đầu được định hình'. Theo phân kì trong SGK Lịch sử 10, thế kỉ X (thời Khúc, Dương, Ngô, Đinh, Tiền Lê) mới là giai đoạn văn minh Đại Việt bước đầu định hình; còn thế kỉ XI – XV là giai đoạn văn minh Đại Việt hình thành và phát triển toàn diện.",
             "explanation": "Sai ở cụm từ 'bước đầu được định hình'. Theo phân kì trong SGK Lịch sử 10, thế kỉ X (thời Khúc, Dương, Ngô, Đinh, Tiền Lê) mới là giai đoạn văn minh Đại Việt bước đầu định hình; còn thế kỉ XI – XV là giai đoạn văn minh Đại Việt hình thành và phát triển toàn diện.",
-            "citation_quote": "Thế kỉ XI – XV: văn minh Đại Việt hình thành và phát triển toàn diện, gắn liền với các vương triều Lý, Trần, Hồ, Lê sơ."
+            "citation_quote": "Thế kỉ XI – XV: văn minh Đại Việt hình thành và phát triển toàn diện, gắn liền với các vương triều Lý, Trần, Hồ, Lê sơ.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21640,7 +22886,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định trong giai đoạn đầu của thời kì thế kỉ XI – XV (tức thời Lý, Trần), Phật giáo và Đạo giáo có ảnh hưởng mạnh mẽ trong đời sống xã hội.",
             "explanation": "Đúng. Tư liệu khẳng định trong giai đoạn đầu của thời kì thế kỉ XI – XV (tức thời Lý, Trần), Phật giáo và Đạo giáo có ảnh hưởng mạnh mẽ trong đời sống xã hội.",
-            "citation_quote": "Phật giáo, Đạo giáo có ảnh hưởng mạnh mẽ trong giai đoạn đầu. Tính dân tộc được thể hiện rõ nét, đặc biệt là thời kì Lý, Trần."
+            "citation_quote": "Phật giáo, Đạo giáo có ảnh hưởng mạnh mẽ trong giai đoạn đầu. Tính dân tộc được thể hiện rõ nét, đặc biệt là thời kì Lý, Trần.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21649,7 +22896,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'Từ thế kỉ XV, Nho giáo đã được du nhập vào nước ta'. Nho giáo đã được du nhập vào Việt Nam ngay từ thời Bắc thuộc (đầu Công nguyên); đến thế kỉ XV dưới thời Lê sơ, Nho giáo mới vươn lên giữ địa vị độc tôn, trở thành hệ tư tưởng chính thống.",
             "explanation": "Sai ở cụm từ 'Từ thế kỉ XV, Nho giáo đã được du nhập vào nước ta'. Nho giáo đã được du nhập vào Việt Nam ngay từ thời Bắc thuộc (đầu Công nguyên); đến thế kỉ XV dưới thời Lê sơ, Nho giáo mới vươn lên giữ địa vị độc tôn, trở thành hệ tư tưởng chính thống.",
-            "citation_quote": "Từ thế kỉ XV, Nho giáo dần trở thành hệ tư tưởng chính thống, giáo dục phát triển"
+            "citation_quote": "Từ thế kỉ XV, Nho giáo dần trở thành hệ tư tưởng chính thống, giáo dục phát triển",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21658,7 +22906,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Trong giai đoạn thế kỉ XI – XV, quá trình củng cố và nâng cao vị thế của Nho giáo gắn liền trực tiếp với sự phát triển của hệ thống giáo dục Nho học và việc đưa khoa cử trở thành phương thức tuyển chọn quan lại chủ yếu.",
             "explanation": "Đúng. Trong giai đoạn thế kỉ XI – XV, quá trình củng cố và nâng cao vị thế của Nho giáo gắn liền trực tiếp với sự phát triển của hệ thống giáo dục Nho học và việc đưa khoa cử trở thành phương thức tuyển chọn quan lại chủ yếu.",
-            "citation_quote": "Từ thế kỉ XV, Nho giáo dần trở thành hệ tư tưởng chính thống, giáo dục phát triển, khoa cử từng bước trở thành phương thức tuyển chọn chủ yếu trong quan lại."
+            "citation_quote": "Từ thế kỉ XV, Nho giáo dần trở thành hệ tư tưởng chính thống, giáo dục phát triển, khoa cử từng bước trở thành phương thức tuyển chọn chủ yếu trong quan lại.",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0205",
@@ -21694,7 +22943,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Sau khi lên ngôi, năm 1010 vua Lý Thái Tổ quyết định dời đô từ Hoa Lư (vùng núi đá vôi chật hẹp, hiểm trở ở Ninh Bình) về thành Đại La (trung tâm đồng bằng châu thổ sông Hồng bằng phẳng, rộng lớn).",
             "explanation": "Đúng. Sau khi lên ngôi, năm 1010 vua Lý Thái Tổ quyết định dời đô từ Hoa Lư (vùng núi đá vôi chật hẹp, hiểm trở ở Ninh Bình) về thành Đại La (trung tâm đồng bằng châu thổ sông Hồng bằng phẳng, rộng lớn).",
-            "citation_quote": "chọn thành Đại La – nơi hội tụ đầy đủ mọi điều kiện về kinh tế, chính trị và xã hội làm kinh đô của một quốc gia thống nhất và thịnh vượng."
+            "citation_quote": "chọn thành Đại La – nơi hội tụ đầy đủ mọi điều kiện về kinh tế, chính trị và xã hội làm kinh đô của một quốc gia thống nhất và thịnh vượng.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21703,7 +22953,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở mệnh đề 'vốn là kinh đô của một số triều đại phong kiến độc lập của Việt Nam trước đó'. Trước nhà Lý, các vương triều phong kiến độc lập đóng đô ở Cổ Loa (nhà Ngô) và Hoa Lư (nhà Đinh, Tiền Lê); còn thành Đại La trước năm 1010 vốn là trị sở của chính quyền đô hộ phương Bắc (nhà Đường – Cao Biền).",
             "explanation": "Sai ở mệnh đề 'vốn là kinh đô của một số triều đại phong kiến độc lập của Việt Nam trước đó'. Trước nhà Lý, các vương triều phong kiến độc lập đóng đô ở Cổ Loa (nhà Ngô) và Hoa Lư (nhà Đinh, Tiền Lê); còn thành Đại La trước năm 1010 vốn là trị sở của chính quyền đô hộ phương Bắc (nhà Đường – Cao Biền).",
-            "citation_quote": "chọn thành Đại La – nơi hội tụ đầy đủ mọi điều kiện về kinh tế, chính trị và xã hội làm kinh đô"
+            "citation_quote": "chọn thành Đại La – nơi hội tụ đầy đủ mọi điều kiện về kinh tế, chính trị và xã hội làm kinh đô",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21712,7 +22963,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'chủ yếu xuất phát từ nhu cầu phòng thủ'. Cố đô Hoa Lư mới thiên về phòng thủ quân sự dựa vào địa thế hiểm trở; còn việc Lý Thái Tổ dời đô ra Đại La xuất phát từ tầm nhìn phát triển đất nước phồn vinh, toàn diện lâu dài ('mưu nghiệp lớn, làm kế cho con cháu muôn vạn đời').",
             "explanation": "Sai ở cụm từ 'chủ yếu xuất phát từ nhu cầu phòng thủ'. Cố đô Hoa Lư mới thiên về phòng thủ quân sự dựa vào địa thế hiểm trở; còn việc Lý Thái Tổ dời đô ra Đại La xuất phát từ tầm nhìn phát triển đất nước phồn vinh, toàn diện lâu dài ('mưu nghiệp lớn, làm kế cho con cháu muôn vạn đời').",
-            "citation_quote": "mà để “mưu nghiệp lớn”, “làm kế cho con cháu muôn vạn đời, trên kính mệnh trời, dưới theo ý dân”."
+            "citation_quote": "mà để “mưu nghiệp lớn”, “làm kế cho con cháu muôn vạn đời, trên kính mệnh trời, dưới theo ý dân”.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21721,7 +22973,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Quyết định dời đô ra Đại La (đổi tên thành Thăng Long) năm 1010 của Lý Công Uẩn đã đặt nền móng không gian chính trị - văn hóa trung tâm, mở ra thời kì phát triển rực rỡ của văn minh Đại Việt.",
             "explanation": "Đúng. Quyết định dời đô ra Đại La (đổi tên thành Thăng Long) năm 1010 của Lý Công Uẩn đã đặt nền móng không gian chính trị - văn hóa trung tâm, mở ra thời kì phát triển rực rỡ của văn minh Đại Việt.",
-            "citation_quote": "một tầm nhìn chiến lược vô cùng hệ trọng đối với vận mệnh lâu dài của dân tộc là chọn thành Đại La – nơi hội tụ đầy đủ mọi điều kiện về kinh tế, chính trị và xã hội làm kinh đô của một quốc gia thống nhất và thịnh vượng."
+            "citation_quote": "một tầm nhìn chiến lược vô cùng hệ trọng đối với vận mệnh lâu dài của dân tộc là chọn thành Đại La – nơi hội tụ đầy đủ mọi điều kiện về kinh tế, chính trị và xã hội làm kinh đô của một quốc gia thống nhất và thịnh vượng.",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0206",
@@ -21757,7 +23010,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định bộ Quốc triều hình luật (722 điều) là bộ luật hoàn chỉnh nhất được thực thi từ thời Lê sơ đến Lê Trung hưng và có nhiều điều luật tiến bộ hiếm thấy ở phương Đông đương thời.",
             "explanation": "Đúng. Tư liệu khẳng định bộ Quốc triều hình luật (722 điều) là bộ luật hoàn chỉnh nhất được thực thi từ thời Lê sơ đến Lê Trung hưng và có nhiều điều luật tiến bộ hiếm thấy ở phương Đông đương thời.",
-            "citation_quote": "Bộ Quốc triều hình luật (gồm 722 điều) là bộ luật hoàn chỉnh nhất được thực thi từ thời Lê sơ đến thời Lê Trung hưng. Bộ luật này có những điều luật tiến bộ"
+            "citation_quote": "Bộ Quốc triều hình luật (gồm 722 điều) là bộ luật hoàn chỉnh nhất được thực thi từ thời Lê sơ đến thời Lê Trung hưng. Bộ luật này có những điều luật tiến bộ",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21766,7 +23020,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'là bộ luật thành văn đầu tiên của nước ta'. Bộ luật thành văn đầu tiên của nước ta là bộ 'Hình thư' ban hành năm 1042 dưới thời Lý, không phải bộ 'Quốc triều hình luật' thời Lê sơ.",
             "explanation": "Sai ở cụm từ 'là bộ luật thành văn đầu tiên của nước ta'. Bộ luật thành văn đầu tiên của nước ta là bộ 'Hình thư' ban hành năm 1042 dưới thời Lý, không phải bộ 'Quốc triều hình luật' thời Lê sơ.",
-            "citation_quote": "Bộ Quốc triều hình luật (gồm 722 điều) là bộ luật hoàn chỉnh nhất được thực thi từ thời Lê sơ đến thời Lê Trung hưng."
+            "citation_quote": "Bộ Quốc triều hình luật (gồm 722 điều) là bộ luật hoàn chỉnh nhất được thực thi từ thời Lê sơ đến thời Lê Trung hưng.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21775,7 +23030,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ mở rộng 'và những người yếu thế trong xã hội'. Theo đoạn tư liệu, điểm chung của bốn Điều 388, 391, 374 và 375 chỉ tập trung quy định về phân chia tài sản và thừa kế nhằm bảo vệ quyền lợi của người phụ nữ (con gái, người vợ), không quy định về các nhóm yếu thế khác.",
             "explanation": "Sai ở cụm từ mở rộng 'và những người yếu thế trong xã hội'. Theo đoạn tư liệu, điểm chung của bốn Điều 388, 391, 374 và 375 chỉ tập trung quy định về phân chia tài sản và thừa kế nhằm bảo vệ quyền lợi của người phụ nữ (con gái, người vợ), không quy định về các nhóm yếu thế khác.",
-            "citation_quote": "Tiêu biểu như các điều luật bảo vệ quyền lợi của người phụ nữ: con gái được quyền chia tài sản như con trai (Điều 388); nếu không có con trai thì con gái được quyền thừa kế (Điều 391); chia đôi tài sản cho cả vợ và chồng (Điều 374 và Điều 375)"
+            "citation_quote": "Tiêu biểu như các điều luật bảo vệ quyền lợi của người phụ nữ: con gái được quyền chia tài sản như con trai (Điều 388); nếu không có con trai thì con gái được quyền thừa kế (Điều 391); chia đôi tài sản cho cả vợ và chồng (Điều 374 và Điều 375)",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21784,7 +23040,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do bỏ sót điều kiện pháp lý trong Điều 391. Đoạn tư liệu ghi rõ ở Điều 388 con gái được chia tài sản như con trai, còn về quyền thừa kế (hương hỏa) tại Điều 391 thì chỉ áp dụng với điều kiện 'nếu không có con trai thì con gái được quyền thừa kế', chứ không phải con gái đương nhiên có quyền thừa kế cùng với con trai.",
             "explanation": "Sai do bỏ sót điều kiện pháp lý trong Điều 391. Đoạn tư liệu ghi rõ ở Điều 388 con gái được chia tài sản như con trai, còn về quyền thừa kế (hương hỏa) tại Điều 391 thì chỉ áp dụng với điều kiện 'nếu không có con trai thì con gái được quyền thừa kế', chứ không phải con gái đương nhiên có quyền thừa kế cùng với con trai.",
-            "citation_quote": "con gái được quyền chia tài sản như con trai (Điều 388); nếu không có con trai thì con gái được quyền thừa kế (Điều 391)"
+            "citation_quote": "con gái được quyền chia tài sản như con trai (Điều 388); nếu không có con trai thì con gái được quyền thừa kế (Điều 391)",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0207",
@@ -21820,7 +23077,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Nghề làm gốm vốn là nghề thủ công truyền thống lâu đời của người Việt cổ (từ thời tiền sử, Văn Lang – Âu Lạc), sang thời kì Đại Việt tiếp tục được kế thừa và phát triển đạt trình độ cao, vươn ra thị trường quốc tế.",
             "explanation": "Đúng. Nghề làm gốm vốn là nghề thủ công truyền thống lâu đời của người Việt cổ (từ thời tiền sử, Văn Lang – Âu Lạc), sang thời kì Đại Việt tiếp tục được kế thừa và phát triển đạt trình độ cao, vươn ra thị trường quốc tế.",
-            "citation_quote": "Các sản phẩm gốm sứ Đại Việt được xuất khẩu ra thị trường thế giới từ sớm."
+            "citation_quote": "Các sản phẩm gốm sứ Đại Việt được xuất khẩu ra thị trường thế giới từ sớm.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21829,7 +23087,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Việc xuất khẩu hàng triệu sản phẩm gốm sứ sang Nhật Bản, Đông Nam Á, Nam Á và châu Âu cho thấy gốm sứ Đại Việt không chỉ phục vụ tiêu dùng trong nước mà còn là mặt hàng ngoại thương quan trọng.",
             "explanation": "Đúng. Việc xuất khẩu hàng triệu sản phẩm gốm sứ sang Nhật Bản, Đông Nam Á, Nam Á và châu Âu cho thấy gốm sứ Đại Việt không chỉ phục vụ tiêu dùng trong nước mà còn là mặt hàng ngoại thương quan trọng.",
-            "citation_quote": "Các sản phẩm gốm sứ Đại Việt được xuất khẩu ra thị trường thế giới từ sớm... khu vực phía Bắc Đại Việt đã xuất khẩu sang thị trường Đông Nam Á gần hai triệu đồ gốm"
+            "citation_quote": "Các sản phẩm gốm sứ Đại Việt được xuất khẩu ra thị trường thế giới từ sớm... khu vực phía Bắc Đại Việt đã xuất khẩu sang thị trường Đông Nam Á gần hai triệu đồ gốm",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21838,7 +23097,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định gốm Chu Đậu thời Trần – Lê – Mạc đã được phát hiện tại nhiều nước ở Đông Nam Á, Nam Á (châu Á) và châu Âu.",
             "explanation": "Đúng. Tư liệu khẳng định gốm Chu Đậu thời Trần – Lê – Mạc đã được phát hiện tại nhiều nước ở Đông Nam Á, Nam Á (châu Á) và châu Âu.",
-            "citation_quote": "Tại các nước ở khu vực Đông Nam Á, Nam Á và châu Âu đã phát hiện nhiều gốm Chu Đậu thời Trần – Lê – Mạc."
+            "citation_quote": "Tại các nước ở khu vực Đông Nam Á, Nam Á và châu Âu đã phát hiện nhiều gốm Chu Đậu thời Trần – Lê – Mạc.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21847,7 +23107,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở lượng từ phóng đại 'chiếm lĩnh hầu hết thị phần'. Theo số liệu của Công ti Đông Ấn Hà Lan (VOC) trong đoạn tư liệu, giai đoạn 1663 – 1681 (thế kỉ XVII) gốm sứ phía Bắc Đại Việt chiếm khoảng 30% thị phần ở Đông Nam Á, không phải 'hầu hết' thị phần.",
             "explanation": "Sai ở lượng từ phóng đại 'chiếm lĩnh hầu hết thị phần'. Theo số liệu của Công ti Đông Ấn Hà Lan (VOC) trong đoạn tư liệu, giai đoạn 1663 – 1681 (thế kỉ XVII) gốm sứ phía Bắc Đại Việt chiếm khoảng 30% thị phần ở Đông Nam Á, không phải 'hầu hết' thị phần.",
-            "citation_quote": "thời kì 1663 – 1681, khu vực phía Bắc Đại Việt đã xuất khẩu sang thị trường Đông Nam Á gần hai triệu đồ gốm, chiếm khoảng 30% thị phần của cả khu vực."
+            "citation_quote": "thời kì 1663 – 1681, khu vực phía Bắc Đại Việt đã xuất khẩu sang thị trường Đông Nam Á gần hai triệu đồ gốm, chiếm khoảng 30% thị phần của cả khu vực.",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0208",
@@ -21883,7 +23144,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định văn minh Đại Việt đánh dấu sự phục hưng mạnh mẽ sau hơn một nghìn năm Bắc thuộc, thể hiện sức sống bền bỉ và sự kế thừa, phát huy nền văn minh Văn Lang – Âu Lạc.",
             "explanation": "Đúng. Tư liệu khẳng định văn minh Đại Việt đánh dấu sự phục hưng mạnh mẽ sau hơn một nghìn năm Bắc thuộc, thể hiện sức sống bền bỉ và sự kế thừa, phát huy nền văn minh Văn Lang – Âu Lạc.",
-            "citation_quote": "Văn minh Đại Việt đánh dấu sự phục hưng mạnh mẽ của lịch sử dân tộc sau hơn một nghìn năm bị giặc xâm lược phương Bắc đô hộ, thể hiện sức sống bền bỉ của nền văn minh Văn Lang – Âu Lạc"
+            "citation_quote": "Văn minh Đại Việt đánh dấu sự phục hưng mạnh mẽ của lịch sử dân tộc sau hơn một nghìn năm bị giặc xâm lược phương Bắc đô hộ, thể hiện sức sống bền bỉ của nền văn minh Văn Lang – Âu Lạc",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21892,7 +23154,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'trên tất cả mọi mặt, đặc biệt là lĩnh vực khoa học – kĩ thuật'. Do hạn chế của phương thức sản xuất phong kiến nông nghiệp và giáo dục Nho học thiên về kinh sử, lĩnh vực khoa học – kĩ thuật của văn minh Đại Việt tuy có một số thành tựu nhưng nhìn chung chưa phát triển mạnh, không phải là lĩnh vực nổi bật nhất.",
             "explanation": "Sai ở cụm từ 'trên tất cả mọi mặt, đặc biệt là lĩnh vực khoa học – kĩ thuật'. Do hạn chế của phương thức sản xuất phong kiến nông nghiệp và giáo dục Nho học thiên về kinh sử, lĩnh vực khoa học – kĩ thuật của văn minh Đại Việt tuy có một số thành tựu nhưng nhìn chung chưa phát triển mạnh, không phải là lĩnh vực nổi bật nhất.",
-            "citation_quote": "Văn minh Đại Việt với những thành tựu rực rỡ phản ánh bước phát triển vượt bậc của dân tộc trên các lĩnh vực: chính trị, kinh tế, văn hóa"
+            "citation_quote": "Văn minh Đại Việt với những thành tựu rực rỡ phản ánh bước phát triển vượt bậc của dân tộc trên các lĩnh vực: chính trị, kinh tế, văn hóa",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21901,7 +23164,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu chỉ rõ những thành tựu rực rỡ của văn minh Đại Việt đã tạo tiền đề và sức mạnh nội lực để đất nước vượt qua các thử thách tự nhiên và chiến thắng nạn ngoại xâm.",
             "explanation": "Đúng. Tư liệu chỉ rõ những thành tựu rực rỡ của văn minh Đại Việt đã tạo tiền đề và sức mạnh nội lực để đất nước vượt qua các thử thách tự nhiên và chiến thắng nạn ngoại xâm.",
-            "citation_quote": "tạo tiền đề để đất nước vượt qua mọi thử thách khắc nghiệt của tự nhiên và nạn xâm lăng từ bên ngoài."
+            "citation_quote": "tạo tiền đề để đất nước vượt qua mọi thử thách khắc nghiệt của tự nhiên và nạn xâm lăng từ bên ngoài.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21910,7 +23174,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ tuyệt đối hóa vai trò 'có ý nghĩa quyết định'. Theo đoạn tư liệu, văn minh Đại Việt là 'một nguồn lực văn hóa, sức mạnh nội sinh' góp phần quan trọng vào công cuộc hội nhập và phát triển hiện nay, chứ không phải nhân tố giữ vai trò quyết định duy nhất.",
             "explanation": "Sai ở cụm từ tuyệt đối hóa vai trò 'có ý nghĩa quyết định'. Theo đoạn tư liệu, văn minh Đại Việt là 'một nguồn lực văn hóa, sức mạnh nội sinh' góp phần quan trọng vào công cuộc hội nhập và phát triển hiện nay, chứ không phải nhân tố giữ vai trò quyết định duy nhất.",
-            "citation_quote": "Văn minh Đại Việt với những giá trị to lớn là một nguồn lực văn hóa, sức mạnh nội sinh của dân tộc Việt Nam trong kỉ nguyên hội nhập và phát triển hiện nay"
+            "citation_quote": "Văn minh Đại Việt với những giá trị to lớn là một nguồn lực văn hóa, sức mạnh nội sinh của dân tộc Việt Nam trong kỉ nguyên hội nhập và phát triển hiện nay",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0209",
@@ -21946,7 +23211,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu trực tiếp đúc kết hai đặc trưng bao trùm của văn hóa Đại Việt thời Lý – Trần – Hồ là 'mang tính dân tộc sâu sắc' và 'mang đậm tính dân gian'.",
             "explanation": "Đúng. Đoạn tư liệu trực tiếp đúc kết hai đặc trưng bao trùm của văn hóa Đại Việt thời Lý – Trần – Hồ là 'mang tính dân tộc sâu sắc' và 'mang đậm tính dân gian'.",
-            "citation_quote": "Văn hóa Đại Việt thời Lý – Trần – Hồ, vì thế, đã mang tính dân tộc sâu sắc... Văn hóa Đại Việt thời Lý – Trần – Hồ đã mang đậm tính dân gian"
+            "citation_quote": "Văn hóa Đại Việt thời Lý – Trần – Hồ, vì thế, đã mang tính dân tộc sâu sắc... Văn hóa Đại Việt thời Lý – Trần – Hồ đã mang đậm tính dân gian",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21955,7 +23221,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu nêu rõ sự cân bằng, hỗn dung hài hòa 'giữa Phật – Đạo và Nho', phản ánh đặc điểm 'Tam giáo đồng nguyên' trong đời sống tư tưởng, tôn giáo thời Lý – Trần.",
             "explanation": "Đúng. Tư liệu nêu rõ sự cân bằng, hỗn dung hài hòa 'giữa Phật – Đạo và Nho', phản ánh đặc điểm 'Tam giáo đồng nguyên' trong đời sống tư tưởng, tôn giáo thời Lý – Trần.",
-            "citation_quote": "văn hóa Lý – Trần – Hồ là sự hỗn dung của dòng văn hóa dân gian vói dòng văn hóa cung đình, giữa những yếu tố bình dân với những yếu tố bác học, giữa Phật – Đạo và Nho."
+            "citation_quote": "văn hóa Lý – Trần – Hồ là sự hỗn dung của dòng văn hóa dân gian vói dòng văn hóa cung đình, giữa những yếu tố bình dân với những yếu tố bác học, giữa Phật – Đạo và Nho.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21964,7 +23231,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở lượng từ tuyệt đối 'hoàn toàn dựa trên cơ sở khôi phục...'. Theo đoạn tư liệu, văn hóa Lý – Trần – Hồ phát triển thịnh đạt nhờ kết hợp cả hai mặt: chủ động khôi phục yếu tố văn hóa Việt cổ và đồng thời cải biến, tích hợp các yếu tố văn hóa ngoại sinh.",
             "explanation": "Sai ở lượng từ tuyệt đối 'hoàn toàn dựa trên cơ sở khôi phục...'. Theo đoạn tư liệu, văn hóa Lý – Trần – Hồ phát triển thịnh đạt nhờ kết hợp cả hai mặt: chủ động khôi phục yếu tố văn hóa Việt cổ và đồng thời cải biến, tích hợp các yếu tố văn hóa ngoại sinh.",
-            "citation_quote": "Văn hóa Lý – Trần – Hồ đã chủ động khôi phục lại những yếu tố văn hóa Việt cổ, đồng thời cải biến tích hợp những yếu tố văn hóa ngoại sinh, tạo nên một phong cách riêng cho mình."
+            "citation_quote": "Văn hóa Lý – Trần – Hồ đã chủ động khôi phục lại những yếu tố văn hóa Việt cổ, đồng thời cải biến tích hợp những yếu tố văn hóa ngoại sinh, tạo nên một phong cách riêng cho mình.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21973,7 +23241,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định có sự hỗn dung giữa văn hóa dân gian với văn hóa cung đình, song gam màu nổi bật là 'sự ưu trội của dòng văn hóa dân gian, đan xen vào sinh hoạt văn hóa cung đình'.",
             "explanation": "Đúng. Tư liệu khẳng định có sự hỗn dung giữa văn hóa dân gian với văn hóa cung đình, song gam màu nổi bật là 'sự ưu trội của dòng văn hóa dân gian, đan xen vào sinh hoạt văn hóa cung đình'.",
-            "citation_quote": "Gam màu nổi bật của văn hóa thời kì này là sự ưu trội của dòng văn hóa dân gian, đan xen vào sinh hoạt văn hóa cung đình"
+            "citation_quote": "Gam màu nổi bật của văn hóa thời kì này là sự ưu trội của dòng văn hóa dân gian, đan xen vào sinh hoạt văn hóa cung đình",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0210",
@@ -22009,7 +23278,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do thu hẹp nội dung và niên đại ('kĩ thuật xây dựng... dưới thời kì nhà Lý'). Đoạn tư liệu phản ánh thành tựu nghệ thuật kiến trúc cung đình (gồm quy hoạch cung điện và vật liệu điêu khắc trang trí) tại kinh thành Thăng Long xuyên suốt nhiều triều đại (bắt đầu từ thời Lý chứ không chỉ riêng thời Lý).",
             "explanation": "Sai do thu hẹp nội dung và niên đại ('kĩ thuật xây dựng... dưới thời kì nhà Lý'). Đoạn tư liệu phản ánh thành tựu nghệ thuật kiến trúc cung đình (gồm quy hoạch cung điện và vật liệu điêu khắc trang trí) tại kinh thành Thăng Long xuyên suốt nhiều triều đại (bắt đầu từ thời Lý chứ không chỉ riêng thời Lý).",
-            "citation_quote": "Các kiến trúc cung đình tập trung ở kinh thành Thăng Long, nhất là trong Cấm Thành. Từ thời nhà Lý, nhiều cung điện, trung tâm là điện Càn Nguyên, đã được xây dựng."
+            "citation_quote": "Các kiến trúc cung đình tập trung ở kinh thành Thăng Long, nhất là trong Cấm Thành. Từ thời nhà Lý, nhiều cung điện, trung tâm là điện Càn Nguyên, đã được xây dựng.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -22018,7 +23288,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định các kiến trúc cung đình tập trung ở kinh thành Thăng Long; đây là công trình tiêu biểu hàng đầu thuộc dòng kiến trúc cung đình của văn minh Đại Việt.",
             "explanation": "Đúng. Tư liệu khẳng định các kiến trúc cung đình tập trung ở kinh thành Thăng Long; đây là công trình tiêu biểu hàng đầu thuộc dòng kiến trúc cung đình của văn minh Đại Việt.",
-            "citation_quote": "Các kiến trúc cung đình tập trung ở kinh thành Thăng Long, nhất là trong Cấm Thành."
+            "citation_quote": "Các kiến trúc cung đình tập trung ở kinh thành Thăng Long, nhất là trong Cấm Thành.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -22027,7 +23298,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở lượng từ tuyệt đối 'chỉ có thể'. Ngoài các di tích, di vật khảo cổ phát lộ tại Hoàng thành Thăng Long, lịch sử phát triển của kinh thành Thăng Long còn được phục dựng qua các nguồn sử liệu thành văn (chính sử, địa chí, văn bia) và bản đồ cổ (như Bản đồ Hồng Đức).",
             "explanation": "Sai ở lượng từ tuyệt đối 'chỉ có thể'. Ngoài các di tích, di vật khảo cổ phát lộ tại Hoàng thành Thăng Long, lịch sử phát triển của kinh thành Thăng Long còn được phục dựng qua các nguồn sử liệu thành văn (chính sử, địa chí, văn bia) và bản đồ cổ (như Bản đồ Hồng Đức).",
-            "citation_quote": "Tại Di tích Hoàng thành Thăng Long (phát lộ năm 2003 – 2004), đã tìm thấy di tích cung điện, các móng trụ, giếng nước"
+            "citation_quote": "Tại Di tích Hoàng thành Thăng Long (phát lộ năm 2003 – 2004), đã tìm thấy di tích cung điện, các móng trụ, giếng nước",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -22036,7 +23308,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu ghi rõ ngay từ thời nhà Lý, nhiều cung điện trong kinh thành Thăng Long đã được xây dựng với trung tâm là điện Càn Nguyên.",
             "explanation": "Đúng. Tư liệu ghi rõ ngay từ thời nhà Lý, nhiều cung điện trong kinh thành Thăng Long đã được xây dựng với trung tâm là điện Càn Nguyên.",
-            "citation_quote": "Từ thời nhà Lý, nhiều cung điện, trung tâm là điện Càn Nguyên, đã được xây dựng."
+            "citation_quote": "Từ thời nhà Lý, nhiều cung điện, trung tâm là điện Càn Nguyên, đã được xây dựng.",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0211",
@@ -22072,7 +23345,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'thành tựu của văn minh Đại Việt... trên một số lĩnh vực chính trị, văn hóa, giáo dục'. Đoạn tư liệu tập trung phân tích đặc điểm hoàn chỉnh của thiết chế nhà nước chuyên chế quan liêu và địa vị độc tôn của hệ tư tưởng Nho giáo thời Lê sơ (kèm cả hạn chế quan liêu xa rời quần chúng làng xã), không trình bày các thành tựu văn hóa, giáo dục.",
             "explanation": "Sai ở cụm từ 'thành tựu của văn minh Đại Việt... trên một số lĩnh vực chính trị, văn hóa, giáo dục'. Đoạn tư liệu tập trung phân tích đặc điểm hoàn chỉnh của thiết chế nhà nước chuyên chế quan liêu và địa vị độc tôn của hệ tư tưởng Nho giáo thời Lê sơ (kèm cả hạn chế quan liêu xa rời quần chúng làng xã), không trình bày các thành tựu văn hóa, giáo dục.",
-            "citation_quote": "Ở đây, một nhà nước chuyên chế toàn năng, can thiệp vào mọi mặt đời sống xã hội, đã được xác lập... Thiết chế - hệ tư tưởng phong kiến đến giai đoạn này, đã được hoàn chỉnh"
+            "citation_quote": "Ở đây, một nhà nước chuyên chế toàn năng, can thiệp vào mọi mặt đời sống xã hội, đã được xác lập... Thiết chế - hệ tư tưởng phong kiến đến giai đoạn này, đã được hoàn chỉnh",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -22081,7 +23355,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu chỉ rõ thiết chế và ý thức hệ phong kiến mà nhà Minh áp đặt trong hai thập kỉ thuộc Minh đã để lại những hệ quả sâu sắc đối với quá trình xác lập thiết chế chính trị thời Lê sơ.",
             "explanation": "Đúng. Tư liệu chỉ rõ thiết chế và ý thức hệ phong kiến mà nhà Minh áp đặt trong hai thập kỉ thuộc Minh đã để lại những hệ quả sâu sắc đối với quá trình xác lập thiết chế chính trị thời Lê sơ.",
-            "citation_quote": "Thiết chế - ý thức hệ phong kiến mà nhà Minh áp đặt trong hai thập kỉ thuộc Minh đã để lại những hệ quả sâu sắc"
+            "citation_quote": "Thiết chế - ý thức hệ phong kiến mà nhà Minh áp đặt trong hai thập kỉ thuộc Minh đã để lại những hệ quả sâu sắc",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -22090,7 +23365,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Dưới thời Lê sơ (thế kỉ XV), Nho giáo chính thức được nâng lên địa vị độc tôn, trở thành hệ tư tưởng chính thống của nhà nước phong kiến.",
             "explanation": "Đúng. Dưới thời Lê sơ (thế kỉ XV), Nho giáo chính thức được nâng lên địa vị độc tôn, trở thành hệ tư tưởng chính thống của nhà nước phong kiến.",
-            "citation_quote": "Trên danh nghĩa, Nho giáo được coi như một hệ tư tưởng phong kiến chính thống độc tôn."
+            "citation_quote": "Trên danh nghĩa, Nho giáo được coi như một hệ tư tưởng phong kiến chính thống độc tôn.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -22099,7 +23375,8 @@ window.GRADE10_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu nhấn mạnh dưới thời Lê sơ, một nhà nước chuyên chế toàn năng đã được xác lập và đẳng cấp quan liêu tuyển lựa qua khoa cử trở thành lực lượng thống trị.",
             "explanation": "Đúng. Tư liệu nhấn mạnh dưới thời Lê sơ, một nhà nước chuyên chế toàn năng đã được xác lập và đẳng cấp quan liêu tuyển lựa qua khoa cử trở thành lực lượng thống trị.",
-            "citation_quote": "Ở đây, một nhà nước chuyên chế toàn năng, can thiệp vào mọi mặt đời sống xã hội, đã được xác lập. Đẳng cấp quan liêu được tuyển lựa qua khoa cử, đã trở thành lực lượng thống trị"
+            "citation_quote": "Ở đây, một nhà nước chuyên chế toàn năng, can thiệp vào mọi mặt đời sống xã hội, đã được xác lập. Đẳng cấp quan liêu được tuyển lựa qua khoa cử, đã trở thành lực lượng thống trị",
+            "key": "d"
           }
         ],
         "question_id": "ex_fddcbf507a_q0212",
@@ -22125,5 +23402,5792 @@ window.GRADE10_ARCHIVE_EXAMS = [
         "isVerifiedFromKhoTaiLieu": true
       }
     ]
+  },
+  {
+    "id": "de-10-chu-de-01-de-02",
+    "examGroup": "topic-lesson",
+    "title": "Lịch sử 10 · Chủ đề 1: Lịch sử & Sử học (Đề Chuẩn Hóa 28 Câu — Đề 02)",
+    "category": "g10-chu-de-01",
+    "badge": "Đề Chuyên Đề Giải Chi Tiết · Khối 10 (28 câu)",
+    "book": "3 Bộ Sách GDPT 2018 · Lịch sử 10",
+    "level": "Đã kiểm định đáp án & dẫn chứng SGK",
+    "time": 2700,
+    "topic": "Lịch sử 10 · Chủ đề 1: Lịch sử & Sử học (Đề Chuẩn Hóa 28 Câu — Đề 02)",
+    "desc": "Bộ đề 28 câu chuẩn cấu trúc (24 ABCD + 4 chùm Đúng/Sai) giải chi tiết 4 lớp và trích dẫn dẫn chứng xác thực.",
+    "grade": 10,
+    "difficulty": "easy",
+    "isVerifiedFromKhoTaiLieu": true,
+    "isCuratedSolvedExam": true,
+    "part1": [
+      {
+        "question_id": "ex_72f2cd15b1_q0006",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 6,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây phản ánh đúng lịch sử được con người nhận thức?",
+        "stem": "Nội dung nào sau đây phản ánh đúng lịch sử được con người nhận thức?",
+        "options": [
+          "Những suy nghĩ và hiểu biết của con người về quá khứ.",
+          "Những tưởng tượng của con người về xã hội tương lai",
+          "Những hiện vật, di tích lịch sử được con người phát hiện",
+          "Những sự kiện xảy ra trong quá khứ, tồn tại khách quan."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Những suy nghĩ và hiểu biết của con người về quá khứ."
+          },
+          {
+            "key": "B",
+            "text": "Những tưởng tượng của con người về xã hội tương lai"
+          },
+          {
+            "key": "C",
+            "text": "Những hiện vật, di tích lịch sử được con người phát hiện"
+          },
+          {
+            "key": "D",
+            "text": "Những sự kiện xảy ra trong quá khứ, tồn tại khách quan."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Theo sách giáo khoa Lịch sử 10, 'lịch sử được con người nhận thức' (hay nhận thức lịch sử) là tất cả những hiểu biết, suy nghĩ, hình dung, đánh giá và trình bày của con người về hiện thực lịch sử đã diễn ra trong quá khứ. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Theo sách giáo khoa Lịch sử 10, 'lịch sử được con người nhận thức' (hay nhận thức lịch sử) là tất cả những hiểu biết, suy nghĩ, hình dung, đánh giá và trình bày của con người về hiện thực lịch sử đã diễn ra trong quá khứ. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Lịch sử được con người nhận thức (nhận thức lịch sử) chính là toàn bộ những suy nghĩ, hình dung, hiểu biết và trình bày của con người về quá khứ đã diễn ra.",
+          "B": "Sai. Tưởng tượng về xã hội tương lai là viễn tưởng / dự báo, không phải nhận thức lịch sử về quá khứ.",
+          "C": "Sai. Hiện vật, di tích lịch sử là nguồn sử liệu (dấu tích vật chất của quá khứ để lại) giúp con người nghiên cứu, không đồng nhất với bản thân nhận thức lịch sử.",
+          "D": "Sai. Những sự kiện xảy ra trong quá khứ, tồn tại khách quan là hiện thực lịch sử."
+        },
+        "visual_summary_md": "`Hiện thực lịch sử (Quá khứ khách quan)` -> *[Qua lăng kính nghiên cứu, tư liệu]* -> **`Lịch sử được con người nhận thức (Suy nghĩ & hiểu biết về quá khứ)`**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 (3 bộ SGK Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Chủ đề 1",
+            "verbatim_quote": "Nhận thức lịch sử (Lịch sử được con người nhận thức): Là những hiểu biết, suy nghĩ, hình dung và trình bày của con người về hiện thực lịch sử...",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "57acfe947245492e5b3e958f20b6b6d498eb48ae68afaa6980902acd999a4c74",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Những suy nghĩ và hiểu biết của con người về quá khứ.",
+          "Những tưởng tượng của con người về xã hội tương lai",
+          "Những hiện vật, di tích lịch sử được con người phát hiện",
+          "Những sự kiện xảy ra trong quá khứ, tồn tại khách quan."
+        ]
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0016",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 16,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây không phải là chức năng của Sử học?",
+        "stem": "Nội dung nào sau đây không phải là chức năng của Sử học?",
+        "options": [
+          "Khôi phục các sự kiện lịch sử diễn ra trong quá khứ",
+          "Rút ra bản chất và các quy luật vận động của lịch sử",
+          "Giáo dục tình yêu thiên nhiên và bảo vệ môi trường",
+          "Rút ra những bài học kinh nghiệm cho cuộc sống hiện tại"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Khôi phục các sự kiện lịch sử diễn ra trong quá khứ"
+          },
+          {
+            "key": "B",
+            "text": "Rút ra bản chất và các quy luật vận động của lịch sử"
+          },
+          {
+            "key": "C",
+            "text": "Giáo dục tình yêu thiên nhiên và bảo vệ môi trường"
+          },
+          {
+            "key": "D",
+            "text": "Rút ra những bài học kinh nghiệm cho cuộc sống hiện tại"
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Sử học có hai chức năng cơ bản: (1) Chức năng khoa học gồm khôi phục hiện thực lịch sử chính xác, khách quan và rút ra bản chất, quy luật vận động của lịch sử (phương án A, B); (2) Chức năng xã hội gồm giáo dục tư tưởng, tình cảm, đạo đức, truyền thống dân tộc và rút ra bài học kinh nghiệm cho cuộc sống hiện tại (phương án D). Do đó, 'giáo dục tình yêu thiên nhiên và bảo vệ môi trường' không phải là chức năng cơ bản của Sử học. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Sử học có hai chức năng cơ bản: (1) Chức năng khoa học gồm khôi phục hiện thực lịch sử chính xác, khách quan và rút ra bản chất, quy luật vận động của lịch sử (phương án A, B); (2) Chức năng xã hội gồm giáo dục tư tưởng, tình cảm, đạo đức, truyền thống dân tộc và rút ra bài học kinh nghiệm cho cuộc sống hiện tại (phương án D). Do đó, 'giáo dục tình yêu thiên nhiên và bảo vệ môi trường' không phải là chức năng cơ bản của Sử học. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai vì khôi phục các sự kiện lịch sử diễn ra trong quá khứ thuộc chức năng khoa học của Sử học.",
+          "B": "Sai vì rút ra bản chất và quy luật vận động của lịch sử thuộc chức năng khoa học của Sử học.",
+          "C": "Đúng (theo câu hỏi phủ định). 'Giáo dục tình yêu thiên nhiên và bảo vệ môi trường' là mục tiêu trọng tâm của Sinh thái học / Giáo dục môi trường, không phải chức năng cơ bản đặc thù của Sử học.",
+          "D": "Sai vì rút ra bài học kinh nghiệm từ quá khứ phục vụ cuộc sống hiện tại thuộc chức năng xã hội của Sử học."
+        },
+        "visual_summary_md": "**2 Chức năng cơ bản của Sử học:**\n- **Chức năng khoa học:** Khôi phục sự kiện quá khứ (A) + Rút ra bản chất, quy luật lịch sử (B).\n- **Chức năng xã hội:** Giáo dục tư tưởng, yêu nước + Rút bài học cho hiện tại (D).\n=> **Loại C:** Giáo dục tình yêu thiên nhiên & bảo vệ môi trường.",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 (3 bộ SGK Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Chủ đề 1",
+            "verbatim_quote": "Chức năng của Sử học: Gồm chức năng khoa học (khôi phục hiện thực lịch sử thật chính xác, khách quan và phát hiện quy luật vận động của lịch sử) và chức năng xã hội (giáo dục tư tưởng, tình cảm, đạo đức, lòng yêu nước và rút ra bài học kinh nghiệm phục vụ cuộc sống hiện tại).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "92abb9c27e76e2256d6a2822a2b70efd885ebbcc4ce5aebddd58070e53fcd5d9",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Khôi phục các sự kiện lịch sử diễn ra trong quá khứ",
+          "Rút ra bản chất và các quy luật vận động của lịch sử",
+          "Giáo dục tình yêu thiên nhiên và bảo vệ môi trường",
+          "Rút ra những bài học kinh nghiệm cho cuộc sống hiện tại"
+        ]
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0038",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 38,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Cần học tập lịch sử suốt đời vì tri thức lịch sử",
+        "stem": "Cần học tập lịch sử suốt đời vì tri thức lịch sử",
+        "options": [
+          "liên quan và ảnh hưởng quyết định đến tất cả mọi sự vật, hiện tượng.",
+          "chưa hoàn toàn chính xác, cần sửa đổi và bổ sung thường xuyên.",
+          "rất rộng lớn và đa dạng, lại biến đổi và phát triển không ngừng",
+          "giúp cá nhân hội nhập nhanh chóng vào cuộc sống hiện đại"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "liên quan và ảnh hưởng quyết định đến tất cả mọi sự vật, hiện tượng."
+          },
+          {
+            "key": "B",
+            "text": "chưa hoàn toàn chính xác, cần sửa đổi và bổ sung thường xuyên."
+          },
+          {
+            "key": "C",
+            "text": "rất rộng lớn và đa dạng, lại biến đổi và phát triển không ngừng"
+          },
+          {
+            "key": "D",
+            "text": "giúp cá nhân hội nhập nhanh chóng vào cuộc sống hiện đại"
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Con người cần học tập và khám phá lịch sử suốt đời bởi kho tàng tri thức lịch sử về quá khứ nhân loại vốn rất rộng lớn, phong phú và đa dạng; mặt khác, nhận thức về lịch sử luôn biến đổi và phát triển không ngừng cùng với sự xuất hiện của các nguồn tư liệu mới, phát hiện khảo cổ mới và góc tiếp cận mới. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Con người cần học tập và khám phá lịch sử suốt đời bởi kho tàng tri thức lịch sử về quá khứ nhân loại vốn rất rộng lớn, phong phú và đa dạng; mặt khác, nhận thức về lịch sử luôn biến đổi và phát triển không ngừng cùng với sự xuất hiện của các nguồn tư liệu mới, phát hiện khảo cổ mới và góc tiếp cận mới. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. Từ ngữ 'ảnh hưởng quyết định đến tất cả mọi sự vật, hiện tượng' mang tính tuyệt đối hóa sai lầm (nhiều hiện tượng tự nhiên vận động theo quy luật vật lý, sinh học riêng).",
+          "B": "Sai. Nhiều tri thức lịch sử cơ bản đã được xác minh chính xác; việc cập nhật là để mở rộng nhận thức sâu sắc hơn chứ không phải phủ nhận tính chính xác khoa học của tri thức lịch sử.",
+          "C": "Đúng. Tri thức lịch sử rất rộng lớn, đa dạng và luôn được bổ sung, phát triển không ngừng nên không thể chỉ học trong một giai đoạn ngắn mà cần học tập suốt đời.",
+          "D": "Sai. Hỗ trợ hội nhập là một tác dụng thực tiễn của tri thức lịch sử, không phải đặc điểm bản chất của tri thức lịch sử giải thích vì sao phải học suốt đời."
+        },
+        "visual_summary_md": "`Tri thức lịch sử rất rộng lớn, đa dạng` + `Biến đổi, bổ sung và phát triển không ngừng (tư liệu mới, góc nhìn mới)` => **Cần học tập lịch sử suốt đời**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 1: Lịch sử và Sử học",
+            "verbatim_quote": "Nhận thức lịch sử (Lịch sử được con người nhận thức): Là những hiểu biết, suy nghĩ, hình dung và trình bày của con người về hiện thực lịch sử; xuất hiện sau hiện thực lịch sử, vừa có tính khách quan vừa mang tính chủ quan, rất đa dạng và có thể thay đổi, bổ sung theo thời gian khi có thêm tư liệu mới, phương pháp mới hoặc góc tiếp cận mới.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 10, bộ Kết nối tri thức với cuộc sống — Bài 2: Tri thức lịch sử và cuộc sống",
+            "verbatim_quote": "Tri thức lịch sử rất rộng lớn và đa dạng. Những tri thức lịch sử ở nhà trường chỉ là một phần nhỏ trong kho tàng tri thức lịch sử của quốc gia, nhân loại. Mặt khác, tri thức lịch sử có sự biến đổi và phát triển không ngừng.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "8da384798c289279f5fd5334cd1f257a3635e1ee8897d3246e7b877299d194df",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "liên quan và ảnh hưởng quyết định đến tất cả mọi sự vật, hiện tượng.",
+          "chưa hoàn toàn chính xác, cần sửa đổi và bổ sung thường xuyên.",
+          "rất rộng lớn và đa dạng, lại biến đổi và phát triển không ngừng",
+          "giúp cá nhân hội nhập nhanh chóng vào cuộc sống hiện đại"
+        ]
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0035",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 35,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây không phải là hình thức để học tập, khám phá lịch sử?",
+        "stem": "Nội dung nào sau đây không phải là hình thức để học tập, khám phá lịch sử?",
+        "options": [
+          "Tham quan các bảo tàng",
+          "Xem các phim lịch sử",
+          "Khám phá các đại dương",
+          "Tham quan khu lưu niệm"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Tham quan các bảo tàng"
+          },
+          {
+            "key": "B",
+            "text": "Xem các phim lịch sử"
+          },
+          {
+            "key": "C",
+            "text": "Khám phá các đại dương"
+          },
+          {
+            "key": "D",
+            "text": "Tham quan khu lưu niệm"
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Con người có thể học tập và khám phá lịch sử suốt đời qua nhiều hình thức phong phú trong và ngoài nhà trường như đọc sách báo, tham quan bảo tàng, di tích lịch sử, khu lưu niệm, xem phim tài liệu hoặc điện ảnh lịch sử, trải nghiệm thực tế ảo... Trong khi đó, khám phá các đại dương là hoạt động nghiên cứu địa lý tự nhiên và hải dương học, không phải hình thức học tập lịch sử xã hội loài người. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Con người có thể học tập và khám phá lịch sử suốt đời qua nhiều hình thức phong phú trong và ngoài nhà trường như đọc sách báo, tham quan bảo tàng, di tích lịch sử, khu lưu niệm, xem phim tài liệu hoặc điện ảnh lịch sử, trải nghiệm thực tế ảo... Trong khi đó, khám phá các đại dương là hoạt động nghiên cứu địa lý tự nhiên và hải dương học, không phải hình thức học tập lịch sử xã hội loài người. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai (vì là hình thức học lịch sử). Bảo tàng lưu giữ và trưng bày hệ thống hiện vật gốc trực quan giúp người học khám phá lịch sử sinh động.",
+          "B": "Sai (vì là hình thức học lịch sử). Xem phim tài liệu và phim lịch sử giúp tái hiện bối cảnh, nhân vật, sự kiện quá khứ giàu cảm xúc.",
+          "C": "Đúng (vì không phải hình thức học lịch sử). Khám phá các đại dương thuộc lĩnh vực thám hiểm tự nhiên, hải dương học và sinh thái biển.",
+          "D": "Sai (vì là hình thức học lịch sử). Tham quan khu lưu niệm danh nhân, di tích cách mạng là hình thức học tập lịch sử thực địa hiệu quả."
+        },
+        "visual_summary_md": "| Hình thức học tập, khám phá lịch sử | Hoạt động không thuộc phạm vi Sử học |\n| :--- | :--- |\n| Học trên lớp, đọc sách, tham quan bảo tàng, khu lưu niệm, di tích, xem phim lịch sử | **Khám phá các đại dương** (thuộc Hải dương học / Địa lý tự nhiên) |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Chân trời sáng tạo, tr. 55 (Tư liệu chuẩn #20)",
+            "verbatim_quote": "Ví dụ, trong dạy và học lịch sử, học sinh có thể đeo kính thực tế ảo để nhập vai và chứng kiến những trận đánh giả lập, quan sát những di tích lịch sử - văn hóa… Điều này giúp mang lại cảm xúc trong học tập và hiểu bài học sâu sắc hơn",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 10 — Chủ đề 1: Kết nối tri thức lịch sử với cuộc sống (GDPT 2018)",
+            "verbatim_quote": "Có nhiều hình thức học tập, khám phá lịch sử: học trên lớp, đọc sách tham khảo, tham quan bảo tàng, di tích lịch sử - văn hóa, khu lưu niệm, xem phim lịch sử, tìm hiểu qua Internet...",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "6fdec2ba7952060421092c67d1136807e5d766fbf6a2287473be8d4ab79f64e8",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Tham quan các bảo tàng",
+          "Xem các phim lịch sử",
+          "Khám phá các đại dương",
+          "Tham quan khu lưu niệm"
+        ]
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0007",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 7,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây phản ánh đúng đặc điểm của nhận thức lịch sử?",
+        "stem": "Nội dung nào sau đây phản ánh đúng đặc điểm của nhận thức lịch sử?",
+        "options": [
+          "Nhận thức lịch sử luôn phản ánh đúng hiện thực lịch sử.",
+          "Nhận thức lịch sử không thể tái hiện đầy đủ hiện thực lịch sử.",
+          "Nhận thức lịch sử thường lạc hậu hơn hiện thực lịch sử.",
+          "Nhận thức lịch sử độc lập, khách quan với hiện thực lịch sử."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Nhận thức lịch sử luôn phản ánh đúng hiện thực lịch sử."
+          },
+          {
+            "key": "B",
+            "text": "Nhận thức lịch sử không thể tái hiện đầy đủ hiện thực lịch sử."
+          },
+          {
+            "key": "C",
+            "text": "Nhận thức lịch sử thường lạc hậu hơn hiện thực lịch sử."
+          },
+          {
+            "key": "D",
+            "text": "Nhận thức lịch sử độc lập, khách quan với hiện thực lịch sử."
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Hiện thực lịch sử vô cùng phong phú, rộng lớn và đã lùi xa vào quá khứ, trong khi nguồn sử liệu lưu giữ lại chỉ là một phần dấu tích và người nghiên cứu chịu sự chi phối của điều kiện, phương pháp nhận thức. Do đó, đặc điểm quan trọng của nhận thức lịch sử là không thể tái hiện hoàn toàn đầy đủ nguyên vẹn hiện thực lịch sử. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Hiện thực lịch sử vô cùng phong phú, rộng lớn và đã lùi xa vào quá khứ, trong khi nguồn sử liệu lưu giữ lại chỉ là một phần dấu tích và người nghiên cứu chịu sự chi phối của điều kiện, phương pháp nhận thức. Do đó, đặc điểm quan trọng của nhận thức lịch sử là không thể tái hiện hoàn toàn đầy đủ nguyên vẹn hiện thực lịch sử. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai ở từ 'luôn'. Do hạn chế về sử liệu hoặc quan điểm chủ quan, nhận thức lịch sử có khi chưa chính xác hoặc phiến diện so với hiện thực lịch sử.",
+          "B": "Đúng. Do độ lùi thời gian, sự mất mát sử liệu và giới hạn của người nghiên cứu, nhận thức lịch sử dù tiệm cận chân lí nhưng không thể tái hiện hoàn toàn đầy đủ 100% mọi chi tiết của hiện thực lịch sử.",
+          "C": "Sai. Nhận thức lịch sử xuất hiện sau hiện thực lịch sử về mặt thời gian, nhưng ngày càng sâu sắc, tiến bộ hơn khi có phương pháp và tư liệu mới chứ không phải 'lạc hậu hơn'.",
+          "D": "Sai. Nhận thức lịch sử phụ thuộc vào hiện thực lịch sử và luôn mang dấu ấn chủ quan của người nhận thức, không thể hoàn toàn độc lập với hiện thực lịch sử."
+        },
+        "visual_summary_md": "`Hiện thực lịch sử (Rộng lớn, đã qua)` + `Độ vơi hụt sử liệu & Giới hạn chủ thể` -> **Nhận thức lịch sử không thể tái hiện đầy đủ 100% hiện thực lịch sử**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 (3 bộ SGK Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Chủ đề 1",
+            "verbatim_quote": "Nhận thức lịch sử không thể tái hiện hoàn toàn đầy đủ 100% hiện thực lịch sử.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "dfcb37186f58f98c65d97fd2367c144cc6806cda9fe4e3a0abe0691c4bf6c48b",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Nhận thức lịch sử luôn phản ánh đúng hiện thực lịch sử.",
+          "Nhận thức lịch sử không thể tái hiện đầy đủ hiện thực lịch sử.",
+          "Nhận thức lịch sử thường lạc hậu hơn hiện thực lịch sử.",
+          "Nhận thức lịch sử độc lập, khách quan với hiện thực lịch sử."
+        ]
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0026",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 26,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Toàn bộ những tri thức, hiểu biết, suy nghĩ của con người về quá khứ được gọi là",
+        "stem": "Toàn bộ những tri thức, hiểu biết, suy nghĩ của con người về quá khứ được gọi là",
+        "options": [
+          "hiện thực khách quan lịch sử.",
+          "lịch sử được con người nhận thức.",
+          "cách thức sưu tầm lịch sử.",
+          "phương pháp nghiên cứu lịch sử."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "hiện thực khách quan lịch sử."
+          },
+          {
+            "key": "B",
+            "text": "lịch sử được con người nhận thức."
+          },
+          {
+            "key": "C",
+            "text": "cách thức sưu tầm lịch sử."
+          },
+          {
+            "key": "D",
+            "text": "phương pháp nghiên cứu lịch sử."
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Trong khoa học lịch sử, cần phân biệt rõ 'hiện thực lịch sử' (những gì đã thực sự diễn ra trong quá khứ một cách khách quan) với 'nhận thức lịch sử' (hay lịch sử được con người nhận thức). Toàn bộ những tri thức, hiểu biết, suy nghĩ, hình dung và sự trình bày của con người về quá khứ chính là lịch sử được con người nhận thức. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Trong khoa học lịch sử, cần phân biệt rõ 'hiện thực lịch sử' (những gì đã thực sự diễn ra trong quá khứ một cách khách quan) với 'nhận thức lịch sử' (hay lịch sử được con người nhận thức). Toàn bộ những tri thức, hiểu biết, suy nghĩ, hình dung và sự trình bày của con người về quá khứ chính là lịch sử được con người nhận thức. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Hiện thực khách quan lịch sử là toàn bộ những gì đã diễn ra trong quá khứ, tồn tại độc lập bên ngoài ý thức và suy nghĩ chủ quan của con người.",
+          "B": "Đúng. Những tri thức, hiểu biết, suy nghĩ và sự tái hiện của con người về quá khứ được gọi là nhận thức lịch sử (lịch sử được con người nhận thức).",
+          "C": "Sai. Cách thức sưu tầm lịch sử chỉ là các thao tác kỹ thuật tìm kiếm, tập hợp nguồn sử liệu, không phải bản thân hệ thống tri thức về quá khứ.",
+          "D": "Sai. Phương pháp nghiên cứu lịch sử là hệ thống cách thức, con đường (phương pháp lịch sử, phương pháp logic...) để tìm hiểu quá khứ."
+        },
+        "visual_summary_md": "| Khái niệm | Bản chất cốt lõi |\n| :--- | :--- |\n| **Hiện thực lịch sử** | Những gì đã diễn ra trong quá khứ; khách quan, duy nhất, không thể thay đổi |\n| **Lịch sử được con người nhận thức** | Tri thức, hiểu biết, suy nghĩ của con người về quá khứ; vừa khách quan vừa chủ quan, đa dạng |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 1: Lịch sử và Sử học",
+            "verbatim_quote": "Nhận thức lịch sử (Lịch sử được con người nhận thức): Là những hiểu biết, suy nghĩ, hình dung và trình bày của con người về hiện thực lịch sử; xuất hiện sau hiện thực lịch sử, vừa có tính khách quan vừa mang tính chủ quan, rất đa dạng và có thể thay đổi, bổ sung theo thời gian.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "ca9f1868041bed9d12efd4e72225e936a2790dcd1a0c91d763745a635547e8ea",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "hiện thực khách quan lịch sử.",
+          "lịch sử được con người nhận thức.",
+          "cách thức sưu tầm lịch sử.",
+          "phương pháp nghiên cứu lịch sử."
+        ]
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0010",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 10,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "van_dung",
+        "shared_context": "",
+        "q": "Ngày 2 – 9 – 1945 , tại Quảng trường Ba Đình (Hà Nội), Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập, khai sinh ra nước Việt Nam Dân chủ Cộng hòa. Sự kiện này là kết quả của Cách mạng tháng Tám năm 1945, cuộc cách mạng giải phóng dân tộc điển hình.\nĐoạn tư liệu phản ảnh nội dung nào của khái niệm lịch sử?",
+        "stem": "Ngày 2 – 9 – 1945 , tại Quảng trường Ba Đình (Hà Nội), Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập, khai sinh ra nước Việt Nam Dân chủ Cộng hòa. Sự kiện này là kết quả của Cách mạng tháng Tám năm 1945, cuộc cách mạng giải phóng dân tộc điển hình.\nĐoạn tư liệu phản ảnh nội dung nào của khái niệm lịch sử?",
+        "options": [
+          "Tư liệu gốc phục vụ việc nghiên cứu và học tập lịch sử.",
+          "Tất cả những tri thức về lịch sử đã được nhận thức lại.",
+          "Tất cả những trí thức về quy luật lịch sử được đúc kết lại.",
+          "Hiện thực lịch sử và lịch sử được con người nhận thức."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Tư liệu gốc phục vụ việc nghiên cứu và học tập lịch sử."
+          },
+          {
+            "key": "B",
+            "text": "Tất cả những tri thức về lịch sử đã được nhận thức lại."
+          },
+          {
+            "key": "C",
+            "text": "Tất cả những trí thức về quy luật lịch sử được đúc kết lại."
+          },
+          {
+            "key": "D",
+            "text": "Hiện thực lịch sử và lịch sử được con người nhận thức."
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Phân tích cấu trúc hai câu trong đoạn tư liệu: (1) 'Ngày 2 – 9 – 1945, tại Quảng trường Ba Đình (Hà Nội), Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập, khai sinh ra nước Việt Nam Dân chủ Cộng hòa' là sự kiện có thật đã diễn ra trong quá khứ, phản ánh hiện thực lịch sử; (2) Nhận định sự kiện này là kết quả của Cách mạng tháng Tám năm 1945 – 'cuộc cách mạng giải phóng dân tộc điển hình' là sự nhìn nhận, đánh giá về tính chất lịch sử của con người, phản ánh lịch sử được con người nhận thức. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Phân tích cấu trúc hai câu trong đoạn tư liệu: (1) 'Ngày 2 – 9 – 1945, tại Quảng trường Ba Đình (Hà Nội), Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập, khai sinh ra nước Việt Nam Dân chủ Cộng hòa' là sự kiện có thật đã diễn ra trong quá khứ, phản ánh hiện thực lịch sử; (2) Nhận định sự kiện này là kết quả của Cách mạng tháng Tám năm 1945 – 'cuộc cách mạng giải phóng dân tộc điển hình' là sự nhìn nhận, đánh giá về tính chất lịch sử của con người, phản ánh lịch sử được con người nhận thức. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai. Đây là đoạn thông tin biên soạn tổng thuật lại sự kiện chứ không phải văn bản tư liệu gốc (như toàn văn bản gốc Tuyên ngôn Độc lập).",
+          "B": "Sai vì câu đầu tiên nêu trực tiếp sự kiện thực tế khách quan đã diễn ra ngày 2-9-1945 (hiện thực lịch sử), không chỉ đơn thuần là nhận thức lại.",
+          "C": "Sai. Đoạn tư liệu nêu sự kiện cụ thể và đánh giá tính chất cuộc Cách mạng tháng Tám chứ không đúc kết hệ thống quy luật lịch sử phổ quát.",
+          "D": "Đúng. Câu thứ nhất nêu sự kiện khách quan xảy ra ngày 2-9-1945 tại Quảng trường Ba Đình (phản ánh hiện thực lịch sử); câu thứ hai nêu đánh giá đây là 'cuộc cách mạng giải phóng dân tộc điển hình' (phản ánh lịch sử được con người nhận thức)."
+        },
+        "visual_summary_md": "- **Câu 1 (Sự kiện 2/9/1945 tại Ba Đình):** `Hiện thực lịch sử` (khách quan).\n- **Câu 2 (Đánh giá 'cách mạng giải phóng dân tộc điển hình'):** `Lịch sử được con người nhận thức`.\n=> Kết hợp cả hai nội dung!",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề thi — Chủ đề 1: Lịch sử và Sử học (SGK Lịch sử 10)",
+            "verbatim_quote": "Ngày 2 – 9 – 1945 , tại Quảng trường Ba Đình (Hà Nội), Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập, khai sinh ra nước Việt Nam Dân chủ Cộng hòa. Sự kiện này là kết quả của Cách mạng tháng Tám năm 1945, cuộc cách mạng giải phóng dân tộc điển hình.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 (3 bộ SGK GDPT 2018) — Chủ đề 1",
+            "verbatim_quote": "Hiện thực lịch sử: Là toàn bộ những gì đã diễn ra trong quá khứ, tồn tại một cách khách quan... Nhận thức lịch sử (Lịch sử được con người nhận thức): Là những hiểu biết, suy nghĩ, hình dung và trình bày của con người về hiện thực lịch sử...",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "4b877afe342766cf219ed4c585dafbfd77be941d42b37925b5a78cd9efc8c1bb",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Tư liệu gốc phục vụ việc nghiên cứu và học tập lịch sử.",
+          "Tất cả những tri thức về lịch sử đã được nhận thức lại.",
+          "Tất cả những trí thức về quy luật lịch sử được đúc kết lại.",
+          "Hiện thực lịch sử và lịch sử được con người nhận thức."
+        ]
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0013",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 13,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây không phải là đối tượng nghiên cứu của Sử học?",
+        "stem": "Nội dung nào sau đây không phải là đối tượng nghiên cứu của Sử học?",
+        "options": [
+          "Quá trình hình thành, phát triển, suy vong của một dân tộc.",
+          "Quá trình hoạt động, đóng góp của một cá nhân trong quá khứ",
+          "Hoạt động ngoại giao của một quốc gia trong quá khứ",
+          "Những hiện tượng tự nhiên xảy ra trong quá khứ."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Quá trình hình thành, phát triển, suy vong của một dân tộc."
+          },
+          {
+            "key": "B",
+            "text": "Quá trình hoạt động, đóng góp của một cá nhân trong quá khứ"
+          },
+          {
+            "key": "C",
+            "text": "Hoạt động ngoại giao của một quốc gia trong quá khứ"
+          },
+          {
+            "key": "D",
+            "text": "Những hiện tượng tự nhiên xảy ra trong quá khứ."
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Đối tượng nghiên cứu của Sử học mang tính toàn diện về xã hội loài người: từ cá nhân, nhóm cộng đồng, dân tộc, quốc gia đến khu vực và thế giới trên tất cả các mặt chính trị, quân sự, ngoại giao, kinh tế, văn hóa (A, B, C đều đúng). Riêng những hiện tượng tự nhiên xảy ra trong quá khứ thuộc phạm vi nghiên cứu của các ngành khoa học tự nhiên, không phải đối tượng của Sử học. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Đối tượng nghiên cứu của Sử học mang tính toàn diện về xã hội loài người: từ cá nhân, nhóm cộng đồng, dân tộc, quốc gia đến khu vực và thế giới trên tất cả các mặt chính trị, quân sự, ngoại giao, kinh tế, văn hóa (A, B, C đều đúng). Riêng những hiện tượng tự nhiên xảy ra trong quá khứ thuộc phạm vi nghiên cứu của các ngành khoa học tự nhiên, không phải đối tượng của Sử học. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai vì quá trình hình thành, hưng thịnh, suy vong của một quốc gia, dân tộc là đối tượng nghiên cứu tiêu biểu của Sử học.",
+          "B": "Sai vì tiểu sử, hoạt động và đóng góp của một cá nhân trong quá khứ thuộc đối tượng nghiên cứu của Sử học.",
+          "C": "Sai vì hoạt động ngoại giao của một quốc gia trong quá khứ thuộc lĩnh vực lịch sử ngoại giao của Sử học.",
+          "D": "Đúng (theo câu hỏi phủ định). Những hiện tượng tự nhiên thuần túy xảy ra trong quá khứ (động đất, núi lửa, kiến tạo địa chất...) thuộc đối tượng của Khoa học tự nhiên / Địa chất học, không phải đối tượng nghiên cứu của Sử học."
+        },
+        "visual_summary_md": "**Đối tượng của Sử học = Lịch sử xã hội loài người** (Dân tộc, Quốc gia, Cá nhân, Chính trị, Ngoại giao, Kinh tế, Văn hóa)\n!= **Hiện tượng tự nhiên thuần túy** (Địa chất học, Khí tượng học).",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 (3 bộ SGK Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Chủ đề 1",
+            "verbatim_quote": "Đối tượng nghiên cứu: Toàn bộ quá khứ của loài người (từ cá nhân, nhóm xã hội, quốc gia, khu vực đến thế giới trên mọi lĩnh vực chính trị, kinh tế, xã hội, văn hóa, quân sự, ngoại giao).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "428e2cf3f5b549774fccec7e62477c4470a7858a2aa7f9f8bed549499c2f2bff",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Quá trình hình thành, phát triển, suy vong của một dân tộc.",
+          "Quá trình hoạt động, đóng góp của một cá nhân trong quá khứ",
+          "Hoạt động ngoại giao của một quốc gia trong quá khứ",
+          "Những hiện tượng tự nhiên xảy ra trong quá khứ."
+        ]
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0034",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 34,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Trong quá trình tìm hiểu, nghiên cứu lịch sử, việc xác minh, đánh giá nguồn sử liệu là một khâu quan trọng nhằm mục đích nào sau đây?",
+        "stem": "Trong quá trình tìm hiểu, nghiên cứu lịch sử, việc xác minh, đánh giá nguồn sử liệu là một khâu quan trọng nhằm mục đích nào sau đây?",
+        "options": [
+          "Xác định danh sách các nguồn sử liệu cần thu thập",
+          "Xác định độ tin cậy và giá trị của các nguồn sử liệu",
+          "Ghi chép thông tin liên quan đến vấn đề nghiên cứu",
+          "Chọn lọc và phân loại các nguồn sử liệu phù hợp"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Xác định danh sách các nguồn sử liệu cần thu thập"
+          },
+          {
+            "key": "B",
+            "text": "Xác định độ tin cậy và giá trị của các nguồn sử liệu"
+          },
+          {
+            "key": "C",
+            "text": "Ghi chép thông tin liên quan đến vấn đề nghiên cứu"
+          },
+          {
+            "key": "D",
+            "text": "Chọn lọc và phân loại các nguồn sử liệu phù hợp"
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Nhiều nguồn sử liệu khi lưu truyền qua thời gian có thể bị hư hại, tam sao thất bản hoặc chịu chi phối bởi góc nhìn chủ quan, định kiến của người ghi chép. Vì thế, việc xác minh và đánh giá (phê phán sử liệu) là khâu bắt buộc nhằm xác định tính xác thực, độ tin cậy và giá trị khoa học của nguồn sử liệu trước khi dùng để tái hiện lịch sử. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Nhiều nguồn sử liệu khi lưu truyền qua thời gian có thể bị hư hại, tam sao thất bản hoặc chịu chi phối bởi góc nhìn chủ quan, định kiến của người ghi chép. Vì thế, việc xác minh và đánh giá (phê phán sử liệu) là khâu bắt buộc nhằm xác định tính xác thực, độ tin cậy và giá trị khoa học của nguồn sử liệu trước khi dùng để tái hiện lịch sử. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Xác định danh sách các nguồn sử liệu cần thu thập thuộc bước chuẩn bị của khâu sưu tầm sử liệu.",
+          "B": "Đúng. Xác minh và đánh giá sử liệu nhằm kiểm chứng tính chân thực, xác định độ tin cậy và giá trị thông tin của các nguồn sử liệu.",
+          "C": "Sai. Ghi chép thông tin liên quan là thao tác thu thập dữ liệu ban đầu, chưa phải mục đích của khâu thẩm định, đánh giá sử liệu.",
+          "D": "Sai. Chọn lọc và phân loại sử liệu chỉ là bước sắp xếp tư liệu theo nhóm/chủ đề diễn ra trước bước xác minh, đánh giá."
+        },
+        "visual_summary_md": "`Sử liệu có thể sai lệch / chủ quan` -> **Xác minh & Đánh giá sử liệu** -> `Xác định độ tin cậy và giá trị` -> `Đảm bảo nguyên tắc khách quan, trung thực`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018, Chủ đề 1: Lịch sử và Sử học",
+            "verbatim_quote": "Nguyên tắc cơ bản của Sử học: Khách quan, trung thực, nhân văn và tiến bộ... Nguồn sử liệu phân theo giá trị gốc có sử liệu sơ cấp (gốc) và sử liệu thứ cấp (phái sinh).",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 10 — Chủ đề 1: Thu thập và xử lý thông tin, sử liệu (GDPT 2018)",
+            "verbatim_quote": "Xác minh, đánh giá nguồn sử liệu giúp người nghiên cứu xác định được tính xác thực, độ tin cậy và giá trị của các nguồn sử liệu đối với vấn đề tìm hiểu.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "fbb6f2083ee662b927c25a50f149f7ae464e028077d8af3ef94c8c287af9da56",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Xác định danh sách các nguồn sử liệu cần thu thập",
+          "Xác định độ tin cậy và giá trị của các nguồn sử liệu",
+          "Ghi chép thông tin liên quan đến vấn đề nghiên cứu",
+          "Chọn lọc và phân loại các nguồn sử liệu phù hợp"
+        ]
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0022",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 22,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Một trong những lí do cần khám phá lịch sử suốt đời là giúp mỗi người",
+        "stem": "Một trong những lí do cần khám phá lịch sử suốt đời là giúp mỗi người",
+        "options": [
+          "bắt kịp những công nghệ mới.",
+          "làm giàu trí thức cho bản thân.",
+          "hoàn thiện năng lực thẩm mĩ.",
+          "hoàn thiện năng lực tính toán."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "bắt kịp những công nghệ mới."
+          },
+          {
+            "key": "B",
+            "text": "làm giàu trí thức cho bản thân."
+          },
+          {
+            "key": "C",
+            "text": "hoàn thiện năng lực thẩm mĩ."
+          },
+          {
+            "key": "D",
+            "text": "hoàn thiện năng lực tính toán."
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Kho tàng tri thức lịch sử của dân tộc và nhân loại vô cùng phong phú, rộng lớn và không ngừng được cập nhật, bổ sung qua các phát hiện mới. Do đó, việc học tập và khám phá lịch sử suốt đời giúp mỗi cá nhân mở rộng tầm hiểu biết, làm giàu vốn tri thức cho bản thân, bồi đắp nhân cách và thích ứng tốt hơn với cuộc sống. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Kho tàng tri thức lịch sử của dân tộc và nhân loại vô cùng phong phú, rộng lớn và không ngừng được cập nhật, bổ sung qua các phát hiện mới. Do đó, việc học tập và khám phá lịch sử suốt đời giúp mỗi cá nhân mở rộng tầm hiểu biết, làm giàu vốn tri thức cho bản thân, bồi đắp nhân cách và thích ứng tốt hơn với cuộc sống. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Bắt kịp những công nghệ mới là vai trò trực tiếp của việc học tập khoa học - kỹ thuật và công nghệ số, không phải mục đích chính yếu của khám phá lịch sử.",
+          "B": "Đúng. Khám phá lịch sử suốt đời giúp con người không ngừng cập nhật hiểu biết mới về cội nguồn dân tộc và văn minh nhân loại, qua đó làm giàu tri thức cho bản thân.",
+          "C": "Sai. Hoàn thiện năng lực thẩm mĩ chủ yếu gắn với giáo dục nghệ thuật - văn hóa thẩm mĩ, chỉ là khía cạnh bổ trợ gián tiếp chứ không phải lý do cốt lõi của việc học lịch sử suốt đời.",
+          "D": "Sai. Hoàn thiện năng lực tính toán thuộc chức năng rèn luyện của môn Toán học và các ngành khoa học tự nhiên."
+        },
+        "visual_summary_md": "`Tri thức lịch sử rộng lớn, luôn bổ sung mới` -> `Khám phá lịch sử suốt đời` -> **Làm giàu tri thức bản thân, đúc kết kinh nghiệm & mở rộng cơ hội nghề nghiệp**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 1: Lịch sử và Sử học",
+            "verbatim_quote": "Nhận thức lịch sử (Lịch sử được con người nhận thức): Là những hiểu biết, suy nghĩ, hình dung và trình bày của con người về hiện thực lịch sử; xuất hiện sau hiện thực lịch sử, vừa có tính khách quan vừa mang tính chủ quan, rất đa dạng và có thể thay đổi, bổ sung theo thời gian khi có thêm tư liệu mới, phương pháp mới hoặc góc tiếp cận mới.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 10 — Chủ đề 1: Tri thức lịch sử và cuộc sống (GDPT 2018)",
+            "verbatim_quote": "Học tập và khám phá lịch sử suốt đời giúp mỗi người mở rộng và cập nhật vốn tri thức, hoàn thiện kỹ năng, xây dựng sự tự tin và tạo ra những cơ hội nghề nghiệp mới.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "4ab6707e56b4a4683b09edc0688ced3f76a8b01310b353ea8db819f589914af4",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "bắt kịp những công nghệ mới.",
+          "làm giàu trí thức cho bản thân.",
+          "hoàn thiện năng lực thẩm mĩ.",
+          "hoàn thiện năng lực tính toán."
+        ]
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0033",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 33,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Những bài học kinh nghiệm trong lịch sử có giá trị như thế nào đối với cuộc sống hiện tại và tương lai của con người?",
+        "stem": "Những bài học kinh nghiệm trong lịch sử có giá trị như thế nào đối với cuộc sống hiện tại và tương lai của con người?",
+        "options": [
+          "Giúp con người kế thừa mọi yếu tố trong quá khứ.",
+          "Giúp con người làm chủ hoàn toàn cuộc sống tương lai.",
+          "Giúp con người tránh lặp lại sai lầm trong quá khứ.",
+          "Là yếu tố quyết định đến tương lai của con người."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Giúp con người kế thừa mọi yếu tố trong quá khứ."
+          },
+          {
+            "key": "B",
+            "text": "Giúp con người làm chủ hoàn toàn cuộc sống tương lai."
+          },
+          {
+            "key": "C",
+            "text": "Giúp con người tránh lặp lại sai lầm trong quá khứ."
+          },
+          {
+            "key": "D",
+            "text": "Là yếu tố quyết định đến tương lai của con người."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Thông qua việc tổng kết cả thành công lẫn thất bại trong quá khứ, những bài học kinh nghiệm lịch sử trở thành tấm gương soi chiếu quý báu giúp con người ở hiện tại và tương lai biết phát huy giá trị tốt đẹp và tránh lặp lại những sai lầm đã từng xảy ra. Các phương án khác đều sai do dùng từ tuyệt đối hóa như 'mọi yếu tố', 'làm chủ hoàn toàn', 'quyết định'. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Thông qua việc tổng kết cả thành công lẫn thất bại trong quá khứ, những bài học kinh nghiệm lịch sử trở thành tấm gương soi chiếu quý báu giúp con người ở hiện tại và tương lai biết phát huy giá trị tốt đẹp và tránh lặp lại những sai lầm đã từng xảy ra. Các phương án khác đều sai do dùng từ tuyệt đối hóa như 'mọi yếu tố', 'làm chủ hoàn toàn', 'quyết định'. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. Con người chỉ kế thừa có chọn lọc những giá trị tinh hoa, tiến bộ chứ không kế thừa 'mọi yếu tố' (như các hủ tục lạc hậu, tiêu cực) của quá khứ.",
+          "B": "Sai. Tương lai chịu sự chi phối của nhiều nhân tố khách quan mới phát sinh, bài học lịch sử giúp định hướng và dự báo chứ không thể giúp con người 'làm chủ hoàn toàn' tương lai.",
+          "C": "Đúng. Đúng như lời sử thần Ngô Sĩ Liên đúc kết ('việc hay hoặc dở đều dùng làm gương răn cho đời sau'), bài học lịch sử giúp con người tránh lặp lại sai lầm trong quá khứ.",
+          "D": "Sai. Bài học lịch sử là hành trang tham chiếu quan trọng, còn nỗ lực hành động thực tiễn ở hiện tại mới quyết định tương lai của con người."
+        },
+        "visual_summary_md": "`Thành công & Thất bại trong quá khứ` -> `Đúc kết bài học kinh nghiệm` -> **Tránh lặp lại sai lầm & định hướng hành động cho hiện tại, tương lai**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Ngô Sĩ Liên và các sử thần nhà Lê, Đại Việt sử kí toàn thư (Tư liệu chuẩn #6 — SGK Lịch sử 10)",
+            "verbatim_quote": "Sử để ghi việc, mà việc hay hoặc dở đều dùng làm gương răn cho đời sau",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018, Chủ đề 1: Lịch sử và Sử học",
+            "verbatim_quote": "Chức năng xã hội (giáo dục tư tưởng, tình cảm, đạo đức, lòng yêu nước và rút ra bài học kinh nghiệm phục vụ cuộc sống hiện tại).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "074b23bc6e5495ad4a3eeeca3ebe4f9c23d7454b4bc6d902d5ccba3b0c27186a",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Giúp con người kế thừa mọi yếu tố trong quá khứ.",
+          "Giúp con người làm chủ hoàn toàn cuộc sống tương lai.",
+          "Giúp con người tránh lặp lại sai lầm trong quá khứ.",
+          "Là yếu tố quyết định đến tương lai của con người."
+        ]
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0004",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 4,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây phản ánh đúng hiện thực lịch sử?",
+        "stem": "Nội dung nào sau đây phản ánh đúng hiện thực lịch sử?",
+        "options": [
+          "Những nhận thức và hiểu biết của con người về quá khứ.",
+          "Những câu chuyện kể hoặc tác phẩm ghi chép về lịch sử.",
+          "Ngành khoa học nghiên cứu về quá khứ của con người.",
+          "Những sự kiện xảy ra trong quá khứ, tồn tại khách quan."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Những nhận thức và hiểu biết của con người về quá khứ."
+          },
+          {
+            "key": "B",
+            "text": "Những câu chuyện kể hoặc tác phẩm ghi chép về lịch sử."
+          },
+          {
+            "key": "C",
+            "text": "Ngành khoa học nghiên cứu về quá khứ của con người."
+          },
+          {
+            "key": "D",
+            "text": "Những sự kiện xảy ra trong quá khứ, tồn tại khách quan."
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Cần phân biệt rạch ròi ba khái niệm: Hiện thực lịch sử là bản thân các sự kiện đã xảy ra trong quá khứ và tồn tại khách quan (phương án D); Nhận thức lịch sử là hiểu biết, câu chuyện kể, tác phẩm ghi chép của con người về quá khứ (phương án A, B); Sử học là ngành khoa học nghiên cứu quá khứ loài người (phương án C). Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Cần phân biệt rạch ròi ba khái niệm: Hiện thực lịch sử là bản thân các sự kiện đã xảy ra trong quá khứ và tồn tại khách quan (phương án D); Nhận thức lịch sử là hiểu biết, câu chuyện kể, tác phẩm ghi chép của con người về quá khứ (phương án A, B); Sử học là ngành khoa học nghiên cứu quá khứ loài người (phương án C). Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai. Những nhận thức và hiểu biết của con người về quá khứ là 'nhận thức lịch sử' (lịch sử được con người nhận thức).",
+          "B": "Sai. Những câu chuyện kể hoặc tác phẩm ghi chép về lịch sử là hình thức biểu hiện của 'nhận thức lịch sử'.",
+          "C": "Sai. Ngành khoa học nghiên cứu về quá khứ của con người là khái niệm 'Sử học'.",
+          "D": "Đúng. Những sự kiện đã xảy ra trong quá khứ và tồn tại một cách khách quan chính là 'hiện thực lịch sử'."
+        },
+        "visual_summary_md": "| Khái niệm | Bản chất cốt lõi |\n|---|---|\n| **Hiện thực lịch sử** | **Sự kiện xảy ra trong quá khứ, tồn tại khách quan** |\n| Nhận thức lịch sử | Hiểu biết, câu chuyện kể, tác phẩm ghi chép về quá khứ |\n| Sử học | Ngành khoa học nghiên cứu về quá khứ con người |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 (3 bộ SGK Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Chủ đề 1",
+            "verbatim_quote": "Hiện thực lịch sử: Là toàn bộ những gì đã diễn ra trong quá khứ, tồn tại một cách khách quan, độc lập, ngoài ý muốn chủ quan của con người...",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "ef52077c0f5618e36a9738500021978531caee850e6b072d04e4ecdaadd6c84e",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Những nhận thức và hiểu biết của con người về quá khứ.",
+          "Những câu chuyện kể hoặc tác phẩm ghi chép về lịch sử.",
+          "Ngành khoa học nghiên cứu về quá khứ của con người.",
+          "Những sự kiện xảy ra trong quá khứ, tồn tại khách quan."
+        ]
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0002",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 2,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Tất cả những gì đã diễn ra trong quá khứ, tồn tại một cách khách quan, không phụ thuộc vào ý muốn chủ quan của con người được gọi là",
+        "stem": "Tất cả những gì đã diễn ra trong quá khứ, tồn tại một cách khách quan, không phụ thuộc vào ý muốn chủ quan của con người được gọi là",
+        "options": [
+          "hiện thực lịch sử.",
+          "tư duy lịch sử.",
+          "nhận thức lịch sử.",
+          "khám phá lịch sử."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "hiện thực lịch sử."
+          },
+          {
+            "key": "B",
+            "text": "tư duy lịch sử."
+          },
+          {
+            "key": "C",
+            "text": "nhận thức lịch sử."
+          },
+          {
+            "key": "D",
+            "text": "khám phá lịch sử."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Trong hai khái niệm cơ bản gắn với lịch sử là 'hiện thực lịch sử' và 'nhận thức lịch sử', tất cả những gì đã diễn ra trong quá khứ, tồn tại một cách khách quan, không phụ thuộc vào ý muốn chủ quan của con người được gọi là hiện thực lịch sử. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Trong hai khái niệm cơ bản gắn với lịch sử là 'hiện thực lịch sử' và 'nhận thức lịch sử', tất cả những gì đã diễn ra trong quá khứ, tồn tại một cách khách quan, không phụ thuộc vào ý muốn chủ quan của con người được gọi là hiện thực lịch sử. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Định nghĩa chuẩn xác trong sách giáo khoa Lịch sử 10 xác định toàn bộ những gì đã diễn ra trong quá khứ, tồn tại khách quan ngoài ý muốn chủ quan của con người là hiện thực lịch sử.",
+          "B": "Sai. Tư duy lịch sử là quá trình nhận thức, phân tích của con người về lịch sử nên mang yếu tố chủ quan.",
+          "C": "Sai. Nhận thức lịch sử là những hiểu biết, hình dung và trình bày của con người về quá khứ, vừa có tính khách quan vừa mang tính chủ quan.",
+          "D": "Sai. Khám phá lịch sử là hoạt động tìm tòi, nghiên cứu quá khứ của con người."
+        },
+        "visual_summary_md": "`Tất cả những gì đã diễn ra trong quá khứ + Tồn tại khách quan, ngoài ý muốn chủ quan` -> **Hiện thực lịch sử**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 (3 bộ SGK Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Chủ đề 1",
+            "verbatim_quote": "Hiện thực lịch sử: Là toàn bộ những gì đã diễn ra trong quá khứ, tồn tại một cách khách quan, độc lập, ngoài ý muốn chủ quan của con người; có trước nhận thức lịch sử, là duy nhất và không thể thay đổi được.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "48cb69c48818f40ee70a4b1b909b9e035a01407c6f7b097a57838dbc730519b8",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "hiện thực lịch sử.",
+          "tư duy lịch sử.",
+          "nhận thức lịch sử.",
+          "khám phá lịch sử."
+        ]
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0036",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 36,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây phản ánh đúng mối liên hệ giữa kiến thức lịch sử với cuộc sống hiện tại?",
+        "stem": "Nội dung nào sau đây phản ánh đúng mối liên hệ giữa kiến thức lịch sử với cuộc sống hiện tại?",
+        "options": [
+          "Lịch sử giúp con người hiểu rõ hơn những vấn đề thời sự trong nước và quốc tế",
+          "Kiến thức lịch sử giúp con người thay đổi được quá khứ để hướng tới tương lai",
+          "Kiến thức lịch sử là yếu tố quyết định thành công của con người trong công việc",
+          "Lịch sử là nhân tố quyết định sự phát triển khoa học kĩ thuật của một quốc gia"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Lịch sử giúp con người hiểu rõ hơn những vấn đề thời sự trong nước và quốc tế"
+          },
+          {
+            "key": "B",
+            "text": "Kiến thức lịch sử giúp con người thay đổi được quá khứ để hướng tới tương lai"
+          },
+          {
+            "key": "C",
+            "text": "Kiến thức lịch sử là yếu tố quyết định thành công của con người trong công việc"
+          },
+          {
+            "key": "D",
+            "text": "Lịch sử là nhân tố quyết định sự phát triển khoa học kĩ thuật của một quốc gia"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Mọi vấn đề kinh tế, chính trị, văn hóa, xã hội hay xung đột, hợp tác đương đại đều có cội rễ sâu xa từ quá khứ. Do đó, nắm vững kiến thức lịch sử giúp con người cắt nghĩa được nguồn gốc, bản chất và hiểu rõ hơn những vấn đề thời sự đang diễn ra ở trong nước cũng như trên thế giới. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Mọi vấn đề kinh tế, chính trị, văn hóa, xã hội hay xung đột, hợp tác đương đại đều có cội rễ sâu xa từ quá khứ. Do đó, nắm vững kiến thức lịch sử giúp con người cắt nghĩa được nguồn gốc, bản chất và hiểu rõ hơn những vấn đề thời sự đang diễn ra ở trong nước cũng như trên thế giới. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Kiến thức lịch sử cung cấp bối cảnh nguồn gốc, giúp con người lý giải thấu đáo các sự kiện, vấn đề thời sự trong nước và quốc tế hiện nay.",
+          "B": "Sai. Hiện thực lịch sử là khách quan, duy nhất và đã diễn ra trong quá khứ nên không ai có thể 'thay đổi được quá khứ'.",
+          "C": "Sai. Kiến thức lịch sử hỗ trợ tư duy và kinh nghiệm, nhưng không phải yếu tố 'quyết định' thành công trong mọi ngành nghề, công việc.",
+          "D": "Sai. Sự phát triển khoa học - kỹ thuật của một quốc gia phụ thuộc trực tiếp vào giáo dục STEM, đầu tư nghiên cứu (R&D) và thể chế, không do lịch sử 'quyết định'."
+        },
+        "visual_summary_md": "`Quá khứ là cội nguồn của Hiện tại` -> `Trang bị kiến thức lịch sử` -> **Hiểu rõ nguồn gốc, bản chất các vấn đề thời sự trong nước & quốc tế**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018, Chủ đề 1: Lịch sử và Sử học",
+            "verbatim_quote": "Hiện thực lịch sử: Là toàn bộ những gì đã diễn ra trong quá khứ, tồn tại một cách khách quan, độc lập, ngoài ý muốn chủ quan của con người; có trước nhận thức lịch sử, là duy nhất và không thể thay đổi được.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 10 — Chủ đề 1: Tri thức lịch sử và cuộc sống (GDPT 2018)",
+            "verbatim_quote": "Tri thức lịch sử giúp con người giải thích, hiểu rõ hơn những vấn đề thời sự trong nước và quốc tế, từ đó có nhận thức và hành động đúng đắn trong hiện tại.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "8afa0c537a828c5bf1d1f2fe29af2b377e4cc527a4a3b7ceca90c651c128c95f",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Lịch sử giúp con người hiểu rõ hơn những vấn đề thời sự trong nước và quốc tế",
+          "Kiến thức lịch sử giúp con người thay đổi được quá khứ để hướng tới tương lai",
+          "Kiến thức lịch sử là yếu tố quyết định thành công của con người trong công việc",
+          "Lịch sử là nhân tố quyết định sự phát triển khoa học kĩ thuật của một quốc gia"
+        ]
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0003",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 3,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây không đúng về khái niệm lịch sử?",
+        "stem": "Nội dung nào sau đây không đúng về khái niệm lịch sử?",
+        "options": [
+          "Những gì đã diễn ra trong quá khứ của xã hội loài người.",
+          "Những nhận thức, hiểu biết của con người về quá khứ.",
+          "Khoa học nghiên cứu về sự tương tác của con người với xã hội.",
+          "Sự tưởng tượng của con người về xã hội tương lai."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Những gì đã diễn ra trong quá khứ của xã hội loài người."
+          },
+          {
+            "key": "B",
+            "text": "Những nhận thức, hiểu biết của con người về quá khứ."
+          },
+          {
+            "key": "C",
+            "text": "Khoa học nghiên cứu về sự tương tác của con người với xã hội."
+          },
+          {
+            "key": "D",
+            "text": "Sự tưởng tượng của con người về xã hội tương lai."
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Khái niệm 'lịch sử' được hiểu theo ba nghĩa cơ bản gắn liền với quá khứ của con người: (1) những gì đã diễn ra trong quá khứ của xã hội loài người; (2) những nhận thức, hiểu biết, ghi chép của con người về quá khứ; và (3) ngành khoa học nghiên cứu về quá khứ của con người (Sử học). Do đó, 'sự tưởng tượng của con người về xã hội tương lai' hoàn toàn không thuộc khái niệm lịch sử. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Khái niệm 'lịch sử' được hiểu theo ba nghĩa cơ bản gắn liền với quá khứ của con người: (1) những gì đã diễn ra trong quá khứ của xã hội loài người; (2) những nhận thức, hiểu biết, ghi chép của con người về quá khứ; và (3) ngành khoa học nghiên cứu về quá khứ của con người (Sử học). Do đó, 'sự tưởng tượng của con người về xã hội tương lai' hoàn toàn không thuộc khái niệm lịch sử. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai vì đây là nghĩa thứ nhất của khái niệm lịch sử (hiện thực lịch sử đã diễn ra trong quá khứ của xã hội loài người).",
+          "B": "Sai vì đây là nghĩa thứ hai của khái niệm lịch sử (nhận thức, hiểu biết của con người về quá khứ).",
+          "C": "Sai vì xét góc độ khoa học xã hội nghiên cứu quá trình hoạt động, tương tác của con người và xã hội trong quá khứ, nội dung này gắn với khái niệm khoa học lịch sử.",
+          "D": "Đúng (theo câu hỏi phủ định). Lịch sử luôn gắn liền với quá khứ đã diễn ra dựa trên chứng cứ xác thực, hoàn toàn KHÔNG phải là 'sự tưởng tượng của con người về xã hội tương lai'."
+        },
+        "visual_summary_md": "**3 nghĩa của khái niệm Lịch sử:**\n1. Quá khứ khách quan đã diễn ra (Hiện thực lịch sử)\n2. Hiểu biết, ghi chép về quá khứ (Nhận thức lịch sử)\n3. Khoa học nghiên cứu quá khứ (Sử học)\n=> **Loại D:** Tưởng tượng về tương lai!",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 (3 bộ SGK Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Chủ đề 1",
+            "verbatim_quote": "Lịch sử được hiểu theo 3 nghĩa cơ bản: (1) Tất cả những gì đã diễn ra trong quá khứ của xã hội loài người; (2) Nhận thức, hiểu biết của con người về quá khứ (câu chuyện kể, tác phẩm ghi chép); (3) Khoa học nghiên cứu về quá khứ của con người (Sử học).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "84adc7e5e87ed11ca21ee224f5e283db8282dfc48cc6a2a94c5a7690026ce323",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Những gì đã diễn ra trong quá khứ của xã hội loài người.",
+          "Những nhận thức, hiểu biết của con người về quá khứ.",
+          "Khoa học nghiên cứu về sự tương tác của con người với xã hội.",
+          "Sự tưởng tượng của con người về xã hội tương lai."
+        ]
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0009",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 9,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây không phải là nguyên nhân khiến lịch sử được con người nhận thức có sự khác nhau?",
+        "stem": "Nội dung nào sau đây không phải là nguyên nhân khiến lịch sử được con người nhận thức có sự khác nhau?",
+        "options": [
+          "Mục đích nghiên cứu",
+          "Phương pháp nghiên cứu",
+          "Hiện thực lịch sử",
+          "Nguồn sử liệu"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Mục đích nghiên cứu"
+          },
+          {
+            "key": "B",
+            "text": "Phương pháp nghiên cứu"
+          },
+          {
+            "key": "C",
+            "text": "Hiện thực lịch sử"
+          },
+          {
+            "key": "D",
+            "text": "Nguồn sử liệu"
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Trước cùng một sự kiện quá khứ (tức cùng một hiện thực lịch sử duy nhất), sở dĩ con người có những nhận thức và đánh giá khác nhau là do bốn nhóm nhân tố thuộc về quá trình nhận thức: mục đích nghiên cứu, nguồn sử liệu tiếp cận được, quan điểm/thái độ và điều kiện, phương pháp nghiên cứu. Bản thân hiện thực lịch sử là hằng số khách quan duy nhất nên không phải nguyên nhân tạo ra sự khác biệt đó. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Trước cùng một sự kiện quá khứ (tức cùng một hiện thực lịch sử duy nhất), sở dĩ con người có những nhận thức và đánh giá khác nhau là do bốn nhóm nhân tố thuộc về quá trình nhận thức: mục đích nghiên cứu, nguồn sử liệu tiếp cận được, quan điểm/thái độ và điều kiện, phương pháp nghiên cứu. Bản thân hiện thực lịch sử là hằng số khách quan duy nhất nên không phải nguyên nhân tạo ra sự khác biệt đó. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai vì mục đích nghiên cứu khác nhau dẫn đến góc nhìn và sự lựa chọn khía cạnh phản ánh khác nhau (là nguyên nhân gây khác biệt trong nhận thức lịch sử).",
+          "B": "Sai vì phương pháp và điều kiện nghiên cứu khác nhau ảnh hưởng trực tiếp đến kết quả giải mã quá khứ (là nguyên nhân gây khác biệt).",
+          "C": "Đúng (theo câu hỏi phủ định). Cùng một sự kiện quá khứ, hiện thực lịch sử chỉ có một và cố định không đổi; do đó bản thân hiện thực lịch sử không phải là yếu tố biến thiên làm cho nhận thức của con người khác nhau.",
+          "D": "Sai vì nguồn sử liệu mà mỗi nhà nghiên cứu tiếp cận được nhiều hay ít, đầy đủ hay phiến diện sẽ dẫn đến nhận thức lịch sử khác nhau."
+        },
+        "visual_summary_md": "**4 nguyên nhân làm Nhận thức lịch sử khác nhau:**\n1. Mục đích nghiên cứu | 2. Nguồn sử liệu | 3. Quan điểm, lập trường | 4. Điều kiện & Phương pháp nghiên cứu\n=> **Loại C: Hiện thực lịch sử** (vốn duy nhất, bất biến).",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Cánh diều, tr. 4 & bộ Kết nối tri thức với cuộc sống, tr. 8",
+            "verbatim_quote": "Đầu tháng 8 – 1945, quân đội Mĩ ném hai quả bom nguyên tử xuống thành phố Hi – rô – si – ma và Na – ga – xa – ki của Nhật Bản. Đây là một hiện thực lịch sử, nhưng đến nay, hiện thực lịch sử này vẫn còn những nhận thức, đánh giá trái chiều...",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 10 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Chủ đề 1",
+            "verbatim_quote": "Nhận thức lịch sử có sự khác nhau là do phụ thuộc vào mục đích nghiên cứu, nguồn sử liệu, điều kiện và phương pháp tìm hiểu của chủ thể nhận thức.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "2fc9eb06bcee6a21e95377cff9785dca1a11c1e3bd553ae2bd5e920eb7bee8cc",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Mục đích nghiên cứu",
+          "Phương pháp nghiên cứu",
+          "Hiện thực lịch sử",
+          "Nguồn sử liệu"
+        ]
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0029",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 29,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Một trong những khâu quan trọng trong nghiên cứu, học tập, tìm hiểu lịch sử là",
+        "stem": "Một trong những khâu quan trọng trong nghiên cứu, học tập, tìm hiểu lịch sử là",
+        "options": [
+          "hạch toán kinh doanh.",
+          "thu thập nguồn sử liệu.",
+          "xây dựng phiếu điều tra.",
+          "tiến hành thí nghiệm"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "hạch toán kinh doanh."
+          },
+          {
+            "key": "B",
+            "text": "thu thập nguồn sử liệu."
+          },
+          {
+            "key": "C",
+            "text": "xây dựng phiếu điều tra."
+          },
+          {
+            "key": "D",
+            "text": "tiến hành thí nghiệm"
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Do hiện thực lịch sử một đi không trở lại và không thể quan sát trực tiếp hay tái tạo trong phòng thí nghiệm, nhà sử học và người học chỉ có thể tiếp cận quá khứ thông qua các dấu tích còn lưu lại. Bởi vậy, thu thập nguồn sử liệu là khâu mở đầu thiết yếu và đặc biệt quan trọng trong nghiên cứu, học tập lịch sử. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Do hiện thực lịch sử một đi không trở lại và không thể quan sát trực tiếp hay tái tạo trong phòng thí nghiệm, nhà sử học và người học chỉ có thể tiếp cận quá khứ thông qua các dấu tích còn lưu lại. Bởi vậy, thu thập nguồn sử liệu là khâu mở đầu thiết yếu và đặc biệt quan trọng trong nghiên cứu, học tập lịch sử. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Hạch toán kinh doanh là nghiệp vụ quản lý tài chính - kinh tế của doanh nghiệp, không thuộc quy trình Sử học.",
+          "B": "Đúng. Không có sử liệu thì không thể khôi phục được lịch sử, nên thu thập nguồn sử liệu là khâu quan trọng hàng đầu trong nghiên cứu và học tập lịch sử.",
+          "C": "Sai. Xây dựng phiếu điều tra là phương pháp khảo sát định lượng phổ biến trong Xã hội học hoặc Tâm lý học đối với các hiện tượng đương đại.",
+          "D": "Sai. Sự kiện lịch sử mang tính duy nhất và không lặp lại nên không thể tiến hành thí nghiệm như trong Vật lý, Hóa học hay Sinh học."
+        },
+        "visual_summary_md": "`Quá khứ không thể quan sát trực tiếp/thí nghiệm` -> **Thu thập nguồn sử liệu** -> `Xử lý, thẩm định sử liệu` -> `Khôi phục & nhận thức lịch sử`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018, Chủ đề 1: Lịch sử và Sử học",
+            "verbatim_quote": "Hiện thực lịch sử: Là toàn bộ những gì đã diễn ra trong quá khứ, tồn tại một cách khách quan... là duy nhất và không thể thay đổi được. Nguồn sử liệu: Gồm 4 nhóm chính: sử liệu chữ viết (thành văn), sử liệu hiện vật, sử liệu truyền miệng và sử liệu hình ảnh/ghi âm/đa phương tiện.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 10 — Chủ đề 1: Thu thập và xử lý thông tin, sử liệu (GDPT 2018)",
+            "verbatim_quote": "Thu thập và xử lý sử liệu là những khâu quan trọng trong nghiên cứu, học tập, tìm hiểu lịch sử nhằm tái hiện quá khứ một cách khách quan, trung thực.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "c9383fb804bd9cb66b9bf99949ceb6cc698decf7ded9c9d2e41857c2548b5758",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "hạch toán kinh doanh.",
+          "thu thập nguồn sử liệu.",
+          "xây dựng phiếu điều tra.",
+          "tiến hành thí nghiệm"
+        ]
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0020",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 20,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Nhiệm vụ nhận thức của Sử học được thể hiện ở nội dung nào sau đây?",
+        "stem": "Nhiệm vụ nhận thức của Sử học được thể hiện ở nội dung nào sau đây?",
+        "options": [
+          "Cung cấp các tri thức khoa học về lịch sử",
+          "Giáo dục tư tưởng, tình cảm cho con người",
+          "Dự báo về tương lai của đất nước, nhân loại",
+          "Bồi đắp lòng yêu nước, tinh thần tự tôn dân tộc"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Cung cấp các tri thức khoa học về lịch sử"
+          },
+          {
+            "key": "B",
+            "text": "Giáo dục tư tưởng, tình cảm cho con người"
+          },
+          {
+            "key": "C",
+            "text": "Dự báo về tương lai của đất nước, nhân loại"
+          },
+          {
+            "key": "D",
+            "text": "Bồi đắp lòng yêu nước, tinh thần tự tôn dân tộc"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Sử học có hai nhiệm vụ cơ bản gắn liền với chức năng khoa học và chức năng xã hội là nhiệm vụ nhận thức và nhiệm vụ giáo dục, nêu gương. Trong đó, nhiệm vụ nhận thức thể hiện ở việc cung cấp các tri thức khoa học chân thực, khách quan về quá khứ để giúp con người hiểu đúng hiện thực lịch sử và quy luật vận động của xã hội. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Sử học có hai nhiệm vụ cơ bản gắn liền với chức năng khoa học và chức năng xã hội là nhiệm vụ nhận thức và nhiệm vụ giáo dục, nêu gương. Trong đó, nhiệm vụ nhận thức thể hiện ở việc cung cấp các tri thức khoa học chân thực, khách quan về quá khứ để giúp con người hiểu đúng hiện thực lịch sử và quy luật vận động của xã hội. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Cung cấp các tri thức khoa học về lịch sử giúp con người hiểu đúng quá khứ chính là nội dung cốt lõi của nhiệm vụ nhận thức trong Sử học.",
+          "B": "Sai. Giáo dục tư tưởng, tình cảm, đạo đức cho con người thuộc về nhiệm vụ giáo dục (gắn với chức năng xã hội) của Sử học, không phải nhiệm vụ nhận thức.",
+          "C": "Sai. Dự báo về tương lai là sự vận dụng bài học kinh nghiệm lịch sử để phục vụ thực tiễn cuộc sống, không phải nội dung của nhiệm vụ nhận thức quá khứ.",
+          "D": "Sai. Bồi đắp lòng yêu nước và tinh thần tự tôn dân tộc thuộc về nhiệm vụ giáo dục, nêu gương của Sử học."
+        },
+        "visual_summary_md": "| Nhiệm vụ của Sử học | Nội dung trọng tâm |\n| :--- | :--- |\n| **Nhiệm vụ nhận thức** | Cung cấp tri thức khoa học chân thực, khách quan giúp hiểu đúng quá khứ |\n| **Nhiệm vụ giáo dục** | Giáo dục tư tưởng, tình cảm, đạo đức, bồi đắp lòng yêu nước, nêu gương |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 1: Lịch sử và Sử học",
+            "verbatim_quote": "Nhiệm vụ của Sử học: Cung cấp tri thức khoa học (giúp con người hiểu đúng quá khứ) và giáo dục, nêu gương (hướng tới giá trị chân - thiện - mỹ).",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "Chương trình GDPT 2018 môn Lịch sử lớp 10 — Chủ đề: Lịch sử và Sử học",
+            "verbatim_quote": "Chức năng của Sử học gồm chức năng khoa học (khôi phục hiện thực lịch sử thật chính xác, khách quan) và chức năng xã hội (giáo dục tư tưởng, tình cảm, đạo đức, lòng yêu nước và rút ra bài học kinh nghiệm phục vụ cuộc sống hiện tại).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "13472fe9426505102e0d3f6634bcf66f4145c08ba2ddde34e85fff7c9f4749eb",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Cung cấp các tri thức khoa học về lịch sử",
+          "Giáo dục tư tưởng, tình cảm cho con người",
+          "Dự báo về tương lai của đất nước, nhân loại",
+          "Bồi đắp lòng yêu nước, tinh thần tự tôn dân tộc"
+        ]
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0028",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 28,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Toàn bộ những hình thức khác nhau của tư liệu lịch sử, chứa đựng những thông tin về quá khứ loài người được gọi là",
+        "stem": "Toàn bộ những hình thức khác nhau của tư liệu lịch sử, chứa đựng những thông tin về quá khứ loài người được gọi là",
+        "options": [
+          "sử liệu",
+          "truyền thuyết",
+          "ngữ liệu",
+          "văn bản"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "sử liệu"
+          },
+          {
+            "key": "B",
+            "text": "truyền thuyết"
+          },
+          {
+            "key": "C",
+            "text": "ngữ liệu"
+          },
+          {
+            "key": "D",
+            "text": "văn bản"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Quá khứ đã lùi xa nhưng vẫn để lại những dấu tích dưới nhiều dạng thức khác nhau như chữ viết, hiện vật, lời kể truyền miệng, hình ảnh, băng ghi âm... Toàn bộ những hình thức tư liệu lịch sử chứa đựng thông tin về quá khứ loài người đó được gọi chung là sử liệu (hay nguồn sử liệu). Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Quá khứ đã lùi xa nhưng vẫn để lại những dấu tích dưới nhiều dạng thức khác nhau như chữ viết, hiện vật, lời kể truyền miệng, hình ảnh, băng ghi âm... Toàn bộ những hình thức tư liệu lịch sử chứa đựng thông tin về quá khứ loài người đó được gọi chung là sử liệu (hay nguồn sử liệu). Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Sử liệu là thuật ngữ khoa học chỉ chung toàn bộ các loại hình tư liệu lịch sử lưu giữ thông tin về quá khứ con người.",
+          "B": "Sai. Truyền thuyết chỉ là một thể loại nhỏ thuộc nhóm sử liệu truyền miệng dân gian, thường pha trộn yếu tố kỳ ảo.",
+          "C": "Sai. Ngữ liệu là thuật ngữ thuộc ngành Ngôn ngữ học và Văn học chỉ tập hợp các mẫu ngôn từ phục vụ phân tích ngôn ngữ.",
+          "D": "Sai. Văn bản chỉ bao gồm các tài liệu thành văn (chữ viết), chưa bao quát được sử liệu hiện vật, truyền miệng hay hình ảnh."
+        },
+        "visual_summary_md": "`Dấu tích quá khứ chứa thông tin lịch sử` -> **Nguồn sử liệu (Sử liệu)** -> `4 nhóm chính: Chữ viết (thành văn) | Hiện vật | Truyền miệng | Hình ảnh - đa phương tiện`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018, Chủ đề 1: Lịch sử và Sử học",
+            "verbatim_quote": "Nguồn sử liệu: Gồm 4 nhóm chính: sử liệu chữ viết (thành văn), sử liệu hiện vật, sử liệu truyền miệng và sử liệu hình ảnh/ghi âm/đa phương tiện; phân theo giá trị gốc có sử liệu sơ cấp (gốc) và sử liệu thứ cấp (phái sinh).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "1fc4703ceb5dfebfc5997b0d350efaa03d91b96af2eacc509baeba4b85a236e6",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "sử liệu",
+          "truyền thuyết",
+          "ngữ liệu",
+          "văn bản"
+        ]
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0018",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 18,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "“Khôi phục lại hiện thực lịch sử một cách chính xác, khách quan” là chức năng nào sau đây của Sử học?",
+        "stem": "“Khôi phục lại hiện thực lịch sử một cách chính xác, khách quan” là chức năng nào sau đây của Sử học?",
+        "options": [
+          "Khoa học",
+          "Xã hội",
+          "Giáo dục",
+          "Dự báo"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Khoa học"
+          },
+          {
+            "key": "B",
+            "text": "Xã hội"
+          },
+          {
+            "key": "C",
+            "text": "Giáo dục"
+          },
+          {
+            "key": "D",
+            "text": "Dự báo"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Trong hệ thống lí luận Sử học lớp 10, Sử học gồm hai chức năng cơ bản là chức năng khoa học và chức năng xã hội. Trong đó, 'khôi phục lại hiện thực lịch sử một cách chính xác, khách quan' là nội dung cốt lõi của chức năng khoa học (còn gọi là chức năng nhận thức). Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Trong hệ thống lí luận Sử học lớp 10, Sử học gồm hai chức năng cơ bản là chức năng khoa học và chức năng xã hội. Trong đó, 'khôi phục lại hiện thực lịch sử một cách chính xác, khách quan' là nội dung cốt lõi của chức năng khoa học (còn gọi là chức năng nhận thức). Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Việc nghiên cứu sử liệu nhằm khôi phục lại hiện thực lịch sử thật chính xác, khách quan (nhận thức chân lí lịch sử) chính là chức năng khoa học của Sử học.",
+          "B": "Sai. Chức năng xã hội hướng tới phục vụ đời sống xã hội hiện tại (giáo dục tư tưởng, rút ra bài học kinh nghiệm hành động).",
+          "C": "Sai. Giáo dục (nêu gương, bồi dưỡng đạo đức) là nhiệm vụ cụ thể thuộc chức năng xã hội, không phải tên gọi chức năng khôi phục hiện thực khách quan.",
+          "D": "Sai. Dự báo xu hướng tương lai là nhiệm vụ mở rộng dựa trên kết quả nhận thức quy luật, không phải chức năng khôi phục hiện thực quá khứ."
+        },
+        "visual_summary_md": "`Khôi phục hiện thực lịch sử chính xác, khách quan` -> **Chức năng Khoa học** của Sử học",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 (3 bộ SGK Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Chủ đề 1",
+            "verbatim_quote": "Chức năng của Sử học: Gồm chức năng khoa học (khôi phục hiện thực lịch sử thật chính xác, khách quan và phát hiện quy luật vận động của lịch sử) và chức năng xã hội...",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "b342ad6349ed12671a91e2d023d68f0beb2d440c35859cdd0846b7fcedf91c71",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Khoa học",
+          "Xã hội",
+          "Giáo dục",
+          "Dự báo"
+        ]
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0015",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 15,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây phản ánh đúng về đối tượng nghiên cứu của Sử học?",
+        "stem": "Nội dung nào sau đây phản ánh đúng về đối tượng nghiên cứu của Sử học?",
+        "options": [
+          "Những hoạt động của con người trên lĩnh vực chính trị, quân sự.",
+          "Toàn bộ những hoạt động của con người diễn ra trong quá khứ",
+          "Toàn bộ những hoạt động của con người từ thời cổ đại đến cận đại.",
+          "Những hoạt động của con người từ khi xuất hiện chữ viết đến nay."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Những hoạt động của con người trên lĩnh vực chính trị, quân sự."
+          },
+          {
+            "key": "B",
+            "text": "Toàn bộ những hoạt động của con người diễn ra trong quá khứ"
+          },
+          {
+            "key": "C",
+            "text": "Toàn bộ những hoạt động của con người từ thời cổ đại đến cận đại."
+          },
+          {
+            "key": "D",
+            "text": "Những hoạt động của con người từ khi xuất hiện chữ viết đến nay."
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Đối tượng nghiên cứu của Sử học mang tính toàn diện cả về không gian, thời gian lẫn lĩnh vực hoạt động: tính từ khi con người xuất hiện trên Trái Đất cho đến ngày nay (bao gồm cả thời tiền sử chưa có chữ viết lẫn thời có chữ viết) và trên mọi lĩnh vực đời sống. Các phương án A, C, D đều mắc lỗi thu hẹp phiến diện đối tượng nghiên cứu; chỉ có phương án B phản ánh đầy đủ và chính xác nhất. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Đối tượng nghiên cứu của Sử học mang tính toàn diện cả về không gian, thời gian lẫn lĩnh vực hoạt động: tính từ khi con người xuất hiện trên Trái Đất cho đến ngày nay (bao gồm cả thời tiền sử chưa có chữ viết lẫn thời có chữ viết) và trên mọi lĩnh vực đời sống. Các phương án A, C, D đều mắc lỗi thu hẹp phiến diện đối tượng nghiên cứu; chỉ có phương án B phản ánh đầy đủ và chính xác nhất. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai vì thu hẹp phạm vi lĩnh vực (chỉ nêu chính trị, quân sự mà bỏ sót kinh tế, xã hội, văn hóa, khoa học, ngoại giao, đời sống thường nhật...).",
+          "B": "Đúng. Đối tượng nghiên cứu của Sử học hiện đại bao quát toàn bộ những hoạt động của con người diễn ra trong quá khứ trên mọi lĩnh vực và mọi thời đại.",
+          "C": "Sai vì giới hạn thiếu niên đại lịch sử (bỏ sót thời kì nguyên thủy trước cổ đại và thời kì hiện đại sau cận đại).",
+          "D": "Sai vì giới hạn từ khi có chữ viết đến nay (bỏ sót toàn bộ thời kì tiền sử lâu dài của loài người trước khi chữ viết ra đời)."
+        },
+        "visual_summary_md": "**Đối tượng Sử học = Toàn diện:**\n- Thời gian: Từ khi con người xuất hiện -> Quá khứ gần nhất (cả trước & sau khi có chữ viết)\n- Lĩnh vực: Chính trị + Quân sự + Kinh tế + Xã hội + Văn hóa + Đời sống\n=> **Toàn bộ hoạt động của con người diễn ra trong quá khứ**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Cánh diều, tr. 6 & Tổng hợp Lịch sử 10 — Chủ đề 1",
+            "verbatim_quote": "Đối tượng nghiên cứu: Toàn bộ quá khứ của loài người (từ cá nhân, nhóm xã hội, quốc gia, khu vực đến thế giới trên mọi lĩnh vực chính trị, kinh tế, xã hội, văn hóa, quân sự, ngoại giao).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "745abf10d40971e6ee85b8f3f31a8bdc39fe3a1b12de69cfdd9230b25da12fcb",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Những hoạt động của con người trên lĩnh vực chính trị, quân sự.",
+          "Toàn bộ những hoạt động của con người diễn ra trong quá khứ",
+          "Toàn bộ những hoạt động của con người từ thời cổ đại đến cận đại.",
+          "Những hoạt động của con người từ khi xuất hiện chữ viết đến nay."
+        ]
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0012",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 12,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây phản ánh đúng đối tượng nghiên cứu của Sử học?",
+        "stem": "Nội dung nào sau đây phản ánh đúng đối tượng nghiên cứu của Sử học?",
+        "options": [
+          "Những hoạt động của con người trong quá khứ.",
+          "Quá trình hình thành và phát triển của vũ trụ.",
+          "Những hoạt động của con người trong tương lai.",
+          "Quá trình tiến hóa của các sinh vật trên Trái Đất."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Những hoạt động của con người trong quá khứ."
+          },
+          {
+            "key": "B",
+            "text": "Quá trình hình thành và phát triển của vũ trụ."
+          },
+          {
+            "key": "C",
+            "text": "Những hoạt động của con người trong tương lai."
+          },
+          {
+            "key": "D",
+            "text": "Quá trình tiến hóa của các sinh vật trên Trái Đất."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Khác với các ngành khoa học tự nhiên nghiên cứu giới tự nhiên (vũ trụ, địa chất, sinh vật), Sử học là ngành khoa học xã hội và nhân văn lấy toàn bộ quá khứ của loài người — tức những hoạt động đa dạng của con người từ khi xuất hiện đến nay — làm đối tượng nghiên cứu. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Khác với các ngành khoa học tự nhiên nghiên cứu giới tự nhiên (vũ trụ, địa chất, sinh vật), Sử học là ngành khoa học xã hội và nhân văn lấy toàn bộ quá khứ của loài người — tức những hoạt động đa dạng của con người từ khi xuất hiện đến nay — làm đối tượng nghiên cứu. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Đối tượng nghiên cứu của Sử học là quá trình phát sinh, phát triển của xã hội loài người và toàn bộ những hoạt động của con người trong quá khứ.",
+          "B": "Sai. Quá trình hình thành và phát triển của vũ trụ là đối tượng nghiên cứu của Thiên văn học.",
+          "C": "Sai. Những hoạt động chưa diễn ra trong tương lai không phải đối tượng nghiên cứu của Sử học (Sử học chỉ có thể góp phần dự báo xu hướng tương lai từ bài học quá khứ).",
+          "D": "Sai. Quá trình tiến hóa của các sinh vật trên Trái Đất là đối tượng của Sinh học và Cổ sinh vật học."
+        },
+        "visual_summary_md": "**Phân biệt đối tượng nghiên cứu:**\n- Thiên văn học -> Vũ trụ\n- Sinh học -> Giới sinh vật\n- **Sử học -> Toàn bộ hoạt động của con người trong quá khứ**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 (3 bộ SGK Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Chủ đề 1",
+            "verbatim_quote": "Đối tượng nghiên cứu: Toàn bộ quá khứ của loài người (từ cá nhân, nhóm xã hội, quốc gia, khu vực đến thế giới trên mọi lĩnh vực chính trị, kinh tế, xã hội, văn hóa, quân sự, ngoại giao).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "00dd93f88ac174de15657c5acb449effe26a2a51801f7127f3b357136b2a2d01",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Những hoạt động của con người trong quá khứ.",
+          "Quá trình hình thành và phát triển của vũ trụ.",
+          "Những hoạt động của con người trong tương lai.",
+          "Quá trình tiến hóa của các sinh vật trên Trái Đất."
+        ]
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0024",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 24,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Học tập và tìm hiểu lịch sử giúp đưa lại những cơ hội nghề nghiệp mới trên lĩnh vực nào sau đây?",
+        "stem": "Học tập và tìm hiểu lịch sử giúp đưa lại những cơ hội nghề nghiệp mới trên lĩnh vực nào sau đây?",
+        "options": [
+          "Công nghệ thông tin",
+          "Chế biến thủy sản",
+          "Công nghiệp văn hóa",
+          "Xuất khẩu dầu mỏ"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Công nghệ thông tin"
+          },
+          {
+            "key": "B",
+            "text": "Chế biến thủy sản"
+          },
+          {
+            "key": "C",
+            "text": "Công nghiệp văn hóa"
+          },
+          {
+            "key": "D",
+            "text": "Xuất khẩu dầu mỏ"
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Trong bối cảnh phát triển kinh tế tri thức và hội nhập hiện nay, việc học tập, tìm hiểu sâu sắc lịch sử và di sản dân tộc đã mở ra nhiều cơ hội nghề nghiệp mới hấp dẫn gắn liền với ngành công nghiệp văn hóa (như sản xuất phim lịch sử, thiết kế mỹ thuật - cổ phục, trò chơi điện tử đề tài lịch sử, truyền thông di sản, du lịch văn hóa). Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Trong bối cảnh phát triển kinh tế tri thức và hội nhập hiện nay, việc học tập, tìm hiểu sâu sắc lịch sử và di sản dân tộc đã mở ra nhiều cơ hội nghề nghiệp mới hấp dẫn gắn liền với ngành công nghiệp văn hóa (như sản xuất phim lịch sử, thiết kế mỹ thuật - cổ phục, trò chơi điện tử đề tài lịch sử, truyền thông di sản, du lịch văn hóa). Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. Công nghệ thông tin có nền tảng chuyên môn cốt lõi là khoa học máy tính, lập trình và kỹ thuật phần mềm.",
+          "B": "Sai. Chế biến thủy sản thuộc lĩnh vực công nghiệp thực phẩm và ngư nghiệp, không phải lĩnh vực nghề nghiệp trực tiếp mở ra từ tri thức lịch sử.",
+          "C": "Đúng. Lịch sử và văn hóa cung cấp chất liệu sáng tạo trực tiếp, tạo ra nhiều cơ hội việc làm mới trong các ngành công nghiệp văn hóa và du lịch.",
+          "D": "Sai. Xuất khẩu dầu mỏ thuộc lĩnh vực khai khoáng năng lượng và ngoại thương hàng hóa."
+        },
+        "visual_summary_md": "`Tri thức Lịch sử + Sáng tạo hiện đại` -> **Cơ hội nghề nghiệp mới** -> `Công nghiệp văn hóa (điện ảnh, thiết kế, xuất bản, nghệ thuật biểu diễn) & Du lịch văn hóa`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 10 — Chủ đề 1 & Chủ đề 2 (Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo)",
+            "verbatim_quote": "Học tập và khám phá lịch sử đưa lại những cơ hội nghề nghiệp mới đầy triển vọng trong lĩnh vực công nghiệp văn hóa, bảo tồn di sản và du lịch văn hóa.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Kết nối tri thức với cuộc sống, tr. 20 (Tư liệu chuẩn #12)",
+            "verbatim_quote": "Đó là sự chăm lo bảo tồn và phát huy nguồn lực cốt lõi cho sự phát triển bền vững, hiệu quả của ngành du lịch nói chung và du lịch văn hóa nói riêng.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "047ce39f3f7ac42fd2ccb3120916731e922d394c7094240901304281e97dc7c8",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Công nghệ thông tin",
+          "Chế biến thủy sản",
+          "Công nghiệp văn hóa",
+          "Xuất khẩu dầu mỏ"
+        ]
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0031",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 31,
+        "topic": "Chủ đề 1: Lịch sử và Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Phân loại, đánh giá, thẩm định, so sánh nguồn sử liệu là các bước cơ bản của quá trình",
+        "stem": "Phân loại, đánh giá, thẩm định, so sánh nguồn sử liệu là các bước cơ bản của quá trình",
+        "options": [
+          "xử lý thông tin sử liệu",
+          "tiến hành thí nghiệm lịch sử",
+          "sưu tầm, thu thập sử liệu",
+          "tìm hiểu các di chỉ khảo cổ"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "xử lý thông tin sử liệu"
+          },
+          {
+            "key": "B",
+            "text": "tiến hành thí nghiệm lịch sử"
+          },
+          {
+            "key": "C",
+            "text": "sưu tầm, thu thập sử liệu"
+          },
+          {
+            "key": "D",
+            "text": "tìm hiểu các di chỉ khảo cổ"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Sau khi tập hợp được các nguồn tư liệu lịch sử thô, người nghiên cứu hoặc người học phải tiến hành chọn lọc, phân loại theo nhóm/dạng thức, đồng thời thẩm định tính xác thực, đối chiếu so sánh và đánh giá giá trị của chúng. Toàn bộ các thao tác đó cấu thành quá trình xử lý thông tin sử liệu. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Sau khi tập hợp được các nguồn tư liệu lịch sử thô, người nghiên cứu hoặc người học phải tiến hành chọn lọc, phân loại theo nhóm/dạng thức, đồng thời thẩm định tính xác thực, đối chiếu so sánh và đánh giá giá trị của chúng. Toàn bộ các thao tác đó cấu thành quá trình xử lý thông tin sử liệu. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Chọn lọc, phân loại, thẩm định, so sánh và đánh giá độ tin cậy của sử liệu là các bước cơ bản của quá trình xử lý thông tin sử liệu.",
+          "B": "Sai. Trong nghiên cứu lịch sử không tồn tại khái niệm tiến hành thí nghiệm lặp lại sự kiện quá khứ.",
+          "C": "Sai. Sưu tầm, thu thập sử liệu chỉ dừng ở bước lập danh mục và tìm kiếm, tập hợp các nguồn tư liệu liên quan về một mối.",
+          "D": "Sai. Tìm hiểu các di chỉ khảo cổ chỉ là hoạt động khảo sát một loại hình sử liệu hiện vật cụ thể, không bao hàm toàn bộ quy trình phân loại và thẩm định sử liệu."
+        },
+        "visual_summary_md": "`Nguồn sử liệu đã thu thập` -> `Chọn lọc, phân loại` -> `Thẩm định, so sánh, đánh giá giá trị` => **Quá trình xử lý thông tin sử liệu**",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 10 — Chủ đề 1: Thu thập và xử lý thông tin, sử liệu (GDPT 2018)",
+            "verbatim_quote": "Xử lý thông tin và sử liệu bao gồm các bước chọn lọc, phân loại sử liệu, xác minh tính xác thực, thẩm định, đối chiếu so sánh và đánh giá giá trị của các nguồn sử liệu.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018, Chủ đề 1: Lịch sử và Sử học",
+            "verbatim_quote": "Nguyên tắc cơ bản của Sử học: Khách quan, trung thực, nhân văn và tiến bộ... Nguồn sử liệu phân theo giá trị gốc có sử liệu sơ cấp (gốc) và sử liệu thứ cấp (phái sinh).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "6196c8b848373c188eab7c2dfa0001acc524b1b3f9b1357833c6ce21b062b093",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "xử lý thông tin sử liệu",
+          "tiến hành thí nghiệm lịch sử",
+          "sưu tầm, thu thập sử liệu",
+          "tìm hiểu các di chỉ khảo cổ"
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "question_id": "ex_72f2cd15b1_q0041",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 41,
+        "topic": "Chủ đề 1: Lịch sử và Sử học (Tính đa dạng trong nhận thức lịch sử)",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\nBia tưởng niệm thủ lĩnh La – pu – la – pu (Xê – bu, Phi – lip – pin) có viết: Tại nơi đây, vào ngày 27 – 4 – 1521, La – pu – la – pu và người dân địa phương đã đẩy lui quân xâm lược Tây Ban Nha và giết\nchết viên chỉ huy là Phéc – đi – năng Ma – gien – lăng. Do đó, La – pu – la – pu đã trở thành người Phi – lip – pin đầu tiên đánh đuổi quân xâm lược châu Âu.\nBia tưởng niệm Ma – gien – lăng (Xê – bu, Phi – lip – pin) có viết: Tại nơi đây, trong cuộc đụng độ với các chiến binh của La – pu – la – pu – thủ lĩnh đảo Mác – tan, Ma – gien – lăng đã chết vào ngày 27 – 4 – 1521. Vích – to – ri – a, một trong những con tàu của đoàn thám hiểm do Gioan Xê – bát – ti – an Ê – ca – nô chỉ huy đã rời Xê – bu vào ngày 1 – 5 – 1521, trở về Xan Lu – ca đờ Ba – ra – mê – đa (Tây Ban Nha) vào ngày 6 – 9 – 1522 và hoàn thành chuyến đi vòng quanh thế giới đầu tiên bằng đường biển\n(Dẫn theo Sách giáo khoa Lịch sử 10, bộ kết nối tri thức với cuộc sống, tr. 8)",
+        "passage": "Đọc đoạn tư liệu sau đây:\nBia tưởng niệm thủ lĩnh La – pu – la – pu (Xê – bu, Phi – lip – pin) có viết: Tại nơi đây, vào ngày 27 – 4 – 1521, La – pu – la – pu và người dân địa phương đã đẩy lui quân xâm lược Tây Ban Nha và giết\nchết viên chỉ huy là Phéc – đi – năng Ma – gien – lăng. Do đó, La – pu – la – pu đã trở thành người Phi – lip – pin đầu tiên đánh đuổi quân xâm lược châu Âu.\nBia tưởng niệm Ma – gien – lăng (Xê – bu, Phi – lip – pin) có viết: Tại nơi đây, trong cuộc đụng độ với các chiến binh của La – pu – la – pu – thủ lĩnh đảo Mác – tan, Ma – gien – lăng đã chết vào ngày 27 – 4 – 1521. Vích – to – ri – a, một trong những con tàu của đoàn thám hiểm do Gioan Xê – bát – ti – an Ê – ca – nô chỉ huy đã rời Xê – bu vào ngày 1 – 5 – 1521, trở về Xan Lu – ca đờ Ba – ra – mê – đa (Tây Ban Nha) vào ngày 6 – 9 – 1522 và hoàn thành chuyến đi vòng quanh thế giới đầu tiên bằng đường biển\n(Dẫn theo Sách giáo khoa Lịch sử 10, bộ kết nối tri thức với cuộc sống, tr. 8)",
+        "source": "Tư liệu đề bài — SGK Lịch sử 10, bộ Kết nối tri thức với cuộc sống (Chủ đề 1)",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Cả hai tấm bia tưởng niệm đều đề cập đến một sự kiện lịch sử diễn ra vào ngày 27 – 4 – 1521, liên quan đến hai nhân vật là La – pu – la – pu và Ma – gien – lăng.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Cả hai tấm bia tưởng niệm đều ghi nhận cùng một hiện thực lịch sử diễn ra ngày 27 – 4 – 1521 tại Xê-bu (đảo Mác-tan): cuộc giao chiến giữa lực lượng của thủ lĩnh La-pu-la-pu và đoàn của Ma-gien-lăng khiến Ma-gien-lăng thiệt mạng.",
+            "explanation": "Đúng. Cả hai tấm bia tưởng niệm đều ghi nhận cùng một hiện thực lịch sử diễn ra ngày 27 – 4 – 1521 tại Xê-bu (đảo Mác-tan): cuộc giao chiến giữa lực lượng của thủ lĩnh La-pu-la-pu và đoàn của Ma-gien-lăng khiến Ma-gien-lăng thiệt mạng.",
+            "citation_quote": "Tại nơi đây, vào ngày 27 – 4 – 1521, La – pu – la – pu và người dân địa phương đã đẩy lui quân xâm lược Tây Ban Nha và giết chết viên chỉ huy là Phéc – đi – năng Ma – gien – lăng."
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Theo tấm bia tưởng niệm La – pu – la – pu thì đội quân của Ma – gien – lăng là một đội quân đi xâm lược và La – pu – la – pu là một anh hùng đánh đuổi quân xâm lược.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Trên tấm bia tưởng niệm La-pu-la-pu (từ góc nhìn dân tộc Phi-líp-pin), quân Tây Ban Nha do Ma-gien-lăng chỉ huy được gọi là 'quân xâm lược' và La-pu-la-pu được tôn vinh là người Phi-líp-pin đầu tiên đánh đuổi quân xâm lược châu Âu.",
+            "explanation": "Đúng. Trên tấm bia tưởng niệm La-pu-la-pu (từ góc nhìn dân tộc Phi-líp-pin), quân Tây Ban Nha do Ma-gien-lăng chỉ huy được gọi là 'quân xâm lược' và La-pu-la-pu được tôn vinh là người Phi-líp-pin đầu tiên đánh đuổi quân xâm lược châu Âu.",
+            "citation_quote": "Do đó, La – pu – la – pu đã trở thành người Phi – lip – pin đầu tiên đánh đuổi quân xâm lược châu Âu."
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Theo tấm bia tưởng niệm Ma – gien – lăng thì đội quân của La – pu – la – pu là một đội quân đi xâm lược và Ma – gien – lăng là một anh hùng đánh đuổi quân xâm lược.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai do xuyên tạc nội dung tư liệu. Tấm bia tưởng niệm Ma-gien-lăng không hề gọi lực lượng của La-pu-la-pu là quân xâm lược mà ghi khách quan là 'các chiến binh của La-pu-la-pu – thủ lĩnh đảo Mác-tan', còn đoàn tàu của Ma-gien-lăng được gọi là 'đoàn thám hiểm'.",
+            "explanation": "Sai do xuyên tạc nội dung tư liệu. Tấm bia tưởng niệm Ma-gien-lăng không hề gọi lực lượng của La-pu-la-pu là quân xâm lược mà ghi khách quan là 'các chiến binh của La-pu-la-pu – thủ lĩnh đảo Mác-tan', còn đoàn tàu của Ma-gien-lăng được gọi là 'đoàn thám hiểm'.",
+            "citation_quote": "Tại nơi đây, trong cuộc đụng độ với các chiến binh của La – pu – la – pu – thủ lĩnh đảo Mác – tan, Ma – gien – lăng đã chết vào ngày 27 – 4 – 1521."
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Hai tấm bia tưởng niệm có sự khác nhau về nguồn sử liệu nhưng lại giống nhau về thế giới quan và quan điểm tiếp cận lịch sử.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở vế 'giống nhau về thế giới quan và quan điểm tiếp cận lịch sử'. Hai tấm bia cùng thuộc loại hình sử liệu thành văn/hiện vật bia kí nhưng lại khác biệt rõ rệt về lập trường và quan điểm tiếp cận lịch sử (góc nhìn kháng chiến chống xâm lược của cư dân bản địa khác với góc nhìn phát kiến địa lí phương Tây).",
+            "explanation": "Sai ở vế 'giống nhau về thế giới quan và quan điểm tiếp cận lịch sử'. Hai tấm bia cùng thuộc loại hình sử liệu thành văn/hiện vật bia kí nhưng lại khác biệt rõ rệt về lập trường và quan điểm tiếp cận lịch sử (góc nhìn kháng chiến chống xâm lược của cư dân bản địa khác với góc nhìn phát kiến địa lí phương Tây).",
+            "citation_quote": "La – pu – la – pu đã trở thành người Phi – lip – pin đầu tiên đánh đuổi quân xâm lược châu Âu... một trong những con tàu của đoàn thám hiểm... hoàn thành chuyến đi vòng quanh thế giới đầu tiên bằng đường biển"
+          }
+        ],
+        "explain": "Đoạn tư liệu trích từ SGK Lịch sử 10 (bộ Kết nối tri thức với cuộc sống) đối sánh hai tấm bia tưởng niệm đặt tại Xê-bu (Phi-líp-pin) cùng viết về trận đụng độ ngày 27 – 4 – 1521 giữa lực lượng của thủ lĩnh bản địa La-pu-la-pu và đoàn của Ma-gien-lăng. Dù cùng phản ánh một hiện thực lịch sử, hai tấm bia lại thể hiện hai góc nhìn, lập trường và quan điểm tiếp cận khác nhau (bảo vệ độc lập chống xâm lược của người bản địa so với góc nhìn thám hiểm hàng hải vòng quanh thế giới của phương Tây).",
+        "explanation_general": "Đoạn tư liệu trích từ SGK Lịch sử 10 (bộ Kết nối tri thức với cuộc sống) đối sánh hai tấm bia tưởng niệm đặt tại Xê-bu (Phi-líp-pin) cùng viết về trận đụng độ ngày 27 – 4 – 1521 giữa lực lượng của thủ lĩnh bản địa La-pu-la-pu và đoàn của Ma-gien-lăng. Dù cùng phản ánh một hiện thực lịch sử, hai tấm bia lại thể hiện hai góc nhìn, lập trường và quan điểm tiếp cận khác nhau (bảo vệ độc lập chống xâm lược của người bản địa so với góc nhìn thám hiểm hàng hải vòng quanh thế giới của phương Tây).",
+        "visual_summary_md": "| Nguồn tư liệu (Xê-bu, Phi-líp-pin) | Hiện thực chung | Quan điểm tiếp cận / Nhận thức lịch sử |\n| :--- | :---: | :--- |\n| **Bia tưởng niệm La-pu-la-pu** | Trận đụng độ ngày 27-4-1521, Ma-gien-lăng tử trận | Tôn vinh anh hùng bản địa đầu tiên đánh đuổi quân xâm lược châu Âu |\n| **Bia tưởng niệm Ma-gien-lăng** | Trận đụng độ ngày 27-4-1521, Ma-gien-lăng tử trận | Ghi nhận đoàn thám hiểm hoàn thành chuyến đi vòng quanh thế giới |",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề bài — SGK Lịch sử 10, bộ Kết nối tri thức với cuộc sống (Chủ đề 1)",
+            "verbatim_quote": "Bia tưởng niệm thủ lĩnh La – pu – la – pu (Xê – bu, Phi – lip – pin) có viết: Tại nơi đây, vào ngày 27 – 4 – 1521, La – pu – la – pu và người dân địa phương đã đẩy lui quân xâm lược Tây Ban Nha... Bia tưởng niệm Ma – gien – lăng (Xê – bu, Phi – lip – pin) có viết: Tại nơi đây, trong cuộc đụng độ với các chiến binh của La – pu – la – pu...",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 (3 bộ SGK GDPT 2018: Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Chủ đề 1",
+            "verbatim_quote": "Nhận thức lịch sử xuất hiện sau hiện thực lịch sử, vừa có tính khách quan vừa mang tính chủ quan, rất đa dạng và có thể thay đổi, bổ sung theo thời gian khi có thêm tư liệu mới, phương pháp mới hoặc góc tiếp cận mới.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "c5fd0764e9567c204661d2325cd2d3a8f9615f6784e40bc0f592fed55c7d6330",
+        "isVerifiedFromKhoTaiLieu": true
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0039",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 39,
+        "topic": "Chủ đề 1: Lịch sử và Sử học (Hiện thực lịch sử và Nhận thức lịch sử)",
+        "difficulty": "van_dung",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\nĐầu tháng 8 – 1945, quân đội Mĩ ném hai quả bom nguyên tử xuống thành phố Hi – rô – si – ma và Na – ga – xa – ki của Nhật Bản. Đây là một hiện thực lịch sử, nhưng đến nay, hiện thực lịch sử này vẫn còn những nhận thức, đánh giá trái chiều:\nLuồng ý kiến thứ nhất: Mỹ ném bom nguyên tử xuống Nhật Bản làm cho Chiến tranh thế giới thứ hai chấm dứt sớm hơn nhiều tháng, hạn chế thiệt hại sinh mạng cho các bên tham chiến.\nLuồng ý kiến thứ hai: Mỹ không cần thiết phải ném bom nguyên tử. Đó là tội ác chiến tranh, là hành vi tàn bạo chống lại lịch sử loài người.\n(Sách giáo khoa Lịch sử 10, bộ cánh diều, tr. 4)",
+        "passage": "Đọc đoạn tư liệu sau đây:\nĐầu tháng 8 – 1945, quân đội Mĩ ném hai quả bom nguyên tử xuống thành phố Hi – rô – si – ma và Na – ga – xa – ki của Nhật Bản. Đây là một hiện thực lịch sử, nhưng đến nay, hiện thực lịch sử này vẫn còn những nhận thức, đánh giá trái chiều:\nLuồng ý kiến thứ nhất: Mỹ ném bom nguyên tử xuống Nhật Bản làm cho Chiến tranh thế giới thứ hai chấm dứt sớm hơn nhiều tháng, hạn chế thiệt hại sinh mạng cho các bên tham chiến.\nLuồng ý kiến thứ hai: Mỹ không cần thiết phải ném bom nguyên tử. Đó là tội ác chiến tranh, là hành vi tàn bạo chống lại lịch sử loài người.\n(Sách giáo khoa Lịch sử 10, bộ cánh diều, tr. 4)",
+        "source": "Tư liệu đề bài — SGK Lịch sử 10, bộ Cánh diều (Chủ đề 1: Lịch sử và Sử học)",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Hiện thực lịch sử là đầu tháng 8 – 1945, quân đội Mĩ ném bom nguyên tử xuống hai thành phố lớn của Nhật Bản.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Việc đầu tháng 8 – 1945 quân đội Mỹ ném hai quả bom nguyên tử xuống hai thành phố Hi-rô-si-ma và Na-ga-xa-ki của Nhật Bản là sự kiện có thật đã diễn ra trong quá khứ, tồn tại khách quan độc lập với ý muốn con người — đó là hiện thực lịch sử.",
+            "explanation": "Đúng. Việc đầu tháng 8 – 1945 quân đội Mỹ ném hai quả bom nguyên tử xuống hai thành phố Hi-rô-si-ma và Na-ga-xa-ki của Nhật Bản là sự kiện có thật đã diễn ra trong quá khứ, tồn tại khách quan độc lập với ý muốn con người — đó là hiện thực lịch sử.",
+            "citation_quote": "Đầu tháng 8 – 1945, quân đội Mĩ ném hai quả bom nguyên tử xuống thành phố Hi – rô – si – ma và Na – ga – xa – ki của Nhật Bản. Đây là một hiện thực lịch sử"
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Nhận thức “Mỹ ném bom nguyên tử xuống Nhật Bản hạn chế thiệt hại sinh mạng cho các bên tham chiến” có trước sự kiện Mỹ ném bom nguyên tử xuống Nhật Bản.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ 'có trước sự kiện'. Mọi nhận thức, đánh giá về sự kiện lịch sử (nhận thức lịch sử) đều chỉ xuất hiện sau khi hiện thực lịch sử đó đã diễn ra trong thực tế, không thể có trước hiện thực lịch sử.",
+            "explanation": "Sai ở cụm từ 'có trước sự kiện'. Mọi nhận thức, đánh giá về sự kiện lịch sử (nhận thức lịch sử) đều chỉ xuất hiện sau khi hiện thực lịch sử đó đã diễn ra trong thực tế, không thể có trước hiện thực lịch sử.",
+            "citation_quote": "Nhận thức lịch sử xuất hiện sau hiện thực lịch sử, vừa có tính khách quan vừa mang tính chủ quan."
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Nhận thức “Mỹ không cần thiết phải ném bom nguyên tử. Đó là tội ác chiến tranh” có sau sự kiện Mỹ ném bom nguyên tử xuống Nhật Bản.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Luồng ý kiến thứ hai ('Mỹ không cần thiết phải ném bom nguyên tử. Đó là tội ác chiến tranh') là sự nhìn nhận, phán xét của con người về hành động ném bom của Mỹ nên xuất hiện sau khi sự kiện lịch sử đã xảy ra.",
+            "explanation": "Đúng. Luồng ý kiến thứ hai ('Mỹ không cần thiết phải ném bom nguyên tử. Đó là tội ác chiến tranh') là sự nhìn nhận, phán xét của con người về hành động ném bom của Mỹ nên xuất hiện sau khi sự kiện lịch sử đã xảy ra.",
+            "citation_quote": "Luồng ý kiến thứ hai: Mỹ không cần thiết phải ném bom nguyên tử. Đó là tội ác chiến tranh, là hành vi tàn bạo chống lại lịch sử loài người."
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Sự kiện quân đội Mỹ ném bom nguyên tử xuống Nhật Bản được nhận thức giống nhau và khách quan.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ 'được nhận thức giống nhau và khách quan'. Ngay trong tư liệu khẳng định rõ sự kiện này 'vẫn còn những nhận thức, đánh giá trái chiều' (hai luồng ý kiến đối lập nhau), bởi nhận thức lịch sử luôn đa dạng và chịu chi phối bởi góc nhìn, lập trường chủ quan của người nhận thức.",
+            "explanation": "Sai ở cụm từ 'được nhận thức giống nhau và khách quan'. Ngay trong tư liệu khẳng định rõ sự kiện này 'vẫn còn những nhận thức, đánh giá trái chiều' (hai luồng ý kiến đối lập nhau), bởi nhận thức lịch sử luôn đa dạng và chịu chi phối bởi góc nhìn, lập trường chủ quan của người nhận thức.",
+            "citation_quote": "Đây là một hiện thực lịch sử, nhưng đến nay, hiện thực lịch sử này vẫn còn những nhận thức, đánh giá trái chiều"
+          }
+        ],
+        "explain": "Đoạn tư liệu trích từ SGK Lịch sử 10 (bộ Cánh diều) là ví dụ điển hình để phân biệt hai khái niệm 'hiện thực lịch sử' và 'nhận thức lịch sử'. Sự kiện đầu tháng 8 – 1945 quân đội Mỹ ném hai quả bom nguyên tử xuống Hi-rô-si-ma và Na-ga-xa-ki là hiện thực lịch sử (có trước, duy nhất, tồn tại khách quan). Ngược lại, hai luồng ý kiến đánh giá trái chiều về sự kiện đó là nhận thức lịch sử (xuất hiện sau sự kiện, rất đa dạng, khác nhau và mang yếu tố chủ quan của người nhận thức).",
+        "explanation_general": "Đoạn tư liệu trích từ SGK Lịch sử 10 (bộ Cánh diều) là ví dụ điển hình để phân biệt hai khái niệm 'hiện thực lịch sử' và 'nhận thức lịch sử'. Sự kiện đầu tháng 8 – 1945 quân đội Mỹ ném hai quả bom nguyên tử xuống Hi-rô-si-ma và Na-ga-xa-ki là hiện thực lịch sử (có trước, duy nhất, tồn tại khách quan). Ngược lại, hai luồng ý kiến đánh giá trái chiều về sự kiện đó là nhận thức lịch sử (xuất hiện sau sự kiện, rất đa dạng, khác nhau và mang yếu tố chủ quan của người nhận thức).",
+        "visual_summary_md": "| Tiêu chí | Hiện thực lịch sử | Nhận thức lịch sử |\n| :--- | :--- | :--- |\n| **Biểu hiện trong tư liệu** | Tháng 8-1945, Mỹ ném 2 quả bom nguyên tử xuống Nhật Bản | Hai luồng ý kiến đánh giá trái chiều về hành động của Mỹ |\n| **Trình tự xuất hiện** | Luôn **có trước** | Luôn xuất hiện **có sau** hiện thực lịch sử |\n| **Tính chất** | **Duy nhất**, hoàn toàn **khách quan**, không thể thay đổi | **Đa dạng, khác nhau**, vừa khách quan vừa mang tính **chủ quan** |",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề bài — SGK Lịch sử 10, bộ Cánh diều (Chủ đề 1: Lịch sử và Sử học)",
+            "verbatim_quote": "Đầu tháng 8 – 1945, quân đội Mĩ ném hai quả bom nguyên tử xuống thành phố Hi – rô – si – ma và Na – ga – xa – ki của Nhật Bản. Đây là một hiện thực lịch sử, nhưng đến nay, hiện thực lịch sử này vẫn còn những nhận thức, đánh giá trái chiều.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 (3 bộ SGK GDPT 2018: Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Chủ đề 1",
+            "verbatim_quote": "Hiện thực lịch sử: có trước nhận thức lịch sử, là duy nhất và không thể thay đổi được. Nhận thức lịch sử: xuất hiện sau hiện thực lịch sử, vừa có tính khách quan vừa mang tính chủ quan, rất đa dạng và có thể thay đổi, bổ sung.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "a81375bde7ce396403e75e1a6144bbe5b7c8592d141e51af84514f47ab2e39d7",
+        "isVerifiedFromKhoTaiLieu": true
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0045",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 45,
+        "topic": "Chủ đề 1: Lịch sử và Sử học (Chức năng xã hội và bài học kinh nghiệm từ lịch sử)",
+        "difficulty": "van_dung",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\nĐại tướng Võ Nguyên Giáp kể lại rằng, “đứng trước khả năng phải bắt buộc cầm súng đánh thực dân, Bác Hồ sai người đi tìm cuốn Việt Nam sử lược – khi đó là cuốn sách duy nhất biên soạn mạch lạc về lịch sử nước nhà để trao cho các vị lãnh đạo cuộc kháng chiến đọc. Không chỉ chí khí của người xưa mà nhiều bài học về cách đánh và cách thắng của ông cha chúng ta đem lại những tri thức rất bổ ích cho cuộc chiến đấu ở thế kỉ XX”.\n(Dương Trung Quốc, Võ Nguyên Giáp dưới góc nhìn của người viết sử, Báo Tuổi trẻ ngày 6 – 5 – 2004)",
+        "passage": "Đọc đoạn tư liệu sau đây:\nĐại tướng Võ Nguyên Giáp kể lại rằng, “đứng trước khả năng phải bắt buộc cầm súng đánh thực dân, Bác Hồ sai người đi tìm cuốn Việt Nam sử lược – khi đó là cuốn sách duy nhất biên soạn mạch lạc về lịch sử nước nhà để trao cho các vị lãnh đạo cuộc kháng chiến đọc. Không chỉ chí khí của người xưa mà nhiều bài học về cách đánh và cách thắng của ông cha chúng ta đem lại những tri thức rất bổ ích cho cuộc chiến đấu ở thế kỉ XX”.\n(Dương Trung Quốc, Võ Nguyên Giáp dưới góc nhìn của người viết sử, Báo Tuổi trẻ ngày 6 – 5 – 2004)",
+        "source": "Tư liệu đề bài — Dương Trung Quốc, Võ Nguyên Giáp dưới góc nhìn của người viết sử, Báo Tuổi trẻ (6-5-2004)",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Đoạn tư liệu nhấn mạnh quan điểm của Võ Nguyên Giáp về vị trí, tầm quan trọng của bộ môn Lịch sử trong việc giáo dục truyền thống yêu nước cho nhân dân.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai do lệch đối tượng và nội dung phản ánh. Đoạn tư liệu kể lại việc Chủ tịch Hồ Chí Minh trao cuốn 'Việt Nam sử lược' cho 'các vị lãnh đạo cuộc kháng chiến đọc' nhằm tiếp thu chí khí và bài học đánh giặc giữ nước của cha ông, chứ không bàn về vị trí của 'bộ môn Lịch sử' (môn học nhà trường) trong giáo dục truyền thống cho nhân dân nói chung.",
+            "explanation": "Sai do lệch đối tượng và nội dung phản ánh. Đoạn tư liệu kể lại việc Chủ tịch Hồ Chí Minh trao cuốn 'Việt Nam sử lược' cho 'các vị lãnh đạo cuộc kháng chiến đọc' nhằm tiếp thu chí khí và bài học đánh giặc giữ nước của cha ông, chứ không bàn về vị trí của 'bộ môn Lịch sử' (môn học nhà trường) trong giáo dục truyền thống cho nhân dân nói chung.",
+            "citation_quote": "Bác Hồ sai người đi tìm cuốn Việt Nam sử lược – khi đó là cuốn sách duy nhất biên soạn mạch lạc về lịch sử nước nhà để trao cho các vị lãnh đạo cuộc kháng chiến đọc."
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Toàn bộ cuộc chiến đấu của nhân dân ta trong thế kỉ XX chỉ có thể được khôi phục lại qua cuốn Việt Nam sử lược.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở từ khóa tuyệt đối 'chỉ có thể' và sai niên đại lịch sử. Cuốn 'Việt Nam sử lược' (Trần Trọng Kim, xuất bản lần đầu năm 1920) chỉ biên soạn lịch sử Việt Nam từ thời cổ đại đến đầu thời Pháp thuộc, nên hoàn toàn không thể khôi phục toàn bộ cuộc chiến đấu của nhân dân ta trong suốt thế kỉ XX.",
+            "explanation": "Sai ở từ khóa tuyệt đối 'chỉ có thể' và sai niên đại lịch sử. Cuốn 'Việt Nam sử lược' (Trần Trọng Kim, xuất bản lần đầu năm 1920) chỉ biên soạn lịch sử Việt Nam từ thời cổ đại đến đầu thời Pháp thuộc, nên hoàn toàn không thể khôi phục toàn bộ cuộc chiến đấu của nhân dân ta trong suốt thế kỉ XX.",
+            "citation_quote": "nhiều bài học về cách đánh và cách thắng của ông cha chúng ta đem lại những tri thức rất bổ ích cho cuộc chiến đấu ở thế kỉ XX."
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Một trong những chức năng của Sử học được nhắc đến trong đoạn tư liệu trên chính là giúp thế hệ sau có nhiều bài học kinh nghiệm quý báu để chiến đấu chống thực dân",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Việc đúc kết những bài học kinh nghiệm về 'cách đánh và cách thắng của ông cha chúng ta' để phục vụ cuộc chiến đấu chống thực dân ở thế kỉ XX chính là biểu hiện tiêu biểu cho chức năng xã hội của Sử học (phục vụ cuộc sống hiện tại).",
+            "explanation": "Đúng. Việc đúc kết những bài học kinh nghiệm về 'cách đánh và cách thắng của ông cha chúng ta' để phục vụ cuộc chiến đấu chống thực dân ở thế kỉ XX chính là biểu hiện tiêu biểu cho chức năng xã hội của Sử học (phục vụ cuộc sống hiện tại).",
+            "citation_quote": "Không chỉ chí khí của người xưa mà nhiều bài học về cách đánh và cách thắng của ông cha chúng ta đem lại những tri thức rất bổ ích cho cuộc chiến đấu ở thế kỉ XX."
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Chức năng xã hội của cuốn Việt Nam sử lược được nhắc đến trong đoạn tư liệu chính là “biên soạn mạch lạc về lịch sử nước nhà”.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai do đánh tráo hai chức năng của Sử học. Cụm từ 'biên soạn mạch lạc về lịch sử nước nhà' phản ánh chức năng khoa học (khôi phục, trình bày hệ thống hiện thực quá khứ), còn chức năng xã hội là truyền thụ chí khí yêu nước và cung cấp bài học kinh nghiệm đánh giặc giữ nước.",
+            "explanation": "Sai do đánh tráo hai chức năng của Sử học. Cụm từ 'biên soạn mạch lạc về lịch sử nước nhà' phản ánh chức năng khoa học (khôi phục, trình bày hệ thống hiện thực quá khứ), còn chức năng xã hội là truyền thụ chí khí yêu nước và cung cấp bài học kinh nghiệm đánh giặc giữ nước.",
+            "citation_quote": "khi đó là cuốn sách duy nhất biên soạn mạch lạc về lịch sử nước nhà... đem lại những tri thức rất bổ ích cho cuộc chiến đấu ở thế kỉ XX"
+          }
+        ],
+        "explain": "Đoạn tư liệu của nhà sử học Dương Trung Quốc dẫn lại lời kể của Đại tướng Võ Nguyên Giáp về việc Chủ tịch Hồ Chí Minh tìm cuốn 'Việt Nam sử lược' trao cho các vị lãnh đạo kháng chiến đọc trước lúc bước vào cuộc chiến đấu chống thực dân. Chi tiết này minh chứng sinh động cho chức năng xã hội của Sử học: hun đúc chí khí của người xưa và đúc kết bài học kinh nghiệm về cách đánh, cách thắng của cha ông để vận dụng vào sự nghiệp bảo vệ Tổ quốc ở thế kỉ XX.",
+        "explanation_general": "Đoạn tư liệu của nhà sử học Dương Trung Quốc dẫn lại lời kể của Đại tướng Võ Nguyên Giáp về việc Chủ tịch Hồ Chí Minh tìm cuốn 'Việt Nam sử lược' trao cho các vị lãnh đạo kháng chiến đọc trước lúc bước vào cuộc chiến đấu chống thực dân. Chi tiết này minh chứng sinh động cho chức năng xã hội của Sử học: hun đúc chí khí của người xưa và đúc kết bài học kinh nghiệm về cách đánh, cách thắng của cha ông để vận dụng vào sự nghiệp bảo vệ Tổ quốc ở thế kỉ XX.",
+        "visual_summary_md": "**Giá trị thực tiễn của Sử học qua câu chuyện về cuốn Việt Nam sử lược:**\n`Chức năng khoa học: Biên soạn mạch lạc lịch sử nước nhà` -> `Bác Hồ trao cho các vị lãnh đạo kháng chiến đọc` -> `Chức năng xã hội: Tiếp thu chí khí người xưa & Rút bài học cách đánh, cách thắng thực dân ở thế kỉ XX`",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề bài — Dương Trung Quốc, Võ Nguyên Giáp dưới góc nhìn của người viết sử, Báo Tuổi trẻ (6-5-2004)",
+            "verbatim_quote": "Bác Hồ sai người đi tìm cuốn Việt Nam sử lược – khi đó là cuốn sách duy nhất biên soạn mạch lạc về lịch sử nước nhà để trao cho các vị lãnh đạo cuộc kháng chiến đọc. Không chỉ chí khí của người xưa mà nhiều bài học về cách đánh và cách thắng của ông cha chúng ta đem lại những tri thức rất bổ ích cho cuộc chiến đấu ở thế kỉ XX.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 (3 bộ SGK GDPT 2018: Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Chủ đề 1",
+            "verbatim_quote": "Chức năng của Sử học: Gồm chức năng khoa học (khôi phục hiện thực lịch sử thật chính xác, khách quan) và chức năng xã hội (giáo dục tư tưởng, tình cảm, đạo đức, lòng yêu nước và rút ra bài học kinh nghiệm phục vụ cuộc sống hiện tại).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "a0aa46ae237b4e4f899079ba9cdb3784860b266ccf781120d140b74919298c90",
+        "isVerifiedFromKhoTaiLieu": true
+      },
+      {
+        "question_id": "ex_72f2cd15b1_q0044",
+        "exam_id": "ex_72f2cd15b1",
+        "seq_no": 44,
+        "topic": "Chủ đề 1: Lịch sử và Sử học (Đối tượng nghiên cứu của Sử học)",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\nNhận thức về đối tượng nghiên cứu của Sử học xuất hiện từ khi con người biết ghi chép về lịch sử. Nhưng trong xã hội có giai cấp, quan niệm về đối tượng của Sử học thường có sự khác biệt: Sử học phương Đông thời cổ - trung đại chủ yếu ghi chép về hoạt động của vua, quan, triều đình,…; Sử học mác – xít cho rằng lịch sử xã hội loài người là lịch sử của quần chúng, lịch sử của những phương thức sản xuất kế tiếp nhau.\n(Sách giáo khoa Lịch sử 10, bộ cánh diều, tr. 6)",
+        "passage": "Đọc đoạn tư liệu sau đây:\nNhận thức về đối tượng nghiên cứu của Sử học xuất hiện từ khi con người biết ghi chép về lịch sử. Nhưng trong xã hội có giai cấp, quan niệm về đối tượng của Sử học thường có sự khác biệt: Sử học phương Đông thời cổ - trung đại chủ yếu ghi chép về hoạt động của vua, quan, triều đình,…; Sử học mác – xít cho rằng lịch sử xã hội loài người là lịch sử của quần chúng, lịch sử của những phương thức sản xuất kế tiếp nhau.\n(Sách giáo khoa Lịch sử 10, bộ cánh diều, tr. 6)",
+        "source": "Tư liệu đề bài — SGK Lịch sử 10, bộ Cánh diều (Chủ đề 1: Lịch sử và Sử học)",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Ngay từ khi xuất hiện, con người đã có nhận thức đúng đắn về đối tượng nghiên cứu của Sử học.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ 'Ngay từ khi xuất hiện, con người đã có nhận thức đúng đắn'. Tư liệu chỉ rõ nhận thức về đối tượng của Sử học chỉ xuất hiện từ khi con người biết ghi chép lịch sử (có chữ viết), và trong thời cổ - trung đại quan niệm này còn hạn chế, phiến diện khi chỉ tập trung vào vua, quan, triều đình.",
+            "explanation": "Sai ở cụm từ 'Ngay từ khi xuất hiện, con người đã có nhận thức đúng đắn'. Tư liệu chỉ rõ nhận thức về đối tượng của Sử học chỉ xuất hiện từ khi con người biết ghi chép lịch sử (có chữ viết), và trong thời cổ - trung đại quan niệm này còn hạn chế, phiến diện khi chỉ tập trung vào vua, quan, triều đình.",
+            "citation_quote": "Nhận thức về đối tượng nghiên cứu của Sử học xuất hiện từ khi con người biết ghi chép về lịch sử. Nhưng trong xã hội có giai cấp, quan niệm về đối tượng của Sử học thường có sự khác biệt"
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Trong thời kì cổ - trung đại, Sử học phương Đông thường thiên về ghi chép những chuyện liên quan đến nhà vua và triều đình mà ít chú ý đến đối tượng quần chúng.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Tư liệu nêu rõ Sử học phương Đông thời cổ - trung đại chủ yếu ghi chép về hoạt động của vua, quan, triều đình mà ít chú ý đến đời sống và vai trò của quần chúng nhân dân.",
+            "explanation": "Đúng. Tư liệu nêu rõ Sử học phương Đông thời cổ - trung đại chủ yếu ghi chép về hoạt động của vua, quan, triều đình mà ít chú ý đến đời sống và vai trò của quần chúng nhân dân.",
+            "citation_quote": "Sử học phương Đông thời cổ - trung đại chủ yếu ghi chép về hoạt động của vua, quan, triều đình,…"
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Nhận thức về đối tượng của Sử học có sự khác nhau giữa thời kì cổ - trung đại với thời kì hiện đại.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Giữa thời kì cổ - trung đại (chỉ tập trung vào vương triều, tầng lớp thống trị) và thời kì cận - hiện đại (với sự ra đời của Sử học mác-xít đề cao vai trò quần chúng nhân dân và toàn bộ đời sống xã hội) có sự thay đổi căn bản về đối tượng nghiên cứu.",
+            "explanation": "Đúng. Giữa thời kì cổ - trung đại (chỉ tập trung vào vương triều, tầng lớp thống trị) và thời kì cận - hiện đại (với sự ra đời của Sử học mác-xít đề cao vai trò quần chúng nhân dân và toàn bộ đời sống xã hội) có sự thay đổi căn bản về đối tượng nghiên cứu.",
+            "citation_quote": "Nhưng trong xã hội có giai cấp, quan niệm về đối tượng của Sử học thường có sự khác biệt"
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Theo quan điểm của Sử học mác – xít, đối tượng nghiên cứu của lịch sử là toàn bộ hoạt động của con người diễn ra trong quá khứ.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Theo quan điểm của Sử học mác-xít và chuẩn kiến thức SGK Lịch sử 10, lịch sử xã hội loài người là lịch sử của quần chúng nhân dân và các phương thức sản xuất kế tiếp nhau, tức đối tượng nghiên cứu của Sử học là toàn bộ những hoạt động của con người diễn ra trong quá khứ trên mọi lĩnh vực.",
+            "explanation": "Đúng. Theo quan điểm của Sử học mác-xít và chuẩn kiến thức SGK Lịch sử 10, lịch sử xã hội loài người là lịch sử của quần chúng nhân dân và các phương thức sản xuất kế tiếp nhau, tức đối tượng nghiên cứu của Sử học là toàn bộ những hoạt động của con người diễn ra trong quá khứ trên mọi lĩnh vực.",
+            "citation_quote": "Sử học mác – xít cho rằng lịch sử xã hội loài người là lịch sử của quần chúng, lịch sử của những phương thức sản xuất kế tiếp nhau."
+          }
+        ],
+        "explain": "Đoạn tư liệu trích từ SGK Lịch sử 10 (bộ Cánh diều) cho thấy nhận thức về đối tượng nghiên cứu của Sử học có sự vận động và khác biệt giữa các thời đại, hệ tư tưởng. Sử học phương Đông thời cổ - trung đại chủ yếu ghi chép hoạt động của vua, quan, triều đình; trong khi đó Sử học mác-xít và Sử học hiện đại khẳng định đối tượng nghiên cứu mang tính toàn diện, lấy lịch sử quần chúng nhân dân và toàn bộ hoạt động của con người trong quá khứ làm trung tâm.",
+        "explanation_general": "Đoạn tư liệu trích từ SGK Lịch sử 10 (bộ Cánh diều) cho thấy nhận thức về đối tượng nghiên cứu của Sử học có sự vận động và khác biệt giữa các thời đại, hệ tư tưởng. Sử học phương Đông thời cổ - trung đại chủ yếu ghi chép hoạt động của vua, quan, triều đình; trong khi đó Sử học mác-xít và Sử học hiện đại khẳng định đối tượng nghiên cứu mang tính toàn diện, lấy lịch sử quần chúng nhân dân và toàn bộ hoạt động của con người trong quá khứ làm trung tâm.",
+        "visual_summary_md": "| Trường phái / Thời kì | Quan niệm về đối tượng nghiên cứu của Sử học |\n| :--- | :--- |\n| **Sử học phương Đông cổ - trung đại** | Chủ yếu ghi chép hoạt động của vua, quan, triều đình (hạn chế vai trò quần chúng) |\n| **Sử học mác-xít & Hiện đại** | Toàn diện: lịch sử quần chúng nhân dân, các phương thức sản xuất, toàn bộ hoạt động quá khứ của loài người |",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề bài — SGK Lịch sử 10, bộ Cánh diều (Chủ đề 1: Lịch sử và Sử học)",
+            "verbatim_quote": "Sử học phương Đông thời cổ - trung đại chủ yếu ghi chép về hoạt động của vua, quan, triều đình,…; Sử học mác – xít cho rằng lịch sử xã hội loài người là lịch sử của quần chúng, lịch sử của những phương thức sản xuất kế tiếp nhau.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 (3 bộ SGK GDPT 2018: Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Chủ đề 1",
+            "verbatim_quote": "Đối tượng nghiên cứu của Sử học: Toàn bộ quá khứ của loài người (từ cá nhân, nhóm xã hội, quốc gia, khu vực đến thế giới trên mọi lĩnh vực). Quan điểm Sử học Mác-xít lấy lịch sử quần chúng nhân dân và toàn diện đời sống xã hội làm đối tượng.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "2fffc9fe1f39030d3db5b1e889a15ee4939bf22f996c6be76790b50ddbc2dc78",
+        "isVerifiedFromKhoTaiLieu": true
+      }
+    ],
+    "part3": []
+  },
+  {
+    "id": "de-10-chu-de-02-de-02",
+    "examGroup": "topic-lesson",
+    "title": "Lịch sử 10 · Chủ đề 2: Vai Trò Của Sử Học Với Di Sản & Du Lịch (Đề Chuẩn Hóa 28 Câu — Đề 02)",
+    "category": "g10-chu-de-02",
+    "badge": "Đề Chuyên Đề Giải Chi Tiết · Khối 10 (28 câu)",
+    "book": "3 Bộ Sách GDPT 2018 · Lịch sử 10",
+    "level": "Đã kiểm định đáp án & dẫn chứng SGK",
+    "time": 2700,
+    "topic": "Lịch sử 10 · Chủ đề 2: Vai Trò Của Sử Học Với Di Sản & Du Lịch (Đề Chuẩn Hóa 28 Câu — Đề 02)",
+    "desc": "Bộ đề 28 câu chuẩn cấu trúc (24 ABCD + 4 chùm Đúng/Sai) giải chi tiết 4 lớp và trích dẫn dẫn chứng xác thực.",
+    "grade": 10,
+    "difficulty": "medium",
+    "isVerifiedFromKhoTaiLieu": true,
+    "isCuratedSolvedExam": true,
+    "part1": [
+      {
+        "question_id": "ex_d4597673b8_q0015",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 15,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây phản ánh đúng vai trò của công tác bảo tồn các di sản văn hóa phi vật thể?",
+        "stem": "Nội dung nào sau đây phản ánh đúng vai trò của công tác bảo tồn các di sản văn hóa phi vật thể?",
+        "options": [
+          "Góp phần khắc phục những tác động tiêu cực của tự nhiên đối với di sản.",
+          "Giúp giữ gìn và lưu truyền giá trị của di sản từ thế hệ này sang thế hệ khác.",
+          "Góp phần ngăn chặn tình trạng xuống cấp, biến dạng và hư hỏng của di sản.",
+          "Tạo nhấn tố quyết định cho sự phát triển của kinh tế, xã hội của địa phương."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Góp phần khắc phục những tác động tiêu cực của tự nhiên đối với di sản."
+          },
+          {
+            "key": "B",
+            "text": "Giúp giữ gìn và lưu truyền giá trị của di sản từ thế hệ này sang thế hệ khác."
+          },
+          {
+            "key": "C",
+            "text": "Góp phần ngăn chặn tình trạng xuống cấp, biến dạng và hư hỏng của di sản."
+          },
+          {
+            "key": "D",
+            "text": "Tạo nhấn tố quyết định cho sự phát triển của kinh tế, xã hội của địa phương."
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Di sản văn hóa phi vật thể (dân ca, nghệ thuật trình diễn, lễ hội, tập quán xã hội, nghề thủ công truyền thống) tồn tại chủ yếu thông qua trí nhớ, thực hành và sự trao truyền trực tiếp của con người nên dễ đứng trước nguy cơ mai một, thất truyền. Do đó, công tác bảo tồn di sản văn hóa phi vật thể có vai trò cốt lõi là giúp giữ gìn và lưu truyền giá trị của di sản từ thế hệ này sang thế hệ khác. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Di sản văn hóa phi vật thể (dân ca, nghệ thuật trình diễn, lễ hội, tập quán xã hội, nghề thủ công truyền thống) tồn tại chủ yếu thông qua trí nhớ, thực hành và sự trao truyền trực tiếp của con người nên dễ đứng trước nguy cơ mai một, thất truyền. Do đó, công tác bảo tồn di sản văn hóa phi vật thể có vai trò cốt lõi là giúp giữ gìn và lưu truyền giá trị của di sản từ thế hệ này sang thế hệ khác. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Khắc phục tác động tiêu cực của tự nhiên (mưa nắng, phong hóa, sạt lở) là vai trò bảo tồn đối với di sản văn hóa vật thể và di sản thiên nhiên.",
+          "B": "Đúng. Thông qua sưu tầm, tư liệu hóa, tôn vinh nghệ nhân và truyền dạy cho lớp trẻ, công tác bảo tồn giúp giữ gìn và lưu truyền di sản phi vật thể qua nhiều thế hệ.",
+          "C": "Sai. Ngăn chặn tình trạng xuống cấp, biến dạng, hư hỏng vật chất là vai trò bảo tồn đặc thù của các di tích, cổ vật (di sản văn hóa vật thể).",
+          "D": "Sai. Di sản phi vật thể góp phần thúc đẩy kinh tế - xã hội địa phương nhưng không phải là 'nhân tố quyết định' duy nhất."
+        },
+        "visual_summary_md": "| Loại hình di sản | Vai trò đặc thù của công tác bảo tồn |\n| :--- | :--- |\n| **Di sản văn hóa vật thể** | Khắc phục tác động của tự nhiên/con người; ngăn chặn xuống cấp, hư hỏng vật lý |\n| **Di sản văn hóa phi vật thể** | Chống mai một, thất truyền; **giữ gìn và lưu truyền từ thế hệ này sang thế hệ khác** |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Cánh diều, tr. 13 (Tư liệu chuẩn #7)",
+            "verbatim_quote": "Từ 49 làng Quan họ cổ, đến nay đã có 369 làng Quan họ thực hành, 381 câu lạc bộ Dân ca Quan họ với trên 10 000 người ở các độ tuổi tham gia (trong đó có hơn 600 người có khả năng truyền dạy cho lớp trẻ).",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 10, bộ Kết nối tri thức với cuộc sống — Chủ đề 2: Sử học với công tác bảo tồn và phát huy giá trị di sản",
+            "verbatim_quote": "Đối với di sản văn hóa phi vật thể, nhờ công tác bảo tồn di sản thông qua một số biện pháp khác nhau (sưu tầm, lưu giữ, truyền nghề, trình diễn,...), những di sản đó được tái tạo, giữ gìn và được lưu truyền từ thế hệ này sang thế hệ khác.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "56b81e4de633208e55b8e9ca8f5956d987998fc54e8dcf8c1a4c097e364368dd",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Góp phần khắc phục những tác động tiêu cực của tự nhiên đối với di sản.",
+          "Giúp giữ gìn và lưu truyền giá trị của di sản từ thế hệ này sang thế hệ khác.",
+          "Góp phần ngăn chặn tình trạng xuống cấp, biến dạng và hư hỏng của di sản.",
+          "Tạo nhấn tố quyết định cho sự phát triển của kinh tế, xã hội của địa phương."
+        ]
+      },
+      {
+        "question_id": "ex_d4597673b8_q0025",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 25,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Đọc đoạn tư liệu sau đây:\n‘‘Năm 1990, tổng thu từ du lịch chỉ đạt 1340 tỉ đồng; Năm 2019 là 755 000 tỉ đồng (khoảng 32,8 tỉ USD), trong đó tổng thu từ du khách quốc tế đạt 421 000 tỉ đồng (18,3 tỉ USD). Ngành du lịch đã đóng góp 8,8 % GDP vào ngân sách quốc gia, giải quyết việc làm cho 5 triệu người lao động.”\n(Nguồn: Tổng cục Du lịch Việt Nam, 2020)\nĐoạn tư liệu nhấn mạnh vai trò của ngành nào sau đây đối với sự phát triển kinh tế đất nước?",
+        "stem": "Đọc đoạn tư liệu sau đây:\n‘‘Năm 1990, tổng thu từ du lịch chỉ đạt 1340 tỉ đồng; Năm 2019 là 755 000 tỉ đồng (khoảng 32,8 tỉ USD), trong đó tổng thu từ du khách quốc tế đạt 421 000 tỉ đồng (18,3 tỉ USD). Ngành du lịch đã đóng góp 8,8 % GDP vào ngân sách quốc gia, giải quyết việc làm cho 5 triệu người lao động.”\n(Nguồn: Tổng cục Du lịch Việt Nam, 2020)\nĐoạn tư liệu nhấn mạnh vai trò của ngành nào sau đây đối với sự phát triển kinh tế đất nước?",
+        "options": [
+          "Công nghiệp.",
+          "Du lịch.",
+          "Điện ảnh.",
+          "Khai thác."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Công nghiệp."
+          },
+          {
+            "key": "B",
+            "text": "Du lịch."
+          },
+          {
+            "key": "C",
+            "text": "Điện ảnh."
+          },
+          {
+            "key": "D",
+            "text": "Khai thác."
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Đoạn tư liệu trích dẫn số liệu thống kê của Tổng cục Du lịch Việt Nam (2020) cho thấy sự tăng trưởng vượt bậc về doanh thu từ năm 1990 (1.340 tỉ đồng) lên năm 2019 (755.000 tỉ đồng), đóng góp tới 8,8% GDP vào ngân sách quốc gia và tạo việc làm cho 5 triệu lao động. Những con số này trực tiếp khẳng định vai trò to lớn của ngành Du lịch đối với sự phát triển kinh tế đất nước. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Đoạn tư liệu trích dẫn số liệu thống kê của Tổng cục Du lịch Việt Nam (2020) cho thấy sự tăng trưởng vượt bậc về doanh thu từ năm 1990 (1.340 tỉ đồng) lên năm 2019 (755.000 tỉ đồng), đóng góp tới 8,8% GDP vào ngân sách quốc gia và tạo việc làm cho 5 triệu lao động. Những con số này trực tiếp khẳng định vai trò to lớn của ngành Du lịch đối với sự phát triển kinh tế đất nước. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Đoạn tư liệu không đề cập đến sản lượng hay doanh thu của ngành sản xuất công nghiệp.",
+          "B": "Đúng. Tư liệu nêu trực tiếp tổng thu từ du lịch, lượng thu từ du khách quốc tế và đóng góp 8,8% GDP của ngành Du lịch.",
+          "C": "Sai. Ngành điện ảnh không được nhắc tới trong các số liệu thống kê của đoạn tư liệu.",
+          "D": "Sai. Ngành khai thác tài nguyên khoáng sản không phải đối tượng phản ánh của đoạn tư liệu."
+        },
+        "visual_summary_md": "`Tổng thu du lịch: 1.340 tỉ đồng (1990) -> 755.000 tỉ đồng (2019)` -> `Đóng góp 8,8% GDP + 5 triệu việc làm` => **Vai trò kinh tế to lớn của ngành Du lịch**",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề bài — Nguồn: Tổng cục Du lịch Việt Nam, 2020 (SGK Lịch sử 10, Chủ đề 2)",
+            "verbatim_quote": "Năm 1990, tổng thu từ du lịch chỉ đạt 1340 tỉ đồng; Năm 2019 là 755 000 tỉ đồng (khoảng 32,8 tỉ USD), trong đó tổng thu từ du khách quốc tế đạt 421 000 tỉ đồng (18,3 tỉ USD). Ngành du lịch đã đóng góp 8,8 % GDP vào ngân sách quốc gia, giải quyết việc làm cho 5 triệu người lao động.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "187b98f4557aa8a78a3db1b24ae1991fb41ef82ce0d8df4bcd1ad350cf977263",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Công nghiệp.",
+          "Du lịch.",
+          "Điện ảnh.",
+          "Khai thác."
+        ]
+      },
+      {
+        "question_id": "ex_d4597673b8_q0004",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 4,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây không phải là biểu hiện về mối quan hệ giữa Sử học với di sản văn hóa, di sản thiên nhiên?",
+        "stem": "Nội dung nào sau đây không phải là biểu hiện về mối quan hệ giữa Sử học với di sản văn hóa, di sản thiên nhiên?",
+        "options": [
+          "Sử học quyết định sự tồn tại của tất cả các di sản.",
+          "Di sản là nguồn sử liệu cho nghiên cứu lịch sử.",
+          "Sử học góp phần quảng bá hình ảnh di sản tới cộng đồng.",
+          "Sử học góp phần xác định đúng các giá trị của mỗi di sản."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Sử học quyết định sự tồn tại của tất cả các di sản."
+          },
+          {
+            "key": "B",
+            "text": "Di sản là nguồn sử liệu cho nghiên cứu lịch sử."
+          },
+          {
+            "key": "C",
+            "text": "Sử học góp phần quảng bá hình ảnh di sản tới cộng đồng."
+          },
+          {
+            "key": "D",
+            "text": "Sử học góp phần xác định đúng các giá trị của mỗi di sản."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Giữa Sử học với di sản văn hóa, di sản thiên nhiên có mối quan hệ gắn bó hai chiều: di sản là nguồn sử liệu quý giá phục vụ nghiên cứu lịch sử; ngược lại, Sử học xác định đúng giá trị, cung cấp cơ sở khoa học để bảo tồn và quảng bá di sản tới cộng đồng. Tuy nhiên, Sử học không 'quyết định sự tồn tại của tất cả các di sản' bởi các di sản (nhất là di sản thiên nhiên) đã hình thành và tồn tại khách quan trước khi được nghiên cứu. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Giữa Sử học với di sản văn hóa, di sản thiên nhiên có mối quan hệ gắn bó hai chiều: di sản là nguồn sử liệu quý giá phục vụ nghiên cứu lịch sử; ngược lại, Sử học xác định đúng giá trị, cung cấp cơ sở khoa học để bảo tồn và quảng bá di sản tới cộng đồng. Tuy nhiên, Sử học không 'quyết định sự tồn tại của tất cả các di sản' bởi các di sản (nhất là di sản thiên nhiên) đã hình thành và tồn tại khách quan trước khi được nghiên cứu. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng (vì không phải biểu hiện đúng). Cụm từ tuyệt đối hóa 'quyết định sự tồn tại của tất cả các di sản' là sai; nhiều di sản thiên nhiên và công trình cổ tồn tại khách quan không phụ thuộc vào ý muốn của nhà sử học.",
+          "B": "Sai (vì là biểu hiện đúng). Các di tích, cổ vật, lễ hội là nguồn sử liệu trực tiếp, sống động cho nghiên cứu lịch sử.",
+          "C": "Sai (vì là biểu hiện đúng). Các công trình nghiên cứu và giáo dục lịch sử góp phần giới thiệu, quảng bá sâu rộng hình ảnh di sản tới công chúng.",
+          "D": "Sai (vì là biểu hiện đúng). Sử học nghiên cứu niên đại, bối cảnh ra đời giúp xác định chính xác giá trị đích thực của mỗi di sản."
+        },
+        "visual_summary_md": "| Mối quan hệ đúng giữa Sử học và Di sản | Nhận định sai (Tuyệt đối hóa) |\n| :--- | :--- |\n| - Di sản cung cấp nguồn sử liệu cho Sử học<br>- Sử học xác định giá trị, tạo cơ sở bảo tồn & quảng bá di sản | Sử học **quyết định sự tồn tại của tất cả** các di sản |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018, Chủ đề 2: Vai trò của Sử học",
+            "verbatim_quote": "Bảo tồn di sản phải đảm bảo tính nguyên trạng, giá trị xác thực lịch sử; Sử học là cơ sở khoa học xác định giá trị di sản để lập hồ sơ công nhận và khai thác bền vững.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "4756945c512bc122934d9eedb9af010175b8d5f236070a43624d567aaa9f6db5",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Sử học quyết định sự tồn tại của tất cả các di sản.",
+          "Di sản là nguồn sử liệu cho nghiên cứu lịch sử.",
+          "Sử học góp phần quảng bá hình ảnh di sản tới cộng đồng.",
+          "Sử học góp phần xác định đúng các giá trị của mỗi di sản."
+        ]
+      },
+      {
+        "question_id": "ex_d4597673b8_q0016",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 16,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây phản ánh đúng vai trò của công tác bảo tồn các di sản thiên nhiên?",
+        "stem": "Nội dung nào sau đây phản ánh đúng vai trò của công tác bảo tồn các di sản thiên nhiên?",
+        "options": [
+          "Hình thành ý thức hướng về cội nguồn.",
+          "Giúp duy trì kí ức và bản sắc cộng đồng.",
+          "Góp phần giáo dục truyền thống yêu nước.",
+          "Góp phần phát triển sự đa dạng sinh học."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Hình thành ý thức hướng về cội nguồn."
+          },
+          {
+            "key": "B",
+            "text": "Giúp duy trì kí ức và bản sắc cộng đồng."
+          },
+          {
+            "key": "C",
+            "text": "Góp phần giáo dục truyền thống yêu nước."
+          },
+          {
+            "key": "D",
+            "text": "Góp phần phát triển sự đa dạng sinh học."
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Đối với các di sản thiên nhiên (như Vịnh Hạ Long, Vườn quốc gia Phong Nha - Kẻ Bàng, Cao nguyên đá Đồng Văn...), công tác bảo tồn cảnh quan địa chất và hệ sinh thái tự nhiên có vai trò trực tiếp giúp bảo vệ môi trường sống của các loài động - thực vật quý hiếm, góp phần duy trì và phát triển sự đa dạng sinh học cũng như nâng cao giá trị khoa học của di sản. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Đối với các di sản thiên nhiên (như Vịnh Hạ Long, Vườn quốc gia Phong Nha - Kẻ Bàng, Cao nguyên đá Đồng Văn...), công tác bảo tồn cảnh quan địa chất và hệ sinh thái tự nhiên có vai trò trực tiếp giúp bảo vệ môi trường sống của các loài động - thực vật quý hiếm, góp phần duy trì và phát triển sự đa dạng sinh học cũng như nâng cao giá trị khoa học của di sản. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai. Hình thành ý thức hướng về cội nguồn tổ tiên là vai trò giáo dục đặc trưng của các di sản lịch sử - văn hóa.",
+          "B": "Sai. Duy trì kí ức lịch sử và bản sắc văn hóa cộng đồng là vai trò cốt lõi của di sản văn hóa vật thể và phi vật thể.",
+          "C": "Sai. Giáo dục truyền thống yêu nước, đấu tranh chống ngoại xâm chủ yếu gắn liền với hệ thống di tích lịch sử - cách mạng và di sản văn hóa.",
+          "D": "Đúng. Công tác bảo tồn và phát huy bền vững di sản thiên nhiên góp phần bảo vệ hệ sinh thái và phát triển sự đa dạng sinh học."
+        },
+        "visual_summary_md": "`Bảo tồn Di sản thiên nhiên (Vịnh Hạ Long, Phong Nha - Kẻ Bàng...)` -> `Bảo vệ cảnh quan & hệ sinh thái tự nhiên` -> **Góp phần phát triển sự đa dạng sinh học**",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 10, bộ Kết nối tri thức với cuộc sống — Chủ đề 2: Vai trò của công tác bảo tồn di sản thiên nhiên",
+            "verbatim_quote": "Đối với di sản thiên nhiên, công tác bảo tồn và phát huy giá trị của di sản góp phần phát triển sự đa dạng sinh học, làm tăng giá trị khoa học của di sản.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Cánh diều, tr. 14 (Tư liệu chuẩn #8)",
+            "verbatim_quote": "Ngày 13 – 7 – 2021, Chính phủ I – ta – li – a ra lệnh cấm các tàu du lịch lớn vào trung tâm thành phố Vơ – ni – dơ để bảo tồn hệ sinh thái và di sản vùng đầm phá này.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "c45b812554e4afd799703aa652f48bd34b80893a284019f3eba1ac102de4a46c",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Hình thành ý thức hướng về cội nguồn.",
+          "Giúp duy trì kí ức và bản sắc cộng đồng.",
+          "Góp phần giáo dục truyền thống yêu nước.",
+          "Góp phần phát triển sự đa dạng sinh học."
+        ]
+      },
+      {
+        "question_id": "ex_d4597673b8_q0005",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 5,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Các loại hình di sản văn hóa có ý nghĩa nào sau đây đối với lĩnh vực Sử học?",
+        "stem": "Các loại hình di sản văn hóa có ý nghĩa nào sau đây đối với lĩnh vực Sử học?",
+        "options": [
+          "Quyết định nhất đối với sự tồn tại và phát triển của Sử học.",
+          "Quyết định chính sách của Nhà nước đối với khoa học lịch sử.",
+          "Là nguồn tư liệu và cơ sở để nghiên cứu, tái hiện lại lịch sử.",
+          "Là nguồn sử liệu phi chính thống trong nghiên cứu lịch sử."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Quyết định nhất đối với sự tồn tại và phát triển của Sử học."
+          },
+          {
+            "key": "B",
+            "text": "Quyết định chính sách của Nhà nước đối với khoa học lịch sử."
+          },
+          {
+            "key": "C",
+            "text": "Là nguồn tư liệu và cơ sở để nghiên cứu, tái hiện lại lịch sử."
+          },
+          {
+            "key": "D",
+            "text": "Là nguồn sử liệu phi chính thống trong nghiên cứu lịch sử."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Đối với lĩnh vực Sử học, các loại hình di sản văn hóa (vật thể như đình chùa, thành quách, văn bia, cổ vật; phi vật thể như lễ hội, dân ca, phong tục) lưu giữ trực tiếp dấu ấn thời đại đã qua, do đó đóng vai trò là nguồn tư liệu quý giá và cơ sở xác thực để các nhà sử học nghiên cứu, phục dựng và tái hiện lịch sử. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Đối với lĩnh vực Sử học, các loại hình di sản văn hóa (vật thể như đình chùa, thành quách, văn bia, cổ vật; phi vật thể như lễ hội, dân ca, phong tục) lưu giữ trực tiếp dấu ấn thời đại đã qua, do đó đóng vai trò là nguồn tư liệu quý giá và cơ sở xác thực để các nhà sử học nghiên cứu, phục dựng và tái hiện lịch sử. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. Ngoài di sản văn hóa được xếp hạng, Sử học còn dựa vào nhiều nguồn tư liệu lưu trữ, khảo cổ, thư tịch khác nên không thể nói di sản 'quyết định nhất' sự tồn tại của Sử học.",
+          "B": "Sai. Chính sách của Nhà nước đối với khoa học lịch sử do đường lối phát triển văn hóa - giáo dục - khoa học quốc gia quyết định, không do bản thân di sản quyết định.",
+          "C": "Đúng. Di sản văn hóa là nguồn sử liệu trực quan, đáng tin cậy làm cơ sở cho nhà sử học nghiên cứu và tái hiện bức tranh quá khứ.",
+          "D": "Sai. Rất nhiều di sản văn hóa (như Châu bản, Mộc bản triều Nguyễn, Bia Tiến sĩ Văn Miếu, Hoàng thành Thăng Long) là nguồn sử liệu gốc, chính thống bậc nhất."
+        },
+        "visual_summary_md": "`Các loại hình di sản văn hóa (vật thể & phi vật thể)` -> `Lưu giữ thông tin xác thực về quá khứ` -> **Nguồn tư liệu & cơ sở nghiên cứu, tái hiện lịch sử**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Chân trời sáng tạo, tr. 14 (Tư liệu chuẩn #11)",
+            "verbatim_quote": "Di sản lịch sử - văn hóa là cầu nối quá khứ - hiện tại – tương lai. Mỗi công trình, quần thể, danh thắng đều là sản phẩm của lịch sử và là thành quả của quá trình lao động, sáng tạo lâu dài.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018, Chủ đề 2: Vai trò của Sử học",
+            "verbatim_quote": "Di sản văn hóa gồm di sản văn hóa vật thể... và di sản văn hóa phi vật thể... Bảo tồn di sản phải đảm bảo tính nguyên trạng, giá trị xác thực lịch sử.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "9e4ab99683fbd1fec8fe8c797d0b8174c974ce66c3443f0a686e4f33b60860f7",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Quyết định nhất đối với sự tồn tại và phát triển của Sử học.",
+          "Quyết định chính sách của Nhà nước đối với khoa học lịch sử.",
+          "Là nguồn tư liệu và cơ sở để nghiên cứu, tái hiện lại lịch sử.",
+          "Là nguồn sử liệu phi chính thống trong nghiên cứu lịch sử."
+        ]
+      },
+      {
+        "question_id": "ex_d4597673b8_q0027",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 27,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sao đây không phản ánh đúng vai trò của lịch sử - văn hóa đối với du lịch?",
+        "stem": "Nội dung nào sao đây không phản ánh đúng vai trò của lịch sử - văn hóa đối với du lịch?",
+        "options": [
+          "Là di sản, tài nguyên quý giá để phát triển du lịch.",
+          "Tạo sức hấp dẫn to lớn để thu hút khách du lịch.",
+          "Giúp con người hưởng thụ giá trị của di sản văn hóa.",
+          "Là yếu tố quyết định duy nhất sự phát triển du lịch."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Là di sản, tài nguyên quý giá để phát triển du lịch."
+          },
+          {
+            "key": "B",
+            "text": "Tạo sức hấp dẫn to lớn để thu hút khách du lịch."
+          },
+          {
+            "key": "C",
+            "text": "Giúp con người hưởng thụ giá trị của di sản văn hóa."
+          },
+          {
+            "key": "D",
+            "text": "Là yếu tố quyết định duy nhất sự phát triển du lịch."
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Lịch sử - văn hóa đóng vai trò rất lớn đối với du lịch: là nguồn di sản, tài nguyên quý giá để phát triển du lịch, tạo sức hấp dẫn thu hút du khách và đáp ứng nhu cầu hưởng thụ giá trị văn hóa tinh thần của con người. Tuy nhiên, nhận định lịch sử - văn hóa là 'yếu tố quyết định duy nhất' sự phát triển du lịch là sai, bởi du lịch còn phụ thuộc vào tài nguyên thiên nhiên, cơ sở hạ tầng giao thông - lưu trú, chất lượng dịch vụ, môi trường an ninh và chính sách quảng bá. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Lịch sử - văn hóa đóng vai trò rất lớn đối với du lịch: là nguồn di sản, tài nguyên quý giá để phát triển du lịch, tạo sức hấp dẫn thu hút du khách và đáp ứng nhu cầu hưởng thụ giá trị văn hóa tinh thần của con người. Tuy nhiên, nhận định lịch sử - văn hóa là 'yếu tố quyết định duy nhất' sự phát triển du lịch là sai, bởi du lịch còn phụ thuộc vào tài nguyên thiên nhiên, cơ sở hạ tầng giao thông - lưu trú, chất lượng dịch vụ, môi trường an ninh và chính sách quảng bá. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai (vì phản ánh đúng vai trò). Di tích lịch sử - văn hóa là tài nguyên du lịch nhân văn quý giá để xây dựng các tuyến, điểm du lịch.",
+          "B": "Sai (vì phản ánh đúng vai trò). Chiều sâu lịch sử và nét độc đáo văn hóa tạo sức hấp dẫn mạnh mẽ thu hút du khách trong và ngoài nước.",
+          "C": "Sai (vì phản ánh đúng vai trò). Thông qua du lịch văn hóa, du khách được tìm hiểu, trải nghiệm và hưởng thụ các giá trị tinh hoa của di sản.",
+          "D": "Đúng (vì phản ánh không đúng vai trò). Từ khóa bẫy 'quyết định duy nhất' là sai lầm tuyệt đối hóa, bỏ qua vai trò của tài nguyên tự nhiên, hạ tầng và dịch vụ du lịch."
+        },
+        "visual_summary_md": "`Các yếu tố phát triển Du lịch` = `Tài nguyên Lịch sử - Văn hóa` + `Tài nguyên Thiên nhiên` + `Hạ tầng, Dịch vụ & Chính sách` -> **Loại trừ bẫy \"yếu tố quyết định duy nhất\"**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Cánh diều, tr. 15 (Tư liệu chuẩn #9)",
+            "verbatim_quote": "Việt Nam được bầu chọn là “Điểm đến hàng đầu châu Á về di sản, ẩm thực và văn hóa” (2020) và “Điểm đến du lịch bền vững hàng đầu châu Á” (2021) là nhờ có hệ thống di tích lịch sử - văn hóa, di sản văn hóa và di sản thiên nhiên đa dạng phân bố trên khắp cả nước",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018, Chủ đề 2: Vai trò của Sử học",
+            "verbatim_quote": "Mối quan hệ giữa Sử học, Di sản và Du lịch: Di sản văn hóa - lịch sử là tài nguyên cốt lõi tạo sức hấp dẫn cho du lịch văn hóa; ngược lại, phát triển du lịch bền vững tạo nguồn lực tài chính, quảng bá hình ảnh đất nước và thúc đẩy bảo tồn di sản.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "ccb5f457c518815c487d4fd51449357e665fcd6664f5d323e548775b13fa3990",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Là di sản, tài nguyên quý giá để phát triển du lịch.",
+          "Tạo sức hấp dẫn to lớn để thu hút khách du lịch.",
+          "Giúp con người hưởng thụ giá trị của di sản văn hóa.",
+          "Là yếu tố quyết định duy nhất sự phát triển du lịch."
+        ]
+      },
+      {
+        "question_id": "ex_d4597673b8_q0013",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 13,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Bảo tồn và phát huy giá trị các di sản văn hoá không phải là hoạt động",
+        "stem": "Bảo tồn và phát huy giá trị các di sản văn hoá không phải là hoạt động",
+        "options": [
+          "tiến hành xây mới các di tích, hiện đại hoá di tích.",
+          "đảm bảo sự phát triển bền vững của quốc gia, dân tộc.",
+          "đem lại hiệu quả thiết thực phát triển kinh tế, xã hội.",
+          "hình thành ý thức trách nhiệm với cộng đồng, xã hội"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "tiến hành xây mới các di tích, hiện đại hoá di tích."
+          },
+          {
+            "key": "B",
+            "text": "đảm bảo sự phát triển bền vững của quốc gia, dân tộc."
+          },
+          {
+            "key": "C",
+            "text": "đem lại hiệu quả thiết thực phát triển kinh tế, xã hội."
+          },
+          {
+            "key": "D",
+            "text": "hình thành ý thức trách nhiệm với cộng đồng, xã hội"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Bảo tồn và phát huy giá trị di sản văn hóa hướng tới giữ gìn tính nguyên trạng của di sản gắn với phát triển kinh tế - xã hội bền vững và bồi đắp ý thức trách nhiệm cộng đồng. Ngược lại, việc 'tiến hành xây mới các di tích, hiện đại hoá di tích' là hành vi sai trái làm biến dạng yếu tố gốc và hủy hoại giá trị lịch sử xác thực của di sản. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Bảo tồn và phát huy giá trị di sản văn hóa hướng tới giữ gìn tính nguyên trạng của di sản gắn với phát triển kinh tế - xã hội bền vững và bồi đắp ý thức trách nhiệm cộng đồng. Ngược lại, việc 'tiến hành xây mới các di tích, hiện đại hoá di tích' là hành vi sai trái làm biến dạng yếu tố gốc và hủy hoại giá trị lịch sử xác thực của di sản. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng (vì không phải là hoạt động bảo tồn, phát huy di sản). Xây mới và hiện đại hóa di tích đi ngược lại nguyên tắc giữ gìn tính nguyên trạng của bảo tồn di sản.",
+          "B": "Sai (vì là ý nghĩa đúng). Bảo tồn gắn với khai thác hợp lý di sản góp phần đảm bảo sự phát triển bền vững của quốc gia, dân tộc.",
+          "C": "Sai (vì là ý nghĩa đúng). Phát huy giá trị di sản qua du lịch và công nghiệp văn hóa đem lại hiệu quả thiết thực cho phát triển kinh tế - xã hội.",
+          "D": "Sai (vì là ý nghĩa đúng). Hoạt động bảo tồn và giáo dục di sản giúp hình thành ý thức trách nhiệm của mỗi người với cộng đồng, xã hội."
+        },
+        "visual_summary_md": "`Nguyên tắc bảo tồn di sản` = **Giữ gìn tính nguyên trạng (yếu tố gốc)** != `Xây mới, bê tông hóa / hiện đại hóa di tích cổ (Vi phạm bảo tồn)`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018, Chủ đề 2: Vai trò của Sử học",
+            "verbatim_quote": "Bảo tồn di sản phải đảm bảo tính nguyên trạng, giá trị xác thực lịch sử; Sử học là cơ sở khoa học xác định giá trị di sản để lập hồ sơ công nhận và khai thác bền vững.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Cánh diều, tr. 17 (Tư liệu chuẩn #10)",
+            "verbatim_quote": "Điện Biên Phủ có nhiều lợi thế để phát triển du lịch, kết hợp việc duy trì kí ức và bản sắc dân tộc với thúc đẩy phát triển kinh tế - xã hội bền vững.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "d350fbc18cc4a50bbd5882c47583a6207c7f4f058979f34b268ce750f35f6d59",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "tiến hành xây mới các di tích, hiện đại hoá di tích.",
+          "đảm bảo sự phát triển bền vững của quốc gia, dân tộc.",
+          "đem lại hiệu quả thiết thực phát triển kinh tế, xã hội.",
+          "hình thành ý thức trách nhiệm với cộng đồng, xã hội"
+        ]
+      },
+      {
+        "question_id": "ex_d4597673b8_q0026",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 26,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Trong việc phát triển du lịch, yếu tố nào sau đây có vai trò đặc biệt quan trọng?",
+        "stem": "Trong việc phát triển du lịch, yếu tố nào sau đây có vai trò đặc biệt quan trọng?",
+        "options": [
+          "Kết quả hoạt động trong quá khứ của ngành du lịch.",
+          "Hoạt động sản xuất của các nhà máy, xí nghiệp.",
+          "Những giá trị về lịch sử, văn hoá truyền thống.",
+          "Sự đổi mới, xây dựng lại các công trình di sản."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Kết quả hoạt động trong quá khứ của ngành du lịch."
+          },
+          {
+            "key": "B",
+            "text": "Hoạt động sản xuất của các nhà máy, xí nghiệp."
+          },
+          {
+            "key": "C",
+            "text": "Những giá trị về lịch sử, văn hoá truyền thống."
+          },
+          {
+            "key": "D",
+            "text": "Sự đổi mới, xây dựng lại các công trình di sản."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Trong hoạt động phát triển du lịch, nhu cầu lớn nhất của du khách là được tham quan, khám phá và trải nghiệm chiều sâu văn hóa, lịch sử đặc trưng của vùng đất điểm đến. Do đó, những giá trị về lịch sử, văn hóa truyền thống (hệ thống di tích, lễ hội, phong tục, ẩm thực, nghệ thuật dân gian...) đóng vai trò là nguồn lực cốt lõi, đặc biệt quan trọng tạo nên sức hấp dẫn của sản phẩm du lịch. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Trong hoạt động phát triển du lịch, nhu cầu lớn nhất của du khách là được tham quan, khám phá và trải nghiệm chiều sâu văn hóa, lịch sử đặc trưng của vùng đất điểm đến. Do đó, những giá trị về lịch sử, văn hóa truyền thống (hệ thống di tích, lễ hội, phong tục, ẩm thực, nghệ thuật dân gian...) đóng vai trò là nguồn lực cốt lõi, đặc biệt quan trọng tạo nên sức hấp dẫn của sản phẩm du lịch. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. Kết quả hoạt động trong quá khứ của ngành du lịch chỉ mang ý nghĩa số liệu tổng kết và rút kinh nghiệm quản lý, không phải yếu tố tạo sức hút du lịch cốt lõi.",
+          "B": "Sai. Hoạt động sản xuất thường nhật của các nhà máy, xí nghiệp công nghiệp không phải là tài nguyên trọng tâm thu hút du lịch.",
+          "C": "Đúng. Các giá trị lịch sử và văn hóa truyền thống là nguồn lực cốt lõi tạo nên bản sắc độc đáo và sức hấp dẫn đặc biệt đối với du khách.",
+          "D": "Sai. Việc tự ý đổi mới, xây dựng lại các công trình di sản sẽ làm mất đi tính nguyên gốc và hủy hoại sức hấp dẫn lịch sử của điểm đến."
+        },
+        "visual_summary_md": "`Giá trị lịch sử & văn hóa truyền thống` -> **Nguồn lực cốt lõi tạo bản sắc & sức hấp dẫn điểm đến** -> `Thúc đẩy phát triển du lịch bền vững`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Cánh diều, tr. 15 (Tư liệu chuẩn #9)",
+            "verbatim_quote": "Điểm chung của các địa danh này chính là sức hấp dẫn của các yếu tố về lịch sử, văn hóa, cảnh quan. Đây cũng là những nơi còn lưu giữ được dấu ấn lịch sử, văn hóa truyền thống một cách có hệ thống.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Kết nối tri thức với cuộc sống, tr. 20 (Tư liệu chuẩn #12)",
+            "verbatim_quote": "Đó là sự chăm lo bảo tồn và phát huy nguồn lực cốt lõi cho sự phát triển bền vững, hiệu quả của ngành du lịch nói chung và du lịch văn hóa nói riêng.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "e959b89168a65d28a007b11de2e665b718101a18e6c672caff2d1b9766f02cd4",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Kết quả hoạt động trong quá khứ của ngành du lịch.",
+          "Hoạt động sản xuất của các nhà máy, xí nghiệp.",
+          "Những giá trị về lịch sử, văn hoá truyền thống.",
+          "Sự đổi mới, xây dựng lại các công trình di sản."
+        ]
+      },
+      {
+        "question_id": "ex_d4597673b8_q0001",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 1,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Di sản văn hóa là một bộ phận quan trọng của",
+        "stem": "Di sản văn hóa là một bộ phận quan trọng của",
+        "options": [
+          "toán học",
+          "lịch sử",
+          "công nghệ",
+          "kĩ thuật"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "toán học"
+          },
+          {
+            "key": "B",
+            "text": "lịch sử"
+          },
+          {
+            "key": "C",
+            "text": "công nghệ"
+          },
+          {
+            "key": "D",
+            "text": "kĩ thuật"
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Di sản văn hóa (bao gồm di sản văn hóa vật thể và di sản văn hóa phi vật thể) là những sản phẩm vật chất và tinh thần kết tinh từ quá trình lao động, sáng tạo lâu dài của con người trong quá khứ lưu truyền lại. Do đó, di sản văn hóa là một bộ phận quan trọng cấu thành nên lịch sử của mỗi cộng đồng, dân tộc và nhân loại. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Di sản văn hóa (bao gồm di sản văn hóa vật thể và di sản văn hóa phi vật thể) là những sản phẩm vật chất và tinh thần kết tinh từ quá trình lao động, sáng tạo lâu dài của con người trong quá khứ lưu truyền lại. Do đó, di sản văn hóa là một bộ phận quan trọng cấu thành nên lịch sử của mỗi cộng đồng, dân tộc và nhân loại. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Toán học là ngành khoa học nghiên cứu về các con số, cấu trúc đại số và không gian hình học trừu tượng.",
+          "B": "Đúng. Mọi công trình, cổ vật, lễ hội, tri thức dân gian thuộc di sản văn hóa đều là sản phẩm của quá khứ và là bộ phận quan trọng của lịch sử.",
+          "C": "Sai. Công nghệ là sự ứng dụng tri thức khoa học vào quy trình sản xuất hiện thời, không bao hàm khái niệm di sản văn hóa.",
+          "D": "Sai. Kĩ thuật chỉ phản ánh một khía cạnh phương thức chế tác (nếu có trong cổ vật), không phải phạm trù bao trùm di sản văn hóa."
+        },
+        "visual_summary_md": "`Thành quả sáng tạo vật chất & tinh thần trong quá khứ` -> **Di sản văn hóa** -> `Bộ phận quan trọng của Lịch sử (cầu nối quá khứ - hiện tại - tương lai)`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Chân trời sáng tạo, tr. 14 (Tư liệu chuẩn #11)",
+            "verbatim_quote": "Di sản lịch sử - văn hóa là cầu nối quá khứ - hiện tại – tương lai. Mỗi công trình, quần thể, danh thắng đều là sản phẩm của lịch sử và là thành quả của quá trình lao động, sáng tạo lâu dài.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "63cce78e85b3d6c3611befdb786b207b291576eb5c77fedbfeddde1c39a2e0c3",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "toán học",
+          "lịch sử",
+          "công nghệ",
+          "kĩ thuật"
+        ]
+      },
+      {
+        "question_id": "ex_d4597673b8_q0019",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 19,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Ngày 24 - 11 - 2005, Thủ tướng Chính phủ Việt Nam ra Quyết định số 36/2005/QĐ-TTg, lấy ngày 23 - 11 hàng năm là “Ngày Di sản Văn hóa Việt Nam” nhằm giáo dục và phát huy truyền thống nào sau đây của dân tộc ta?",
+        "stem": "Ngày 24 - 11 - 2005, Thủ tướng Chính phủ Việt Nam ra Quyết định số 36/2005/QĐ-TTg, lấy ngày 23 - 11 hàng năm là “Ngày Di sản Văn hóa Việt Nam” nhằm giáo dục và phát huy truyền thống nào sau đây của dân tộc ta?",
+        "options": [
+          "Đoàn kết quyết tâm phấn đấu giữ vững những công trình văn hóa hiện đại.",
+          "Trung thực, tự tôn dân tộc và ý thức trách nhiệm của công dân toàn cầu.",
+          "Yêu nước, tự hào dân tộc, ý thức trách nhiệm trong việc bảo vệ di sản văn hóa.",
+          "Phát huy sức mạnh đại đoàn kết dân tộc trong công tác tôn tạo di sản văn hóa."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Đoàn kết quyết tâm phấn đấu giữ vững những công trình văn hóa hiện đại."
+          },
+          {
+            "key": "B",
+            "text": "Trung thực, tự tôn dân tộc và ý thức trách nhiệm của công dân toàn cầu."
+          },
+          {
+            "key": "C",
+            "text": "Yêu nước, tự hào dân tộc, ý thức trách nhiệm trong việc bảo vệ di sản văn hóa."
+          },
+          {
+            "key": "D",
+            "text": "Phát huy sức mạnh đại đoàn kết dân tộc trong công tác tôn tạo di sản văn hóa."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Kỷ niệm sự kiện ngày 23-11-1945 Chủ tịch Hồ Chí Minh ký Sắc lệnh số 65/SL về bảo tồn cổ tích trên toàn cõi Việt Nam, ngày 24-11-2005 Thủ tướng Chính phủ ban hành Quyết định số 36/2005/QĐ-TTg lấy ngày 23-11 hằng năm là 'Ngày Di sản Văn hóa Việt Nam'. Quyết định nêu rõ mục tiêu nhằm giáo dục truyền thống yêu nước, lòng tự hào dân tộc và nâng cao ý thức trách nhiệm bảo vệ di sản văn hóa trong toàn dân. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Kỷ niệm sự kiện ngày 23-11-1945 Chủ tịch Hồ Chí Minh ký Sắc lệnh số 65/SL về bảo tồn cổ tích trên toàn cõi Việt Nam, ngày 24-11-2005 Thủ tướng Chính phủ ban hành Quyết định số 36/2005/QĐ-TTg lấy ngày 23-11 hằng năm là 'Ngày Di sản Văn hóa Việt Nam'. Quyết định nêu rõ mục tiêu nhằm giáo dục truyền thống yêu nước, lòng tự hào dân tộc và nâng cao ý thức trách nhiệm bảo vệ di sản văn hóa trong toàn dân. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. Ngày Di sản Văn hóa Việt Nam hướng tới tôn vinh và bảo vệ kho tàng di sản văn hóa dân tộc được lưu truyền từ lịch sử, không phải 'những công trình văn hóa hiện đại'.",
+          "B": "Sai. Cụm từ 'trung thực... công dân toàn cầu' không phản ánh đúng nội dung mục tiêu trong Quyết định số 36/2005/QĐ-TTg của Thủ tướng Chính phủ.",
+          "C": "Đúng. Khớp chuẩn xác mục tiêu của Quyết định số 36/2005/QĐ-TTg: giáo dục truyền thống yêu nước, lòng tự hào dân tộc và ý thức trách nhiệm bảo vệ di sản văn hóa.",
+          "D": "Sai. Mục tiêu của Ngày Di sản Văn hóa Việt Nam bao quát toàn diện nhận thức yêu nước, tự hào dân tộc và bảo vệ, phát huy di sản chứ không chỉ thu hẹp ở 'công tác tôn tạo'."
+        },
+        "visual_summary_md": "`Sắc lệnh 65/SL (23-11-1945)` -> `Quyết định 36/2005/QĐ-TTg: Ngày Di sản Văn hóa Việt Nam (23-11)` -> **Giáo dục lòng yêu nước, tự hào dân tộc & ý thức trách nhiệm bảo vệ di sản**",
+        "evidence_citations": [
+          {
+            "source_type": "legal_statute",
+            "source_name": "Quyết định số 36/2005/QĐ-TTg ngày 24-11-2005 của Thủ tướng Chính phủ về Ngày Di sản Văn hóa Việt Nam",
+            "verbatim_quote": "Việc lấy ngày 23 tháng 11 hàng năm là Ngày Di sản Văn hóa Việt Nam nhằm giáo dục truyền thống yêu nước, lòng tự hào dân tộc, ý thức trách nhiệm bảo vệ di sản văn hóa trong toàn dân.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Chân trời sáng tạo, tr. 14 (Tư liệu chuẩn #11)",
+            "verbatim_quote": "Đó là nền tảng tinh thần và vật chất của mỗi địa phương, cộng đồng, góp phần quan trọng vào việc giáo dục lịch sử, vun đắp truyền thống tốt đẹp của dân tộc, quảng bá hình ảnh đất nước và con người Việt Nam ra thế giới,…",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "b83e7d1e0eea8c4ca6a2a50aa4fe37b0c84951e3fc0b49f57a5b36966c685f53",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Đoàn kết quyết tâm phấn đấu giữ vững những công trình văn hóa hiện đại.",
+          "Trung thực, tự tôn dân tộc và ý thức trách nhiệm của công dân toàn cầu.",
+          "Yêu nước, tự hào dân tộc, ý thức trách nhiệm trong việc bảo vệ di sản văn hóa.",
+          "Phát huy sức mạnh đại đoàn kết dân tộc trong công tác tôn tạo di sản văn hóa."
+        ]
+      },
+      {
+        "question_id": "ex_d4597673b8_q0010",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 10,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Điều cốt lõi trong hoạt động bảo tồn di sản văn hóa là phải đảm bảo tính",
+        "stem": "Điều cốt lõi trong hoạt động bảo tồn di sản văn hóa là phải đảm bảo tính",
+        "options": [
+          "kế thừa.",
+          "nguyên trạng.",
+          "tái tạo.",
+          "nhân tạo."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "kế thừa."
+          },
+          {
+            "key": "B",
+            "text": "nguyên trạng."
+          },
+          {
+            "key": "C",
+            "text": "tái tạo."
+          },
+          {
+            "key": "D",
+            "text": "nhân tạo."
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Giá trị quý giá nhất của di sản văn hóa nằm ở dấu ấn lịch sử xác thực từ thời đại sản sinh ra nó. Do đó, điều cốt lõi hàng đầu trong mọi hoạt động bảo tồn, tu bổ di sản văn hóa là phải giữ gìn tối đa các yếu tố gốc, đảm bảo tính nguyên trạng của di sản, tuyệt đối tránh làm sai lệch hoặc biến dạng di tích. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Giá trị quý giá nhất của di sản văn hóa nằm ở dấu ấn lịch sử xác thực từ thời đại sản sinh ra nó. Do đó, điều cốt lõi hàng đầu trong mọi hoạt động bảo tồn, tu bổ di sản văn hóa là phải giữ gìn tối đa các yếu tố gốc, đảm bảo tính nguyên trạng của di sản, tuyệt đối tránh làm sai lệch hoặc biến dạng di tích. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Kế thừa là phương thức tiếp thu và phát huy giá trị văn hóa trong đời sống mới, không phải nguyên tắc kỹ thuật cốt lõi để bảo vệ bản thể di tích.",
+          "B": "Đúng. Đảm bảo tính nguyên trạng (giữ gìn yếu tố gốc và tính xác thực lịch sử) là yêu cầu cốt lõi sống còn của công tác bảo tồn di sản văn hóa.",
+          "C": "Sai. Tái tạo tùy tiện khi thiếu căn cứ sử liệu gốc có nguy cơ làm giả cổ và biến dạng di sản.",
+          "D": "Sai. Đưa các yếu tố nhân tạo hiện đại thay thế cấu trúc cổ sẽ phá hủy giá trị lịch sử của di sản."
+        },
+        "visual_summary_md": "`Hoạt động bảo tồn di sản văn hóa` -> **Yêu cầu cốt lõi: Đảm bảo tính nguyên trạng** (`Giữ gìn yếu tố gốc + Giá trị xác thực lịch sử`)",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 2: Vai trò của Sử học",
+            "verbatim_quote": "Bảo tồn di sản phải đảm bảo tính nguyên trạng, giá trị xác thực lịch sử; Sử học là cơ sở khoa học xác định giá trị di sản để lập hồ sơ công nhận và khai thác bền vững.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "7ae067f66d744f77c57b25cf546680415120811a36d46ab537a2c3479b2d9620",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "kế thừa.",
+          "nguyên trạng.",
+          "tái tạo.",
+          "nhân tạo."
+        ]
+      },
+      {
+        "question_id": "ex_d4597673b8_q0012",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 12,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Cơ sở khoa học cho công tác xác định giá trị, bảo tồn và phát huy giá trị đích thực của di sản là kết quả nghiên cứu của",
+        "stem": "Cơ sở khoa học cho công tác xác định giá trị, bảo tồn và phát huy giá trị đích thực của di sản là kết quả nghiên cứu của",
+        "options": [
+          "Sử học.",
+          "Địa lí.",
+          "Văn học.",
+          "Toán học."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Sử học."
+          },
+          {
+            "key": "B",
+            "text": "Địa lí."
+          },
+          {
+            "key": "C",
+            "text": "Văn học."
+          },
+          {
+            "key": "D",
+            "text": "Toán học."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Kết quả nghiên cứu của Sử học làm sáng tỏ bối cảnh ra đời, niên đại, đặc điểm cấu trúc và ý nghĩa lịch sử - văn hóa của từng di tích, di sản. Nhờ đó, Sử học trở thành cơ sở khoa học trực tiếp và chuẩn xác nhất cho công tác xác định giá trị, lập hồ sơ xếp hạng, bảo tồn nguyên trạng và phát huy giá trị đích thực của di sản. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Kết quả nghiên cứu của Sử học làm sáng tỏ bối cảnh ra đời, niên đại, đặc điểm cấu trúc và ý nghĩa lịch sử - văn hóa của từng di tích, di sản. Nhờ đó, Sử học trở thành cơ sở khoa học trực tiếp và chuẩn xác nhất cho công tác xác định giá trị, lập hồ sơ xếp hạng, bảo tồn nguyên trạng và phát huy giá trị đích thực của di sản. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Nghiên cứu của Sử học cung cấp luận cứ xác thực làm cơ sở khoa học cho việc xác định giá trị, bảo tồn và phát huy giá trị đích thực của di sản.",
+          "B": "Sai. Địa lí học hỗ trợ khảo sát vị trí không gian, điều kiện tự nhiên quanh di sản nhưng không thay thế Sử học trong việc xác định giá trị lịch sử - văn hóa đích thực.",
+          "C": "Sai. Văn học phản ánh đời sống qua hình tượng nghệ thuật hư cấu/trữ tình, không phải cơ sở khoa học chuẩn xác để thẩm định và trùng tu di sản.",
+          "D": "Sai. Toán học hỗ trợ tính toán kích thước, kết cấu kỹ thuật khi tu bổ nhưng không phải ngành xác định giá trị lịch sử - văn hóa của di sản."
+        },
+        "visual_summary_md": "`Kết quả nghiên cứu của Sử học` -> **Cơ sở khoa học cốt lõi** -> `Xác định giá trị đích thực + Bảo tồn nguyên trạng + Phát huy bền vững di sản`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 2: Vai trò của Sử học",
+            "verbatim_quote": "Bảo tồn di sản phải đảm bảo tính nguyên trạng, giá trị xác thực lịch sử; Sử học là cơ sở khoa học xác định giá trị di sản để lập hồ sơ công nhận và khai thác bền vững.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "1d285aa021541cf47b2933919d6da7f4a03e885157ae817c5afe2af3df090b8d",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Sử học.",
+          "Địa lí.",
+          "Văn học.",
+          "Toán học."
+        ]
+      },
+      {
+        "question_id": "ex_d4597673b8_q0020",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 20,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Lĩnh vực nào sau đây đóng vai trò quan trọng trực tiếp đối với sự phát triển của ngành công nghiệp văn hóa?",
+        "stem": "Lĩnh vực nào sau đây đóng vai trò quan trọng trực tiếp đối với sự phát triển của ngành công nghiệp văn hóa?",
+        "options": [
+          "Thiên văn học.",
+          "Y học.",
+          "Sử học.",
+          "Địa lí."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Thiên văn học."
+          },
+          {
+            "key": "B",
+            "text": "Y học."
+          },
+          {
+            "key": "C",
+            "text": "Sử học."
+          },
+          {
+            "key": "D",
+            "text": "Địa lí."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Các ngành công nghiệp văn hóa (như điện ảnh, truyền hình, nghệ thuật biểu diễn, xuất bản, mỹ thuật, thời trang, thiết kế, du lịch văn hóa, trò chơi giải trí...) luôn cần nguồn đề tài, cốt truyện, hình tượng nhân vật và chất liệu bản sắc dân tộc phong phú. Sử học cung cấp trực tiếp kho tàng tri thức xác thực và nguồn cảm hứng sáng tạo dồi dào đó, đóng vai trò quan trọng trực tiếp đối với sự phát triển công nghiệp văn hóa. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Các ngành công nghiệp văn hóa (như điện ảnh, truyền hình, nghệ thuật biểu diễn, xuất bản, mỹ thuật, thời trang, thiết kế, du lịch văn hóa, trò chơi giải trí...) luôn cần nguồn đề tài, cốt truyện, hình tượng nhân vật và chất liệu bản sắc dân tộc phong phú. Sử học cung cấp trực tiếp kho tàng tri thức xác thực và nguồn cảm hứng sáng tạo dồi dào đó, đóng vai trò quan trọng trực tiếp đối với sự phát triển công nghiệp văn hóa. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. Thiên văn học nghiên cứu các thiên thể và vũ trụ tự nhiên, không đóng vai trò nền tảng nội dung trực tiếp của công nghiệp văn hóa.",
+          "B": "Sai. Y học thuộc lĩnh vực chăm sóc và bảo vệ sức khỏe con người.",
+          "C": "Đúng. Sử học cung cấp chất liệu nội dung, cảm hứng sáng tạo và căn cứ xác thực trực tiếp thúc đẩy các ngành công nghiệp văn hóa phát triển.",
+          "D": "Sai. Địa lí nghiên cứu điều kiện tự nhiên và phân bố dân cư - kinh tế, không giữ vai trò trực tiếp cung cấp cốt truyện, di sản nhân văn như Sử học."
+        },
+        "visual_summary_md": "`Sử học (kho tàng sự kiện, nhân vật, di sản, bản sắc)` -> `Cung cấp chất liệu & cảm hứng sáng tạo` -> **Thúc đẩy trực tiếp ngành Công nghiệp văn hóa**",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 10 — Chủ đề 2: Sử học với một số lĩnh vực, ngành nghề hiện đại (Kết nối tri thức, Cánh diều, Chân trời sáng tạo)",
+            "verbatim_quote": "Sử học đóng vai trò quan trọng trực tiếp đối với sự phát triển của ngành công nghiệp văn hóa thông qua việc cung cấp tri thức, chất liệu lịch sử, ý tưởng và cảm hứng sáng tạo cho các sản phẩm văn hóa.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "125a5ce073e594f7e9c116846588c60e79f7f627d2fd5e796e19a87e2c6c84d6",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Thiên văn học.",
+          "Y học.",
+          "Sử học.",
+          "Địa lí."
+        ]
+      },
+      {
+        "question_id": "ex_d4597673b8_q0014",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 14,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây phản ánh không đúng vai trò của công tác bảo tồn và phát huy giá trị di sản văn hoá, di sản thiên nhiên?",
+        "stem": "Nội dung nào sau đây phản ánh không đúng vai trò của công tác bảo tồn và phát huy giá trị di sản văn hoá, di sản thiên nhiên?",
+        "options": [
+          "Là cách duy nhất để quảng bá lịch sử, văn hóa của đất nước ra bên ngoài.",
+          "Góp phần khắc phục những tác động tiêu cực của tự nhiên đối với di sản.",
+          "Góp phần gìn giữ và lưu truyền di sản văn hoá phi vật thể cho thế hệ sau.",
+          "Giáo dục con người nhớ về cội nguồn và trách nhiệm với tổ tiên, cộng đồng."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Là cách duy nhất để quảng bá lịch sử, văn hóa của đất nước ra bên ngoài."
+          },
+          {
+            "key": "B",
+            "text": "Góp phần khắc phục những tác động tiêu cực của tự nhiên đối với di sản."
+          },
+          {
+            "key": "C",
+            "text": "Góp phần gìn giữ và lưu truyền di sản văn hoá phi vật thể cho thế hệ sau."
+          },
+          {
+            "key": "D",
+            "text": "Giáo dục con người nhớ về cội nguồn và trách nhiệm với tổ tiên, cộng đồng."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Công tác bảo tồn và phát huy giá trị di sản có vai trò khắc phục tác động tiêu cực của tự nhiên/con người đối với di sản vật thể, giữ gìn và lưu truyền di sản phi vật thể, giáo dục truyền thống uống nước nhớ nguồn và góp phần quảng bá hình ảnh đất nước. Tuy nhiên, khẳng định đây là 'cách duy nhất' để quảng bá lịch sử, văn hóa đất nước ra bên ngoài là sai lầm do tuyệt đối hóa, bởi quảng bá văn hóa còn thực hiện qua ngoại giao, văn học, điện ảnh, ẩm thực, giáo dục, truyền thông số... Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Công tác bảo tồn và phát huy giá trị di sản có vai trò khắc phục tác động tiêu cực của tự nhiên/con người đối với di sản vật thể, giữ gìn và lưu truyền di sản phi vật thể, giáo dục truyền thống uống nước nhớ nguồn và góp phần quảng bá hình ảnh đất nước. Tuy nhiên, khẳng định đây là 'cách duy nhất' để quảng bá lịch sử, văn hóa đất nước ra bên ngoài là sai lầm do tuyệt đối hóa, bởi quảng bá văn hóa còn thực hiện qua ngoại giao, văn học, điện ảnh, ẩm thực, giáo dục, truyền thông số... Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng (vì phản ánh không đúng vai trò). Cụm từ bẫy 'cách duy nhất' là sai; bảo tồn và phát huy di sản chỉ là một kênh rất quan trọng chứ không phải con đường duy nhất quảng bá đất nước.",
+          "B": "Sai (vì là vai trò đúng). Bảo tồn, tu bổ khoa học giúp bảo vệ di tích, danh thắng trước sự xói mòn, phong hóa khắc nghiệt của tự nhiên.",
+          "C": "Sai (vì là vai trò đúng). Sưu tầm, vinh danh và truyền dạy giúp gìn giữ, lưu truyền di sản văn hóa phi vật thể cho các thế hệ kế tiếp.",
+          "D": "Sai (vì là vai trò đúng). Di sản là cầu nối quá khứ - hiện tại, giáo dục con người hướng về cội nguồn tổ tiên và sống có trách nhiệm với cộng đồng."
+        },
+        "visual_summary_md": "`Quảng bá lịch sử, văn hóa đất nước` = `Bảo tồn & phát huy di sản` + `Ngoại giao văn hóa` + `Nghệ thuật, Điện ảnh, Xuất bản, Truyền thông` -> **Loại trừ bẫy \"cách duy nhất\"**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Chân trời sáng tạo, tr. 14 (Tư liệu chuẩn #11)",
+            "verbatim_quote": "Đó là nền tảng tinh thần và vật chất của mỗi địa phương, cộng đồng, góp phần quan trọng vào việc giáo dục lịch sử, vun đắp truyền thống tốt đẹp của dân tộc, quảng bá hình ảnh đất nước và con người Việt Nam ra thế giới,…",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Cánh diều, tr. 13 (Tư liệu chuẩn #7)",
+            "verbatim_quote": "Dân ca Quan họ là biểu tượng văn hóa trong quá trình hội nhập văn hóa quốc tế, đã lan ra khắp vùng Kinh Bắc và nhiều địa phương trên cả nước, phát triển mạnh trong cộng đồng kiều bào ở Đức, Pháp, Séc, Nga,…",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "b9d08bb721a20761873f577743f73d3588e907a6bca08367a713994b88990d07",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Là cách duy nhất để quảng bá lịch sử, văn hóa của đất nước ra bên ngoài.",
+          "Góp phần khắc phục những tác động tiêu cực của tự nhiên đối với di sản.",
+          "Góp phần gìn giữ và lưu truyền di sản văn hoá phi vật thể cho thế hệ sau.",
+          "Giáo dục con người nhớ về cội nguồn và trách nhiệm với tổ tiên, cộng đồng."
+        ]
+      },
+      {
+        "question_id": "ex_d4597673b8_q0017",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 17,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Một trong những di sản văn hóa phi vật thể tiêu biểu của Việt Nam là",
+        "stem": "Một trong những di sản văn hóa phi vật thể tiêu biểu của Việt Nam là",
+        "options": [
+          "Đàn ca tài tử Nam Bộ.",
+          "Hoàng thành Thăng Long.",
+          "Mộc bản triều Nguyễn.",
+          "phố cổ Hội An."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Đàn ca tài tử Nam Bộ."
+          },
+          {
+            "key": "B",
+            "text": "Hoàng thành Thăng Long."
+          },
+          {
+            "key": "C",
+            "text": "Mộc bản triều Nguyễn."
+          },
+          {
+            "key": "D",
+            "text": "phố cổ Hội An."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Nghệ thuật Đờn ca tài tử Nam Bộ (trong đề ghi Đàn ca tài tử Nam Bộ) là loại hình nghệ thuật diễn xướng âm nhạc dân gian - bác học đặc sắc của cư dân vùng đất phương Nam, được UNESCO ghi danh là Di sản văn hóa phi vật thể đại diện của nhân loại năm 2013. Ba di sản còn lại đều thuộc nhóm di sản văn hóa vật thể hoặc di sản tư liệu hiện vật. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Nghệ thuật Đờn ca tài tử Nam Bộ (trong đề ghi Đàn ca tài tử Nam Bộ) là loại hình nghệ thuật diễn xướng âm nhạc dân gian - bác học đặc sắc của cư dân vùng đất phương Nam, được UNESCO ghi danh là Di sản văn hóa phi vật thể đại diện của nhân loại năm 2013. Ba di sản còn lại đều thuộc nhóm di sản văn hóa vật thể hoặc di sản tư liệu hiện vật. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Đờn ca (Đàn ca) tài tử Nam Bộ là di sản văn hóa phi vật thể tiêu biểu của Việt Nam được UNESCO công nhận năm 2013.",
+          "B": "Sai. Khu trung tâm Hoàng thành Thăng Long - Hà Nội là quần thể kiến trúc - khảo cổ thuộc nhóm di sản văn hóa vật thể.",
+          "C": "Sai. Mộc bản triều Nguyễn là các ván khắc gỗ chữ Hán - Nôm (hiện vật gốc), được UNESCO công nhận là Di sản tư liệu thế giới, thuộc dạng di sản vật thể.",
+          "D": "Sai. Đô thị cổ (phố cổ) Hội An là quần thể kiến trúc thương cảng cổ thuộc nhóm di sản văn hóa vật thể."
+        },
+        "visual_summary_md": "| Phân loại di sản tại Việt Nam | Ví dụ tiêu biểu |\n| :--- | :--- |\n| **Di sản văn hóa phi vật thể** | **Đờn ca (Đàn ca) tài tử Nam Bộ**, Nhã nhạc cung đình Huế, Dân ca Quan họ, Cồng chiêng Tây Nguyên |\n| **Di sản văn hóa vật thể / tư liệu** | Hoàng thành Thăng Long, Phố cổ Hội An, Cố đô Huế, Mộc bản triều Nguyễn |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018, Chủ đề 2: Vai trò của Sử học",
+            "verbatim_quote": "Di sản văn hóa gồm di sản văn hóa vật thể (cố đô Huế, phố cổ Hội An, khu đền tháp Mỹ Sơn, Hoàng thành Thăng Long, Thành nhà Hồ...) và di sản văn hóa phi vật thể (Nhã nhạc cung đình Huế, Không gian văn hóa Cồng chiêng Tây Nguyên, Dân ca Quan họ Bắc Ninh, Tín ngưỡng thờ cúng Hùng Vương, Đờn ca tài tử Nam Bộ...).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "d9b77f131410490f64e36e0488a082ca94ddd9f705c7a08559c7d41edfa745ae",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Đàn ca tài tử Nam Bộ.",
+          "Hoàng thành Thăng Long.",
+          "Mộc bản triều Nguyễn.",
+          "phố cổ Hội An."
+        ]
+      },
+      {
+        "question_id": "ex_d4597673b8_q0028",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 28,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Sự phát triển của du lịch có ý nghĩa nào sau đây đối với công tác bảo tồn di tích lịch sử - văn hóa?",
+        "stem": "Sự phát triển của du lịch có ý nghĩa nào sau đây đối với công tác bảo tồn di tích lịch sử - văn hóa?",
+        "options": [
+          "định hướng sự phát triển của Sử học trong tương lai.",
+          "Xác định chức năng, nhiệm vụ của khoa học lịch sử.",
+          "cung cấp bài học kinh nghiệm cho các nhà sử học.",
+          "quảng bá lịch sử, văn hoá cộng đồng ra bên ngoài."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "định hướng sự phát triển của Sử học trong tương lai."
+          },
+          {
+            "key": "B",
+            "text": "Xác định chức năng, nhiệm vụ của khoa học lịch sử."
+          },
+          {
+            "key": "C",
+            "text": "cung cấp bài học kinh nghiệm cho các nhà sử học."
+          },
+          {
+            "key": "D",
+            "text": "quảng bá lịch sử, văn hoá cộng đồng ra bên ngoài."
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Trong mối quan hệ tương tác hai chiều với Sử học và di sản, sự phát triển của du lịch không chỉ mang lại nguồn thu tài chính phục vụ tu bổ, tôn tạo di tích và nâng cao ý thức gìn giữ của người dân, mà còn trực tiếp kết nối du khách bốn phương, góp phần quảng bá sâu rộng lịch sử, văn hóa cộng đồng và hình ảnh đất nước ra bên ngoài. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Trong mối quan hệ tương tác hai chiều với Sử học và di sản, sự phát triển của du lịch không chỉ mang lại nguồn thu tài chính phục vụ tu bổ, tôn tạo di tích và nâng cao ý thức gìn giữ của người dân, mà còn trực tiếp kết nối du khách bốn phương, góp phần quảng bá sâu rộng lịch sử, văn hóa cộng đồng và hình ảnh đất nước ra bên ngoài. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai. Du lịch là ngành kinh tế dịch vụ khai thác giá trị di sản, không có chức năng định hướng sự phát triển lý luận của khoa học Sử học.",
+          "B": "Sai. Chức năng, nhiệm vụ của khoa học lịch sử được xác lập bởi đối tượng và quy luật nội tại của ngành Sử học, không do du lịch xác định.",
+          "C": "Sai. Sử học cung cấp bài học kinh nghiệm và tư liệu cho ngành du lịch chứ không phải du lịch cung cấp bài học chuyên môn cho các nhà sử học.",
+          "D": "Đúng. Thông qua hoạt động tham quan, trải nghiệm của du khách trong nước và quốc tế, du lịch góp phần quảng bá hiệu quả lịch sử, văn hóa cộng đồng ra thế giới."
+        },
+        "visual_summary_md": "`Du lịch phát triển bền vững` -> `Tạo nguồn tài chính bảo tồn` + `Nâng cao ý thức cộng đồng` + **Quảng bá lịch sử, văn hóa cộng đồng ra bên ngoài**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018, Chủ đề 2: Vai trò của Sử học",
+            "verbatim_quote": "Mối quan hệ giữa Sử học, Di sản và Du lịch: Di sản văn hóa - lịch sử là tài nguyên cốt lõi tạo sức hấp dẫn cho du lịch văn hóa; ngược lại, phát triển du lịch bền vững tạo nguồn lực tài chính, quảng bá hình ảnh đất nước và thúc đẩy bảo tồn di sản.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Kết nối tri thức với cuộc sống, tr. 20 (Tư liệu chuẩn #12)",
+            "verbatim_quote": "Trong mối quan hệ tương tác hai chiều, du lịch phát triển góp phần thúc đẩy việc bảo vệ di sản văn hóa, di tích lịch sử của các quốc gia.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "32a23ae611db80eeceb57757b23541fe974a8c2850da6d703f07b31ad18e399f",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "định hướng sự phát triển của Sử học trong tương lai.",
+          "Xác định chức năng, nhiệm vụ của khoa học lịch sử.",
+          "cung cấp bài học kinh nghiệm cho các nhà sử học.",
+          "quảng bá lịch sử, văn hoá cộng đồng ra bên ngoài."
+        ]
+      },
+      {
+        "question_id": "ex_d4597673b8_q0030",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 30,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "van_dung",
+        "shared_context": "",
+        "q": "Đọc đoạn tư liệu sau đây:\n“Tài nguyên du lịch văn hóa bao gồm di tích lịch sử - văn hóa, di tích lịch sử, cách mạng, khảo cổ, kiến trúc….”\n(Luật Du lịch Việt Nam, 2010)\nTheo Luật Du lịch Việt Nam năm 2010, địa danh nào sau đây ở không thuộc tài nguyên du lịch văn hóa?",
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Tài nguyên du lịch văn hóa bao gồm di tích lịch sử - văn hóa, di tích lịch sử, cách mạng, khảo cổ, kiến trúc….”\n(Luật Du lịch Việt Nam, 2010)\nTheo Luật Du lịch Việt Nam năm 2010, địa danh nào sau đây ở không thuộc tài nguyên du lịch văn hóa?",
+        "options": [
+          "Cố đô Huế",
+          "Thánh địa Mỹ Sơn",
+          "Vịnh Hạ Long",
+          "Dinh Độc Lập"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Cố đô Huế"
+          },
+          {
+            "key": "B",
+            "text": "Thánh địa Mỹ Sơn"
+          },
+          {
+            "key": "C",
+            "text": "Vịnh Hạ Long"
+          },
+          {
+            "key": "D",
+            "text": "Dinh Độc Lập"
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Căn cứ Luật Du lịch Việt Nam năm 2010, tài nguyên du lịch gồm hai nhóm là tài nguyên du lịch tự nhiên và tài nguyên du lịch văn hóa (bao gồm di tích lịch sử - văn hóa, cách mạng, khảo cổ, kiến trúc, lễ hội...). Cố đô Huế, Thánh địa Mỹ Sơn và Dinh Độc Lập đều là các công trình do con người sáng tạo gắn với lịch sử, khảo cổ, cách mạng nên thuộc tài nguyên du lịch văn hóa. Riêng Vịnh Hạ Long là danh thắng tự nhiên (Di sản thiên nhiên thế giới về cảnh quan và địa chất - địa mạo), thuộc nhóm tài nguyên du lịch tự nhiên. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Căn cứ Luật Du lịch Việt Nam năm 2010, tài nguyên du lịch gồm hai nhóm là tài nguyên du lịch tự nhiên và tài nguyên du lịch văn hóa (bao gồm di tích lịch sử - văn hóa, cách mạng, khảo cổ, kiến trúc, lễ hội...). Cố đô Huế, Thánh địa Mỹ Sơn và Dinh Độc Lập đều là các công trình do con người sáng tạo gắn với lịch sử, khảo cổ, cách mạng nên thuộc tài nguyên du lịch văn hóa. Riêng Vịnh Hạ Long là danh thắng tự nhiên (Di sản thiên nhiên thế giới về cảnh quan và địa chất - địa mạo), thuộc nhóm tài nguyên du lịch tự nhiên. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai (vì thuộc tài nguyên du lịch văn hóa). Quần thể di tích Cố đô Huế là di tích lịch sử - văn hóa và kiến trúc cung đình triều Nguyễn.",
+          "B": "Sai (vì thuộc tài nguyên du lịch văn hóa). Thánh địa Mỹ Sơn là khu di tích lịch sử - văn hóa, khảo cổ và kiến trúc đền tháp Chăm-pa cổ.",
+          "C": "Đúng (vì không thuộc tài nguyên du lịch văn hóa). Vịnh Hạ Long là Di sản thiên nhiên thế giới, thuộc nhóm tài nguyên du lịch tự nhiên.",
+          "D": "Sai (vì thuộc tài nguyên du lịch văn hóa). Dinh Độc Lập là di tích lịch sử cách mạng và kiến trúc tiêu biểu gắn với sự kiện giải phóng miền Nam 30-4-1975."
+        },
+        "visual_summary_md": "| Nhóm tài nguyên du lịch (Luật Du lịch 2010) | Địa danh tiêu biểu |\n| :--- | :--- |\n| **Tài nguyên du lịch văn hóa** | Cố đô Huế (kiến trúc, lịch sử), Thánh địa Mỹ Sơn (khảo cổ, kiến trúc), Dinh Độc Lập (lịch sử cách mạng) |\n| **Tài nguyên du lịch tự nhiên** | **Vịnh Hạ Long** (Di sản thiên nhiên thế giới) |",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Luật Du lịch Việt Nam năm 2010 (Tư liệu chuẩn #13 — SGK Lịch sử 10)",
+            "verbatim_quote": "Tài nguyên du lịch văn hóa bao gồm di tích lịch sử - văn hóa, di tích lịch sử cách mạng, khảo cổ, kiến trúc; giá trị văn hóa truyền thống, lễ hội, văn nghệ dân gian và các giá trị văn hóa khác, công trình lao động sáng tạo của con người có thể được sử dụng cho mục đích du lịch.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018, Chủ đề 2: Vai trò của Sử học",
+            "verbatim_quote": "Di sản văn hóa gồm di sản văn hóa vật thể (cố đô Huế, phố cổ Hội An, khu đền tháp Mỹ Sơn, Hoàng thành Thăng Long, Thành nhà Hồ...) và di sản văn hóa phi vật thể...",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "be885a8b7c82a6a0179210ac50969dabfad7fb566f053419ebbf542984f2fcb5",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Cố đô Huế",
+          "Thánh địa Mỹ Sơn",
+          "Vịnh Hạ Long",
+          "Dinh Độc Lập"
+        ]
+      },
+      {
+        "question_id": "ex_d4597673b8_q0003",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 3,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Ngành khoa học nào sau đây góp phần quan trọng trong bảo tồn và phát huy những giá trị của di sản văn hóa phi vật thể?",
+        "stem": "Ngành khoa học nào sau đây góp phần quan trọng trong bảo tồn và phát huy những giá trị của di sản văn hóa phi vật thể?",
+        "options": [
+          "Sinh vật học.",
+          "Sử học.",
+          "Y học.",
+          "Giải phẫu học."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Sinh vật học."
+          },
+          {
+            "key": "B",
+            "text": "Sử học."
+          },
+          {
+            "key": "C",
+            "text": "Y học."
+          },
+          {
+            "key": "D",
+            "text": "Giải phẫu học."
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Đối với các di sản văn hóa phi vật thể (như Nhã nhạc cung đình Huế, Dân ca Quan họ Bắc Ninh, Tín ngưỡng thờ cúng Hùng Vương...), Sử học đóng vai trò đặc biệt quan trọng trong việc nghiên cứu cội nguồn, bối cảnh ra đời, quá trình biến đổi và khẳng định giá trị chân xác của di sản, tạo cơ sở khoa học để lập hồ sơ vinh danh, bảo tồn và lan tỏa trong cộng đồng. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Đối với các di sản văn hóa phi vật thể (như Nhã nhạc cung đình Huế, Dân ca Quan họ Bắc Ninh, Tín ngưỡng thờ cúng Hùng Vương...), Sử học đóng vai trò đặc biệt quan trọng trong việc nghiên cứu cội nguồn, bối cảnh ra đời, quá trình biến đổi và khẳng định giá trị chân xác của di sản, tạo cơ sở khoa học để lập hồ sơ vinh danh, bảo tồn và lan tỏa trong cộng đồng. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Sinh vật học nghiên cứu thế giới sinh vật sống trong tự nhiên, không nghiên cứu di sản văn hóa phi vật thể.",
+          "B": "Đúng. Sử học làm rõ nguồn gốc, tiến trình phát triển và giá trị lịch sử - nhân văn của di sản văn hóa phi vật thể, góp phần quan trọng vào công tác bảo tồn và phát huy.",
+          "C": "Sai. Y học nghiên cứu việc phòng ngừa, chẩn đoán và điều trị bệnh tật bảo vệ sức khỏe con người.",
+          "D": "Sai. Giải phẫu học nghiên cứu cấu trúc cơ thể sinh vật và con người, không liên quan đến bảo tồn di sản phi vật thể."
+        },
+        "visual_summary_md": "`Di sản văn hóa phi vật thể (Quan họ, Nhã nhạc, Cồng chiêng...)` <- **Sử học nghiên cứu nguồn gốc & xác định giá trị** -> `Lập hồ sơ vinh danh, bảo tồn & truyền dạy`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Cánh diều, tr. 13 (Tư liệu chuẩn #7)",
+            "verbatim_quote": "Dân ca Quan họ đã được UNESCO ghi danh là Di sản Văn hóa phi vật thể đại diện của nhân loại (2009). Sử học đã góp phần quan trọng vào bảo tồn và phát huy giá trị của Dân ca quan họ.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018, Chủ đề 2: Vai trò của Sử học",
+            "verbatim_quote": "Bảo tồn di sản phải đảm bảo tính nguyên trạng, giá trị xác thực lịch sử; Sử học là cơ sở khoa học xác định giá trị di sản để lập hồ sơ công nhận và khai thác bền vững.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "147b934bcf2646080c68e5903c606b414a65515cb16c2f88812077b90aef3e8b",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Sinh vật học.",
+          "Sử học.",
+          "Y học.",
+          "Giải phẫu học."
+        ]
+      },
+      {
+        "question_id": "ex_d4597673b8_q0029",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 29,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây không phản ánh đúng tác động của du lịch đối với công tác bảo tồn di tích lịch sử - văn hóa?",
+        "stem": "Nội dung nào sau đây không phản ánh đúng tác động của du lịch đối với công tác bảo tồn di tích lịch sử - văn hóa?",
+        "options": [
+          "Góp phần quảng bá rộng rãi giá trị di tích lịch sử - văn hóa ra bên ngoài",
+          "Bồi đắp ý thức trách nhiệm bảo vệ di tích lịch sử - văn hóa của cộng đồng",
+          "Tạo ra nguồn kinh phí hỗ trợ công tác bảo tồn và phát huy giá trị các di sản.",
+          "Ngăn cản tác động xấu của thiên nhiên và con người lên các di sản văn hóa."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Góp phần quảng bá rộng rãi giá trị di tích lịch sử - văn hóa ra bên ngoài"
+          },
+          {
+            "key": "B",
+            "text": "Bồi đắp ý thức trách nhiệm bảo vệ di tích lịch sử - văn hóa của cộng đồng"
+          },
+          {
+            "key": "C",
+            "text": "Tạo ra nguồn kinh phí hỗ trợ công tác bảo tồn và phát huy giá trị các di sản."
+          },
+          {
+            "key": "D",
+            "text": "Ngăn cản tác động xấu của thiên nhiên và con người lên các di sản văn hóa."
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Du lịch phát triển bền vững tác động tích cực đến công tác bảo tồn di tích thông qua việc quảng bá rộng rãi giá trị di sản, bồi đắp ý thức bảo vệ di sản của cộng đồng và đóng góp nguồn kinh phí trùng tu, tôn tạo. Tuy nhiên, bản thân hoạt động du lịch không thể tự 'ngăn cản tác động xấu của thiên nhiên và con người lên các di sản văn hóa' (thậm chí khai thác du lịch quá tải còn gây sức ép xâm hại di sản, đòi hỏi phải có công tác bảo tồn chuyên môn và quản lý nhà nước). Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Du lịch phát triển bền vững tác động tích cực đến công tác bảo tồn di tích thông qua việc quảng bá rộng rãi giá trị di sản, bồi đắp ý thức bảo vệ di sản của cộng đồng và đóng góp nguồn kinh phí trùng tu, tôn tạo. Tuy nhiên, bản thân hoạt động du lịch không thể tự 'ngăn cản tác động xấu của thiên nhiên và con người lên các di sản văn hóa' (thậm chí khai thác du lịch quá tải còn gây sức ép xâm hại di sản, đòi hỏi phải có công tác bảo tồn chuyên môn và quản lý nhà nước). Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai (vì là tác động đúng). Hoạt động lữ hành, tham quan giúp lan tỏa, quảng bá rộng rãi giá trị di tích lịch sử - văn hóa tới du khách gần xa.",
+          "B": "Sai (vì là tác động đúng). Lợi ích thiết thực và niềm tự hào từ du lịch thúc đẩy chính quyền, cộng đồng nâng cao ý thức trách nhiệm gìn giữ di tích.",
+          "C": "Sai (vì là tác động đúng). Nguồn thu từ vé tham quan và dịch vụ du lịch trích lập kinh phí quan trọng tái đầu tư cho công tác bảo tồn di sản.",
+          "D": "Đúng (vì phản ánh không đúng tác động của du lịch). Khắc phục, ngăn chặn sự hủy hoại của thiên nhiên và con người là chức năng của công tác bảo tồn kỹ thuật và pháp luật, không phải tác động tự thân của du lịch."
+        },
+        "visual_summary_md": "| Tác động tích cực của Du lịch đối với Di sản | Nội dung không phải tác động của Du lịch |\n| :--- | :--- |\n| - Quảng bá rộng rãi giá trị di sản<br>- Bồi đắp ý thức bảo vệ của cộng đồng<br>- Tạo nguồn kinh phí hỗ trợ bảo tồn | Trực tiếp ngăn cản tác động xấu của thiên nhiên và con người lên di sản |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Kết nối tri thức với cuộc sống, tr. 20 (Tư liệu chuẩn #12)",
+            "verbatim_quote": "Trong mối quan hệ tương tác hai chiều, du lịch phát triển góp phần thúc đẩy việc bảo vệ di sản văn hóa, di tích lịch sử của các quốc gia. Nhu cầu tham quan, tìm hiểu, trải nghiệm của du khách thôi thúc các cấp chính quyền và nhân dân quan tâm hơn đến việc giữ gìn, bảo tồn, phục dựng và phát huy những giá trị của di tích, di sản.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Cánh diều, tr. 14 (Tư liệu chuẩn #8)",
+            "verbatim_quote": "Năm 2021, UNESCO đưa ra khuyến cáo đối với chính quyền thành phố Vơ – ni – dơ cần “quản lý du lịch bền vững hơn”. Ngày 13 – 7 – 2021, Chính phủ I – ta – li – a ra lệnh cấm các tàu du lịch lớn vào trung tâm thành phố Vơ – ni – dơ để bảo tồn hệ sinh thái và di sản vùng đầm phá này.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "10dc874c361df9beaad489643afe105d6a852b3915a2c546c65a5bda447394de",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Góp phần quảng bá rộng rãi giá trị di tích lịch sử - văn hóa ra bên ngoài",
+          "Bồi đắp ý thức trách nhiệm bảo vệ di tích lịch sử - văn hóa của cộng đồng",
+          "Tạo ra nguồn kinh phí hỗ trợ công tác bảo tồn và phát huy giá trị các di sản.",
+          "Ngăn cản tác động xấu của thiên nhiên và con người lên các di sản văn hóa."
+        ]
+      },
+      {
+        "question_id": "ex_d4597673b8_q0008",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 8,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Giá trị lịch sử của di sản được giữ gìn thông qua việc",
+        "stem": "Giá trị lịch sử của di sản được giữ gìn thông qua việc",
+        "options": [
+          "kiểm kê.",
+          "bảo tồn.",
+          "xây dựng.",
+          "làm mới."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "kiểm kê."
+          },
+          {
+            "key": "B",
+            "text": "bảo tồn."
+          },
+          {
+            "key": "C",
+            "text": "xây dựng."
+          },
+          {
+            "key": "D",
+            "text": "làm mới."
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Giá trị lịch sử, văn hóa và khoa học vốn có của mỗi di sản chỉ được gìn giữ bền vững và lưu truyền nguyên vẹn cho các thế hệ tương lai thông qua hoạt động bảo tồn khoa học (bảo vệ nguyên trạng, ngăn ngừa xuống cấp, trùng tu đúng quy chuẩn). Ngược lại, việc xây dựng mới hay làm mới sẽ phá hủy dấu tích nguyên gốc của di sản. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Giá trị lịch sử, văn hóa và khoa học vốn có của mỗi di sản chỉ được gìn giữ bền vững và lưu truyền nguyên vẹn cho các thế hệ tương lai thông qua hoạt động bảo tồn khoa học (bảo vệ nguyên trạng, ngăn ngừa xuống cấp, trùng tu đúng quy chuẩn). Ngược lại, việc xây dựng mới hay làm mới sẽ phá hủy dấu tích nguyên gốc của di sản. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Kiểm kê chỉ là bước thống kê, lập danh mục quản lý ban đầu, chưa đủ để giữ gìn lâu dài di sản trước sự bào mòn của thời gian.",
+          "B": "Đúng. Bảo tồn là hoạt động giữ gìn sự tồn tại của di sản theo dạng thức vốn có, qua đó bảo vệ trọn vẹn giá trị lịch sử của di sản.",
+          "C": "Sai. Xây dựng mới trên nền di tích cũ sẽ làm biến dạng cấu trúc cổ và đánh mất tính xác thực lịch sử.",
+          "D": "Sai. Làm mới di sản vi phạm nghiêm trọng nguyên tắc giữ gìn yếu tố gốc cấu thành di tích."
+        },
+        "visual_summary_md": "`Giá trị lịch sử xác thực của di sản` -> **Hoạt động bảo tồn** (`Giữ gìn yếu tố gốc, nguyên trạng`) -> `Lưu truyền bền vững cho thế hệ sau`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018, Chủ đề 2: Vai trò của Sử học",
+            "verbatim_quote": "Bảo tồn di sản phải đảm bảo tính nguyên trạng, giá trị xác thực lịch sử; Sử học là cơ sở khoa học xác định giá trị di sản để lập hồ sơ công nhận và khai thác bền vững.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Kết nối tri thức với cuộc sống, tr. 20 (Tư liệu chuẩn #12)",
+            "verbatim_quote": "Nhu cầu tham quan, tìm hiểu, trải nghiệm của du khách thôi thúc các cấp chính quyền và nhân dân quan tâm hơn đến việc giữ gìn, bảo tồn, phục dựng và phát huy những giá trị của di tích, di sản.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "013bf3fb75c3531e82ddd1f62f1cb05bff75738b5ba72980099836dab6ff4171",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "kiểm kê.",
+          "bảo tồn.",
+          "xây dựng.",
+          "làm mới."
+        ]
+      },
+      {
+        "question_id": "ex_d4597673b8_q0009",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 9,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sao đây không phải là vai trò của Sử học đối với việc bảo tồn, phát huy giá trị di sản văn hóa, di sản thiên nhiên?",
+        "stem": "Nội dung nào sao đây không phải là vai trò của Sử học đối với việc bảo tồn, phát huy giá trị di sản văn hóa, di sản thiên nhiên?",
+        "options": [
+          "Sử học nghiên cứu quá trình hình thành, phát triển của di sản.",
+          "Sử học giúp xác định đúng vị trí, vai trò và ý nghĩa của di sản.",
+          "Sử học cung cấp thông tin phục vụ việc bảo tồn, phát huy di sản.",
+          "Sử học trực tiếp quyết định chính sách bảo tồn, phát huy di sản."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Sử học nghiên cứu quá trình hình thành, phát triển của di sản."
+          },
+          {
+            "key": "B",
+            "text": "Sử học giúp xác định đúng vị trí, vai trò và ý nghĩa của di sản."
+          },
+          {
+            "key": "C",
+            "text": "Sử học cung cấp thông tin phục vụ việc bảo tồn, phát huy di sản."
+          },
+          {
+            "key": "D",
+            "text": "Sử học trực tiếp quyết định chính sách bảo tồn, phát huy di sản."
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Đối với công tác bảo tồn và phát huy giá trị di sản, Sử học giữ vai trò nghiên cứu quá trình hình thành, phát triển của di sản, xác định đúng vị trí, ý nghĩa của di sản và cung cấp luận cứ thông tin khoa học. Tuy nhiên, việc trực tiếp ban hành, quyết định chính sách bảo tồn di sản thuộc thẩm quyền quản lý nhà nước của Quốc hội, Chính phủ và chính quyền các cấp chứ không do ngành Sử học trực tiếp quyết định. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Đối với công tác bảo tồn và phát huy giá trị di sản, Sử học giữ vai trò nghiên cứu quá trình hình thành, phát triển của di sản, xác định đúng vị trí, ý nghĩa của di sản và cung cấp luận cứ thông tin khoa học. Tuy nhiên, việc trực tiếp ban hành, quyết định chính sách bảo tồn di sản thuộc thẩm quyền quản lý nhà nước của Quốc hội, Chính phủ và chính quyền các cấp chứ không do ngành Sử học trực tiếp quyết định. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai (vì là vai trò đúng của Sử học). Sử học nghiên cứu cội nguồn, tiến trình hình thành và biến đổi của di sản qua các thời kỳ.",
+          "B": "Sai (vì là vai trò đúng của Sử học). Kết quả nghiên cứu lịch sử giúp định vị chính xác tầm vóc, vai trò và ý nghĩa của di sản.",
+          "C": "Sai (vì là vai trò đúng của Sử học). Sử học cung cấp hồ sơ tư liệu xác thực phục vụ trùng tu, bảo tồn và thuyết minh phát huy giá trị di sản.",
+          "D": "Đúng (vì không phải vai trò của Sử học). Sử học chỉ tư vấn, cung cấp cơ sở khoa học; quyền trực tiếp quyết định chính sách thuộc về các cơ quan quản lý nhà nước."
+        },
+        "visual_summary_md": "| Chủ thể | Chức năng đối với di sản |\n| :--- | :--- |\n| **Ngành Sử học** | Nghiên cứu quá trình hình thành, xác định giá trị, cung cấp cơ sở khoa học |\n| **Cơ quan Nhà nước** | Trực tiếp ban hành pháp luật và quyết định chính sách bảo tồn, phát huy di sản |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018, Chủ đề 2: Vai trò của Sử học",
+            "verbatim_quote": "Bảo tồn di sản phải đảm bảo tính nguyên trạng, giá trị xác thực lịch sử; Sử học là cơ sở khoa học xác định giá trị di sản để lập hồ sơ công nhận và khai thác bền vững.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Cánh diều, tr. 14 (Tư liệu chuẩn #8)",
+            "verbatim_quote": "Ngày 13 – 7 – 2021, Chính phủ I – ta – li – a ra lệnh cấm các tàu du lịch lớn vào trung tâm thành phố Vơ – ni – dơ để bảo tồn hệ sinh thái và di sản vùng đầm phá này.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "b2663aa2ccaed6f3f547454d2038c9bda1b16c6e764d7e317a984aa2f90afa3a",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Sử học nghiên cứu quá trình hình thành, phát triển của di sản.",
+          "Sử học giúp xác định đúng vị trí, vai trò và ý nghĩa của di sản.",
+          "Sử học cung cấp thông tin phục vụ việc bảo tồn, phát huy di sản.",
+          "Sử học trực tiếp quyết định chính sách bảo tồn, phát huy di sản."
+        ]
+      },
+      {
+        "question_id": "ex_d4597673b8_q0022",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 22,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "van_dung",
+        "shared_context": "",
+        "q": "Đọc đoạn tư liệu sau:\n“Du lịch là một lĩnh vực tăng trưởng tiềm năng cho nền kinh tế châu Âu, tạo ra hơn 10% GDP của EU và sử dụng lực lượng lao động khoảng hơn 10 triệu người. Các khía cạnh văn hóa chiếm khoảng 40% trong giá trị du lịch ở châu Âu. Di sản độc đáo bao gồm: bảo tàng, nhà hát, di tích khảo cổ học và các thành phố lịch sử…đã khiến châu lục này trở thành điểm du lịch chính”.\n(Theo Phơxt Glô – bơn Vi – da, Di sản độc đáo của châu Âu khiến châu lục này trở thành điểm đến du lịch chính, tháng 3/2018)\nNội dung chủ đạo đoạn tư liệu đề cập đến là",
+        "stem": "Đọc đoạn tư liệu sau:\n“Du lịch là một lĩnh vực tăng trưởng tiềm năng cho nền kinh tế châu Âu, tạo ra hơn 10% GDP của EU và sử dụng lực lượng lao động khoảng hơn 10 triệu người. Các khía cạnh văn hóa chiếm khoảng 40% trong giá trị du lịch ở châu Âu. Di sản độc đáo bao gồm: bảo tàng, nhà hát, di tích khảo cổ học và các thành phố lịch sử…đã khiến châu lục này trở thành điểm du lịch chính”.\n(Theo Phơxt Glô – bơn Vi – da, Di sản độc đáo của châu Âu khiến châu lục này trở thành điểm đến du lịch chính, tháng 3/2018)\nNội dung chủ đạo đoạn tư liệu đề cập đến là",
+        "options": [
+          "vai trò của lịch sử - văn hoá đối với sự phát triển của du lịch.",
+          "tốc độ phát triển của ngành du lịch ở châu Âu trong tương lai.",
+          "vai trò của du lịch đối với công tác bảo tồn các di sản văn hóa.",
+          "vai trò của công tác bảo tồn các di sản văn hóa đối với du lịch."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "vai trò của lịch sử - văn hoá đối với sự phát triển của du lịch."
+          },
+          {
+            "key": "B",
+            "text": "tốc độ phát triển của ngành du lịch ở châu Âu trong tương lai."
+          },
+          {
+            "key": "C",
+            "text": "vai trò của du lịch đối với công tác bảo tồn các di sản văn hóa."
+          },
+          {
+            "key": "D",
+            "text": "vai trò của công tác bảo tồn các di sản văn hóa đối với du lịch."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Phân tích đoạn tư liệu cho thấy: du lịch đóng góp lớn cho kinh tế châu Âu (hơn 10% GDP của EU, hơn 10 triệu việc làm), trong đó riêng các khía cạnh văn hóa chiếm khoảng 40% giá trị du lịch và chính các di sản lịch sử - văn hóa độc đáo (bảo tàng, nhà hát, di tích khảo cổ học, thành phố lịch sử) đã làm nên sức hút đưa châu Âu thành điểm đến du lịch chính. Như vậy, nội dung chủ đạo của đoạn tư liệu khẳng định vai trò của lịch sử - văn hóa đối với sự phát triển của du lịch. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Phân tích đoạn tư liệu cho thấy: du lịch đóng góp lớn cho kinh tế châu Âu (hơn 10% GDP của EU, hơn 10 triệu việc làm), trong đó riêng các khía cạnh văn hóa chiếm khoảng 40% giá trị du lịch và chính các di sản lịch sử - văn hóa độc đáo (bảo tàng, nhà hát, di tích khảo cổ học, thành phố lịch sử) đã làm nên sức hút đưa châu Âu thành điểm đến du lịch chính. Như vậy, nội dung chủ đạo của đoạn tư liệu khẳng định vai trò của lịch sử - văn hóa đối với sự phát triển của du lịch. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Tư liệu chứng minh bằng số liệu và dẫn chứng cụ thể rằng chính các giá trị, di sản lịch sử - văn hóa đã tạo sức hấp dẫn to lớn thúc đẩy du lịch châu Âu phát triển.",
+          "B": "Sai. Tư liệu nêu tỉ trọng đóng góp hiện hữu (hơn 10% GDP, 40% giá trị văn hóa), không phân tích hay dự báo tốc độ tăng trưởng du lịch trong tương lai.",
+          "C": "Sai. Tư liệu phản ánh chiều tác động từ di sản lịch sử - văn hóa tới du lịch, không đề cập chiều ngược lại là du lịch hỗ trợ công tác bảo tồn di sản.",
+          "D": "Sai. Tư liệu nhấn mạnh sức hấp dẫn của bản thân kho tàng di sản lịch sử - văn hóa, không bàn về các biện pháp hay quy trình công tác bảo tồn di sản."
+        },
+        "visual_summary_md": "`Di sản lịch sử - văn hóa châu Âu (bảo tàng, nhà hát, khảo cổ, thành phố lịch sử)` -> `Chiếm ~40% giá trị du lịch` -> `Đưa châu Âu thành điểm đến chính (>10% GDP EU)` => **Vai trò của lịch sử - văn hóa đối với sự phát triển du lịch**",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề bài — Theo Phơxt Glô-bơn Vi-da, tháng 3/2018 (Tư liệu chuẩn #13, SGK Lịch sử 10)",
+            "verbatim_quote": "Các khía cạnh văn hóa chiếm khoảng 40% trong giá trị du lịch ở châu Âu. Di sản độc đáo bao gồm: bảo tàng, nhà hát, di tích khảo cổ học và các thành phố lịch sử…đã khiến châu lục này trở thành điểm du lịch chính.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018, Chủ đề 2: Vai trò của Sử học",
+            "verbatim_quote": "Mối quan hệ giữa Sử học, Di sản và Du lịch: Di sản văn hóa - lịch sử là tài nguyên cốt lõi tạo sức hấp dẫn cho du lịch văn hóa; ngược lại, phát triển du lịch bền vững tạo nguồn lực tài chính, quảng bá hình ảnh đất nước và thúc đẩy bảo tồn di sản.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "5980bf5ef5048f71147d70c2c5d496c60d5f2aea839c9d807e4abf92e3dadbf2",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "vai trò của lịch sử - văn hoá đối với sự phát triển của du lịch.",
+          "tốc độ phát triển của ngành du lịch ở châu Âu trong tương lai.",
+          "vai trò của du lịch đối với công tác bảo tồn các di sản văn hóa.",
+          "vai trò của công tác bảo tồn các di sản văn hóa đối với du lịch."
+        ]
+      },
+      {
+        "question_id": "ex_d4597673b8_q0021",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 21,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Các di tích lịch sử - văn hóa của Việt Nam là một thế mạnh để phát triển",
+        "stem": "Các di tích lịch sử - văn hóa của Việt Nam là một thế mạnh để phát triển",
+        "options": [
+          "nông nghiệp bền vững.",
+          "chế biến nông sản.",
+          "du lịch.",
+          "lâm nghiệp."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "nông nghiệp bền vững."
+          },
+          {
+            "key": "B",
+            "text": "chế biến nông sản."
+          },
+          {
+            "key": "C",
+            "text": "du lịch."
+          },
+          {
+            "key": "D",
+            "text": "lâm nghiệp."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Hệ thống di tích lịch sử - văn hóa đa dạng, giàu bản sắc phân bố khắp mọi miền đất nước Việt Nam (như Cố đô Huế, Phố cổ Hội An, Hoàng thành Thăng Long, Chiến trường Điện Biên Phủ...) là nguồn tài nguyên du lịch nhân văn đặc sắc, tạo nên thế mạnh nổi bật để Việt Nam phát triển ngành du lịch bền vững. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Hệ thống di tích lịch sử - văn hóa đa dạng, giàu bản sắc phân bố khắp mọi miền đất nước Việt Nam (như Cố đô Huế, Phố cổ Hội An, Hoàng thành Thăng Long, Chiến trường Điện Biên Phủ...) là nguồn tài nguyên du lịch nhân văn đặc sắc, tạo nên thế mạnh nổi bật để Việt Nam phát triển ngành du lịch bền vững. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. Nông nghiệp bền vững dựa trên tài nguyên đất đai, nguồn nước, khí hậu, giống cây trồng và công nghệ canh tác sinh thái.",
+          "B": "Sai. Chế biến nông sản phụ thuộc vào vùng nguyên liệu nông nghiệp và dây chuyền công nghiệp thực phẩm.",
+          "C": "Đúng. Di tích lịch sử - văn hóa là tài nguyên cốt lõi tạo sức hút du khách trong nước và quốc tế, là thế mạnh trực tiếp để phát triển du lịch.",
+          "D": "Sai. Lâm nghiệp dựa trên tài nguyên rừng và đất lâm nghiệp, không dựa vào hệ thống di tích lịch sử - văn hóa."
+        },
+        "visual_summary_md": "`Hệ thống di tích lịch sử - văn hóa Việt Nam đa dạng, đặc sắc` -> `Tài nguyên du lịch văn hóa cốt lõi` -> **Thế mạnh phát triển ngành Du lịch**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Cánh diều, tr. 15 (Tư liệu chuẩn #9)",
+            "verbatim_quote": "Việt Nam được bầu chọn là “Điểm đến hàng đầu châu Á về di sản, ẩm thực và văn hóa” (2020) và “Điểm đến du lịch bền vững hàng đầu châu Á” (2021) là nhờ có hệ thống di tích lịch sử - văn hóa, di sản văn hóa và di sản thiên nhiên đa dạng phân bố trên khắp cả nước",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Theo Luật Du lịch năm 2010 (Tư liệu chuẩn #13 — SGK Lịch sử 10)",
+            "verbatim_quote": "Tài nguyên du lịch văn hóa bao gồm di tích lịch sử - văn hóa, di tích lịch sử cách mạng, khảo cổ, kiến trúc; giá trị văn hóa truyền thống, lễ hội, văn nghệ dân gian và các giá trị văn hóa khác, công trình lao động sáng tạo của con người có thể được sử dụng cho mục đích du lịch.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "fcfb14b9d140e9c69357238285a064f8bd8a1b85e35e24e9555a4ca8e91870f8",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "nông nghiệp bền vững.",
+          "chế biến nông sản.",
+          "du lịch.",
+          "lâm nghiệp."
+        ]
+      },
+      {
+        "question_id": "ex_d4597673b8_q0007",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 7,
+        "topic": "Chủ đề 2: Vai trò của Sử học",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây là biểu hiện về mối quan hệ giữa Sử học với di sản văn hóa, di sản thiên nhiên?",
+        "stem": "Nội dung nào sau đây là biểu hiện về mối quan hệ giữa Sử học với di sản văn hóa, di sản thiên nhiên?",
+        "options": [
+          "Sử học quyết định sự tồn tại của tất cả các di sản văn hóa",
+          "Di sản là nguồn sử liệu thành văn cho nghiên cứu lịch sử.",
+          "Nghiên cứu Sử học tạo cơ sở khoa học cho bảo tồn di sản.",
+          "Di sản quyết định trực tiếp sự tồn tại của khoa học lịch sử."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Sử học quyết định sự tồn tại của tất cả các di sản văn hóa"
+          },
+          {
+            "key": "B",
+            "text": "Di sản là nguồn sử liệu thành văn cho nghiên cứu lịch sử."
+          },
+          {
+            "key": "C",
+            "text": "Nghiên cứu Sử học tạo cơ sở khoa học cho bảo tồn di sản."
+          },
+          {
+            "key": "D",
+            "text": "Di sản quyết định trực tiếp sự tồn tại của khoa học lịch sử."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Giữa Sử học với di sản văn hóa, di sản thiên nhiên có mối quan hệ tương hỗ hai chiều chặt chẽ. Thông qua việc nghiên cứu nguồn gốc, niên đại, kết cấu và bối cảnh lịch sử của di sản, Sử học xác định đúng giá trị đích thực của mỗi di sản, qua đó tạo cơ sở khoa học đáng tin cậy cho công tác bảo tồn và phát huy giá trị di sản. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Giữa Sử học với di sản văn hóa, di sản thiên nhiên có mối quan hệ tương hỗ hai chiều chặt chẽ. Thông qua việc nghiên cứu nguồn gốc, niên đại, kết cấu và bối cảnh lịch sử của di sản, Sử học xác định đúng giá trị đích thực của mỗi di sản, qua đó tạo cơ sở khoa học đáng tin cậy cho công tác bảo tồn và phát huy giá trị di sản. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. Sử học giúp nhận diện và bảo vệ di sản, không phải yếu tố 'quyết định sự tồn tại của tất cả các di sản văn hóa'.",
+          "B": "Sai. Di sản văn hóa và thiên nhiên bao gồm cả công trình kiến trúc, cổ vật, danh thắng tự nhiên và lễ hội truyền miệng, không chỉ là 'sử liệu thành văn'.",
+          "C": "Đúng. Kết quả nghiên cứu Sử học cung cấp thông tin xác thực làm cơ sở khoa học cho việc lập hồ sơ, trùng tu và bảo tồn nguyên trạng di sản.",
+          "D": "Sai. Di sản là nguồn tư liệu quan trọng nhưng không 'quyết định trực tiếp sự tồn tại' của toàn bộ ngành khoa học lịch sử."
+        },
+        "visual_summary_md": "`Nghiên cứu Sử học` -> `Xác minh niên đại, nguồn gốc, tính xác thực & giá trị di sản` -> **Cơ sở khoa học cho công tác bảo tồn di sản**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ SGK GDPT 2018, Chủ đề 2: Vai trò của Sử học",
+            "verbatim_quote": "Bảo tồn di sản phải đảm bảo tính nguyên trạng, giá trị xác thực lịch sử; Sử học là cơ sở khoa học xác định giá trị di sản để lập hồ sơ công nhận và khai thác bền vững.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Cánh diều, tr. 13 (Tư liệu chuẩn #7)",
+            "verbatim_quote": "Sử học đã góp phần quan trọng vào bảo tồn và phát huy giá trị của Dân ca quan họ.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "5cf9e3c41d7f377245082e149b6b25b2d1492f36824b32304a238a8b1a9c67c1",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Sử học quyết định sự tồn tại của tất cả các di sản văn hóa",
+          "Di sản là nguồn sử liệu thành văn cho nghiên cứu lịch sử.",
+          "Nghiên cứu Sử học tạo cơ sở khoa học cho bảo tồn di sản.",
+          "Di sản quyết định trực tiếp sự tồn tại của khoa học lịch sử."
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "question_id": "ex_d4597673b8_q0036",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 36,
+        "topic": "Chủ đề 2: Vai trò của Sử học — Bảo tồn và phát huy giá trị di sản văn hóa",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\nKhu di tích trung tâm Hoàng thành Thăng Long có địa chỉ 18 Hoàng Diệu (phường Điện Biên, quận Ba Đình, thành phố Hà Nôi). Đây là quần thể di tích gắn với lịch sử kinh thành Thăng Long (thời Lý – Trần), Đông Kinh (thời Hậu Lê) và tỉnh thành Hà Nội (thời Nguyễn)….\nHoàng thành Thăng Long được hình thành vào năm 1010, khi vua Lý Thái Tổ dời đô từ Hoa Lư ra Đại La và cho xây dựng kinh thành quy mô lớn….\nVới những giá trị lịch sử, văn hóa mà công trình kiến trúc đặc biệt này mang lại, năm 2010, UNESCO đã ghi danh Khu di tích trung tâm Hoàng thành Thăng Long là Di sản Văn hóa thế giới và nơi đây đã trở thành một trong những địa điểm nghiên cứu khoa học cũng như tham quan, du lịch nổi tiếng của Hà Nội.\n(Tài liệu tổng hợp từ Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội)",
+        "passage": "Đọc đoạn tư liệu sau đây:\nKhu di tích trung tâm Hoàng thành Thăng Long có địa chỉ 18 Hoàng Diệu (phường Điện Biên, quận Ba Đình, thành phố Hà Nôi). Đây là quần thể di tích gắn với lịch sử kinh thành Thăng Long (thời Lý – Trần), Đông Kinh (thời Hậu Lê) và tỉnh thành Hà Nội (thời Nguyễn)….\nHoàng thành Thăng Long được hình thành vào năm 1010, khi vua Lý Thái Tổ dời đô từ Hoa Lư ra Đại La và cho xây dựng kinh thành quy mô lớn….\nVới những giá trị lịch sử, văn hóa mà công trình kiến trúc đặc biệt này mang lại, năm 2010, UNESCO đã ghi danh Khu di tích trung tâm Hoàng thành Thăng Long là Di sản Văn hóa thế giới và nơi đây đã trở thành một trong những địa điểm nghiên cứu khoa học cũng như tham quan, du lịch nổi tiếng của Hà Nội.\n(Tài liệu tổng hợp từ Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội)",
+        "source": "Tư liệu đề thi — Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Trung tâm Hoàng thành Thăng Long là di tích lịch sử - cách mạng của nước ta đã được UNESCO ghi danh.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ \"di tích lịch sử - cách mạng\". Khu di tích trung tâm Hoàng thành Thăng Long là quần thể di tích lịch sử - văn hóa, kiến trúc và khảo cổ tiêu biểu gắn liền với lịch sử kinh thành Thăng Long qua các triều đại quân chủ, được UNESCO ghi danh là Di sản Văn hóa thế giới năm 2010.",
+            "explanation": "Sai ở cụm từ \"di tích lịch sử - cách mạng\". Khu di tích trung tâm Hoàng thành Thăng Long là quần thể di tích lịch sử - văn hóa, kiến trúc và khảo cổ tiêu biểu gắn liền với lịch sử kinh thành Thăng Long qua các triều đại quân chủ, được UNESCO ghi danh là Di sản Văn hóa thế giới năm 2010.",
+            "citation_quote": "Với những giá trị lịch sử, văn hóa mà công trình kiến trúc đặc biệt này mang lại, năm 2010, UNESCO đã ghi danh Khu di tích trung tâm Hoàng thành Thăng Long là Di sản Văn hóa thế giới"
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Hoàng thành Thăng Long được hình thành vào thế kỉ XI và trở thành kinh đô của nước Đại Việt trong suốt các triều đại Lý, Trần, Hậu Lê, Nguyễn.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ \"trong suốt các triều đại Lý, Trần, Hậu Lê, Nguyễn\". Dưới triều Nguyễn (1802 - 1945), quốc hiệu không còn là Đại Việt (đổi là Việt Nam rồi Đại Nam) và kinh đô được đặt ở Phú Xuân (Huế), còn vùng đất Thăng Long cũ chỉ là \"tỉnh thành Hà Nội\" như đoạn tư liệu đã nêu rõ.",
+            "explanation": "Sai ở cụm từ \"trong suốt các triều đại Lý, Trần, Hậu Lê, Nguyễn\". Dưới triều Nguyễn (1802 - 1945), quốc hiệu không còn là Đại Việt (đổi là Việt Nam rồi Đại Nam) và kinh đô được đặt ở Phú Xuân (Huế), còn vùng đất Thăng Long cũ chỉ là \"tỉnh thành Hà Nội\" như đoạn tư liệu đã nêu rõ.",
+            "citation_quote": "Đây là quần thể di tích gắn với lịch sử kinh thành Thăng Long (thời Lý – Trần), Đông Kinh (thời Hậu Lê) và tỉnh thành Hà Nội (thời Nguyễn)"
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Khu di tích trung tâm Hoàng thành Thăng Long trở thành một địa điểm du lịch nổi tiếng của Hà Nội nhờ sức hút của giá trị lịch sử, văn hóa lâu đời gắn với kinh thành hơn 1000 năm tuổi.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Hoàng thành Thăng Long hình thành từ năm 1010 (hơn 1000 năm tuổi), hội tụ giá trị lịch sử và văn hóa đặc sắc được UNESCO vinh danh năm 2010, tạo sức hút lớn trở thành điểm tham quan, du lịch nổi tiếng của Thủ đô Hà Nội.",
+            "explanation": "Đúng. Hoàng thành Thăng Long hình thành từ năm 1010 (hơn 1000 năm tuổi), hội tụ giá trị lịch sử và văn hóa đặc sắc được UNESCO vinh danh năm 2010, tạo sức hút lớn trở thành điểm tham quan, du lịch nổi tiếng của Thủ đô Hà Nội.",
+            "citation_quote": "Hoàng thành Thăng Long được hình thành vào năm 1010... năm 2010, UNESCO đã ghi danh Khu di tích trung tâm Hoàng thành Thăng Long là Di sản Văn hóa thế giới và nơi đây đã trở thành một trong những địa điểm nghiên cứu khoa học cũng như tham quan, du lịch nổi tiếng của Hà Nội."
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Không chỉ phát triển du lịch, khu di tích trung tâm Hoàng thành Thăng Long còn là một nguồn sử liệu quan trọng để nghiên cứu về văn minh Đại Việt.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Với hệ thống phế tích kiến trúc cung đình và hàng vạn di vật khảo cổ qua các thời Lý, Trần, Lê sơ, Khu di tích trung tâm Hoàng thành Thăng Long không chỉ phục vụ du lịch mà còn là nguồn sử liệu hiện vật vô giá để nghiên cứu khoa học về nền văn minh Đại Việt.",
+            "explanation": "Đúng. Với hệ thống phế tích kiến trúc cung đình và hàng vạn di vật khảo cổ qua các thời Lý, Trần, Lê sơ, Khu di tích trung tâm Hoàng thành Thăng Long không chỉ phục vụ du lịch mà còn là nguồn sử liệu hiện vật vô giá để nghiên cứu khoa học về nền văn minh Đại Việt.",
+            "citation_quote": "nơi đây đã trở thành một trong những địa điểm nghiên cứu khoa học cũng như tham quan, du lịch nổi tiếng của Hà Nội."
+          }
+        ],
+        "explain": "Đoạn tư liệu trình bày lịch sử hình thành từ năm 1010 và giá trị nổi bật toàn cầu của Khu di tích trung tâm Hoàng thành Thăng Long (được UNESCO ghi danh là Di sản Văn hóa thế giới năm 2010). Cần phân biệt rõ loại hình di sản văn hóa - lịch sử thời quân chủ với di tích cách mạng, đồng thời lưu ý dưới triều Nguyễn kinh đô đóng tại Phú Xuân (Huế) còn Hà Nội chỉ là tỉnh thành.",
+        "explanation_general": "Đoạn tư liệu trình bày lịch sử hình thành từ năm 1010 và giá trị nổi bật toàn cầu của Khu di tích trung tâm Hoàng thành Thăng Long (được UNESCO ghi danh là Di sản Văn hóa thế giới năm 2010). Cần phân biệt rõ loại hình di sản văn hóa - lịch sử thời quân chủ với di tích cách mạng, đồng thời lưu ý dưới triều Nguyễn kinh đô đóng tại Phú Xuân (Huế) còn Hà Nội chỉ là tỉnh thành.",
+        "visual_summary_md": "**Năm 1010 (Lý Thái Tổ dời đô ra Thăng Long)** -> **Kinh đô thời Lý, Trần, Hậu Lê (tỉnh thành thời Nguyễn)** -> **UNESCO ghi danh Di sản Văn hóa thế giới (2010)** -> **Nguồn sử liệu văn minh Đại Việt & Điểm du lịch nổi tiếng**",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề thi — Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+            "verbatim_quote": "Đây là quần thể di tích gắn với lịch sử kinh thành Thăng Long (thời Lý – Trần), Đông Kinh (thời Hậu Lê) và tỉnh thành Hà Nội (thời Nguyễn)… năm 2010, UNESCO đã ghi danh Khu di tích trung tâm Hoàng thành Thăng Long là Di sản Văn hóa thế giới",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, bộ Cánh diều, tr.68 (Kho tư liệu chuẩn 3 bộ sách GDPT 2018)",
+            "verbatim_quote": "Khu trung tâm Hoàng thành Thăng Long là quần thể di tích gắn với lịch sử kinh thành Thăng Long... là minh chứng cho sự phát triển rực rỡ của văn minh Đại Việt trên các lĩnh vực chính trị, kinh tế, văn hóa, giáo dục.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "09e1bef28e9aa3a08f0ec83e02431e979faf2cb8dc4b4ff0a12ed9dee05a2546",
+        "isVerifiedFromKhoTaiLieu": true
+      },
+      {
+        "question_id": "ex_d4597673b8_q0039",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 39,
+        "topic": "Chủ đề 2: Vai trò của Sử học — Tác động của du lịch đối với bảo tồn di tích, di sản",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\nTrong mối quan hệ tương tác hai chiều, du lịch phát triển góp phần thúc đẩy việc bảo vệ di sản văn hóa, di tích lịch sử của các quốc gia.\nNhu cầu tham quan, tìm hiểu, trải nghiệm của du khách thôi thúc các cấp chính quyền và nhân dân quan tâm hơn đến việc giữ gìn, bảo tồn, phục dựng và phát huy những giá trị của di tích, di sản. Đó là sự chăm lo bảo tồn và phát huy nguồn lực cốt lõi cho sự phát triển bền vững, hiệu quả của ngành du lịch nói chung và du lịch văn hóa nói riêng.\n(Sách giáo khoa Lịch sử 10, bộ kết nối tri thức với cuộc sống, tr.20)",
+        "passage": "Đọc đoạn tư liệu sau đây:\nTrong mối quan hệ tương tác hai chiều, du lịch phát triển góp phần thúc đẩy việc bảo vệ di sản văn hóa, di tích lịch sử của các quốc gia.\nNhu cầu tham quan, tìm hiểu, trải nghiệm của du khách thôi thúc các cấp chính quyền và nhân dân quan tâm hơn đến việc giữ gìn, bảo tồn, phục dựng và phát huy những giá trị của di tích, di sản. Đó là sự chăm lo bảo tồn và phát huy nguồn lực cốt lõi cho sự phát triển bền vững, hiệu quả của ngành du lịch nói chung và du lịch văn hóa nói riêng.\n(Sách giáo khoa Lịch sử 10, bộ kết nối tri thức với cuộc sống, tr.20)",
+        "source": "Tư liệu đề thi — SGK Lịch sử 10, bộ Kết nối tri thức với cuộc sống, tr.20",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Nội dung chủ đạo của đoạn tư liệu đề cập đến vai trò của du lịch đối với công tác bảo tồn di tích lịch sử, di tích văn hóa.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Câu chủ đề và toàn bộ đoạn tư liệu tập trung phân tích vai trò thúc đẩy của hoạt động du lịch đối với việc giữ gìn, bảo tồn, phục dựng và phát huy giá trị di sản văn hóa, di tích lịch sử của các quốc gia.",
+            "explanation": "Đúng. Câu chủ đề và toàn bộ đoạn tư liệu tập trung phân tích vai trò thúc đẩy của hoạt động du lịch đối với việc giữ gìn, bảo tồn, phục dựng và phát huy giá trị di sản văn hóa, di tích lịch sử của các quốc gia.",
+            "citation_quote": "Trong mối quan hệ tương tác hai chiều, du lịch phát triển góp phần thúc đẩy việc bảo vệ di sản văn hóa, di tích lịch sử của các quốc gia."
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Du lịch văn hóa là loại hình phổ biến của ngành du lịch, dựa vào nguồn tài nguyên quan trọng là các di tích lịch sử - văn hóa.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Đoạn tư liệu chỉ rõ các di tích lịch sử, di sản văn hóa chính là \"nguồn lực cốt lõi\" quyết định sự phát triển bền vững, hiệu quả của ngành du lịch nói chung và loại hình du lịch văn hóa nói riêng.",
+            "explanation": "Đúng. Đoạn tư liệu chỉ rõ các di tích lịch sử, di sản văn hóa chính là \"nguồn lực cốt lõi\" quyết định sự phát triển bền vững, hiệu quả của ngành du lịch nói chung và loại hình du lịch văn hóa nói riêng.",
+            "citation_quote": "Đó là sự chăm lo bảo tồn và phát huy nguồn lực cốt lõi cho sự phát triển bền vững, hiệu quả của ngành du lịch nói chung và du lịch văn hóa nói riêng."
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Sự phát triển của du lịch là nguyên nhân duy nhất khiến các cấp chính quyền và nhân dân quan tâm đến việc bảo tồn và phát huy giá trị của các di tích, di sản.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ tuyệt đối \"nguyên nhân duy nhất\". Tư liệu chỉ nêu nhu cầu của du khách \"thôi thúc các cấp chính quyền và nhân dân quan tâm hơn\" đến việc bảo tồn; ngoài mục tiêu du lịch, việc bảo tồn di sản còn xuất phát từ trách nhiệm gìn giữ bản sắc dân tộc, nghiên cứu sử học và giáo dục truyền thống.",
+            "explanation": "Sai ở cụm từ tuyệt đối \"nguyên nhân duy nhất\". Tư liệu chỉ nêu nhu cầu của du khách \"thôi thúc các cấp chính quyền và nhân dân quan tâm hơn\" đến việc bảo tồn; ngoài mục tiêu du lịch, việc bảo tồn di sản còn xuất phát từ trách nhiệm gìn giữ bản sắc dân tộc, nghiên cứu sử học và giáo dục truyền thống.",
+            "citation_quote": "Nhu cầu tham quan, tìm hiểu, trải nghiệm của du khách thôi thúc các cấp chính quyền và nhân dân quan tâm hơn đến việc giữ gìn, bảo tồn, phục dựng và phát huy những giá trị của di tích, di sản."
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Sự phát triển của ngành du lịch và việc bảo vệ các di tích, di sản có quan hệ tỉ lệ nghịch với nhau.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ \"quan hệ tỉ lệ nghịch với nhau\". Đoạn tư liệu khẳng định hai lĩnh vực này có \"mối quan hệ tương tác hai chiều\" và hỗ trợ tích cực lẫn nhau: du lịch phát triển bền vững tạo động lực và nguồn lực thúc đẩy bảo vệ di sản, ngược lại di sản được bảo tồn tốt là nguồn lực cốt lõi giúp du lịch phát triển.",
+            "explanation": "Sai ở cụm từ \"quan hệ tỉ lệ nghịch với nhau\". Đoạn tư liệu khẳng định hai lĩnh vực này có \"mối quan hệ tương tác hai chiều\" và hỗ trợ tích cực lẫn nhau: du lịch phát triển bền vững tạo động lực và nguồn lực thúc đẩy bảo vệ di sản, ngược lại di sản được bảo tồn tốt là nguồn lực cốt lõi giúp du lịch phát triển.",
+            "citation_quote": "Trong mối quan hệ tương tác hai chiều, du lịch phát triển góp phần thúc đẩy việc bảo vệ di sản văn hóa, di tích lịch sử của các quốc gia."
+          }
+        ],
+        "explain": "Đoạn tư liệu trích từ SGK Lịch sử 10 (bộ Kết nối tri thức với cuộc sống) làm sáng tỏ chiều tác động tích cực của sự phát triển du lịch đối với công tác bảo tồn, phục dựng và phát huy giá trị di tích lịch sử - văn hóa. Giữa phát triển du lịch bền vững và bảo vệ di sản là mối quan hệ tương tác hai chiều, hỗ trợ lẫn nhau chứ không phải tỉ lệ nghịch hay nguyên nhân duy nhất.",
+        "explanation_general": "Đoạn tư liệu trích từ SGK Lịch sử 10 (bộ Kết nối tri thức với cuộc sống) làm sáng tỏ chiều tác động tích cực của sự phát triển du lịch đối với công tác bảo tồn, phục dựng và phát huy giá trị di tích lịch sử - văn hóa. Giữa phát triển du lịch bền vững và bảo vệ di sản là mối quan hệ tương tác hai chiều, hỗ trợ lẫn nhau chứ không phải tỉ lệ nghịch hay nguyên nhân duy nhất.",
+        "visual_summary_md": "**Nhu cầu tham quan, trải nghiệm của du khách** -> **Thôi thúc chính quyền & nhân dân giữ gìn, tu bổ, phục dựng di tích** -> **Bảo vệ nguồn lực cốt lõi cho du lịch văn hóa phát triển bền vững (Quan hệ tương tác hai chiều)**",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề thi — SGK Lịch sử 10, bộ Kết nối tri thức với cuộc sống, tr.20",
+            "verbatim_quote": "Trong mối quan hệ tương tác hai chiều, du lịch phát triển góp phần thúc đẩy việc bảo vệ di sản văn hóa, di tích lịch sử của các quốc gia.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Chuẩn kiến thức Lịch sử 10 — 3 bộ sách GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 2",
+            "verbatim_quote": "Di sản văn hóa - lịch sử là tài nguyên cốt lõi tạo sức hấp dẫn cho du lịch văn hóa; ngược lại, phát triển du lịch bền vững tạo nguồn lực tài chính, quảng bá hình ảnh đất nước và thúc đẩy bảo tồn di sản.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "06e0a87dc9d9b30b8ba1e7caf7da6f65f8ac18695e2d07baa8cb80569c4e8e0f",
+        "isVerifiedFromKhoTaiLieu": true
+      },
+      {
+        "question_id": "ex_d4597673b8_q0037",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 37,
+        "topic": "Chủ đề 2: Vai trò của Sử học — Di sản văn hóa với phát triển kinh tế và du lịch",
+        "difficulty": "van_dung",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\nLà một tỉnh ven biển miền Nam Trung Bộ, Quảng Nam có nhiều lợi thế để phát huy du lịch gắn liền với việc khai thác giá trị văn hóa của phố cổ Hội An, di sản Mỹ Sơn, nghệ thuật bài chòi. Theo báo cáo của ngành du lịch, “năm 2018, tổng lượt khách tham quan, lưu trú du lịch đạt 6,5 triệu lượt, tăng 21,5 %; trong đó khách quốc tế đạt 3,8 triệu lượt, tăng 36,58% so với cùng kỳ năm 2017. Doanh thu từ tham quan, lưu trú du lịch năm 2018 đạt 4.700 tỷ đồng, tăng 21,76% so với cùng kỳ năm 2017.\nQua khảo sát, tìm hiểu, các địa phương có di sản văn hóa được UNESCO vinh danh, các loại hình nghệ thuật truyền thống mang những giá trị đặc sắc đã tạo cơ sở nền tảng quan trọng để phát triển ngành du lịch, dịch vụ, thu hút du khách trong, ngoài nước, đóng góp nguồn thu lớn vào ngân sách quốc gia.\n(Nguyễn Huy Phòng, Phát huy nguồn lực di sản văn hóa trong bối cảnh phát triển kinh tế xã hội, Tạp chí văn hóa nghệ thuật số 417, tháng 3 – 2019)",
+        "passage": "Đọc đoạn tư liệu sau đây:\nLà một tỉnh ven biển miền Nam Trung Bộ, Quảng Nam có nhiều lợi thế để phát huy du lịch gắn liền với việc khai thác giá trị văn hóa của phố cổ Hội An, di sản Mỹ Sơn, nghệ thuật bài chòi. Theo báo cáo của ngành du lịch, “năm 2018, tổng lượt khách tham quan, lưu trú du lịch đạt 6,5 triệu lượt, tăng 21,5 %; trong đó khách quốc tế đạt 3,8 triệu lượt, tăng 36,58% so với cùng kỳ năm 2017. Doanh thu từ tham quan, lưu trú du lịch năm 2018 đạt 4.700 tỷ đồng, tăng 21,76% so với cùng kỳ năm 2017.\nQua khảo sát, tìm hiểu, các địa phương có di sản văn hóa được UNESCO vinh danh, các loại hình nghệ thuật truyền thống mang những giá trị đặc sắc đã tạo cơ sở nền tảng quan trọng để phát triển ngành du lịch, dịch vụ, thu hút du khách trong, ngoài nước, đóng góp nguồn thu lớn vào ngân sách quốc gia.\n(Nguyễn Huy Phòng, Phát huy nguồn lực di sản văn hóa trong bối cảnh phát triển kinh tế xã hội, Tạp chí văn hóa nghệ thuật số 417, tháng 3 – 2019)",
+        "source": "Tư liệu đề thi — Nguyễn Huy Phòng, Tạp chí Văn hóa nghệ thuật số 417, tháng 3/2019",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Nội dung chủ đạo của đoạn tư liệu đề cập đến vai trò của lịch sử và văn hóa đối với sự phát triển du lịch.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Xuyên suốt đoạn tư liệu, tác giả phân tích lợi thế và số liệu tăng trưởng du lịch Quảng Nam nhằm làm rõ vai trò nền tảng của các di sản lịch sử - văn hóa và nghệ thuật truyền thống đối với sự phát triển ngành du lịch, dịch vụ.",
+            "explanation": "Đúng. Xuyên suốt đoạn tư liệu, tác giả phân tích lợi thế và số liệu tăng trưởng du lịch Quảng Nam nhằm làm rõ vai trò nền tảng của các di sản lịch sử - văn hóa và nghệ thuật truyền thống đối với sự phát triển ngành du lịch, dịch vụ.",
+            "citation_quote": "các địa phương có di sản văn hóa được UNESCO vinh danh, các loại hình nghệ thuật truyền thống mang những giá trị đặc sắc đã tạo cơ sở nền tảng quan trọng để phát triển ngành du lịch, dịch vụ"
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Quảng Nam là một tỉnh có nhiều lợi thế để phát triển du lịch do có hệ thống di sản văn hóa vật thể và phi vật thể độc đáo.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Quảng Nam sở hữu cả di sản văn hóa vật thể thế giới (Phố cổ Hội An, Khu đền tháp Mỹ Sơn) và di sản văn hóa phi vật thể đại diện của nhân loại (nghệ thuật Bài chòi Trung Bộ), tạo lợi thế đặc sắc để phát triển du lịch.",
+            "explanation": "Đúng. Quảng Nam sở hữu cả di sản văn hóa vật thể thế giới (Phố cổ Hội An, Khu đền tháp Mỹ Sơn) và di sản văn hóa phi vật thể đại diện của nhân loại (nghệ thuật Bài chòi Trung Bộ), tạo lợi thế đặc sắc để phát triển du lịch.",
+            "citation_quote": "Quảng Nam có nhiều lợi thế để phát huy du lịch gắn liền với việc khai thác giá trị văn hóa của phố cổ Hội An, di sản Mỹ Sơn, nghệ thuật bài chòi."
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Năm 2018, lượt khách quốc tế của tỉnh Quảng Nam chiếm hơn 58% tổng lượt khách tham quan, lưu trú",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Theo số liệu trong tư liệu, năm 2018 tổng lượt khách đạt 6,5 triệu lượt, trong đó khách quốc tế đạt 3,8 triệu lượt; tỉ trọng khách quốc tế là (3,8 / 6,5) x 100% ≈ 58,46%, lớn hơn 58%.",
+            "explanation": "Đúng. Theo số liệu trong tư liệu, năm 2018 tổng lượt khách đạt 6,5 triệu lượt, trong đó khách quốc tế đạt 3,8 triệu lượt; tỉ trọng khách quốc tế là (3,8 / 6,5) x 100% ≈ 58,46%, lớn hơn 58%.",
+            "citation_quote": "năm 2018, tổng lượt khách tham quan, lưu trú du lịch đạt 6,5 triệu lượt, tăng 21,5 %; trong đó khách quốc tế đạt 3,8 triệu lượt"
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Theo tác giả, chỉ có những địa phương có di sản văn hóa được UNESCO ghi danh hoặc có các loại hình nghệ thuật truyền thống đặc sắc thì mới phát triển được du lịch, dịch vụ.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở từ khóa tuyệt đối \"chỉ có... thì mới\". Tác giả chỉ khẳng định di sản văn hóa UNESCO và nghệ thuật truyền thống \"tạo cơ sở nền tảng quan trọng\" cho du lịch ở những địa phương sở hữu chúng; trên thực tế nhiều địa phương khác vẫn phát triển mạnh du lịch, dịch vụ dựa vào tài nguyên thiên nhiên (biển đảo, sinh thái, nghỉ dưỡng).",
+            "explanation": "Sai ở từ khóa tuyệt đối \"chỉ có... thì mới\". Tác giả chỉ khẳng định di sản văn hóa UNESCO và nghệ thuật truyền thống \"tạo cơ sở nền tảng quan trọng\" cho du lịch ở những địa phương sở hữu chúng; trên thực tế nhiều địa phương khác vẫn phát triển mạnh du lịch, dịch vụ dựa vào tài nguyên thiên nhiên (biển đảo, sinh thái, nghỉ dưỡng).",
+            "citation_quote": "các địa phương có di sản văn hóa được UNESCO vinh danh, các loại hình nghệ thuật truyền thống mang những giá trị đặc sắc đã tạo cơ sở nền tảng quan trọng để phát triển ngành du lịch, dịch vụ"
+          }
+        ],
+        "explain": "Đoạn tư liệu chứng minh vai trò nền tảng của hệ thống di sản văn hóa vật thể (Phố cổ Hội An, Khu đền tháp Mỹ Sơn) và phi vật thể (nghệ thuật Bài chòi) đối với sự tăng trưởng mạnh mẽ của ngành du lịch tỉnh Quảng Nam năm 2018. Qua số liệu thực tế (3,8 triệu khách quốc tế / 6,5 triệu tổng lượt khách, đạt 58,46%) và phân tích từ khóa bẫy \"chỉ có... thì mới\", ta xác định chính xác tính đúng/sai của từng nhận định.",
+        "explanation_general": "Đoạn tư liệu chứng minh vai trò nền tảng của hệ thống di sản văn hóa vật thể (Phố cổ Hội An, Khu đền tháp Mỹ Sơn) và phi vật thể (nghệ thuật Bài chòi) đối với sự tăng trưởng mạnh mẽ của ngành du lịch tỉnh Quảng Nam năm 2018. Qua số liệu thực tế (3,8 triệu khách quốc tế / 6,5 triệu tổng lượt khách, đạt 58,46%) và phân tích từ khóa bẫy \"chỉ có... thì mới\", ta xác định chính xác tính đúng/sai của từng nhận định.",
+        "visual_summary_md": "| Chỉ tiêu du lịch Quảng Nam (2018) | Số liệu / Giá trị |\n|---|---|\n| Di sản tiêu biểu | Phố cổ Hội An, Mỹ Sơn (vật thể); Nghệ thuật Bài chòi (phi vật thể) |\n| Tổng lượt khách | 6,5 triệu lượt (+21,5%) |\n| Khách quốc tế | 3,8 triệu lượt (chiếm 58,46% > 58%) |\n| Doanh thu du lịch | 4.700 tỷ đồng (+21,76%) |",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề thi — Nguyễn Huy Phòng, Tạp chí Văn hóa nghệ thuật số 417, tháng 3/2019",
+            "verbatim_quote": "năm 2018, tổng lượt khách tham quan, lưu trú du lịch đạt 6,5 triệu lượt, tăng 21,5 %; trong đó khách quốc tế đạt 3,8 triệu lượt, tăng 36,58% so với cùng kỳ năm 2017.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Chuẩn kiến thức Lịch sử 10 — 3 bộ sách GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 2",
+            "verbatim_quote": "Di sản văn hóa gồm di sản văn hóa vật thể (cố đô Huế, phố cổ Hội An, khu đền tháp Mỹ Sơn, Hoàng thành Thăng Long, Thành nhà Hồ...) và di sản văn hóa phi vật thể... là tài nguyên cốt lõi tạo sức hấp dẫn cho du lịch văn hóa",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "701b4445acb67afb0d7b88e9cbf873061f778c2dbc34abba4ae9adf3234f6fd1",
+        "isVerifiedFromKhoTaiLieu": true
+      },
+      {
+        "question_id": "ex_d4597673b8_q0034",
+        "exam_id": "ex_d4597673b8",
+        "seq_no": 34,
+        "topic": "Chủ đề 2: Vai trò của Sử học (Vai trò của lịch sử và văn hóa đối với sự phát triển du lịch)",
+        "difficulty": "van_dung",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\nViệt Nam được bầu chọn là “Điểm đến hàng đầu châu Á về di sản, ẩm thực và văn hóa” (2020) và “Điểm đến du lịch bền vững hàng đầu châu Á” (2021) là nhờ có hệ thống di tích lịch sử - văn hóa, di sản văn hóa và di sản thiên nhiên đa dạng phân bố trên khắp cả nước, như Phố cổ (Hà Nội), Cố đô Hoa Lư (Ninh Bình), Cố đô Huế (Thừa Thiên Huế), Phố cổ Hội An (Quảng Nam), Vịnh Hạ Long (Quảng Ninh),…\nĐiểm chung của các địa danh này chính là sức hấp dẫn của các yếu tố về lịch sử, văn hóa, cảnh quan. Đây cũng là những nơi còn lưu giữ được dấu ấn lịch sử, văn hóa truyền thống một cách có hệ thống, được chính phủ và chính quyền địa phương quan tâm kết hợp bảo tồn và khai thác khoa học.\n(Sách giáo khoa Lịch sử 10, bộ cánh diều, tr.15)",
+        "passage": "Đọc đoạn tư liệu sau đây:\nViệt Nam được bầu chọn là “Điểm đến hàng đầu châu Á về di sản, ẩm thực và văn hóa” (2020) và “Điểm đến du lịch bền vững hàng đầu châu Á” (2021) là nhờ có hệ thống di tích lịch sử - văn hóa, di sản văn hóa và di sản thiên nhiên đa dạng phân bố trên khắp cả nước, như Phố cổ (Hà Nội), Cố đô Hoa Lư (Ninh Bình), Cố đô Huế (Thừa Thiên Huế), Phố cổ Hội An (Quảng Nam), Vịnh Hạ Long (Quảng Ninh),…\nĐiểm chung của các địa danh này chính là sức hấp dẫn của các yếu tố về lịch sử, văn hóa, cảnh quan. Đây cũng là những nơi còn lưu giữ được dấu ấn lịch sử, văn hóa truyền thống một cách có hệ thống, được chính phủ và chính quyền địa phương quan tâm kết hợp bảo tồn và khai thác khoa học.\n(Sách giáo khoa Lịch sử 10, bộ cánh diều, tr.15)",
+        "source": "Tư liệu đề bài — SGK Lịch sử 10, bộ Cánh diều (Chủ đề 2: Vai trò của Sử học)",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Đoạn tư liệu cung cấp thông tin về vai trò của Sử học đối với công tác bảo tồn và phát huy giá trị của di sản văn hóa.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai do xác định lệch trọng tâm đoạn tư liệu. Đoạn tư liệu không bàn trực tiếp về vai trò nghiên cứu của ngành Sử học đối với bảo tồn di sản, mà phản ánh vai trò của hệ thống di tích lịch sử - văn hóa, di sản văn hóa và di sản thiên nhiên đối với sự phát triển của ngành du lịch Việt Nam (giúp Việt Nam đạt các giải thưởng du lịch châu Á năm 2020, 2021).",
+            "explanation": "Sai do xác định lệch trọng tâm đoạn tư liệu. Đoạn tư liệu không bàn trực tiếp về vai trò nghiên cứu của ngành Sử học đối với bảo tồn di sản, mà phản ánh vai trò của hệ thống di tích lịch sử - văn hóa, di sản văn hóa và di sản thiên nhiên đối với sự phát triển của ngành du lịch Việt Nam (giúp Việt Nam đạt các giải thưởng du lịch châu Á năm 2020, 2021).",
+            "citation_quote": "Việt Nam được bầu chọn là “Điểm đến hàng đầu châu Á về di sản, ẩm thực và văn hóa” (2020) và “Điểm đến du lịch bền vững hàng đầu châu Á” (2021) là nhờ có hệ thống di tích lịch sử - văn hóa, di sản văn hóa và di sản thiên nhiên đa dạng"
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Các di tích lịch sử - văn hóa là một trong những nguồn tài nguyên du lịch quý giá giúp Việt Nam được bình chọn là “Điểm đến hàng đầu châu Á về di sản, ẩm thực và văn hóa” năm 2020.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Hệ thống di tích lịch sử - văn hóa phong phú trải dài khắp cả nước là nguồn tài nguyên du lịch cốt lõi giúp Việt Nam được bầu chọn là 'Điểm đến hàng đầu châu Á về di sản, ẩm thực và văn hóa' vào năm 2020.",
+            "explanation": "Đúng. Hệ thống di tích lịch sử - văn hóa phong phú trải dài khắp cả nước là nguồn tài nguyên du lịch cốt lõi giúp Việt Nam được bầu chọn là 'Điểm đến hàng đầu châu Á về di sản, ẩm thực và văn hóa' vào năm 2020.",
+            "citation_quote": "Việt Nam được bầu chọn là “Điểm đến hàng đầu châu Á về di sản, ẩm thực và văn hóa” (2020)... là nhờ có hệ thống di tích lịch sử - văn hóa, di sản văn hóa và di sản thiên nhiên đa dạng phân bố trên khắp cả nước"
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Phố cổ (Hà Nội), Cố đô Hoa Lư (Ninh Bình), Phố cổ Hội An (Quảng Nam), Vịnh Hạ Long (Quảng Ninh) đều là các di tích lịch sử - văn hóa có sức hấp dẫn của nước ta.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ 'đều là các di tích lịch sử - văn hóa'. Trong các địa danh được liệt kê, Phố cổ Hà Nội, Cố đô Hoa Lư, Phố cổ Hội An là di tích lịch sử - văn hóa / di sản văn hóa, còn Vịnh Hạ Long (Quảng Ninh) là di sản thiên nhiên thế giới chứ không phải di tích lịch sử - văn hóa.",
+            "explanation": "Sai ở cụm từ 'đều là các di tích lịch sử - văn hóa'. Trong các địa danh được liệt kê, Phố cổ Hà Nội, Cố đô Hoa Lư, Phố cổ Hội An là di tích lịch sử - văn hóa / di sản văn hóa, còn Vịnh Hạ Long (Quảng Ninh) là di sản thiên nhiên thế giới chứ không phải di tích lịch sử - văn hóa.",
+            "citation_quote": "nhờ có hệ thống di tích lịch sử - văn hóa, di sản văn hóa và di sản thiên nhiên đa dạng phân bố trên khắp cả nước, như Phố cổ (Hà Nội), Cố đô Hoa Lư (Ninh Bình), Cố đô Huế (Thừa Thiên Huế), Phố cổ Hội An (Quảng Nam), Vịnh Hạ Long (Quảng Ninh)"
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Các di sản văn hóa, di sản thiên nhiên của nước ta được chính phủ và chính quyền địa phương quan tâm kết hợp bảo tồn và khai thác khoa học thông qua các hoạt động quảng bá và du lịch.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Tư liệu khẳng định các di sản này được Chính phủ và chính quyền địa phương quan tâm kết hợp hài hòa giữa bảo tồn và khai thác khoa học, qua đó phát huy giá trị bền vững trong quảng bá hình ảnh đất nước và phát triển du lịch.",
+            "explanation": "Đúng. Tư liệu khẳng định các di sản này được Chính phủ và chính quyền địa phương quan tâm kết hợp hài hòa giữa bảo tồn và khai thác khoa học, qua đó phát huy giá trị bền vững trong quảng bá hình ảnh đất nước và phát triển du lịch.",
+            "citation_quote": "Đây cũng là những nơi còn lưu giữ được dấu ấn lịch sử, văn hóa truyền thống một cách có hệ thống, được chính phủ và chính quyền địa phương quan tâm kết hợp bảo tồn và khai thác khoa học."
+          }
+        ],
+        "explain": "Đoạn tư liệu trích từ SGK Lịch sử 10 (bộ Cánh diều) khẳng định vai trò to lớn của hệ thống di tích lịch sử - văn hóa, di sản văn hóa (như Phố cổ Hà Nội, Cố đô Hoa Lư, Cố đô Huế, Phố cổ Hội An) và di sản thiên nhiên (như Vịnh Hạ Long) đối với ngành du lịch Việt Nam. Sự kết hợp chặt chẽ giữa bảo tồn và khai thác khoa học của Chính phủ và chính quyền địa phương đã giúp Việt Nam được tôn vinh là điểm đến di sản và du lịch bền vững hàng đầu châu Á (2020, 2021).",
+        "explanation_general": "Đoạn tư liệu trích từ SGK Lịch sử 10 (bộ Cánh diều) khẳng định vai trò to lớn của hệ thống di tích lịch sử - văn hóa, di sản văn hóa (như Phố cổ Hà Nội, Cố đô Hoa Lư, Cố đô Huế, Phố cổ Hội An) và di sản thiên nhiên (như Vịnh Hạ Long) đối với ngành du lịch Việt Nam. Sự kết hợp chặt chẽ giữa bảo tồn và khai thác khoa học của Chính phủ và chính quyền địa phương đã giúp Việt Nam được tôn vinh là điểm đến di sản và du lịch bền vững hàng đầu châu Á (2020, 2021).",
+        "visual_summary_md": "**Di sản Việt Nam & Sức hấp dẫn du lịch bền vững:**\n- **Di tích lịch sử - văn hóa / Di sản văn hóa:** Phố cổ Hà Nội, Cố đô Hoa Lư, Cố đô Huế, Phố cổ Hội An\n- **Di sản thiên nhiên:** Vịnh Hạ Long (Quảng Ninh)\n-> `Kết hợp bảo tồn + khai thác khoa học` => `Việt Nam đạt giải Điểm đến di sản (2020) & Du lịch bền vững hàng đầu châu Á (2021)`",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề bài — SGK Lịch sử 10, bộ Cánh diều (Chủ đề 2: Vai trò của Sử học)",
+            "verbatim_quote": "Việt Nam được bầu chọn là “Điểm đến hàng đầu châu Á về di sản, ẩm thực và văn hóa” (2020) và “Điểm đến du lịch bền vững hàng đầu châu Á” (2021) là nhờ có hệ thống di tích lịch sử - văn hóa, di sản văn hóa và di sản thiên nhiên đa dạng...",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 (3 bộ SGK GDPT 2018: Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Chủ đề 2",
+            "verbatim_quote": "Mối quan hệ giữa Sử học, Di sản và Du lịch: Di sản văn hóa - lịch sử là tài nguyên cốt lõi tạo sức hấp dẫn cho du lịch văn hóa; ngược lại, phát triển du lịch bền vững tạo nguồn lực tài chính, quảng bá hình ảnh đất nước và thúc đẩy bảo tồn di sản.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "aaa8643504d5fb4905c44b5c96cd36f458a0f5f7620f9df0b3577f5a916143e1",
+        "isVerifiedFromKhoTaiLieu": true
+      }
+    ],
+    "part3": []
+  },
+  {
+    "id": "de-10-chu-de-05-de-02",
+    "examGroup": "topic-lesson",
+    "title": "Lịch sử 10 · Chủ đề 5: Văn Minh Đông Nam Á Cổ – Trung Đại (Đề Chuẩn Hóa 28 Câu — Đề 02)",
+    "category": "g10-chu-de-05",
+    "badge": "Đề Chuyên Đề Giải Chi Tiết · Khối 10 (28 câu)",
+    "book": "3 Bộ Sách GDPT 2018 · Lịch sử 10",
+    "level": "Đã kiểm định đáp án & dẫn chứng SGK",
+    "time": 2700,
+    "topic": "Lịch sử 10 · Chủ đề 5: Văn Minh Đông Nam Á Cổ – Trung Đại (Đề Chuẩn Hóa 28 Câu — Đề 02)",
+    "desc": "Bộ đề 28 câu chuẩn cấu trúc (24 ABCD + 4 chùm Đúng/Sai) giải chi tiết 4 lớp và trích dẫn dẫn chứng xác thực.",
+    "grade": 10,
+    "difficulty": "hard",
+    "isVerifiedFromKhoTaiLieu": true,
+    "isCuratedSolvedExam": true,
+    "part1": [
+      {
+        "question_id": "ex_329f87ea09_q0012",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 12,
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây phản ánh đúng đặc điểm của các hình thức tín ngưỡng bản địa của cư dân Đông Nam Á ?",
+        "stem": "Nội dung nào sau đây phản ánh đúng đặc điểm của các hình thức tín ngưỡng bản địa của cư dân Đông Nam Á ?",
+        "options": [
+          "Xuất hiện trước các tôn giáo và được bảo tồn trong quá trình phát triển",
+          "Tồn tại độc lập với các tôn giáo từ bên ngoài du nhập và có sự thống nhất",
+          "Các tín ngưỡng đa dạng nhưng không có sự tương đồng giữa các quốc gia",
+          "Xuất phát từ đặc thù kinh tế nông nghiệp và có sự thống nhất trong đa dạng."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Xuất hiện trước các tôn giáo và được bảo tồn trong quá trình phát triển"
+          },
+          {
+            "key": "B",
+            "text": "Tồn tại độc lập với các tôn giáo từ bên ngoài du nhập và có sự thống nhất"
+          },
+          {
+            "key": "C",
+            "text": "Các tín ngưỡng đa dạng nhưng không có sự tương đồng giữa các quốc gia"
+          },
+          {
+            "key": "D",
+            "text": "Xuất phát từ đặc thù kinh tế nông nghiệp và có sự thống nhất trong đa dạng."
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Tín ngưỡng bản địa của cư dân Đông Nam Á (sùng bái tự nhiên, phồn thực, thờ cúng tổ tiên) hình thành trực tiếp từ nhu cầu và đặc thù của nền kinh tế nông nghiệp trồng lúa nước ở vùng nhiệt đới gió mùa. Do chung cội nguồn nông nghiệp lúa nước nên tín ngưỡng các nước có nhiều điểm tương đồng sâu sắc, song mỗi dân tộc lại sáng tạo những nghi thức, lễ hội mang sắc thái riêng, thể hiện rõ đặc trưng 'thống nhất trong đa dạng'. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Tín ngưỡng bản địa của cư dân Đông Nam Á (sùng bái tự nhiên, phồn thực, thờ cúng tổ tiên) hình thành trực tiếp từ nhu cầu và đặc thù của nền kinh tế nông nghiệp trồng lúa nước ở vùng nhiệt đới gió mùa. Do chung cội nguồn nông nghiệp lúa nước nên tín ngưỡng các nước có nhiều điểm tương đồng sâu sắc, song mỗi dân tộc lại sáng tạo những nghi thức, lễ hội mang sắc thái riêng, thể hiện rõ đặc trưng 'thống nhất trong đa dạng'. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai vì phương án này mới nêu trình tự xuất hiện trước tôn giáo ngoại nhập, chưa phản ánh được nguồn gốc bản chất từ kinh tế nông nghiệp và thực tế nhiều tín ngưỡng đã biến đổi, dung hợp với tôn giáo bên ngoài.",
+          "B": "Sai ở cụm 'tồn tại độc lập', bởi tín ngưỡng bản địa Đông Nam Á có sự giao thoa, dung hợp mật thiết với Phật giáo, Ấn Độ giáo, Nho giáo, Thiên Chúa giáo.",
+          "C": "Sai ở cụm 'không có sự tương đồng', vì các quốc gia Đông Nam Á có rất nhiều nét tương đồng về thờ thần Lúa, lễ hội té nước cầu mùa, thờ cúng tổ tiên.",
+          "D": "Đúng vì các hình thức tín ngưỡng bản địa Đông Nam Á đều bắt nguồn từ đời sống nông nghiệp lúa nước (tạo nên tính thống nhất khu vực) nhưng lại mang sắc thái, nghi lễ phong phú theo từng dân tộc, địa phương (tính đa dạng)."
+        },
+        "visual_summary_md": "Đặc thù kinh tế nông nghiệp lúa nước -> Cội nguồn chung (sùng bái tự nhiên, phồn thực, thờ cúng tổ tiên) + Sắc thái nghi lễ riêng từng dân tộc -> Thống nhất trong đa dạng",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Sách giáo khoa Lịch sử 10, Bộ Chân trời sáng tạo, tr. 58 (Tư liệu chuẩn #27)",
+            "verbatim_quote": "Từ xa xưa, nước có ý nghĩa đặc biệt quan trọng đối với các quốc gia có nền nông nghiệp lúa nước ở Đông Nam Á... Lễ hội ở mỗi đất nước có tên gọi khác nhau (Thinh – an ở Mi – an – ma, Song - kơ – ran ở Thái Lan, Bun – pi – mây ở Lào, Chôl Chnăm Thmây ở Cam – pu – chia) nhưng được tổ chức cùng một mốc thời gian với các hoạt động văn hóa đặc sắc và những nghi lễ mang nhiều nét tương đồng.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ sách GDPT 2018, Chủ đề 5",
+            "verbatim_quote": "Tín ngưỡng bản địa: Tín ngưỡng thờ cúng tổ tiên, tín ngưỡng sùng bái tự nhiên (thờ thần Lúa, thần Mặt Trời, thần Sông, thần Núi gắn với cư dân nông nghiệp lúa nước) và tín ngưỡng phồn thực.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "e63570c7b9da23ebdd5edb767d3803c4bc915dbf2b8bdc83df5114cfec383860",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Xuất hiện trước các tôn giáo và được bảo tồn trong quá trình phát triển",
+          "Tồn tại độc lập với các tôn giáo từ bên ngoài du nhập và có sự thống nhất",
+          "Các tín ngưỡng đa dạng nhưng không có sự tương đồng giữa các quốc gia",
+          "Xuất phát từ đặc thù kinh tế nông nghiệp và có sự thống nhất trong đa dạng."
+        ]
+      },
+      {
+        "question_id": "ex_329f87ea09_q0037",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 37,
+        "topic": "Chủ đề 5: Văn minh Đông Nam Á thời cổ - trung đại",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây phản ánh đúng đặc điểm của nghệ thuật điêu khắc ở khu vực Đông Nam Á thời kì cổ - trung đại?",
+        "stem": "Nội dung nào sau đây phản ánh đúng đặc điểm của nghệ thuật điêu khắc ở khu vực Đông Nam Á thời kì cổ - trung đại?",
+        "options": [
+          "Chịu ảnh hưởng nghệ thuật điêu khắc từ bên ngoài",
+          "kiến trúc và điêu khắc hoàn toàn độc lập với nhau",
+          "Có sự đa dạng trong loại hình và ít có tính thống nhất",
+          "Nghệ thuật điêu khắc ít chịu ảnh hưởng của tôn giáo"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Chịu ảnh hưởng nghệ thuật điêu khắc từ bên ngoài"
+          },
+          {
+            "key": "B",
+            "text": "kiến trúc và điêu khắc hoàn toàn độc lập với nhau"
+          },
+          {
+            "key": "C",
+            "text": "Có sự đa dạng trong loại hình và ít có tính thống nhất"
+          },
+          {
+            "key": "D",
+            "text": "Nghệ thuật điêu khắc ít chịu ảnh hưởng của tôn giáo"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Trên nền tảng văn hóa bản địa, nghệ thuật điêu khắc Đông Nam Á thời kì cổ - trung đại đã tiếp thu có chọn lọc nghệ thuật điêu khắc từ bên ngoài (Ấn Độ, Trung Hoa), gắn liền với kiến trúc đền chùa và mang đậm màu sắc tôn giáo, thể hiện tính thống nhất trong đa dạng. Các phương án B, C, D đều phủ định sai các đặc trưng cốt lõi này. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Trên nền tảng văn hóa bản địa, nghệ thuật điêu khắc Đông Nam Á thời kì cổ - trung đại đã tiếp thu có chọn lọc nghệ thuật điêu khắc từ bên ngoài (Ấn Độ, Trung Hoa), gắn liền với kiến trúc đền chùa và mang đậm màu sắc tôn giáo, thể hiện tính thống nhất trong đa dạng. Các phương án B, C, D đều phủ định sai các đặc trưng cốt lõi này. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Nghệ thuật điêu khắc Đông Nam Á thời cổ - trung đại tiếp thu có chọn lọc ảnh hưởng từ nghệ thuật điêu khắc bên ngoài (đặc biệt là Ấn Độ và Trung Hoa) trên nền tảng thẩm mĩ bản địa.",
+          "B": "Sai. Điêu khắc và kiến trúc Đông Nam Á gắn bó mật thiết, bổ trợ hài hòa cho nhau chứ không tách biệt độc lập.",
+          "C": "Sai. Nghệ thuật khu vực mang tính 'thống nhất trong đa dạng' rõ nét nhờ nền tảng văn minh nông nghiệp lúa nước và giao lưu văn hóa chung.",
+          "D": "Sai. Nghệ thuật điêu khắc chịu ảnh hưởng rất đậm nét của tôn giáo (tượng Phật, tượng thần Si-va, Vi-xnu, Bra-ma, phù điêu sử thi tôn giáo)."
+        },
+        "visual_summary_md": "**Nền tảng thẩm mĩ bản địa** + **Ảnh hưởng điêu khắc bên ngoài (Ấn Độ, Trung Hoa)** → **Điêu khắc tôn giáo gắn liền kiến trúc Đông Nam Á**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, Bộ Kết nối tri thức với cuộc sống, tr. 57 (Tư liệu chuẩn #30)",
+            "verbatim_quote": "Trên nền tảng văn hóa bản địa, cư dân các quốc gia Đông Nam Á tiếp thu có chọn lọc những thành tựu từ bên ngoài, để sáng tạo nên một nền nghệ thuật kiến trúc và điêu khắc đặc sắc, mang đậm bản sắc của riêng mình. Kiến trúc và điêu khắc Đông Nam Á đạt đến đỉnh cao rực rỡ với nhiều công trình đặc sắc, tiêu biểu là: quần thể kiến trúc đền Bô – rô – bu – đua (In – đô – nê – xi – a), Ăng – co Vát và Ăng – co Thom (Cam – pu – chia), chùa Phật Ngọc (Thái Lan), chùa Vàng (Mi – an – ma), khu đền tháp Mĩ Sơn (Việt Nam).",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ sách GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 5",
+            "verbatim_quote": "Văn học dân gian phong phú kết hợp văn học viết (sử thi Riêm Kê của Cam-pu-chia, Ra-ma-kiên của Thái Lan hóa thân từ Ra-ma-ya-na; Truyện Kiều của Việt Nam). Kiến trúc & Điêu khắc: Kết hợp dòng kiến trúc tôn giáo (Phật giáo: đền Bô-rô-bu-đua ở In-đô-nê-xi-a, chùa Phật Ngọc ở Thái Lan, chùa Vàng Shwedagon ở Mi-an-ma, Thạt Luổng ở Lào, chùa Một Cột ở Việt Nam; Ấn Độ giáo/Hindu giáo: quần thể Ăng-co Vát, Ăng-co Thom ở Cam-pu-chia, khu đền tháp Mỹ Sơn ở Việt Nam...).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "d976ad89b103014b5eabb547db33537b5b5000b33932a00c2111bf56f16ea7f6",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Chịu ảnh hưởng nghệ thuật điêu khắc từ bên ngoài",
+          "kiến trúc và điêu khắc hoàn toàn độc lập với nhau",
+          "Có sự đa dạng trong loại hình và ít có tính thống nhất",
+          "Nghệ thuật điêu khắc ít chịu ảnh hưởng của tôn giáo"
+        ]
+      },
+      {
+        "question_id": "ex_329f87ea09_q0028",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 28,
+        "topic": "Chủ đề 5: Văn minh Đông Nam Á thời cổ - trung đại",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Một trong những công trình kiến trúc điển hình ở khu vực Đông Nam Á thời kì cổ - trung đại là",
+        "stem": "Một trong những công trình kiến trúc điển hình ở khu vực Đông Nam Á thời kì cổ - trung đại là",
+        "options": [
+          "đền tháp Bô-rô-bu-đua",
+          "vạn lý trường thành",
+          "đấu trường Rô - ma",
+          "kim tự tháp"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "đền tháp Bô-rô-bu-đua"
+          },
+          {
+            "key": "B",
+            "text": "vạn lý trường thành"
+          },
+          {
+            "key": "C",
+            "text": "đấu trường Rô - ma"
+          },
+          {
+            "key": "D",
+            "text": "kim tự tháp"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Kiến trúc Đông Nam Á thời kì cổ - trung đại phát triển rực rỡ với nhiều công trình tôn giáo đặc sắc, tiêu biểu là quần thể đền tháp Bô-rô-bu-đua (In-đô-nê-xi-a), Ăng-co Vát và Ăng-co Thom (Cam-pu-chia), Thạt Luổng (Lào), khu đền tháp Mỹ Sơn (Việt Nam). Các công trình ở phương án B, C, D lần lượt thuộc về văn minh Trung Hoa, La Mã và Ai Cập. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Kiến trúc Đông Nam Á thời kì cổ - trung đại phát triển rực rỡ với nhiều công trình tôn giáo đặc sắc, tiêu biểu là quần thể đền tháp Bô-rô-bu-đua (In-đô-nê-xi-a), Ăng-co Vát và Ăng-co Thom (Cam-pu-chia), Thạt Luổng (Lào), khu đền tháp Mỹ Sơn (Việt Nam). Các công trình ở phương án B, C, D lần lượt thuộc về văn minh Trung Hoa, La Mã và Ai Cập. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Quần thể đền tháp Bô-rô-bu-đua (In-đô-nê-xi-a) là công trình kiến trúc Phật giáo đồ sộ, điển hình của văn minh Đông Nam Á thời kì cổ - trung đại.",
+          "B": "Sai. Vạn Lý Trường Thành là công trình kiến trúc phòng thủ quân sự tiêu biểu của văn minh Trung Hoa.",
+          "C": "Sai. Đấu trường Rô-ma (Cô-li-dê) là công trình kiến trúc tiêu biểu của văn minh La Mã cổ đại ở phương Tây.",
+          "D": "Sai. Kim tự tháp là công trình kiến trúc lăng mộ tiêu biểu của văn minh Ai Cập cổ đại."
+        },
+        "visual_summary_md": "| Công trình | Nền văn minh |\n|---|---|\n| **Đền tháp Bô-rô-bu-đua (In-đô-nê-xi-a)** | **Đông Nam Á cổ - trung đại** |\n| Vạn Lý Trường Thành | Trung Hoa cổ - trung đại |\n| Đấu trường Rô-ma | Hy Lạp - La Mã cổ đại |\n| Kim tự tháp | Ai Cập cổ đại |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, Bộ Kết nối tri thức với cuộc sống, tr. 57 (Tư liệu chuẩn #30)",
+            "verbatim_quote": "Trên nền tảng văn hóa bản địa, cư dân các quốc gia Đông Nam Á tiếp thu có chọn lọc những thành tựu từ bên ngoài, để sáng tạo nên một nền nghệ thuật kiến trúc và điêu khắc đặc sắc, mang đậm bản sắc của riêng mình. Kiến trúc và điêu khắc Đông Nam Á đạt đến đỉnh cao rực rỡ với nhiều công trình đặc sắc, tiêu biểu là: quần thể kiến trúc đền Bô – rô – bu – đua (In – đô – nê – xi – a), Ăng – co Vát và Ăng – co Thom (Cam – pu – chia), chùa Phật Ngọc (Thái Lan), chùa Vàng (Mi – an – ma), khu đền tháp Mĩ Sơn (Việt Nam).",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ sách GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 5",
+            "verbatim_quote": "Văn học dân gian phong phú kết hợp văn học viết (sử thi Riêm Kê của Cam-pu-chia, Ra-ma-kiên của Thái Lan hóa thân từ Ra-ma-ya-na; Truyện Kiều của Việt Nam). Kiến trúc & Điêu khắc: Kết hợp dòng kiến trúc tôn giáo (Phật giáo: đền Bô-rô-bu-đua ở In-đô-nê-xi-a, chùa Phật Ngọc ở Thái Lan, chùa Vàng Shwedagon ở Mi-an-ma, Thạt Luổng ở Lào, chùa Một Cột ở Việt Nam; Ấn Độ giáo/Hindu giáo: quần thể Ăng-co Vát, Ăng-co Thom ở Cam-pu-chia, khu đền tháp Mỹ Sơn ở Việt Nam...).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "e1e12d4adf4073a21600d28822e1a7fb520195a3d3ec7522e7fbd0a074b3caea",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "đền tháp Bô-rô-bu-đua",
+          "vạn lý trường thành",
+          "đấu trường Rô - ma",
+          "kim tự tháp"
+        ]
+      },
+      {
+        "question_id": "ex_329f87ea09_q0035",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 35,
+        "topic": "Chủ đề 5: Văn minh Đông Nam Á thời cổ - trung đại",
+        "difficulty": "van_dung",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây là nguy cơ của nền văn minh Đông Nam Á trước xu thế toàn cầu hóa hiện nay?",
+        "stem": "Nội dung nào sau đây là nguy cơ của nền văn minh Đông Nam Á trước xu thế toàn cầu hóa hiện nay?",
+        "options": [
+          "Phát triển ngày càng đa dạng, phong phú hơn.",
+          "Tiếp nhận thêm nhiều yếu tố văn hóa mới tích cực.",
+          "Đánh mất dần bản sắc văn hóa của các dân tộc.",
+          "Học hỏi được những tiến bộ kĩ thuật bên ngoài."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Phát triển ngày càng đa dạng, phong phú hơn."
+          },
+          {
+            "key": "B",
+            "text": "Tiếp nhận thêm nhiều yếu tố văn hóa mới tích cực."
+          },
+          {
+            "key": "C",
+            "text": "Đánh mất dần bản sắc văn hóa của các dân tộc."
+          },
+          {
+            "key": "D",
+            "text": "Học hỏi được những tiến bộ kĩ thuật bên ngoài."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Toàn cầu hóa vừa mở ra thời cơ giao lưu, tiếp thu tinh hoa nhân loại và khoa học kĩ thuật (các phương án A, B, D), vừa đặt ra thách thức, nguy cơ lớn đối với văn hóa các dân tộc Đông Nam Á là nguy cơ 'hòa tan', mai một các giá trị di sản cổ truyền và đánh mất dần bản sắc văn hóa dân tộc nếu không biết bảo tồn và tiếp thu có chọn lọc. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Toàn cầu hóa vừa mở ra thời cơ giao lưu, tiếp thu tinh hoa nhân loại và khoa học kĩ thuật (các phương án A, B, D), vừa đặt ra thách thức, nguy cơ lớn đối với văn hóa các dân tộc Đông Nam Á là nguy cơ 'hòa tan', mai một các giá trị di sản cổ truyền và đánh mất dần bản sắc văn hóa dân tộc nếu không biết bảo tồn và tiếp thu có chọn lọc. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. Sự phát triển ngày càng đa dạng, phong phú hơn là cơ hội và tác động tích cực của giao lưu quốc tế, không phải nguy cơ.",
+          "B": "Sai. Tiếp nhận thêm nhiều yếu tố văn hóa mới tích cực là thời cơ thuận lợi trong quá trình hội nhập.",
+          "C": "Đúng. Trước làn sóng toàn cầu hóa mạnh mẽ, sự du nhập ồ ạt các luồng văn hóa ngoại lai thiếu chọn lọc đặt các quốc gia Đông Nam Á trước nguy cơ mai một giá trị truyền thống và đánh mất dần bản sắc văn hóa dân tộc.",
+          "D": "Sai. Học hỏi được những tiến bộ kĩ thuật bên ngoài là thời cơ tích cực giúp các nước Đông Nam Á hiện đại hóa đất nước."
+        },
+        "visual_summary_md": "**Xu thế Toàn cầu hóa đối với văn hóa Đông Nam Á:**\n- **Thời cơ**: Tiếp thu tinh hoa nhân loại, tiến bộ kĩ thuật → làm giàu văn hóa dân tộc\n- **Nguy cơ**: Xâm nhập văn hóa ngoại lai thiếu chọn lọc → **Mai một, đánh mất bản sắc văn hóa dân tộc** (Phương châm: *Hòa nhập nhưng không hòa tan*)",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, Bộ Kết nối tri thức với cuộc sống, tr. 49 (Tư liệu chuẩn #22)",
+            "verbatim_quote": "Làm gia tăng sự xung đột giữa giá trị văn hóa truyền thống và hiện đại, xuất hiện nguy cơ đánh mất bản sắc văn hóa dân tộc.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ sách GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 5",
+            "verbatim_quote": "Văn học dân gian phong phú kết hợp văn học viết (sử thi Riêm Kê của Cam-pu-chia, Ra-ma-kiên của Thái Lan hóa thân từ Ra-ma-ya-na; Truyện Kiều của Việt Nam). Kiến trúc & Điêu khắc: Kết hợp dòng kiến trúc tôn giáo (Phật giáo: đền Bô-rô-bu-đua ở In-đô-nê-xi-a, chùa Phật Ngọc ở Thái Lan, chùa Vàng Shwedagon ở Mi-an-ma, Thạt Luổng ở Lào, chùa Một Cột ở Việt Nam; Ấn Độ giáo/Hindu giáo: quần thể Ăng-co Vát, Ăng-co Thom ở Cam-pu-chia, khu đền tháp Mỹ Sơn ở Việt Nam...).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "73ea1141f9caff0cf21c2cdc6eb4864a3eb3c9c5d562d9ef35a3ad441d22d413",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Phát triển ngày càng đa dạng, phong phú hơn.",
+          "Tiếp nhận thêm nhiều yếu tố văn hóa mới tích cực.",
+          "Đánh mất dần bản sắc văn hóa của các dân tộc.",
+          "Học hỏi được những tiến bộ kĩ thuật bên ngoài."
+        ]
+      },
+      {
+        "question_id": "ex_329f87ea09_q0032",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 32,
+        "topic": "Chủ đề 5: Văn minh Đông Nam Á thời cổ - trung đại",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Một trong những công trình kiến trúc Phật giáo điển hình ở khu vực Đông Nam Á là",
+        "stem": "Một trong những công trình kiến trúc Phật giáo điển hình ở khu vực Đông Nam Á là",
+        "options": [
+          "chùa Vàng",
+          "cố cung Bắc Kinh",
+          "Đền Ăng-co-vát.",
+          "lăng mộ Ta – giơ Ma - han."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "chùa Vàng"
+          },
+          {
+            "key": "B",
+            "text": "cố cung Bắc Kinh"
+          },
+          {
+            "key": "C",
+            "text": "Đền Ăng-co-vát."
+          },
+          {
+            "key": "D",
+            "text": "lăng mộ Ta – giơ Ma - han."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Trong dòng kiến trúc tôn giáo Đông Nam Á thời kì cổ - trung đại, các công trình kiến trúc Phật giáo điển hình bao gồm: đền Bô-rô-bu-đua (In-đô-nê-xi-a), chùa Vàng Shwedagon (Mi-an-ma), chùa Phật Ngọc (Thái Lan), Thạt Luổng (Lào), chùa Một Cột (Việt Nam). Cố cung Bắc Kinh thuộc Trung Quốc, Ta-giơ Ma-han thuộc Ấn Độ, còn Ăng-co Vát vốn là công trình tiêu biểu của kiến trúc Hin-đu giáo. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Trong dòng kiến trúc tôn giáo Đông Nam Á thời kì cổ - trung đại, các công trình kiến trúc Phật giáo điển hình bao gồm: đền Bô-rô-bu-đua (In-đô-nê-xi-a), chùa Vàng Shwedagon (Mi-an-ma), chùa Phật Ngọc (Thái Lan), Thạt Luổng (Lào), chùa Một Cột (Việt Nam). Cố cung Bắc Kinh thuộc Trung Quốc, Ta-giơ Ma-han thuộc Ấn Độ, còn Ăng-co Vát vốn là công trình tiêu biểu của kiến trúc Hin-đu giáo. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Chùa Vàng (Shwedagon ở Mi-an-ma) là một trong những công trình kiến trúc Phật giáo tiêu biểu, linh thiêng và rực rỡ bậc nhất ở khu vực Đông Nam Á.",
+          "B": "Sai. Cố cung Bắc Kinh (Tử Cấm Thành) là công trình kiến trúc cung đình phong kiến của Trung Quốc, không thuộc Đông Nam Á và không phải kiến trúc Phật giáo.",
+          "C": "Sai. Đền Ăng-co Vát (Cam-pu-chia) khởi nguyên được xây dựng vào thế kỉ XII làm đền thờ thần Vi-xnu, tiêu biểu cho dòng kiến trúc Ấn Độ giáo (Hin-đu giáo) ở Đông Nam Á.",
+          "D": "Sai. Lăng mộ Ta-giơ Ma-han là kiệt tác kiến trúc mang phong cách Hồi giáo thời vương triều Mô-gôn ở Ấn Độ, không thuộc Đông Nam Á."
+        },
+        "visual_summary_md": "| Dòng kiến trúc tôn giáo ĐNÁ | Công trình tiêu biểu |\n|---|---|\n| **Kiến trúc Phật giáo** | **Chùa Vàng (Mi-an-ma)**, Bô-rô-bu-đua (In-đô-nê-xi-a), Chùa Phật Ngọc (Thái Lan), Thạt Luổng (Lào), Chùa Một Cột (Việt Nam) |\n| **Kiến trúc Hin-đu giáo** | Quần thể Ăng-co Vát (Cam-pu-chia), Khu đền tháp Mỹ Sơn (Việt Nam) |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, Bộ Kết nối tri thức với cuộc sống, tr. 57 (Tư liệu chuẩn #30)",
+            "verbatim_quote": "Trên nền tảng văn hóa bản địa, cư dân các quốc gia Đông Nam Á tiếp thu có chọn lọc những thành tựu từ bên ngoài, để sáng tạo nên một nền nghệ thuật kiến trúc và điêu khắc đặc sắc, mang đậm bản sắc của riêng mình. Kiến trúc và điêu khắc Đông Nam Á đạt đến đỉnh cao rực rỡ với nhiều công trình đặc sắc, tiêu biểu là: quần thể kiến trúc đền Bô – rô – bu – đua (In – đô – nê – xi – a), Ăng – co Vát và Ăng – co Thom (Cam – pu – chia), chùa Phật Ngọc (Thái Lan), chùa Vàng (Mi – an – ma), khu đền tháp Mĩ Sơn (Việt Nam).",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ sách GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 5",
+            "verbatim_quote": "Văn học dân gian phong phú kết hợp văn học viết (sử thi Riêm Kê của Cam-pu-chia, Ra-ma-kiên của Thái Lan hóa thân từ Ra-ma-ya-na; Truyện Kiều của Việt Nam). Kiến trúc & Điêu khắc: Kết hợp dòng kiến trúc tôn giáo (Phật giáo: đền Bô-rô-bu-đua ở In-đô-nê-xi-a, chùa Phật Ngọc ở Thái Lan, chùa Vàng Shwedagon ở Mi-an-ma, Thạt Luổng ở Lào, chùa Một Cột ở Việt Nam; Ấn Độ giáo/Hindu giáo: quần thể Ăng-co Vát, Ăng-co Thom ở Cam-pu-chia, khu đền tháp Mỹ Sơn ở Việt Nam...).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "b83372dd0dee5f597d71cd2897e79a40c969c7a1c0ea1a1406ce7f46a9845a8a",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "chùa Vàng",
+          "cố cung Bắc Kinh",
+          "Đền Ăng-co-vát.",
+          "lăng mộ Ta – giơ Ma - han."
+        ]
+      },
+      {
+        "question_id": "ex_329f87ea09_q0024",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 24,
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Một trong những thể loại văn học dân gian tiêu biểu ở khu vực Đông Nam Á thời kì cổ - trung đại là",
+        "stem": "Một trong những thể loại văn học dân gian tiêu biểu ở khu vực Đông Nam Á thời kì cổ - trung đại là",
+        "options": [
+          "truyện ngắn.",
+          "kí sự.",
+          "tản văn.",
+          "thần thoại."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "truyện ngắn."
+          },
+          {
+            "key": "B",
+            "text": "kí sự."
+          },
+          {
+            "key": "C",
+            "text": "tản văn."
+          },
+          {
+            "key": "D",
+            "text": "thần thoại."
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Văn học dân gian Đông Nam Á thời cổ - trung đại được sáng tác và lưu truyền bằng hình thức truyền miệng gắn liền với đời sống lao động, tín ngưỡng của cư dân bản địa. Các thể loại tiêu biểu nhất bao gồm: thần thoại, sử thi, truyền thuyết, truyện cổ tích, truyện ngụ ngôn, truyện cười, ca dao và tục ngữ (trong khi kí sự, tản văn, truyện ngắn thuộc văn học viết). Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Văn học dân gian Đông Nam Á thời cổ - trung đại được sáng tác và lưu truyền bằng hình thức truyền miệng gắn liền với đời sống lao động, tín ngưỡng của cư dân bản địa. Các thể loại tiêu biểu nhất bao gồm: thần thoại, sử thi, truyền thuyết, truyện cổ tích, truyện ngụ ngôn, truyện cười, ca dao và tục ngữ (trong khi kí sự, tản văn, truyện ngắn thuộc văn học viết). Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai vì truyện ngắn là thể loại thuộc dòng văn học viết (phát triển mạnh ở thời cận – hiện đại), không phải thể loại văn học dân gian truyền miệng.",
+          "B": "Sai vì kí sự là thể loại văn xuôi tự sự thuộc văn học viết bác học (như Thượng kinh kí sự của Lê Hữu Trác).",
+          "C": "Sai vì tản văn là thể loại văn xuôi thuộc văn học viết, không nằm trong hệ thống thể loại văn học dân gian cổ - trung đại.",
+          "D": "Đúng vì thần thoại (cùng với sử thi, truyền thuyết, truyện cổ tích, truyện cười, ca dao, tục ngữ) là thể loại tiêu biểu mở đầu dòng văn học dân gian Đông Nam Á."
+        },
+        "visual_summary_md": "Văn học dân gian Đông Nam Á (truyền miệng) -> Thể loại tiêu biểu: Thần thoại, Sử thi, Truyền thuyết, Cổ tích, Ca dao, Tục ngữ",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Sách giáo khoa Lịch sử 10, Bộ Chân trời sáng tạo, tr. 68 (Tư liệu chuẩn #34) & Chủ đề 5",
+            "verbatim_quote": "nền văn học truyền miệng phát triển, với nhiều truyện thần thoại, truyền thuyết, cổ tích kể về các vị thần, các nhân vật anh hùng, sự tích.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "28cb3559ad4be5566b1219665ac0efe33e6c4cbeccaff44705873ef5658c870f",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "truyện ngắn.",
+          "kí sự.",
+          "tản văn.",
+          "thần thoại."
+        ]
+      },
+      {
+        "question_id": "ex_329f87ea09_q0023",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 23,
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Một trong những tác phẩm văn học dân gian nổi tiếng của Việt Nam thời kì cổ - trung đại là",
+        "stem": "Một trong những tác phẩm văn học dân gian nổi tiếng của Việt Nam thời kì cổ - trung đại là",
+        "options": [
+          "Truyền thuyết Pư – rắc Thon",
+          "Truyện sử Me – lay – u",
+          "Sử thi Đẻ đất đẻ nước",
+          "Thần thoại Pun – hơ Nhan - hơ"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Truyền thuyết Pư – rắc Thon"
+          },
+          {
+            "key": "B",
+            "text": "Truyện sử Me – lay – u"
+          },
+          {
+            "key": "C",
+            "text": "Sử thi Đẻ đất đẻ nước"
+          },
+          {
+            "key": "D",
+            "text": "Thần thoại Pun – hơ Nhan - hơ"
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Kho tàng văn học dân gian Đông Nam Á vô cùng phong phú với nhiều tác phẩm đặc sắc của từng quốc gia: thần thoại Pun-hơ Nhan-hơ ở Lào, truyền thuyết Pư-rắc Thon ở Cam-pu-chia; còn tại Việt Nam nổi bật có truyền thuyết Lạc Long Quân – Âu Cơ, Sơn Tinh – Thủy Tinh, Thánh Gióng và bộ sử thi thần thoại đồ sộ Đẻ đất đẻ nước của người Mường. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Kho tàng văn học dân gian Đông Nam Á vô cùng phong phú với nhiều tác phẩm đặc sắc của từng quốc gia: thần thoại Pun-hơ Nhan-hơ ở Lào, truyền thuyết Pư-rắc Thon ở Cam-pu-chia; còn tại Việt Nam nổi bật có truyền thuyết Lạc Long Quân – Âu Cơ, Sơn Tinh – Thủy Tinh, Thánh Gióng và bộ sử thi thần thoại đồ sộ Đẻ đất đẻ nước của người Mường. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai vì truyền thuyết Pư-rắc Thon (Preah Thong) là tác phẩm văn học dân gian nổi tiếng về nguồn gốc lập quốc của Cam-pu-chia.",
+          "B": "Sai vì Truyện sử Me-lay-u (Sejarah Melayu / Biên niên sử Mã Lai) là tác phẩm văn học viết tiêu biểu của Ma-lai-xi-a.",
+          "C": "Đúng vì Sử thi Đẻ đất đẻ nước (của dân tộc Mường) là một trong những kiệt tác văn học dân gian tiêu biểu của Việt Nam thời cổ - trung đại.",
+          "D": "Sai vì thần thoại Pun-hơ Nhan-hơ (Pu Nhơ Nha Nhơ) là tác phẩm thần thoại suy nguyên nổi tiếng của dân tộc Lào."
+        },
+        "visual_summary_md": "| Tác phẩm văn học | Quốc gia / Dân tộc |\n|---|---|\n| Sử thi Đẻ đất đẻ nước | Việt Nam (văn học dân gian dân tộc Mường) |\n| Truyền thuyết Pư-rắc Thon | Cam-pu-chia |\n| Thần thoại Pun-hơ Nhan-hơ | Lào |\n| Truyện sử Me-lay-u | Ma-lai-xi-a (văn học viết) |",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "Sách giáo khoa Lịch sử 10 (Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo) — Bài Văn minh Đông Nam Á thời cổ - trung đại",
+            "verbatim_quote": "Văn học dân gian Đông Nam Á rất phong phú với nhiều tác phẩm tiêu biểu như sử thi Đẻ đất đẻ nước (Việt Nam), thần thoại Pun-hơ Nhan-hơ (Lào), truyền thuyết Pư-rắc Thon (Cam-pu-chia)...",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "59d94fef679abbcc78c5d61f342609159593a822a11d97c57af7bd496113b9ae",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Truyền thuyết Pư – rắc Thon",
+          "Truyện sử Me – lay – u",
+          "Sử thi Đẻ đất đẻ nước",
+          "Thần thoại Pun – hơ Nhan - hơ"
+        ]
+      },
+      {
+        "question_id": "ex_329f87ea09_q0019",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 19,
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Người Chăm, người Khơ – me, người Thái… ở khu vực Đông Nam Á đã sáng tạo ra chữ viết riêng của mình trên cơ sở tiếp thu chữ viết cổ của quốc gia nào sau đây ?",
+        "stem": "Người Chăm, người Khơ – me, người Thái… ở khu vực Đông Nam Á đã sáng tạo ra chữ viết riêng của mình trên cơ sở tiếp thu chữ viết cổ của quốc gia nào sau đây ?",
+        "options": [
+          "Nhật Bản",
+          "Ai Cập",
+          "Ấn Độ",
+          "Trung Quốc"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Nhật Bản"
+          },
+          {
+            "key": "B",
+            "text": "Ai Cập"
+          },
+          {
+            "key": "C",
+            "text": "Ấn Độ"
+          },
+          {
+            "key": "D",
+            "text": "Trung Quốc"
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Từ khoảng thế kỉ III – IV, hệ thống chữ cổ của Ấn Độ (tiêu biểu là chữ Phạn – Sanskrit và chữ Pa-li) theo con đường thương mại và truyền bá tôn giáo du nhập vào Đông Nam Á. Trên cơ sở đó, cư dân nhiều nước như người Chăm, người Khơ-me, người Thái, người Môn, người Lào, người Mã Lai đã cải biên, sáng tạo thành hệ thống chữ viết riêng ghi ngôn ngữ dân tộc mình. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Từ khoảng thế kỉ III – IV, hệ thống chữ cổ của Ấn Độ (tiêu biểu là chữ Phạn – Sanskrit và chữ Pa-li) theo con đường thương mại và truyền bá tôn giáo du nhập vào Đông Nam Á. Trên cơ sở đó, cư dân nhiều nước như người Chăm, người Khơ-me, người Thái, người Môn, người Lào, người Mã Lai đã cải biên, sáng tạo thành hệ thống chữ viết riêng ghi ngôn ngữ dân tộc mình. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai vì Nhật Bản ở Đông Bắc Á tự sáng tạo chữ Ka-na từ chữ Hán, không phải nguồn gốc chữ viết cổ của người Chăm, Khơ-me, Thái.",
+          "B": "Sai vì chữ tượng hình Ai Cập cổ đại không truyền bá đến khu vực Đông Nam Á.",
+          "C": "Đúng vì chữ Phạn (Sanskrit) và chữ Pa-li của Ấn Độ du nhập vào Đông Nam Á từ sớm, trở thành cơ sở để người Chăm, người Khơ-me, người Thái, người Môn, người Lào sáng tạo ra chữ viết riêng.",
+          "D": "Sai vì chữ Hán của Trung Quốc ở Đông Nam Á chủ yếu được người Việt tiếp thu để sáng tạo chữ Nôm, không phải nguồn gốc chữ Chăm cổ, Khơ-me cổ hay Thái cổ."
+        },
+        "visual_summary_md": "Chữ Phạn & Chữ Pa-li (Văn minh Ấn Độ) -> Du nhập vào Đông Nam Á (từ TK III - IV) -> Cơ sở hình thành chữ Chăm cổ, chữ Khơ-me cổ, chữ Thái cổ, chữ Lào...",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Sách giáo khoa Lịch sử 10, Bộ Chân trời sáng tạo, tr. 60 (Tư liệu chuẩn #28)",
+            "verbatim_quote": "chữ Phạn, chữ Pa – li (Ấn Độ) du nhập vào các nước Đông Nam Á từ thế kỉ III – IV, là cơ sở để hình thành chữ Chămpa cổ, chữ Thái cổ, chữ Khơme cổ",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "d121b72030ede2db56c9efd348912b906e8abad3ed212b8913ffe9ac8ce9587d",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Nhật Bản",
+          "Ai Cập",
+          "Ấn Độ",
+          "Trung Quốc"
+        ]
+      },
+      {
+        "question_id": "ex_329f87ea09_q0036",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 36,
+        "topic": "Chủ đề 5: Văn minh Đông Nam Á thời cổ - trung đại",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây không phản ánh đúng đặc điểm của nghệ thuật kiến trúc, điêu khắc ở khu vực Đông Nam Á thời kì cổ - trung đại?",
+        "stem": "Nội dung nào sau đây không phản ánh đúng đặc điểm của nghệ thuật kiến trúc, điêu khắc ở khu vực Đông Nam Á thời kì cổ - trung đại?",
+        "options": [
+          "Chịu ảnh hưởng sâu sắc của tôn giáo",
+          "kiến trúc và điêu khắc độc lập với nhau",
+          "Có tính thống nhất trong đa dạng",
+          "Đạt trình độ cao và mang tính độc đáo"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Chịu ảnh hưởng sâu sắc của tôn giáo"
+          },
+          {
+            "key": "B",
+            "text": "kiến trúc và điêu khắc độc lập với nhau"
+          },
+          {
+            "key": "C",
+            "text": "Có tính thống nhất trong đa dạng"
+          },
+          {
+            "key": "D",
+            "text": "Đạt trình độ cao và mang tính độc đáo"
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Nghệ thuật kiến trúc và điêu khắc Đông Nam Á thời kì cổ - trung đại có đặc điểm nổi bật là gắn bó mật thiết, hài hòa với nhau (các bức phù điêu, tượng tròn là bộ phận cấu thành và tôn vinh kiến trúc tôn giáo), chịu ảnh hưởng sâu sắc của tôn giáo, đạt trình độ nghệ thuật cao và thống nhất trong đa dạng. Do đó, nhận định 'kiến trúc và điêu khắc độc lập với nhau' là sai sự thật lịch sử. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Nghệ thuật kiến trúc và điêu khắc Đông Nam Á thời kì cổ - trung đại có đặc điểm nổi bật là gắn bó mật thiết, hài hòa với nhau (các bức phù điêu, tượng tròn là bộ phận cấu thành và tôn vinh kiến trúc tôn giáo), chịu ảnh hưởng sâu sắc của tôn giáo, đạt trình độ nghệ thuật cao và thống nhất trong đa dạng. Do đó, nhận định 'kiến trúc và điêu khắc độc lập với nhau' là sai sự thật lịch sử. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai (phản ánh đúng đặc điểm). Kiến trúc và điêu khắc Đông Nam Á thời cổ - trung đại chịu ảnh hưởng rất sâu sắc của các tôn giáo như Phật giáo, Hin-đu giáo, Hồi giáo.",
+          "B": "Đúng (không phản ánh đúng đặc điểm). Ở Đông Nam Á thời cổ - trung đại, nghệ thuật điêu khắc (tượng thần, tượng Phật, phù điêu chạm nổi) luôn gắn bó hữu cơ, hài hòa không tách rời với công trình kiến trúc đền, chùa, tháp chứ không hề độc lập với nhau.",
+          "C": "Sai (phản ánh đúng đặc điểm). Nghệ thuật khu vực vừa có nét tương đồng chung (thống nhất) vừa mang bản sắc riêng của từng dân tộc (đa dạng).",
+          "D": "Sai (phản ánh đúng đặc điểm). Các kiệt tác như Ăng-co Vát, Bô-rô-bu-đua, Mỹ Sơn chứng tỏ trình độ kĩ thuật - mĩ thuật rất cao và độc đáo."
+        },
+        "visual_summary_md": "**Đặc điểm Kiến trúc - Điêu khắc Đông Nam Á cổ - trung đại:**\n- Đậm tính tôn giáo (Phật giáo, Hin-đu giáo, Hồi giáo)\n- **Điêu khắc gắn bó hữu cơ với kiến trúc** (loại bỏ ý *độc lập với nhau*)\n- Đạt trình độ cao, độc đáo, thống nhất trong đa dạng",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, Bộ Kết nối tri thức với cuộc sống, tr. 57 (Tư liệu chuẩn #30)",
+            "verbatim_quote": "Trên nền tảng văn hóa bản địa, cư dân các quốc gia Đông Nam Á tiếp thu có chọn lọc những thành tựu từ bên ngoài, để sáng tạo nên một nền nghệ thuật kiến trúc và điêu khắc đặc sắc, mang đậm bản sắc của riêng mình. Kiến trúc và điêu khắc Đông Nam Á đạt đến đỉnh cao rực rỡ với nhiều công trình đặc sắc, tiêu biểu là: quần thể kiến trúc đền Bô – rô – bu – đua (In – đô – nê – xi – a), Ăng – co Vát và Ăng – co Thom (Cam – pu – chia), chùa Phật Ngọc (Thái Lan), chùa Vàng (Mi – an – ma), khu đền tháp Mĩ Sơn (Việt Nam).",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ sách GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 5",
+            "verbatim_quote": "Văn học dân gian phong phú kết hợp văn học viết (sử thi Riêm Kê của Cam-pu-chia, Ra-ma-kiên của Thái Lan hóa thân từ Ra-ma-ya-na; Truyện Kiều của Việt Nam). Kiến trúc & Điêu khắc: Kết hợp dòng kiến trúc tôn giáo (Phật giáo: đền Bô-rô-bu-đua ở In-đô-nê-xi-a, chùa Phật Ngọc ở Thái Lan, chùa Vàng Shwedagon ở Mi-an-ma, Thạt Luổng ở Lào, chùa Một Cột ở Việt Nam; Ấn Độ giáo/Hindu giáo: quần thể Ăng-co Vát, Ăng-co Thom ở Cam-pu-chia, khu đền tháp Mỹ Sơn ở Việt Nam...).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "0dff44240dcf4dfb7d951e4e9caab77b9c6a1e2305a5f09992810dbf77262b87",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Chịu ảnh hưởng sâu sắc của tôn giáo",
+          "kiến trúc và điêu khắc độc lập với nhau",
+          "Có tính thống nhất trong đa dạng",
+          "Đạt trình độ cao và mang tính độc đáo"
+        ]
+      },
+      {
+        "question_id": "ex_329f87ea09_q0020",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 20,
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Người Việt đã sáng tạo ra chữ Nôm trên cơ sở tiếp thu chữ Hán của quốc gia nào sau đây ?",
+        "stem": "Người Việt đã sáng tạo ra chữ Nôm trên cơ sở tiếp thu chữ Hán của quốc gia nào sau đây ?",
+        "options": [
+          "Nhật Bản",
+          "Ai Cập",
+          "Ấn Độ",
+          "Trung Quốc"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Nhật Bản"
+          },
+          {
+            "key": "B",
+            "text": "Ai Cập"
+          },
+          {
+            "key": "C",
+            "text": "Ấn Độ"
+          },
+          {
+            "key": "D",
+            "text": "Trung Quốc"
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Khác với phần lớn các quốc gia Đông Nam Á lục địa và hải đảo tiếp nhận hệ chữ Phạn – Pa-li từ Ấn Độ, Việt Nam do vị trí địa lí tiếp giáp phía Bắc và bối cảnh lịch sử giao tiếp lâu dài nên tiếp nhận chữ Hán của Trung Quốc từ đầu Công nguyên, rồi cải biến sáng tạo thành chữ Nôm để ghi âm tiếng Việt. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Khác với phần lớn các quốc gia Đông Nam Á lục địa và hải đảo tiếp nhận hệ chữ Phạn – Pa-li từ Ấn Độ, Việt Nam do vị trí địa lí tiếp giáp phía Bắc và bối cảnh lịch sử giao tiếp lâu dài nên tiếp nhận chữ Hán của Trung Quốc từ đầu Công nguyên, rồi cải biến sáng tạo thành chữ Nôm để ghi âm tiếng Việt. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai vì Nhật Bản không phải là quê hương sáng tạo ra chữ Hán.",
+          "B": "Sai vì Ai Cập cổ đại sử dụng chữ tượng hình viết trên giấy Pa-pi-rút, không liên quan đến chữ Hán – Nôm.",
+          "C": "Sai vì Ấn Độ là quê hương của chữ Bra-mi, chữ Phạn, chữ Pa-li (cơ sở của chữ Chăm, Khơ-me, Thái cổ), không phải chữ Hán.",
+          "D": "Đúng vì chữ Hán là hệ thống văn tự của văn minh Trung Quốc; người Việt đã tiếp thu chữ Hán từ Trung Quốc để sáng tạo nên chữ Nôm."
+        },
+        "visual_summary_md": "Chữ Hán (Trung Quốc) -> Du nhập vào Việt Nam từ đầu Công nguyên -> Người Việt cải biến, sáng tạo thành Chữ Nôm",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Sách giáo khoa Lịch sử 10, Bộ Chân trời sáng tạo, tr. 60 (Tư liệu chuẩn #28)",
+            "verbatim_quote": "Các nước Đông Nam Á tiếp nhận nhiều chữ viết từ bên ngoài và sáng tạo thành chữ viết của mình: Việt Nam tiếp nhận chữ Hán (Trung Quốc) từ đầu Công nguyên để tạo thành chữ Nôm",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "f9f8e9f412171be696a411f7e29ca099b2cca32c93f2faff9dc402dd85ae2235",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Nhật Bản",
+          "Ai Cập",
+          "Ấn Độ",
+          "Trung Quốc"
+        ]
+      },
+      {
+        "question_id": "ex_329f87ea09_q0021",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 21,
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây phản ánh đúng đặc điểm về chữ viết ở khu vực Đông Nam Á thời kì cổ - trung đại?",
+        "stem": "Nội dung nào sau đây phản ánh đúng đặc điểm về chữ viết ở khu vực Đông Nam Á thời kì cổ - trung đại?",
+        "options": [
+          "Chịu ảnh hưởng của chữ viết từ bên ngoài",
+          "Ra đời sớm, trước khi xuất hiện Nhà nước",
+          "Có sự đa dạng nhưng thiếu tính thống nhất",
+          "Ra đời cùng quá trình du nhập tôn giáo"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Chịu ảnh hưởng của chữ viết từ bên ngoài"
+          },
+          {
+            "key": "B",
+            "text": "Ra đời sớm, trước khi xuất hiện Nhà nước"
+          },
+          {
+            "key": "C",
+            "text": "Có sự đa dạng nhưng thiếu tính thống nhất"
+          },
+          {
+            "key": "D",
+            "text": "Ra đời cùng quá trình du nhập tôn giáo"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Điểm nổi bật về chữ viết của văn minh Đông Nam Á thời cổ - trung đại là sự tiếp nhận linh hoạt các hệ thống chữ viết từ bên ngoài (chữ Phạn, chữ Pa-li của Ấn Độ; chữ Hán của Trung Quốc; chữ Ả Rập; và từ thế kỉ XVI là chữ La-tinh phương Tây), trên cơ sở đó cư dân bản địa cải biên, sáng tạo thành chữ viết riêng phù hợp với ngôn ngữ dân tộc mình (chữ Chăm cổ, Khơ-me cổ, Thái cổ, chữ Nôm...). Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Điểm nổi bật về chữ viết của văn minh Đông Nam Á thời cổ - trung đại là sự tiếp nhận linh hoạt các hệ thống chữ viết từ bên ngoài (chữ Phạn, chữ Pa-li của Ấn Độ; chữ Hán của Trung Quốc; chữ Ả Rập; và từ thế kỉ XVI là chữ La-tinh phương Tây), trên cơ sở đó cư dân bản địa cải biên, sáng tạo thành chữ viết riêng phù hợp với ngôn ngữ dân tộc mình (chữ Chăm cổ, Khơ-me cổ, Thái cổ, chữ Nôm...). Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng vì hầu hết hệ thống chữ viết cổ - trung đại ở Đông Nam Á đều hình thành trên cơ sở tiếp nhận và chịu ảnh hưởng của các hệ chữ viết lớn từ bên ngoài (Ấn Độ, Trung Quốc, Ả Rập, phương Tây) rồi sáng tạo thành chữ riêng.",
+          "B": "Sai vì chữ viết ở Đông Nam Á xuất hiện gắn liền hoặc sau khi các nhà nước cổ đại hình thành chứ không ra đời trước khi xuất hiện nhà nước.",
+          "C": "Sai ở nhận định 'thiếu tính thống nhất', bởi tuy đa dạng về hình thái nhưng các hệ chữ Đông Nam Á vẫn thống nhất ở quy luật tiếp biến văn tự ngoại sinh để ghi ngôn ngữ bản địa.",
+          "D": "Sai vì chữ Hán truyền vào Việt Nam chủ yếu gắn với quá trình cai trị thời Bắc thuộc và giao lưu hành chính – văn hóa chứ không đơn thuần đi cùng du nhập tôn giáo như mọi trường hợp."
+        },
+        "visual_summary_md": "Chữ viết ngoại sinh (Phạn/Pa-li Ấn Độ, Hán Trung Quốc, Ả Rập, La-tinh) -> Cư dân Đông Nam Á tiếp nhận & cải biên sáng tạo -> Hệ thống chữ viết riêng từng dân tộc",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Sách giáo khoa Lịch sử 10, Bộ Chân trời sáng tạo, tr. 60 (Tư liệu chuẩn #28)",
+            "verbatim_quote": "Các nước Đông Nam Á tiếp nhận nhiều chữ viết từ bên ngoài và sáng tạo thành chữ viết của mình: Việt Nam tiếp nhận chữ Hán (Trung Quốc) từ đầu Công nguyên để tạo thành chữ Nôm; chữ Phạn, chữ Pa – li (Ấn Độ) du nhập vào các nước Đông Nam Á từ thế kỉ III – IV, là cơ sở để hình thành chữ Chămpa cổ, chữ Thái cổ, chữ Khơme cổ",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "a1e6a9d0f1b9c577668ea43671f8dcf74d26532ecdf3542a4331e9fd2568839e",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Chịu ảnh hưởng của chữ viết từ bên ngoài",
+          "Ra đời sớm, trước khi xuất hiện Nhà nước",
+          "Có sự đa dạng nhưng thiếu tính thống nhất",
+          "Ra đời cùng quá trình du nhập tôn giáo"
+        ]
+      },
+      {
+        "question_id": "ex_329f87ea09_q0013",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 13,
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "“Cư dân Đông Nam Á thờ các con vật gần gũi với cuộc sống của xã hội nông nghiệp như trâu, cóc, chim, rắn…”. Thông tin trên phản ánh tín ngưỡng nào sau đây của cư dân Đông Nam Á?",
+        "stem": "“Cư dân Đông Nam Á thờ các con vật gần gũi với cuộc sống của xã hội nông nghiệp như trâu, cóc, chim, rắn…”. Thông tin trên phản ánh tín ngưỡng nào sau đây của cư dân Đông Nam Á?",
+        "options": [
+          "Tín ngưỡng thờ cúng tổ tiên",
+          "Tín ngưỡng phồn thực",
+          "Tín ngưỡng tờ thần tự nhiên",
+          "Tín ngưỡng thờ thần động vật"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Tín ngưỡng thờ cúng tổ tiên"
+          },
+          {
+            "key": "B",
+            "text": "Tín ngưỡng phồn thực"
+          },
+          {
+            "key": "C",
+            "text": "Tín ngưỡng tờ thần tự nhiên"
+          },
+          {
+            "key": "D",
+            "text": "Tín ngưỡng thờ thần động vật"
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Trong hệ thống tín ngưỡng sùng bái vạn vật của xã hội nông nghiệp lúa nước Đông Nam Á, cư dân bản địa đặc biệt coi trọng và thần thánh hóa những loài động vật gần gũi với đời sống canh tác sông nước như trâu (gắn với nghề cày), cóc (gắn với tục cầu mưa), chim Lạc, rắn thần Na-ga... Thông tin trích dẫn trong đề bài phản ánh trực tiếp hình thức tín ngưỡng thờ thần động vật. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Trong hệ thống tín ngưỡng sùng bái vạn vật của xã hội nông nghiệp lúa nước Đông Nam Á, cư dân bản địa đặc biệt coi trọng và thần thánh hóa những loài động vật gần gũi với đời sống canh tác sông nước như trâu (gắn với nghề cày), cóc (gắn với tục cầu mưa), chim Lạc, rắn thần Na-ga... Thông tin trích dẫn trong đề bài phản ánh trực tiếp hình thức tín ngưỡng thờ thần động vật. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai vì thờ cúng tổ tiên hướng về ông bà, cha mẹ và các bậc tiền nhân có công với gia đình, làng nước.",
+          "B": "Sai vì tín ngưỡng phồn thực tôn thờ các biểu tượng sinh sôi nảy nở của con người và vạn vật (như tượng linga – yoni, trò lễ hội cầu sinh thực).",
+          "C": "Sai vì trong phân loại cụ thể của đề, thờ các hiện tượng và lực lượng tự nhiên vô sinh/mùa màng như Mặt Trời, Sông, Núi, Mưa, Lúa thuộc nhóm thờ thần tự nhiên, còn trâu, cóc, chim, rắn được tách riêng thành tục thờ động vật.",
+          "D": "Đúng vì việc suy tôn, thờ phụng các con vật gắn bó mật thiết với cư dân lúa nước như trâu (sức kéo), cóc (báo hiệu mưa), chim, rắn nước... phản ánh trực tiếp tín ngưỡng thờ thần động vật (sùng bái động vật)."
+        },
+        "visual_summary_md": "Xã hội nông nghiệp sông nước Đông Nam Á -> Gắn bó với trâu (cày kéo), cóc (gọi mưa), chim, rắn -> Hình thành Tín ngưỡng thờ thần động vật",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề bài & Sách giáo khoa Lịch sử 10, Bộ Kết nối tri thức với cuộc sống — Bài Văn minh Đông Nam Á thời cổ - trung đại",
+            "verbatim_quote": "Cư dân Đông Nam Á thờ các con vật gần gũi với cuộc sống của xã hội nông nghiệp như trâu, cóc, chim, rắn...",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "3864dd603e49ba6afa7d9294d9f18a4b23d1353eaeec5c13886216ba97abfb91",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Tín ngưỡng thờ cúng tổ tiên",
+          "Tín ngưỡng phồn thực",
+          "Tín ngưỡng tờ thần tự nhiên",
+          "Tín ngưỡng thờ thần động vật"
+        ]
+      },
+      {
+        "question_id": "ex_329f87ea09_q0029",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 29,
+        "topic": "Chủ đề 5: Văn minh Đông Nam Á thời cổ - trung đại",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Điền vào chỗ trống để hoàn thành câu dưới đây: “Khu đền Ăng-co Vát và Ăng-co Thom ở Cam-pu-chia, Thạt Luổng ở Lào, tháp Chàm ở Việt Nam vừa mang dáng dấp kiến trúc của ..............., vừa có nét độc đáo riêng của nền văn hoá dân tộc, là những di tích lịch sử - văn hoá nổi tiếng thế giới”.",
+        "stem": "Điền vào chỗ trống để hoàn thành câu dưới đây: “Khu đền Ăng-co Vát và Ăng-co Thom ở Cam-pu-chia, Thạt Luổng ở Lào, tháp Chàm ở Việt Nam vừa mang dáng dấp kiến trúc của ..............., vừa có nét độc đáo riêng của nền văn hoá dân tộc, là những di tích lịch sử - văn hoá nổi tiếng thế giới”.",
+        "options": [
+          "Trung Quốc",
+          "Thái Lan",
+          "Ấn Độ",
+          "In-đô-nê-xi-a"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Trung Quốc"
+          },
+          {
+            "key": "B",
+            "text": "Thái Lan"
+          },
+          {
+            "key": "C",
+            "text": "Ấn Độ"
+          },
+          {
+            "key": "D",
+            "text": "In-đô-nê-xi-a"
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Từ những thế kỉ đầu Công nguyên, văn minh Ấn Độ (đặc biệt là Phật giáo và Hin-đu giáo) đã lan tỏa hòa bình sang Đông Nam Á. Do đó, các quần thể kiến trúc như Ăng-co Vát và Ăng-co Thom (Cam-pu-chia), Thạt Luổng (Lào), tháp Chàm (Việt Nam) vừa mang dáng dấp kiến trúc tôn giáo của Ấn Độ, vừa thể hiện đậm nét sự sáng tạo độc đáo của cư dân bản địa. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Từ những thế kỉ đầu Công nguyên, văn minh Ấn Độ (đặc biệt là Phật giáo và Hin-đu giáo) đã lan tỏa hòa bình sang Đông Nam Á. Do đó, các quần thể kiến trúc như Ăng-co Vát và Ăng-co Thom (Cam-pu-chia), Thạt Luổng (Lào), tháp Chàm (Việt Nam) vừa mang dáng dấp kiến trúc tôn giáo của Ấn Độ, vừa thể hiện đậm nét sự sáng tạo độc đáo của cư dân bản địa. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. Kiến trúc Trung Quốc chủ yếu ảnh hưởng mạnh đến kiến trúc cung đình, đền chùa ở Việt Nam, không phải hình mẫu trực tiếp của hệ thống đền núi Ăng-co, Thạt Luổng và tháp Chàm.",
+          "B": "Sai. Thái Lan là quốc gia thuộc khu vực Đông Nam Á cùng tiếp thu ảnh hưởng văn hóa Ấn Độ, không phải trung tâm phát nguyên dáng dấp kiến trúc của Ăng-co hay tháp Chàm.",
+          "C": "Đúng. Các công trình Ăng-co Vát, Ăng-co Thom (Cam-pu-chia), Thạt Luổng (Lào), tháp Chàm (Việt Nam) đều tiếp thu dáng dấp kiến trúc tôn giáo (Hin-đu giáo và Phật giáo) của Ấn Độ kết hợp hài hòa với bản sắc văn hóa dân tộc bản địa.",
+          "D": "Sai. In-đô-nê-xi-a là một quốc gia trong khu vực Đông Nam Á, không phải nền văn minh bên ngoài truyền bá kiểu kiến trúc đền tháp nói trên."
+        },
+        "visual_summary_md": "**Kiến trúc tôn giáo Ấn Độ (Hin-đu giáo, Phật giáo)** + **Sáng tạo văn hóa bản địa** → **Ăng-co Vát, Ăng-co Thom, Thạt Luổng, Tháp Chàm**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, Bộ Kết nối tri thức với cuộc sống, tr. 57 (Tư liệu chuẩn #30)",
+            "verbatim_quote": "Trên nền tảng văn hóa bản địa, cư dân các quốc gia Đông Nam Á tiếp thu có chọn lọc những thành tựu từ bên ngoài, để sáng tạo nên một nền nghệ thuật kiến trúc và điêu khắc đặc sắc, mang đậm bản sắc của riêng mình. Kiến trúc và điêu khắc Đông Nam Á đạt đến đỉnh cao rực rỡ với nhiều công trình đặc sắc, tiêu biểu là: quần thể kiến trúc đền Bô – rô – bu – đua (In – đô – nê – xi – a), Ăng – co Vát và Ăng – co Thom (Cam – pu – chia), chùa Phật Ngọc (Thái Lan), chùa Vàng (Mi – an – ma), khu đền tháp Mĩ Sơn (Việt Nam).",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ sách GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 5",
+            "verbatim_quote": "Văn học dân gian phong phú kết hợp văn học viết (sử thi Riêm Kê của Cam-pu-chia, Ra-ma-kiên của Thái Lan hóa thân từ Ra-ma-ya-na; Truyện Kiều của Việt Nam). Kiến trúc & Điêu khắc: Kết hợp dòng kiến trúc tôn giáo (Phật giáo: đền Bô-rô-bu-đua ở In-đô-nê-xi-a, chùa Phật Ngọc ở Thái Lan, chùa Vàng Shwedagon ở Mi-an-ma, Thạt Luổng ở Lào, chùa Một Cột ở Việt Nam; Ấn Độ giáo/Hindu giáo: quần thể Ăng-co Vát, Ăng-co Thom ở Cam-pu-chia, khu đền tháp Mỹ Sơn ở Việt Nam...).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "a340eb53d31331c8c9b39405fc145b99d7c58e37140dcaaac23cda91d546ed94",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Trung Quốc",
+          "Thái Lan",
+          "Ấn Độ",
+          "In-đô-nê-xi-a"
+        ]
+      },
+      {
+        "question_id": "ex_329f87ea09_q0001",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 1,
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Từ thế kỉ VII đến cuối thế kỉ XV là giai đoạn văn minh Đông Nam Á",
+        "stem": "Từ thế kỉ VII đến cuối thế kỉ XV là giai đoạn văn minh Đông Nam Á",
+        "options": [
+          "bước đầu hình thành.",
+          "bước đầu phát triển.",
+          "phát triển rực rỡ.",
+          "tiếp tục phát triển."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "bước đầu hình thành."
+          },
+          {
+            "key": "B",
+            "text": "bước đầu phát triển."
+          },
+          {
+            "key": "C",
+            "text": "phát triển rực rỡ."
+          },
+          {
+            "key": "D",
+            "text": "tiếp tục phát triển."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Theo phân kì lịch sử trong chương trình Lịch sử 10, tiến trình phát triển của văn minh Đông Nam Á thời cổ - trung đại trải qua ba giai đoạn chính: (1) Từ trước/đầu Công nguyên đến thế kỉ VII: hình thành và bước đầu phát triển; (2) Từ thế kỉ VII đến cuối thế kỉ XV: phát triển rực rỡ (tiêu biểu là Ăng-co, Đại Việt, Pa-gan, Xri Vi-giay-a, Ma-gia-pa-hít, A-út-thay-a, Lan Xang); (3) Từ thế kỉ XVI đến thế kỉ XIX: bước vào thời kì suy thoái của chế độ phong kiến và tiếp nhận yếu tố văn minh phương Tây. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Theo phân kì lịch sử trong chương trình Lịch sử 10, tiến trình phát triển của văn minh Đông Nam Á thời cổ - trung đại trải qua ba giai đoạn chính: (1) Từ trước/đầu Công nguyên đến thế kỉ VII: hình thành và bước đầu phát triển; (2) Từ thế kỉ VII đến cuối thế kỉ XV: phát triển rực rỡ (tiêu biểu là Ăng-co, Đại Việt, Pa-gan, Xri Vi-giay-a, Ma-gia-pa-hít, A-út-thay-a, Lan Xang); (3) Từ thế kỉ XVI đến thế kỉ XIX: bước vào thời kì suy thoái của chế độ phong kiến và tiếp nhận yếu tố văn minh phương Tây. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai vì bước đầu hình thành gắn với giai đoạn từ những thế kỉ trước Công nguyên / đầu Công nguyên đến thế kỉ VII.",
+          "B": "Sai vì 'hình thành và bước đầu phát triển' là đặc trưng của giai đoạn đầu Công nguyên đến thế kỉ VII với các quốc gia sơ kì như Phù Nam, Chăm-pa, Ta-ru-ma.",
+          "C": "Đúng vì từ thế kỉ VII đến cuối thế kỉ XV là giai đoạn văn minh Đông Nam Á phát triển rực rỡ (thịnh đạt) gắn với sự cường thịnh của các quốc gia phong kiến dân tộc.",
+          "D": "Sai vì từ thế kỉ XVI đến thế kỉ XIX mới là giai đoạn chế độ phong kiến suy thoái, khủng hoảng nhưng văn minh tiếp tục phát triển với những chuyển biến mới do tiếp xúc phương Tây."
+        },
+        "visual_summary_md": "Đầu CN - TK VII: Hình thành & bước đầu phát triển -> TK VII - cuối TK XV: Phát triển rực rỡ (cực thịnh) -> TK XVI - TK XIX: Phong kiến suy thoái & du nhập văn hóa phương Tây",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ sách GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 5",
+            "verbatim_quote": "Từ thế kỉ VII đến cuối thế kỉ XV (đặc biệt thế kỉ X - XV): Giai đoạn phát triển rực rỡ (cực thịnh) của các quốc gia phong kiến thống nhất, hùng mạnh (Đại Việt, Ăng-co ở Cam-pu-chia, Pa-gan ở Mi-an-ma, Xri Vi-giay-a và Ma-gia-pa-hít ở In-đô-nê-xi-a, Xu-khô-thay và A-út-thay-a ở Thái Lan, Lan Xang ở Lào...).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "164d393c1d460d03bd58d50a3899ea2853e1da3e04ede75151db8450224e50d2",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "bước đầu hình thành.",
+          "bước đầu phát triển.",
+          "phát triển rực rỡ.",
+          "tiếp tục phát triển."
+        ]
+      },
+      {
+        "question_id": "ex_329f87ea09_q0005",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 5,
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "van_dung",
+        "shared_context": "",
+        "q": "Văn minh Đông Nam Á giai đoạn đầu Công nguyên đến đến thế kỉ VII có điểm tương đồng nào sau đây so với văn minh Đông Nam Á giai đoạn thế kỉ VII đến thế kỉ XV?",
+        "stem": "Văn minh Đông Nam Á giai đoạn đầu Công nguyên đến đến thế kỉ VII có điểm tương đồng nào sau đây so với văn minh Đông Nam Á giai đoạn thế kỉ VII đến thế kỉ XV?",
+        "options": [
+          "Có sự xâm nhập và lan tỏa của Hồi giáo",
+          "Có sự xâm nhập và lan tỏa của Thiên chúa giáo",
+          "Chịu ảnh hưởng sâu sắc của văn minh Ấn Độ",
+          "Chịu ảnh hưởng sâu sắc của văn minh phương Tây"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Có sự xâm nhập và lan tỏa của Hồi giáo"
+          },
+          {
+            "key": "B",
+            "text": "Có sự xâm nhập và lan tỏa của Thiên chúa giáo"
+          },
+          {
+            "key": "C",
+            "text": "Chịu ảnh hưởng sâu sắc của văn minh Ấn Độ"
+          },
+          {
+            "key": "D",
+            "text": "Chịu ảnh hưởng sâu sắc của văn minh phương Tây"
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "So sánh hai chặng đường đầu của văn minh Đông Nam Á (đầu Công nguyên – thế kỉ VII và thế kỉ VII – thế kỉ XV), điểm tương đồng nổi bật là cả hai giai đoạn đều diễn ra quá trình giao lưu, tiếp thu sâu sắc những thành tựu của văn minh Ấn Độ (Phật giáo, Ấn Độ giáo, chữ Phạn – Pa-li, sử thi, nghệ thuật đền tháp) và văn minh Trung Hoa trên nền tảng văn hóa bản địa. Còn Hồi giáo chỉ truyền vào ở giai đoạn sau và văn minh phương Tây đến từ thế kỉ XVI. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "So sánh hai chặng đường đầu của văn minh Đông Nam Á (đầu Công nguyên – thế kỉ VII và thế kỉ VII – thế kỉ XV), điểm tương đồng nổi bật là cả hai giai đoạn đều diễn ra quá trình giao lưu, tiếp thu sâu sắc những thành tựu của văn minh Ấn Độ (Phật giáo, Ấn Độ giáo, chữ Phạn – Pa-li, sử thi, nghệ thuật đền tháp) và văn minh Trung Hoa trên nền tảng văn hóa bản địa. Còn Hồi giáo chỉ truyền vào ở giai đoạn sau và văn minh phương Tây đến từ thế kỉ XVI. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai vì Hồi giáo mới ra đời vào thế kỉ VII ở Ả Rập và chỉ du nhập mạnh vào Đông Nam Á từ khoảng thế kỉ XII – XIII (thuộc giai đoạn hai, không có ở giai đoạn đầu CN – thế kỉ VII).",
+          "B": "Sai vì Thiên Chúa giáo mới bắt đầu du nhập vào Đông Nam Á từ thế kỉ XVI (giai đoạn thứ ba).",
+          "C": "Đúng vì xuyên suốt cả hai giai đoạn (đầu Công nguyên – thế kỉ VII và thế kỉ VII – thế kỉ XV), văn minh Đông Nam Á đều chịu ảnh hưởng sâu sắc, toàn diện từ văn minh Ấn Độ về tôn giáo, chữ viết, văn học, kiến trúc.",
+          "D": "Sai vì văn minh phương Tây chỉ bắt đầu ảnh hưởng tới Đông Nam Á từ thế kỉ XVI trở đi."
+        },
+        "visual_summary_md": "| Giai đoạn | Điểm tương đồng nổi bật |\n|---|---|\n| Đầu CN -> Thế kỉ VII | Đều chịu ảnh hưởng sâu sắc của văn minh Ấn Độ (và Trung Hoa) trên nền văn hóa bản địa |\n| Thế kỉ VII -> Thế kỉ XV | Tiếp thu chọn lọc văn minh Ấn Độ - Trung Hoa để định hình bản sắc dân tộc rực rỡ |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ sách GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 5",
+            "verbatim_quote": "1. Từ trước Công nguyên / đầu Công nguyên đến thế kỉ VII: Chịu ảnh hưởng mạnh của văn minh Ấn Độ và Trung Hoa. 2. Từ thế kỉ VII đến cuối thế kỉ XV: văn hóa dân tộc định hình bản sắc rõ nét trên cơ sở tiếp thu có chọn lọc Ấn Độ - Trung Hoa.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "908fd1ed1af7a98862148ee78dc52f23319dc65b30799e4a43da006f9276b3e0",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Có sự xâm nhập và lan tỏa của Hồi giáo",
+          "Có sự xâm nhập và lan tỏa của Thiên chúa giáo",
+          "Chịu ảnh hưởng sâu sắc của văn minh Ấn Độ",
+          "Chịu ảnh hưởng sâu sắc của văn minh phương Tây"
+        ]
+      },
+      {
+        "question_id": "ex_329f87ea09_q0034",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 34,
+        "topic": "Chủ đề 5: Văn minh Đông Nam Á thời cổ - trung đại",
+        "difficulty": "van_dung",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây là điểm tương đồng giữa văn minh Đông Nam Á thời kì cổ - trung đại với văn minh phương Tây thời kì cổ đại?",
+        "stem": "Nội dung nào sau đây là điểm tương đồng giữa văn minh Đông Nam Á thời kì cổ - trung đại với văn minh phương Tây thời kì cổ đại?",
+        "options": [
+          "Cùng theo một tôn giáo, tín ngưỡng",
+          "Có thành tựu phong phú, đa dạng",
+          "Có kinh tế nông nghiệp là chủ đạo",
+          "Cùng sử dụng chung một ngôn ngữ"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Cùng theo một tôn giáo, tín ngưỡng"
+          },
+          {
+            "key": "B",
+            "text": "Có thành tựu phong phú, đa dạng"
+          },
+          {
+            "key": "C",
+            "text": "Có kinh tế nông nghiệp là chủ đạo"
+          },
+          {
+            "key": "D",
+            "text": "Cùng sử dụng chung một ngôn ngữ"
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Giữa văn minh Đông Nam Á thời cổ - trung đại và văn minh phương Tây (Hy Lạp - La Mã) thời cổ đại có sự khác biệt lớn về cơ sở kinh tế (nông nghiệp lúa nước so với thủ công nghiệp - thương nghiệp biển), ngôn ngữ và tôn giáo. Điểm tương đồng khái quát giữa hai nền văn minh là đều sáng tạo nên hệ thống thành tựu vô cùng phong phú, đa dạng (chữ viết, văn học, kiến trúc, điêu khắc, tín ngưỡng - tôn giáo...), để lại nhiều di sản giá trị cho nhân loại. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Giữa văn minh Đông Nam Á thời cổ - trung đại và văn minh phương Tây (Hy Lạp - La Mã) thời cổ đại có sự khác biệt lớn về cơ sở kinh tế (nông nghiệp lúa nước so với thủ công nghiệp - thương nghiệp biển), ngôn ngữ và tôn giáo. Điểm tương đồng khái quát giữa hai nền văn minh là đều sáng tạo nên hệ thống thành tựu vô cùng phong phú, đa dạng (chữ viết, văn học, kiến trúc, điêu khắc, tín ngưỡng - tôn giáo...), để lại nhiều di sản giá trị cho nhân loại. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Đông Nam Á đa dạng về tín ngưỡng bản địa và tiếp thu Phật giáo, Hin-đu giáo, Hồi giáo, Nho giáo; còn phương Tây cổ đại theo đa thần giáo Hy Lạp - La Mã và sau đó là Cơ Đốc giáo.",
+          "B": "Đúng. Cả văn minh Đông Nam Á thời cổ - trung đại và văn minh phương Tây (Hy Lạp - La Mã) thời cổ đại đều đạt được những thành tựu phong phú, đa dạng trên nhiều lĩnh vực, đóng góp to lớn vào kho tàng văn minh nhân loại.",
+          "C": "Sai. Kinh tế nông nghiệp trồng lúa nước là chủ đạo ở Đông Nam Á, trong khi văn minh Hy Lạp - La Mã cổ đại lấy thủ công nghiệp và thương mại hàng hải làm nền tảng chủ đạo.",
+          "D": "Sai. Cư dân Đông Nam Á thuộc nhiều ngữ hệ (Nam Á, Nam Đảo, Thái - Ka-đai...) với nhiều chữ viết khác nhau, còn phương Tây cổ đại chủ yếu sử dụng tiếng Hy Lạp và tiếng La-tinh."
+        },
+        "visual_summary_md": "| Tiêu chí | Văn minh Đông Nam Á cổ - trung đại | Văn minh phương Tây cổ đại |\n|---|---|---|\n| **Khác biệt** | Nông nghiệp lúa nước; đa ngữ hệ & đa tôn giáo | Thủ công nghiệp & thương mại biển; chữ Hy Lạp - La-tinh |\n| **Tương đồng** | **Đều có thành tựu văn minh phong phú, đa dạng, giàu giá trị lịch sử** | **Đều có thành tựu văn minh phong phú, đa dạng, giàu giá trị lịch sử** |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, Bộ Chân trời sáng tạo, tr. 17 (Tư liệu chuẩn #16)",
+            "verbatim_quote": "Văn minh phương Tây ở khu vực Địa Trung Hải ra đời muộn hơn, đầu tiên ở Hi Lạp và sau đó ở La Mã. Nền văn minh Hi Lạp – La Mã cổ đại đạt được nhiều thành tựu to lớn, tiếp tục phát triển ở thời Phục hưng, tạo nền tảng cho văn minh châu Âu sau này.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, Bộ Kết nối tri thức với cuộc sống, tr. 57 (Tư liệu chuẩn #30)",
+            "verbatim_quote": "Trên nền tảng văn hóa bản địa, cư dân các quốc gia Đông Nam Á tiếp thu có chọn lọc những thành tựu từ bên ngoài, để sáng tạo nên một nền nghệ thuật kiến trúc và điêu khắc đặc sắc, mang đậm bản sắc của riêng mình. Kiến trúc và điêu khắc Đông Nam Á đạt đến đỉnh cao rực rỡ với nhiều công trình đặc sắc, tiêu biểu là: quần thể kiến trúc đền Bô – rô – bu – đua (In – đô – nê – xi – a), Ăng – co Vát và Ăng – co Thom (Cam – pu – chia), chùa Phật Ngọc (Thái Lan), chùa Vàng (Mi – an – ma), khu đền tháp Mĩ Sơn (Việt Nam).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "96af7eaf69aa140ab3bbf67b2b44e020387fbbd62864708280dc459b79fb7b1d",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Cùng theo một tôn giáo, tín ngưỡng",
+          "Có thành tựu phong phú, đa dạng",
+          "Có kinh tế nông nghiệp là chủ đạo",
+          "Cùng sử dụng chung một ngôn ngữ"
+        ]
+      },
+      {
+        "question_id": "ex_329f87ea09_q0018",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 18,
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Trên cơ sở tiếp thu một phần chữ Hán của Trung Quốc, người Việt đã sáng tạo ra chữ viết riêng của mình, có tên gọi là",
+        "stem": "Trên cơ sở tiếp thu một phần chữ Hán của Trung Quốc, người Việt đã sáng tạo ra chữ viết riêng của mình, có tên gọi là",
+        "options": [
+          "chữ Chăm cổ.",
+          "chữ Nôm.",
+          "Chữ Khơ-me cổ.",
+          "chữ Mã Lai cổ."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "chữ Chăm cổ."
+          },
+          {
+            "key": "B",
+            "text": "chữ Nôm."
+          },
+          {
+            "key": "C",
+            "text": "Chữ Khơ-me cổ."
+          },
+          {
+            "key": "D",
+            "text": "chữ Mã Lai cổ."
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Trong kỉ nguyên độc lập tự chủ, trên cơ sở vận dụng các bộ thủ và phương thức cấu tạo của chữ Hán (Trung Quốc), người Việt đã sáng tạo ra hệ thống chữ Nôm để trực tiếp ghi âm tiếng Việt, khẳng định ý thức tự chủ văn hóa và thúc đẩy dòng văn học chữ Nôm phát triển rực rỡ. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Trong kỉ nguyên độc lập tự chủ, trên cơ sở vận dụng các bộ thủ và phương thức cấu tạo của chữ Hán (Trung Quốc), người Việt đã sáng tạo ra hệ thống chữ Nôm để trực tiếp ghi âm tiếng Việt, khẳng định ý thức tự chủ văn hóa và thúc đẩy dòng văn học chữ Nôm phát triển rực rỡ. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai vì chữ Chăm cổ của người Chăm được sáng tạo trên cơ sở tiếp thu chữ Phạn (Sanskrit) của Ấn Độ.",
+          "B": "Đúng vì dựa trên đường nét và quy tắc cấu tạo của chữ Hán (Trung Quốc), người Việt đã sáng tạo ra chữ Nôm để ghi lại tiếng nói dân tộc mình.",
+          "C": "Sai vì chữ Khơ-me cổ của cư dân Cam-pu-chia được hình thành trên cơ sở chữ Phạn và chữ Pa-li của Ấn Độ.",
+          "D": "Sai vì chữ Mã Lai cổ tiếp thu hệ chữ Ấn Độ cổ (và về sau là chữ Jawi cải biên từ chữ Ả Rập), không bắt nguồn từ chữ Hán."
+        },
+        "visual_summary_md": "Tiếp thu chữ Hán (Trung Quốc) -> Người Việt vận dụng sáng tạo theo tiếng mẹ đẻ -> Hình thành Chữ Nôm (khẳng định bản sắc văn hóa dân tộc)",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Sách giáo khoa Lịch sử 10, Bộ Cánh diều, tr. 76 (Tư liệu chuẩn #42)",
+            "verbatim_quote": "Về chữ viết, trên cơ sở tiếp thu chữ Hán của người Trung Hoa, người Việt đã sáng tạo ra chữ Nôm để ghi lại tiếng nói của dân tộc.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Sách giáo khoa Lịch sử 10, Bộ Chân trời sáng tạo, tr. 60 (Tư liệu chuẩn #28)",
+            "verbatim_quote": "Việt Nam tiếp nhận chữ Hán (Trung Quốc) từ đầu Công nguyên để tạo thành chữ Nôm",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "9e25a55bc399a97315eeaa2de754e1d7ae5ae6d66acf3594cdae0b924bf5a098",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "chữ Chăm cổ.",
+          "chữ Nôm.",
+          "Chữ Khơ-me cổ.",
+          "chữ Mã Lai cổ."
+        ]
+      },
+      {
+        "question_id": "ex_329f87ea09_q0014",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 14,
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Tôn giáo nào sau đây có nguồn gốc từ Ấn Độ và được truyền bá mạnh mẽ vào khu vực Đông Nam Á?",
+        "stem": "Tôn giáo nào sau đây có nguồn gốc từ Ấn Độ và được truyền bá mạnh mẽ vào khu vực Đông Nam Á?",
+        "options": [
+          "Phật giáo",
+          "Đạo giáo",
+          "Hồi giáo",
+          "Thiên chúa giáo"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Phật giáo"
+          },
+          {
+            "key": "B",
+            "text": "Đạo giáo"
+          },
+          {
+            "key": "C",
+            "text": "Hồi giáo"
+          },
+          {
+            "key": "D",
+            "text": "Thiên chúa giáo"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Thông qua con đường giao thương hàng hải và hoạt động truyền giáo hòa bình của các tăng lữ, hai tôn giáo lớn khởi nguồn từ Ấn Độ là Phật giáo và Ấn Độ giáo (Bà La Môn giáo / Hin-đu giáo) đã sớm truyền bá mạnh mẽ vào khu vực Đông Nam Á ngay từ những thế kỉ đầu Công nguyên, để lại dấu ấn sâu đậm trong đời sống tâm linh và kiến trúc – điêu khắc của khu vực. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Thông qua con đường giao thương hàng hải và hoạt động truyền giáo hòa bình của các tăng lữ, hai tôn giáo lớn khởi nguồn từ Ấn Độ là Phật giáo và Ấn Độ giáo (Bà La Môn giáo / Hin-đu giáo) đã sớm truyền bá mạnh mẽ vào khu vực Đông Nam Á ngay từ những thế kỉ đầu Công nguyên, để lại dấu ấn sâu đậm trong đời sống tâm linh và kiến trúc – điêu khắc của khu vực. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng vì Phật giáo ra đời tại Ấn Độ vào thế kỉ VI TCN và được truyền bá hòa bình, sâu rộng vào các nước Đông Nam Á từ những thế kỉ đầu Công nguyên.",
+          "B": "Sai vì Đạo giáo có nguồn gốc từ Trung Quốc (ra đời cuối thế kỉ II), chủ yếu ảnh hưởng tới Việt Nam và cộng đồng người Hoa.",
+          "C": "Sai vì Hồi giáo có nguồn gốc từ bán đảo Ả Rập (Tây Á), du nhập vào Đông Nam Á từ khoảng thế kỉ XII – XIII.",
+          "D": "Sai vì Thiên Chúa giáo có nguồn gốc từ vùng Tây Á thuộc Đế quốc La Mã và được các giáo sĩ phương Tây truyền vào Đông Nam Á từ thế kỉ XVI."
+        },
+        "visual_summary_md": "Ấn Độ cổ đại (Quê hương Phật giáo & Ấn Độ giáo) -> Con đường buôn bán biển & truyền giáo hòa bình -> Truyền bá mạnh mẽ vào Đông Nam Á từ đầu Công nguyên",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ sách GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 3 & Chủ đề 5",
+            "verbatim_quote": "Văn minh Ấn Độ thời cổ - trung đại: Tôn giáo (quê hương của Bà La Môn giáo / Ấn Độ giáo (Hindu giáo) và Phật giáo do Thích Ca Mâu Ni sáng lập thế kỉ VI TCN)... Ảnh hưởng hòa bình, sâu rộng sang Đông Nam Á qua con đường buôn bán và truyền giáo.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "a922fae1158f7c8a5c8ab3e5c7ce8672b78efa7c27ce9dbf8a97b837829bb172",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Phật giáo",
+          "Đạo giáo",
+          "Hồi giáo",
+          "Thiên chúa giáo"
+        ]
+      },
+      {
+        "question_id": "ex_329f87ea09_q0017",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 17,
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây phản ánh đúng đặc điểm của các tôn giáo ở khu vực Đông Nam Á thời kì cổ - trung đại?",
+        "stem": "Nội dung nào sau đây phản ánh đúng đặc điểm của các tôn giáo ở khu vực Đông Nam Á thời kì cổ - trung đại?",
+        "options": [
+          "Các tôn giáo đều được du nhập trước khi tín ngưỡng bản địa hình thành.",
+          "Các tôn giáo đa dạng nhưng cùng tồn tại và phát triển một cách hòa hợp.",
+          "Hồi giáo được du nhập đầu tiên vào Đông Nam Á và nhanh chóng phát triển.",
+          "Quá trình du nhập của các tôn giáo không thông qua hoạt động thương mại."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Các tôn giáo đều được du nhập trước khi tín ngưỡng bản địa hình thành."
+          },
+          {
+            "key": "B",
+            "text": "Các tôn giáo đa dạng nhưng cùng tồn tại và phát triển một cách hòa hợp."
+          },
+          {
+            "key": "C",
+            "text": "Hồi giáo được du nhập đầu tiên vào Đông Nam Á và nhanh chóng phát triển."
+          },
+          {
+            "key": "D",
+            "text": "Quá trình du nhập của các tôn giáo không thông qua hoạt động thương mại."
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Do vị trí địa lí là 'ngã tư đường' giao lưu văn hóa thế giới, Đông Nam Á thời cổ - trung đại đã tiếp nhận hầu hết các tôn giáo lớn của nhân loại (Ấn Độ giáo, Phật giáo, Nho giáo, Đạo giáo, Hồi giáo, Thiên Chúa giáo). Điểm đặc sắc là các tôn giáo du nhập bằng con đường hòa bình, dung hợp nhuần nhuyễn với tín ngưỡng bản địa và cùng tồn tại, phát triển một cách hòa hợp. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Do vị trí địa lí là 'ngã tư đường' giao lưu văn hóa thế giới, Đông Nam Á thời cổ - trung đại đã tiếp nhận hầu hết các tôn giáo lớn của nhân loại (Ấn Độ giáo, Phật giáo, Nho giáo, Đạo giáo, Hồi giáo, Thiên Chúa giáo). Điểm đặc sắc là các tôn giáo du nhập bằng con đường hòa bình, dung hợp nhuần nhuyễn với tín ngưỡng bản địa và cùng tồn tại, phát triển một cách hòa hợp. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai vì tín ngưỡng bản địa của cư dân Đông Nam Á đã hình thành từ thời tiền sử – sơ sử, trước khi các tôn giáo lớn từ bên ngoài du nhập vào.",
+          "B": "Đúng vì Đông Nam Á là nơi hội tụ đầy đủ các tôn giáo lớn (Phật giáo, Ấn Độ giáo, Hồi giáo, Nho giáo, Đạo giáo, Thiên Chúa giáo), các tôn giáo này dung hợp với tín ngưỡng bản địa và cùng tồn tại hòa hợp.",
+          "C": "Sai vì Phật giáo và Ấn Độ giáo mới là những tôn giáo du nhập sớm nhất vào Đông Nam Á từ đầu Công nguyên, còn Hồi giáo du nhập muộn hơn (khoảng thế kỉ XII – XIII).",
+          "D": "Sai ở từ phủ định 'không', vì hoạt động thương mại đường biển chính là con đường quan trọng bậc nhất đưa Phật giáo, Ấn Độ giáo và Hồi giáo vào Đông Nam Á."
+        },
+        "visual_summary_md": "Đông Nam Á ('Ngã tư giao lưu văn hóa') -> Hội tụ đa dạng tôn giáo (Phật, Ấn Độ, Nho, Đạo, Hồi, Công giáo) -> Dung hợp tín ngưỡng bản địa & cùng tồn tại hòa hợp",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ sách GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 5",
+            "verbatim_quote": "Tôn giáo: Tiếp thu hòa bình Ấn Độ giáo, Phật giáo, Hồi giáo, Nho giáo, Đạo giáo và sau đó là Công giáo; dung hợp hài hòa với tín ngưỡng bản địa.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "f18b35f9facb0a4391a6d9012a072a72dcfd041f885de07f439049c2978134ee",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Các tôn giáo đều được du nhập trước khi tín ngưỡng bản địa hình thành.",
+          "Các tôn giáo đa dạng nhưng cùng tồn tại và phát triển một cách hòa hợp.",
+          "Hồi giáo được du nhập đầu tiên vào Đông Nam Á và nhanh chóng phát triển.",
+          "Quá trình du nhập của các tôn giáo không thông qua hoạt động thương mại."
+        ]
+      },
+      {
+        "question_id": "ex_329f87ea09_q0007",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 7,
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Một trong những đặc điểm nổi bật của văn minh Đông Nam Á từ thế kỉ VII đến thế kỉ XV là",
+        "stem": "Một trong những đặc điểm nổi bật của văn minh Đông Nam Á từ thế kỉ VII đến thế kỉ XV là",
+        "options": [
+          "Ảnh hưởng của văn minh Ấn Độ đối với khu vực chưa thể hiện rõ nét",
+          "Văn minh phương Tây bắt đầu ảnh hưởng trên một số lĩnh vực",
+          "tiếp thu có chọn lọc thành tựu của văn minh Ấn Độ và Trung Hoa",
+          "sự suy yếu về chính trị và văn hóa của các quốc gia phong kiến."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Ảnh hưởng của văn minh Ấn Độ đối với khu vực chưa thể hiện rõ nét"
+          },
+          {
+            "key": "B",
+            "text": "Văn minh phương Tây bắt đầu ảnh hưởng trên một số lĩnh vực"
+          },
+          {
+            "key": "C",
+            "text": "tiếp thu có chọn lọc thành tựu của văn minh Ấn Độ và Trung Hoa"
+          },
+          {
+            "key": "D",
+            "text": "sự suy yếu về chính trị và văn hóa của các quốc gia phong kiến."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Từ thế kỉ VII đến thế kỉ XV là thời kì phát triển rực rỡ nhất của văn minh Đông Nam Á thời trung đại. Đặc điểm nổi bật của giai đoạn này là trên nền tảng văn hóa bản địa vững chắc, cư dân các quốc gia phong kiến trong khu vực đã tiếp thu có chọn lọc những thành tựu ưu tú của văn minh Ấn Độ và văn minh Trung Hoa để nhào nặn, sáng tạo nên nền văn hóa dân tộc độc đáo (tiêu biểu như chữ Nôm ở Đại Việt, quần thể Ăng-co ở Cam-pu-chia, đền Bô-rô-bu-đua ở In-đô-nê-xi-a). Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Từ thế kỉ VII đến thế kỉ XV là thời kì phát triển rực rỡ nhất của văn minh Đông Nam Á thời trung đại. Đặc điểm nổi bật của giai đoạn này là trên nền tảng văn hóa bản địa vững chắc, cư dân các quốc gia phong kiến trong khu vực đã tiếp thu có chọn lọc những thành tựu ưu tú của văn minh Ấn Độ và văn minh Trung Hoa để nhào nặn, sáng tạo nên nền văn hóa dân tộc độc đáo (tiêu biểu như chữ Nôm ở Đại Việt, quần thể Ăng-co ở Cam-pu-chia, đền Bô-rô-bu-đua ở In-đô-nê-xi-a). Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai vì ảnh hưởng của văn minh Ấn Độ đã thể hiện rất rõ nét ở Đông Nam Á ngay từ những thế kỉ đầu Công nguyên và tiếp tục sâu đậm trong thế kỉ VII – XV.",
+          "B": "Sai vì văn minh phương Tây chỉ bắt đầu ảnh hưởng đến Đông Nam Á từ thế kỉ XVI trở đi.",
+          "C": "Đúng vì trong giai đoạn thế kỉ VII – XV, các quốc gia Đông Nam Á chủ động tiếp thu có chọn lọc tinh hoa văn minh Ấn Độ và Trung Hoa để sáng tạo nên những thành tựu mang đậm bản sắc dân tộc.",
+          "D": "Sai vì thế kỉ VII – XV là thời kì thịnh đạt cả về chính trị, kinh tế lẫn văn hóa của các quốc gia phong kiến Đông Nam Á; sự suy yếu diễn ra từ thế kỉ XVI – XIX."
+        },
+        "visual_summary_md": "Văn minh Đông Nam Á (TK VII - XV) -> Nền tảng văn hóa bản địa + Tiếp thu có chọn lọc văn minh Ấn Độ & Trung Hoa -> Sáng tạo thành tựu rực rỡ giàu bản sắc riêng",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Sách giáo khoa Lịch sử 10, Bộ Kết nối tri thức với cuộc sống, tr. 57 (Tư liệu chuẩn #30)",
+            "verbatim_quote": "Trên nền tảng văn hóa bản địa, cư dân các quốc gia Đông Nam Á tiếp thu có chọn lọc những thành tựu từ bên ngoài, để sáng tạo nên một nền nghệ thuật kiến trúc và điêu khắc đặc sắc, mang đậm bản sắc của riêng mình.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ sách GDPT 2018, Chủ đề 5",
+            "verbatim_quote": "Từ thế kỉ VII đến cuối thế kỉ XV: Kinh tế phát triển, chính trị ổn định, văn hóa dân tộc định hình bản sắc rõ nét trên cơ sở tiếp thu có chọn lọc Ấn Độ - Trung Hoa",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "0d4568107206dcc54812ae52df0e1cbdb31b56bca25c2a3967c7448647993957",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Ảnh hưởng của văn minh Ấn Độ đối với khu vực chưa thể hiện rõ nét",
+          "Văn minh phương Tây bắt đầu ảnh hưởng trên một số lĩnh vực",
+          "tiếp thu có chọn lọc thành tựu của văn minh Ấn Độ và Trung Hoa",
+          "sự suy yếu về chính trị và văn hóa của các quốc gia phong kiến."
+        ]
+      },
+      {
+        "question_id": "ex_329f87ea09_q0026",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 26,
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Tác phẩm nào sau đây không phải là thành tựu văn học của Việt Nam thời kì cổ - trung đại?",
+        "stem": "Tác phẩm nào sau đây không phải là thành tựu văn học của Việt Nam thời kì cổ - trung đại?",
+        "options": [
+          "Tây du kí",
+          "Truyện Kiều",
+          "Hịch tướng sĩ",
+          "Bình ngô đại cáo"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Tây du kí"
+          },
+          {
+            "key": "B",
+            "text": "Truyện Kiều"
+          },
+          {
+            "key": "C",
+            "text": "Hịch tướng sĩ"
+          },
+          {
+            "key": "D",
+            "text": "Bình ngô đại cáo"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Câu hỏi yêu cầu xác định tác phẩm KHÔNG phải là thành tựu văn học của Việt Nam thời cổ - trung đại. Truyện Kiều (Nguyễn Du), Hịch tướng sĩ (Trần Quốc Tuấn) và Bình Ngô đại cáo (Nguyễn Trãi) đều là những đỉnh cao chói lọi của nền văn học viết Đại Việt (Việt Nam). Riêng Tây du kí của Ngô Thừa Ân là một trong 'Tứ đại danh tác' tiểu thuyết chương hồi thời Minh của nền văn học Trung Quốc. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Câu hỏi yêu cầu xác định tác phẩm KHÔNG phải là thành tựu văn học của Việt Nam thời cổ - trung đại. Truyện Kiều (Nguyễn Du), Hịch tướng sĩ (Trần Quốc Tuấn) và Bình Ngô đại cáo (Nguyễn Trãi) đều là những đỉnh cao chói lọi của nền văn học viết Đại Việt (Việt Nam). Riêng Tây du kí của Ngô Thừa Ân là một trong 'Tứ đại danh tác' tiểu thuyết chương hồi thời Minh của nền văn học Trung Quốc. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng (theo yêu cầu câu hỏi phủ định) vì Tây du kí (của Ngô Thừa Ân thời Minh) là tiểu thuyết chương hồi thuộc văn học Trung Quốc, không phải thành tựu văn học Việt Nam.",
+          "B": "Sai (không chọn) vì Truyện Kiều của Nguyễn Du là kiệt tác thơ Nôm của văn học Việt Nam thời trung đại.",
+          "C": "Sai (không chọn) vì Hịch tướng sĩ của Hưng Đạo Đại vương Trần Quốc Tuấn là áng thiên cổ hùng văn chữ Hán của Việt Nam thời Trần.",
+          "D": "Sai (không chọn) vì Bình Ngô đại cáo của Nguyễn Trãi là 'bản Tuyên ngôn Độc lập lần thứ hai' bằng chữ Hán của văn học Đại Việt thế kỉ XV."
+        },
+        "visual_summary_md": "Văn học Việt Nam trung đại: Hịch tướng sĩ (Trần Quốc Tuấn), Bình Ngô đại cáo (Nguyễn Trãi), Truyện Kiều (Nguyễn Du) != Tây du kí (Ngô Thừa Ân - Văn học Trung Quốc)",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ sách GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 3 & Chủ đề 6",
+            "verbatim_quote": "Văn minh Trung Hoa: Tiểu thuyết chương hồi thời Minh - Thanh: Tam quốc diễn nghĩa, Thủy hử, Tây du ký, Hồng lâu mộng... Văn minh Đại Việt: Văn học chữ Hán (Nam quốc sơn hà, Hịch tướng sĩ, Bình Ngô đại cáo) và chữ Nôm (Quốc âm thi tập - Nguyễn Trãi, Truyện Kiều - Nguyễn Du).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "9e8d176b95a4ad76c8a908d432279279ddd4629569d641f15bd5e25211a15ef3",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Tây du kí",
+          "Truyện Kiều",
+          "Hịch tướng sĩ",
+          "Bình ngô đại cáo"
+        ]
+      },
+      {
+        "question_id": "ex_329f87ea09_q0025",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 25,
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Một trong những tác phẩm văn học viết tiêu biểu của Malayxia thời kì cổ - trung đại là",
+        "stem": "Một trong những tác phẩm văn học viết tiêu biểu của Malayxia thời kì cổ - trung đại là",
+        "options": [
+          "Sử thi Đẻ đất đẻ nước.",
+          "Truyện sử Me-lay-u.",
+          "Truyện Kiều.",
+          "Ức trai thi tập"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Sử thi Đẻ đất đẻ nước."
+          },
+          {
+            "key": "B",
+            "text": "Truyện sử Me-lay-u."
+          },
+          {
+            "key": "C",
+            "text": "Truyện Kiều."
+          },
+          {
+            "key": "D",
+            "text": "Ức trai thi tập"
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Trên cơ sở sự ra đời của chữ viết, dòng văn học viết ở các quốc gia Đông Nam Á phát triển mạnh từ thế kỉ X – XV trở đi với nhiều tác phẩm kinh điển: ở Việt Nam có Hịch tướng sĩ, Bình Ngô đại cáo, Ức Trai thi tập, Truyện Kiều; ở Cam-pu-chia có Riêm Kê; ở Thái Lan có Ra-ma-kiên; ở In-đô-nê-xi-a có Na-ga-ra-krê-ta-ga-ma; còn ở Ma-lai-xi-a tiêu biểu nhất là tác phẩm Truyện sử Me-lay-u (Sejarah Melayu). Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Trên cơ sở sự ra đời của chữ viết, dòng văn học viết ở các quốc gia Đông Nam Á phát triển mạnh từ thế kỉ X – XV trở đi với nhiều tác phẩm kinh điển: ở Việt Nam có Hịch tướng sĩ, Bình Ngô đại cáo, Ức Trai thi tập, Truyện Kiều; ở Cam-pu-chia có Riêm Kê; ở Thái Lan có Ra-ma-kiên; ở In-đô-nê-xi-a có Na-ga-ra-krê-ta-ga-ma; còn ở Ma-lai-xi-a tiêu biểu nhất là tác phẩm Truyện sử Me-lay-u (Sejarah Melayu). Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai vì Sử thi Đẻ đất đẻ nước là tác phẩm văn học dân gian của dân tộc Mường ở Việt Nam.",
+          "B": "Đúng vì Truyện sử Me-lay-u (Sejarah Melayu – Biên niên sử Mã Lai) là kiệt tác văn học viết – lịch sử tiêu biểu của Ma-lai-xi-a thời trung đại.",
+          "C": "Sai vì Truyện Kiều (Đoạn trường tân thanh) của đại thi hào Nguyễn Du là kiệt tác văn học viết chữ Nôm của Việt Nam.",
+          "D": "Sai vì Ức Trai thi tập của danh nhân Nguyễn Trãi là tập thơ chữ Hán tiêu biểu của văn học Đại Việt (Việt Nam) thế kỉ XV."
+        },
+        "visual_summary_md": "Văn học viết Đông Nam Á -> Việt Nam: Truyện Kiều, Ức Trai thi tập | Cam-pu-chia: Riêm Kê | Thái Lan: Ra-ma-kiên | Ma-lai-xi-a: Truyện sử Me-lay-u",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "Sách giáo khoa Lịch sử 10 (Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo) — Bài Văn minh Đông Nam Á thời cổ - trung đại",
+            "verbatim_quote": "Văn học viết Đông Nam Á xuất hiện muộn hơn nhưng phát triển nhanh với nhiều tác phẩm tiêu biểu như Truyện Kiều (Việt Nam), Riêm Kê (Cam-pu-chia), Ra-ma-kiên (Thái Lan), Truyện sử Me-lay-u (Ma-lai-xi-a)...",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "d3ee93eef5f6f5ac5ea8cbad402786c94cb45a8db5dc088f3bc6c29104627110",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Sử thi Đẻ đất đẻ nước.",
+          "Truyện sử Me-lay-u.",
+          "Truyện Kiều.",
+          "Ức trai thi tập"
+        ]
+      },
+      {
+        "question_id": "ex_329f87ea09_q0010",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 10,
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "“Cư dân Đông Nam Á thờ thần Lúa để bảo trợ cho sản xuất nông nghiệp”. Thông tin trên phản ánh tín ngưỡng nào sau đây của cư dân Đông Nam Á?",
+        "stem": "“Cư dân Đông Nam Á thờ thần Lúa để bảo trợ cho sản xuất nông nghiệp”. Thông tin trên phản ánh tín ngưỡng nào sau đây của cư dân Đông Nam Á?",
+        "options": [
+          "Tín ngưỡng thờ cúng tổ tiên",
+          "Tín ngưỡng phồn thực",
+          "Tín ngưỡng tờ thần tự nhiên",
+          "Tín ngưỡng thờ thần động vật"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Tín ngưỡng thờ cúng tổ tiên"
+          },
+          {
+            "key": "B",
+            "text": "Tín ngưỡng phồn thực"
+          },
+          {
+            "key": "C",
+            "text": "Tín ngưỡng tờ thần tự nhiên"
+          },
+          {
+            "key": "D",
+            "text": "Tín ngưỡng thờ thần động vật"
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Do sinh sống chủ yếu bằng nghề nông trồng lúa nước phụ thuộc lớn vào các yếu tố thiên nhiên, cư dân Đông Nam Á bản địa sớm hình thành tín ngưỡng sùng bái tự nhiên (thờ các vị thần tự nhiên như thần Mặt Trời, thần Nước, thần Đất, thần Mưa và đặc biệt là thần Lúa / Mẹ Lúa) để cầu mong mưa thuận gió hòa, mùa màng tươi tốt. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Do sinh sống chủ yếu bằng nghề nông trồng lúa nước phụ thuộc lớn vào các yếu tố thiên nhiên, cư dân Đông Nam Á bản địa sớm hình thành tín ngưỡng sùng bái tự nhiên (thờ các vị thần tự nhiên như thần Mặt Trời, thần Nước, thần Đất, thần Mưa và đặc biệt là thần Lúa / Mẹ Lúa) để cầu mong mưa thuận gió hòa, mùa màng tươi tốt. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai vì tín ngưỡng thờ cúng tổ tiên hướng về việc tôn kính ông bà, cha mẹ và những người có công dựng nước, lập làng đã khuất.",
+          "B": "Sai vì tín ngưỡng phồn thực tôn thờ các biểu tượng sinh thực khí và hành vi giao phối nhằm cầu mong sự sinh sôi nảy nở của muôn loài và con người.",
+          "C": "Đúng vì việc tôn thờ thần Lúa (cùng thần Mặt Trời, thần Sông, thần Núi, thần Mưa, thần Đất) phản ánh trực tiếp tín ngưỡng sùng bái tự nhiên (thờ thần tự nhiên) của cư dân nông nghiệp lúa nước Đông Nam Á.",
+          "D": "Sai vì cây lúa và thần Lúa thuộc giới tự nhiên thực vật – mùa màng nông nghiệp, không phải động vật."
+        },
+        "visual_summary_md": "Nền nông nghiệp trồng lúa nước -> Phụ thuộc thiên nhiên, mùa vụ -> Tín ngưỡng thờ thần tự nhiên (thờ thần Lúa, thần Mặt Trời, thần Nước, thần Đất)",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ sách GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 5",
+            "verbatim_quote": "Tín ngưỡng bản địa: Tín ngưỡng thờ cúng tổ tiên (như Giỗ Tổ Hùng Vương ở Việt Nam), tín ngưỡng sùng bái tự nhiên (thờ thần Lúa, thần Mặt Trời, thần Sông, thần Núi gắn với cư dân nông nghiệp lúa nước) và tín ngưỡng phồn thực (cầu mong sinh sôi nảy nở).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "107923fa73d439469f936bcbc933746ae11ac6f4165f592bd64d59a048f1a59c",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Tín ngưỡng thờ cúng tổ tiên",
+          "Tín ngưỡng phồn thực",
+          "Tín ngưỡng tờ thần tự nhiên",
+          "Tín ngưỡng thờ thần động vật"
+        ]
+      },
+      {
+        "question_id": "ex_329f87ea09_q0030",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 30,
+        "topic": "Chủ đề 5: Văn minh Đông Nam Á thời cổ - trung đại",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Công trình kiến trúc nào ở khu vực Đông Nam Á là di sản văn hóa thế giới?",
+        "stem": "Công trình kiến trúc nào ở khu vực Đông Nam Á là di sản văn hóa thế giới?",
+        "options": [
+          "tháp Thạt Luổng",
+          "Đền Pác – tê – nông",
+          "Vạn lý trường thành",
+          "Kim tự tháp"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "tháp Thạt Luổng"
+          },
+          {
+            "key": "B",
+            "text": "Đền Pác – tê – nông"
+          },
+          {
+            "key": "C",
+            "text": "Vạn lý trường thành"
+          },
+          {
+            "key": "D",
+            "text": "Kim tự tháp"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Xét theo phạm vi không gian lịch sử khu vực Đông Nam Á, Đền Pác-tê-nông thuộc Hy Lạp (châu Âu), Vạn Lý Trường Thành thuộc Trung Quốc (Đông Á) và Kim tự tháp thuộc Ai Cập (châu Phi). Chỉ có tháp Thạt Luổng (Lào) là công trình kiến trúc tiêu biểu mang giá trị di sản văn hóa đặc sắc của khu vực Đông Nam Á thời cổ - trung đại. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Xét theo phạm vi không gian lịch sử khu vực Đông Nam Á, Đền Pác-tê-nông thuộc Hy Lạp (châu Âu), Vạn Lý Trường Thành thuộc Trung Quốc (Đông Á) và Kim tự tháp thuộc Ai Cập (châu Phi). Chỉ có tháp Thạt Luổng (Lào) là công trình kiến trúc tiêu biểu mang giá trị di sản văn hóa đặc sắc của khu vực Đông Nam Á thời cổ - trung đại. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Tháp Thạt Luổng (Viêng Chăn, Lào) là công trình kiến trúc Phật giáo biểu tượng nổi tiếng ở khu vực Đông Nam Á (nằm trong danh mục đề cử Di sản Thế giới của Lào), trong khi ba công trình còn lại đều nằm ngoài khu vực Đông Nam Á.",
+          "B": "Sai. Đền Pác-tê-nông là di sản thuộc nền văn minh Hy Lạp cổ đại ở châu Âu, không thuộc khu vực Đông Nam Á.",
+          "C": "Sai. Vạn Lý Trường Thành là di sản văn hóa thế giới ở Trung Quốc (Đông Á), không thuộc khu vực Đông Nam Á.",
+          "D": "Sai. Kim tự tháp là di sản thuộc nền văn minh Ai Cập cổ đại ở Bắc Phi, không thuộc khu vực Đông Nam Á."
+        },
+        "visual_summary_md": "**Phân loại theo khu vực địa lí - lịch sử:**\n- **Đông Nam Á**: Tháp Thạt Luổng (Lào)\n- **Ngoài Đông Nam Á**: Đền Pác-tê-nông (Hy Lạp) | Vạn Lý Trường Thành (Trung Quốc) | Kim tự tháp (Ai Cập)",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 10 — 3 bộ sách GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Chủ đề 5",
+            "verbatim_quote": "Văn học dân gian phong phú kết hợp văn học viết (sử thi Riêm Kê của Cam-pu-chia, Ra-ma-kiên của Thái Lan hóa thân từ Ra-ma-ya-na; Truyện Kiều của Việt Nam). Kiến trúc & Điêu khắc: Kết hợp dòng kiến trúc tôn giáo (Phật giáo: đền Bô-rô-bu-đua ở In-đô-nê-xi-a, chùa Phật Ngọc ở Thái Lan, chùa Vàng Shwedagon ở Mi-an-ma, Thạt Luổng ở Lào, chùa Một Cột ở Việt Nam; Ấn Độ giáo/Hindu giáo: quần thể Ăng-co Vát, Ăng-co Thom ở Cam-pu-chia, khu đền tháp Mỹ Sơn ở Việt Nam...).",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, Bộ Kết nối tri thức với cuộc sống, tr. 57 (Tư liệu chuẩn #30)",
+            "verbatim_quote": "Trên nền tảng văn hóa bản địa, cư dân các quốc gia Đông Nam Á tiếp thu có chọn lọc những thành tựu từ bên ngoài, để sáng tạo nên một nền nghệ thuật kiến trúc và điêu khắc đặc sắc, mang đậm bản sắc của riêng mình. Kiến trúc và điêu khắc Đông Nam Á đạt đến đỉnh cao rực rỡ với nhiều công trình đặc sắc, tiêu biểu là: quần thể kiến trúc đền Bô – rô – bu – đua (In – đô – nê – xi – a), Ăng – co Vát và Ăng – co Thom (Cam – pu – chia), chùa Phật Ngọc (Thái Lan), chùa Vàng (Mi – an – ma), khu đền tháp Mĩ Sơn (Việt Nam).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "4cf4302556454a830805e9a3341f13a26ec0773528440b5eac7abb7f1d0105aa",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "tháp Thạt Luổng",
+          "Đền Pác – tê – nông",
+          "Vạn lý trường thành",
+          "Kim tự tháp"
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "question_id": "ex_329f87ea09_q0049",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 49,
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Trên nền tảng văn hóa bản địa, cư dân các quốc gia Đông Nam Á tiếp thu có chọn lọc những thành tựu từ bên ngoài, để sáng tạo nên một nền nghệ thuật kiến trúc và điêu khắc đặc sắc, mang đậm bản sắc của riêng mình. Kiến trúc và điêu khắc Đông Nam Á đạt đến đỉnh cao rực rỡ với nhiều công trình đặc sắc, tiêu biểu là: quần thể kiến trúc đền Bô – rô – bu – đua (In – đô – nê – xi – a), Ăng – co Vát và Ăng – co Thom (Cam – pu – chia), chùa Phật Ngọc (Thái Lan), chùa Vàng (Mi – an – ma), khu đền tháp Mĩ Sơn (Việt Nam)”\n(Sách giáo khoa Lịch sử 10, Bộ kết nối tri thức với cuộc sống, tr.57)",
+        "passage": "Đọc đoạn tư liệu sau đây:\n“Trên nền tảng văn hóa bản địa, cư dân các quốc gia Đông Nam Á tiếp thu có chọn lọc những thành tựu từ bên ngoài, để sáng tạo nên một nền nghệ thuật kiến trúc và điêu khắc đặc sắc, mang đậm bản sắc của riêng mình. Kiến trúc và điêu khắc Đông Nam Á đạt đến đỉnh cao rực rỡ với nhiều công trình đặc sắc, tiêu biểu là: quần thể kiến trúc đền Bô – rô – bu – đua (In – đô – nê – xi – a), Ăng – co Vát và Ăng – co Thom (Cam – pu – chia), chùa Phật Ngọc (Thái Lan), chùa Vàng (Mi – an – ma), khu đền tháp Mĩ Sơn (Việt Nam)”\n(Sách giáo khoa Lịch sử 10, Bộ kết nối tri thức với cuộc sống, tr.57)",
+        "source": "Tư liệu đề bài — Sách giáo khoa Lịch sử 10, Bộ Kết nối tri thức với cuộc sống, tr.57",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Đoạn tư liệu cung cấp thông tin thành tựu về kiến trúc, điêu khắc của các quốc gia Đông Nam Á thời kì cổ - trung đại.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Đoạn tư liệu khái quát đặc trưng và liệt kê các công trình tiêu biểu trên lĩnh vực kiến trúc và điêu khắc của các quốc gia Đông Nam Á thời cổ - trung đại.",
+            "explanation": "Đúng. Đoạn tư liệu khái quát đặc trưng và liệt kê các công trình tiêu biểu trên lĩnh vực kiến trúc và điêu khắc của các quốc gia Đông Nam Á thời cổ - trung đại.",
+            "citation_quote": "Kiến trúc và điêu khắc Đông Nam Á đạt đến đỉnh cao rực rỡ với nhiều công trình đặc sắc, tiêu biểu là: quần thể kiến trúc đền Bô – rô – bu – đua (In – đô – nê – xi – a), Ăng – co Vát và Ăng – co Thom (Cam – pu – chia)..."
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Đền Bô – rô – bu – đua (In – đô – nê – xi – a), chùa Phật Ngọc (Thái Lan), chùa Vàng (Mi – an – ma) là những công trình kiến trúc Phật giáo tiêu biểu ở Đông Nam Á.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Đền Bô-rô-bu-đua (In-đô-nê-xi-a), chùa Phật Ngọc (Thái Lan) và chùa Vàng (Mi-an-ma) đều là những công trình kiến trúc tôn giáo gắn liền với Phật giáo tiêu biểu bậc nhất ở Đông Nam Á.",
+            "explanation": "Đúng. Đền Bô-rô-bu-đua (In-đô-nê-xi-a), chùa Phật Ngọc (Thái Lan) và chùa Vàng (Mi-an-ma) đều là những công trình kiến trúc tôn giáo gắn liền với Phật giáo tiêu biểu bậc nhất ở Đông Nam Á.",
+            "citation_quote": "quần thể kiến trúc đền Bô – rô – bu – đua (In – đô – nê – xi – a)... chùa Phật Ngọc (Thái Lan), chùa Vàng (Mi – an – ma)"
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Ăng – co Vát và Ăng – co Thom (Cam – pu – chia), khu đền tháp Mĩ Sơn (Việt Nam) đều là những công trình kiến trúc thuộc dòng kiến trúc cung đình.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ \"thuộc dòng kiến trúc cung đình\". Quần thể Ăng-co Vát, Ăng-co Thom (Cam-pu-chia) và khu đền tháp Mĩ Sơn (Việt Nam) đều là các công trình đền tháp thờ thần/Phật thuộc dòng kiến trúc tôn giáo (Hin-đu giáo và Phật giáo), không phải kiến trúc cung đình.",
+            "explanation": "Sai ở cụm từ \"thuộc dòng kiến trúc cung đình\". Quần thể Ăng-co Vát, Ăng-co Thom (Cam-pu-chia) và khu đền tháp Mĩ Sơn (Việt Nam) đều là các công trình đền tháp thờ thần/Phật thuộc dòng kiến trúc tôn giáo (Hin-đu giáo và Phật giáo), không phải kiến trúc cung đình.",
+            "citation_quote": "Ấn Độ giáo/Hin-đu giáo và Phật giáo tiêu biểu có quần thể Ăng-co Vát, Ăng-co Thom ở Cam-pu-chia, khu đền tháp Mỹ Sơn ở Việt Nam (thuộc dòng kiến trúc tôn giáo)."
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Nghệ thuật kiến trúc và điêu khắc ở Đông Nam Á tiếp thu thành tựu từ bên ngoài nhưng vẫn có nét độc đáo riêng.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Tư liệu khẳng định ngay ở câu đầu: trên nền tảng văn hóa bản địa, cư dân Đông Nam Á tiếp thu có chọn lọc thành tựu bên ngoài để sáng tạo nên nền nghệ thuật kiến trúc, điêu khắc đặc sắc, mang đậm bản sắc riêng.",
+            "explanation": "Đúng. Tư liệu khẳng định ngay ở câu đầu: trên nền tảng văn hóa bản địa, cư dân Đông Nam Á tiếp thu có chọn lọc thành tựu bên ngoài để sáng tạo nên nền nghệ thuật kiến trúc, điêu khắc đặc sắc, mang đậm bản sắc riêng.",
+            "citation_quote": "Trên nền tảng văn hóa bản địa, cư dân các quốc gia Đông Nam Á tiếp thu có chọn lọc những thành tựu từ bên ngoài, để sáng tạo nên một nền nghệ thuật kiến trúc và điêu khắc đặc sắc, mang đậm bản sắc của riêng mình."
+          }
+        ],
+        "explain": "Đoạn tư liệu trích từ SGK Lịch sử 10 (bộ Kết nối tri thức với cuộc sống, tr.57) tổng kết thành tựu rực rỡ của nghệ thuật kiến trúc và điêu khắc Đông Nam Á thời cổ - trung đại. Điểm cốt lõi của nghệ thuật khu vực là sự dung hợp giữa nền tảng văn hóa bản địa với việc tiếp thu có chọn lọc tinh hoa văn hóa bên ngoài (đặc biệt là Ấn Độ, Trung Hoa) để định hình bản sắc độc đáo. Tất cả các công trình được liệt kê trong tư liệu (Bô-rô-bu-đua, Ăng-co Vát, Ăng-co Thom, chùa Phật Ngọc, chùa Vàng, Mĩ Sơn) đều thuộc dòng kiến trúc tôn giáo chứ không phải kiến trúc cung đình.",
+        "explanation_general": "Đoạn tư liệu trích từ SGK Lịch sử 10 (bộ Kết nối tri thức với cuộc sống, tr.57) tổng kết thành tựu rực rỡ của nghệ thuật kiến trúc và điêu khắc Đông Nam Á thời cổ - trung đại. Điểm cốt lõi của nghệ thuật khu vực là sự dung hợp giữa nền tảng văn hóa bản địa với việc tiếp thu có chọn lọc tinh hoa văn hóa bên ngoài (đặc biệt là Ấn Độ, Trung Hoa) để định hình bản sắc độc đáo. Tất cả các công trình được liệt kê trong tư liệu (Bô-rô-bu-đua, Ăng-co Vát, Ăng-co Thom, chùa Phật Ngọc, chùa Vàng, Mĩ Sơn) đều thuộc dòng kiến trúc tôn giáo chứ không phải kiến trúc cung đình.",
+        "visual_summary_md": "**Kiến trúc & Điêu khắc Đông Nam Á thời cổ - trung đại**\n- **Đặc trưng cốt lõi**: Nền tảng **văn hóa bản địa** + Tiếp thu **có chọn lọc** bên ngoài $\\rightarrow$ Đậm đà bản sắc riêng.\n- **Phân loại các công trình trong tư liệu (đều thuộc dòng Kiến trúc tôn giáo)**:\n  + **Phật giáo**: Đền Bô-rô-bu-đua (In-đô-nê-xi-a), Chùa Phật Ngọc (Thái Lan), Chùa Vàng (Mi-an-ma), Ăng-co Thom.\n  + **Hin-đu giáo (Ấn Độ giáo)**: Ăng-co Vát (Cam-pu-chia), Khu đền tháp Mĩ Sơn (Việt Nam).",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề bài — Sách giáo khoa Lịch sử 10, Bộ Kết nối tri thức với cuộc sống, tr.57",
+            "verbatim_quote": "Trên nền tảng văn hóa bản địa, cư dân các quốc gia Đông Nam Á tiếp thu có chọn lọc những thành tựu từ bên ngoài, để sáng tạo nên một nền nghệ thuật kiến trúc và điêu khắc đặc sắc, mang đậm bản sắc của riêng mình.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 10 (Bộ Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo) — Văn minh Đông Nam Á",
+            "verbatim_quote": "Kiến trúc tôn giáo Đông Nam Á bao gồm kiến trúc Phật giáo (Bô-rô-bu-đua, chùa Phật Ngọc, chùa Vàng...) và kiến trúc Ấn Độ giáo/Hin-đu giáo (Ăng-co Vát, khu đền tháp Mĩ Sơn...).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "f3b094bafa114ad03fe9162bdf8a7df5e031cd158af6507352058484cd52d667",
+        "isVerifiedFromKhoTaiLieu": true
+      },
+      {
+        "question_id": "ex_329f87ea09_q0043",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 43,
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\nChùa Suê Đagôn (hay chùa Vàng) ở Mianma là một ngôi chùa rất đặc biệt. Lúc đầu chùa chỉ cao 66 thước Anh (độ 4 thước Anh là 1 thước Tây). Các vua đời sau xây đắp thêm mãi, nay chùa cao 326 thước Anh. Hồi nửa đầu thế kỉ XV, một hoàng hậu dát vào nóc chùa một số vàng cân nặng bàng bà ta. Tiếp theo đó, một vua Miến Điện lại dát thêm một số vàng cân nặng bằng hai vợ chồng ông ta. Xung quanh chùa chính có 68 chùa con. Trong chùa có 2 quả chuông đồng, mỗi quả nặng 25 tấn, già 180 tuổi. Một quả nặng hơn 42 tấn, già 117 tuổi. Chùa này là một thắng cảnh nổi tiếng ở Miến Điện và trên thế giới.",
+        "passage": "Đọc đoạn tư liệu sau đây:\nChùa Suê Đagôn (hay chùa Vàng) ở Mianma là một ngôi chùa rất đặc biệt. Lúc đầu chùa chỉ cao 66 thước Anh (độ 4 thước Anh là 1 thước Tây). Các vua đời sau xây đắp thêm mãi, nay chùa cao 326 thước Anh. Hồi nửa đầu thế kỉ XV, một hoàng hậu dát vào nóc chùa một số vàng cân nặng bàng bà ta. Tiếp theo đó, một vua Miến Điện lại dát thêm một số vàng cân nặng bằng hai vợ chồng ông ta. Xung quanh chùa chính có 68 chùa con. Trong chùa có 2 quả chuông đồng, mỗi quả nặng 25 tấn, già 180 tuổi. Một quả nặng hơn 42 tấn, già 117 tuổi. Chùa này là một thắng cảnh nổi tiếng ở Miến Điện và trên thế giới.",
+        "source": "Tư liệu đề bài — Chùa Suê Đa-gôn (Chùa Vàng) ở Mi-an-ma",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Chùa Vàng là ngôi chùa nổi tiếng của đất nước Mi – an – ma được một vị hoàng hậu xây dựng vào nửa đầu thế kỉ XV.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ \"được một vị hoàng hậu xây dựng vào nửa đầu thế kỉ XV\". Theo tư liệu, ngôi chùa đã được xây dựng từ trước đó rất lâu (lúc đầu cao 66 thước Anh); vào nửa đầu thế kỉ XV, vị hoàng hậu chỉ cung tiến dát vàng lên nóc chùa một lượng vàng nặng bằng bà chứ không phải người khởi công xây dựng chùa.",
+            "explanation": "Sai ở cụm từ \"được một vị hoàng hậu xây dựng vào nửa đầu thế kỉ XV\". Theo tư liệu, ngôi chùa đã được xây dựng từ trước đó rất lâu (lúc đầu cao 66 thước Anh); vào nửa đầu thế kỉ XV, vị hoàng hậu chỉ cung tiến dát vàng lên nóc chùa một lượng vàng nặng bằng bà chứ không phải người khởi công xây dựng chùa.",
+            "citation_quote": "Lúc đầu chùa chỉ cao 66 thước Anh... Các vua đời sau xây đắp thêm mãi, nay chùa cao 326 thước Anh. Hồi nửa đầu thế kỉ XV, một hoàng hậu dát vào nóc chùa một số vàng cân nặng bàng bà ta."
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Chùa Vàng là một minh chứng cho sự du nhập đạo Hin – đu vào Mi – an – ma từ đất nước Ấn Độ.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ \"sự du nhập đạo Hin – đu\". Chùa Vàng (Suê Đa-gôn) là công trình kiến trúc Phật giáo tiêu biểu bậc nhất của Mi-an-ma, minh chứng cho sự du nhập và hưng thịnh của đạo Phật chứ không phải đạo Hin-đu.",
+            "explanation": "Sai ở cụm từ \"sự du nhập đạo Hin – đu\". Chùa Vàng (Suê Đa-gôn) là công trình kiến trúc Phật giáo tiêu biểu bậc nhất của Mi-an-ma, minh chứng cho sự du nhập và hưng thịnh của đạo Phật chứ không phải đạo Hin-đu.",
+            "citation_quote": "Kiến trúc Phật giáo tiêu biểu ở Đông Nam Á gồm đền Bô-rô-bu-đua (In-đô-nê-xi-a), chùa Phật Ngọc (Thái Lan), chùa Vàng Suê Đa-gôn (Mi-an-ma)."
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Chùa Suê Đagôn đã được các vua và hoàng hậu dát rất nhiều vàng và hiện nay, ngôi chùa đã cao gấp gần 5 lần so với lúc đầu được xây dựng.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Chùa được hoàng hậu và nhà vua Miến Điện dát rất nhiều vàng; về chiều cao, ban đầu chùa cao 66 thước Anh, nay cao 326 thước Anh, tức gấp 326 chia 66 xấp xỉ 4,94 lần (gần 5 lần) so với lúc đầu.",
+            "explanation": "Đúng. Chùa được hoàng hậu và nhà vua Miến Điện dát rất nhiều vàng; về chiều cao, ban đầu chùa cao 66 thước Anh, nay cao 326 thước Anh, tức gấp 326 chia 66 xấp xỉ 4,94 lần (gần 5 lần) so với lúc đầu.",
+            "citation_quote": "Lúc đầu chùa chỉ cao 66 thước Anh... Các vua đời sau xây đắp thêm mãi, nay chùa cao 326 thước Anh. Hồi nửa đầu thế kỉ XV, một hoàng hậu dát vào nóc chùa một số vàng cân nặng bàng bà ta. Tiếp theo đó, một vua Miến Điện lại dát thêm một số vàng cân nặng bằng hai vợ chồng ông ta."
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Một trong những cổ vật làm nên giá trị nổi bật của ngôi chùa Vàng là hai quả chuông đồng có trọng lượng và niên đại giống hệt như nhau.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ \"có trọng lượng và niên đại giống hệt như nhau\". Đoạn tư liệu cho thấy các đại hồng chung trong chùa có trọng lượng và niên đại hoàn toàn khác nhau: loại nặng 25 tấn (180 tuổi) và một quả nặng hơn 42 tấn (117 tuổi).",
+            "explanation": "Sai ở cụm từ \"có trọng lượng và niên đại giống hệt như nhau\". Đoạn tư liệu cho thấy các đại hồng chung trong chùa có trọng lượng và niên đại hoàn toàn khác nhau: loại nặng 25 tấn (180 tuổi) và một quả nặng hơn 42 tấn (117 tuổi).",
+            "citation_quote": "Trong chùa có 2 quả chuông đồng, mỗi quả nặng 25 tấn, già 180 tuổi. Một quả nặng hơn 42 tấn, già 117 tuổi."
+          }
+        ],
+        "explain": "Đoạn tư liệu giới thiệu về chùa Suê Đa-gôn (chùa Vàng) — kiệt tác kiến trúc Phật giáo (không phải Hin-đu giáo) của đất nước Mi-an-ma. Ngôi chùa được xây dựng từ xa xưa với chiều cao ban đầu 66 thước Anh, trải qua nhiều đời vua tôn tạo và dát vàng (trong đó nửa đầu thế kỉ XV hoàng hậu dát vàng lên nóc chùa), chiều cao hiện đạt 326 thước Anh (cao gấp gần 5 lần ban đầu: 326 / 66 xấp xỉ 4,94 lần). Các quả chuông đồng lớn trong chùa có trọng lượng (25 tấn và hơn 42 tấn) cùng tuổi đời khác nhau chứ không giống hệt nhau.",
+        "explanation_general": "Đoạn tư liệu giới thiệu về chùa Suê Đa-gôn (chùa Vàng) — kiệt tác kiến trúc Phật giáo (không phải Hin-đu giáo) của đất nước Mi-an-ma. Ngôi chùa được xây dựng từ xa xưa với chiều cao ban đầu 66 thước Anh, trải qua nhiều đời vua tôn tạo và dát vàng (trong đó nửa đầu thế kỉ XV hoàng hậu dát vàng lên nóc chùa), chiều cao hiện đạt 326 thước Anh (cao gấp gần 5 lần ban đầu: 326 / 66 xấp xỉ 4,94 lần). Các quả chuông đồng lớn trong chùa có trọng lượng (25 tấn và hơn 42 tấn) cùng tuổi đời khác nhau chứ không giống hệt nhau.",
+        "visual_summary_md": "**Chùa Suê Đa-gôn (Chùa Vàng — Mi-an-ma)**\n- **Dòng kiến trúc**: Kiến trúc tôn giáo (**Phật giáo**).\n- **Quá trình tôn tạo**: Ban đầu cao **66 thước Anh** $\\rightarrow$ Các đời vua xây đắp thêm & hoàng hậu, nhà vua **dát vàng** (thế kỉ XV) $\\rightarrow$ Nay cao **326 thước Anh** (gấp $\\approx 4,94$ lần, tức **gần 5 lần**).\n- **Cổ vật chuông đồng**: Khác nhau về trọng lượng (25 tấn vs > 42 tấn) và niên đại (180 tuổi vs 117 tuổi).",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề bài — Chùa Suê Đa-gôn (Chùa Vàng) ở Mi-an-ma",
+            "verbatim_quote": "Lúc đầu chùa chỉ cao 66 thước Anh (độ 4 thước Anh là 1 thước Tây). Các vua đời sau xây đắp thêm mãi, nay chùa cao 326 thước Anh. Hồi nửa đầu thế kỉ XV, một hoàng hậu dát vào nóc chùa một số vàng cân nặng bàng bà ta.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, Bộ Kết nối tri thức với cuộc sống, tr.57",
+            "verbatim_quote": "Kiến trúc và điêu khắc Đông Nam Á đạt đến đỉnh cao rực rỡ với nhiều công trình đặc sắc, tiêu biểu là: quần thể kiến trúc đền Bô – rô – bu – đua (In – đô – nê – xi – a), Ăng – co Vát và Ăng – co Thom (Cam – pu – chia), chùa Phật Ngọc (Thái Lan), chùa Vàng (Mi – an – ma)",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "fc848d2e31f46126738f7121dbe1d7f04ea54168ea0f5834db29b0d805609fad",
+        "isVerifiedFromKhoTaiLieu": true
+      },
+      {
+        "question_id": "ex_329f87ea09_q0040",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 40,
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Từ xa xưa, nước có ý nghĩa đặc biệt quan trọng đối với các quốc gia có nền nông nghiệp lúa nước ở Đông Nam Á. Từ đó, những lễ hội té nước mang đậm bản sắc văn hóa truyền thống xuất hiện nhằm mục đích cầu mong mùa màng tươi tốt, quốc thái dân an, cuộc sống ấm no, hạnh phúc. Lễ hội té nước còn là nghi thức đón năm mới ở một số nước Đông Nam Á. Lễ hội ở mỗi đất nước có tên gọi khác nhau (Thinh – an ở Mi – an – ma, Song - kơ – ran ở Thái Lan, Bun – pi – mây ở Lào, Chôl Chnăm Thmây ở Cam – pu – chia) nhưng được tổ chức cùng một mốc thời gian với các hoạt động văn hóa đặc sắc và những nghi lễ mang nhiều nét tương đồng”.\n(Sách giáo khoa Lịch sử 10, Bộ chân trời sáng tạo, tr.58)",
+        "passage": "Đọc đoạn tư liệu sau đây:\n“Từ xa xưa, nước có ý nghĩa đặc biệt quan trọng đối với các quốc gia có nền nông nghiệp lúa nước ở Đông Nam Á. Từ đó, những lễ hội té nước mang đậm bản sắc văn hóa truyền thống xuất hiện nhằm mục đích cầu mong mùa màng tươi tốt, quốc thái dân an, cuộc sống ấm no, hạnh phúc. Lễ hội té nước còn là nghi thức đón năm mới ở một số nước Đông Nam Á. Lễ hội ở mỗi đất nước có tên gọi khác nhau (Thinh – an ở Mi – an – ma, Song - kơ – ran ở Thái Lan, Bun – pi – mây ở Lào, Chôl Chnăm Thmây ở Cam – pu – chia) nhưng được tổ chức cùng một mốc thời gian với các hoạt động văn hóa đặc sắc và những nghi lễ mang nhiều nét tương đồng”.\n(Sách giáo khoa Lịch sử 10, Bộ chân trời sáng tạo, tr.58)",
+        "source": "Tư liệu đề bài — Sách giáo khoa Lịch sử 10, Bộ Chân trời sáng tạo, tr.58",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Lễ hội té nước là một tín ngưỡng đặc sắc của khu vực Đông Nam Á.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Lễ hội té nước bắt nguồn từ tín ngưỡng nông nghiệp bản địa (sùng bái nước, cầu mưa thuận gió hòa, mùa màng bội thu, cuộc sống ấm no) rất đặc sắc của cư dân trồng lúa nước Đông Nam Á.",
+            "explanation": "Đúng. Lễ hội té nước bắt nguồn từ tín ngưỡng nông nghiệp bản địa (sùng bái nước, cầu mưa thuận gió hòa, mùa màng bội thu, cuộc sống ấm no) rất đặc sắc của cư dân trồng lúa nước Đông Nam Á.",
+            "citation_quote": "những lễ hội té nước mang đậm bản sắc văn hóa truyền thống xuất hiện nhằm mục đích cầu mong mùa màng tươi tốt, quốc thái dân an, cuộc sống ấm no, hạnh phúc."
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Nền kinh tế nông nghiệp lúa nước đóng vai trò chủ đạo là một trong những nguồn gốc sâu xa hình thành nên lễ hội té nước ở các quốc gia Đông Nam Á.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Đoạn tư liệu chỉ rõ vì nước có ý nghĩa sống còn đối với nền nông nghiệp lúa nước ở Đông Nam Á nên cư dân bản địa đã hình thành lễ hội té nước để cầu mùa màng tươi tốt.",
+            "explanation": "Đúng. Đoạn tư liệu chỉ rõ vì nước có ý nghĩa sống còn đối với nền nông nghiệp lúa nước ở Đông Nam Á nên cư dân bản địa đã hình thành lễ hội té nước để cầu mùa màng tươi tốt.",
+            "citation_quote": "Từ xa xưa, nước có ý nghĩa đặc biệt quan trọng đối với các quốc gia có nền nông nghiệp lúa nước ở Đông Nam Á. Từ đó, những lễ hội té nước mang đậm bản sắc văn hóa truyền thống xuất hiện"
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Lễ hội té nước có nhiều tên gọi khác nhau, được tổ chức ở nhiều thời điểm khác nhau ở các nước Đông Nam Á.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ \"được tổ chức ở nhiều thời điểm khác nhau\". Tư liệu khẳng định dù tên gọi ở mỗi nước khác nhau nhưng các lễ hội té nước này đều \"được tổ chức cùng một mốc thời gian\" (vào khoảng giữa tháng 4 dương lịch hằng năm).",
+            "explanation": "Sai ở cụm từ \"được tổ chức ở nhiều thời điểm khác nhau\". Tư liệu khẳng định dù tên gọi ở mỗi nước khác nhau nhưng các lễ hội té nước này đều \"được tổ chức cùng một mốc thời gian\" (vào khoảng giữa tháng 4 dương lịch hằng năm).",
+            "citation_quote": "Lễ hội ở mỗi đất nước có tên gọi khác nhau (Thinh – an ở Mi – an – ma, Song - kơ – ran ở Thái Lan, Bun – pi – mây ở Lào, Chôl Chnăm Thmây ở Cam – pu – chia) nhưng được tổ chức cùng một mốc thời gian"
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Lễ hội té nước cũng đồng thời là nghi thức đón năm mới của tất cả các quốc gia Đông Nam Á.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở lượng từ tuyệt đối \"tất cả các quốc gia Đông Nam Á\". Tư liệu ghi rõ lễ hội té nước chỉ là nghi thức đón năm mới ở \"một số nước Đông Nam Á\" (như Mi-an-ma, Thái Lan, Lào, Cam-pu-chia; trong khi Việt Nam đón Tết Nguyên đán, Phi-líp-pin đón Tết Dương lịch...).",
+            "explanation": "Sai ở lượng từ tuyệt đối \"tất cả các quốc gia Đông Nam Á\". Tư liệu ghi rõ lễ hội té nước chỉ là nghi thức đón năm mới ở \"một số nước Đông Nam Á\" (như Mi-an-ma, Thái Lan, Lào, Cam-pu-chia; trong khi Việt Nam đón Tết Nguyên đán, Phi-líp-pin đón Tết Dương lịch...).",
+            "citation_quote": "Lễ hội té nước còn là nghi thức đón năm mới ở một số nước Đông Nam Á."
+          }
+        ],
+        "explain": "Đoạn tư liệu giải thích cội nguồn và giá trị văn hóa - tín ngưỡng của lễ hội té nước ở khu vực Đông Nam Á. Bắt nguồn từ vai trò thiết yếu của nguồn nước đối với nền nông nghiệp lúa nước, lễ hội té nước ra đời nhằm cầu mong mùa màng tươi tốt, quốc thái dân an và trở thành Tết cổ truyền đón năm mới ở một số quốc gia (Mi-an-ma, Thái Lan, Lào, Cam-pu-chia — không phải tất cả các nước Đông Nam Á) vào cùng một mốc thời gian trong năm.",
+        "explanation_general": "Đoạn tư liệu giải thích cội nguồn và giá trị văn hóa - tín ngưỡng của lễ hội té nước ở khu vực Đông Nam Á. Bắt nguồn từ vai trò thiết yếu của nguồn nước đối với nền nông nghiệp lúa nước, lễ hội té nước ra đời nhằm cầu mong mùa màng tươi tốt, quốc thái dân an và trở thành Tết cổ truyền đón năm mới ở một số quốc gia (Mi-an-ma, Thái Lan, Lào, Cam-pu-chia — không phải tất cả các nước Đông Nam Á) vào cùng một mốc thời gian trong năm.",
+        "visual_summary_md": "**Lễ hội té nước ở Đông Nam Á**\n- **Nguồn gốc**: Cư dân **nông nghiệp lúa nước** coi trọng nguồn nước $\\rightarrow$ Tín ngưỡng cầu mùa màng tươi tốt, quốc thái dân an.\n- **Đặc điểm**: Khác tên gọi (*Thinh-an, Song-kơ-ran, Bun-pi-mây, Chôl Chnăm Thmây*) nhưng tổ chức **cùng một mốc thời gian**.\n- **Phạm vi**: Nghi thức đón năm mới ở **một số nước** Đông Nam Á (không phải tất cả).",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề bài — Sách giáo khoa Lịch sử 10, Bộ Chân trời sáng tạo, tr.58",
+            "verbatim_quote": "Từ xa xưa, nước có ý nghĩa đặc biệt quan trọng đối với các quốc gia có nền nông nghiệp lúa nước ở Đông Nam Á. Từ đó, những lễ hội té nước mang đậm bản sắc văn hóa truyền thống xuất hiện nhằm mục đích cầu mong mùa màng tươi tốt, quốc thái dân an, cuộc sống ấm no, hạnh phúc.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề bài — Sách giáo khoa Lịch sử 10, Bộ Chân trời sáng tạo, tr.58",
+            "verbatim_quote": "Lễ hội té nước còn là nghi thức đón năm mới ở một số nước Đông Nam Á. Lễ hội ở mỗi đất nước có tên gọi khác nhau... nhưng được tổ chức cùng một mốc thời gian",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "d7e0fe743e697fa5bde95675ea44722fd3bf2a501a6a9df8a187a166fdfc43de",
+        "isVerifiedFromKhoTaiLieu": true
+      },
+      {
+        "question_id": "ex_329f87ea09_q0042",
+        "exam_id": "ex_329f87ea09",
+        "seq_no": 42,
+        "topic": "CHỦ ĐỀ 5: VĂN MINH ĐÔNG NAM Á THỜI CỔ - TRUNG ĐẠI",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\nĐền Ăngco Vát được xây dựng dưới thời vua Suryavácman II, hoàn thành vào năm 1150 đúng vào năm vua mất. Gần 1200m2 phù điêu dọc tường hồi lang của ngôi đền thể hiện các cảnh lấy từ sử thi Ramayana hoặc các cảnh nói về chiến tích của Suryavácman II. Ở đây, chúng ta gặp chân dung dức vua hai lần: một lần đang thiết triều, một lần đang xung trận, các cảnh căng thẳng và hừng hực sát khí. Trong khi đó, các cảnh sinh hoạt và lễ hội lại êm đềm và sống động.",
+        "passage": "Đọc đoạn tư liệu sau đây:\nĐền Ăngco Vát được xây dựng dưới thời vua Suryavácman II, hoàn thành vào năm 1150 đúng vào năm vua mất. Gần 1200m2 phù điêu dọc tường hồi lang của ngôi đền thể hiện các cảnh lấy từ sử thi Ramayana hoặc các cảnh nói về chiến tích của Suryavácman II. Ở đây, chúng ta gặp chân dung dức vua hai lần: một lần đang thiết triều, một lần đang xung trận, các cảnh căng thẳng và hừng hực sát khí. Trong khi đó, các cảnh sinh hoạt và lễ hội lại êm đềm và sống động.",
+        "source": "Tư liệu đề bài — Đền Ăng-co Vát (Chủ đề Văn minh Đông Nam Á thời cổ - trung đại)",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Đền Ăngco Vát là một ngôi đền nổi tiếng của đất nước Cam – pu – chia, được hoàn thành vào thế kỉ XII.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Đền Ăng-co Vát là kiệt tác kiến trúc tôn giáo nổi tiếng của vương quốc Ăng-co (Cam-pu-chia), được xây dựng dưới thời vua Xuy-ri-a-vác-man II và hoàn thành năm 1150 (thuộc thế kỉ XII).",
+            "explanation": "Đúng. Đền Ăng-co Vát là kiệt tác kiến trúc tôn giáo nổi tiếng của vương quốc Ăng-co (Cam-pu-chia), được xây dựng dưới thời vua Xuy-ri-a-vác-man II và hoàn thành năm 1150 (thuộc thế kỉ XII).",
+            "citation_quote": "Đền Ăngco Vát được xây dựng dưới thời vua Suryavácman II, hoàn thành vào năm 1150 đúng vào năm vua mất."
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Các bức phù điêu của ngôi đền Ăngco Vát là một minh chứng cho thấy ảnh hưởng sâu sắc của văn hóa Ấn Độ và Ai Cập đến quốc gia này.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ \"và Ai Cập\". Các bức phù điêu tại Ăng-co Vát khắc họa đề tài từ sử thi Ra-ma-ya-na là minh chứng cho ảnh hưởng sâu sắc của văn hóa Ấn Độ (Hin-đu giáo và văn học Ấn Độ) tới Cam-pu-chia, hoàn toàn không chịu ảnh hưởng của văn hóa Ai Cập.",
+            "explanation": "Sai ở cụm từ \"và Ai Cập\". Các bức phù điêu tại Ăng-co Vát khắc họa đề tài từ sử thi Ra-ma-ya-na là minh chứng cho ảnh hưởng sâu sắc của văn hóa Ấn Độ (Hin-đu giáo và văn học Ấn Độ) tới Cam-pu-chia, hoàn toàn không chịu ảnh hưởng của văn hóa Ai Cập.",
+            "citation_quote": "Gần 1200m2 phù điêu dọc tường hồi lang của ngôi đền thể hiện các cảnh lấy từ sử thi Ramayana hoặc các cảnh nói về chiến tích của Suryavácman II."
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Trong ngôi đền Ăngco Vát, nghệ thuật kiến trúc và nghệ thuật điêu khắc không tách rời nhau mà có sự kết hợp hài hòa với nhau.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Không gian kiến trúc đồ sộ của ngôi đền gắn liền hữu cơ với gần 1200 mét vuông phù điêu chạm khắc liên hoàn dọc tường hồi lang, thể hiện sự hòa quyện chặt chẽ giữa kiến trúc và điêu khắc.",
+            "explanation": "Đúng. Không gian kiến trúc đồ sộ của ngôi đền gắn liền hữu cơ với gần 1200 mét vuông phù điêu chạm khắc liên hoàn dọc tường hồi lang, thể hiện sự hòa quyện chặt chẽ giữa kiến trúc và điêu khắc.",
+            "citation_quote": "Gần 1200m2 phù điêu dọc tường hồi lang của ngôi đền thể hiện các cảnh lấy từ sử thi Ramayana hoặc các cảnh nói về chiến tích của Suryavácman II."
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Thực tiễn cuộc sống là một trong những nguồn cảm hứng tạo nên sự đa dạng và phong phú cho nghệ thuật điêu khắc ở ngôi đền Ăngco Vát.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Bên cạnh nguồn cảm hứng từ sử thi tôn giáo, nghệ thuật điêu khắc phù điêu ở Ăng-co Vát còn khai thác trực tiếp từ thực tiễn lịch sử và đời sống đương thời như cảnh vua thiết triều, xung trận, cảnh sinh hoạt thường ngày và lễ hội sống động.",
+            "explanation": "Đúng. Bên cạnh nguồn cảm hứng từ sử thi tôn giáo, nghệ thuật điêu khắc phù điêu ở Ăng-co Vát còn khai thác trực tiếp từ thực tiễn lịch sử và đời sống đương thời như cảnh vua thiết triều, xung trận, cảnh sinh hoạt thường ngày và lễ hội sống động.",
+            "citation_quote": "Ở đây, chúng ta gặp chân dung dức vua hai lần: một lần đang thiết triều, một lần đang xung trận... Trong khi đó, các cảnh sinh hoạt và lễ hội lại êm đềm và sống động."
+          }
+        ],
+        "explain": "Đoạn tư liệu miêu tả giá trị kiến trúc và điêu khắc đặc sắc của đền Ăng-co Vát (Cam-pu-chia), hoàn thành vào năm 1150 (thế kỉ XII) dưới triều vua Xuy-ri-a-vác-man II. Công trình kết hợp hài hòa giữa kiến trúc đền tháp với gần 1200 mét vuông phù điêu dọc tường hồi lang. Đề tài điêu khắc vừa phản ánh ảnh hưởng sâu đậm của văn hóa Ấn Độ qua sử thi Ra-ma-ya-na (không phải văn hóa Ai Cập), vừa lấy cảm hứng phong phú từ thực tiễn chiến trận, triều chính và đời sống sinh hoạt, lễ hội bản địa.",
+        "explanation_general": "Đoạn tư liệu miêu tả giá trị kiến trúc và điêu khắc đặc sắc của đền Ăng-co Vát (Cam-pu-chia), hoàn thành vào năm 1150 (thế kỉ XII) dưới triều vua Xuy-ri-a-vác-man II. Công trình kết hợp hài hòa giữa kiến trúc đền tháp với gần 1200 mét vuông phù điêu dọc tường hồi lang. Đề tài điêu khắc vừa phản ánh ảnh hưởng sâu đậm của văn hóa Ấn Độ qua sử thi Ra-ma-ya-na (không phải văn hóa Ai Cập), vừa lấy cảm hứng phong phú từ thực tiễn chiến trận, triều chính và đời sống sinh hoạt, lễ hội bản địa.",
+        "visual_summary_md": "**Đền Ăng-co Vát (Cam-pu-chia — Hoàn thành năm 1150, thế kỉ XII)**\n- **Nghệ thuật**: Kết hợp hài hòa **Kiến trúc đền tháp** + **Điêu khắc phù điêu** (~1200 m² dọc tường hồi lang).\n- **Hai nguồn cảm hứng chủ đạo**:\n  1. Văn hóa **Ấn Độ**: Các tích truyện từ sử thi *Ra-ma-ya-na*.\n  2. **Thực tiễn cuộc sống bản địa**: Chiến tích của vua Xuy-ri-a-vác-man II (thiết triều, xung trận) + Cảnh sinh hoạt, lễ hội êm đềm.",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề bài — Đền Ăng-co Vát (Chủ đề Văn minh Đông Nam Á thời cổ - trung đại)",
+            "verbatim_quote": "Đền Ăngco Vát được xây dựng dưới thời vua Suryavácman II, hoàn thành vào năm 1150 đúng vào năm vua mất. Gần 1200m2 phù điêu dọc tường hồi lang của ngôi đền thể hiện các cảnh lấy từ sử thi Ramayana hoặc các cảnh nói về chiến tích của Suryavácman II.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 10, Bộ Kết nối tri thức với cuộc sống, tr.57",
+            "verbatim_quote": "Kiến trúc và điêu khắc Đông Nam Á đạt đến đỉnh cao rực rỡ với nhiều công trình đặc sắc, tiêu biểu là: quần thể kiến trúc đền Bô – rô – bu – đua (In – đô – nê – xi – a), Ăng – co Vát và Ăng – co Thom (Cam – pu – chia)...",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "e310506c470dd15004a87d08a16151029ed5cc5ee99ba90eea846b873ec42dfb",
+        "isVerifiedFromKhoTaiLieu": true
+      }
+    ],
+    "part3": []
   }
 ];

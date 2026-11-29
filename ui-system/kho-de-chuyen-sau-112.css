@@ -1,0 +1,252 @@
+/* ==========================================================================
+   DẤU CHÂN LỊCH SỬ — KỆ ĐỀ KHẢO THÍ TIÊU BIỂU & BỘ LỌC NHANH 243 BỘ ĐỀ
+   File        : ui-system/kho-de-chuyen-sau-112.css
+   Standards   : Zero `transition: all`, Balanced Braces, Dual-Theme Ready
+   ========================================================================== */
+
+.dcls-exam-showcase {
+  margin-top: 26px;
+  padding: 22px 24px;
+  border-radius: 16px;
+  background: linear-gradient(145deg, rgba(35, 18, 12, 0.94), rgba(22, 13, 9, 0.96));
+  border: 1.5px solid rgba(212, 175, 55, 0.55);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+  color: #fdf6e7;
+}
+
+html[data-theme="truc-thu"] .dcls-exam-showcase,
+body.theme-truc-thu .dcls-exam-showcase {
+  background: linear-gradient(145deg, #fffdf8, #f5ecd6);
+  border-color: #c8a865;
+  color: #261710;
+  box-shadow: 0 8px 24px rgba(44, 30, 24, 0.08);
+}
+
+.dcls-exam-showcase__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.dcls-exam-showcase__kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(212, 175, 55, 0.18);
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  color: #ffe08a;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+html[data-theme="truc-thu"] .dcls-exam-showcase__kicker,
+body.theme-truc-thu .dcls-exam-showcase__kicker {
+  background: rgba(123, 30, 30, 0.1);
+  border-color: rgba(123, 30, 30, 0.35);
+  color: #7b1e1e;
+}
+
+.dcls-exam-showcase__title {
+  margin: 0 0 4px;
+  font-family: "Playfair Display", "Noto Serif", Georgia, serif;
+  font-size: clamp(1.18rem, 2vw, 1.55rem);
+  font-weight: 800;
+  color: #ffd978;
+}
+
+html[data-theme="truc-thu"] .dcls-exam-showcase__title,
+body.theme-truc-thu .dcls-exam-showcase__title {
+  color: #7b1e1e;
+}
+
+.dcls-exam-showcase__sub {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #e9dac0;
+  max-width: 760px;
+}
+
+html[data-theme="truc-thu"] .dcls-exam-showcase__sub,
+body.theme-truc-thu .dcls-exam-showcase__sub {
+  color: #4a3324;
+}
+
+.dcls-exam-showcase__open-all {
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: 1.5px solid #ffd978;
+  background: linear-gradient(135deg, #d4af37, #b8860b);
+  color: #1f1008;
+  font-size: 13.5px;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.dcls-exam-showcase__open-all:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(212, 175, 55, 0.35);
+}
+
+.dcls-exam-type-pills {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 12px 0 16px;
+}
+
+.dcls-exam-type-pill {
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 175, 55, 0.42);
+  background: rgba(255, 248, 231, 0.08);
+  color: #f7ebd4;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  font-variant-numeric: tabular-nums;
+  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+html[data-theme="truc-thu"] .dcls-exam-type-pill,
+body.theme-truc-thu .dcls-exam-type-pill {
+  background: #fffdf8;
+  border-color: #cbb489;
+  color: #3d271a;
+}
+
+.dcls-exam-type-pill:hover {
+  border-color: #ffd978;
+}
+
+.dcls-exam-type-pill.active {
+  background: #8b1e1e;
+  border-color: #ffd978;
+  color: #fff9eb;
+}
+
+.dcls-exam-showcase__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+  gap: 14px;
+}
+
+.dcls-showcase-exam-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: rgba(255, 251, 242, 0.06);
+  border: 1px solid rgba(212, 175, 55, 0.32);
+  transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+html[data-theme="truc-thu"] .dcls-showcase-exam-card,
+body.theme-truc-thu .dcls-showcase-exam-card {
+  background: #ffffff;
+  border-color: #dfd0b2;
+}
+
+.dcls-showcase-exam-card:hover {
+  transform: translateY(-2px);
+  border-color: #ffd978;
+}
+
+.dcls-showcase-exam-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.dcls-showcase-exam-grade {
+  padding: 2px 9px;
+  border-radius: 6px;
+  background: rgba(212, 175, 55, 0.22);
+  color: #ffe394;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+html[data-theme="truc-thu"] .dcls-showcase-exam-grade,
+body.theme-truc-thu .dcls-showcase-exam-grade {
+  background: rgba(123, 30, 30, 0.12);
+  color: #7b1e1e;
+}
+
+.dcls-showcase-exam-verified {
+  font-size: 11px;
+  font-weight: 700;
+  color: #34d399;
+}
+
+html[data-theme="truc-thu"] .dcls-showcase-exam-verified,
+body.theme-truc-thu .dcls-showcase-exam-verified {
+  color: #047857;
+}
+
+.dcls-showcase-exam-title {
+  margin: 0 0 6px;
+  font-size: 14.5px;
+  font-weight: 800;
+  line-height: 1.38;
+  color: #fffdf8;
+}
+
+html[data-theme="truc-thu"] .dcls-showcase-exam-title,
+body.theme-truc-thu .dcls-showcase-exam-title {
+  color: #24150e;
+}
+
+.dcls-showcase-exam-meta {
+  font-size: 12px;
+  color: #decbb0;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+html[data-theme="truc-thu"] .dcls-showcase-exam-meta,
+body.theme-truc-thu .dcls-showcase-exam-meta {
+  color: #5c4332;
+}
+
+.dcls-showcase-exam-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.dcls-showcase-exam-btn {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  background: linear-gradient(135deg, #8b1e1e, #631313);
+  color: #fff8ea;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: filter 0.18s ease, transform 0.18s ease;
+}
+
+.dcls-showcase-exam-btn:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 680px) {
+  .dcls-exam-showcase {
+    padding: 16px 14px;
+  }
+}

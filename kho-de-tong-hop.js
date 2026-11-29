@@ -3,7 +3,7 @@
 // Sinh bởi: tools/sync_kho_tai_lieu_to_web.py — TUYỆT ĐỐI KHÔNG SỬA ĐỔI NỘI DUNG
 // ============================================================================
 window.KHO_DE_SYNC_META = {
-  "synced_at": "2026-11-26T17:22:16Z",
+  "synced_at": "2026-11-29T00:18:12Z",
   "source_project": "C:\\Users\\THIEN CHI\\Desktop\\kho tài liệu",
   "total_verified_questions": 4124,
   "overlay_from_uncommitted_shards": 0,
@@ -12,6 +12,9 @@ window.KHO_DE_SYNC_META = {
     "grade_10": 518,
     "grade_11": 567,
     "grade_12": 3039
+  },
+  "by_subject": {
+    "lich_su": 4124
   },
   "enriched_in_place": {
     "grade10_p1": 407,
@@ -26,6 +29,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_22d86288e9",
     "sourceExamId": "ex_22d86288e9",
+    "subject": "Lich_Su_10",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 10 · CÂU HỎI CHỦ ĐỀ 3 KHỐI 10",
     "category": "kho-de-g10-ex_22d86288e9",
     "badge": "Kho Đề Tổng Hợp · Khối 10 (83/83 câu đã kiểm định)",
@@ -5184,6 +5190,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_329f87ea09",
     "sourceExamId": "ex_329f87ea09",
+    "subject": "Lich_Su_10",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 10 · CÂU HỎI CHỦ ĐỀ 5 KHỐI 10",
     "category": "kho-de-g10-ex_329f87ea09",
     "badge": "Kho Đề Tổng Hợp · Khối 10 (51/51 câu đã kiểm định)",
@@ -8482,6 +8491,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_720a97d854",
     "sourceExamId": "ex_720a97d854",
+    "subject": "Lich_Su_10",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 10 · CÂU HỎI CHỦ ĐỀ 4 KHỐI 10 (1)",
     "category": "kho-de-g10-ex_720a97d854",
     "badge": "Kho Đề Tổng Hợp · Khối 10 (85/85 câu đã kiểm định)",
@@ -13893,6 +13905,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_72f2cd15b1",
     "sourceExamId": "ex_72f2cd15b1",
+    "subject": "Lich_Su_10",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 10 · CÂU HỎI CHỦ ĐỀ 1 KHỐI 10 BẢN CHUẨN",
     "category": "kho-de-g10-ex_72f2cd15b1",
     "badge": "Kho Đề Tổng Hợp · Khối 10 (47/47 câu đã kiểm định)",
@@ -16866,6 +16881,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_d4597673b8",
     "sourceExamId": "ex_d4597673b8",
+    "subject": "Lich_Su_10",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 10 · CÂU HỎI CHỦ ĐỀ 2 KHỐI 10 dap an",
     "category": "kho-de-g10-ex_d4597673b8",
     "badge": "Kho Đề Tổng Hợp · Khối 10 (40/41 câu đã kiểm định)",
@@ -19496,6 +19514,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_fddcbf507a",
     "sourceExamId": "ex_fddcbf507a",
+    "subject": "Lich_Su_10",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 10 · CÂU HỎI CHỦ ĐỀ 6 KHỐI 10",
     "category": "kho-de-g10-ex_fddcbf507a",
     "badge": "Kho Đề Tổng Hợp · Khối 10 (212/212 câu đã kiểm định)",
@@ -33165,6 +33186,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_07d6e3a95b",
     "sourceExamId": "ex_07d6e3a95b",
+    "subject": "Lich_Su_11",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 11 · BÀI SỐ 11",
     "category": "kho-de-g11-ex_07d6e3a95b",
     "badge": "Kho Đề Tổng Hợp · Khối 11 (40/40 câu đã kiểm định)",
@@ -35762,6 +35786,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_117f0a7589",
     "sourceExamId": "ex_117f0a7589",
+    "subject": "Lich_Su_11",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 11 · BÀI SỐ 2",
     "category": "kho-de-g11-ex_117f0a7589",
     "badge": "Kho Đề Tổng Hợp · Khối 11 (38/38 câu đã kiểm định)",
@@ -38177,6 +38204,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_5acc6b8d9a",
     "sourceExamId": "ex_5acc6b8d9a",
+    "subject": "Lich_Su_11",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 11 · CÂU HỎI BÀI SỐ 13 LỚP 11",
     "category": "kho-de-g11-ex_5acc6b8d9a",
     "badge": "Kho Đề Tổng Hợp · Khối 11 (41/41 câu đã kiểm định)",
@@ -40832,6 +40862,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_5e8e99d2e7",
     "sourceExamId": "ex_5e8e99d2e7",
+    "subject": "Lich_Su_11",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 11 · BÀI SỐ 4",
     "category": "kho-de-g11-ex_5e8e99d2e7",
     "badge": "Kho Đề Tổng Hợp · Khối 11 (40/40 câu đã kiểm định)",
@@ -43355,6 +43388,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_667c7987b0",
     "sourceExamId": "ex_667c7987b0",
+    "subject": "Lich_Su_11",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 11 · BÀI SỐ 1",
     "category": "kho-de-g11-ex_667c7987b0",
     "badge": "Kho Đề Tổng Hợp · Khối 11 (42/42 câu đã kiểm định)",
@@ -46003,6 +46039,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_694a907219",
     "sourceExamId": "ex_694a907219",
+    "subject": "Lich_Su_11",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 11 · BÀI SỐ 10 - BẢN CHUẨN",
     "category": "kho-de-g11-ex_694a907219",
     "badge": "Kho Đề Tổng Hợp · Khối 11 (40/40 câu đã kiểm định)",
@@ -48543,6 +48582,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_6e36764072",
     "sourceExamId": "ex_6e36764072",
+    "subject": "Lich_Su_11",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 11 · BÀI SỐ 8 - BẢN CHUẨN",
     "category": "kho-de-g11-ex_6e36764072",
     "badge": "Kho Đề Tổng Hợp · Khối 11 (45/48 câu đã kiểm định)",
@@ -51391,6 +51433,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_6ea6038955",
     "sourceExamId": "ex_6ea6038955",
+    "subject": "Lich_Su_11",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 11 · BÀI SỐ 5",
     "category": "kho-de-g11-ex_6ea6038955",
     "badge": "Kho Đề Tổng Hợp · Khối 11 (40/40 câu đã kiểm định)",
@@ -53946,6 +53991,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_8f2547529a",
     "sourceExamId": "ex_8f2547529a",
+    "subject": "Lich_Su_11",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 11 · BÀI SỐ 6 ĐỀ",
     "category": "kho-de-g11-ex_8f2547529a",
     "badge": "Kho Đề Tổng Hợp · Khối 11 (40/40 câu đã kiểm định)",
@@ -56469,6 +56517,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_ab1439c3e6",
     "sourceExamId": "ex_ab1439c3e6",
+    "subject": "Lich_Su_11",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 11 · BÀI SỐ 3",
     "category": "kho-de-g11-ex_ab1439c3e6",
     "badge": "Kho Đề Tổng Hợp · Khối 11 (25/25 câu đã kiểm định)",
@@ -57995,6 +58046,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_b0ec76d0af",
     "sourceExamId": "ex_b0ec76d0af",
+    "subject": "Lich_Su_11",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 11 · CÂU HOI DUNG SAI CHU DE 6 -SU 11",
     "category": "kho-de-g11-ex_b0ec76d0af",
     "badge": "Kho Đề Tổng Hợp · Khối 11 (8/8 câu đã kiểm định)",
@@ -58600,6 +58654,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_d65e6f6d6c",
     "sourceExamId": "ex_d65e6f6d6c",
+    "subject": "Lich_Su_11",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 11 · BÀI SỐ 7",
     "category": "kho-de-g11-ex_d65e6f6d6c",
     "badge": "Kho Đề Tổng Hợp · Khối 11 (45/45 câu đã kiểm định)",
@@ -61385,6 +61442,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_db2f3a9494",
     "sourceExamId": "ex_db2f3a9494",
+    "subject": "Lich_Su_11",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 11 · BÀI SỐ 12",
     "category": "kho-de-g11-ex_db2f3a9494",
     "badge": "Kho Đề Tổng Hợp · Khối 11 (40/40 câu đã kiểm định)",
@@ -63907,6 +63967,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_f2d37c3759",
     "sourceExamId": "ex_f2d37c3759",
+    "subject": "Lich_Su_11",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 11 · BÀI SỐ 6",
     "category": "kho-de-g11-ex_f2d37c3759",
     "badge": "Kho Đề Tổng Hợp · Khối 11 (40/40 câu đã kiểm định)",
@@ -66438,6 +66501,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_fede509f5d",
     "sourceExamId": "ex_fede509f5d",
+    "subject": "Lich_Su_11",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 11 · BÀI SỐ 9 - BẢN CHUẨN",
     "category": "kho-de-g11-ex_fede509f5d",
     "badge": "Kho Đề Tổng Hợp · Khối 11 (43/43 câu đã kiểm định)",
@@ -69104,6 +69170,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_00ab279f4b",
     "sourceExamId": "ex_00ab279f4b",
+    "subject": "Lich_Su_12",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 12 · Ngân hàng 3 Bộ Sách GDPT 2018 - Bài 7: Cuộc kháng chiến chống thực dân Pháp (1945 - 1954)",
     "category": "kho-de-g12-ex_00ab279f4b",
     "badge": "Kho Đề Tổng Hợp · Khối 12 (59/59 câu đã kiểm định)",
@@ -72711,6 +72780,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_0d4dc87df5",
     "sourceExamId": "ex_0d4dc87df5",
+    "subject": "Lich_Su_12",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 12 · Ngân hàng 3 Bộ Sách GDPT 2018 - Bài 14: Hoạt động đối ngoại của Việt Nam từ năm 1975 đến nay",
     "category": "kho-de-g12-ex_0d4dc87df5",
     "badge": "Kho Đề Tổng Hợp · Khối 12 (51/51 câu đã kiểm định)",
@@ -76102,6 +76174,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_26dced9340",
     "sourceExamId": "ex_26dced9340",
+    "subject": "Lich_Su_12",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 12 · Ngân hàng 3 Bộ Sách GDPT 2018 - Bài 11: Thành tựu cơ bản và bài học của công cuộc Đổi mới ở Việt Nam từ năm 1986 đến nay",
     "category": "kho-de-g12-ex_26dced9340",
     "badge": "Kho Đề Tổng Hợp · Khối 12 (43/44 câu đã kiểm định)",
@@ -78794,6 +78869,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_3cf9e810db",
     "sourceExamId": "ex_3cf9e810db",
+    "subject": "Lich_Su_12",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 12 · TN_-_12-_BÀI_2-2026",
     "category": "kho-de-g12-ex_3cf9e810db",
     "badge": "Kho Đề Tổng Hợp · Khối 12 (28/28 câu đã kiểm định)",
@@ -80590,6 +80668,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_3d618232c7",
     "sourceExamId": "ex_3d618232c7",
+    "subject": "Lich_Su_12",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 12 · Ngân hàng 3 Bộ Sách GDPT 2018 - Bài 2: Trật tự thế giới trong Chiến tranh lạnh",
     "category": "kho-de-g12-ex_3d618232c7",
     "badge": "Kho Đề Tổng Hợp · Khối 12 (180/180 câu đã kiểm định)",
@@ -92057,6 +92138,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_4f9cb1f128",
     "sourceExamId": "ex_4f9cb1f128",
+    "subject": "Lich_Su_12",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 12 · ÔN_BÀI_6-9_-_-2026_SỬ_12",
     "category": "kho-de-g12-ex_4f9cb1f128",
     "badge": "Kho Đề Tổng Hợp · Khối 12 (221/221 câu đã kiểm định)",
@@ -105636,6 +105720,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_5d2de22ead",
     "sourceExamId": "ex_5d2de22ead",
+    "subject": "Lich_Su_12",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 12 · Ngân hàng 3 Bộ Sách GDPT 2018 - Bài 13: Hoạt động đối ngoại của Việt Nam trong kháng chiến chống Pháp (1945 - 1954) và kháng chiến chống Mỹ (1954 - 1975)",
     "category": "kho-de-g12-ex_5d2de22ead",
     "badge": "Kho Đề Tổng Hợp · Khối 12 (97/97 câu đã kiểm định)",
@@ -111584,6 +111671,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_6417632171",
     "sourceExamId": "ex_6417632171",
+    "subject": "Lich_Su_12",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 12 · Ngân hàng 3 Bộ Sách GDPT 2018 - Bài 6: Cách mạng tháng Tám năm 1945",
     "category": "kho-de-g12-ex_6417632171",
     "badge": "Kho Đề Tổng Hợp · Khối 12 (278/278 câu đã kiểm định)",
@@ -129133,6 +129223,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_848df5f56a",
     "sourceExamId": "ex_848df5f56a",
+    "subject": "Lich_Su_12",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 12 · Ngân hàng 3 Bộ Sách GDPT 2018 - Bài 12: Hoạt động đối ngoại của Việt Nam trong đấu tranh giành độc lập dân tộc (đầu thế kỉ XX đến Cách mạng tháng Tám năm 1945)",
     "category": "kho-de-g12-ex_848df5f56a",
     "badge": "Kho Đề Tổng Hợp · Khối 12 (39/39 câu đã kiểm định)",
@@ -131606,6 +131699,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_8d13a40dc5",
     "sourceExamId": "ex_8d13a40dc5",
+    "subject": "Lich_Su_12",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 12 · Ngân hàng 3 Bộ Sách GDPT 2018 - Bài 5: Cộng đồng ASEAN: Từ ý tưởng đến hiện thực",
     "category": "kho-de-g12-ex_8d13a40dc5",
     "badge": "Kho Đề Tổng Hợp · Khối 12 (465/465 câu đã kiểm định)",
@@ -161101,6 +161197,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_93faa5121b",
     "sourceExamId": "ex_93faa5121b",
+    "subject": "Lich_Su_12",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 12 · Ngân hàng 3 Bộ Sách GDPT 2018 - Bài 8: Cuộc kháng chiến chống Mỹ, cứu nước (1954 - 1975)",
     "category": "kho-de-g12-ex_93faa5121b",
     "badge": "Kho Đề Tổng Hợp · Khối 12 (28/28 câu đã kiểm định)",
@@ -162867,6 +162966,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_a08f8b712b",
     "sourceExamId": "ex_a08f8b712b",
+    "subject": "Lich_Su_12",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 12 · Ngân hàng 3 Bộ Sách GDPT 2018 - Bài 10: Khái quát về công cuộc Đổi mới ở Việt Nam từ năm 1986 đến nay",
     "category": "kho-de-g12-ex_a08f8b712b",
     "badge": "Kho Đề Tổng Hợp · Khối 12 (222/222 câu đã kiểm định)",
@@ -177068,6 +177170,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_a356efb56f",
     "sourceExamId": "ex_a356efb56f",
+    "subject": "Lich_Su_12",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 12 · Ngân hàng 3 Bộ Sách GDPT 2018 - Bài 1: Liên hợp quốc",
     "category": "kho-de-g12-ex_a356efb56f",
     "badge": "Kho Đề Tổng Hợp · Khối 12 (24/24 câu đã kiểm định)",
@@ -178602,6 +178707,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_a40c13254d",
     "sourceExamId": "ex_a40c13254d",
+    "subject": "Lich_Su_12",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 12 · Ngân hàng 3 Bộ Sách GDPT 2018 - Bài 4: Sự ra đời và phát triển của Hiệp hội các quốc gia Đông Nam Á (ASEAN)",
     "category": "kho-de-g12-ex_a40c13254d",
     "badge": "Kho Đề Tổng Hợp · Khối 12 (812/812 câu đã kiểm định)",
@@ -229307,6 +229415,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_a56c48fe1a",
     "sourceExamId": "ex_a56c48fe1a",
+    "subject": "Lich_Su_12",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 12 · TN_-12-_BÀI_3-_2026",
     "category": "kho-de-g12-ex_a56c48fe1a",
     "badge": "Kho Đề Tổng Hợp · Khối 12 (23/23 câu đã kiểm định)",
@@ -230822,6 +230933,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_d3fd4bd15e",
     "sourceExamId": "ex_d3fd4bd15e",
+    "subject": "Lich_Su_12",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 12 · Ngân hàng 3 Bộ Sách GDPT 2018 - Bài 9: Cuộc đấu tranh bảo vệ Tổ quốc từ sau tháng 4 - 1975 đến nay",
     "category": "kho-de-g12-ex_d3fd4bd15e",
     "badge": "Kho Đề Tổng Hợp · Khối 12 (39/39 câu đã kiểm định)",
@@ -233322,6 +233436,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_d42bf99c7d",
     "sourceExamId": "ex_d42bf99c7d",
+    "subject": "Lich_Su_12",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 12 · ĐỀ_CƯƠNG_ÔN_TẬP_CUỐI_KÌ_1-2026",
     "category": "kho-de-g12-ex_d42bf99c7d",
     "badge": "Kho Đề Tổng Hợp · Khối 12 (112/112 câu đã kiểm định)",
@@ -240110,6 +240227,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_d714742869",
     "sourceExamId": "ex_d714742869",
+    "subject": "Lich_Su_12",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 12 · Ngân hàng 3 Bộ Sách GDPT 2018 - Bài 15: Hồ Chí Minh - Anh hùng giải phóng dân tộc",
     "category": "kho-de-g12-ex_d714742869",
     "badge": "Kho Đề Tổng Hợp · Khối 12 (180/180 câu đã kiểm định)",
@@ -251629,6 +251749,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_da0bdff5c6",
     "sourceExamId": "ex_da0bdff5c6",
+    "subject": "Lich_Su_12",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 12 · Ngân hàng 3 Bộ Sách GDPT 2018 - Bài 3: Trật tự thế giới sau Chiến tranh lạnh",
     "category": "kho-de-g12-ex_da0bdff5c6",
     "badge": "Kho Đề Tổng Hợp · Khối 12 (34/34 câu đã kiểm định)",
@@ -253754,6 +253877,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_da15354ce2",
     "sourceExamId": "ex_da15354ce2",
+    "subject": "Lich_Su_12",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 12 · TN_-12-__BÀI_1-_2026",
     "category": "kho-de-g12-ex_da15354ce2",
     "badge": "Kho Đề Tổng Hợp · Khối 12 (27/27 câu đã kiểm định)",
@@ -255483,6 +255609,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_f15b5faafb",
     "sourceExamId": "ex_f15b5faafb",
+    "subject": "Lich_Su_12",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 12 · TN_-_12-_BÀI_5_-2026",
     "category": "kho-de-g12-ex_f15b5faafb",
     "badge": "Kho Đề Tổng Hợp · Khối 12 (26/26 câu đã kiểm định)",
@@ -257187,6 +257316,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_f7e0cb6082",
     "sourceExamId": "ex_f7e0cb6082",
+    "subject": "Lich_Su_12",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 12 · TN_-12-_BÀI_4-2026",
     "category": "kho-de-g12-ex_f7e0cb6082",
     "badge": "Kho Đề Tổng Hợp · Khối 12 (27/27 câu đã kiểm định)",
@@ -258954,6 +259086,9 @@ window.KHO_DE_TONG_HOP_EXAMS = [
   {
     "id": "kho-de-ex_fa626ce2fb",
     "sourceExamId": "ex_fa626ce2fb",
+    "subject": "Lich_Su_12",
+    "subjectGroup": "lich_su",
+    "subjectLabel": "Lịch sử",
     "title": "Lịch sử 12 · Ngân hàng 3 Bộ Sách GDPT 2018 - Bài 16: Dấu ấn Hồ Chí Minh trong lòng nhân dân thế giới",
     "category": "kho-de-g12-ex_fa626ce2fb",
     "badge": "Kho Đề Tổng Hợp · Khối 12 (24/24 câu đã kiểm định)",

@@ -1200,35 +1200,66 @@ window.GRADE11_ARCHIVE_EXAMS = [
         "statements": [
           {
             "letter": "a",
+            "key": "a",
             "text": "Các cuộc cách mạng tư sản có mục tiêu chung là lật đổ chế độ phong kiến, thực dân, thiết lập nền thống trị của giai cấp vô sản",
-            "isTrue": false
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ 'thiết lập nền thống trị của giai cấp vô sản'. Các cuộc cách mạng tư sản có mục tiêu chung là lật đổ chế độ phong kiến, thực dân cùng tàn tích của nó, thiết lập nền thống trị của giai cấp tư sản và mở đường cho chủ nghĩa tư bản phát triển (thiết lập chuyên chính vô sản là mục tiêu của cách mạng xã hội chủ nghĩa).",
+            "explanation": "Sai ở cụm từ 'thiết lập nền thống trị của giai cấp vô sản'. Các cuộc cách mạng tư sản có mục tiêu chung là lật đổ chế độ phong kiến, thực dân cùng tàn tích của nó, thiết lập nền thống trị của giai cấp tư sản và mở đường cho chủ nghĩa tư bản phát triển (thiết lập chuyên chính vô sản là mục tiêu của cách mạng xã hội chủ nghĩa).",
+            "citation_quote": "Các cuộc cách mạng tư sản đều giành thắng lợi, lật đổ chế độ phong kiến, thực dân và thiết lập chế độ tư bản chủ nghĩa."
           },
           {
             "letter": "b",
+            "key": "b",
             "text": "Đầu thế kỉ XVII, Anh là nước có nền kinh tế phát triển nhất châu Âu, đặc biệt là công nghiệp sản xuất len dạ và ngoại thương",
-            "isTrue": true
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Theo chuẩn kiến thức 3 bộ SGK Lịch sử 11, đầu thế kỉ XVII, Anh là quốc gia có nền kinh tế tư bản chủ nghĩa phát triển nhất châu Âu, đặc biệt là ngành công nghiệp dệt len, dạ và hoạt động ngoại thương.",
+            "explanation": "Đúng. Theo chuẩn kiến thức 3 bộ SGK Lịch sử 11, đầu thế kỉ XVII, Anh là quốc gia có nền kinh tế tư bản chủ nghĩa phát triển nhất châu Âu, đặc biệt là ngành công nghiệp dệt len, dạ và hoạt động ngoại thương.",
+            "citation_quote": "Ở Anh (đầu thế kỉ XVII): công nghiệp len, dạ phát triển nhất, phong trào 'rào đất cướp ruộng' làm xuất hiện tầng lớp quý tộc mới kinh doanh theo lối tư bản."
           },
           {
             "letter": "c",
+            "key": "c",
             "text": "Cách mạng tư sản Pháp diễn ra dưới hình thức nội chiến kết hợp với chiến tranh giải phóng dân tộc",
-            "isTrue": true
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ 'chiến tranh giải phóng dân tộc'. Nước Pháp trước cách mạng năm 1789 là một quốc gia độc lập dưới chế độ quân chủ chuyên chế chứ không bị ngoại bang đô hộ; do đó Cách mạng tư sản Pháp diễn ra dưới hình thức nội chiến cách mạng kết hợp với chiến tranh bảo vệ Tổ quốc (chống liên minh phong kiến châu Âu can thiệp), không phải chiến tranh giải phóng dân tộc.",
+            "explanation": "Sai ở cụm từ 'chiến tranh giải phóng dân tộc'. Nước Pháp trước cách mạng năm 1789 là một quốc gia độc lập dưới chế độ quân chủ chuyên chế chứ không bị ngoại bang đô hộ; do đó Cách mạng tư sản Pháp diễn ra dưới hình thức nội chiến cách mạng kết hợp với chiến tranh bảo vệ Tổ quốc (chống liên minh phong kiến châu Âu can thiệp), không phải chiến tranh giải phóng dân tộc.",
+            "citation_quote": "Cách mạng tư sản Pháp đã lật đổ chế độ quân chủ chuyên chế, thiết lập chế độ cộng hòa"
           },
           {
             "letter": "d",
+            "key": "d",
             "text": "Lãnh đạo cuộc đấu tranh giành độc lập ở 13 thuộc địa Anh ở Bắc Mĩ là giai cấp tư sản và tầng lớp quý tộc mới",
-            "isTrue": false
-          },
-          {
-            "letter": "e",
-            "text": "Cách mạng tư sản Anh đã mở ra thời đại mới: thời đại thắng lợi và củng cố của chủ nghĩa tư bản ở các nước Âu – Mỹ",
-            "isTrue": false
-          },
-          {
-            "letter": "f",
-            "text": "Mức độ thắng lợi của các cuộc cách mạng tư sản không phụ thuộc vào điều kiện lịch sử",
-            "isTrue": false
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ 'tầng lớp quý tộc mới'. Lực lượng lãnh đạo Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mĩ là liên minh giai cấp tư sản và tầng lớp chủ nô; còn liên minh giai cấp tư sản và tầng lớp quý tộc mới là lực lượng lãnh đạo Cách mạng tư sản Anh thế kỉ XVII.",
+            "explanation": "Sai ở cụm từ 'tầng lớp quý tộc mới'. Lực lượng lãnh đạo Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mĩ là liên minh giai cấp tư sản và tầng lớp chủ nô; còn liên minh giai cấp tư sản và tầng lớp quý tộc mới là lực lượng lãnh đạo Cách mạng tư sản Anh thế kỉ XVII.",
+            "citation_quote": "Giai cấp lãnh đạo: Giai cấp tư sản hoặc liên minh với giai cấp/tầng lớp tư sản hóa (ở Anh: tư sản và quý tộc mới; ở 13 thuộc địa Bắc Mỹ: tư sản và chủ nô; ở Pháp: giai cấp tư sản)."
           }
-        ]
+        ],
+        "question_id": "ex_667c7987b0_q0033",
+        "topic": "Bài 1: Một số vấn đề chung về cách mạng tư sản",
+        "difficulty": "thong_hieu",
+        "explain": "Câu hỏi kiểm tra toàn diện kiến thức cơ bản về các cuộc cách mạng tư sản tiêu biểu thời cận đại (mục tiêu chung, tiền đề kinh tế nước Anh, hình thức diễn ra của Cách mạng tư sản Pháp và giai cấp lãnh đạo ở Bắc Mĩ). Chỉ có nhận định b đúng; các nhận định a, c, d đều đánh tráo khái niệm lịch sử quan trọng.",
+        "explanation_general": "Câu hỏi kiểm tra toàn diện kiến thức cơ bản về các cuộc cách mạng tư sản tiêu biểu thời cận đại (mục tiêu chung, tiền đề kinh tế nước Anh, hình thức diễn ra của Cách mạng tư sản Pháp và giai cấp lãnh đạo ở Bắc Mĩ). Chỉ có nhận định b đúng; các nhận định a, c, d đều đánh tráo khái niệm lịch sử quan trọng.",
+        "visual_summary_md": "| Cuộc cách mạng tư sản | Lãnh đạo | Hình thức diễn ra |\n|---|---|---|\n| Anh (thế kỉ XVII) | Tư sản + Quý tộc mới | Nội chiến cách mạng |\n| 13 thuộc địa Bắc Mĩ (thế kỉ XVIII) | Tư sản + Chủ nô | Chiến tranh giải phóng dân tộc |\n| Pháp (cuối thế kỉ XVIII) | Giai cấp tư sản | Nội chiến cách mạng + Chiến tranh bảo vệ Tổ quốc |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Sách giáo khoa Lịch sử 11, Bộ Cánh diều, tr. 10 (Tư liệu chuẩn #49)",
+            "verbatim_quote": "Các cuộc cách mạng tư sản đều giành thắng lợi, lật đổ chế độ phong kiến, thực dân và thiết lập chế độ tư bản chủ nghĩa... Cách mạng tư sản Pháp đã lật đổ chế độ quân chủ chuyên chế, thiết lập chế độ cộng hòa",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 — Đối chiếu 3 bộ sách GDPT 2018 (Bài 1 & Bài 2)",
+            "verbatim_quote": "Ở Anh (đầu thế kỉ XVII): công nghiệp len, dạ phát triển nhất... Giai cấp lãnh đạo: Giai cấp tư sản hoặc liên minh với giai cấp/tầng lớp tư sản hóa (ở Anh: tư sản và quý tộc mới; ở 13 thuộc địa Bắc Mỹ: tư sản và chủ nô; ở Pháp: giai cấp tư sản).",
+            "confidence": 0.98
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
       },
       {
         "passage": "Tư liệu 1: “Tất cả mọi người sinh ra có quyền bình đẳng. Tạo hóa cho họ những quyền không ai có thể xâm phạm được; trong những quyền ấy, có quyền được sống, quyền tự do và quyền mưu cầu hạnh phúc”. (Tuyên ngôn Độc lập (Mĩ, năm 1776) Tư liệu 2: “Điều 1. Con người sinh ra đều có quyền tự do và bình đẳng. Những sự phân biệt xã hội chỉ có thể dựa trên lợi ích chung. Điều 17. Quyền tư hữu là quyền bất khả xâm phạm và thiêng liêng không ai có thể bị tước bỏ” (Tuyên ngôn Nhân quyền và Dân quyền (Pháp, năm 1789))",
@@ -1241,7 +1272,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Bản Tuyên ngôn Nhân quyền và Dân quyền được Quốc hội Lập hiến Pháp thông qua vào tháng 8 năm 1789, là văn kiện lịch sử tiêu biểu ra đời từ cuộc Cách mạng tư sản Pháp cuối thế kỉ XVIII.",
             "explanation": "Đúng. Bản Tuyên ngôn Nhân quyền và Dân quyền được Quốc hội Lập hiến Pháp thông qua vào tháng 8 năm 1789, là văn kiện lịch sử tiêu biểu ra đời từ cuộc Cách mạng tư sản Pháp cuối thế kỉ XVIII.",
-            "citation_quote": "Tuyên ngôn Nhân quyền và Dân quyền (Pháp, năm 1789)"
+            "citation_quote": "Tuyên ngôn Nhân quyền và Dân quyền (Pháp, năm 1789)",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -1250,7 +1282,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Cả Tuyên ngôn Độc lập của Mĩ (1776) và Tuyên ngôn Nhân quyền và Dân quyền của Pháp (1789) đều thấm nhuần tư tưởng Ánh sáng, khẳng định con người sinh ra tự do, bình đẳng, đề cao các quyền tự nhiên thiêng liêng của con người và quyền công dân.",
             "explanation": "Đúng. Cả Tuyên ngôn Độc lập của Mĩ (1776) và Tuyên ngôn Nhân quyền và Dân quyền của Pháp (1789) đều thấm nhuần tư tưởng Ánh sáng, khẳng định con người sinh ra tự do, bình đẳng, đề cao các quyền tự nhiên thiêng liêng của con người và quyền công dân.",
-            "citation_quote": "Tất cả mọi người sinh ra có quyền bình đẳng... Con người sinh ra đều có quyền tự do và bình đẳng."
+            "citation_quote": "Tất cả mọi người sinh ra có quyền bình đẳng... Con người sinh ra đều có quyền tự do và bình đẳng.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -1259,7 +1292,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'không đề cao quyền tư hữu cá nhân'. Trái ngược hoàn toàn với mệnh đề, Điều 17 của Tuyên ngôn Nhân quyền và Dân quyền năm 1789 đề cao tuyệt đối quyền tư hữu tư sản khi khẳng định: 'Quyền tư hữu là quyền bất khả xâm phạm và thiêng liêng không ai có thể bị tước bỏ'.",
             "explanation": "Sai ở cụm từ 'không đề cao quyền tư hữu cá nhân'. Trái ngược hoàn toàn với mệnh đề, Điều 17 của Tuyên ngôn Nhân quyền và Dân quyền năm 1789 đề cao tuyệt đối quyền tư hữu tư sản khi khẳng định: 'Quyền tư hữu là quyền bất khả xâm phạm và thiêng liêng không ai có thể bị tước bỏ'.",
-            "citation_quote": "Điều 17. Quyền tư hữu là quyền bất khả xâm phạm và thiêng liêng không ai có thể bị tước bỏ"
+            "citation_quote": "Điều 17. Quyền tư hữu là quyền bất khả xâm phạm và thiêng liêng không ai có thể bị tước bỏ",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -1268,7 +1302,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Mở đầu bản Tuyên ngôn Độc lập ngày 2/9/1945 khai sinh nước Việt Nam Dân chủ Cộng hòa, Chủ tịch Hồ Chí Minh đã trích dẫn nguyên văn những câu bất hủ trong Tuyên ngôn Độc lập năm 1776 của Mĩ và Tuyên ngôn Nhân quyền và Dân quyền năm 1789 của Pháp để nâng tầm từ quyền con người lên quyền tự quyết bình đẳng của mọi dân tộc.",
             "explanation": "Đúng. Mở đầu bản Tuyên ngôn Độc lập ngày 2/9/1945 khai sinh nước Việt Nam Dân chủ Cộng hòa, Chủ tịch Hồ Chí Minh đã trích dẫn nguyên văn những câu bất hủ trong Tuyên ngôn Độc lập năm 1776 của Mĩ và Tuyên ngôn Nhân quyền và Dân quyền năm 1789 của Pháp để nâng tầm từ quyền con người lên quyền tự quyết bình đẳng của mọi dân tộc.",
-            "citation_quote": "Tất cả mọi người sinh ra có quyền bình đẳng. Tạo hóa cho họ những quyền không ai có thể xâm phạm được; trong những quyền ấy, có quyền được sống, quyền tự do và quyền mưu cầu hạnh phúc."
+            "citation_quote": "Tất cả mọi người sinh ra có quyền bình đẳng. Tạo hóa cho họ những quyền không ai có thể xâm phạm được; trong những quyền ấy, có quyền được sống, quyền tự do và quyền mưu cầu hạnh phúc.",
+            "key": "d"
           }
         ],
         "question_id": "ex_667c7987b0_q0035",
@@ -1304,7 +1339,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu mở đầu bằng khẳng định: 'Các cuộc cách mạng tư sản có hai nhiệm vụ cơ bản là dân tộc và dân chủ'.",
             "explanation": "Đúng. Tư liệu mở đầu bằng khẳng định: 'Các cuộc cách mạng tư sản có hai nhiệm vụ cơ bản là dân tộc và dân chủ'.",
-            "citation_quote": "Các cuộc cách mạng tư sản có hai nhiệm vụ cơ bản là dân tộc và dân chủ"
+            "citation_quote": "Các cuộc cách mạng tư sản có hai nhiệm vụ cơ bản là dân tộc và dân chủ",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -1313,7 +1349,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đối chiếu với tư liệu, việc Cách mạng tư sản Pháp xóa bỏ chế độ phong kiến chuyên chế, xác lập nền cộng hòa dân chủ tư sản và giải quyết vấn đề ruộng đất (quyền tư hữu) cho nông dân chính là việc thực hiện nhiệm vụ dân chủ.",
             "explanation": "Đúng. Đối chiếu với tư liệu, việc Cách mạng tư sản Pháp xóa bỏ chế độ phong kiến chuyên chế, xác lập nền cộng hòa dân chủ tư sản và giải quyết vấn đề ruộng đất (quyền tư hữu) cho nông dân chính là việc thực hiện nhiệm vụ dân chủ.",
-            "citation_quote": "Nhiệm vụ dân chủ thể hiện thông qua việc xóa bỏ chế độ phong kiến chuyên chế, xác lập nền dân chủ tư sản, mỗi người dân đều có quyền tự do chính trị, tự do kinh doanh và có quyền tư hữu"
+            "citation_quote": "Nhiệm vụ dân chủ thể hiện thông qua việc xóa bỏ chế độ phong kiến chuyên chế, xác lập nền dân chủ tư sản, mỗi người dân đều có quyền tự do chính trị, tự do kinh doanh và có quyền tư hữu",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -1322,7 +1359,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở lượng từ tuyệt đối 'chỉ'. Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mĩ không chỉ thực hiện nhiệm vụ dân tộc (lật đổ ách thống trị của thực dân Anh, giành độc lập, thống nhất thị trường) mà còn thực hiện nhiệm vụ dân chủ (xác lập nhà nước cộng hòa tư sản theo Hiến pháp 1787, công nhận quyền tự do kinh doanh và quyền tư hữu).",
             "explanation": "Sai ở lượng từ tuyệt đối 'chỉ'. Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mĩ không chỉ thực hiện nhiệm vụ dân tộc (lật đổ ách thống trị của thực dân Anh, giành độc lập, thống nhất thị trường) mà còn thực hiện nhiệm vụ dân chủ (xác lập nhà nước cộng hòa tư sản theo Hiến pháp 1787, công nhận quyền tự do kinh doanh và quyền tư hữu).",
-            "citation_quote": "Các cuộc cách mạng tư sản có hai nhiệm vụ cơ bản là dân tộc và dân chủ"
+            "citation_quote": "Các cuộc cách mạng tư sản có hai nhiệm vụ cơ bản là dân tộc và dân chủ",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -1331,7 +1369,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Cách mạng tư sản Pháp cuối thế kỉ XVIII vừa thực hiện nhiệm vụ dân tộc (xóa bỏ cát cứ phong kiến và hàng rào thuế quan nội địa, thống nhất thị trường dân tộc, bảo vệ độc lập Tổ quốc), vừa thực hiện triệt để nhiệm vụ dân chủ (lật đổ chế độ quân chủ chuyên chế, xóa bỏ đẳng cấp phong kiến, giải quyết ruộng đất cho nông dân).",
             "explanation": "Đúng. Cách mạng tư sản Pháp cuối thế kỉ XVIII vừa thực hiện nhiệm vụ dân tộc (xóa bỏ cát cứ phong kiến và hàng rào thuế quan nội địa, thống nhất thị trường dân tộc, bảo vệ độc lập Tổ quốc), vừa thực hiện triệt để nhiệm vụ dân chủ (lật đổ chế độ quân chủ chuyên chế, xóa bỏ đẳng cấp phong kiến, giải quyết ruộng đất cho nông dân).",
-            "citation_quote": "Các cuộc cách mạng tư sản có hai nhiệm vụ cơ bản là dân tộc và dân chủ"
+            "citation_quote": "Các cuộc cách mạng tư sản có hai nhiệm vụ cơ bản là dân tộc và dân chủ",
+            "key": "d"
           }
         ],
         "question_id": "ex_667c7987b0_q0036",
@@ -1367,7 +1406,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định rõ: 'Do điều kiện lịch sử ở mỗi nước khác nhau nên thắng lợi của các cuộc cách mạng tư sản cũng khác nhau'.",
             "explanation": "Đúng. Tư liệu khẳng định rõ: 'Do điều kiện lịch sử ở mỗi nước khác nhau nên thắng lợi của các cuộc cách mạng tư sản cũng khác nhau'.",
-            "citation_quote": "Do điều kiện lịch sử ở mỗi nước khác nhau nên thắng lợi của các cuộc cách mạng tư sản cũng khác nhau."
+            "citation_quote": "Do điều kiện lịch sử ở mỗi nước khác nhau nên thắng lợi của các cuộc cách mạng tư sản cũng khác nhau.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -1376,7 +1416,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'thiết lập chế độ Cộng hòa'. Theo tư liệu, kết quả cuối cùng sau cuộc Cách mạng tư sản Anh thế kỉ XVII là lật đổ chế độ quân chủ chuyên chế và thiết lập chế độ quân chủ lập hiến (chế độ cộng hòa mới là thành quả của Cách mạng tư sản Pháp và Bắc Mĩ).",
             "explanation": "Sai ở cụm từ 'thiết lập chế độ Cộng hòa'. Theo tư liệu, kết quả cuối cùng sau cuộc Cách mạng tư sản Anh thế kỉ XVII là lật đổ chế độ quân chủ chuyên chế và thiết lập chế độ quân chủ lập hiến (chế độ cộng hòa mới là thành quả của Cách mạng tư sản Pháp và Bắc Mĩ).",
-            "citation_quote": "Cách mạng tư sản Anh đã lật đổ chế độ quân chủ chuyên chế, thiết lập chế độ quân chủ lập hiến."
+            "citation_quote": "Cách mạng tư sản Anh đã lật đổ chế độ quân chủ chuyên chế, thiết lập chế độ quân chủ lập hiến.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -1385,7 +1426,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu nêu rõ điểm chung của các cuộc cách mạng tư sản là đều giành thắng lợi, lật đổ chế độ phong kiến, thực dân và thiết lập chế độ tư bản chủ nghĩa, qua đó mở đường cho kinh tế hàng hóa tư bản chủ nghĩa phát triển.",
             "explanation": "Đúng. Tư liệu nêu rõ điểm chung của các cuộc cách mạng tư sản là đều giành thắng lợi, lật đổ chế độ phong kiến, thực dân và thiết lập chế độ tư bản chủ nghĩa, qua đó mở đường cho kinh tế hàng hóa tư bản chủ nghĩa phát triển.",
-            "citation_quote": "Các cuộc cách mạng tư sản đều giành thắng lợi, lật đổ chế độ phong kiến, thực dân và thiết lập chế độ tư bản chủ nghĩa."
+            "citation_quote": "Các cuộc cách mạng tư sản đều giành thắng lợi, lật đổ chế độ phong kiến, thực dân và thiết lập chế độ tư bản chủ nghĩa.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -1394,7 +1436,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở lượng từ 'đều lật đổ chế độ phong kiến, thiết lập chế độ quân chủ lập hiến'. Ở 13 thuộc địa Bắc Mĩ không có chế độ phong kiến mà lật đổ ách thống trị của thực dân Anh, lập nền cộng hòa tổng thống; ở Pháp lật đổ quân chủ chuyên chế để thiết lập chế độ cộng hòa; chỉ có Anh thiết lập chế độ quân chủ lập hiến.",
             "explanation": "Sai ở lượng từ 'đều lật đổ chế độ phong kiến, thiết lập chế độ quân chủ lập hiến'. Ở 13 thuộc địa Bắc Mĩ không có chế độ phong kiến mà lật đổ ách thống trị của thực dân Anh, lập nền cộng hòa tổng thống; ở Pháp lật đổ quân chủ chuyên chế để thiết lập chế độ cộng hòa; chỉ có Anh thiết lập chế độ quân chủ lập hiến.",
-            "citation_quote": "Cách mạng tư sản Anh đã lật đổ chế độ quân chủ chuyên chế, thiết lập chế độ quân chủ lập hiến. Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mĩ đã lật đổ sự thống trị của thực dân Anh, giành được độc lập dân tộc. Cách mạng tư sản Pháp đã lật đổ chế độ quân chủ chuyên chế, thiết lập chế độ cộng hòa"
+            "citation_quote": "Cách mạng tư sản Anh đã lật đổ chế độ quân chủ chuyên chế, thiết lập chế độ quân chủ lập hiến. Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mĩ đã lật đổ sự thống trị của thực dân Anh, giành được độc lập dân tộc. Cách mạng tư sản Pháp đã lật đổ chế độ quân chủ chuyên chế, thiết lập chế độ cộng hòa",
+            "key": "d"
           }
         ],
         "question_id": "ex_667c7987b0_q0037",
@@ -1430,7 +1473,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Dưới chế độ quân chủ chuyên chế ở Anh trước cách mạng, nhà vua nắm mọi quyền lực tối cao và chuyên quyền độc đoán, tự ý đặt ra thuế mới mà không cần thông qua Quốc hội.",
             "explanation": "Đúng. Dưới chế độ quân chủ chuyên chế ở Anh trước cách mạng, nhà vua nắm mọi quyền lực tối cao và chuyên quyền độc đoán, tự ý đặt ra thuế mới mà không cần thông qua Quốc hội.",
-            "citation_quote": "Ở Anh, nhà vua nắm mọi quyền lực, cai trị độc đoán, tự ý đánh thuế mà không cần hỏi ý kiến của Quốc hội."
+            "citation_quote": "Ở Anh, nhà vua nắm mọi quyền lực, cai trị độc đoán, tự ý đánh thuế mà không cần hỏi ý kiến của Quốc hội.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -1439,7 +1483,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'tôn trọng quyền quyết định của Quốc hội'. Tư liệu chỉ rõ nhà vua cai trị độc đoán, tự ý đánh thuế mà không cần hỏi ý kiến của Quốc hội, chà đạp lên quyền hạn của Quốc hội.",
             "explanation": "Sai ở cụm từ 'tôn trọng quyền quyết định của Quốc hội'. Tư liệu chỉ rõ nhà vua cai trị độc đoán, tự ý đánh thuế mà không cần hỏi ý kiến của Quốc hội, chà đạp lên quyền hạn của Quốc hội.",
-            "citation_quote": "Ở Anh, nhà vua nắm mọi quyền lực, cai trị độc đoán, tự ý đánh thuế mà không cần hỏi ý kiến của Quốc hội."
+            "citation_quote": "Ở Anh, nhà vua nắm mọi quyền lực, cai trị độc đoán, tự ý đánh thuế mà không cần hỏi ý kiến của Quốc hội.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -1448,7 +1493,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu phản ánh sự xung đột gay gắt trên lĩnh vực tôn giáo – tư tưởng khi nhà vua đứng đầu Giáo hội Anh (Anh giáo) ra sức đàn áp, lập tòa án buộc tội các tín đồ Thanh giáo (tôn giáo cải cách).",
             "explanation": "Đúng. Tư liệu phản ánh sự xung đột gay gắt trên lĩnh vực tôn giáo – tư tưởng khi nhà vua đứng đầu Giáo hội Anh (Anh giáo) ra sức đàn áp, lập tòa án buộc tội các tín đồ Thanh giáo (tôn giáo cải cách).",
-            "citation_quote": "Vua đứng đầu Giáo hội Anh (Anh giáo), tiến hành đàn áp các tín đồ Thanh giáo (tôn giáo cải cách), lập ra các tòa án để buộc tội những người chống đối"
+            "citation_quote": "Vua đứng đầu Giáo hội Anh (Anh giáo), tiến hành đàn áp các tín đồ Thanh giáo (tôn giáo cải cách), lập ra các tòa án để buộc tội những người chống đối",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -1457,7 +1503,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do đánh tráo khái niệm 'Anh giáo' thay cho 'Thanh giáo'. Anh giáo do vua Anh đứng đầu là công cụ tinh thần bảo vệ chế độ quân chủ chuyên chế phong kiến; còn ngọn cờ tư tưởng tiến bộ của giai cấp tư sản và quý tộc mới chống lại chế độ phong kiến ở Anh là Thanh giáo.",
             "explanation": "Sai do đánh tráo khái niệm 'Anh giáo' thay cho 'Thanh giáo'. Anh giáo do vua Anh đứng đầu là công cụ tinh thần bảo vệ chế độ quân chủ chuyên chế phong kiến; còn ngọn cờ tư tưởng tiến bộ của giai cấp tư sản và quý tộc mới chống lại chế độ phong kiến ở Anh là Thanh giáo.",
-            "citation_quote": "Vua đứng đầu Giáo hội Anh (Anh giáo), tiến hành đàn áp các tín đồ Thanh giáo (tôn giáo cải cách)"
+            "citation_quote": "Vua đứng đầu Giáo hội Anh (Anh giáo), tiến hành đàn áp các tín đồ Thanh giáo (tôn giáo cải cách)",
+            "key": "d"
           }
         ],
         "question_id": "ex_667c7987b0_q0038",
@@ -1493,7 +1540,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định thắng lợi này 'đưa đến sự thành lập nhà nước tư sản đầu tiên ở ngoài châu Âu' (Hợp chúng quốc Mĩ), đánh dấu bước mở rộng của chủ nghĩa tư bản sang khu vực Bắc Mĩ.",
             "explanation": "Đúng. Tư liệu khẳng định thắng lợi này 'đưa đến sự thành lập nhà nước tư sản đầu tiên ở ngoài châu Âu' (Hợp chúng quốc Mĩ), đánh dấu bước mở rộng của chủ nghĩa tư bản sang khu vực Bắc Mĩ.",
-            "citation_quote": "đưa đến sự thành lập nhà nước tư sản đầu tiên ở ngoài châu Âu"
+            "citation_quote": "đưa đến sự thành lập nhà nước tư sản đầu tiên ở ngoài châu Âu",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -1502,7 +1550,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở nhận định 'vĩ đại và triệt để nhất trong các thế kỉ XVI – XIX'. Cuộc cách mạng tư sản điển hình và triệt để nhất thời cận đại là Cách mạng tư sản Pháp cuối thế kỉ XVIII; còn Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mĩ chưa triệt để vì vẫn duy trì chế độ nô lệ da đen ở miền Nam và hạn chế quyền bầu cử của phụ nữ, người nghèo, người da đỏ.",
             "explanation": "Sai ở nhận định 'vĩ đại và triệt để nhất trong các thế kỉ XVI – XIX'. Cuộc cách mạng tư sản điển hình và triệt để nhất thời cận đại là Cách mạng tư sản Pháp cuối thế kỉ XVIII; còn Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mĩ chưa triệt để vì vẫn duy trì chế độ nô lệ da đen ở miền Nam và hạn chế quyền bầu cử của phụ nữ, người nghèo, người da đỏ.",
-            "citation_quote": "Cách mạng tư sản Pháp cuối thế kỉ XVIII là cuộc cách mạng tư sản điển hình và triệt để nhất thời cận đại."
+            "citation_quote": "Cách mạng tư sản Pháp cuối thế kỉ XVIII là cuộc cách mạng tư sản điển hình và triệt để nhất thời cận đại.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -1511,7 +1560,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở phạm vi không gian 'nhà nước dân chủ tư sản đầu tiên trên thế giới'. Trước năm 1776, ở châu Âu đã có các nhà nước tư sản ra đời sau cách mạng Nê-đéc-lan (thế kỉ XVI) và cách mạng tư sản Anh (thế kỉ XVII); Hợp chúng quốc Mĩ chỉ là nhà nước tư sản đầu tiên ở ngoài châu Âu.",
             "explanation": "Sai ở phạm vi không gian 'nhà nước dân chủ tư sản đầu tiên trên thế giới'. Trước năm 1776, ở châu Âu đã có các nhà nước tư sản ra đời sau cách mạng Nê-đéc-lan (thế kỉ XVI) và cách mạng tư sản Anh (thế kỉ XVII); Hợp chúng quốc Mĩ chỉ là nhà nước tư sản đầu tiên ở ngoài châu Âu.",
-            "citation_quote": "đưa đến sự thành lập nhà nước tư sản đầu tiên ở ngoài châu Âu"
+            "citation_quote": "đưa đến sự thành lập nhà nước tư sản đầu tiên ở ngoài châu Âu",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -1520,7 +1570,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu chỉ rõ thắng lợi của nhân dân Bắc Mĩ đã thúc đẩy mạnh mẽ phong trào giải phóng dân tộc ở khu vực Mĩ Latinh và ảnh hưởng tích cực đến phong trào giành độc lập ở nhiều nơi trên thế giới cuối thế kỉ XVIII – đầu thế kỉ XIX.",
             "explanation": "Đúng. Tư liệu chỉ rõ thắng lợi của nhân dân Bắc Mĩ đã thúc đẩy mạnh mẽ phong trào giải phóng dân tộc ở khu vực Mĩ Latinh và ảnh hưởng tích cực đến phong trào giành độc lập ở nhiều nơi trên thế giới cuối thế kỉ XVIII – đầu thế kỉ XIX.",
-            "citation_quote": "thúc đẩy phong trào giải phóng dân tộc ở khu vực Mĩ Latinh phát triển và có ảnh hưởng tích cực đến phong trào giành độc lập ở nhiều nơi trên thế giới vào cuối thế kỉ XVIII – đầu thế kỉ XIX"
+            "citation_quote": "thúc đẩy phong trào giải phóng dân tộc ở khu vực Mĩ Latinh phát triển và có ảnh hưởng tích cực đến phong trào giành độc lập ở nhiều nơi trên thế giới vào cuối thế kỉ XVIII – đầu thế kỉ XIX",
+            "key": "d"
           }
         ],
         "question_id": "ex_667c7987b0_q0039",
@@ -1546,50 +1597,126 @@ window.GRADE11_ARCHIVE_EXAMS = [
         "isVerifiedFromKhoTaiLieu": true
       },
       {
-        "passage": "Hãy xác định từng nhận định đúng hoặc sai về tiền đề, mục tiêu và nhiệm vụ của các cuộc cách mạng tư sản.",
-        "source": "Đề ôn tập Lịch sử 11 · Bài 1",
+        "passage": "Hãy xác định từng nhận định đúng hoặc sai về tiền đề kinh tế, chính trị, xã hội và tư tưởng của các cuộc cách mạng tư sản.",
+        "source": "Tổng hợp chuẩn kiến thức Lịch sử 11 — Bài 1: Một số vấn đề chung về cách mạng tư sản",
         "statements": [
           {
             "letter": "a",
+            "key": "a",
             "text": "Những biến đổi về kinh tế làm mâu thuẫn xã hội ở Tây Âu và Bắc Mỹ ngày càng gay gắt.",
-            "isTrue": true
+            "isTrue": true,
+            "is_true": true,
+            "explanation": "Đúng. Sự phát triển mạnh mẽ của kinh tế tư bản chủ nghĩa bị chế độ phong kiến/thực dân kìm hãm đã làm mâu thuẫn giữa giai cấp tư sản, quần chúng nhân dân với thế lực thống trị cũ trở nên gay gắt.",
+            "explain": "Đúng. Sự phát triển mạnh mẽ của kinh tế tư bản chủ nghĩa bị chế độ phong kiến/thực dân kìm hãm đã làm mâu thuẫn giữa giai cấp tư sản, quần chúng nhân dân với thế lực thống trị cũ trở nên gay gắt.",
+            "citation_quote": "Phương thức sản xuất tư bản chủ nghĩa phát triển mạnh trong lòng xã hội phong kiến Tây Âu và Bắc Mỹ... chế độ quân chủ chuyên chế hoặc ách thống trị thực dân kìm hãm kinh tế tư bản."
           },
           {
             "letter": "b",
+            "key": "b",
             "text": "Càng giàu có về kinh tế, giai cấp tư sản và đồng minh lại càng khao khát có quyền chính trị tương ứng.",
-            "isTrue": true
+            "isTrue": true,
+            "is_true": true,
+            "explanation": "Đúng. Mặc dù nắm giữ thực lực kinh tế ngày càng lớn, giai cấp tư sản vẫn bị tước đoạt quyền lực chính trị dưới chế độ phong kiến chuyên chế hoặc thực dân, do đó họ khao khát đấu tranh giành chính quyền.",
+            "explain": "Đúng. Mặc dù nắm giữ thực lực kinh tế ngày càng lớn, giai cấp tư sản vẫn bị tước đoạt quyền lực chính trị dưới chế độ phong kiến chuyên chế hoặc thực dân, do đó họ khao khát đấu tranh giành chính quyền.",
+            "citation_quote": "Đẳng cấp thứ ba gồm tư sản, nông dân, bình dân thành thị chịu mọi thứ thuế nhưng không có quyền chính trị."
           },
           {
             "letter": "c",
+            "key": "c",
             "text": "Giai cấp tư sản tìm mọi cách để thuyết phục nhà vua tạo điều kiện thuận lợi cho họ kinh doanh.",
-            "isTrue": false
+            "isTrue": false,
+            "is_true": false,
+            "explanation": "Sai. Nhà nước phong kiến chuyên chế kiên quyết bảo vệ đặc quyền đẳng cấp cũ, khiến mâu thuẫn đối kháng không thể điều hòa bằng thuyết phục mà buộc giai cấp tư sản phải lãnh đạo cách mạng lật đổ chế độ cũ.",
+            "explain": "Sai. Nhà nước phong kiến chuyên chế kiên quyết bảo vệ đặc quyền đẳng cấp cũ, khiến mâu thuẫn đối kháng không thể điều hòa bằng thuyết phục mà buộc giai cấp tư sản phải lãnh đạo cách mạng lật đổ chế độ cũ.",
+            "citation_quote": "Mục tiêu chung: Lật đổ chế độ phong kiến, thực dân cùng tàn tích của nó, tạo điều kiện cho chủ nghĩa tư bản phát triển."
           },
           {
             "letter": "d",
+            "key": "d",
             "text": "Dẫn đường cho các cuộc cách mạng tư sản là tư tưởng của Giáo hội Thiên Chúa.",
-            "isTrue": false
-          },
+            "isTrue": false,
+            "is_true": false,
+            "explanation": "Sai. Giáo hội Thiên Chúa giáo là chỗ dựa tinh thần của chế độ phong kiến; dẫn đường cho các cuộc cách mạng tư sản là các trào lưu cải cách tôn giáo (Đạo Tin Lành, Thanh giáo) và Triết học Ánh sáng.",
+            "explain": "Sai. Giáo hội Thiên Chúa giáo là chỗ dựa tinh thần của chế độ phong kiến; dẫn đường cho các cuộc cách mạng tư sản là các trào lưu cải cách tôn giáo (Đạo Tin Lành, Thanh giáo) và Triết học Ánh sáng.",
+            "citation_quote": "Tư tưởng: Cải cách tôn giáo (Đạo Tin Lành ở Nê-đéc-lan, Thanh giáo ở Anh) và đặc biệt là Trào lưu Triết học Ánh sáng ở Pháp thế kỉ XVIII."
+          }
+        ],
+        "explain": "Chùm câu hỏi kiểm tra tiền đề kinh tế, chính trị - xã hội và tư tưởng của các cuộc cách mạng tư sản thời cận đại (thế kỉ XVI–XVIII) theo chương trình Lịch sử 11.",
+        "explanation_general": "Chùm câu hỏi kiểm tra tiền đề kinh tế, chính trị - xã hội và tư tưởng của các cuộc cách mạng tư sản thời cận đại (thế kỉ XVI–XVIII) theo chương trình Lịch sử 11.",
+        "evidence_citations": [
           {
-            "letter": "e",
-            "text": "Khi chưa có hệ tư tưởng dân chủ tư sản, tư tưởng của Giáo hội Thiên Chúa giáo là ngọn cờ tập hợp quần chúng làm cách mạng.",
-            "isTrue": false
-          },
-          {
-            "letter": "f",
-            "text": "Đạo Tin lành ở Hà Lan và Thanh giáo ở Anh dẫn đường cho giai cấp tư sản và quần chúng ở các nước này đấu tranh chống phong kiến, tiến hành cách mạng tư sản.",
-            "isTrue": true
-          },
-          {
-            "letter": "g",
-            "text": "Cách mạng tư sản nhằm xoá bỏ những rào cản kìm hãm sự phát triển của nền kinh tế tư bản chủ nghĩa, mở đường cho chủ nghĩa tư bản phát triển.",
-            "isTrue": true
-          },
-          {
-            "letter": "h",
-            "text": "Cách mạng tư nhằm củng cố quyền lực của quý tộc phong kiến và tăng lữ.",
-            "isTrue": false
+            "source_type": "local_reference",
+            "source_name": "Lich_Su_11_Tong_Hop_3_Bo_Sach.md — Bài 1: Tiền đề các cuộc cách mạng tư sản",
+            "verbatim_quote": "Phương thức sản xuất tư bản chủ nghĩa phát triển mạnh trong lòng xã hội phong kiến Tây Âu và Bắc Mỹ... Đẳng cấp thứ ba gồm tư sản, nông dân, bình dân thành thị chịu mọi thứ thuế nhưng không có quyền chính trị. Tư tưởng: Cải cách tôn giáo (Đạo Tin Lành ở Nê-đéc-lan, Thanh giáo ở Anh) và đặc biệt là Trào lưu Triết học Ánh sáng ở Pháp thế kỉ XVIII.",
+            "confidence": 0.98
           }
         ]
+      },
+      {
+        "question_id": "ex_667c7987b0_q0041",
+        "topic": "Bài 1: Một số vấn đề chung về cách mạng tư sản",
+        "difficulty": "thong_hieu",
+        "passage": "Hãy xác định từng nhận định đúng hoặc sai về tiền đề, mục tiêu và nhiệm vụ của các cuộc cách mạng tư sản. (Phần 2: Tư tưởng và mục tiêu cách mạng tư sản)",
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Khi chưa có hệ tư tưởng dân chủ tư sản, tư tưởng của Giáo hội Thiên Chúa giáo là ngọn cờ tập hợp quần chúng làm cách mạng.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ 'tư tưởng của Giáo hội Thiên Chúa giáo'. Giáo hội Thiên Chúa giáo bảo vệ chế độ phong kiến; khi chưa có hệ tư tưởng dân chủ tư sản độc lập hoàn chỉnh, giai cấp tư sản đã sử dụng các giáo phái Cải cách tôn giáo (như đạo Tin Lành, Thanh giáo) chống lại Giáo hội phong kiến để làm ngọn cờ tập hợp quần chúng.",
+            "explanation": "Sai ở cụm từ 'tư tưởng của Giáo hội Thiên Chúa giáo'. Giáo hội Thiên Chúa giáo bảo vệ chế độ phong kiến; khi chưa có hệ tư tưởng dân chủ tư sản độc lập hoàn chỉnh, giai cấp tư sản đã sử dụng các giáo phái Cải cách tôn giáo (như đạo Tin Lành, Thanh giáo) chống lại Giáo hội phong kiến để làm ngọn cờ tập hợp quần chúng.",
+            "citation_quote": "Tư tưởng: Cải cách tôn giáo (Đạo Tin Lành ở Nê-đéc-lan, Thanh giáo ở Anh) và đặc biệt là Trào lưu Triết học Ánh sáng ở Pháp thế kỉ XVIII."
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Đạo Tin lành ở Hà Lan và Thanh giáo ở Anh dẫn đường cho giai cấp tư sản và quần chúng ở các nước này đấu tranh chống phong kiến, tiến hành cách mạng tư sản.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Theo chuẩn SGK Lịch sử 11 (bộ Chân trời sáng tạo, Kết nối tri thức, Cánh diều), đạo Tin Lành ở Nê-đéc-lan (Hà Lan) và Thanh giáo ở Anh chính là ngọn cờ tư tưởng dẫn đường cho giai cấp tư sản và quần chúng đấu tranh chống chế độ phong kiến, thực dân.",
+            "explanation": "Đúng. Theo chuẩn SGK Lịch sử 11 (bộ Chân trời sáng tạo, Kết nối tri thức, Cánh diều), đạo Tin Lành ở Nê-đéc-lan (Hà Lan) và Thanh giáo ở Anh chính là ngọn cờ tư tưởng dẫn đường cho giai cấp tư sản và quần chúng đấu tranh chống chế độ phong kiến, thực dân.",
+            "citation_quote": "Cải cách tôn giáo (Đạo Tin Lành ở Nê-đéc-lan, Thanh giáo ở Anh)"
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Cách mạng tư sản nhằm xoá bỏ những rào cản kìm hãm sự phát triển của nền kinh tế tư bản chủ nghĩa, mở đường cho chủ nghĩa tư bản phát triển.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Mục tiêu chung cốt lõi của các cuộc cách mạng tư sản là lật đổ chế độ phong kiến, thực dân cùng những rào cản kìm hãm kinh tế tư bản chủ nghĩa, mở đường cho chủ nghĩa tư bản phát triển.",
+            "explanation": "Đúng. Mục tiêu chung cốt lõi của các cuộc cách mạng tư sản là lật đổ chế độ phong kiến, thực dân cùng những rào cản kìm hãm kinh tế tư bản chủ nghĩa, mở đường cho chủ nghĩa tư bản phát triển.",
+            "citation_quote": "Mục tiêu chung: Lật đổ chế độ phong kiến, thực dân cùng tàn tích của nó, tạo điều kiện cho chủ nghĩa tư bản phát triển."
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Cách mạng tư nhằm củng cố quyền lực của quý tộc phong kiến và tăng lữ.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ 'nhằm củng cố quyền lực của quý tộc phong kiến và tăng lữ'. Trái lại, cách mạng tư sản nhằm xóa bỏ chế độ chuyên chế cùng mọi đặc quyền của quý tộc phong kiến và tăng lữ để xác lập quyền thống trị của giai cấp tư sản.",
+            "explanation": "Sai ở cụm từ 'nhằm củng cố quyền lực của quý tộc phong kiến và tăng lữ'. Trái lại, cách mạng tư sản nhằm xóa bỏ chế độ chuyên chế cùng mọi đặc quyền của quý tộc phong kiến và tăng lữ để xác lập quyền thống trị của giai cấp tư sản.",
+            "citation_quote": "Nhiệm vụ dân chủ thể hiện thông qua việc xóa bỏ chế độ phong kiến chuyên chế, xác lập nền dân chủ tư sản"
+          }
+        ],
+        "explain": "Câu hỏi kiểm tra tiền đề tư tưởng và mục tiêu của các cuộc cách mạng tư sản thời kì đầu: giai cấp tư sản không sử dụng tư tưởng Giáo hội Thiên Chúa hay củng cố đặc quyền phong kiến – tăng lữ (a, d sai), mà mượn ngọn cờ Cải cách tôn giáo như đạo Tin Lành ở Hà Lan và Thanh giáo ở Anh (b đúng) nhằm xóa bỏ rào cản phong kiến, mở đường cho chủ nghĩa tư bản phát triển (c đúng).",
+        "explanation_general": "Câu hỏi kiểm tra tiền đề tư tưởng và mục tiêu của các cuộc cách mạng tư sản thời kì đầu: giai cấp tư sản không sử dụng tư tưởng Giáo hội Thiên Chúa hay củng cố đặc quyền phong kiến – tăng lữ (a, d sai), mà mượn ngọn cờ Cải cách tôn giáo như đạo Tin Lành ở Hà Lan và Thanh giáo ở Anh (b đúng) nhằm xóa bỏ rào cản phong kiến, mở đường cho chủ nghĩa tư bản phát triển (c đúng).",
+        "visual_summary_md": "Tiền đề tư tưởng thời kì đầu: Cải cách tôn giáo (Đạo Tin Lành ở Hà Lan, Thanh giáo ở Anh) chống Giáo hội phong kiến -> Tập hợp quần chúng lật đổ phong kiến & tăng lữ -> Mở đường cho CNTB phát triển.",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 — Đối chiếu 3 bộ sách GDPT 2018 (Bài 1)",
+            "verbatim_quote": "Tư tưởng: Cải cách tôn giáo (Đạo Tin Lành ở Nê-đéc-lan, Thanh giáo ở Anh) và đặc biệt là Trào lưu Triết học Ánh sáng ở Pháp thế kỉ XVIII... Mục tiêu chung: Lật đổ chế độ phong kiến, thực dân cùng tàn tích của nó, tạo điều kiện cho chủ nghĩa tư bản phát triển.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Sách giáo khoa Lịch sử 11, Bộ Kết nối tri thức với cuộc sống, tr. 7 (Tư liệu chuẩn #50)",
+            "verbatim_quote": "Vua đứng đầu Giáo hội Anh (Anh giáo), tiến hành đàn áp các tín đồ Thanh giáo (tôn giáo cải cách), lập ra các tòa án để buộc tội những người chống đối",
+            "confidence": 0.98
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
       },
       {
         "passage": "“Hiện tượng “Cừu ăn thịt người” là câu nói của Tô – mát Mo – rơ miêu tả thảm cảnh của người nông dân Anh trong phong trào “rào đất cướp ruộng” cuối thế kỉ XV đầu thế kỉ XVI. Quý tộc mới (quý tộc tư sản hóa) đã đuổi nông dân ra khỏi những mảnh đất mà họ đã từng canh tác để biến thành đồng cỏ nuôi cừu, kinh doanh thu lợi nhuận, tạo ra sự tích lũy tư bản nguyên thủy” (Sách giáo khoa Lịch sử 11, Bộ Chân trời sáng tạo, tr.5)",
@@ -1602,7 +1729,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Phong trào 'rào đất cướp ruộng' cuối thế kỉ XV – đầu thế kỉ XVI biến ruộng cày thành đồng cỏ nuôi cừu kinh doanh thu lợi nhuận chính là minh chứng cho sự thâm nhập mạnh mẽ của phương thức sản xuất tư bản chủ nghĩa vào nông nghiệp nước Anh.",
             "explanation": "Đúng. Phong trào 'rào đất cướp ruộng' cuối thế kỉ XV – đầu thế kỉ XVI biến ruộng cày thành đồng cỏ nuôi cừu kinh doanh thu lợi nhuận chính là minh chứng cho sự thâm nhập mạnh mẽ của phương thức sản xuất tư bản chủ nghĩa vào nông nghiệp nước Anh.",
-            "citation_quote": "Quý tộc mới (quý tộc tư sản hóa) đã đuổi nông dân ra khỏi những mảnh đất mà họ đã từng canh tác để biến thành đồng cỏ nuôi cừu, kinh doanh thu lợi nhuận, tạo ra sự tích lũy tư bản nguyên thủy"
+            "citation_quote": "Quý tộc mới (quý tộc tư sản hóa) đã đuổi nông dân ra khỏi những mảnh đất mà họ đã từng canh tác để biến thành đồng cỏ nuôi cừu, kinh doanh thu lợi nhuận, tạo ra sự tích lũy tư bản nguyên thủy",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -1611,7 +1739,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Theo chuẩn SGK Lịch sử 11, sự phát triển mạnh mẽ của ngành công nghiệp dệt len, dạ ở Anh khiến nhu cầu và lợi nhuận từ lông cừu tăng cao, trở thành nguyên nhân chủ yếu thúc đẩy phong trào rào đất biến ruộng cày thành đồng cỏ nuôi cừu.",
             "explanation": "Đúng. Theo chuẩn SGK Lịch sử 11, sự phát triển mạnh mẽ của ngành công nghiệp dệt len, dạ ở Anh khiến nhu cầu và lợi nhuận từ lông cừu tăng cao, trở thành nguyên nhân chủ yếu thúc đẩy phong trào rào đất biến ruộng cày thành đồng cỏ nuôi cừu.",
-            "citation_quote": "Ở Anh (đầu thế kỉ XVII): công nghiệp len, dạ phát triển nhất, phong trào 'rào đất cướp ruộng' ('Cừu ăn thịt người' - Tô-mát Mo-rơ) làm xuất hiện tầng lớp quý tộc mới kinh doanh theo lối tư bản."
+            "citation_quote": "Ở Anh (đầu thế kỉ XVII): công nghiệp len, dạ phát triển nhất, phong trào 'rào đất cướp ruộng' ('Cừu ăn thịt người' - Tô-mát Mo-rơ) làm xuất hiện tầng lớp quý tộc mới kinh doanh theo lối tư bản.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -1620,7 +1749,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Bộ phận quý tộc phong kiến chuyển sang kinh doanh theo lối tư bản trong nông nghiệp đã hình thành tầng lớp quý tộc mới (quý tộc tư sản hóa); do có quyền lợi kinh tế gắn liền với tư sản và bị chế độ chuyên chế cản trở, họ đã liên minh với giai cấp tư sản lãnh đạo Cách mạng tư sản Anh thế kỉ XVII.",
             "explanation": "Đúng. Bộ phận quý tộc phong kiến chuyển sang kinh doanh theo lối tư bản trong nông nghiệp đã hình thành tầng lớp quý tộc mới (quý tộc tư sản hóa); do có quyền lợi kinh tế gắn liền với tư sản và bị chế độ chuyên chế cản trở, họ đã liên minh với giai cấp tư sản lãnh đạo Cách mạng tư sản Anh thế kỉ XVII.",
-            "citation_quote": "Quý tộc mới (quý tộc tư sản hóa) đã đuổi nông dân ra khỏi những mảnh đất mà họ đã từng canh tác để biến thành đồng cỏ nuôi cừu, kinh doanh thu lợi nhuận"
+            "citation_quote": "Quý tộc mới (quý tộc tư sản hóa) đã đuổi nông dân ra khỏi những mảnh đất mà họ đã từng canh tác để biến thành đồng cỏ nuôi cừu, kinh doanh thu lợi nhuận",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -1629,7 +1759,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'cải thiện đời sống của nông dân Anh'. Ngược lại hoàn toàn, tư liệu chỉ rõ phong trào 'rào đất cướp ruộng' gây ra thảm cảnh bi đát cho người nông dân ('Cừu ăn thịt người') khi họ bị cướp mất ruộng đất canh tác, rơi vào cảnh bần cùng hóa và phải đi làm thuê bị bóc lột nặng nề.",
             "explanation": "Sai ở cụm từ 'cải thiện đời sống của nông dân Anh'. Ngược lại hoàn toàn, tư liệu chỉ rõ phong trào 'rào đất cướp ruộng' gây ra thảm cảnh bi đát cho người nông dân ('Cừu ăn thịt người') khi họ bị cướp mất ruộng đất canh tác, rơi vào cảnh bần cùng hóa và phải đi làm thuê bị bóc lột nặng nề.",
-            "citation_quote": "Hiện tượng “Cừu ăn thịt người” là câu nói của Tô – mát Mo – rơ miêu tả thảm cảnh của người nông dân Anh trong phong trào “rào đất cướp ruộng” cuối thế kỉ XV đầu thế kỉ XVI."
+            "citation_quote": "Hiện tượng “Cừu ăn thịt người” là câu nói của Tô – mát Mo – rơ miêu tả thảm cảnh của người nông dân Anh trong phong trào “rào đất cướp ruộng” cuối thế kỉ XV đầu thế kỉ XVI.",
+            "key": "d"
           }
         ],
         "question_id": "ex_667c7987b0_q0042",
@@ -1824,7 +1955,30 @@ window.GRADE11_ARCHIVE_EXAMS = [
           "Chiến tranh giành độc lập ở Bắc Mĩ."
         ],
         "ans": 3,
-        "answer": 3
+        "answer": 3,
+        "opts": [
+          "Cách mạng tư sản Anh.",
+          "Các mạng tư sản Pháp.",
+          "Cách mạng tư sản Hà Lan.",
+          "Chiến tranh giành độc lập ở Bắc Mĩ."
+        ],
+        "correct_answer": "D",
+        "explain": "Trước nửa sau thế kỉ XVIII, các cuộc cách mạng tư sản đều diễn ra tại châu Âu (Nê-đéc-lan, Anh). Cuộc Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mĩ (1775–1783) đã lật đổ ách thống trị thực dân Anh, thành lập Hợp chúng quốc Hoa Kỳ — nhà nước tư sản đầu tiên ngoài châu Âu, đánh dấu sự mở rộng của cách mạng tư sản ra bên ngoài châu Âu. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Trước nửa sau thế kỉ XVIII, các cuộc cách mạng tư sản đều diễn ra tại châu Âu (Nê-đéc-lan, Anh). Cuộc Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mĩ (1775–1783) đã lật đổ ách thống trị thực dân Anh, thành lập Hợp chúng quốc Hoa Kỳ — nhà nước tư sản đầu tiên ngoài châu Âu, đánh dấu sự mở rộng của cách mạng tư sản ra bên ngoài châu Âu. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai. Cách mạng tư sản Anh diễn ra tại châu Âu (thế kỉ XVII).",
+          "B": "Sai. Cách mạng tư sản Pháp diễn ra tại châu Âu (cuối thế kỉ XVIII).",
+          "C": "Sai. Cách mạng tư sản Hà Lan (Nê-đéc-lan) diễn ra tại Tây Âu (thế kỉ XVI).",
+          "D": "Đúng. Chiến tranh giành độc lập ở Bắc Mĩ là cuộc cách mạng tư sản đầu tiên diễn ra ở ngoài châu Âu, mở đường cho chủ nghĩa tư bản lan rộng ra châu Mĩ."
+        },
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Lich_Su_11_Tong_Hop_3_Bo_Sach.md — Bài 1 & Bài 2: Cách mạng tư sản và Sự xác lập CNTB",
+            "verbatim_quote": "Bắc Mỹ thiết lập cộng hòa tổng thống liên bang (Tuyên ngôn Độc lập 4-7-1776, Hiến pháp 1787)... Nửa sau thế kỉ XIX: CNTB chính thức xác lập ở châu Âu và Bắc Mỹ.",
+            "confidence": 0.98
+          }
+        ]
       },
       {
         "q": "Một trong những đặc điểm cơ bản của chủ nghĩa tư bản hiện đại là",
@@ -2958,22 +3112,58 @@ window.GRADE11_ARCHIVE_EXAMS = [
           {
             "letter": "a",
             "text": "Đoạn tư liệu trên phản ánh quá trình giành giật thuộc địa giữa hai đế quốc Anh và Pháp",
-            "isTrue": false
+            "isTrue": false,
+            "key": "a",
+            "is_true": false,
+            "explain": "Sai. Đoạn tư liệu mô tả tham vọng xâm chiếm và kết nối các thuộc địa của thực dân Anh (nhân vật Xe-xin Rốt-đơ) ở châu Phi, không đề cập đến sự tranh giành giữa Anh và Pháp.",
+            "explanation": "Sai. Đoạn tư liệu mô tả tham vọng xâm chiếm và kết nối các thuộc địa của thực dân Anh (nhân vật Xe-xin Rốt-đơ) ở châu Phi, không đề cập đến sự tranh giành giữa Anh và Pháp.",
+            "citation_quote": "Bức tranh biếm họa “Người khổng lồ Rốt – đơ” trên một tạp chí ở Anh năm 1892 miêu tả tham vọng của Xe – xin Rốt – đơ... về việc xây dựng một tuyến đường sắt và điện báo kết nối các thuộc địa của Anh ở châu Phi"
           },
           {
             "letter": "b",
             "text": "Cuối thế kỉ XIX đầu thế kỉ XX, Anh là nước có hệ thống thuộc địa rộng lớn nhất thế giới",
-            "isTrue": true
+            "isTrue": true,
+            "key": "b",
+            "is_true": true,
+            "explain": "Đúng. Cuối thế kỉ XIX – đầu thế kỉ XX, nhờ sức mạnh công nghiệp và hải quân vượt trội, Anh xây dựng được hệ thống thuộc địa rộng lớn nhất thế giới ('Mặt trời không bao giờ lặn trên Đế quốc Anh').",
+            "explanation": "Đúng. Cuối thế kỉ XIX – đầu thế kỉ XX, nhờ sức mạnh công nghiệp và hải quân vượt trội, Anh xây dựng được hệ thống thuộc địa rộng lớn nhất thế giới ('Mặt trời không bao giờ lặn trên Đế quốc Anh').",
+            "citation_quote": "đến cuối thế kỉ XIX, đầu thế kỉ XX, thực dân Anh đã lần lượt xâm chiếm nhiều thuộc địa trên thế giới."
           },
           {
             "letter": "c",
             "text": "Khu vực châu Phi là thuộc địa duy nhất của thực dân Anh",
-            "isTrue": false
+            "isTrue": false,
+            "key": "c",
+            "is_true": false,
+            "explain": "Sai ở từ khóa tuyệt đối 'duy nhất'. Ngoài châu Phi, thực dân Anh còn xâm chiếm nhiều thuộc địa rộng lớn ở châu Á (Ấn Độ, Mi-an-ma, Mã Lai, Xin-ga-po), châu Đại Dương (Ô-xtrây-li-a) và châu Mĩ (Ca-na-đa).",
+            "explanation": "Sai ở từ khóa tuyệt đối 'duy nhất'. Ngoài châu Phi, thực dân Anh còn xâm chiếm nhiều thuộc địa rộng lớn ở châu Á (Ấn Độ, Mi-an-ma, Mã Lai, Xin-ga-po), châu Đại Dương (Ô-xtrây-li-a) và châu Mĩ (Ca-na-đa).",
+            "citation_quote": "thực dân Anh đã lần lượt xâm chiếm nhiều thuộc địa trên thế giới."
           },
           {
             "letter": "d",
             "text": "Bức tranh biếm họa “Người khổng lồ Rốt – đơ” phản ánh quá trình đầu hàng của các nước châu Phi trước sự xâm lược của thực dân Anh",
-            "isTrue": false
+            "isTrue": false,
+            "key": "d",
+            "is_true": false,
+            "explain": "Sai. Bức tranh biếm họa phản ánh tham vọng kết nối tuyến đường sắt và điện báo xuyên châu Phi để phục vụ cai trị của thực dân Anh, không phản ánh quá trình đầu hàng của nhân dân châu Phi.",
+            "explanation": "Sai. Bức tranh biếm họa phản ánh tham vọng kết nối tuyến đường sắt và điện báo xuyên châu Phi để phục vụ cai trị của thực dân Anh, không phản ánh quá trình đầu hàng của nhân dân châu Phi.",
+            "citation_quote": "miêu tả tham vọng của Xe – xin Rốt – đơ – một ông trùm khai thác mỏ và chính trị gia người Anh – về việc xây dựng một tuyến đường sắt và điện báo kết nối các thuộc địa của Anh ở châu Phi"
+          }
+        ],
+        "explain": "Đoạn tư liệu trích SGK Lịch sử 11 (Bộ Cánh diều) phản ánh tham vọng bành trướng và hệ thống thuộc địa khổng lồ của đế quốc Anh vào cuối thế kỉ XIX – đầu thế kỉ XX qua bức tranh biếm họa 'Người khổng lồ Rốt-đơ' kết nối thuộc địa ở châu Phi (từ Kếp đến Cai-rô). Anh là nước có hệ thống thuộc địa rộng lớn nhất thế giới lúc bấy giờ (chiếm khắp các châu lục chứ không chỉ ở châu Phi).",
+        "explanation_general": "Đoạn tư liệu trích SGK Lịch sử 11 (Bộ Cánh diều) phản ánh tham vọng bành trướng và hệ thống thuộc địa khổng lồ của đế quốc Anh vào cuối thế kỉ XIX – đầu thế kỉ XX qua bức tranh biếm họa 'Người khổng lồ Rốt-đơ' kết nối thuộc địa ở châu Phi (từ Kếp đến Cai-rô). Anh là nước có hệ thống thuộc địa rộng lớn nhất thế giới lúc bấy giờ (chiếm khắp các châu lục chứ không chỉ ở châu Phi).",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề bài — SGK Lịch sử 11, Bộ Cánh diều (trích dẫn trong đề thi)",
+            "verbatim_quote": "Bằng tham vọng và sức mạnh quân sự vượt trội, đặc biệt là lực lượng hải quân, đến cuối thế kỉ XIX, đầu thế kỉ XX, thực dân Anh đã lần lượt xâm chiếm nhiều thuộc địa trên thế giới.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Lich_Su_11_Tong_Hop_3_Bo_Sach.md — Bài 2: Sự xác lập & phát triển của Chủ nghĩa tư bản",
+            "verbatim_quote": "Anh có hệ thống thuộc địa rộng nhất thế giới - \"Mặt trời không bao giờ lặn trên Đế quốc Anh\", tiếp theo là Pháp, Nga...",
+            "confidence": 0.98
           }
         ]
       },
@@ -2988,7 +3178,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn trích chỉ rõ sự chênh lệch giàu nghèo và sự thao túng kinh tế – xã hội của nhóm thiểu số siêu giàu, đây chính là một trong những thách thức xã hội lớn mà nước Mỹ và các nước tư bản hiện đại đang phải đối mặt.",
             "explanation": "Đúng. Đoạn trích chỉ rõ sự chênh lệch giàu nghèo và sự thao túng kinh tế – xã hội của nhóm thiểu số siêu giàu, đây chính là một trong những thách thức xã hội lớn mà nước Mỹ và các nước tư bản hiện đại đang phải đối mặt.",
-            "citation_quote": "Một bộ phận rất nhỏ, thậm chí chỉ là 1% dân số nhưng lại chiếm giữ phần lớn của cải, tư liệu sản xuất... Đây là nguyên nhân sâu xa dẫn đến phong trào “99 chống lại 1” diễn ra ở Mĩ đầu năm 2011"
+            "citation_quote": "Một bộ phận rất nhỏ, thậm chí chỉ là 1% dân số nhưng lại chiếm giữ phần lớn của cải, tư liệu sản xuất... Đây là nguyên nhân sâu xa dẫn đến phong trào “99 chống lại 1” diễn ra ở Mĩ đầu năm 2011",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -2997,7 +3188,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Việc chỉ 1% dân số chiếm giữ phần lớn của cải, tư liệu sản xuất và kiểm soát tới 3/4 nguồn tài chính là minh chứng điển hình cho thấy tình trạng phân hóa giàu nghèo ở nước Mỹ diễn ra vô cùng sâu sắc.",
             "explanation": "Đúng. Việc chỉ 1% dân số chiếm giữ phần lớn của cải, tư liệu sản xuất và kiểm soát tới 3/4 nguồn tài chính là minh chứng điển hình cho thấy tình trạng phân hóa giàu nghèo ở nước Mỹ diễn ra vô cùng sâu sắc.",
-            "citation_quote": "chỉ là 1% dân số nhưng lại chiếm giữ phần lớn của cải, tư liệu sản xuất, kiểm soát tới ¾ nguồn tài chính, tri thức và các phương tiện thông tin đại chúng chủ yếu"
+            "citation_quote": "chỉ là 1% dân số nhưng lại chiếm giữ phần lớn của cải, tư liệu sản xuất, kiểm soát tới ¾ nguồn tài chính, tri thức và các phương tiện thông tin đại chúng chủ yếu",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -3006,7 +3198,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'các mặt tích cực và'. Đoạn tư liệu chỉ tập trung phản ánh mặt hạn chế, bất cập (tình trạng độc quyền tài chính và phân hóa giàu nghèo gay gắt) của nước Mỹ cũng như chủ nghĩa tư bản hiện đại, hoàn toàn không nêu mặt tích cực.",
             "explanation": "Sai ở cụm từ 'các mặt tích cực và'. Đoạn tư liệu chỉ tập trung phản ánh mặt hạn chế, bất cập (tình trạng độc quyền tài chính và phân hóa giàu nghèo gay gắt) của nước Mỹ cũng như chủ nghĩa tư bản hiện đại, hoàn toàn không nêu mặt tích cực.",
-            "citation_quote": "Đây là nguyên nhân sâu xa dẫn đến phong trào “99 chống lại 1” diễn ra ở Mĩ đầu năm 2011 và nhanh chóng lan rộng ở nhiều nước tư bản"
+            "citation_quote": "Đây là nguyên nhân sâu xa dẫn đến phong trào “99 chống lại 1” diễn ra ở Mĩ đầu năm 2011 và nhanh chóng lan rộng ở nhiều nước tư bản",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -3015,7 +3208,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai bản chất số liệu ở cụm từ '99 dân nghèo Mĩ'. Con số '99' trong khẩu hiệu phong trào '99 chống lại 1' biểu trưng cho 99% dân số (đại đa số người dân lao động) đấu tranh chống lại sự bất công và thao túng của 1% giới siêu giàu ở Mỹ, chứ không phải cuộc đấu tranh chỉ gồm 99 người dân nghèo.",
             "explanation": "Sai bản chất số liệu ở cụm từ '99 dân nghèo Mĩ'. Con số '99' trong khẩu hiệu phong trào '99 chống lại 1' biểu trưng cho 99% dân số (đại đa số người dân lao động) đấu tranh chống lại sự bất công và thao túng của 1% giới siêu giàu ở Mỹ, chứ không phải cuộc đấu tranh chỉ gồm 99 người dân nghèo.",
-            "citation_quote": "chỉ là 1% dân số nhưng lại chiếm giữ phần lớn của cải... dẫn đến phong trào “99 chống lại 1” diễn ra ở Mĩ đầu năm 2011"
+            "citation_quote": "chỉ là 1% dân số nhưng lại chiếm giữ phần lớn của cải... dẫn đến phong trào “99 chống lại 1” diễn ra ở Mĩ đầu năm 2011",
+            "key": "d"
           }
         ],
         "question_id": "ex_117f0a7589_q0034",
@@ -3051,7 +3245,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đối chiếu cột diện tích thuộc địa của 4 nước trong bảng: Anh đứng đầu (33,5 triệu km2), Nga đứng thứ hai (17,4 triệu km2), tiếp theo mới đến Pháp (10,6 triệu km2) và Đức (2,9 triệu km2).",
             "explanation": "Đúng. Đối chiếu cột diện tích thuộc địa của 4 nước trong bảng: Anh đứng đầu (33,5 triệu km2), Nga đứng thứ hai (17,4 triệu km2), tiếp theo mới đến Pháp (10,6 triệu km2) và Đức (2,9 triệu km2).",
-            "citation_quote": "Anh: 33,5 triệu km2; Nga: 17,4 triệu km2; Pháp: 10,6 triệu km2; Đức: 2,9 triệu km2"
+            "citation_quote": "Anh: 33,5 triệu km2; Nga: 17,4 triệu km2; Pháp: 10,6 triệu km2; Đức: 2,9 triệu km2",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -3060,7 +3255,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai số liệu ở cụm từ 'gấp hơn 5 lần'. Theo bảng dữ kiện, diện tích thuộc địa của Pháp là 10,6 triệu km2 và của Đức là 2,9 triệu km2; thực hiện phép chia 10,6 : 2,9 xấp xỉ 3,66 lần (chỉ gấp hơn 3,6 lần chứ không tới 5 lần).",
             "explanation": "Sai số liệu ở cụm từ 'gấp hơn 5 lần'. Theo bảng dữ kiện, diện tích thuộc địa của Pháp là 10,6 triệu km2 và của Đức là 2,9 triệu km2; thực hiện phép chia 10,6 : 2,9 xấp xỉ 3,66 lần (chỉ gấp hơn 3,6 lần chứ không tới 5 lần).",
-            "citation_quote": "Pháp — Thuộc địa: 10,6 triệu km2; Đức — Thuộc địa: 2,9 triệu km2"
+            "citation_quote": "Pháp — Thuộc địa: 10,6 triệu km2; Đức — Thuộc địa: 2,9 triệu km2",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -3069,7 +3265,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Với diện tích thuộc địa lên tới 33,5 triệu km2 và 393,5 triệu dân thuộc địa (gấp hơn 111 lần diện tích chính quốc), Anh là đế quốc có hệ thống thuộc địa rộng lớn nhất thế giới ('Mặt Trời không bao giờ lặn trên Đế quốc Anh').",
             "explanation": "Đúng. Với diện tích thuộc địa lên tới 33,5 triệu km2 và 393,5 triệu dân thuộc địa (gấp hơn 111 lần diện tích chính quốc), Anh là đế quốc có hệ thống thuộc địa rộng lớn nhất thế giới ('Mặt Trời không bao giờ lặn trên Đế quốc Anh').",
-            "citation_quote": "Anh — Chính quốc: 0,3 triệu km2 | Thuộc địa: 33,5 triệu km2, 393,5 triệu người"
+            "citation_quote": "Anh — Chính quốc: 0,3 triệu km2 | Thuộc địa: 33,5 triệu km2, 393,5 triệu người",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -3078,7 +3275,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tổng diện tích thuộc địa của Nga, Pháp và Đức cộng lại là 17,4 + 10,6 + 2,9 = 30,9 triệu km2, nhỏ hơn diện tích thuộc địa của riêng nước Anh là 33,5 triệu km2 (33,5 > 30,9).",
             "explanation": "Đúng. Tổng diện tích thuộc địa của Nga, Pháp và Đức cộng lại là 17,4 + 10,6 + 2,9 = 30,9 triệu km2, nhỏ hơn diện tích thuộc địa của riêng nước Anh là 33,5 triệu km2 (33,5 > 30,9).",
-            "citation_quote": "Anh: 33,5 triệu km2 > Nga (17,4) + Pháp (10,6) + Đức (2,9) = 30,9 triệu km2"
+            "citation_quote": "Anh: 33,5 triệu km2 > Nga (17,4) + Pháp (10,6) + Đức (2,9) = 30,9 triệu km2",
+            "key": "d"
           }
         ],
         "question_id": "ex_117f0a7589_q0035",
@@ -3114,7 +3312,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định rõ vào cuối thế kỉ XIX đầu thế kỉ XX, các nước tư bản Âu – Mỹ đã bước sang giai đoạn đế quốc chủ nghĩa.",
             "explanation": "Đúng. Tư liệu khẳng định rõ vào cuối thế kỉ XIX đầu thế kỉ XX, các nước tư bản Âu – Mỹ đã bước sang giai đoạn đế quốc chủ nghĩa.",
-            "citation_quote": "Cuối thế kỉ XIX đầu thế kỉ XX, các nước tư bản Âu – Mĩ bước sang giai đoạn đế quốc chủ nghĩa"
+            "citation_quote": "Cuối thế kỉ XIX đầu thế kỉ XX, các nước tư bản Âu – Mĩ bước sang giai đoạn đế quốc chủ nghĩa",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -3123,7 +3322,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu chỉ rõ các nước đế quốc tiến hành xâm lược thuộc địa 'bằng vũ lực hoặc các phương thức khác' (như thâm nhập kinh tế, cho vay nặng lãi, ngoại giao pháo hạm...), tức bằng nhiều phương thức khác nhau.",
             "explanation": "Đúng. Tư liệu chỉ rõ các nước đế quốc tiến hành xâm lược thuộc địa 'bằng vũ lực hoặc các phương thức khác' (như thâm nhập kinh tế, cho vay nặng lãi, ngoại giao pháo hạm...), tức bằng nhiều phương thức khác nhau.",
-            "citation_quote": "thông qua hoạt động xâm lược thuộc địa bằng vũ lực hoặc các phương thức khác"
+            "citation_quote": "thông qua hoạt động xâm lược thuộc địa bằng vũ lực hoặc các phương thức khác",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -3132,7 +3332,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai phạm vi địa lý ở cụm từ 'ở châu Âu và châu Mĩ'. Mục tiêu xâm lược thuộc địa chủ yếu của các nước đế quốc Âu – Mỹ cuối thế kỉ XIX đầu thế kỉ XX là các quốc gia, dân tộc yếu hơn ở châu Á, châu Phi và khu vực Mỹ La-tinh.",
             "explanation": "Sai phạm vi địa lý ở cụm từ 'ở châu Âu và châu Mĩ'. Mục tiêu xâm lược thuộc địa chủ yếu của các nước đế quốc Âu – Mỹ cuối thế kỉ XIX đầu thế kỉ XX là các quốc gia, dân tộc yếu hơn ở châu Á, châu Phi và khu vực Mỹ La-tinh.",
-            "citation_quote": "Đến cuối thế kỉ XIX, các nước phương Tây đã cơ bản hoàn thành việc xâm lược và đặt ách thống trị của mình ở châu Á (trừ Nhật Bản và Xiêm)."
+            "citation_quote": "Đến cuối thế kỉ XIX, các nước phương Tây đã cơ bản hoàn thành việc xâm lược và đặt ách thống trị của mình ở châu Á (trừ Nhật Bản và Xiêm).",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -3141,7 +3342,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Cả tư liệu ('xâm lược thuộc địa bằng vũ lực hoặc các phương thức khác') và thực tiễn lịch sử cận đại đều chứng minh việc sử dụng sức mạnh quân sự (chiến tranh xâm lược bằng vũ lực) là phương thức chủ yếu nhất của các nước tư bản châu Âu khi thôn tính thuộc địa.",
             "explanation": "Đúng. Cả tư liệu ('xâm lược thuộc địa bằng vũ lực hoặc các phương thức khác') và thực tiễn lịch sử cận đại đều chứng minh việc sử dụng sức mạnh quân sự (chiến tranh xâm lược bằng vũ lực) là phương thức chủ yếu nhất của các nước tư bản châu Âu khi thôn tính thuộc địa.",
-            "citation_quote": "thông qua hoạt động xâm lược thuộc địa bằng vũ lực hoặc các phương thức khác"
+            "citation_quote": "thông qua hoạt động xâm lược thuộc địa bằng vũ lực hoặc các phương thức khác",
+            "key": "d"
           }
         ],
         "question_id": "ex_117f0a7589_q0036",
@@ -3177,7 +3379,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do từ khóa tuyệt đối 'chỉ được hình thành ở các nước Anh, Pháp, Mĩ'. Đoạn trích chỉ nêu số liệu minh họa ở ba nước Pháp, Mỹ, Anh; trên thực tế các tổ chức độc quyền còn phát triển rất mạnh ở nhiều nước đế quốc khác như Đức (Các-ten, Xanh-đi-ca), Nhật Bản (Dai-bát-xư), Nga...",
             "explanation": "Sai do từ khóa tuyệt đối 'chỉ được hình thành ở các nước Anh, Pháp, Mĩ'. Đoạn trích chỉ nêu số liệu minh họa ở ba nước Pháp, Mỹ, Anh; trên thực tế các tổ chức độc quyền còn phát triển rất mạnh ở nhiều nước đế quốc khác như Đức (Các-ten, Xanh-đi-ca), Nhật Bản (Dai-bát-xư), Nga...",
-            "citation_quote": "gắn với sự ra đời các tổ chức độc quyền (Các-ten, Xanh-đi-ca ở Đức, Pháp; Tờ-rớt ở Mỹ)"
+            "citation_quote": "gắn với sự ra đời các tổ chức độc quyền (Các-ten, Xanh-đi-ca ở Đức, Pháp; Tờ-rớt ở Mỹ)",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -3186,7 +3389,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Dù chỉ chiếm khoảng 1% số xí nghiệp nhưng nắm giữ hơn 3/4 nguồn động lực, lao động công nghiệp và gần một nửa sản lượng toàn cầu, đoạn trích là minh chứng rõ nét cho thấy các tổ chức độc quyền đã nắm quyền chi phối sự phát triển của toàn bộ nền kinh tế thế giới.",
             "explanation": "Đúng. Dù chỉ chiếm khoảng 1% số xí nghiệp nhưng nắm giữ hơn 3/4 nguồn động lực, lao động công nghiệp và gần một nửa sản lượng toàn cầu, đoạn trích là minh chứng rõ nét cho thấy các tổ chức độc quyền đã nắm quyền chi phối sự phát triển của toàn bộ nền kinh tế thế giới.",
-            "citation_quote": "chỉ chiếm khoảng 1% tổng số xí nghiệp toàn thế giới nhưng lại chiếm hơn ¾ tổng số máy hơi nước và động cơ điện, số lượng công nhân; tổng số sản phẩm làm ra chiếm gần một nửa so với toàn thế giới"
+            "citation_quote": "chỉ chiếm khoảng 1% tổng số xí nghiệp toàn thế giới nhưng lại chiếm hơn ¾ tổng số máy hơi nước và động cơ điện, số lượng công nhân; tổng số sản phẩm làm ra chiếm gần một nửa so với toàn thế giới",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -3195,7 +3399,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai mức độ số liệu ở cụm từ 'chiếm tỉ lệ gần như tuyệt đối'. Tư liệu ghi rõ tổng số sản phẩm do các tổ chức độc quyền này làm ra chỉ 'chiếm gần một nửa so với toàn thế giới' (xấp xỉ 50%), không phải tỉ lệ gần như tuyệt đối.",
             "explanation": "Sai mức độ số liệu ở cụm từ 'chiếm tỉ lệ gần như tuyệt đối'. Tư liệu ghi rõ tổng số sản phẩm do các tổ chức độc quyền này làm ra chỉ 'chiếm gần một nửa so với toàn thế giới' (xấp xỉ 50%), không phải tỉ lệ gần như tuyệt đối.",
-            "citation_quote": "tổng số sản phẩm làm ra chiếm gần một nửa so với toàn thế giới"
+            "citation_quote": "tổng số sản phẩm làm ra chiếm gần một nửa so với toàn thế giới",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -3204,7 +3409,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Theo chuẩn kiến thức SGK Lịch sử 11, quá trình chuyển biến của chủ nghĩa tư bản từ tự do cạnh tranh sang độc quyền cuối thế kỉ XIX – đầu thế kỉ XX gắn liền trực tiếp với sự ra đời và phát triển mạnh mẽ của các tổ chức độc quyền.",
             "explanation": "Đúng. Theo chuẩn kiến thức SGK Lịch sử 11, quá trình chuyển biến của chủ nghĩa tư bản từ tự do cạnh tranh sang độc quyền cuối thế kỉ XIX – đầu thế kỉ XX gắn liền trực tiếp với sự ra đời và phát triển mạnh mẽ của các tổ chức độc quyền.",
-            "citation_quote": "Cuối thế kỉ XIX - đầu thế kỉ XX: CNTB chuyển từ tự do cạnh tranh sang độc quyền (chủ nghĩa đế quốc) gắn với sự ra đời các tổ chức độc quyền"
+            "citation_quote": "Cuối thế kỉ XIX - đầu thế kỉ XX: CNTB chuyển từ tự do cạnh tranh sang độc quyền (chủ nghĩa đế quốc) gắn với sự ra đời các tổ chức độc quyền",
+            "key": "d"
           }
         ],
         "question_id": "ex_117f0a7589_q0037",
@@ -3240,7 +3446,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai niên đại ở cụm từ 'cuối thế kỉ XVIII'. Ngay câu đầu đoạn tư liệu và SGK Lịch sử 11 khẳng định phải đến 'cuối thế kỉ XIX' các nước phương Tây mới cơ bản hoàn thành việc xâm lược và đặt ách thống trị ở châu Á (vào cuối thế kỉ XVIII, phần lớn các quốc gia châu Á như Trung Quốc, Việt Nam, Lào, Campuchia, Miến Điện... vẫn là các quốc gia phong kiến độc lập).",
             "explanation": "Sai niên đại ở cụm từ 'cuối thế kỉ XVIII'. Ngay câu đầu đoạn tư liệu và SGK Lịch sử 11 khẳng định phải đến 'cuối thế kỉ XIX' các nước phương Tây mới cơ bản hoàn thành việc xâm lược và đặt ách thống trị ở châu Á (vào cuối thế kỉ XVIII, phần lớn các quốc gia châu Á như Trung Quốc, Việt Nam, Lào, Campuchia, Miến Điện... vẫn là các quốc gia phong kiến độc lập).",
-            "citation_quote": "Đến cuối thế kỉ XIX, các nước phương Tây đã cơ bản hoàn thành việc xâm lược và đặt ách thống trị của mình ở châu Á (trừ Nhật Bản và Xiêm)."
+            "citation_quote": "Đến cuối thế kỉ XIX, các nước phương Tây đã cơ bản hoàn thành việc xâm lược và đặt ách thống trị của mình ở châu Á (trừ Nhật Bản và Xiêm).",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -3249,7 +3456,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu nêu ở châu Á chỉ trừ Nhật Bản (Đông Bắc Á) và Xiêm (Đông Nam Á) không trở thành thuộc địa; đối chiếu chuẩn kiến thức SGK Lịch sử 11 (Bài 5), nhờ cải cách của vua Ra-ma V và ngoại giao mềm dẻo, Xiêm là quốc gia duy nhất ở Đông Nam Á giữ được độc lập.",
             "explanation": "Đúng. Tư liệu nêu ở châu Á chỉ trừ Nhật Bản (Đông Bắc Á) và Xiêm (Đông Nam Á) không trở thành thuộc địa; đối chiếu chuẩn kiến thức SGK Lịch sử 11 (Bài 5), nhờ cải cách của vua Ra-ma V và ngoại giao mềm dẻo, Xiêm là quốc gia duy nhất ở Đông Nam Á giữ được độc lập.",
-            "citation_quote": "Đến cuối thế kỉ XIX, các nước phương Tây đã cơ bản hoàn thành việc xâm lược và đặt ách thống trị của mình ở châu Á (trừ Nhật Bản và Xiêm)."
+            "citation_quote": "Đến cuối thế kỉ XIX, các nước phương Tây đã cơ bản hoàn thành việc xâm lược và đặt ách thống trị của mình ở châu Á (trừ Nhật Bản và Xiêm).",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -3258,7 +3466,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'của nhiều nước đế quốc'. Tư liệu ghi rõ Ấn Độ bị thực dân Anh xâm lược và trở thành thuộc địa của Anh (quốc gia bị nhiều nước đế quốc xâu xé trong đoạn trích là Trung Quốc, không phải Ấn Độ).",
             "explanation": "Sai ở cụm từ 'của nhiều nước đế quốc'. Tư liệu ghi rõ Ấn Độ bị thực dân Anh xâm lược và trở thành thuộc địa của Anh (quốc gia bị nhiều nước đế quốc xâu xé trong đoạn trích là Trung Quốc, không phải Ấn Độ).",
-            "citation_quote": "Ấn Độ bị thực dân Anh xâm lược, trở thành nước thuộc địa."
+            "citation_quote": "Ấn Độ bị thực dân Anh xâm lược, trở thành nước thuộc địa.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -3267,7 +3476,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai khái niệm ở cụm từ 'thuộc địa nửa phong kiến' (thiếu chữ 'nửa' ở đầu). Do bị nhiều đế quốc xâu xé nhưng triều đình Mãn Thanh vẫn duy trì chính quyền trên danh nghĩa, tư liệu và SGK xác định Trung Quốc trở thành nước 'nửa thuộc địa nửa phong kiến' (khác với những nước bị một đế quốc đô hộ trực tiếp thành 'thuộc địa nửa phong kiến').",
             "explanation": "Sai khái niệm ở cụm từ 'thuộc địa nửa phong kiến' (thiếu chữ 'nửa' ở đầu). Do bị nhiều đế quốc xâu xé nhưng triều đình Mãn Thanh vẫn duy trì chính quyền trên danh nghĩa, tư liệu và SGK xác định Trung Quốc trở thành nước 'nửa thuộc địa nửa phong kiến' (khác với những nước bị một đế quốc đô hộ trực tiếp thành 'thuộc địa nửa phong kiến').",
-            "citation_quote": "Trung Quốc bị các nước đế quốc xâm lược, xâu xé, trở thành nước nửa thuộc địa nửa phong kiến."
+            "citation_quote": "Trung Quốc bị các nước đế quốc xâm lược, xâu xé, trở thành nước nửa thuộc địa nửa phong kiến.",
+            "key": "d"
           }
         ],
         "question_id": "ex_117f0a7589_q0038",
@@ -4149,7 +4359,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'phát triển tương đối đồng đều'. Tư liệu khẳng định rõ đến năm 1922, nước Nga Xô viết và các nước cộng hòa Xô viết đồng minh có sự phát triển 'không đồng đều' về kinh tế, văn hóa, chính trị (Nga có công nghiệp tương đối phát triển, các nước khác vẫn nông nghiệp lạc hậu).",
             "explanation": "Sai ở cụm từ 'phát triển tương đối đồng đều'. Tư liệu khẳng định rõ đến năm 1922, nước Nga Xô viết và các nước cộng hòa Xô viết đồng minh có sự phát triển 'không đồng đều' về kinh tế, văn hóa, chính trị (Nga có công nghiệp tương đối phát triển, các nước khác vẫn nông nghiệp lạc hậu).",
-            "citation_quote": "Đến năm 1922, nước Nga Xô viết và các nước cộng hòa Xô viết đồng minh có sự phát triển không đồng đều về kinh tế, văn hóa, chính trị."
+            "citation_quote": "Đến năm 1922, nước Nga Xô viết và các nước cộng hòa Xô viết đồng minh có sự phát triển không đồng đều về kinh tế, văn hóa, chính trị.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -4158,7 +4369,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Sự chênh lệch trình độ phát triển và yêu cầu khắc phục khó khăn chung đặt ra nhu cầu cấp thiết phải liên minh, hợp tác, giúp đỡ lẫn nhau cùng phát triển — đây là nguyên nhân quan trọng dẫn đến sự thành lập Liên Xô năm 1922.",
             "explanation": "Đúng. Sự chênh lệch trình độ phát triển và yêu cầu khắc phục khó khăn chung đặt ra nhu cầu cấp thiết phải liên minh, hợp tác, giúp đỡ lẫn nhau cùng phát triển — đây là nguyên nhân quan trọng dẫn đến sự thành lập Liên Xô năm 1922.",
-            "citation_quote": "Điều đó đặt ra yêu cầu phải hợp tác, giúp đỡ lẫn nhau để cùng phát triển"
+            "citation_quote": "Điều đó đặt ra yêu cầu phải hợp tác, giúp đỡ lẫn nhau để cùng phát triển",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -4167,7 +4379,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'đã có sự thống nhất bước đầu'. Tư liệu ghi rõ trước khi thành lập Liên bang, các nước cộng hòa Xô viết 'chưa có sự thống nhất về các chính sách phát triển kinh tế, văn hóa, giáo dục'.",
             "explanation": "Sai ở cụm từ 'đã có sự thống nhất bước đầu'. Tư liệu ghi rõ trước khi thành lập Liên bang, các nước cộng hòa Xô viết 'chưa có sự thống nhất về các chính sách phát triển kinh tế, văn hóa, giáo dục'.",
-            "citation_quote": "Các nước cộng hòa Xô viết cũng chưa có sự thống nhất về các chính sách phát triển kinh tế, văn hóa, giáo dục,…"
+            "citation_quote": "Các nước cộng hòa Xô viết cũng chưa có sự thống nhất về các chính sách phát triển kinh tế, văn hóa, giáo dục,…",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -4176,7 +4389,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu nêu rõ năm 1922 nước Nga có nền kinh tế công nghiệp tương đối phát triển là nhờ thực hiện Chính sách Kinh tế mới (NEP, ban hành từ tháng 3-1921 do V.I. Lê-nin đề xướng).",
             "explanation": "Đúng. Tư liệu nêu rõ năm 1922 nước Nga có nền kinh tế công nghiệp tương đối phát triển là nhờ thực hiện Chính sách Kinh tế mới (NEP, ban hành từ tháng 3-1921 do V.I. Lê-nin đề xướng).",
-            "citation_quote": "Trong khi Nga là nước có nền kinh tế công nghiệp tương đối phát triển (nhờ thực hiện chính sách Kinh tế mới)"
+            "citation_quote": "Trong khi Nga là nước có nền kinh tế công nghiệp tương đối phát triển (nhờ thực hiện chính sách Kinh tế mới)",
+            "key": "d"
           }
         ],
         "question_id": "ex_ab1439c3e6_q0024",
@@ -4212,7 +4426,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'một trong những nhà nước... đầu tiên'. Nhà nước Xô viết (Liên Xô) là nhà nước chuyên chính vô sản ĐẦU TIÊN (duy nhất đầu tiên) trên thế giới ra đời từ thắng lợi của Cách mạng tháng Mười Nga, không phải 'một trong những' nhà nước đầu tiên.",
             "explanation": "Sai ở cụm từ 'một trong những nhà nước... đầu tiên'. Nhà nước Xô viết (Liên Xô) là nhà nước chuyên chính vô sản ĐẦU TIÊN (duy nhất đầu tiên) trên thế giới ra đời từ thắng lợi của Cách mạng tháng Mười Nga, không phải 'một trong những' nhà nước đầu tiên.",
-            "citation_quote": "Liên Xô, nhà nước chuyên chính vô sản đầu tiên, đã tỏ ra có sức mạnh phi thường."
+            "citation_quote": "Liên Xô, nhà nước chuyên chính vô sản đầu tiên, đã tỏ ra có sức mạnh phi thường.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -4221,7 +4436,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở mốc thời gian 'bắt đầu... từ sau khi đánh bại phát xít'. Tư liệu ghi rõ 'Ngay từ khi mới thành lập', Liên Xô đã tỏ rõ sức mạnh phi thường khi đập tan phản cách mạng trong nước và đánh thắng cuộc can thiệp vũ trang của 14 nước đế quốc, chứ không phải đợi đến sau khi đánh bại phát xít năm 1945.",
             "explanation": "Sai ở mốc thời gian 'bắt đầu... từ sau khi đánh bại phát xít'. Tư liệu ghi rõ 'Ngay từ khi mới thành lập', Liên Xô đã tỏ rõ sức mạnh phi thường khi đập tan phản cách mạng trong nước và đánh thắng cuộc can thiệp vũ trang của 14 nước đế quốc, chứ không phải đợi đến sau khi đánh bại phát xít năm 1945.",
-            "citation_quote": "Ngay từ khi mới thành lập, Liên Xô chẳng những đập tan được bọn phản cách mạng trong nước, mà còn đánh thắng cuộc can thiệp vũ trang của 14 nước đế quốc"
+            "citation_quote": "Ngay từ khi mới thành lập, Liên Xô chẳng những đập tan được bọn phản cách mạng trong nước, mà còn đánh thắng cuộc can thiệp vũ trang của 14 nước đế quốc",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -4230,7 +4446,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Chiến thắng chủ nghĩa phát xít Đức - Ý - Nhật của Liên Xô không chỉ bảo vệ Nhà nước Xô viết mà còn góp phần to lớn giải phóng nhiều dân tộc và tạo thời cơ thuận lợi cho nhiều nước đứng lên tự giải phóng (như các nước Đông Âu, Việt Nam, In-đô-nê-xi-a, Lào...).",
             "explanation": "Đúng. Chiến thắng chủ nghĩa phát xít Đức - Ý - Nhật của Liên Xô không chỉ bảo vệ Nhà nước Xô viết mà còn góp phần to lớn giải phóng nhiều dân tộc và tạo thời cơ thuận lợi cho nhiều nước đứng lên tự giải phóng (như các nước Đông Âu, Việt Nam, In-đô-nê-xi-a, Lào...).",
-            "citation_quote": "chẳng những bảo vệ được Nhà nước Xô viết mình mà còn góp phần to lớn giải phóng nhiều nước khác, cứu cả loài người khỏi ách nô lệ của chủ nghĩa phát xít"
+            "citation_quote": "chẳng những bảo vệ được Nhà nước Xô viết mình mà còn góp phần to lớn giải phóng nhiều nước khác, cứu cả loài người khỏi ách nô lệ của chủ nghĩa phát xít",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -4239,7 +4456,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai về nội dung khái quát của đoạn trích. Đoạn trích không tóm tắt diễn biến hay quá trình thành lập Liên Xô năm 1922, mà khẳng định sức mạnh phi thường, vai trò và ý nghĩa quốc tế vĩ đại của Nhà nước Liên Xô trong bảo vệ thành quả cách mạng và tiêu diệt chủ nghĩa phát xít.",
             "explanation": "Sai về nội dung khái quát của đoạn trích. Đoạn trích không tóm tắt diễn biến hay quá trình thành lập Liên Xô năm 1922, mà khẳng định sức mạnh phi thường, vai trò và ý nghĩa quốc tế vĩ đại của Nhà nước Liên Xô trong bảo vệ thành quả cách mạng và tiêu diệt chủ nghĩa phát xít.",
-            "citation_quote": "Liên Xô, nhà nước chuyên chính vô sản đầu tiên, đã tỏ ra có sức mạnh phi thường... cứu cả loài người khỏi ách nô lệ của chủ nghĩa phát xít"
+            "citation_quote": "Liên Xô, nhà nước chuyên chính vô sản đầu tiên, đã tỏ ra có sức mạnh phi thường... cứu cả loài người khỏi ách nô lệ của chủ nghĩa phát xít",
+            "key": "d"
           }
         ],
         "question_id": "ex_ab1439c3e6_q0025",
@@ -4539,7 +4757,35 @@ window.GRADE11_ARCHIVE_EXAMS = [
           "bắt tay với Mĩ chống lại Liên Xô và các nước Tây Âu."
         ],
         "ans": 2,
-        "answer": 2
+        "answer": 2,
+        "opts": [
+          "thiết lập quan hệ đối tác chiến lược với tất cả các quốc gia",
+          "thực hiện chính sách cấm vận đối với khu vực Đông Nam Á.",
+          "đa dạng hóa, đa phương hóa trong quan hệ với các nước.",
+          "bắt tay với Mĩ chống lại Liên Xô và các nước Tây Âu."
+        ],
+        "correct_answer": "C",
+        "question_id": "ex_5e8e99d2e7_q0008",
+        "topic": "BÀI 4: SỰ PHÁT TRIỂN CỦA CHỦ NGHĨA XÃ HỘI TỪ SAU CHIẾN TRANH THẾ GIỚI THỨ HAI ĐẾN NAY",
+        "difficulty": "thong_hieu",
+        "explain": "Bước sang những năm 80 của thế kỉ XX, nhằm tạo dựng môi trường quốc tế hòa bình, ổn định phục vụ công cuộc cải cách và mở cửa đất nước (từ tháng 12-1978), Trung Quốc đã điều chỉnh đường lối đối ngoại theo hướng độc lập, tự chủ, hòa bình, thực hiện đa dạng hóa, đa phương hóa quan hệ đối ngoại, bình thường hóa quan hệ với Liên Xô, Mông Cổ, Lào, In-đô-nê-xi-a, Việt Nam và mở rộng hợp tác với nhiều nước trên thế giới. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Bước sang những năm 80 của thế kỉ XX, nhằm tạo dựng môi trường quốc tế hòa bình, ổn định phục vụ công cuộc cải cách và mở cửa đất nước (từ tháng 12-1978), Trung Quốc đã điều chỉnh đường lối đối ngoại theo hướng độc lập, tự chủ, hòa bình, thực hiện đa dạng hóa, đa phương hóa quan hệ đối ngoại, bình thường hóa quan hệ với Liên Xô, Mông Cổ, Lào, In-đô-nê-xi-a, Việt Nam và mở rộng hợp tác với nhiều nước trên thế giới. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai vì từ 'tất cả các quốc gia' là tuyệt đối hóa sai thực tế; Trung Quốc mở rộng quan hệ hữu nghị, hợp tác nhưng chỉ thiết lập khuôn khổ đối tác chiến lược với một số quốc gia, tổ chức trọng điểm.",
+          "B": "Sai vì từ những năm 80 của thế kỉ XX, Trung Quốc thúc đẩy bình thường hóa và mở rộng hợp tác kinh tế - ngoại giao với các nước Đông Nam Á (ASEAN), không thực hiện chính sách cấm vận khu vực này.",
+          "C": "Đúng vì từ những năm 80 của thế kỉ XX, phục vụ công cuộc cải cách - mở cửa, Trung Quốc điều chỉnh chính sách đối ngoại theo hướng độc lập, tự chủ, hòa bình, đa dạng hóa, đa phương hóa quan hệ với các nước.",
+          "D": "Sai vì từ thập niên 1980, Trung Quốc từng bước cải thiện và tiến tới bình thường hóa quan hệ với Liên Xô (năm 1989) cũng như mở rộng hợp tác với Tây Âu, không phải bắt tay với Mỹ chống Liên Xô và Tây Âu."
+        },
+        "visual_summary_md": "**Cải cách - mở cửa ở Trung Quốc (từ cuối 1978, thập niên 1980)** -> Điều chỉnh đối ngoại: Hòa bình, độc lập, **đa dạng hóa, đa phương hóa quan hệ với các nước** -> Nâng cao vị thế quốc tế và thu hút vốn, công nghệ phát triển kinh tế.",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 - Chương trình GDPT 2018 (Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo), Bài 4: Sự phát triển của chủ nghĩa xã hội từ sau Chiến tranh thế giới thứ hai đến nay",
+            "verbatim_quote": "Về đối ngoại, từ những năm 80 của thế kỉ XX, Trung Quốc thực hiện đường lối đối ngoại độc lập, tự chủ, hòa bình, đa dạng hóa, đa phương hóa quan hệ với các nước trên thế giới, bình thường hóa quan hệ với Liên Xô và các nước láng giềng, góp phần nâng cao vị thế quốc tế của Trung Quốc.",
+            "confidence": 0.98
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
       },
       {
         "q": "Mục tiêu chủ yếu của công cuộc cải cách, mở cửa ở Trung Quốc (1978) là",
@@ -5454,7 +5700,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định rõ từ năm 1991, sau sự sụp đổ ở Đông Âu và sự tan rã của Liên Xô, chủ nghĩa xã hội không còn tồn tại với tư cách là một hệ thống thế giới nữa (dù vẫn còn một số quốc gia xã hội chủ nghĩa riêng lẻ).",
             "explanation": "Đúng. Tư liệu khẳng định rõ từ năm 1991, sau sự sụp đổ ở Đông Âu và sự tan rã của Liên Xô, chủ nghĩa xã hội không còn tồn tại với tư cách là một hệ thống thế giới nữa (dù vẫn còn một số quốc gia xã hội chủ nghĩa riêng lẻ).",
-            "citation_quote": "Từ năm 1991, sau sự sụp đổ của chế độ xã hội chủ nghĩa ở các nước Đông Âu và sự tan rã của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết, chủ nghĩa xã hội không còn là một hệ thống thế giới."
+            "citation_quote": "Từ năm 1991, sau sự sụp đổ của chế độ xã hội chủ nghĩa ở các nước Đông Âu và sự tan rã của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết, chủ nghĩa xã hội không còn là một hệ thống thế giới.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -5463,7 +5710,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Quá trình khủng hoảng và sụp đổ của chế độ xã hội chủ nghĩa ở các nước Đông Âu và Liên Xô diễn ra từ cuối thập niên 1980 và khép lại hoàn toàn vào năm 1991 khi Liên bang Cộng hòa xã hội chủ nghĩa Xô viết tan rã.",
             "explanation": "Đúng. Quá trình khủng hoảng và sụp đổ của chế độ xã hội chủ nghĩa ở các nước Đông Âu và Liên Xô diễn ra từ cuối thập niên 1980 và khép lại hoàn toàn vào năm 1991 khi Liên bang Cộng hòa xã hội chủ nghĩa Xô viết tan rã.",
-            "citation_quote": "Từ năm 1991, sau sự sụp đổ của chế độ xã hội chủ nghĩa ở các nước Đông Âu và sự tan rã của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết"
+            "citation_quote": "Từ năm 1991, sau sự sụp đổ của chế độ xã hội chủ nghĩa ở các nước Đông Âu và sự tan rã của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -5472,7 +5720,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai tên quốc gia ở từ 'Campuchia'. Theo đoạn tư liệu và thực tế hiện nay, các quốc gia kiên định con đường xã hội chủ nghĩa gồm Trung Quốc, Việt Nam, Lào và Cu-ba (còn Vương quốc Campuchia theo thể chế quân chủ lập hiến đa đảng, không phải nước xã hội chủ nghĩa).",
             "explanation": "Sai tên quốc gia ở từ 'Campuchia'. Theo đoạn tư liệu và thực tế hiện nay, các quốc gia kiên định con đường xã hội chủ nghĩa gồm Trung Quốc, Việt Nam, Lào và Cu-ba (còn Vương quốc Campuchia theo thể chế quân chủ lập hiến đa đảng, không phải nước xã hội chủ nghĩa).",
-            "citation_quote": "Tuy vậy, công cuộc xây dựng chủ nghĩa xã hội ở một số nước như Trung Quốc, Việt Nam, Lào, Cu – ba…vẫn tiếp tục được duy trì và đẩy mạnh"
+            "citation_quote": "Tuy vậy, công cuộc xây dựng chủ nghĩa xã hội ở một số nước như Trung Quốc, Việt Nam, Lào, Cu – ba…vẫn tiếp tục được duy trì và đẩy mạnh",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -5481,7 +5730,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai bản chất lý luận ở cụm từ 'những hạn chế, sai lầm trong học thuyết Mác – Lênin'. Theo SGK Lịch sử 11, sự sụp đổ ở Liên Xô và Đông Âu là sự sụp đổ của một mô hình chủ nghĩa xã hội tập trung quan liêu, bao cấp xơ cứng và những sai lầm chủ quan khi cải tổ, chứ không phải do bản thân học thuyết khoa học Mác – Lênin sai lầm.",
             "explanation": "Sai bản chất lý luận ở cụm từ 'những hạn chế, sai lầm trong học thuyết Mác – Lênin'. Theo SGK Lịch sử 11, sự sụp đổ ở Liên Xô và Đông Âu là sự sụp đổ của một mô hình chủ nghĩa xã hội tập trung quan liêu, bao cấp xơ cứng và những sai lầm chủ quan khi cải tổ, chứ không phải do bản thân học thuyết khoa học Mác – Lênin sai lầm.",
-            "citation_quote": "Đây chỉ là sự sụp đổ của một mô hình CNXH chưa khoa học, xơ cứng, không phải sự cáo chung của lý tưởng XHCN."
+            "citation_quote": "Đây chỉ là sự sụp đổ của một mô hình CNXH chưa khoa học, xơ cứng, không phải sự cáo chung của lý tưởng XHCN.",
+            "key": "d"
           }
         ],
         "question_id": "ex_8f2547529a_q0033",
@@ -5517,7 +5767,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'nguyên nhân khách quan'. Đoạn tư liệu chỉ ra sự trì trệ của mô hình kinh tế tập trung bao cấp vào thập niên 1980 và sai lầm nóng vội, thiếu sự giám sát của chính quyền khi chuyển đổi kinh tế ở Liên Xô — đây là nguyên nhân chủ quan dẫn đến sự sụp đổ của chế độ xã hội chủ nghĩa ở Liên Xô, không phải nguyên nhân khách quan.",
             "explanation": "Sai ở cụm từ 'nguyên nhân khách quan'. Đoạn tư liệu chỉ ra sự trì trệ của mô hình kinh tế tập trung bao cấp vào thập niên 1980 và sai lầm nóng vội, thiếu sự giám sát của chính quyền khi chuyển đổi kinh tế ở Liên Xô — đây là nguyên nhân chủ quan dẫn đến sự sụp đổ của chế độ xã hội chủ nghĩa ở Liên Xô, không phải nguyên nhân khách quan.",
-            "citation_quote": "Đối với Liên Xô lúc đó đáng lẽ phải thực hiện bước quá độ từ kinh tế tập trung sang kinh tế thị trường một cách từ từ, dưới sự giám sát của chính quyền. Tuy nhiên, trên thực tế, hệ thống kinh tế Liên Xô đã bị đốt cháy thành tro"
+            "citation_quote": "Đối với Liên Xô lúc đó đáng lẽ phải thực hiện bước quá độ từ kinh tế tập trung sang kinh tế thị trường một cách từ từ, dưới sự giám sát của chính quyền. Tuy nhiên, trên thực tế, hệ thống kinh tế Liên Xô đã bị đốt cháy thành tro",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -5526,7 +5777,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'Kinh tế Liên Xô vào thập niên 1980 phát triển mạnh mẽ'. Theo tư liệu, kinh tế Liên Xô vào thập niên 1980 rơi vào tình trạng trì trệ, khủng hoảng như 'một con thuyền không thể đón gió' và cần phải cải cách kịp thời, chứ không phải phát triển mạnh mẽ.",
             "explanation": "Sai ở cụm từ 'Kinh tế Liên Xô vào thập niên 1980 phát triển mạnh mẽ'. Theo tư liệu, kinh tế Liên Xô vào thập niên 1980 rơi vào tình trạng trì trệ, khủng hoảng như 'một con thuyền không thể đón gió' và cần phải cải cách kịp thời, chứ không phải phát triển mạnh mẽ.",
-            "citation_quote": "Kinh tế Liên Xô vào thập niên 1980 như “một con thuyền không thể đón gió” và dự báo nước này phải có những cải cách kịp thời."
+            "citation_quote": "Kinh tế Liên Xô vào thập niên 1980 như “một con thuyền không thể đón gió” và dự báo nước này phải có những cải cách kịp thời.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -5535,7 +5787,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở nhận định tuyệt đối 'Nếu Liên Xô không tiến hành cải cách thì chắc chắn... Liên Xô sẽ không bị sụp đổ'. Vào thập niên 1980, mô hình kinh tế tập trung quan liêu bao cấp đã bộc lộ sự xơ cứng, trì trệ nghiêm trọng buộc phải cải cách kịp thời; nguyên nhân khiến kinh tế Liên Xô 'bị đốt cháy thành tro' không phải do tiến hành cải cách mà do đường lối cải tổ phạm sai lầm nghiêm trọng, nóng vội và buông lỏng sự giám sát của nhà nước.",
             "explanation": "Sai ở nhận định tuyệt đối 'Nếu Liên Xô không tiến hành cải cách thì chắc chắn... Liên Xô sẽ không bị sụp đổ'. Vào thập niên 1980, mô hình kinh tế tập trung quan liêu bao cấp đã bộc lộ sự xơ cứng, trì trệ nghiêm trọng buộc phải cải cách kịp thời; nguyên nhân khiến kinh tế Liên Xô 'bị đốt cháy thành tro' không phải do tiến hành cải cách mà do đường lối cải tổ phạm sai lầm nghiêm trọng, nóng vội và buông lỏng sự giám sát của nhà nước.",
-            "citation_quote": "Kinh tế Liên Xô vào thập niên 1980 như “một con thuyền không thể đón gió” và dự báo nước này phải có những cải cách kịp thời."
+            "citation_quote": "Kinh tế Liên Xô vào thập niên 1980 như “một con thuyền không thể đón gió” và dự báo nước này phải có những cải cách kịp thời.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -5544,7 +5797,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'một cách nhanh chóng, ồ ạt'. Trái ngược hoàn toàn với mệnh đề, nhà kinh tế học Lê-ôn-ti-ép khẳng định Liên Xô đáng lẽ phải thực hiện bước quá độ từ kinh tế tập trung sang kinh tế thị trường 'một cách từ từ, dưới sự giám sát của chính quyền'.",
             "explanation": "Sai ở cụm từ 'một cách nhanh chóng, ồ ạt'. Trái ngược hoàn toàn với mệnh đề, nhà kinh tế học Lê-ôn-ti-ép khẳng định Liên Xô đáng lẽ phải thực hiện bước quá độ từ kinh tế tập trung sang kinh tế thị trường 'một cách từ từ, dưới sự giám sát của chính quyền'.",
-            "citation_quote": "Đối với Liên Xô lúc đó đáng lẽ phải thực hiện bước quá độ từ kinh tế tập trung sang kinh tế thị trường một cách từ từ, dưới sự giám sát của chính quyền."
+            "citation_quote": "Đối với Liên Xô lúc đó đáng lẽ phải thực hiện bước quá độ từ kinh tế tập trung sang kinh tế thị trường một cách từ từ, dưới sự giám sát của chính quyền.",
+            "key": "d"
           }
         ],
         "question_id": "ex_8f2547529a_q0034",
@@ -5580,7 +5834,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở mốc sự kiện 'Tại Đại hội XIII (1987)... đã quyết định cải cách, mở cửa'. Quyết định thực hiện cải cách, mở cửa được đề ra tại Hội nghị Trung ương 3 (khóa XI) của Ban Chấp hành Trung ương Đảng Cộng sản Trung Quốc (tháng 12/1978); còn Đại hội XII (1982) và Đại hội XIII (1987) là nơi nâng đường lối này lên thành đường lối chung.",
             "explanation": "Sai ở mốc sự kiện 'Tại Đại hội XIII (1987)... đã quyết định cải cách, mở cửa'. Quyết định thực hiện cải cách, mở cửa được đề ra tại Hội nghị Trung ương 3 (khóa XI) của Ban Chấp hành Trung ương Đảng Cộng sản Trung Quốc (tháng 12/1978); còn Đại hội XII (1982) và Đại hội XIII (1987) là nơi nâng đường lối này lên thành đường lối chung.",
-            "citation_quote": "Hội nghị Trung ương 3 (khóa XI) của Ban Chấp hành Trung ương Đảng Cộng sản Trung Quốc (12/1978) đã quyết định thực hiện cải cách, mở cửa, xây dựng hiện đại hóa xã hội chủ nghĩa."
+            "citation_quote": "Hội nghị Trung ương 3 (khóa XI) của Ban Chấp hành Trung ương Đảng Cộng sản Trung Quốc (12/1978) đã quyết định thực hiện cải cách, mở cửa, xây dựng hiện đại hóa xã hội chủ nghĩa.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -5589,7 +5844,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'mục tiêu cuối cùng là chuyển đổi cách thức hoạt động của nền kinh tế'. Việc chuyển từ nền kinh tế kế hoạch hóa tập trung sang kinh tế thị trường xã hội chủ nghĩa chỉ là nội dung, phương thức thực hiện về kinh tế; còn mục tiêu của công cuộc cải cách, mở cửa là hiện đại hóa, xây dựng chủ nghĩa xã hội đặc sắc Trung Quốc, biến Trung Quốc thành quốc gia giàu mạnh, dân chủ và văn minh.",
             "explanation": "Sai ở cụm từ 'mục tiêu cuối cùng là chuyển đổi cách thức hoạt động của nền kinh tế'. Việc chuyển từ nền kinh tế kế hoạch hóa tập trung sang kinh tế thị trường xã hội chủ nghĩa chỉ là nội dung, phương thức thực hiện về kinh tế; còn mục tiêu của công cuộc cải cách, mở cửa là hiện đại hóa, xây dựng chủ nghĩa xã hội đặc sắc Trung Quốc, biến Trung Quốc thành quốc gia giàu mạnh, dân chủ và văn minh.",
-            "citation_quote": "nhằm hiện đại hóa và xây dựng chủ nghĩa xã hội đặc sắc Trung Quốc, với mục tiêu biến Trung Quốc thành quốc gia giàu mạnh, dân chủ và văn minh"
+            "citation_quote": "nhằm hiện đại hóa và xây dựng chủ nghĩa xã hội đặc sắc Trung Quốc, với mục tiêu biến Trung Quốc thành quốc gia giàu mạnh, dân chủ và văn minh",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -5598,7 +5854,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'và hoàn thiện trong khoảng thời gian từ 1978 đến 1987'. Giai đoạn 1978 – 1987 đường lối cải cách, mở cửa mới được đề ra (12/1978) và nâng lên thành đường lối chung (Đại hội XII năm 1982, Đại hội XIII năm 1987); sau năm 1987, nội dung đường lối này vẫn tiếp tục được bổ sung, phát triển và hoàn thiện qua các kì Đại hội tiếp theo của Đảng Cộng sản Trung Quốc.",
             "explanation": "Sai ở cụm từ 'và hoàn thiện trong khoảng thời gian từ 1978 đến 1987'. Giai đoạn 1978 – 1987 đường lối cải cách, mở cửa mới được đề ra (12/1978) và nâng lên thành đường lối chung (Đại hội XII năm 1982, Đại hội XIII năm 1987); sau năm 1987, nội dung đường lối này vẫn tiếp tục được bổ sung, phát triển và hoàn thiện qua các kì Đại hội tiếp theo của Đảng Cộng sản Trung Quốc.",
-            "citation_quote": "Đường lối này được nâng lên thành đường lối chung tại Đại hội XII (1982) và Đại hội XIII (1987) của Đảng Cộng sản Trung Quốc"
+            "citation_quote": "Đường lối này được nâng lên thành đường lối chung tại Đại hội XII (1982) và Đại hội XIII (1987) của Đảng Cộng sản Trung Quốc",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -5607,7 +5864,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định rõ chủ trương xây dựng 'chủ nghĩa xã hội đặc sắc Trung Quốc', tức là vận dụng lý luận chủ nghĩa xã hội phù hợp với điều kiện thực tiễn và mang màu sắc riêng của đất nước Trung Quốc.",
             "explanation": "Đúng. Tư liệu khẳng định rõ chủ trương xây dựng 'chủ nghĩa xã hội đặc sắc Trung Quốc', tức là vận dụng lý luận chủ nghĩa xã hội phù hợp với điều kiện thực tiễn và mang màu sắc riêng của đất nước Trung Quốc.",
-            "citation_quote": "nhằm hiện đại hóa và xây dựng chủ nghĩa xã hội đặc sắc Trung Quốc, với mục tiêu biến Trung Quốc thành quốc gia giàu mạnh, dân chủ và văn minh"
+            "citation_quote": "nhằm hiện đại hóa và xây dựng chủ nghĩa xã hội đặc sắc Trung Quốc, với mục tiêu biến Trung Quốc thành quốc gia giàu mạnh, dân chủ và văn minh",
+            "key": "d"
           }
         ],
         "question_id": "ex_8f2547529a_q0035",
@@ -5643,7 +5901,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Theo tư liệu, đến cuối năm 2021 Trung Quốc có 40 nghìn km đường sắt cao tốc, chiếm tới 66,3% tổng chiều dài đường sắt cao tốc trên toàn thế giới (bỏ xa nước đứng thứ 2 toàn cầu là Tây Ban Nha với hơn 3 nghìn km), khẳng định vị thế số 1 thế giới.",
             "explanation": "Đúng. Theo tư liệu, đến cuối năm 2021 Trung Quốc có 40 nghìn km đường sắt cao tốc, chiếm tới 66,3% tổng chiều dài đường sắt cao tốc trên toàn thế giới (bỏ xa nước đứng thứ 2 toàn cầu là Tây Ban Nha với hơn 3 nghìn km), khẳng định vị thế số 1 thế giới.",
-            "citation_quote": "Đường sắt cao tốc Trung Quốc hiện chiếm 66,3% tổng chiều dài đường sắt cao tốc trên toàn thế giới"
+            "citation_quote": "Đường sắt cao tốc Trung Quốc hiện chiếm 66,3% tổng chiều dài đường sắt cao tốc trên toàn thế giới",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -5652,7 +5911,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đường sắt cao tốc của Trung Quốc đạt 40 nghìn km (chiếm 66,3% toàn cầu), lớn hơn rất nhiều lần so với tổng chiều dài đường sắt cao tốc của Tây Ban Nha (hơn 3 nghìn km), Anh (107 km) và Mĩ (1 tuyến) cộng lại.",
             "explanation": "Đúng. Đường sắt cao tốc của Trung Quốc đạt 40 nghìn km (chiếm 66,3% toàn cầu), lớn hơn rất nhiều lần so với tổng chiều dài đường sắt cao tốc của Tây Ban Nha (hơn 3 nghìn km), Anh (107 km) và Mĩ (1 tuyến) cộng lại.",
-            "citation_quote": "Tây Ban Nha, quốc gia có mạng lưới đường sắt tốc độ cao lớn nhất châu Âu và đứng thứ 2 toàn cầu chỉ có hơn 3 nghìn km... Ở Vương quốc Anh chỉ có 107km, trong khi ở Mĩ chỉ có 1 tuyến... Trung Quốc đã lên đến 150 nghìn km, bao gồm 40 nhìn km đường sắt cao tốc."
+            "citation_quote": "Tây Ban Nha, quốc gia có mạng lưới đường sắt tốc độ cao lớn nhất châu Âu và đứng thứ 2 toàn cầu chỉ có hơn 3 nghìn km... Ở Vương quốc Anh chỉ có 107km, trong khi ở Mĩ chỉ có 1 tuyến... Trung Quốc đã lên đến 150 nghìn km, bao gồm 40 nhìn km đường sắt cao tốc.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -5661,7 +5921,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Việc tự chủ xây dựng và vận hành mạng lưới đường sắt cao tốc chiếm gần 2/3 tổng chiều dài toàn thế giới là minh chứng tiêu biểu cho thành tựu vượt bậc về khoa học – kĩ thuật và kết cấu hạ tầng hiện đại của Trung Quốc thời kì cải cách, mở cửa.",
             "explanation": "Đúng. Việc tự chủ xây dựng và vận hành mạng lưới đường sắt cao tốc chiếm gần 2/3 tổng chiều dài toàn thế giới là minh chứng tiêu biểu cho thành tựu vượt bậc về khoa học – kĩ thuật và kết cấu hạ tầng hiện đại của Trung Quốc thời kì cải cách, mở cửa.",
-            "citation_quote": "Đến cuối năm 2021, tổng chièu dài đường sắt của Trung Quốc đã lên đến 150 nghìn km, bao gồm 40 nhìn km đường sắt cao tốc."
+            "citation_quote": "Đến cuối năm 2021, tổng chièu dài đường sắt của Trung Quốc đã lên đến 150 nghìn km, bao gồm 40 nhìn km đường sắt cao tốc.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -5670,7 +5931,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở lượng từ tuyệt đối 'toàn bộ các thành phố... đều có'. Tư liệu nêu rõ vào năm 2020 chỉ có '75% thành phố của Trung Quốc với dân số 500 nghìn người trở lên' có đường sắt cao tốc, không phải 100% mọi thành phố.",
             "explanation": "Sai ở lượng từ tuyệt đối 'toàn bộ các thành phố... đều có'. Tư liệu nêu rõ vào năm 2020 chỉ có '75% thành phố của Trung Quốc với dân số 500 nghìn người trở lên' có đường sắt cao tốc, không phải 100% mọi thành phố.",
-            "citation_quote": "Năm 2020, 75% thành phố của Trung Quốc với dân số 500 nghìn người trở lên có đường sắt cao tốc."
+            "citation_quote": "Năm 2020, 75% thành phố của Trung Quốc với dân số 500 nghìn người trở lên có đường sắt cao tốc.",
+            "key": "d"
           }
         ],
         "question_id": "ex_8f2547529a_q0036",
@@ -5706,7 +5968,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu cho thấy Cu-ba miễn phí hoàn toàn giáo dục (từ mẫu giáo đến đại học) cho mọi công dân không phân biệt giàu nghèo và đứng số 1 thế giới về tỉ lệ chi ngân sách cho giáo dục (13% GDP), phản ánh rõ tính nhân văn và ưu việt của chế độ xã hội chủ nghĩa.",
             "explanation": "Đúng. Tư liệu cho thấy Cu-ba miễn phí hoàn toàn giáo dục (từ mẫu giáo đến đại học) cho mọi công dân không phân biệt giàu nghèo và đứng số 1 thế giới về tỉ lệ chi ngân sách cho giáo dục (13% GDP), phản ánh rõ tính nhân văn và ưu việt của chế độ xã hội chủ nghĩa.",
-            "citation_quote": "Giáo dục, gồm cả giáo dục đại học đều miễn phí với mọi công dân Cu – ba, không phân biệt giàu nghèo hay thành phần xã hội... Cu – ba đứng số 1 thế giới về tỉ lệ đầu tư ngân sách cho giáo dục, chiếm tới 13% GDP."
+            "citation_quote": "Giáo dục, gồm cả giáo dục đại học đều miễn phí với mọi công dân Cu – ba, không phân biệt giàu nghèo hay thành phần xã hội... Cu – ba đứng số 1 thế giới về tỉ lệ đầu tư ngân sách cho giáo dục, chiếm tới 13% GDP.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -5715,7 +5978,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu nêu rõ phổ cập giáo dục áp dụng với mọi trẻ em tới hết cấp hai cơ bản và chế độ giáo dục bắt buộc ở Cu-ba hiện nay là từ mẫu giáo đến hết lớp 9 (tương đương hết cấp hai cơ bản).",
             "explanation": "Đúng. Tư liệu nêu rõ phổ cập giáo dục áp dụng với mọi trẻ em tới hết cấp hai cơ bản và chế độ giáo dục bắt buộc ở Cu-ba hiện nay là từ mẫu giáo đến hết lớp 9 (tương đương hết cấp hai cơ bản).",
-            "citation_quote": "Phổ cập giáo dục áp dụng với mọi trẻ em từ 6 tuổi tới hết cấp hai cơ bản (thường là 15 tuổi)... Ngày nay, chế độ giáo dục bắt buộc ở Cu – ba là từ mẫu giáo đến lớp 9."
+            "citation_quote": "Phổ cập giáo dục áp dụng với mọi trẻ em từ 6 tuổi tới hết cấp hai cơ bản (thường là 15 tuổi)... Ngày nay, chế độ giáo dục bắt buộc ở Cu – ba là từ mẫu giáo đến lớp 9.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -5724,7 +5988,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở mệnh đề nguyên nhân 'Do có nền kinh tế phát triển hàng đầu khu vực Mĩ Latinh'. Trái ngược hoàn toàn với tư liệu, Cu-ba chịu cấm vận kéo dài nên 'là một trong những quốc gia kém phát triển nhất khu vực' về kinh tế, nhưng nhờ đường lối ưu tiên phúc lợi xã hội ưu việt nên vẫn dẫn đầu khu vực về giáo dục.",
             "explanation": "Sai ở mệnh đề nguyên nhân 'Do có nền kinh tế phát triển hàng đầu khu vực Mĩ Latinh'. Trái ngược hoàn toàn với tư liệu, Cu-ba chịu cấm vận kéo dài nên 'là một trong những quốc gia kém phát triển nhất khu vực' về kinh tế, nhưng nhờ đường lối ưu tiên phúc lợi xã hội ưu việt nên vẫn dẫn đầu khu vực về giáo dục.",
-            "citation_quote": "UNESCO xếp Cu – ba là nước có hệ thống giáo dục tốt nhất khu vực Mĩ Ltinh, bất chấp việc Cu – ba là một trong những quốc gia kém phát triển nhất khu vực"
+            "citation_quote": "UNESCO xếp Cu – ba là nước có hệ thống giáo dục tốt nhất khu vực Mĩ Ltinh, bất chấp việc Cu – ba là một trong những quốc gia kém phát triển nhất khu vực",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -5733,7 +5998,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định với số lượng đi kèm chất lượng đào tạo, tổ chức UNESCO đã xếp Cu-ba là quốc gia có hệ thống giáo dục tốt nhất khu vực Mĩ Latinh.",
             "explanation": "Đúng. Tư liệu khẳng định với số lượng đi kèm chất lượng đào tạo, tổ chức UNESCO đã xếp Cu-ba là quốc gia có hệ thống giáo dục tốt nhất khu vực Mĩ Latinh.",
-            "citation_quote": "Với số lượng đi kèm chất lượng đào tạo hiện nay, UNESCO xếp Cu – ba là nước có hệ thống giáo dục tốt nhất khu vực Mĩ Ltinh"
+            "citation_quote": "Với số lượng đi kèm chất lượng đào tạo hiện nay, UNESCO xếp Cu – ba là nước có hệ thống giáo dục tốt nhất khu vực Mĩ Ltinh",
+            "key": "d"
           }
         ],
         "question_id": "ex_8f2547529a_q0037",
@@ -5769,7 +6035,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu phân chia rõ lịch sử các nước Đông Âu từ năm 1945 đến hết thập niên 1980 thành 3 giai đoạn: 1945 – 1949 (hoàn thành cách mạng dân chủ nhân dân), 1950 đến nửa đầu thập niên 1970 (xây dựng CNXH đạt nhiều tiến bộ) và nửa sau thập niên 1970 – thập niên 1980 (suy thoái, khủng hoảng).",
             "explanation": "Đúng. Đoạn tư liệu phân chia rõ lịch sử các nước Đông Âu từ năm 1945 đến hết thập niên 1980 thành 3 giai đoạn: 1945 – 1949 (hoàn thành cách mạng dân chủ nhân dân), 1950 đến nửa đầu thập niên 1970 (xây dựng CNXH đạt nhiều tiến bộ) và nửa sau thập niên 1970 – thập niên 1980 (suy thoái, khủng hoảng).",
-            "citation_quote": "Từ năm 1945 đến năm 1949... Từ năm 1950 đến nửa đầu thập niên 1970... Nửa sau thập niên 1970 và trong thập niên 1980..."
+            "citation_quote": "Từ năm 1945 đến năm 1949... Từ năm 1950 đến nửa đầu thập niên 1970... Nửa sau thập niên 1970 và trong thập niên 1980...",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -5778,7 +6045,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở nội dung nhiệm vụ giai đoạn '1945 – 1949 là xây dựng chủ nghĩa xã hội'. Từ năm 1945 đến năm 1949, các nước Đông Âu thực hiện nhiệm vụ hoàn thành cách mạng dân chủ nhân dân (cải cách ruộng đất, quốc hữu hóa xí nghiệp tư bản, ban hành quyền tự do dân chủ); phải từ năm 1950 mới bước vào giai đoạn xây dựng chủ nghĩa xã hội.",
             "explanation": "Sai ở nội dung nhiệm vụ giai đoạn '1945 – 1949 là xây dựng chủ nghĩa xã hội'. Từ năm 1945 đến năm 1949, các nước Đông Âu thực hiện nhiệm vụ hoàn thành cách mạng dân chủ nhân dân (cải cách ruộng đất, quốc hữu hóa xí nghiệp tư bản, ban hành quyền tự do dân chủ); phải từ năm 1950 mới bước vào giai đoạn xây dựng chủ nghĩa xã hội.",
-            "citation_quote": "Từ năm 1945 đến năm 1949, các nước Đông Âu tiến hành cải cách ruộng đất, xóa bỏ chế độ chiếm hữu ruộng đất của địa chủ, quốc hữu hóa các xí nghiệp của tư bản, ban hành các quyền tự do dân chủ"
+            "citation_quote": "Từ năm 1945 đến năm 1949, các nước Đông Âu tiến hành cải cách ruộng đất, xóa bỏ chế độ chiếm hữu ruộng đất của địa chủ, quốc hữu hóa các xí nghiệp của tư bản, ban hành các quyền tự do dân chủ",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -5787,7 +6055,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'không có sự giúp đỡ từ bên ngoài'. Tư liệu nêu rõ từ năm 1950 đến nửa đầu thập niên 1970, công cuộc xây dựng chủ nghĩa xã hội ở Đông Âu nhận được sự giúp đỡ to lớn của Liên Xô nên đạt nhiều tiến bộ.",
             "explanation": "Sai ở cụm từ 'không có sự giúp đỡ từ bên ngoài'. Tư liệu nêu rõ từ năm 1950 đến nửa đầu thập niên 1970, công cuộc xây dựng chủ nghĩa xã hội ở Đông Âu nhận được sự giúp đỡ to lớn của Liên Xô nên đạt nhiều tiến bộ.",
-            "citation_quote": "Từ năm 1950 đến nửa đầu thập niên 1970, công cuộc xây dựng chủ nghĩa xã hội ở Đông Âu nhận được sự giúp đỡ của Liên Xô đã đạt được nhiều tiến bộ"
+            "citation_quote": "Từ năm 1950 đến nửa đầu thập niên 1970, công cuộc xây dựng chủ nghĩa xã hội ở Đông Âu nhận được sự giúp đỡ của Liên Xô đã đạt được nhiều tiến bộ",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -5796,7 +6065,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở mốc thời gian 'bắt đầu có dấu hiệu suy thoái, khủng hoảng từ thập niên 1980'. Theo tư liệu, các nước Đông Âu đã bắt đầu lâm vào suy thoái, khủng hoảng kinh tế - xã hội từ nửa sau thập niên 1970 và kéo dài trầm trọng trong thập niên 1980.",
             "explanation": "Sai ở mốc thời gian 'bắt đầu có dấu hiệu suy thoái, khủng hoảng từ thập niên 1980'. Theo tư liệu, các nước Đông Âu đã bắt đầu lâm vào suy thoái, khủng hoảng kinh tế - xã hội từ nửa sau thập niên 1970 và kéo dài trầm trọng trong thập niên 1980.",
-            "citation_quote": "Nửa sau thập niên 1970 và trong thập niên 1980, các nước Đông Âu lâm vào suy thoái, khủng hoảng kinh tế - xã hội trầm trọng"
+            "citation_quote": "Nửa sau thập niên 1970 và trong thập niên 1980, các nước Đông Âu lâm vào suy thoái, khủng hoảng kinh tế - xã hội trầm trọng",
+            "key": "d"
           }
         ],
         "question_id": "ex_8f2547529a_q0038",
@@ -5832,7 +6102,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định sau Chiến tranh thế giới thứ hai, nhiều nước xã hội chủ nghĩa đã ra đời ở châu Á (Trung Quốc, Việt Nam, Triều Tiên, Lào) và ở Cu-ba thuộc khu vực Mĩ Latinh, đưa chủ nghĩa xã hội mở rộng không gian địa lý sang cả hai khu vực này.",
             "explanation": "Đúng. Tư liệu khẳng định sau Chiến tranh thế giới thứ hai, nhiều nước xã hội chủ nghĩa đã ra đời ở châu Á (Trung Quốc, Việt Nam, Triều Tiên, Lào) và ở Cu-ba thuộc khu vực Mĩ Latinh, đưa chủ nghĩa xã hội mở rộng không gian địa lý sang cả hai khu vực này.",
-            "citation_quote": "dẫn đến sự ra đời nhiều nước xã hội chủ nghĩa ở châu Á và ở Cu – ba (khu vực Mĩ Latinh)"
+            "citation_quote": "dẫn đến sự ra đời nhiều nước xã hội chủ nghĩa ở châu Á và ở Cu – ba (khu vực Mĩ Latinh)",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -5841,7 +6112,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Từ khi tuyên bố đi lên chủ nghĩa xã hội năm 1961 đến nay, Cộng hòa Cu-ba là quốc gia duy nhất ở khu vực Mĩ Latinh kiên định đi theo con đường xây dựng chủ nghĩa xã hội.",
             "explanation": "Đúng. Từ khi tuyên bố đi lên chủ nghĩa xã hội năm 1961 đến nay, Cộng hòa Cu-ba là quốc gia duy nhất ở khu vực Mĩ Latinh kiên định đi theo con đường xây dựng chủ nghĩa xã hội.",
-            "citation_quote": "dẫn đến sự ra đời nhiều nước xã hội chủ nghĩa ở châu Á và ở Cu – ba (khu vực Mĩ Latinh)"
+            "citation_quote": "dẫn đến sự ra đời nhiều nước xã hội chủ nghĩa ở châu Á và ở Cu – ba (khu vực Mĩ Latinh)",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -5850,7 +6122,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Thắng lợi của Liên Xô, phe Đồng minh và lực lượng dân chủ thế giới đánh bại chủ nghĩa phát xít đã tạo điều kiện khách quan thuận lợi thúc đẩy phong trào giải phóng dân tộc bùng nổ và dẫn tới sự ra đời của nhiều nhà nước xã hội chủ nghĩa.",
             "explanation": "Đúng. Thắng lợi của Liên Xô, phe Đồng minh và lực lượng dân chủ thế giới đánh bại chủ nghĩa phát xít đã tạo điều kiện khách quan thuận lợi thúc đẩy phong trào giải phóng dân tộc bùng nổ và dẫn tới sự ra đời của nhiều nhà nước xã hội chủ nghĩa.",
-            "citation_quote": "Thắng lợi của Liên Xô và các nước Đồng minh (Anh – Pháp – Mĩ) cùng lực lượng dân chủ thế giới chống phát xít trong chiến tranh thế giới thứ hai đã tạo điều kiện cho phong trào giải phóng dân tộc bùng nổ mạnh mẽ, dẫn đến sự ra đời nhiều nước xã hội chủ nghĩa"
+            "citation_quote": "Thắng lợi của Liên Xô và các nước Đồng minh (Anh – Pháp – Mĩ) cùng lực lượng dân chủ thế giới chống phát xít trong chiến tranh thế giới thứ hai đã tạo điều kiện cho phong trào giải phóng dân tộc bùng nổ mạnh mẽ, dẫn đến sự ra đời nhiều nước xã hội chủ nghĩa",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -5859,7 +6132,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'Nguyên nhân quyết định'. Thắng lợi của phe Đồng minh chống phát xít chỉ là điều kiện khách quan thuận lợi bên ngoài (tư liệu dùng đúng từ 'đã tạo điều kiện'); còn nguyên nhân quyết định sự phát triển và thắng lợi của phong trào giải phóng dân tộc là nhân tố chủ quan nội tại (ý chí đấu tranh, lực lượng dân tộc và sự lãnh đạo đúng đắn ở mỗi nước).",
             "explanation": "Sai ở cụm từ 'Nguyên nhân quyết định'. Thắng lợi của phe Đồng minh chống phát xít chỉ là điều kiện khách quan thuận lợi bên ngoài (tư liệu dùng đúng từ 'đã tạo điều kiện'); còn nguyên nhân quyết định sự phát triển và thắng lợi của phong trào giải phóng dân tộc là nhân tố chủ quan nội tại (ý chí đấu tranh, lực lượng dân tộc và sự lãnh đạo đúng đắn ở mỗi nước).",
-            "citation_quote": "Thắng lợi của Liên Xô và các nước Đồng minh (Anh – Pháp – Mĩ) cùng lực lượng dân chủ thế giới chống phát xít trong chiến tranh thế giới thứ hai đã tạo điều kiện cho phong trào giải phóng dân tộc bùng nổ mạnh mẽ"
+            "citation_quote": "Thắng lợi của Liên Xô và các nước Đồng minh (Anh – Pháp – Mĩ) cùng lực lượng dân chủ thế giới chống phát xít trong chiến tranh thế giới thứ hai đã tạo điều kiện cho phong trào giải phóng dân tộc bùng nổ mạnh mẽ",
+            "key": "d"
           }
         ],
         "question_id": "ex_8f2547529a_q0039",
@@ -5895,7 +6169,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'khoa học – kĩ thuật'. Đoạn tư liệu chỉ nêu các chỉ số về tổng sản phẩm trong nước (GDP), tốc độ tăng trưởng kinh tế và thứ hạng quy mô GDP — tức là chỉ phản ánh thành tựu trên lĩnh vực kinh tế, không đề cập thành tựu khoa học – kĩ thuật.",
             "explanation": "Sai ở cụm từ 'khoa học – kĩ thuật'. Đoạn tư liệu chỉ nêu các chỉ số về tổng sản phẩm trong nước (GDP), tốc độ tăng trưởng kinh tế và thứ hạng quy mô GDP — tức là chỉ phản ánh thành tựu trên lĩnh vực kinh tế, không đề cập thành tựu khoa học – kĩ thuật.",
-            "citation_quote": "tổng sản phẩm trong nước (GDP) đã tăng từ 367,9 tỉ nhân dân tệ (1978) lên hơn 114 nghìn tỉ nhân dân tệ (2021). Bình quân tăng trưởng hàng năm là khoảng 9,5% (1980 – 2017)"
+            "citation_quote": "tổng sản phẩm trong nước (GDP) đã tăng từ 367,9 tỉ nhân dân tệ (1978) lên hơn 114 nghìn tỉ nhân dân tệ (2021). Bình quân tăng trưởng hàng năm là khoảng 9,5% (1980 – 2017)",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -5904,7 +6179,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định trong suốt giai đoạn dài từ năm 1980 đến năm 2017, Trung Quốc duy trì mức tăng trưởng bình quân hàng năm khoảng 9,5%, vượt xa mức trung bình thế giới (2,9%).",
             "explanation": "Đúng. Tư liệu khẳng định trong suốt giai đoạn dài từ năm 1980 đến năm 2017, Trung Quốc duy trì mức tăng trưởng bình quân hàng năm khoảng 9,5%, vượt xa mức trung bình thế giới (2,9%).",
-            "citation_quote": "Bình quân tăng trưởng hàng năm là khoảng 9,5% (1980 – 2017), vượt xa mức trung bình thế giới là 2,9%."
+            "citation_quote": "Bình quân tăng trưởng hàng năm là khoảng 9,5% (1980 – 2017), vượt xa mức trung bình thế giới là 2,9%.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -5913,7 +6189,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở số liệu 'cao hơn 4 lần'. Lấy tốc độ tăng trưởng bình quân của Trung Quốc (9,5%) chia cho mức trung bình của thế giới (2,9%) chỉ đạt khoảng 3,28 lần (nhỏ hơn 4 lần vì 2,9% nhân 4 bằng 11,6%).",
             "explanation": "Sai ở số liệu 'cao hơn 4 lần'. Lấy tốc độ tăng trưởng bình quân của Trung Quốc (9,5%) chia cho mức trung bình của thế giới (2,9%) chỉ đạt khoảng 3,28 lần (nhỏ hơn 4 lần vì 2,9% nhân 4 bằng 11,6%).",
-            "citation_quote": "Bình quân tăng trưởng hàng năm là khoảng 9,5% (1980 – 2017), vượt xa mức trung bình thế giới là 2,9%."
+            "citation_quote": "Bình quân tăng trưởng hàng năm là khoảng 9,5% (1980 – 2017), vượt xa mức trung bình thế giới là 2,9%.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -5922,7 +6199,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'Từ khi tiến hành cải cách, mở cửa (1978) đến nay... luôn duy trì vị trí thứ hai'. Theo tư liệu, vào những năm 80 của thế kỉ XX quy mô GDP của Trung Quốc mới đứng vị trí thứ tám thế giới, và phải từ năm 2010 mới vươn lên vị trí thứ hai thế giới.",
             "explanation": "Sai ở cụm từ 'Từ khi tiến hành cải cách, mở cửa (1978) đến nay... luôn duy trì vị trí thứ hai'. Theo tư liệu, vào những năm 80 của thế kỉ XX quy mô GDP của Trung Quốc mới đứng vị trí thứ tám thế giới, và phải từ năm 2010 mới vươn lên vị trí thứ hai thế giới.",
-            "citation_quote": "Quy mô GDP của Trung Quốc từ vị trí thứ tám thế giới (những năm 80 của thế kỉ XX), vươn lên vị trí thứ hai thế giới (từ năm 2010)"
+            "citation_quote": "Quy mô GDP của Trung Quốc từ vị trí thứ tám thế giới (những năm 80 của thế kỉ XX), vươn lên vị trí thứ hai thế giới (từ năm 2010)",
+            "key": "d"
           }
         ],
         "question_id": "ex_8f2547529a_q0040",
@@ -7238,7 +7516,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu khái quát rõ bản chất và điểm chung trong chính sách khai thác, vơ vét, bóc lột kinh tế (thuế khóa, đồn điền, nhân công, tài nguyên) của thực dân phương Tây ở Đông Nam Á.",
             "explanation": "Đúng. Đoạn tư liệu khái quát rõ bản chất và điểm chung trong chính sách khai thác, vơ vét, bóc lột kinh tế (thuế khóa, đồn điền, nhân công, tài nguyên) của thực dân phương Tây ở Đông Nam Á.",
-            "citation_quote": "Điểm chung của chính sách thống trị thực dân ở Đông Nam Á là khai thác, vơ vét và bòn rút các quốc gia trong khu vực"
+            "citation_quote": "Điểm chung của chính sách thống trị thực dân ở Đông Nam Á là khai thác, vơ vét và bòn rút các quốc gia trong khu vực",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -7247,7 +7526,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở lĩnh vực 'Trong công nghiệp'. Việc 'cướp ruộng đất lập đồn điền' (trồng lúa gạo, cao su, cà phê, chè) là thủ đoạn bóc lột trên lĩnh vực nông nghiệp, không phải trong công nghiệp.",
             "explanation": "Sai ở lĩnh vực 'Trong công nghiệp'. Việc 'cướp ruộng đất lập đồn điền' (trồng lúa gạo, cao su, cà phê, chè) là thủ đoạn bóc lột trên lĩnh vực nông nghiệp, không phải trong công nghiệp.",
-            "citation_quote": "cướp ruộng đất lập đồn điền, bóc lột sức người, khai thác tài nguyên; thông qua khai thác triệt để sản phẩm nông nghiệp, tiếp tục đầu tư để bóc lột lâu dài trong công nghiệp"
+            "citation_quote": "cướp ruộng đất lập đồn điền, bóc lột sức người, khai thác tài nguyên; thông qua khai thác triệt để sản phẩm nông nghiệp, tiếp tục đầu tư để bóc lột lâu dài trong công nghiệp",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -7256,7 +7536,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu chỉ rõ những sản vật nhiệt đới đặc trưng là thế mạnh của Đông Nam Á như cao su, cà phê, chè, lúa gạo đã được thực dân phương Tây chú ý đầu tư khai thác từ sớm để phục vụ chính quốc và thu lợi nhuận cao.",
             "explanation": "Đúng. Tư liệu chỉ rõ những sản vật nhiệt đới đặc trưng là thế mạnh của Đông Nam Á như cao su, cà phê, chè, lúa gạo đã được thực dân phương Tây chú ý đầu tư khai thác từ sớm để phục vụ chính quốc và thu lợi nhuận cao.",
-            "citation_quote": "cao su, cà phê, chè, lúa gạo là những sản vật đặc trưng của Đông Nam Á được thực dân phương Tây chú ý khai thác từ sớm"
+            "citation_quote": "cao su, cà phê, chè, lúa gạo là những sản vật đặc trưng của Đông Nam Á được thực dân phương Tây chú ý khai thác từ sớm",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -7265,7 +7546,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm phủ định 'không phải là điểm chung'. Ngay câu đầu của đoạn trích đã khẳng định 'khai thác tài nguyên' chính là một trong những điểm chung tiêu biểu của chính sách thống trị thực dân ở Đông Nam Á.",
             "explanation": "Sai ở cụm phủ định 'không phải là điểm chung'. Ngay câu đầu của đoạn trích đã khẳng định 'khai thác tài nguyên' chính là một trong những điểm chung tiêu biểu của chính sách thống trị thực dân ở Đông Nam Á.",
-            "citation_quote": "Điểm chung của chính sách thống trị thực dân ở Đông Nam Á là khai thác, vơ vét và bòn rút... cướp ruộng đất lập đồn điền, bóc lột sức người, khai thác tài nguyên"
+            "citation_quote": "Điểm chung của chính sách thống trị thực dân ở Đông Nam Á là khai thác, vơ vét và bòn rút... cướp ruộng đất lập đồn điền, bóc lột sức người, khai thác tài nguyên",
+            "key": "d"
           }
         ],
         "question_id": "ex_6ea6038955_q0034",
@@ -7301,7 +7583,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở đối tượng 'phát xít Nhật'. Đoạn trích trong bản Tuyên ngôn Độc lập (2-9-1945) của Chủ tịch Hồ Chí Minh tập trung vạch trần tội ác cai trị hơn 80 năm của thực dân Pháp đối với nhân dân Việt Nam (lập ba chế độ ở Trung, Nam, Bắc; ngu dân; bóc lột kinh tế), không phải tội ác của phát xít Nhật.",
             "explanation": "Sai ở đối tượng 'phát xít Nhật'. Đoạn trích trong bản Tuyên ngôn Độc lập (2-9-1945) của Chủ tịch Hồ Chí Minh tập trung vạch trần tội ác cai trị hơn 80 năm của thực dân Pháp đối với nhân dân Việt Nam (lập ba chế độ ở Trung, Nam, Bắc; ngu dân; bóc lột kinh tế), không phải tội ác của phát xít Nhật.",
-            "citation_quote": "Chúng lập ba chế độ khác nhau ở Trung, Nam, Bắc để ngăn cản việc thống nhất nước nhà của ta, để ngăn cản dân tộc ta đoàn kết."
+            "citation_quote": "Chúng lập ba chế độ khác nhau ở Trung, Nam, Bắc để ngăn cản việc thống nhất nước nhà của ta, để ngăn cản dân tộc ta đoàn kết.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -7310,7 +7593,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn trích chỉ rõ tội ác toàn diện của thực dân Pháp trên các lĩnh vực: chính trị (chia rẽ ba kì), văn hóa - giáo dục - xã hội (ràng buộc dư luận, chính sách ngu dân, đầu độc bằng thuốc phiện, rượu cồn) và kinh tế (bóc lột đến tận xương tủy).",
             "explanation": "Đúng. Đoạn trích chỉ rõ tội ác toàn diện của thực dân Pháp trên các lĩnh vực: chính trị (chia rẽ ba kì), văn hóa - giáo dục - xã hội (ràng buộc dư luận, chính sách ngu dân, đầu độc bằng thuốc phiện, rượu cồn) và kinh tế (bóc lột đến tận xương tủy).",
-            "citation_quote": "Chúng lập ba chế độ khác nhau ở Trung, Nam, Bắc... thi hành chính sách ngu dân... Về kinh tế, chúng bóc lột dân ta đến tận xương tủy"
+            "citation_quote": "Chúng lập ba chế độ khác nhau ở Trung, Nam, Bắc... thi hành chính sách ngu dân... Về kinh tế, chúng bóc lột dân ta đến tận xương tủy",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -7319,7 +7603,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Việc thực dân Pháp chia Việt Nam thành ba kì (Bắc Kì, Trung Kì, Nam Kì) với ba chế độ cai trị khác nhau để ngăn cản thống nhất và đoàn kết dân tộc chính là biểu hiện điển hình của chính sách 'chia để trị'.",
             "explanation": "Đúng. Việc thực dân Pháp chia Việt Nam thành ba kì (Bắc Kì, Trung Kì, Nam Kì) với ba chế độ cai trị khác nhau để ngăn cản thống nhất và đoàn kết dân tộc chính là biểu hiện điển hình của chính sách 'chia để trị'.",
-            "citation_quote": "Chúng lập ba chế độ khác nhau ở Trung, Nam, Bắc để ngăn cản việc thống nhất nước nhà của ta, để ngăn cản dân tộc ta đoàn kết."
+            "citation_quote": "Chúng lập ba chế độ khác nhau ở Trung, Nam, Bắc để ngăn cản việc thống nhất nước nhà của ta, để ngăn cản dân tộc ta đoàn kết.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -7328,7 +7613,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở phân loại lĩnh vực 'trên lĩnh vực chính trị'. Các thủ đoạn 'thi hành chính sách ngu dân', 'dùng thuốc phiện, rượu cồn để làm cho nòi giống ta suy nhược' thuộc chính sách nô dịch, đầu độc về văn hóa - giáo dục và xã hội của thực dân Pháp (chính sách chính trị điển hình trong đoạn trích là lập ba chế độ khác nhau ở Trung, Nam, Bắc).",
             "explanation": "Sai ở phân loại lĩnh vực 'trên lĩnh vực chính trị'. Các thủ đoạn 'thi hành chính sách ngu dân', 'dùng thuốc phiện, rượu cồn để làm cho nòi giống ta suy nhược' thuộc chính sách nô dịch, đầu độc về văn hóa - giáo dục và xã hội của thực dân Pháp (chính sách chính trị điển hình trong đoạn trích là lập ba chế độ khác nhau ở Trung, Nam, Bắc).",
-            "citation_quote": "Chúng ràng buộc dư luận, thi hành chính sách ngu dân. Chúng dùng thuốc phiện, rượu cồn để làm cho nòi giống ta suy nhược."
+            "citation_quote": "Chúng ràng buộc dư luận, thi hành chính sách ngu dân. Chúng dùng thuốc phiện, rượu cồn để làm cho nòi giống ta suy nhược.",
+            "key": "d"
           }
         ],
         "question_id": "ex_6ea6038955_q0035",
@@ -7364,7 +7650,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai về trọng tâm nội dung đoạn trích. Chi tiết mô hình tàu ở Bảo tàng hàng hải Ma-lắc-ca chỉ là lời dẫn nhập; nội dung chính của đoạn trích phản ánh sự kiện Bồ Đào Nha đánh chiếm Vương quốc Ma-lắc-ca năm 1511, mở đầu quá trình thực dân phương Tây xâm lược Đông Nam Á (không phải phản ánh sự phát triển du lịch).",
             "explanation": "Sai về trọng tâm nội dung đoạn trích. Chi tiết mô hình tàu ở Bảo tàng hàng hải Ma-lắc-ca chỉ là lời dẫn nhập; nội dung chính của đoạn trích phản ánh sự kiện Bồ Đào Nha đánh chiếm Vương quốc Ma-lắc-ca năm 1511, mở đầu quá trình thực dân phương Tây xâm lược Đông Nam Á (không phải phản ánh sự phát triển du lịch).",
-            "citation_quote": "Sự kiện này đã mở đầu cho quá trình xâm lược và thống trị kéo dài nhiều thế kỉ của thực dân phương Tây ở Đông Nam Á."
+            "citation_quote": "Sự kiện này đã mở đầu cho quá trình xâm lược và thống trị kéo dài nhiều thế kỉ của thực dân phương Tây ở Đông Nam Á.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -7373,7 +7660,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Với việc tấn công đánh chiếm Vương quốc Ma-lắc-ca vào năm 1511, Bồ Đào Nha là nước thực dân phương Tây đầu tiên tiến hành xâm lược khu vực Đông Nam Á.",
             "explanation": "Đúng. Với việc tấn công đánh chiếm Vương quốc Ma-lắc-ca vào năm 1511, Bồ Đào Nha là nước thực dân phương Tây đầu tiên tiến hành xâm lược khu vực Đông Nam Á.",
-            "citation_quote": "Đây là một trong số những con tàu thuộc hạm thuyền hùng mạnh của thực dân Bồ Đào Nha tấn công xâm lược Vương quốc Ma – lắc – ca... vào năm 1511. Sự kiện này đã mở đầu cho quá trình xâm lược..."
+            "citation_quote": "Đây là một trong số những con tàu thuộc hạm thuyền hùng mạnh của thực dân Bồ Đào Nha tấn công xâm lược Vương quốc Ma – lắc – ca... vào năm 1511. Sự kiện này đã mở đầu cho quá trình xâm lược...",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -7382,7 +7670,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở mốc thời gian 'từ thế kỉ XV'. Sự kiện mở đầu quá trình xâm lược Đông Nam Á của thực dân phương Tây diễn ra vào năm 1511, tức là đầu thế kỉ XVI (không phải thế kỉ XV).",
             "explanation": "Sai ở mốc thời gian 'từ thế kỉ XV'. Sự kiện mở đầu quá trình xâm lược Đông Nam Á của thực dân phương Tây diễn ra vào năm 1511, tức là đầu thế kỉ XVI (không phải thế kỉ XV).",
-            "citation_quote": "tấn công xâm lược Vương quốc Ma – lắc – ca, cũng là một thương cảng sầm uất ở Đông Nam Á vào năm 1511."
+            "citation_quote": "tấn công xâm lược Vương quốc Ma – lắc – ca, cũng là một thương cảng sầm uất ở Đông Nam Á vào năm 1511.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -7391,7 +7680,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Ma-lắc-ca là vương quốc và thương cảng sầm uất kiểm soát eo biển huyết mạch nối Ấn Độ Dương với Biển Đông ở Đông Nam Á; việc đánh chiếm Ma-lắc-ca giúp Bồ Đào Nha khống chế tuyến buôn bán hương liệu và hàng hải quốc tế tại vùng biển này.",
             "explanation": "Đúng. Ma-lắc-ca là vương quốc và thương cảng sầm uất kiểm soát eo biển huyết mạch nối Ấn Độ Dương với Biển Đông ở Đông Nam Á; việc đánh chiếm Ma-lắc-ca giúp Bồ Đào Nha khống chế tuyến buôn bán hương liệu và hàng hải quốc tế tại vùng biển này.",
-            "citation_quote": "tấn công xâm lược Vương quốc Ma – lắc – ca, cũng là một thương cảng sầm uất ở Đông Nam Á vào năm 1511."
+            "citation_quote": "tấn công xâm lược Vương quốc Ma – lắc – ca, cũng là một thương cảng sầm uất ở Đông Nam Á vào năm 1511.",
+            "key": "d"
           }
         ],
         "question_id": "ex_6ea6038955_q0036",
@@ -7427,7 +7717,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'quá trình thực dân Anh xâm lược'. Đoạn trích phản ánh chính sách cai trị về chính trị ('chia để trị') của thực dân phương Tây ở Đông Nam Á (trong đó lấy việc cai trị của Anh ở Ma-lai-xi-a, Xin-ga-po, Bru-nây làm ví dụ), không phải tóm tắt diễn biến quá trình xâm lược.",
             "explanation": "Sai ở cụm từ 'quá trình thực dân Anh xâm lược'. Đoạn trích phản ánh chính sách cai trị về chính trị ('chia để trị') của thực dân phương Tây ở Đông Nam Á (trong đó lấy việc cai trị của Anh ở Ma-lai-xi-a, Xin-ga-po, Bru-nây làm ví dụ), không phải tóm tắt diễn biến quá trình xâm lược.",
-            "citation_quote": "Chính quyền thực dân thường chia một nước hoặc vùng thuộc địa thành các vùng miền với các hình thức cai trị khác nhau... để thực dân dễ bề cai trị"
+            "citation_quote": "Chính quyền thực dân thường chia một nước hoặc vùng thuộc địa thành các vùng miền với các hình thức cai trị khác nhau... để thực dân dễ bề cai trị",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -7436,7 +7727,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Thủ đoạn chia nhỏ một quốc gia hoặc vùng thuộc địa thành nhiều đơn vị hành chính với các chế độ cai trị khác nhau chính là biểu hiện đặc trưng nhất của chính sách 'chia để trị'.",
             "explanation": "Đúng. Thủ đoạn chia nhỏ một quốc gia hoặc vùng thuộc địa thành nhiều đơn vị hành chính với các chế độ cai trị khác nhau chính là biểu hiện đặc trưng nhất của chính sách 'chia để trị'.",
-            "citation_quote": "Chính quyền thực dân thường chia một nước hoặc vùng thuộc địa thành các vùng miền với các hình thức cai trị khác nhau"
+            "citation_quote": "Chính quyền thực dân thường chia một nước hoặc vùng thuộc địa thành các vùng miền với các hình thức cai trị khác nhau",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -7445,7 +7737,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu chỉ rõ mục đích của việc áp dụng nhiều chế độ cai trị khác nhau là nhằm tạo ra sự mâu thuẫn, nghi kị giữa cư dân các vùng, qua đó làm suy yếu và chia rẽ khối đoàn kết dân tộc ở thuộc địa để thực dân dễ bề thống trị.",
             "explanation": "Đúng. Tư liệu chỉ rõ mục đích của việc áp dụng nhiều chế độ cai trị khác nhau là nhằm tạo ra sự mâu thuẫn, nghi kị giữa cư dân các vùng, qua đó làm suy yếu và chia rẽ khối đoàn kết dân tộc ở thuộc địa để thực dân dễ bề thống trị.",
-            "citation_quote": "dân cư mỗi vùng trong một nước lại chịu nhiều hình thức cai trị khác nhau, tạo ra sự mâu thuẫn giữa họ với nhau để thực dân dễ bề cai trị"
+            "citation_quote": "dân cư mỗi vùng trong một nước lại chịu nhiều hình thức cai trị khác nhau, tạo ra sự mâu thuẫn giữa họ với nhau để thực dân dễ bề cai trị",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -7454,7 +7747,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'độc đáo, khác biệt của thực dân Anh so với các nước thực dân khác'. Chính sách 'chia để trị' là thủ đoạn cai trị phổ biến của hầu hết các nước thực dân phương Tây ở Đông Nam Á (tư liệu viết 'Chính quyền thực dân thường chia...'; ví dụ thực dân Pháp cũng chia Việt Nam thành 3 kì với 3 chế độ khác nhau).",
             "explanation": "Sai ở cụm từ 'độc đáo, khác biệt của thực dân Anh so với các nước thực dân khác'. Chính sách 'chia để trị' là thủ đoạn cai trị phổ biến của hầu hết các nước thực dân phương Tây ở Đông Nam Á (tư liệu viết 'Chính quyền thực dân thường chia...'; ví dụ thực dân Pháp cũng chia Việt Nam thành 3 kì với 3 chế độ khác nhau).",
-            "citation_quote": "Chính quyền thực dân thường chia một nước hoặc vùng thuộc địa thành các vùng miền với các hình thức cai trị khác nhau"
+            "citation_quote": "Chính quyền thực dân thường chia một nước hoặc vùng thuộc địa thành các vùng miền với các hình thức cai trị khác nhau",
+            "key": "d"
           }
         ],
         "question_id": "ex_6ea6038955_q0037",
@@ -7490,7 +7784,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở phạm vi không gian 'Đông Nam Á lục địa'. Các địa danh được nhắc tới trong đoạn trích (Ma-lắc-ca, Ba-ta-vi-a thuộc In-đô-nê-xi-a, Phi-líp-pin, Xin-ga-po) thuộc khu vực Đông Nam Á hải đảo (các nước Đông Nam Á lục địa bị thực dân phương Tây đánh chiếm muộn hơn vào thế kỉ XIX).",
             "explanation": "Sai ở phạm vi không gian 'Đông Nam Á lục địa'. Các địa danh được nhắc tới trong đoạn trích (Ma-lắc-ca, Ba-ta-vi-a thuộc In-đô-nê-xi-a, Phi-líp-pin, Xin-ga-po) thuộc khu vực Đông Nam Á hải đảo (các nước Đông Nam Á lục địa bị thực dân phương Tây đánh chiếm muộn hơn vào thế kỉ XIX).",
-            "citation_quote": "Bồ Đào Nha là cường quốc đầu tiên chinh phục quốc gia Hồi giáo Ma – lắc – ca (năm 1511)... thiết lập thành phố Ba – ta – vi – a... thực dân hóa Phi – lip – pin từ năm 1542; công ty Đông Ấn Anh chiếm Xin – ga – po"
+            "citation_quote": "Bồ Đào Nha là cường quốc đầu tiên chinh phục quốc gia Hồi giáo Ma – lắc – ca (năm 1511)... thiết lập thành phố Ba – ta – vi – a... thực dân hóa Phi – lip – pin từ năm 1542; công ty Đông Ấn Anh chiếm Xin – ga – po",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -7499,7 +7794,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu ghi rõ Tây Ban Nha bắt đầu thực dân hóa Phi-líp-pin từ năm 1542 (tức khoảng giữa thế kỉ XVI).",
             "explanation": "Đúng. Tư liệu ghi rõ Tây Ban Nha bắt đầu thực dân hóa Phi-líp-pin từ năm 1542 (tức khoảng giữa thế kỉ XVI).",
-            "citation_quote": "Tây Ban Nha bắt đầu thực dân hóa Phi – lip – pin từ năm 1542"
+            "citation_quote": "Tây Ban Nha bắt đầu thực dân hóa Phi – lip – pin từ năm 1542",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -7508,7 +7804,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Theo đoạn trích, quốc gia Hồi giáo Ma-lắc-ca lần lượt bị Bồ Đào Nha chinh phục năm 1511, sau đó bị người Hà Lan đánh chiếm từ tay Bồ Đào Nha vào năm 1641.",
             "explanation": "Đúng. Theo đoạn trích, quốc gia Hồi giáo Ma-lắc-ca lần lượt bị Bồ Đào Nha chinh phục năm 1511, sau đó bị người Hà Lan đánh chiếm từ tay Bồ Đào Nha vào năm 1641.",
-            "citation_quote": "Bồ Đào Nha là cường quốc đầu tiên chinh phục quốc gia Hồi giáo Ma – lắc – ca (năm 1511). Nhanh chóng, người Hà Lan chiếm Ma – lắc – ca từ tay người Bồ Đào Nha (năm 1641)"
+            "citation_quote": "Bồ Đào Nha là cường quốc đầu tiên chinh phục quốc gia Hồi giáo Ma – lắc – ca (năm 1511). Nhanh chóng, người Hà Lan chiếm Ma – lắc – ca từ tay người Bồ Đào Nha (năm 1641)",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -7517,7 +7814,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Nguồn hương liệu quý giá, dồi dào (tiêu, gừng, đinh hương, nhục đậu khấu, trầm hương...) có sức hút lợi nhuận khổng lồ đối với thị trường châu Âu, trở thành động lực trực tiếp thúc đẩy thực dân phương Tây sớm xâm lược Đông Nam Á.",
             "explanation": "Đúng. Nguồn hương liệu quý giá, dồi dào (tiêu, gừng, đinh hương, nhục đậu khấu, trầm hương...) có sức hút lợi nhuận khổng lồ đối với thị trường châu Âu, trở thành động lực trực tiếp thúc đẩy thực dân phương Tây sớm xâm lược Đông Nam Á.",
-            "citation_quote": "Thế kỉ XVI, các mặt hàng hương liệu như tiêu, gừng, đinh hương, nhục đậu khấu, trầm hương,… của Đông Nam Á có sức hút mạnh mẽ đối với châu Âu."
+            "citation_quote": "Thế kỉ XVI, các mặt hàng hương liệu như tiêu, gừng, đinh hương, nhục đậu khấu, trầm hương,… của Đông Nam Á có sức hút mạnh mẽ đối với châu Âu.",
+            "key": "d"
           }
         ],
         "question_id": "ex_6ea6038955_q0038",
@@ -7553,7 +7851,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định công cuộc xâm lược Đông Nam Á của thực dân phương Tây kéo dài khoảng gần bốn thế kỉ, bắt đầu từ thế kỉ XVI và hoàn thành vào đầu thế kỉ XX.",
             "explanation": "Đúng. Tư liệu khẳng định công cuộc xâm lược Đông Nam Á của thực dân phương Tây kéo dài khoảng gần bốn thế kỉ, bắt đầu từ thế kỉ XVI và hoàn thành vào đầu thế kỉ XX.",
-            "citation_quote": "Công cuộc xâm lược Đông Nam Á của thực dân phương Tây diễn ra trong khoảng gần bốn thế kỉ. Từ thế kỉ XVI... đến đầu thế kỉ XX, các nước thực dân phương Tây đã hoàn thành quá trình thôn tính Đông Nam Á."
+            "citation_quote": "Công cuộc xâm lược Đông Nam Á của thực dân phương Tây diễn ra trong khoảng gần bốn thế kỉ. Từ thế kỉ XVI... đến đầu thế kỉ XX, các nước thực dân phương Tây đã hoàn thành quá trình thôn tính Đông Nam Á.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -7562,7 +7861,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối 'hình thức duy nhất'. Tư liệu chỉ rõ thực dân phương Tây sử dụng 'nhiều thủ đoạn khác nhau, từ xâm nhập thị trường đến các cuộc chiến tranh xâm lược' (kèm truyền giáo, ngoại giao ép ký hiệp ước...), không phải chỉ dùng duy nhất chiến tranh xâm lược.",
             "explanation": "Sai ở từ khóa tuyệt đối 'hình thức duy nhất'. Tư liệu chỉ rõ thực dân phương Tây sử dụng 'nhiều thủ đoạn khác nhau, từ xâm nhập thị trường đến các cuộc chiến tranh xâm lược' (kèm truyền giáo, ngoại giao ép ký hiệp ước...), không phải chỉ dùng duy nhất chiến tranh xâm lược.",
-            "citation_quote": "Từ thế kỉ XVI, bằng nhiều thủ đoạn khác nhau, từ xâm nhập thị trường đến các cuộc chiến tranh xâm lược"
+            "citation_quote": "Từ thế kỉ XVI, bằng nhiều thủ đoạn khác nhau, từ xâm nhập thị trường đến các cuộc chiến tranh xâm lược",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -7571,7 +7871,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ mức độ tuyệt đối 'độc lập hoàn toàn'. Theo tư liệu và lịch sử khu vực, Vương quốc Xiêm tuy không trở thành thuộc địa nhưng 'bị lệ thuộc nước ngoài về nhiều mặt và trở thành vùng đệm giữa khu vực thuộc địa của Anh và Pháp', tức chỉ giữ được nền độc lập tương đối.",
             "explanation": "Sai ở cụm từ mức độ tuyệt đối 'độc lập hoàn toàn'. Theo tư liệu và lịch sử khu vực, Vương quốc Xiêm tuy không trở thành thuộc địa nhưng 'bị lệ thuộc nước ngoài về nhiều mặt và trở thành vùng đệm giữa khu vực thuộc địa của Anh và Pháp', tức chỉ giữ được nền độc lập tương đối.",
-            "citation_quote": "trừ Vương quốc Xiêm giữ được nền độc lập nhưng bị lệ thuộc nước ngoài về nhiều mặt và trở thành “vùng đệm” giữa khu vực thuộc địa của Anh và Pháp"
+            "citation_quote": "trừ Vương quốc Xiêm giữ được nền độc lập nhưng bị lệ thuộc nước ngoài về nhiều mặt và trở thành “vùng đệm” giữa khu vực thuộc địa của Anh và Pháp",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -7580,7 +7881,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Trong suốt quá trình bành trướng và phân chia phạm vi ảnh hưởng tại Đông Nam Á, các nước thực dân phương Tây (Bồ Đào Nha, Tây Ban Nha, Hà Lan, Anh, Pháp, Mỹ) đã cạnh tranh quyết liệt với nhau.",
             "explanation": "Đúng. Trong suốt quá trình bành trướng và phân chia phạm vi ảnh hưởng tại Đông Nam Á, các nước thực dân phương Tây (Bồ Đào Nha, Tây Ban Nha, Hà Lan, Anh, Pháp, Mỹ) đã cạnh tranh quyết liệt với nhau.",
-            "citation_quote": "từ xâm nhập thị trường đến các cuộc chiến tranh xâm lược và cạnh tranh quyết liệt với nhau"
+            "citation_quote": "từ xâm nhập thị trường đến các cuộc chiến tranh xâm lược và cạnh tranh quyết liệt với nhau",
+            "key": "d"
           }
         ],
         "question_id": "ex_6ea6038955_q0039",
@@ -7616,7 +7918,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở lượng từ tuyệt đối 'trên tất cả mọi lĩnh vực'. Đoạn trích chỉ cung cấp thông tin về cuộc cải cách hành chính và tổ chức bộ máy nhà nước năm 1892 của vua Ra-ma V, không đề cập tới các lĩnh vực kinh tế, tài chính, xã hội, giáo dục hay ngoại giao.",
             "explanation": "Sai ở lượng từ tuyệt đối 'trên tất cả mọi lĩnh vực'. Đoạn trích chỉ cung cấp thông tin về cuộc cải cách hành chính và tổ chức bộ máy nhà nước năm 1892 của vua Ra-ma V, không đề cập tới các lĩnh vực kinh tế, tài chính, xã hội, giáo dục hay ngoại giao.",
-            "citation_quote": "Từ năm 1892, Ra – ma V tiến hành cuộc cải cách hành chính."
+            "citation_quote": "Từ năm 1892, Ra – ma V tiến hành cuộc cải cách hành chính.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -7625,7 +7928,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở mốc thời gian 'cuối thế kỉ XVIII'. Tư liệu ghi rõ cuộc cải cách hành chính được tiến hành từ năm 1892, tức là vào cuối thế kỉ XIX (không phải cuối thế kỉ XVIII).",
             "explanation": "Sai ở mốc thời gian 'cuối thế kỉ XVIII'. Tư liệu ghi rõ cuộc cải cách hành chính được tiến hành từ năm 1892, tức là vào cuối thế kỉ XIX (không phải cuối thế kỉ XVIII).",
-            "citation_quote": "Từ năm 1892, Ra – ma V tiến hành cuộc cải cách hành chính."
+            "citation_quote": "Từ năm 1892, Ra – ma V tiến hành cuộc cải cách hành chính.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -7634,7 +7938,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Sau khi cử các phái đoàn đi khảo sát châu Âu, giai cấp thống trị Xiêm đã lựa chọn học tập mô hình nhà nước quân chủ lập hiến của đế quốc Đức — một quốc gia phương Tây.",
             "explanation": "Đúng. Sau khi cử các phái đoàn đi khảo sát châu Âu, giai cấp thống trị Xiêm đã lựa chọn học tập mô hình nhà nước quân chủ lập hiến của đế quốc Đức — một quốc gia phương Tây.",
-            "citation_quote": "Sau khi cử nhiều đoàn đi nghiên cứu thể chế của một số nước châu Âu, giai cấp thống trị Xiêm coi mô hình nhà nước quân chủ lập hiến của đế quốc Đức là phù hợp với tình hình Xiêm."
+            "citation_quote": "Sau khi cử nhiều đoàn đi nghiên cứu thể chế của một số nước châu Âu, giai cấp thống trị Xiêm coi mô hình nhà nước quân chủ lập hiến của đế quốc Đức là phù hợp với tình hình Xiêm.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -7643,7 +7948,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Theo tư liệu và chuẩn kiến thức SGK Lịch sử 11, bên cạnh vua có Hội đồng nhà nước đóng vai trò tư vấn, khởi thảo luật pháp (hoạt động gần như cơ quan lập pháp), còn bộ máy hành pháp của triều đình được thay bằng Hội đồng Chính phủ gồm 12 bộ trưởng.",
             "explanation": "Đúng. Theo tư liệu và chuẩn kiến thức SGK Lịch sử 11, bên cạnh vua có Hội đồng nhà nước đóng vai trò tư vấn, khởi thảo luật pháp (hoạt động gần như cơ quan lập pháp), còn bộ máy hành pháp của triều đình được thay bằng Hội đồng Chính phủ gồm 12 bộ trưởng.",
-            "citation_quote": "Bên cạnh vua có Hội đồng nhà nước đóng vai trò cơ quan tư vấn, khởi thảo luật pháp. Bộ máy hành pháp của triều đình được thay thế bằng Hội đồng Chính phủ gồm 12 bộ trưởng"
+            "citation_quote": "Bên cạnh vua có Hội đồng nhà nước đóng vai trò cơ quan tư vấn, khởi thảo luật pháp. Bộ máy hành pháp của triều đình được thay thế bằng Hội đồng Chính phủ gồm 12 bộ trưởng",
+            "key": "d"
           }
         ],
         "question_id": "ex_6ea6038955_q0040",
@@ -7885,7 +8191,30 @@ window.GRADE11_ARCHIVE_EXAMS = [
           "Từng bước giành được thắng lợi"
         ],
         "ans": 2,
-        "answer": 2
+        "answer": 2,
+        "opts": [
+          "theo khuynh hướng tư sản",
+          "theo khuynh hướng vô sản",
+          "Theo khuynh hướng phong kiến",
+          "Từng bước giành được thắng lợi"
+        ],
+        "correct_answer": "C",
+        "explain": "Vào cuối thế kỉ XIX, phong trào đấu tranh giải phóng dân tộc chống thực dân Pháp ở cả ba nước Đông Dương (Việt Nam như phong trào Cần Vương, khởi nghĩa Yên Thế; Lào; Cam-pu-chia như khởi nghĩa của A-cha Xoa, Pu-côm-bô, Si-vô-tha) đều mang điểm chung là diễn ra theo khuynh hướng phong kiến (do sĩ phu, văn thân, quý tộc phong kiến lãnh đạo) và cuối cùng đều thất bại. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Vào cuối thế kỉ XIX, phong trào đấu tranh giải phóng dân tộc chống thực dân Pháp ở cả ba nước Đông Dương (Việt Nam như phong trào Cần Vương, khởi nghĩa Yên Thế; Lào; Cam-pu-chia như khởi nghĩa của A-cha Xoa, Pu-côm-bô, Si-vô-tha) đều mang điểm chung là diễn ra theo khuynh hướng phong kiến (do sĩ phu, văn thân, quý tộc phong kiến lãnh đạo) và cuối cùng đều thất bại. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. Khuynh hướng dân chủ tư sản chỉ xuất hiện ở Đông Nam Á vào đầu thế kỉ XX.",
+          "B": "Sai. Khuynh hướng vô sản chỉ hình thành sau Chiến tranh thế giới thứ nhất và Cách mạng tháng Mười Nga (từ thập niên 1920–1930).",
+          "C": "Đúng. Cuối thế kỉ XIX, phong trào chống Pháp ở Việt Nam, Lào và Cam-pu-chia đều phát triển theo khuynh hướng phong kiến.",
+          "D": "Sai. Các phong trào cuối thế kỉ XIX ở Đông Dương đều bị thực dân Pháp đàn áp và thất bại do hạn chế về giai cấp lãnh đạo và đường lối."
+        },
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Lich_Su_11_Tong_Hop_3_Bo_Sach.md — Bài 6: Hành trình đi đến độc lập dân tộc ở Đông Nam Á",
+            "verbatim_quote": "Cuối thế kỉ XIX - đầu thế kỉ XX: Chuyển dần từ đấu tranh theo ý thức hệ phong kiến sang khuynh hướng dân chủ tư sản và từ sau năm 1917 - 1930 xuất hiện khuynh hướng vô sản.",
+            "confidence": 0.98
+          }
+        ]
       },
       {
         "q": "Năm 1930, ở Đông Nam Á, quốc gia nào sau đây thành lập Đảng Cộng sản?",
@@ -8153,7 +8482,30 @@ window.GRADE11_ARCHIVE_EXAMS = [
           "Khởi nghĩa của Hoàng tử Đi-pô-nê-gô-rô."
         ],
         "ans": 3,
-        "answer": 3
+        "answer": 3,
+        "opts": [
+          "Khởi nghĩa của La-pu-la-pu.",
+          "Khởi nghĩa của nhà vua Nô-rô-đôm.",
+          "Khởi nghĩa của Hô-xê Ri-dan.",
+          "Khởi nghĩa của Hoàng tử Đi-pô-nê-gô-rô."
+        ],
+        "correct_answer": "D",
+        "explain": "Đầu thế kỉ XIX (1825–1830), ở In-đô-nê-xi-a bùng nổ cuộc khởi nghĩa lớn do Hoàng tử Đi-pô-nê-gô-rô lãnh đạo trên đảo Gia-va chống lại ách thống trị của thực dân Hà Lan. La-pu-la-pu và Hô-xê Ri-đan là nhân vật lịch sử Phi-líp-pin; Nô-rô-đôm là vua Cam-pu-chia. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Đầu thế kỉ XIX (1825–1830), ở In-đô-nê-xi-a bùng nổ cuộc khởi nghĩa lớn do Hoàng tử Đi-pô-nê-gô-rô lãnh đạo trên đảo Gia-va chống lại ách thống trị của thực dân Hà Lan. La-pu-la-pu và Hô-xê Ri-đan là nhân vật lịch sử Phi-líp-pin; Nô-rô-đôm là vua Cam-pu-chia. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai. La-pu-la-pu là tù trưởng ở Phi-líp-pin chỉ huy đánh bại đoàn thám hiểm Tây Ban Nha của Ma-gien-lăng (1521).",
+          "B": "Sai. Vua Nô-rô-đôm thuộc lịch sử Cam-pu-chia.",
+          "C": "Sai. Hô-xê Ri-đan là nhà yêu nước theo xu hướng cải cách ở Phi-líp-pin cuối thế kỉ XIX.",
+          "D": "Đúng. Khởi nghĩa của Hoàng tử Đi-pô-nê-gô-rô (1825–1830) là cuộc đấu tranh vũ trang tiêu biểu của nhân dân In-đô-nê-xi-a chống thực dân Hà Lan đầu thế kỉ XIX."
+        },
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (GDPT 2018) — Bài 6: Hành trình đi đến độc lập dân tộc ở Đông Nam Á",
+            "verbatim_quote": "Tại In-đô-nê-xi-a, tiêu biểu cho phong trào đấu tranh chống thực dân Hà Lan đầu thế kỉ XIX là cuộc khởi nghĩa trên đảo Gia-va do Hoàng tử Đi-pô-nê-gô-rô lãnh đạo.",
+            "confidence": 0.98
+          }
+        ]
       },
       {
         "q": "Từ cuối thế kỉ XIX, nhân dân Đông Nam Á đã chuyển từ đấu tranh chống xâm lược sang đấu tranh",
@@ -8934,7 +9286,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở tên nước 'Cam – pu – chia'. Theo đoạn tư liệu và SGK Lịch sử 11, ba quốc gia đầu tiên ở Đông Nam Á tuyên bố độc lập sau Chiến tranh thế giới thứ hai (năm 1945) là In-đô-nê-xi-a, Việt Nam và Lào (Cam-pu-chia giành độc lập năm 1953).",
             "explanation": "Sai ở tên nước 'Cam – pu – chia'. Theo đoạn tư liệu và SGK Lịch sử 11, ba quốc gia đầu tiên ở Đông Nam Á tuyên bố độc lập sau Chiến tranh thế giới thứ hai (năm 1945) là In-đô-nê-xi-a, Việt Nam và Lào (Cam-pu-chia giành độc lập năm 1953).",
-            "citation_quote": "In – đô – nê – xi – a – quốc gia đầu tiên ở Đông Nam Á đã tuyên bố độc lập sau chiến tranh thế giới thứ hai. Tiếp đó, Việt Nam và Lào cũng lần lượt tuyên bố độc lập vào tháng 9 và 10 - 1945"
+            "citation_quote": "In – đô – nê – xi – a – quốc gia đầu tiên ở Đông Nam Á đã tuyên bố độc lập sau chiến tranh thế giới thứ hai. Tiếp đó, Việt Nam và Lào cũng lần lượt tuyên bố độc lập vào tháng 9 và 10 - 1945",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -8943,7 +9296,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Trong Chiến tranh thế giới thứ hai, quân phiệt Nhật Bản chiếm đóng Đông Nam Á; năm 1945, khi Nhật đầu hàng Đồng minh, nhân dân In-đô-nê-xi-a, Việt Nam và Lào đều giành chính quyền từ tay quân phiệt Nhật Bản.",
             "explanation": "Đúng. Trong Chiến tranh thế giới thứ hai, quân phiệt Nhật Bản chiếm đóng Đông Nam Á; năm 1945, khi Nhật đầu hàng Đồng minh, nhân dân In-đô-nê-xi-a, Việt Nam và Lào đều giành chính quyền từ tay quân phiệt Nhật Bản.",
-            "citation_quote": "Năm 1945: Tận dụng thời cơ Nhật Bản đầu hàng Đồng minh không điều kiện (8-1945), ba nước ở Đông Nam Á tuyên bố độc lập sớm nhất là In-đô-nê-xi-a (17-8-1945), Việt Nam (2-9-1945) và Lào (12-10-1945)."
+            "citation_quote": "Năm 1945: Tận dụng thời cơ Nhật Bản đầu hàng Đồng minh không điều kiện (8-1945), ba nước ở Đông Nam Á tuyên bố độc lập sớm nhất là In-đô-nê-xi-a (17-8-1945), Việt Nam (2-9-1945) và Lào (12-10-1945).",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -8952,7 +9306,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'vào cùng ngày'. Chính phủ Nhật Bản tuyên bố đầu hàng Đồng minh ngày 15-8-1945 (ký văn kiện ngày 2-9-1945), còn các nước tuyên bố độc lập vào các thời điểm khác nhau sau đó: In-đô-nê-xi-a ngày 17-8-1945, Việt Nam tháng 9-1945 (2-9) và Lào tháng 10-1945 (12-10).",
             "explanation": "Sai ở cụm từ 'vào cùng ngày'. Chính phủ Nhật Bản tuyên bố đầu hàng Đồng minh ngày 15-8-1945 (ký văn kiện ngày 2-9-1945), còn các nước tuyên bố độc lập vào các thời điểm khác nhau sau đó: In-đô-nê-xi-a ngày 17-8-1945, Việt Nam tháng 9-1945 (2-9) và Lào tháng 10-1945 (12-10).",
-            "citation_quote": "Đúng 10h sáng ngày 17/8/1945, tại Gia – các – ta... Tiếp đó, Việt Nam và Lào cũng lần lượt tuyên bố độc lập vào tháng 9 và 10 - 1945"
+            "citation_quote": "Đúng 10h sáng ngày 17/8/1945, tại Gia – các – ta... Tiếp đó, Việt Nam và Lào cũng lần lượt tuyên bố độc lập vào tháng 9 và 10 - 1945",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -8961,7 +9316,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ tuyệt đối 'đều là các đảng phái chính trị theo khuynh hướng vô sản'. Ngay trong tư liệu, công cuộc tuyên bố độc lập của In-đô-nê-xi-a do Xu-các-nô – lãnh tụ Đảng Dân tộc In-đô-nê-xi-a (theo khuynh hướng dân chủ tư sản) lãnh đạo, không phải khuynh hướng vô sản.",
             "explanation": "Sai ở cụm từ tuyệt đối 'đều là các đảng phái chính trị theo khuynh hướng vô sản'. Ngay trong tư liệu, công cuộc tuyên bố độc lập của In-đô-nê-xi-a do Xu-các-nô – lãnh tụ Đảng Dân tộc In-đô-nê-xi-a (theo khuynh hướng dân chủ tư sản) lãnh đạo, không phải khuynh hướng vô sản.",
-            "citation_quote": "lãnh tụ Đảng Dân tộc In – đô – nê – xi – a là Xu – các – nô đã đọc lời tuyên bố"
+            "citation_quote": "lãnh tụ Đảng Dân tộc In – đô – nê – xi – a là Xu – các – nô đã đọc lời tuyên bố",
+            "key": "d"
           }
         ],
         "question_id": "ex_f2d37c3759_q0034",
@@ -8997,7 +9353,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở địa danh 'tại Bắc Kì'. Các tỉnh và địa danh được nhắc đến trong tư liệu như Tây Ninh, Đồng Tháp Mười, Tân An, Mỹ Tho, Hòn Chông (Rạch Giá, Kiên Giang) đều thuộc Nam Kì, không phải Bắc Kì.",
             "explanation": "Sai ở địa danh 'tại Bắc Kì'. Các tỉnh và địa danh được nhắc đến trong tư liệu như Tây Ninh, Đồng Tháp Mười, Tân An, Mỹ Tho, Hòn Chông (Rạch Giá, Kiên Giang) đều thuộc Nam Kì, không phải Bắc Kì.",
-            "citation_quote": "Tại Tây Ninh, Trương Quyền liên minh với Pu – côm – bô đánh Pháp. Nguyễn Hữu Huân xây dựng căn cứ ở Đồng Tháp Mười... Tại căn cứ Hòn Chông (Rạch Giá), Nguyễn Trung Trực xây dựng lực lượng"
+            "citation_quote": "Tại Tây Ninh, Trương Quyền liên minh với Pu – côm – bô đánh Pháp. Nguyễn Hữu Huân xây dựng căn cứ ở Đồng Tháp Mười... Tại căn cứ Hòn Chông (Rạch Giá), Nguyễn Trung Trực xây dựng lực lượng",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -9006,7 +9363,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu chứng minh rõ sự liên minh chiến đấu chống Pháp giữa nghĩa quân Việt Nam với nghĩa quân Cam-pu-chia: Trương Quyền liên minh với Pu-côm-bô, Nguyễn Hữu Huân liên kết với A-cha Xoa.",
             "explanation": "Đúng. Đoạn tư liệu chứng minh rõ sự liên minh chiến đấu chống Pháp giữa nghĩa quân Việt Nam với nghĩa quân Cam-pu-chia: Trương Quyền liên minh với Pu-côm-bô, Nguyễn Hữu Huân liên kết với A-cha Xoa.",
-            "citation_quote": "Tại Tây Ninh, Trương Quyền liên minh với Pu – côm – bô đánh Pháp. Nguyễn Hữu Huân xây dựng căn cứ ở Đồng Tháp Mười, liên kết với A – cha Xoa (Cam – pu – chia) chống Pháp."
+            "citation_quote": "Tại Tây Ninh, Trương Quyền liên minh với Pu – côm – bô đánh Pháp. Nguyễn Hữu Huân xây dựng căn cứ ở Đồng Tháp Mười, liên kết với A – cha Xoa (Cam – pu – chia) chống Pháp.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -9015,7 +9373,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do ghép nhầm địa bàn 'Tây Ninh'. Theo tư liệu, người xây dựng lực lượng ở Tây Ninh là Trương Quyền; còn Nguyễn Trung Trực xây dựng căn cứ tại Hòn Chông (Rạch Giá) và mở rộng kháng Pháp khắp vùng Rạch Giá, Kiên Giang.",
             "explanation": "Sai do ghép nhầm địa bàn 'Tây Ninh'. Theo tư liệu, người xây dựng lực lượng ở Tây Ninh là Trương Quyền; còn Nguyễn Trung Trực xây dựng căn cứ tại Hòn Chông (Rạch Giá) và mở rộng kháng Pháp khắp vùng Rạch Giá, Kiên Giang.",
-            "citation_quote": "Tại căn cứ Hòn Chông (Rạch Giá), Nguyễn Trung Trực xây dựng lực lượng mở rộng kháng Pháp khắp vùng Rạch Giá, Kiên Giang…"
+            "citation_quote": "Tại căn cứ Hòn Chông (Rạch Giá), Nguyễn Trung Trực xây dựng lực lượng mở rộng kháng Pháp khắp vùng Rạch Giá, Kiên Giang…",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -9024,7 +9383,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'có sự liên kết chặt chẽ, thống nhất với nhau'. Các cuộc khởi nghĩa chống Pháp ở Nam Kì của Trương Quyền, Nguyễn Hữu Huân, Nguyễn Trung Trực diễn ra anh dũng ở từng địa phương và có liên kết với nghĩa quân Cam-pu-chia ở vùng biên giới, nhưng giữa các cuộc khởi nghĩa trong nước vẫn mang tính phân tán, chưa có sự chỉ huy thống nhất.",
             "explanation": "Sai ở cụm từ 'có sự liên kết chặt chẽ, thống nhất với nhau'. Các cuộc khởi nghĩa chống Pháp ở Nam Kì của Trương Quyền, Nguyễn Hữu Huân, Nguyễn Trung Trực diễn ra anh dũng ở từng địa phương và có liên kết với nghĩa quân Cam-pu-chia ở vùng biên giới, nhưng giữa các cuộc khởi nghĩa trong nước vẫn mang tính phân tán, chưa có sự chỉ huy thống nhất.",
-            "citation_quote": "Tại Tây Ninh, Trương Quyền... Nguyễn Hữu Huân xây dựng căn cứ ở Đồng Tháp Mười... Tại căn cứ Hòn Chông (Rạch Giá), Nguyễn Trung Trực xây dựng lực lượng..."
+            "citation_quote": "Tại Tây Ninh, Trương Quyền... Nguyễn Hữu Huân xây dựng căn cứ ở Đồng Tháp Mười... Tại căn cứ Hòn Chông (Rạch Giá), Nguyễn Trung Trực xây dựng lực lượng...",
+            "key": "d"
           }
         ],
         "question_id": "ex_f2d37c3759_q0035",
@@ -9060,7 +9420,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Giai đoạn 1920 – 1945 chứng kiến sự xuất hiện của nhiều đảng phái và tổ chức chính trị mới ở Đông Nam Á thuộc cả hai khuynh hướng dân chủ tư sản và vô sản cùng đấu tranh giành độc lập dân tộc.",
             "explanation": "Đúng. Giai đoạn 1920 – 1945 chứng kiến sự xuất hiện của nhiều đảng phái và tổ chức chính trị mới ở Đông Nam Á thuộc cả hai khuynh hướng dân chủ tư sản và vô sản cùng đấu tranh giành độc lập dân tộc.",
-            "citation_quote": "Từ năm 1920 đến năm 1945, nhiều đảng phái và tổ chức chính trị mới đã ra đời ở Đông Nam Á."
+            "citation_quote": "Từ năm 1920 đến năm 1945, nhiều đảng phái và tổ chức chính trị mới đã ra đời ở Đông Nam Á.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -9069,7 +9430,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ tuyệt đối 'tất cả các nước Đông Nam Á'. Giai đoạn 1920 – 1945, Đảng Cộng sản mới chỉ ra đời ở một số nước như In-đô-nê-xi-a, Việt Nam/Đông Dương, Mã Lai, Xiêm, Phi-líp-pin, Mi-an-ma chứ không phải ở tất cả mọi quốc gia Đông Nam Á (ví dụ Bru-nây không có Đảng Cộng sản thành lập).",
             "explanation": "Sai ở cụm từ tuyệt đối 'tất cả các nước Đông Nam Á'. Giai đoạn 1920 – 1945, Đảng Cộng sản mới chỉ ra đời ở một số nước như In-đô-nê-xi-a, Việt Nam/Đông Dương, Mã Lai, Xiêm, Phi-líp-pin, Mi-an-ma chứ không phải ở tất cả mọi quốc gia Đông Nam Á (ví dụ Bru-nây không có Đảng Cộng sản thành lập).",
-            "citation_quote": "Tiêu biểu trong số này là Đảng Lập hiến, Việt Nam Quốc dân đảng, Đảng Cộng Sản Đông Dương (Việt Nam, Đông Dương); Đảng Dân tộc, Đảng Cộng sản (In – đô – nê – xi – a); Đảng Tha – khin, Đảng Cộng sản (Mi – an – ma); Đại hội toàn Mã Lai (Ma – lai – xi – a); Đảng Cộng sản Phi – lip – pin,…"
+            "citation_quote": "Tiêu biểu trong số này là Đảng Lập hiến, Việt Nam Quốc dân đảng, Đảng Cộng Sản Đông Dương (Việt Nam, Đông Dương); Đảng Dân tộc, Đảng Cộng sản (In – đô – nê – xi – a); Đảng Tha – khin, Đảng Cộng sản (Mi – an – ma); Đại hội toàn Mã Lai (Ma – lai – xi – a); Đảng Cộng sản Phi – lip – pin,…",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -9078,7 +9440,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do gán nhầm quốc gia. Theo tư liệu, Đảng Dân tộc (do Xu-các-nô sáng lập năm 1927) là chính đảng tiêu biểu của nhân dân In-đô-nê-xi-a, không phải của Việt Nam và Đông Dương.",
             "explanation": "Sai do gán nhầm quốc gia. Theo tư liệu, Đảng Dân tộc (do Xu-các-nô sáng lập năm 1927) là chính đảng tiêu biểu của nhân dân In-đô-nê-xi-a, không phải của Việt Nam và Đông Dương.",
-            "citation_quote": "Đảng Dân tộc, Đảng Cộng sản (In – đô – nê – xi – a)"
+            "citation_quote": "Đảng Dân tộc, Đảng Cộng sản (In – đô – nê – xi – a)",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -9087,7 +9450,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Việt Nam Quốc dân đảng (Việt Nam), Đảng Tha-khin (Mi-an-ma) và Đại hội toàn Mã Lai (Ma-lai-xi-a) đều là những tổ chức chính trị tiêu biểu đại diện cho khuynh hướng dân chủ tư sản trong phong trào dân tộc ở Đông Nam Á.",
             "explanation": "Đúng. Việt Nam Quốc dân đảng (Việt Nam), Đảng Tha-khin (Mi-an-ma) và Đại hội toàn Mã Lai (Ma-lai-xi-a) đều là những tổ chức chính trị tiêu biểu đại diện cho khuynh hướng dân chủ tư sản trong phong trào dân tộc ở Đông Nam Á.",
-            "citation_quote": "Tiêu biểu trong số này là Đảng Lập hiến, Việt Nam Quốc dân đảng... Đảng Tha – khin... Đại hội toàn Mã Lai (Ma – lai – xi – a)"
+            "citation_quote": "Tiêu biểu trong số này là Đảng Lập hiến, Việt Nam Quốc dân đảng... Đảng Tha – khin... Đại hội toàn Mã Lai (Ma – lai – xi – a)",
+            "key": "d"
           }
         ],
         "question_id": "ex_f2d37c3759_q0036",
@@ -9117,7 +9481,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn trích tổng hợp các chỉ số tăng trưởng và quy mô GDP tiêu biểu phản ánh thành tựu kinh tế của hai nước Việt Nam và Lào từ sau khi tiến hành công cuộc Đổi mới (1986).",
             "explanation": "Đúng. Đoạn trích tổng hợp các chỉ số tăng trưởng và quy mô GDP tiêu biểu phản ánh thành tựu kinh tế của hai nước Việt Nam và Lào từ sau khi tiến hành công cuộc Đổi mới (1986).",
-            "citation_quote": "Tại Việt Nam, công cuộc Đổi mới (từ năm 1986) thúc đẩy tốc độ tăng trưởng GDP... Từ cuối năm 1986, Lào cũng bước vào quá trình đổi mới, nền kinh tế có nhiều khởi sắc"
+            "citation_quote": "Tại Việt Nam, công cuộc Đổi mới (từ năm 1986) thúc đẩy tốc độ tăng trưởng GDP... Từ cuối năm 1986, Lào cũng bước vào quá trình đổi mới, nền kinh tế có nhiều khởi sắc",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -9126,7 +9491,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu ghi rõ cả Việt Nam và Lào đều khởi xướng quá trình đổi mới đất nước vào năm 1986.",
             "explanation": "Đúng. Tư liệu ghi rõ cả Việt Nam và Lào đều khởi xướng quá trình đổi mới đất nước vào năm 1986.",
-            "citation_quote": "Tại Việt Nam, công cuộc Đổi mới (từ năm 1986)... Từ cuối năm 1986, Lào cũng bước vào quá trình đổi mới"
+            "citation_quote": "Tại Việt Nam, công cuộc Đổi mới (từ năm 1986)... Từ cuối năm 1986, Lào cũng bước vào quá trình đổi mới",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -9135,7 +9501,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở phạm vi địa lý 'đứng thứ tư châu Á' (và lượng từ 'luôn cao'). Theo nguyên văn tư liệu, năm 2020 quy mô GDP của Việt Nam đạt 343 tỉ USD, đứng thứ tư ở Đông Nam Á chứ không phải đứng thứ tư toàn châu Á.",
             "explanation": "Sai ở phạm vi địa lý 'đứng thứ tư châu Á' (và lượng từ 'luôn cao'). Theo nguyên văn tư liệu, năm 2020 quy mô GDP của Việt Nam đạt 343 tỉ USD, đứng thứ tư ở Đông Nam Á chứ không phải đứng thứ tư toàn châu Á.",
-            "citation_quote": "Năm 2020, GDP của Việt Nam đạt 343 tỉ USD, đứng thứ tư ở Đông Nam Á và thuộc 40 nền kinh tế lớn nhất thế giới."
+            "citation_quote": "Năm 2020, GDP của Việt Nam đạt 343 tỉ USD, đứng thứ tư ở Đông Nam Á và thuộc 40 nền kinh tế lớn nhất thế giới.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -9144,7 +9511,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai phép so sánh số liệu ('cao hơn'). Theo tư liệu, tốc độ tăng trưởng GDP của Lào giai đoạn 2016 – 2020 đạt khoảng 5,8%/năm, thấp hơn tốc độ tăng trưởng GDP bình quân 7,6%/năm của Việt Nam giai đoạn 1991 – 2000.",
             "explanation": "Sai phép so sánh số liệu ('cao hơn'). Theo tư liệu, tốc độ tăng trưởng GDP của Lào giai đoạn 2016 – 2020 đạt khoảng 5,8%/năm, thấp hơn tốc độ tăng trưởng GDP bình quân 7,6%/năm của Việt Nam giai đoạn 1991 – 2000.",
-            "citation_quote": "tốc độ tăng trưởng GDP bình quân 7,6%/năm trong giai đoạn 1991 – 2000... Tốc độ tăng trưởng GDP của Lào giai đoạn 2016 – 2020 đạt khoảng 5,8%"
+            "citation_quote": "tốc độ tăng trưởng GDP bình quân 7,6%/năm trong giai đoạn 1991 – 2000... Tốc độ tăng trưởng GDP của Lào giai đoạn 2016 – 2020 đạt khoảng 5,8%",
+            "key": "d"
           }
         ],
         "question_id": "ex_f2d37c3759_q0037",
@@ -9174,7 +9542,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu khái quát những thành tựu nổi bật về tốc độ tăng trưởng và quy mô tổng sản phẩm quốc nội (GDP) của các nước Đông Nam Á / ASEAN trong quá trình phát triển kinh tế.",
             "explanation": "Đúng. Đoạn tư liệu khái quát những thành tựu nổi bật về tốc độ tăng trưởng và quy mô tổng sản phẩm quốc nội (GDP) của các nước Đông Nam Á / ASEAN trong quá trình phát triển kinh tế.",
-            "citation_quote": "Kể từ năm 1967, tốc độ tăng trưởng GDP của các nước Đông Nam Á luôn đạt mức cao... Hiệp hội các quốc gia Đông Nam Á (ASEAN) trở thành nền kinh tế lớn thứ 5 thế giới với GDP đạt khoảng 3000 tỉ USD từ năm 2018."
+            "citation_quote": "Kể từ năm 1967, tốc độ tăng trưởng GDP của các nước Đông Nam Á luôn đạt mức cao... Hiệp hội các quốc gia Đông Nam Á (ASEAN) trở thành nền kinh tế lớn thứ 5 thế giới với GDP đạt khoảng 3000 tỉ USD từ năm 2018.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -9183,7 +9552,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ tuyệt đối 'luôn đạt mức cao và ổn định tuyệt đối'. Tư liệu chỉ rõ ngoại lệ '(trừ năm 1998, năm đỉnh điểm của khủng hoảng tài chính châu Á)', chứng tỏ kinh tế khu vực có giai đoạn chao đảo, sụt giảm do khủng hoảng chứ không ổn định tuyệt đối.",
             "explanation": "Sai ở cụm từ tuyệt đối 'luôn đạt mức cao và ổn định tuyệt đối'. Tư liệu chỉ rõ ngoại lệ '(trừ năm 1998, năm đỉnh điểm của khủng hoảng tài chính châu Á)', chứng tỏ kinh tế khu vực có giai đoạn chao đảo, sụt giảm do khủng hoảng chứ không ổn định tuyệt đối.",
-            "citation_quote": "Kể từ năm 1967, tốc độ tăng trưởng GDP của các nước Đông Nam Á luôn đạt mức cao (trừ năm 1998, năm đỉnh điểm của khủng hoảng tài chính châu Á)."
+            "citation_quote": "Kể từ năm 1967, tốc độ tăng trưởng GDP của các nước Đông Nam Á luôn đạt mức cao (trừ năm 1998, năm đỉnh điểm của khủng hoảng tài chính châu Á).",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -9192,7 +9562,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai mốc thời gian ở cụm từ 'Từ năm 2018... vượt cả Đức'. Theo tư liệu, năm 2018 ASEAN đứng thứ 5 thế giới (sau Đức) và chỉ 'Dự kiến đến năm 2030 sẽ vượt Đức vươn lên vị trí thứ 4 thế giới'.",
             "explanation": "Sai mốc thời gian ở cụm từ 'Từ năm 2018... vượt cả Đức'. Theo tư liệu, năm 2018 ASEAN đứng thứ 5 thế giới (sau Đức) và chỉ 'Dự kiến đến năm 2030 sẽ vượt Đức vươn lên vị trí thứ 4 thế giới'.",
-            "citation_quote": "Hiệp hội các quốc gia Đông Nam Á (ASEAN) trở thành nền kinh tế lớn thứ 5 thế giới với GDP đạt khoảng 3000 tỉ USD từ năm 2018. Dự kiến đến năm 2030 sẽ vượt Đức vươn lên vị trí thứ 4 thế giới"
+            "citation_quote": "Hiệp hội các quốc gia Đông Nam Á (ASEAN) trở thành nền kinh tế lớn thứ 5 thế giới với GDP đạt khoảng 3000 tỉ USD từ năm 2018. Dự kiến đến năm 2030 sẽ vượt Đức vươn lên vị trí thứ 4 thế giới",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -9201,7 +9572,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Ngay sau năm đỉnh điểm của cuộc khủng hoảng tài chính châu Á (1998), từ năm 1999 tốc độ tăng trưởng GDP của các nước Đông Nam Á đã phục hồi và cao hơn mức trung bình của thế giới.",
             "explanation": "Đúng. Ngay sau năm đỉnh điểm của cuộc khủng hoảng tài chính châu Á (1998), từ năm 1999 tốc độ tăng trưởng GDP của các nước Đông Nam Á đã phục hồi và cao hơn mức trung bình của thế giới.",
-            "citation_quote": "Từ năm 1999, tốc độ tăng trưởng GDP cao hơn so với mức trung bình của thế giới."
+            "citation_quote": "Từ năm 1999, tốc độ tăng trưởng GDP cao hơn so với mức trung bình của thế giới.",
+            "key": "d"
           }
         ],
         "question_id": "ex_f2d37c3759_q0038",
@@ -9237,7 +9609,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định rõ vào năm 1858 (nửa cuối thế kỉ XIX), thực dân Pháp mở đầu cuộc chiến tranh xâm lược Việt Nam bằng việc nổ súng tấn công Đà Nẵng.",
             "explanation": "Đúng. Tư liệu khẳng định rõ vào năm 1858 (nửa cuối thế kỉ XIX), thực dân Pháp mở đầu cuộc chiến tranh xâm lược Việt Nam bằng việc nổ súng tấn công Đà Nẵng.",
-            "citation_quote": "Ở Việt Nam, từ năm 1858, khi thực dân Pháp nổ súng tấn công Đà Nẵng"
+            "citation_quote": "Ở Việt Nam, từ năm 1858, khi thực dân Pháp nổ súng tấn công Đà Nẵng",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -9246,7 +9619,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở vế 'đã nhanh chóng hoàn thành xâm lược Việt Nam trong khoảng thời gian ngắn'. Tư liệu chỉ rõ cuộc chiến đấu của nhân dân ta đã làm thất bại kế hoạch 'đánh nhanh thắng nhanh', buộc Pháp phải mất tới 26 năm mới áp đặt được nền bảo hộ.",
             "explanation": "Sai ở vế 'đã nhanh chóng hoàn thành xâm lược Việt Nam trong khoảng thời gian ngắn'. Tư liệu chỉ rõ cuộc chiến đấu của nhân dân ta đã làm thất bại kế hoạch 'đánh nhanh thắng nhanh', buộc Pháp phải mất tới 26 năm mới áp đặt được nền bảo hộ.",
-            "citation_quote": "cuộc chiến đấu chống xâm lược của nhân dân Việt Nam làm thất bại kế hoạch “đánh nhanh thắng nhanh” của thực dân Pháp... Thực dân Pháp phải tra qua 26 năm mới áp đặt được nền bảo hộ trên đất nước Việt Nam"
+            "citation_quote": "cuộc chiến đấu chống xâm lược của nhân dân Việt Nam làm thất bại kế hoạch “đánh nhanh thắng nhanh” của thực dân Pháp... Thực dân Pháp phải tra qua 26 năm mới áp đặt được nền bảo hộ trên đất nước Việt Nam",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -9255,7 +9629,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu nêu rõ các cuộc chiến đấu và khởi nghĩa chống xâm lược lan rộng ra các tỉnh Nam Kì, Bắc Kì, thu hút đông đảo các tầng lớp nhân dân tham gia với nhiều hình thức phong phú.",
             "explanation": "Đúng. Tư liệu nêu rõ các cuộc chiến đấu và khởi nghĩa chống xâm lược lan rộng ra các tỉnh Nam Kì, Bắc Kì, thu hút đông đảo các tầng lớp nhân dân tham gia với nhiều hình thức phong phú.",
-            "citation_quote": "Các cuộc khởi nghĩa lan rộng ra các tỉnh Nam Kì và Bắc Kì, thu hút sự tham gia của đông đảo các tầng lớp quần chúng nhân dân với những hình thức đấu tranh phong phú."
+            "citation_quote": "Các cuộc khởi nghĩa lan rộng ra các tỉnh Nam Kì và Bắc Kì, thu hút sự tham gia của đông đảo các tầng lớp quần chúng nhân dân với những hình thức đấu tranh phong phú.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -9264,7 +9639,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Bắt đầu nổ súng xâm lược từ năm 1858 và phải trải qua 26 năm (1858 + 26 = 1884, gắn với Hiệp ước Pa-tơ-nốt năm 1884), thực dân Pháp mới áp đặt được nền bảo hộ trên toàn bộ đất nước Việt Nam.",
             "explanation": "Đúng. Bắt đầu nổ súng xâm lược từ năm 1858 và phải trải qua 26 năm (1858 + 26 = 1884, gắn với Hiệp ước Pa-tơ-nốt năm 1884), thực dân Pháp mới áp đặt được nền bảo hộ trên toàn bộ đất nước Việt Nam.",
-            "citation_quote": "Ở Việt Nam, từ năm 1858... Thực dân Pháp phải tra qua 26 năm mới áp đặt được nền bảo hộ trên đất nước Việt Nam"
+            "citation_quote": "Ở Việt Nam, từ năm 1858... Thực dân Pháp phải tra qua 26 năm mới áp đặt được nền bảo hộ trên đất nước Việt Nam",
+            "key": "d"
           }
         ],
         "question_id": "ex_f2d37c3759_q0039",
@@ -9300,7 +9676,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'tác động tích cực'. Đoạn trích mở đầu bằng nhận định 'đã để lại hậu quả nghiêm trọng' và chỉ phân tích những hệ lụy tiêu cực về chính trị - xã hội và kinh tế, hoàn toàn không nêu tác động tích cực nào.",
             "explanation": "Sai ở cụm từ 'tác động tích cực'. Đoạn trích mở đầu bằng nhận định 'đã để lại hậu quả nghiêm trọng' và chỉ phân tích những hệ lụy tiêu cực về chính trị - xã hội và kinh tế, hoàn toàn không nêu tác động tích cực nào.",
-            "citation_quote": "Tại Việt Nam, hơn 80 năm cai trị của chủ nghĩa thực dân đã để lại hậu quả nghiêm trọng."
+            "citation_quote": "Tại Việt Nam, hơn 80 năm cai trị của chủ nghĩa thực dân đã để lại hậu quả nghiêm trọng.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -9309,7 +9686,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Thực dân Pháp thực thi chính sách 'chia để trị', chia Việt Nam thành ba kì với ba chế độ chính trị khác nhau và lập nhiều xứ tự trị nhằm làm phức tạp các mối quan hệ vùng miền, tôn giáo, tộc người, phá hoại khối đại đoàn kết dân tộc.",
             "explanation": "Đúng. Thực dân Pháp thực thi chính sách 'chia để trị', chia Việt Nam thành ba kì với ba chế độ chính trị khác nhau và lập nhiều xứ tự trị nhằm làm phức tạp các mối quan hệ vùng miền, tôn giáo, tộc người, phá hoại khối đại đoàn kết dân tộc.",
-            "citation_quote": "Thực dân Pháp chia Việt Nam làm ba kì với ba chế độ chính trị khác nhau, lập ra nhiều xứ tự trị, làm phức tạp các mối quan hệ vùng miền, tôn giáo, tộc người."
+            "citation_quote": "Thực dân Pháp chia Việt Nam làm ba kì với ba chế độ chính trị khác nhau, lập ra nhiều xứ tự trị, làm phức tạp các mối quan hệ vùng miền, tôn giáo, tộc người.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -9318,7 +9696,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'về mặt chính trị'. Chính sách đặt 'thuế khóa nặng nề và độc quyền nhiều loại hàng hóa, dịch vụ' là thủ đoạn bóc lột về mặt kinh tế - tài chính của thực dân Pháp, không phải chính sách về mặt chính trị.",
             "explanation": "Sai ở cụm từ 'về mặt chính trị'. Chính sách đặt 'thuế khóa nặng nề và độc quyền nhiều loại hàng hóa, dịch vụ' là thủ đoạn bóc lột về mặt kinh tế - tài chính của thực dân Pháp, không phải chính sách về mặt chính trị.",
-            "citation_quote": "Chính sách thuế khóa nặng nề và độc quyền nhiều loại hàng hóa, dịch vụ làm cho nền kinh tế Việt Nam què quặt, nghèo nàn, phụ thuộc vào chính quốc"
+            "citation_quote": "Chính sách thuế khóa nặng nề và độc quyền nhiều loại hàng hóa, dịch vụ làm cho nền kinh tế Việt Nam què quặt, nghèo nàn, phụ thuộc vào chính quốc",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -9327,7 +9706,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'tuy độc lập với kinh tế Pháp'. Tư liệu khẳng định rõ dưới ách cai trị thực dân, nền kinh tế Việt Nam không những què quặt, nghèo nàn mà còn 'phụ thuộc vào chính quốc' (lệ thuộc chặt chẽ vào kinh tế Pháp).",
             "explanation": "Sai ở cụm từ 'tuy độc lập với kinh tế Pháp'. Tư liệu khẳng định rõ dưới ách cai trị thực dân, nền kinh tế Việt Nam không những què quặt, nghèo nàn mà còn 'phụ thuộc vào chính quốc' (lệ thuộc chặt chẽ vào kinh tế Pháp).",
-            "citation_quote": "làm cho nền kinh tế Việt Nam què quặt, nghèo nàn, phụ thuộc vào chính quốc"
+            "citation_quote": "làm cho nền kinh tế Việt Nam què quặt, nghèo nàn, phụ thuộc vào chính quốc",
+            "key": "d"
           }
         ],
         "question_id": "ex_f2d37c3759_q0040",
@@ -10752,7 +11132,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'Nguyên nhân khách quan đóng vai trò quyết định'. Đoạn tư liệu khẳng định rõ nguyên nhân chủ quan mới đóng vai trò quyết định, còn nguyên nhân khách quan 'không phải là quyết định'.",
             "explanation": "Sai ở cụm từ 'Nguyên nhân khách quan đóng vai trò quyết định'. Đoạn tư liệu khẳng định rõ nguyên nhân chủ quan mới đóng vai trò quyết định, còn nguyên nhân khách quan 'không phải là quyết định'.",
-            "citation_quote": "Bên cạnh đó, các cuộc kháng chiến và khởi nghĩa thành công hoặc không thành công cũng có nguyên nhân khách quan, nhưng không phải là quyết định"
+            "citation_quote": "Bên cạnh đó, các cuộc kháng chiến và khởi nghĩa thành công hoặc không thành công cũng có nguyên nhân khách quan, nhưng không phải là quyết định",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -10761,7 +11142,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu chỉ rõ truyền thống yêu nước, đoàn kết, vai trò lãnh đạo, công tác chuẩn bị và nghệ thuật quân sự đúng đắn, sáng tạo thuộc nhóm nguyên nhân chủ quan đóng vai trò quyết định thắng lợi.",
             "explanation": "Đúng. Đoạn tư liệu chỉ rõ truyền thống yêu nước, đoàn kết, vai trò lãnh đạo, công tác chuẩn bị và nghệ thuật quân sự đúng đắn, sáng tạo thuộc nhóm nguyên nhân chủ quan đóng vai trò quyết định thắng lợi.",
-            "citation_quote": "Truyền thống yêu nước, đoàn kết, vai trò lãnh đạo, công tác chuẩn bị và sử dụng nghệ thuật quân sự đúng đắn, sáng tạo là những nguyên nhân chủ quan, đóng vai trò quyết định."
+            "citation_quote": "Truyền thống yêu nước, đoàn kết, vai trò lãnh đạo, công tác chuẩn bị và sử dụng nghệ thuật quân sự đúng đắn, sáng tạo là những nguyên nhân chủ quan, đóng vai trò quyết định.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -10770,7 +11152,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Theo lịch sử chống ngoại xâm của dân tộc Việt Nam (SGK Lịch sử 11, Bài 7), kẻ thù xâm lược nước ta đến từ nhiều hướng khác nhau (phía Bắc, phía Tây Nam, đường biển phía Đông), nhưng nhiều nhất và thường xuyên nhất là các thế lực phong kiến phương Bắc.",
             "explanation": "Đúng. Theo lịch sử chống ngoại xâm của dân tộc Việt Nam (SGK Lịch sử 11, Bài 7), kẻ thù xâm lược nước ta đến từ nhiều hướng khác nhau (phía Bắc, phía Tây Nam, đường biển phía Đông), nhưng nhiều nhất và thường xuyên nhất là các thế lực phong kiến phương Bắc.",
-            "citation_quote": "Các cuộc kháng chiến chống quân Nam Hán, Tống, Mông - Nguyên, Minh, Thanh đến từ phương Bắc chiếm số lượng chủ yếu trong lịch sử chống ngoại xâm."
+            "citation_quote": "Các cuộc kháng chiến chống quân Nam Hán, Tống, Mông - Nguyên, Minh, Thanh đến từ phương Bắc chiếm số lượng chủ yếu trong lịch sử chống ngoại xâm.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -10779,7 +11162,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Cuộc kháng chiến chống quân Triệu của An Dương Vương (năm 179 TCN) thất bại do mất cảnh giác trước âm mưu gián điệp và chia rẽ nội bộ của Triệu Đà - Trọng Thủy, để lại bài học sâu sắc về việc không chủ quan coi thường đối phương và phải chủ động phòng bị từ sớm, từ xa.",
             "explanation": "Đúng. Cuộc kháng chiến chống quân Triệu của An Dương Vương (năm 179 TCN) thất bại do mất cảnh giác trước âm mưu gián điệp và chia rẽ nội bộ của Triệu Đà - Trọng Thủy, để lại bài học sâu sắc về việc không chủ quan coi thường đối phương và phải chủ động phòng bị từ sớm, từ xa.",
-            "citation_quote": "Kháng chiến chống quân Triệu của An Dương Vương (năm 179 TCN): Thất bại do mất cảnh giác, chủ quan trước âm mưu gián điệp và chia rẽ nội bộ của Triệu Đà - Trọng Thủy."
+            "citation_quote": "Kháng chiến chống quân Triệu của An Dương Vương (năm 179 TCN): Thất bại do mất cảnh giác, chủ quan trước âm mưu gián điệp và chia rẽ nội bộ của Triệu Đà - Trọng Thủy.",
+            "key": "d"
           }
         ],
         "question_id": "ex_d65e6f6d6c_q0039",
@@ -10815,7 +11199,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'ý nghĩa của chiến tranh bảo vệ Tổ quốc trong việc hình thành nên truyền thống dân tộc'. Đoạn trích tập trung phản ánh tác động của kháng chiến chống ngoại xâm đối với chính sách củng cố nội bộ lãnh thổ và xây dựng giao thông quản lý đất nước, không bàn về các truyền thống dân tộc.",
             "explanation": "Sai ở cụm từ 'ý nghĩa của chiến tranh bảo vệ Tổ quốc trong việc hình thành nên truyền thống dân tộc'. Đoạn trích tập trung phản ánh tác động của kháng chiến chống ngoại xâm đối với chính sách củng cố nội bộ lãnh thổ và xây dựng giao thông quản lý đất nước, không bàn về các truyền thống dân tộc.",
-            "citation_quote": "tổ tiên chúng ta còn phải chú ý đặc biệt đến việc củng cố nội bộ lãnh thổ. Phải xây dựng đường sá, cầu cống, vét sông, khơi nguồn thường xuyên"
+            "citation_quote": "tổ tiên chúng ta còn phải chú ý đặc biệt đến việc củng cố nội bộ lãnh thổ. Phải xây dựng đường sá, cầu cống, vét sông, khơi nguồn thường xuyên",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -10824,7 +11209,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Trước yêu cầu chống kẻ thù xâm lược mạnh, các vương triều phong kiến phải chú trọng củng cố nội bộ lãnh thổ, quy hoạch và tu bổ hệ thống giao thông thủy - bộ thường xuyên trong chính sách quản lý quốc gia.",
             "explanation": "Đúng. Trước yêu cầu chống kẻ thù xâm lược mạnh, các vương triều phong kiến phải chú trọng củng cố nội bộ lãnh thổ, quy hoạch và tu bổ hệ thống giao thông thủy - bộ thường xuyên trong chính sách quản lý quốc gia.",
-            "citation_quote": "Trong kháng chiến chống ngoại xâm, nhất là đối với một kẻ thù hung bạo và có tiềm lực mạnh, tổ tiên chúng ta còn phải chú ý đặc biệt đến việc củng cố nội bộ lãnh thổ."
+            "citation_quote": "Trong kháng chiến chống ngoại xâm, nhất là đối với một kẻ thù hung bạo và có tiềm lực mạnh, tổ tiên chúng ta còn phải chú ý đặc biệt đến việc củng cố nội bộ lãnh thổ.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -10833,7 +11219,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối 'chỉ nhằm mục đích phục vụ cho kháng chiến'. Việc xây dựng đường sá, cầu cống, vét sông, khơi nguồn còn phục vụ trực tiếp cho thủy lợi nông nghiệp, giao thương kinh tế, đi lại của nhân dân và quản lý hành chính thời bình.",
             "explanation": "Sai ở từ khóa tuyệt đối 'chỉ nhằm mục đích phục vụ cho kháng chiến'. Việc xây dựng đường sá, cầu cống, vét sông, khơi nguồn còn phục vụ trực tiếp cho thủy lợi nông nghiệp, giao thương kinh tế, đi lại của nhân dân và quản lý hành chính thời bình.",
-            "citation_quote": "Phải xây dựng đường sá, cầu cống, vét sông, khơi nguồn thường xuyên để có thể nhanh chóng chuyển quân rút lui chiến lược hay tổng phản công nhanh chóng"
+            "citation_quote": "Phải xây dựng đường sá, cầu cống, vét sông, khơi nguồn thường xuyên để có thể nhanh chóng chuyển quân rút lui chiến lược hay tổng phản công nhanh chóng",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -10842,7 +11229,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu khẳng định rõ khi đối phó với kẻ thù hung bạo và có tiềm lực mạnh, cha ông ta luôn đặc biệt chú ý đến chính sách củng cố nội bộ lãnh thổ.",
             "explanation": "Đúng. Đoạn tư liệu khẳng định rõ khi đối phó với kẻ thù hung bạo và có tiềm lực mạnh, cha ông ta luôn đặc biệt chú ý đến chính sách củng cố nội bộ lãnh thổ.",
-            "citation_quote": "nhất là đối với một kẻ thù hung bạo và có tiềm lực mạnh, tổ tiên chúng ta còn phải chú ý đặc biệt đến việc củng cố nội bộ lãnh thổ."
+            "citation_quote": "nhất là đối với một kẻ thù hung bạo và có tiềm lực mạnh, tổ tiên chúng ta còn phải chú ý đặc biệt đến việc củng cố nội bộ lãnh thổ.",
+            "key": "d"
           }
         ],
         "question_id": "ex_d65e6f6d6c_q0040",
@@ -10878,7 +11266,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn trích khẳng định các cuộc chiến tranh yêu nước đã thử thách, tôi luyện cho dân tộc ta bản lĩnh kiên cường và sức sống bền bỉ, mãnh liệt, qua đó giữ vai trò trọng yếu đối với sự sinh tồn của quốc gia, dân tộc.",
             "explanation": "Đúng. Đoạn trích khẳng định các cuộc chiến tranh yêu nước đã thử thách, tôi luyện cho dân tộc ta bản lĩnh kiên cường và sức sống bền bỉ, mãnh liệt, qua đó giữ vai trò trọng yếu đối với sự sinh tồn của quốc gia, dân tộc.",
-            "citation_quote": "Lịch sử chống ngoại xâm vừa thử thách, vừa tôi luyện dân tộc ta. Những cuộc chiến tranh yêu nước đã tạo nên cho dân tộc ta một bản lĩnh kiên cường, một sức sống bền bỉ, mãnh liệt"
+            "citation_quote": "Lịch sử chống ngoại xâm vừa thử thách, vừa tôi luyện dân tộc ta. Những cuộc chiến tranh yêu nước đã tạo nên cho dân tộc ta một bản lĩnh kiên cường, một sức sống bền bỉ, mãnh liệt",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -10887,7 +11276,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ tuyệt đối 'chỉ có thể được hình thành qua các cuộc kháng chiến chống ngoại xâm'. Các truyền thống tốt đẹp của dân tộc Việt Nam còn được hình thành từ quá trình lao động sản xuất, trị thủy, chinh phục tự nhiên, xây dựng đất nước và giao lưu văn hóa.",
             "explanation": "Sai ở cụm từ tuyệt đối 'chỉ có thể được hình thành qua các cuộc kháng chiến chống ngoại xâm'. Các truyền thống tốt đẹp của dân tộc Việt Nam còn được hình thành từ quá trình lao động sản xuất, trị thủy, chinh phục tự nhiên, xây dựng đất nước và giao lưu văn hóa.",
-            "citation_quote": "Những cuộc chiến tranh yêu nước đã tạo nên cho dân tộc ta một bản lĩnh kiên cường, một sức sống bền bỉ, mãnh liệt, đã hun đúc nên nhiều truyền thống tốt đẹp"
+            "citation_quote": "Những cuộc chiến tranh yêu nước đã tạo nên cho dân tộc ta một bản lĩnh kiên cường, một sức sống bền bỉ, mãnh liệt, đã hun đúc nên nhiều truyền thống tốt đẹp",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -10896,7 +11286,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu liệt kê trực tiếp 'tinh thần đoàn kết keo sơn' là một trong những truyền thống tốt đẹp, tiêu biểu của dân tộc Việt Nam được hun đúc từ lịch sử chống ngoại xâm.",
             "explanation": "Đúng. Đoạn tư liệu liệt kê trực tiếp 'tinh thần đoàn kết keo sơn' là một trong những truyền thống tốt đẹp, tiêu biểu của dân tộc Việt Nam được hun đúc từ lịch sử chống ngoại xâm.",
-            "citation_quote": "đã hun đúc nên nhiều truyền thống tốt đẹp, tiêu biểu là: lòng yêu nước tha thiết, ý chí độc lập tự chủ mạnh mẽ, tinh thần đoàn kết keo sơn"
+            "citation_quote": "đã hun đúc nên nhiều truyền thống tốt đẹp, tiêu biểu là: lòng yêu nước tha thiết, ý chí độc lập tự chủ mạnh mẽ, tinh thần đoàn kết keo sơn",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -10905,7 +11296,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn trích chỉ rõ nhiều nội hàm cụ thể cấu thành khái niệm 'truyền thống dân tộc' của người Việt Nam như lòng yêu nước, ý chí độc lập tự chủ, tinh thần đoàn kết, chí quật cường bất khuất và trí thông minh sáng tạo.",
             "explanation": "Đúng. Đoạn trích chỉ rõ nhiều nội hàm cụ thể cấu thành khái niệm 'truyền thống dân tộc' của người Việt Nam như lòng yêu nước, ý chí độc lập tự chủ, tinh thần đoàn kết, chí quật cường bất khuất và trí thông minh sáng tạo.",
-            "citation_quote": "tiêu biểu là: lòng yêu nước tha thiết, ý chí độc lập tự chủ mạnh mẽ, tinh thần đoàn kết keo sơn, chí quật cường bất khuất, trí thông minh sáng tạo"
+            "citation_quote": "tiêu biểu là: lòng yêu nước tha thiết, ý chí độc lập tự chủ mạnh mẽ, tinh thần đoàn kết keo sơn, chí quật cường bất khuất, trí thông minh sáng tạo",
+            "key": "d"
           }
         ],
         "question_id": "ex_d65e6f6d6c_q0041",
@@ -10941,7 +11333,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu mô tả diễn biến trận Bạch Đằng năm 938 trong cuộc kháng chiến chống quân Nam Hán xâm lược (Hoằng Tháo chỉ huy) dưới sự lãnh đạo của Ngô Quyền.",
             "explanation": "Đúng. Đoạn tư liệu mô tả diễn biến trận Bạch Đằng năm 938 trong cuộc kháng chiến chống quân Nam Hán xâm lược (Hoằng Tháo chỉ huy) dưới sự lãnh đạo của Ngô Quyền.",
-            "citation_quote": "Khi nước triều lên, Quyền sai người đem thuyền nhẹ ra khiêu chiến, giả thua chạy để dụ địch đuổi theo. Hoằng Tháo quả nhiên tiến quân vào."
+            "citation_quote": "Khi nước triều lên, Quyền sai người đem thuyền nhẹ ra khiêu chiến, giả thua chạy để dụ địch đuổi theo. Hoằng Tháo quả nhiên tiến quân vào.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -10950,7 +11343,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối 'chỉ được tái hiện qua tác phẩm Đại Việt sử kí toàn thư'. Lịch sử chống ngoại xâm của dân tộc còn được ghi chép trong nhiều bộ chính sử và tác phẩm khác như Đại Việt sử lược, Khâm định Việt sử Thông giám cương mục, Bình Ngô đại cáo, Hoàng Lê nhất thống chí...",
             "explanation": "Sai ở từ khóa tuyệt đối 'chỉ được tái hiện qua tác phẩm Đại Việt sử kí toàn thư'. Lịch sử chống ngoại xâm của dân tộc còn được ghi chép trong nhiều bộ chính sử và tác phẩm khác như Đại Việt sử lược, Khâm định Việt sử Thông giám cương mục, Bình Ngô đại cáo, Hoàng Lê nhất thống chí...",
-            "citation_quote": "Ngô Sĩ Liên và các sử thần triệu Hậu Lê, Đại Việt sử kí toàn thư, Tập 1"
+            "citation_quote": "Ngô Sĩ Liên và các sử thần triệu Hậu Lê, Đại Việt sử kí toàn thư, Tập 1",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -10959,7 +11353,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai sự thật lịch sử ở cụm từ 'phối hợp chặt chẽ với Ngô Quyền'. Hoằng Tháo (Lưu Hoằng Tháo) là tướng chỉ huy đạo quân Nam Hán sang xâm lược nước ta và bị quân Ngô Quyền tiêu diệt trên sông Bạch Đằng, không phải đồng minh của Ngô Quyền.",
             "explanation": "Sai sự thật lịch sử ở cụm từ 'phối hợp chặt chẽ với Ngô Quyền'. Hoằng Tháo (Lưu Hoằng Tháo) là tướng chỉ huy đạo quân Nam Hán sang xâm lược nước ta và bị quân Ngô Quyền tiêu diệt trên sông Bạch Đằng, không phải đồng minh của Ngô Quyền.",
-            "citation_quote": "Quân Hoằng Tháo không kịp sửa thuyền mà nước triều rút rất gấp, thuyền đều mắc vào cọc mà lật úp, rối loạn tan vỡ"
+            "citation_quote": "Quân Hoằng Tháo không kịp sửa thuyền mà nước triều rút rất gấp, thuyền đều mắc vào cọc mà lật úp, rối loạn tan vỡ",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -10968,7 +11363,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'chưa từng có ở giai đoạn trước và sau đó'. Sau chiến thắng năm 938 của Ngô Quyền, kế sách đóng cọc trên sông Bạch Đằng lợi dụng thủy triều đã được Lê Hoàn áp dụng trong kháng chiến chống Tống năm 981 và Trần Quốc Tuấn áp dụng trong kháng chiến chống Nguyên năm 1288.",
             "explanation": "Sai ở cụm từ 'chưa từng có ở giai đoạn trước và sau đó'. Sau chiến thắng năm 938 của Ngô Quyền, kế sách đóng cọc trên sông Bạch Đằng lợi dụng thủy triều đã được Lê Hoàn áp dụng trong kháng chiến chống Tống năm 981 và Trần Quốc Tuấn áp dụng trong kháng chiến chống Nguyên năm 1288.",
-            "citation_quote": "Kháng chiến chống quân Nam Hán (năm 938): Ngô Quyền lãnh đạo, đóng cọc gỗ bịt sắt trên sông Bạch Đằng; kế sách này tiếp tục được Lê Hoàn (981) và Trần Quốc Tuấn (1288) phát huy."
+            "citation_quote": "Kháng chiến chống quân Nam Hán (năm 938): Ngô Quyền lãnh đạo, đóng cọc gỗ bịt sắt trên sông Bạch Đằng; kế sách này tiếp tục được Lê Hoàn (981) và Trần Quốc Tuấn (1288) phát huy.",
+            "key": "d"
           }
         ],
         "question_id": "ex_d65e6f6d6c_q0042",
@@ -11004,7 +11400,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ 'ý nghĩa'. Đoạn trích chỉ nêu diễn biến chính từ năm 1075 đến năm 1077 và kết quả bước đầu 'Quân Tống thiệt hại nặng', hoàn toàn chưa đề cập đến ý nghĩa lịch sử của cuộc kháng chiến chống Tống.",
             "explanation": "Sai ở từ 'ý nghĩa'. Đoạn trích chỉ nêu diễn biến chính từ năm 1075 đến năm 1077 và kết quả bước đầu 'Quân Tống thiệt hại nặng', hoàn toàn chưa đề cập đến ý nghĩa lịch sử của cuộc kháng chiến chống Tống.",
-            "citation_quote": "Năm 1075... Năm 1076, quân Tống tiến vào Đại Việt nhưng bị chặn lại ở phòng tuyến sông Như Nguyệt... Năm 1077, Lý Thường Kiệt bất ngờ cho quân vượt sông, tấn công vào doanh trại địch. Quân Tống thiệt hại nặng."
+            "citation_quote": "Năm 1075... Năm 1076, quân Tống tiến vào Đại Việt nhưng bị chặn lại ở phòng tuyến sông Như Nguyệt... Năm 1077, Lý Thường Kiệt bất ngờ cho quân vượt sông, tấn công vào doanh trại địch. Quân Tống thiệt hại nặng.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -11013,7 +11410,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai mốc thời gian 'cuối thế kỉ X'. Cuộc kháng chiến chống Tống do Lý Thường Kiệt lãnh đạo diễn ra từ năm 1075 đến năm 1077, thuộc nửa sau thế kỉ XI (còn kháng chiến chống Tống cuối thế kỉ X năm 981 là do Lê Hoàn lãnh đạo).",
             "explanation": "Sai mốc thời gian 'cuối thế kỉ X'. Cuộc kháng chiến chống Tống do Lý Thường Kiệt lãnh đạo diễn ra từ năm 1075 đến năm 1077, thuộc nửa sau thế kỉ XI (còn kháng chiến chống Tống cuối thế kỉ X năm 981 là do Lê Hoàn lãnh đạo).",
-            "citation_quote": "Năm 1075, trước những hành động chuẩn bị xâm lược Đại Việt của nhà Tống, nhà Lý thực hiện kế sách “tiên phát chế nhân”"
+            "citation_quote": "Năm 1075, trước những hành động chuẩn bị xâm lược Đại Việt của nhà Tống, nhà Lý thực hiện kế sách “tiên phát chế nhân”",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -11022,7 +11420,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Chủ động tập kích các kho lương thảo, căn cứ tập kết của nhà Tống ở Quảng Đông và Quảng Tây rồi rút ngay về nước giúp tiêu hao sinh lực địch, làm chậm kế hoạch tiến quân của nhà Tống để Đại Việt có thêm thời gian chuẩn bị lực lượng và xây dựng phòng tuyến.",
             "explanation": "Đúng. Chủ động tập kích các kho lương thảo, căn cứ tập kết của nhà Tống ở Quảng Đông và Quảng Tây rồi rút ngay về nước giúp tiêu hao sinh lực địch, làm chậm kế hoạch tiến quân của nhà Tống để Đại Việt có thêm thời gian chuẩn bị lực lượng và xây dựng phòng tuyến.",
-            "citation_quote": "nhà Lý thực hiện kế sách “tiên phát chế nhân”, bất ngờ tấn công vào vùng tập kết của quân địch ở Quảng Đông và Quảng Tây (Trung Quốc), sau đó nhanh chóng rút quân về nước, chuẩn bị kháng chiến."
+            "citation_quote": "nhà Lý thực hiện kế sách “tiên phát chế nhân”, bất ngờ tấn công vào vùng tập kết của quân địch ở Quảng Đông và Quảng Tây (Trung Quốc), sau đó nhanh chóng rút quân về nước, chuẩn bị kháng chiến.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -11031,7 +11430,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Phòng tuyến sông Như Nguyệt (đoạn sông Cầu thuộc tỉnh Bắc Ninh ngày nay, án ngữ phía bắc kinh thành Thăng Long) là nơi diễn ra trận quyết chiến chiến lược năm 1077 đánh bại quân Tống.",
             "explanation": "Đúng. Phòng tuyến sông Như Nguyệt (đoạn sông Cầu thuộc tỉnh Bắc Ninh ngày nay, án ngữ phía bắc kinh thành Thăng Long) là nơi diễn ra trận quyết chiến chiến lược năm 1077 đánh bại quân Tống.",
-            "citation_quote": "Năm 1076, quân Tống tiến vào Đại Việt nhưng bị chặn lại ở phòng tuyến sông Như Nguyệt (Bắc Ninh ngày nay). Năm 1077, Lý Thường Kiệt bất ngờ cho quân vượt sông, tấn công vào doanh trại địch."
+            "citation_quote": "Năm 1076, quân Tống tiến vào Đại Việt nhưng bị chặn lại ở phòng tuyến sông Như Nguyệt (Bắc Ninh ngày nay). Năm 1077, Lý Thường Kiệt bất ngờ cho quân vượt sông, tấn công vào doanh trại địch.",
+            "key": "d"
           }
         ],
         "question_id": "ex_d65e6f6d6c_q0043",
@@ -11067,7 +11467,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'quá trình kháng chiến'. Đoạn trích không thuật lại diễn biến/quá trình các trận đánh mà phân tích những hạn chế, sai lầm về đường lối lãnh đạo dẫn đến thất bại của triều Hồ và triều Nguyễn.",
             "explanation": "Sai ở cụm từ 'quá trình kháng chiến'. Đoạn trích không thuật lại diễn biến/quá trình các trận đánh mà phân tích những hạn chế, sai lầm về đường lối lãnh đạo dẫn đến thất bại của triều Hồ và triều Nguyễn.",
-            "citation_quote": "Triều Hồ quá chú trọng vào việc xây dựng các phòng tuyến quân sự và lực lượng quân đội chính quy... Triều Nguyễn không có đường lối kháng chiến đúng đắn lại thiên về chủ hòa."
+            "citation_quote": "Triều Hồ quá chú trọng vào việc xây dựng các phòng tuyến quân sự và lực lượng quân đội chính quy... Triều Nguyễn không có đường lối kháng chiến đúng đắn lại thiên về chủ hòa.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -11076,7 +11477,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'không lãnh đạo nhân dân kháng chiến ngay từ đầu'. Khi Pháp mới nổ súng tấn công Đà Nẵng (1858) và Gia Định (1859), triều Nguyễn vẫn cử quan quân phối hợp cùng nhân dân chiến đấu làm thất bại kế hoạch 'đánh nhanh thắng nhanh' của Pháp; về sau triều đình mới trượt dài theo tư tưởng chủ hòa và thiếu sự lãnh đạo thống nhất.",
             "explanation": "Sai ở cụm từ 'không lãnh đạo nhân dân kháng chiến ngay từ đầu'. Khi Pháp mới nổ súng tấn công Đà Nẵng (1858) và Gia Định (1859), triều Nguyễn vẫn cử quan quân phối hợp cùng nhân dân chiến đấu làm thất bại kế hoạch 'đánh nhanh thắng nhanh' của Pháp; về sau triều đình mới trượt dài theo tư tưởng chủ hòa và thiếu sự lãnh đạo thống nhất.",
-            "citation_quote": "Triều Nguyễn không có đường lối kháng chiến đúng đắn lại thiên về chủ hòa. Các phong trào kháng chiến chống Pháp của nhân dân ta tuy diễn ra quyết liệt nhưng thiếu sự lãnh đạo thống nhất của triều đình"
+            "citation_quote": "Triều Nguyễn không có đường lối kháng chiến đúng đắn lại thiên về chủ hòa. Các phong trào kháng chiến chống Pháp của nhân dân ta tuy diễn ra quyết liệt nhưng thiếu sự lãnh đạo thống nhất của triều đình",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -11085,7 +11487,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'không kiên quyết chống quân Minh'. Hồ Quý Ly và triều Hồ rất kiên quyết chống giặc Minh (tích cực cải cách quân sự, chế tạo súng thần cơ, đắp thành Đa Bang chiến đấu), nhưng thất bại do cách đánh cố thủ bị động và không tập hợp được sức mạnh đoàn kết toàn dân.",
             "explanation": "Sai ở cụm từ 'không kiên quyết chống quân Minh'. Hồ Quý Ly và triều Hồ rất kiên quyết chống giặc Minh (tích cực cải cách quân sự, chế tạo súng thần cơ, đắp thành Đa Bang chiến đấu), nhưng thất bại do cách đánh cố thủ bị động và không tập hợp được sức mạnh đoàn kết toàn dân.",
-            "citation_quote": "Triều Hồ quá chú trọng vào việc xây dựng các phòng tuyến quân sự và lực lượng quân đội chính quy. Trong chiến đấu (chống quân Minh xâm lược), chủ yếu phòng ngự, cố thủ trong các thành Đa Bang, Đông Đô (Hà Nội), Tây Đô (Thanh Hóa)."
+            "citation_quote": "Triều Hồ quá chú trọng vào việc xây dựng các phòng tuyến quân sự và lực lượng quân đội chính quy. Trong chiến đấu (chống quân Minh xâm lược), chủ yếu phòng ngự, cố thủ trong các thành Đa Bang, Đông Đô (Hà Nội), Tây Đô (Thanh Hóa).",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -11094,7 +11497,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Trong khoảng thời gian từ thế kỉ XI đến thế kỉ XIX, có hai triều đại phong kiến Việt Nam thất bại trước ngoại xâm khiến đất nước mất độc lập là triều Hồ (thất bại trước nhà Minh năm 1407, đầu thế kỉ XV) và triều Nguyễn (thất bại trước thực dân Pháp năm 1884, cuối thế kỉ XIX).",
             "explanation": "Đúng. Trong khoảng thời gian từ thế kỉ XI đến thế kỉ XIX, có hai triều đại phong kiến Việt Nam thất bại trước ngoại xâm khiến đất nước mất độc lập là triều Hồ (thất bại trước nhà Minh năm 1407, đầu thế kỉ XV) và triều Nguyễn (thất bại trước thực dân Pháp năm 1884, cuối thế kỉ XIX).",
-            "citation_quote": "Kháng chiến chống quân Minh của nhà Hồ (1406 - 1407) và Kháng chiến chống thực dân Pháp của triều Nguyễn (1858 - 1884) là hai cuộc kháng chiến không thành công từ thế kỉ XI đến thế kỉ XIX."
+            "citation_quote": "Kháng chiến chống quân Minh của nhà Hồ (1406 - 1407) và Kháng chiến chống thực dân Pháp của triều Nguyễn (1858 - 1884) là hai cuộc kháng chiến không thành công từ thế kỉ XI đến thế kỉ XIX.",
+            "key": "d"
           }
         ],
         "question_id": "ex_d65e6f6d6c_q0044",
@@ -11130,7 +11534,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'lần thứ hai'. Cuộc kháng chiến diễn ra từ cuối năm 1287 đến chiến thắng Bạch Đằng đầu năm 1288 là cuộc kháng chiến chống quân Mông - Nguyên lần thứ ba của vương triều Trần (lần thứ nhất năm 1258, lần thứ hai năm 1285).",
             "explanation": "Sai ở cụm từ 'lần thứ hai'. Cuộc kháng chiến diễn ra từ cuối năm 1287 đến chiến thắng Bạch Đằng đầu năm 1288 là cuộc kháng chiến chống quân Mông - Nguyên lần thứ ba của vương triều Trần (lần thứ nhất năm 1258, lần thứ hai năm 1285).",
-            "citation_quote": "Cuối năm 1287, 30 vạn quân Nguyên do Thoát Hoan chỉ huy tiến vào nước ta... Trần Quốc Tuấn quyết định chọn sông Bạch Đằng làm trận địa quyết chiến"
+            "citation_quote": "Cuối năm 1287, 30 vạn quân Nguyên do Thoát Hoan chỉ huy tiến vào nước ta... Trần Quốc Tuấn quyết định chọn sông Bạch Đằng làm trận địa quyết chiến",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -11139,7 +11544,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ tuyệt đối 'tối cao và duy nhất'. Tư liệu ghi rõ 'dưới sự lãnh đạo của các vua Trần mà trực tiếp là Trần Quốc Tuấn' (Thượng hoàng Trần Thánh Tông và vua Trần Nhân Tông giữ quyền lãnh đạo tối cao, cùng nhiều danh tướng khác như Trần Quang Khải, Trần Khánh Dư, Phạm Ngũ Lão...).",
             "explanation": "Sai ở cụm từ tuyệt đối 'tối cao và duy nhất'. Tư liệu ghi rõ 'dưới sự lãnh đạo của các vua Trần mà trực tiếp là Trần Quốc Tuấn' (Thượng hoàng Trần Thánh Tông và vua Trần Nhân Tông giữ quyền lãnh đạo tối cao, cùng nhiều danh tướng khác như Trần Quang Khải, Trần Khánh Dư, Phạm Ngũ Lão...).",
-            "citation_quote": "quân dân nhà Trần dưới sự lãnh đạo của các vua Trần mà trực tiếp là Trần Quốc Tuấn đã thực hiện cách đánh “dĩ đoản binh, chế trường trận”."
+            "citation_quote": "quân dân nhà Trần dưới sự lãnh đạo của các vua Trần mà trực tiếp là Trần Quốc Tuấn đã thực hiện cách đánh “dĩ đoản binh, chế trường trận”.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -11148,7 +11554,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Khi quân Nguyên lâm vào thế bế tắc buộc phải rút lui, Trần Quốc Tuấn đã nắm chắc quy luật thủy triều và con đường rút quân của địch để bố trí trận địa phục kích trên sông Bạch Đằng tiêu diệt đạo quân rút theo đường thủy.",
             "explanation": "Đúng. Khi quân Nguyên lâm vào thế bế tắc buộc phải rút lui, Trần Quốc Tuấn đã nắm chắc quy luật thủy triều và con đường rút quân của địch để bố trí trận địa phục kích trên sông Bạch Đằng tiêu diệt đạo quân rút theo đường thủy.",
-            "citation_quote": "Biết được con đường rút lui của địch, Trần Quốc Tuấn quyết định chọn sông Bạch Đằng làm trận địa quyết chiến tiêu diệt đạo quân địch rút lui theo đường thủy"
+            "citation_quote": "Biết được con đường rút lui của địch, Trần Quốc Tuấn quyết định chọn sông Bạch Đằng làm trận địa quyết chiến tiêu diệt đạo quân địch rút lui theo đường thủy",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -11157,7 +11564,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do đánh tráo hai khái niệm quân sự khác nhau. 'Dĩ đoản binh, chế trường trận' là lấy lực lượng nhỏ, tinh nhuệ, cơ động tập kích phá thế trận lớn của địch; còn kế sách 'vườn không nhà trống' là 'thanh dã' (cất giấu lương thực, sơ tán dân cư để triệt nguồn tiếp tế của giặc).",
             "explanation": "Sai do đánh tráo hai khái niệm quân sự khác nhau. 'Dĩ đoản binh, chế trường trận' là lấy lực lượng nhỏ, tinh nhuệ, cơ động tập kích phá thế trận lớn của địch; còn kế sách 'vườn không nhà trống' là 'thanh dã' (cất giấu lương thực, sơ tán dân cư để triệt nguồn tiếp tế của giặc).",
-            "citation_quote": "đã thực hiện cách đánh “dĩ đoản binh, chế trường trận”. Cách đánh này khiến cho quân địch rơi vào tình thế: tiến công không được, lui cũng không xong."
+            "citation_quote": "đã thực hiện cách đánh “dĩ đoản binh, chế trường trận”. Cách đánh này khiến cho quân địch rơi vào tình thế: tiến công không được, lui cũng không xong.",
+            "key": "d"
           }
         ],
         "question_id": "ex_d65e6f6d6c_q0045",
@@ -11995,7 +12403,30 @@ window.GRADE11_ARCHIVE_EXAMS = [
           "(1) Đông Hán; (2) Giao Chỉ; (3) Tô Định; (4) thái thú; (5) Mã Viện; (6) Mê Linh."
         ],
         "ans": 0,
-        "answer": 0
+        "answer": 0,
+        "opts": [
+          "(1) Đông Hán; (2) Giao Chỉ; (3) Tô Định; (4) thái thú; (5) Mã Viện; (6) Hát Môn.",
+          "(1) Đông Hán; (2) Giao Chỉ; (3) Mã Viện; (4) thái thú; (5) Tô Định; (6) Hát Môn.",
+          "(1) Nhà Đường; (2) Giao Chỉ; (3) Tô Định; (4) thái thú; (5) Mã Viện; (6) Hát Môn.",
+          "(1) Đông Hán; (2) Giao Chỉ; (3) Tô Định; (4) thái thú; (5) Mã Viện; (6) Mê Linh."
+        ],
+        "correct_answer": "A",
+        "explain": "Khởi nghĩa Hai Bà Trưng (năm 40–43) bùng nổ chống lại ách thống trị tàn bạo của nhà (1) Đông Hán tại vùng đất (2) Giao Chỉ, trực tiếp dưới thời (3) Tô Định làm (4) thái thú. Trước sức chiến đấu của nghĩa quân, nhà Hán cử tướng (5) Mã Viện đem đại quân sang đàn áp; sau thời gian kháng cự quyết liệt, Hai Bà Trưng lui về (6) Hát Môn và hi sinh anh dũng. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Khởi nghĩa Hai Bà Trưng (năm 40–43) bùng nổ chống lại ách thống trị tàn bạo của nhà (1) Đông Hán tại vùng đất (2) Giao Chỉ, trực tiếp dưới thời (3) Tô Định làm (4) thái thú. Trước sức chiến đấu của nghĩa quân, nhà Hán cử tướng (5) Mã Viện đem đại quân sang đàn áp; sau thời gian kháng cự quyết liệt, Hai Bà Trưng lui về (6) Hát Môn và hi sinh anh dũng. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Khớp chính xác cả 6 dữ kiện lịch sử: Đông Hán, Giao Chỉ, Tô Định, thái thú, Mã Viện và Hát Môn.",
+          "B": "Sai. Đảo ngược vai trò giữa Mã Viện (tướng chỉ huy quân xâm lược sang đàn áp) và Tô Định (thái thú quận Giao Chỉ trước khi khởi nghĩa nổ ra).",
+          "C": "Sai. Nhà Đường cai trị Việt Nam ở giai đoạn sau (thế kỉ VII–X), không phải thời Hai Bà Trưng (thế kỉ I).",
+          "D": "Sai. Hai Bà Trưng đóng đô và khởi binh ở Mê Linh nhưng về sau rút lui về Hát Môn (không phải hi sinh ở Mê Linh)."
+        },
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Lich_Su_11_Tong_Hop_3_Bo_Sach.md — Bài 8: Các cuộc khởi nghĩa và chiến tranh giải phóng dân tộc",
+            "verbatim_quote": "Thời Bắc thuộc: Khởi nghĩa Hai Bà Trưng (40 - 43), Bà Triệu (248), Lý Bí (542 - 602, lập nước Vạn Xuân năm 544)...",
+            "confidence": 0.98
+          }
+        ]
       },
       {
         "q": "Nội dung nào sau đây không phản ánh đúng đặc điểm nổi bật của các cuộc khởi nghĩa của nhân dân ta thời kì Bắc thuộc?",
@@ -12228,7 +12659,30 @@ window.GRADE11_ARCHIVE_EXAMS = [
           "(1) khởi nghĩa nông dân; (2) quý tộc; (3) nhà Đường; (4) độc lập dân tộc."
         ],
         "ans": 1,
-        "answer": 1
+        "answer": 1,
+        "opts": [
+          "(1) khởi nghĩa địa phương; (2) quân sự; (3) nhà Minh; (4) chủ quyền lãnh thổ.",
+          "(1) chiến tranh giải phóng dân tộc; (2) nhân dân; (3) nhà Minh; (4) độc lập dân tộc.",
+          "(1) chiến tranh bảo vệ Tổ quốc; (2) phong kiến; (3) nhà Thanh; (4) thống nhất quốc gia.",
+          "(1) khởi nghĩa nông dân; (2) quý tộc; (3) nhà Đường; (4) độc lập dân tộc."
+        ],
+        "correct_answer": "B",
+        "explain": "Khởi nghĩa Lam Sơn (1418–1427) do Lê Lợi và Nguyễn Trãi lãnh đạo đã phát triển từ một cuộc khởi nghĩa ở Thanh Hóa thành một cuộc (1) chiến tranh giải phóng dân tộc, mang tính chất (2) nhân dân rộng rãi, lật đổ ách đô hộ của (3) nhà Minh và khôi phục nền (4) độc lập dân tộc, mở ra thời kì phát triển mới của Đại Việt dưới triều Lê sơ. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Khởi nghĩa Lam Sơn (1418–1427) do Lê Lợi và Nguyễn Trãi lãnh đạo đã phát triển từ một cuộc khởi nghĩa ở Thanh Hóa thành một cuộc (1) chiến tranh giải phóng dân tộc, mang tính chất (2) nhân dân rộng rãi, lật đổ ách đô hộ của (3) nhà Minh và khôi phục nền (4) độc lập dân tộc, mở ra thời kì phát triển mới của Đại Việt dưới triều Lê sơ. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Khởi nghĩa Lam Sơn đã vượt khỏi quy mô 'khởi nghĩa địa phương' để trở thành cuộc chiến tranh giải phóng dân tộc toàn quốc.",
+          "B": "Đúng. Diễn đạt chuẩn xác tính chất, kẻ thù xâm lược (nhà Minh) và kết quả khôi phục độc lập dân tộc của Khởi nghĩa Lam Sơn.",
+          "C": "Sai. Quân Thanh là đối tượng của cuộc kháng chiến thời Tây Sơn năm 1789; hơn nữa lúc nước mất, Lam Sơn là chiến tranh giải phóng dân tộc chứ không phải chiến tranh bảo vệ Tổ quốc.",
+          "D": "Sai. Nhà Đường đã kết thúc từ đầu thế kỉ X, không phải kẻ thù trong thế kỉ XV."
+        },
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Lich_Su_11_Tong_Hop_3_Bo_Sach.md — Bài 8: Khởi nghĩa Lam Sơn (1418 - 1427)",
+            "verbatim_quote": "Khởi nghĩa Lam Sơn (1418 - 1427): Lê Lợi và Nguyễn Trãi lãnh đạo chống ách đô hộ nhà Minh; tư tưởng nhân nghĩa ('Đem đại nghĩa để thắng hung tàn / Lấy chí nhân để thay cường bạo' - Bình Ngô đại cáo)...",
+            "confidence": 0.98
+          }
+        ]
       },
       {
         "q": "Chọn phương án điền đúng vào các vị trí (1)–(6): Phong trào Tây Sơn từ một ...(1) phát triển thành ...(2) rộng lớn, lật đổ các chính quyền phong kiến ...(3), xóa bỏ tình trạng ...(4), đồng thời bảo vệ nền ...(5) và ...(6) của Tổ quốc.",
@@ -12239,7 +12693,30 @@ window.GRADE11_ARCHIVE_EXAMS = [
           "(1) cuộc khởi nghĩa địa phương; (2) phong trào dân tộc; (3) Nguyễn – Trịnh; (4) chia cắt đất nước; (5) độc lập dân tộc; (6) nền quân chủ."
         ],
         "ans": 0,
-        "answer": 0
+        "answer": 0,
+        "opts": [
+          "(1) cuộc khởi nghĩa địa phương; (2) phong trào dân tộc; (3) Nguyễn – Trịnh; (4) chia cắt đất nước; (5) độc lập dân tộc; (6) chủ quyền lãnh thổ.",
+          "(1) phong trào dân tộc; (2) cuộc khởi nghĩa địa phương; (3) Nguyễn – Trịnh; (4) chia cắt đất nước; (5) chủ quyền lãnh thổ; (6) độc lập dân tộc.",
+          "(1) cuộc khởi nghĩa địa phương; (2) phong trào dân tộc; (3) Nguyễn – Trịnh; (4) mất độc lập dân tộc; (5) thống nhất quốc gia; (6) chủ quyền lãnh thổ.",
+          "(1) cuộc khởi nghĩa địa phương; (2) phong trào dân tộc; (3) Nguyễn – Trịnh; (4) chia cắt đất nước; (5) độc lập dân tộc; (6) nền quân chủ."
+        ],
+        "correct_answer": "A",
+        "explain": "Phong trào Tây Sơn (1771–1802) xuất phát từ (1) cuộc khởi nghĩa địa phương ở ấp Tây Sơn (Bình Định) đã phát triển mạnh mẽ thành (2) phong trào dân tộc rộng lớn, lật đổ các chính quyền phong kiến (3) Nguyễn – Trịnh (cùng nhà Lê), xóa bỏ tình trạng (4) chia cắt đất nước Đàng Trong – Đàng Ngoài, đồng thời đánh tan quân xâm lược Xiêm và Thanh, bảo vệ vững chắc nền (5) độc lập dân tộc và (6) chủ quyền lãnh thổ của Tổ quốc. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Phong trào Tây Sơn (1771–1802) xuất phát từ (1) cuộc khởi nghĩa địa phương ở ấp Tây Sơn (Bình Định) đã phát triển mạnh mẽ thành (2) phong trào dân tộc rộng lớn, lật đổ các chính quyền phong kiến (3) Nguyễn – Trịnh (cùng nhà Lê), xóa bỏ tình trạng (4) chia cắt đất nước Đàng Trong – Đàng Ngoài, đồng thời đánh tan quân xâm lược Xiêm và Thanh, bảo vệ vững chắc nền (5) độc lập dân tộc và (6) chủ quyền lãnh thổ của Tổ quốc. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Trình tự (1)–(6) phản ánh chính xác tiến trình phát triển và đóng góp lịch sử vĩ đại của Phong trào Tây Sơn.",
+          "B": "Sai. Đảo ngược vị trí (1) và (2): Tây Sơn bắt đầu từ cuộc khởi nghĩa địa phương rồi mới phát triển thành phong trào dân tộc.",
+          "C": "Sai. Ở thời điểm trước 1771 đất nước bị chia cắt Đàng Trong – Đàng Ngoài chứ chưa mất hoàn toàn độc lập dân tộc trên cả nước.",
+          "D": "Sai. Mục tiêu bảo vệ ở vị trí (6) là chủ quyền lãnh thổ quốc gia, không phải 'nền quân chủ'."
+        },
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Lich_Su_11_Tong_Hop_3_Bo_Sach.md — Bài 8: Phong trào Tây Sơn (1771 - 1802)",
+            "verbatim_quote": "Phong trào Tây Sơn (1771 - 1802): Ba anh em Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ khởi nghĩa từ ấp Tây Sơn (Bình Định); lật đổ các tập đoàn phong kiến Chúa Nguyễn, Chúa Trịnh, Vua Lê, xóa bỏ ranh giới sông Gianh - Đàng Trong / Đàng Ngoài, bước đầu thống nhất đất nước và đánh tan quân xâm lược Xiêm (1785), Thanh (1789).",
+            "confidence": 0.98
+          }
+        ]
       },
       {
         "q": "Nguyên nhân sâu xa bùng nổ các cuộc đấu tranh của nhân dân Việt Nam thời Bắc thuộc là",
@@ -12634,7 +13111,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở tên nhân vật 'Trưng Trắc'. Đoạn tư liệu 2 nhắc đến quê quán huyện Quân An, quận Cửu Chân (Thanh Hóa), chống ách đô hộ nhà Ngô và câu nói nổi tiếng 'Tôi muốn cưỡi cơn gió mạnh, đạp đường sóng dữ...' — đây là nhân vật Bà Triệu (Triệu Thị Trinh, khởi nghĩa năm 248), không phải Trưng Trắc (Hai Bà Trưng khởi nghĩa năm 40 ở Mê Linh chống nhà Đông Hán).",
             "explanation": "Sai ở tên nhân vật 'Trưng Trắc'. Đoạn tư liệu 2 nhắc đến quê quán huyện Quân An, quận Cửu Chân (Thanh Hóa), chống ách đô hộ nhà Ngô và câu nói nổi tiếng 'Tôi muốn cưỡi cơn gió mạnh, đạp đường sóng dữ...' — đây là nhân vật Bà Triệu (Triệu Thị Trinh, khởi nghĩa năm 248), không phải Trưng Trắc (Hai Bà Trưng khởi nghĩa năm 40 ở Mê Linh chống nhà Đông Hán).",
-            "citation_quote": "Bà quê ở huyện Quân An, quận Cửu Chân (Thanh Hoá ngày nay). Căm thù chính sách đồng hoá, áp bức và bóc lột tàn bạo của nhà Ngô, Bà đã nêu ý chí: “Tôi muốn cưỡi cơn gió mạnh...”"
+            "citation_quote": "Bà quê ở huyện Quân An, quận Cửu Chân (Thanh Hoá ngày nay). Căm thù chính sách đồng hoá, áp bức và bóc lột tàn bạo của nhà Ngô, Bà đã nêu ý chí: “Tôi muốn cưỡi cơn gió mạnh...”",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -12643,7 +13121,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Năm 248, Bà Triệu (Triệu Thị Trinh) đã lãnh đạo cuộc khởi nghĩa ở Cửu Chân (Thanh Hóa) chống lại ách cai trị, đồng hóa và bóc lột tàn bạo của chính quyền đô hộ Đông Ngô (Trung Quốc).",
             "explanation": "Đúng. Năm 248, Bà Triệu (Triệu Thị Trinh) đã lãnh đạo cuộc khởi nghĩa ở Cửu Chân (Thanh Hóa) chống lại ách cai trị, đồng hóa và bóc lột tàn bạo của chính quyền đô hộ Đông Ngô (Trung Quốc).",
-            "citation_quote": "Căm thù chính sách đồng hoá, áp bức và bóc lột tàn bạo của nhà Ngô, Bà đã nêu ý chí..."
+            "citation_quote": "Căm thù chính sách đồng hoá, áp bức và bóc lột tàn bạo của nhà Ngô, Bà đã nêu ý chí...",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -12652,7 +13131,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Hai cuộc khởi nghĩa được nhắc đến là khởi nghĩa Hai Bà Trưng (năm 40 - 43, chống nhà Đông Hán) và khởi nghĩa Bà Triệu (năm 248, chống nhà Ngô); cả hai đều là những cuộc đấu tranh yêu nước tiêu biểu chống ách đô hộ của các triều đại phong kiến phương Bắc trong thời kì Bắc thuộc.",
             "explanation": "Đúng. Hai cuộc khởi nghĩa được nhắc đến là khởi nghĩa Hai Bà Trưng (năm 40 - 43, chống nhà Đông Hán) và khởi nghĩa Bà Triệu (năm 248, chống nhà Ngô); cả hai đều là những cuộc đấu tranh yêu nước tiêu biểu chống ách đô hộ của các triều đại phong kiến phương Bắc trong thời kì Bắc thuộc.",
-            "citation_quote": "Thời Bắc thuộc: Khởi nghĩa Hai Bà Trưng (40 - 43), Bà Triệu (248)..."
+            "citation_quote": "Thời Bắc thuộc: Khởi nghĩa Hai Bà Trưng (40 - 43), Bà Triệu (248)...",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -12661,7 +13141,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu 1 trích lời sử gia Lê Văn Hưu khẳng định rõ quy mô hưởng ứng rộng lớn của cuộc khởi nghĩa Hai Bà Trưng lan khắp các quận Cửu Chân, Nhật Nam, Hợp Phố cùng 65 thành ở Lĩnh Ngoại.",
             "explanation": "Đúng. Tư liệu 1 trích lời sử gia Lê Văn Hưu khẳng định rõ quy mô hưởng ứng rộng lớn của cuộc khởi nghĩa Hai Bà Trưng lan khắp các quận Cửu Chân, Nhật Nam, Hợp Phố cùng 65 thành ở Lĩnh Ngoại.",
-            "citation_quote": "Trưng Trắc, Trưng Nhị là đàn bà, hô một tiếng mà các quận Cửu Chân, Nhật Nam, Hợp Phố cùng 65 thành ở Lĩnh Ngoại đều hưởng ứng"
+            "citation_quote": "Trưng Trắc, Trưng Nhị là đàn bà, hô một tiếng mà các quận Cửu Chân, Nhật Nam, Hợp Phố cùng 65 thành ở Lĩnh Ngoại đều hưởng ứng",
+            "key": "d"
           }
         ],
         "question_id": "ex_6e36764072_q0041",
@@ -12697,7 +13178,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Cụm từ 'Nam đế nhà (Tiền) Lý' chống giặc Lương trong Tư liệu 1 chỉ nhân vật Lý Bí (Lý Nam Đế) — người lãnh đạo khởi nghĩa lật đổ chính quyền đô hộ nhà Lương năm 542 và dựng nước Vạn Xuân năm 544.",
             "explanation": "Đúng. Cụm từ 'Nam đế nhà (Tiền) Lý' chống giặc Lương trong Tư liệu 1 chỉ nhân vật Lý Bí (Lý Nam Đế) — người lãnh đạo khởi nghĩa lật đổ chính quyền đô hộ nhà Lương năm 542 và dựng nước Vạn Xuân năm 544.",
-            "citation_quote": "Nam đế nhà (Tiền) Lý dẫu sức không địch nổi giặc Lương đến nỗi công cuộc không thành, nhưng đã biết nhân thời cơ vùng dậy, tự làm chủ lấy nước mình"
+            "citation_quote": "Nam đế nhà (Tiền) Lý dẫu sức không địch nổi giặc Lương đến nỗi công cuộc không thành, nhưng đã biết nhân thời cơ vùng dậy, tự làm chủ lấy nước mình",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -12706,7 +13188,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở triều đại đô hộ 'nhà Lương'. Theo Tư liệu 2 và lịch sử thời Bắc thuộc, Phùng Hưng lãnh đạo cuộc khởi nghĩa vào cuối thế kỉ VIII chống lại chế độ đô hộ của nhà Đường (không phải nhà Lương; chống nhà Lương là khởi nghĩa Lý Bí ở thế kỉ VI).",
             "explanation": "Sai ở triều đại đô hộ 'nhà Lương'. Theo Tư liệu 2 và lịch sử thời Bắc thuộc, Phùng Hưng lãnh đạo cuộc khởi nghĩa vào cuối thế kỉ VIII chống lại chế độ đô hộ của nhà Đường (không phải nhà Lương; chống nhà Lương là khởi nghĩa Lý Bí ở thế kỉ VI).",
-            "citation_quote": "Vị thế của người anh hùng Phùng Hưng không chỉ ở chỗ là người khởi xướng và lãnh đạo một cuộc khởi nghĩa chống chế độ đô hộ nhà Đường"
+            "citation_quote": "Vị thế của người anh hùng Phùng Hưng không chỉ ở chỗ là người khởi xướng và lãnh đạo một cuộc khởi nghĩa chống chế độ đô hộ nhà Đường",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -12715,7 +13198,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Cả hai cuộc khởi nghĩa đều giành thắng lợi và thiết lập được chính quyền tự chủ trong một thời gian: Lý Bí đánh đuổi quân Lương, lập nhà nước Vạn Xuân (tồn tại 544 - 602); Phùng Hưng chiếm được thành Tống Bình, tự chủ cai quản đất nước trong khoảng gần một thập kỉ cuối thế kỉ VIII.",
             "explanation": "Đúng. Cả hai cuộc khởi nghĩa đều giành thắng lợi và thiết lập được chính quyền tự chủ trong một thời gian: Lý Bí đánh đuổi quân Lương, lập nhà nước Vạn Xuân (tồn tại 544 - 602); Phùng Hưng chiếm được thành Tống Bình, tự chủ cai quản đất nước trong khoảng gần một thập kỉ cuối thế kỉ VIII.",
-            "citation_quote": "đã biết nhân thời cơ vùng dậy, tự làm chủ lấy nước mình... người mở đầu cho xu thế Việt trong lãnh đạo đất nước"
+            "citation_quote": "đã biết nhân thời cơ vùng dậy, tự làm chủ lấy nước mình... người mở đầu cho xu thế Việt trong lãnh đạo đất nước",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -12724,7 +13208,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do đánh tráo chủ thể nhận định giữa hai tư liệu. Trong Tư liệu 1, nhận định 'đủ làm thanh thế mở đường cho nhà Đinh, nhà Lý sau này' của sử thần triều Nguyễn là đánh giá về công lao xưng đế, dựng nước Vạn Xuân của Lý Bí (Nam đế nhà Tiền Lý), không phải nhận định về cuộc khởi nghĩa Phùng Hưng.",
             "explanation": "Sai do đánh tráo chủ thể nhận định giữa hai tư liệu. Trong Tư liệu 1, nhận định 'đủ làm thanh thế mở đường cho nhà Đinh, nhà Lý sau này' của sử thần triều Nguyễn là đánh giá về công lao xưng đế, dựng nước Vạn Xuân của Lý Bí (Nam đế nhà Tiền Lý), không phải nhận định về cuộc khởi nghĩa Phùng Hưng.",
-            "citation_quote": "Nam đế nhà (Tiền) Lý... biết nhân thời cơ vùng dậy, tự làm chủ lấy nước mình, đủ làm thanh thế mở đường cho nhà Đinh, nhà Lý sau này..."
+            "citation_quote": "Nam đế nhà (Tiền) Lý... biết nhân thời cơ vùng dậy, tự làm chủ lấy nước mình, đủ làm thanh thế mở đường cho nhà Đinh, nhà Lý sau này...",
+            "key": "d"
           }
         ],
         "question_id": "ex_6e36764072_q0042",
@@ -12760,7 +13245,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở sự kiện 'kháng chiến chống quân xâm lược Tống của vương triều Lý'. Đoạn trích lấy từ 'Bình Ngô đại cáo' của Nguyễn Trãi, phản ánh cuộc khởi nghĩa Lam Sơn (1418 - 1427) do Lê Lợi lãnh đạo đánh đuổi quân xâm lược nhà Minh.",
             "explanation": "Sai ở sự kiện 'kháng chiến chống quân xâm lược Tống của vương triều Lý'. Đoạn trích lấy từ 'Bình Ngô đại cáo' của Nguyễn Trãi, phản ánh cuộc khởi nghĩa Lam Sơn (1418 - 1427) do Lê Lợi lãnh đạo đánh đuổi quân xâm lược nhà Minh.",
-            "citation_quote": "Đọc đoạn trích sau đây trong bài thơ “Bình Ngô đại cáo” (Nguyễn Trãi): “Ninh Kiều máu chảy thành sông... Tốt Động thây phơi đầy nội...”"
+            "citation_quote": "Đọc đoạn trích sau đây trong bài thơ “Bình Ngô đại cáo” (Nguyễn Trãi): “Ninh Kiều máu chảy thành sông... Tốt Động thây phơi đầy nội...”",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -12769,7 +13255,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Các địa danh Ninh Kiều, Tốt Động cùng sự kiện tiêu diệt Trần Hiệp, Lý Lượng, đánh bại Vương Thông trong đoạn trích phản ánh trực tiếp chiến thắng vang dội Tốt Động - Chúc Động (cuối năm 1426) của nghĩa quân Lam Sơn.",
             "explanation": "Đúng. Các địa danh Ninh Kiều, Tốt Động cùng sự kiện tiêu diệt Trần Hiệp, Lý Lượng, đánh bại Vương Thông trong đoạn trích phản ánh trực tiếp chiến thắng vang dội Tốt Động - Chúc Động (cuối năm 1426) của nghĩa quân Lam Sơn.",
-            "citation_quote": "Ninh Kiều máu chảy thành sông, hôi tanh muôn dặm / Tốt Động thây phơi đầy nội, thối để nghìn thu"
+            "citation_quote": "Ninh Kiều máu chảy thành sông, hôi tanh muôn dặm / Tốt Động thây phơi đầy nội, thối để nghìn thu",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -12778,7 +13265,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở vai trò nhân vật 'vị tướng chỉ huy tài giỏi của quân ta'. Vương Thông và Mã Anh là các tướng giặc nhà Minh sang xâm lược và cầm quân đàn áp nhưng bị nghĩa quân Lam Sơn đánh bại, không phải tướng của quân Đại Việt.",
             "explanation": "Sai ở vai trò nhân vật 'vị tướng chỉ huy tài giỏi của quân ta'. Vương Thông và Mã Anh là các tướng giặc nhà Minh sang xâm lược và cầm quân đàn áp nhưng bị nghĩa quân Lam Sơn đánh bại, không phải tướng của quân Đại Việt.",
-            "citation_quote": "Vương Thông gỡ rối mà lửa lại càng bừng / Mã Anh cứu nguy mà giận càng thêm dữ"
+            "citation_quote": "Vương Thông gỡ rối mà lửa lại càng bừng / Mã Anh cứu nguy mà giận càng thêm dữ",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -12787,7 +13275,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Trong lịch sử dân tộc Việt Nam, 'Bình Ngô đại cáo' (1428) do Nguyễn Trãi soạn thảo khẳng định chủ quyền, độc lập và văn hiến Đại Việt được tôn vinh là bản Tuyên ngôn Độc lập thứ hai của dân tộc, tiếp nối bài thơ thần 'Nam quốc sơn hà' thời Lý.",
             "explanation": "Đúng. Trong lịch sử dân tộc Việt Nam, 'Bình Ngô đại cáo' (1428) do Nguyễn Trãi soạn thảo khẳng định chủ quyền, độc lập và văn hiến Đại Việt được tôn vinh là bản Tuyên ngôn Độc lập thứ hai của dân tộc, tiếp nối bài thơ thần 'Nam quốc sơn hà' thời Lý.",
-            "citation_quote": "Khởi nghĩa Lam Sơn (1418 - 1427): Lê Lợi và Nguyễn Trãi lãnh đạo chống ách đô hộ nhà Minh; tư tưởng nhân nghĩa - Bình Ngô đại cáo"
+            "citation_quote": "Khởi nghĩa Lam Sơn (1418 - 1427): Lê Lợi và Nguyễn Trãi lãnh đạo chống ách đô hộ nhà Minh; tư tưởng nhân nghĩa - Bình Ngô đại cáo",
+            "key": "d"
           }
         ],
         "question_id": "ex_6e36764072_q0043",
@@ -12823,7 +13312,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu của GS. Phan Huy Lê khái quát những đóng góp to lớn của phong trào Tây Sơn đối với lịch sử dân tộc cuối thế kỉ XVIII: lật đổ các tập đoàn phong kiến cát cứ, bước đầu thống nhất đất nước và đánh tan quân xâm lược Xiêm, Thanh.",
             "explanation": "Đúng. Đoạn tư liệu của GS. Phan Huy Lê khái quát những đóng góp to lớn của phong trào Tây Sơn đối với lịch sử dân tộc cuối thế kỉ XVIII: lật đổ các tập đoàn phong kiến cát cứ, bước đầu thống nhất đất nước và đánh tan quân xâm lược Xiêm, Thanh.",
-            "citation_quote": "Phong trào đã lật đổ nền thống trị của các tập đoàn phong kiến phản động, kết thúc tình trạng phân chia đất nước kéo dài trên hai thế kỉ, đánh tan quân xâm lược Xiêm và Thanh"
+            "citation_quote": "Phong trào đã lật đổ nền thống trị của các tập đoàn phong kiến phản động, kết thúc tình trạng phân chia đất nước kéo dài trên hai thế kỉ, đánh tan quân xâm lược Xiêm và Thanh",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -12832,7 +13322,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ cắt xén tuyệt đối 'cuộc khởi nghĩa nông dân duy nhất trong lịch sử phong kiến Việt Nam'. Lịch sử phong kiến Việt Nam có hàng trăm cuộc khởi nghĩa nông dân (như khởi nghĩa Nguyễn Hữu Cầu, Hoàng Công Chất, Phan Bá Vành...); Tây Sơn chỉ là cuộc khởi nghĩa nông dân duy nhất 'đã đánh bại kẻ thù trong và ngoài nước' như nguyên văn tư liệu nêu.",
             "explanation": "Sai ở cụm từ cắt xén tuyệt đối 'cuộc khởi nghĩa nông dân duy nhất trong lịch sử phong kiến Việt Nam'. Lịch sử phong kiến Việt Nam có hàng trăm cuộc khởi nghĩa nông dân (như khởi nghĩa Nguyễn Hữu Cầu, Hoàng Công Chất, Phan Bá Vành...); Tây Sơn chỉ là cuộc khởi nghĩa nông dân duy nhất 'đã đánh bại kẻ thù trong và ngoài nước' như nguyên văn tư liệu nêu.",
-            "citation_quote": "Cuộc khởi nghĩa Tây Sơn là cuộc nông dân khởi nghĩa duy nhất trong thời phong kiến Việt Nam đã đánh bại kẻ thù trong và ngoài nước"
+            "citation_quote": "Cuộc khởi nghĩa Tây Sơn là cuộc nông dân khởi nghĩa duy nhất trong thời phong kiến Việt Nam đã đánh bại kẻ thù trong và ngoài nước",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -12841,7 +13332,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ mức độ tuyệt đối 'thống nhất hoàn toàn quốc gia'. Phong trào Tây Sơn xóa bỏ sự chia cắt Đàng Trong - Đàng Ngoài, bước đầu thống nhất đất nước về mặt lãnh thổ và 'đặt cơ sở cho công cuộc khôi phục quốc gia thống nhất sau này' (như tư liệu khẳng định), chứ chưa hoàn thành việc thống nhất hoàn toàn quốc gia về mặt bộ máy nhà nước hành chính.",
             "explanation": "Sai ở cụm từ mức độ tuyệt đối 'thống nhất hoàn toàn quốc gia'. Phong trào Tây Sơn xóa bỏ sự chia cắt Đàng Trong - Đàng Ngoài, bước đầu thống nhất đất nước về mặt lãnh thổ và 'đặt cơ sở cho công cuộc khôi phục quốc gia thống nhất sau này' (như tư liệu khẳng định), chứ chưa hoàn thành việc thống nhất hoàn toàn quốc gia về mặt bộ máy nhà nước hành chính.",
-            "citation_quote": "kết thúc tình trạng phân chia đất nước kéo dài trên hai thế kỉ, đánh tan quân xâm lược Xiêm và Thanh, đặt cơ sở cho công cuộc khôi phục quốc gia thống nhất sau này"
+            "citation_quote": "kết thúc tình trạng phân chia đất nước kéo dài trên hai thế kỉ, đánh tan quân xâm lược Xiêm và Thanh, đặt cơ sở cho công cuộc khôi phục quốc gia thống nhất sau này",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -12850,7 +13342,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'quân xâm lược đến từ phương Tây'. Phong trào Tây Sơn đánh tan quân xâm lược Xiêm (năm 1785) và quân Mãn Thanh (năm 1789) — đây đều là các thế lực phong kiến ở châu Á (Đông Nam Á và phương Bắc), không phải thực dân phương Tây.",
             "explanation": "Sai ở cụm từ 'quân xâm lược đến từ phương Tây'. Phong trào Tây Sơn đánh tan quân xâm lược Xiêm (năm 1785) và quân Mãn Thanh (năm 1789) — đây đều là các thế lực phong kiến ở châu Á (Đông Nam Á và phương Bắc), không phải thực dân phương Tây.",
-            "citation_quote": "đánh tan quân xâm lược Xiêm và Thanh, đặt cơ sở cho công cuộc khôi phục quốc gia thống nhất sau này"
+            "citation_quote": "đánh tan quân xâm lược Xiêm và Thanh, đặt cơ sở cho công cuộc khôi phục quốc gia thống nhất sau này",
+            "key": "d"
           }
         ],
         "question_id": "ex_6e36764072_q0044",
@@ -12886,7 +13379,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn trích trong 'Bình Ngô đại cáo' của Nguyễn Trãi đã đúc kết cô đọng tư tưởng nhân nghĩa cùng những nét nghệ thuật quân sự đặc sắc làm nên thắng lợi của cuộc khởi nghĩa Lam Sơn (1418 - 1427).",
             "explanation": "Đúng. Đoạn trích trong 'Bình Ngô đại cáo' của Nguyễn Trãi đã đúc kết cô đọng tư tưởng nhân nghĩa cùng những nét nghệ thuật quân sự đặc sắc làm nên thắng lợi của cuộc khởi nghĩa Lam Sơn (1418 - 1427).",
-            "citation_quote": "Thế trận xuất kì, lấy yếu chống mạnh / Dùng quân mai phục, lấy ít địch nhiều... Chẳng đánh mà người chịu khuất, ta đây mưu phạt tâm công"
+            "citation_quote": "Thế trận xuất kì, lấy yếu chống mạnh / Dùng quân mai phục, lấy ít địch nhiều... Chẳng đánh mà người chịu khuất, ta đây mưu phạt tâm công",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -12895,7 +13389,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Hai câu mở đầu 'Nhân dân bốn cõi một nhà, dựng cần trúc ngọn cờ phấp phới / Tướng sĩ một lòng phụ tử, hòa nước sông chén rượu ngọt ngào' phản ánh sức mạnh đại đoàn kết toàn dân và sự gắn bó máu thịt giữa tướng sĩ với nhân dân — biểu hiện sinh động của nghệ thuật tiến hành chiến tranh nhân dân.",
             "explanation": "Đúng. Hai câu mở đầu 'Nhân dân bốn cõi một nhà, dựng cần trúc ngọn cờ phấp phới / Tướng sĩ một lòng phụ tử, hòa nước sông chén rượu ngọt ngào' phản ánh sức mạnh đại đoàn kết toàn dân và sự gắn bó máu thịt giữa tướng sĩ với nhân dân — biểu hiện sinh động của nghệ thuật tiến hành chiến tranh nhân dân.",
-            "citation_quote": "Nhân dân bốn cõi một nhà, dựng cần trúc ngọn cờ phấp phới / Tướng sĩ một lòng phụ tử, hòa nước sông chén rượu ngọt ngào"
+            "citation_quote": "Nhân dân bốn cõi một nhà, dựng cần trúc ngọn cờ phấp phới / Tướng sĩ một lòng phụ tử, hòa nước sông chén rượu ngọt ngào",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -12904,7 +13399,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do đánh đồng khái niệm nghệ thuật quân sự. 'Mưu phạt tâm công' (dùng mưu kế và chính nghĩa đánh vào lòng người, làm tan rã ý chí xâm lược của quân giặc để 'chẳng đánh mà người chịu khuất') là biểu hiện của nghệ thuật đấu tranh tâm lý, địch vận kết hợp quân sự với ngoại giao, chứ không phải là biểu hiện định nghĩa của nghệ thuật chiến tranh nhân dân.",
             "explanation": "Sai do đánh đồng khái niệm nghệ thuật quân sự. 'Mưu phạt tâm công' (dùng mưu kế và chính nghĩa đánh vào lòng người, làm tan rã ý chí xâm lược của quân giặc để 'chẳng đánh mà người chịu khuất') là biểu hiện của nghệ thuật đấu tranh tâm lý, địch vận kết hợp quân sự với ngoại giao, chứ không phải là biểu hiện định nghĩa của nghệ thuật chiến tranh nhân dân.",
-            "citation_quote": "Chẳng đánh mà người chịu khuất, ta đây mưu phạt tâm công"
+            "citation_quote": "Chẳng đánh mà người chịu khuất, ta đây mưu phạt tâm công",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -12913,7 +13409,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm phủ định 'không phải là một nghệ thuật quân sự đánh giặc'. 'Lấy yếu chống mạnh', 'lấy ít địch nhiều' thông qua thế trận xuất kì và phục kích chính là nghệ thuật quân sự cốt lõi, xuyên suốt của khởi nghĩa Lam Sơn và truyền thống giữ nước Việt Nam.",
             "explanation": "Sai ở cụm phủ định 'không phải là một nghệ thuật quân sự đánh giặc'. 'Lấy yếu chống mạnh', 'lấy ít địch nhiều' thông qua thế trận xuất kì và phục kích chính là nghệ thuật quân sự cốt lõi, xuyên suốt của khởi nghĩa Lam Sơn và truyền thống giữ nước Việt Nam.",
-            "citation_quote": "Thế trận xuất kì, lấy yếu chống mạnh / Dùng quân mai phục, lấy ít địch nhiều."
+            "citation_quote": "Thế trận xuất kì, lấy yếu chống mạnh / Dùng quân mai phục, lấy ít địch nhiều.",
+            "key": "d"
           }
         ],
         "question_id": "ex_6e36764072_q0045",
@@ -12949,7 +13446,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở chủ thể 'nghĩa quân Lam Sơn'. Đoạn trích phản ánh thắng lợi của nghĩa quân Tây Sơn (dưới sự thống lĩnh của Hoàng đế Quang Trung - Nguyễn Huệ) trong cuộc kháng chiến chống quân xâm lược Mãn Thanh mùa xuân năm Kỷ Dậu (1789), không phải nghĩa quân Lam Sơn (chống Minh thế kỉ XV).",
             "explanation": "Sai ở chủ thể 'nghĩa quân Lam Sơn'. Đoạn trích phản ánh thắng lợi của nghĩa quân Tây Sơn (dưới sự thống lĩnh của Hoàng đế Quang Trung - Nguyễn Huệ) trong cuộc kháng chiến chống quân xâm lược Mãn Thanh mùa xuân năm Kỷ Dậu (1789), không phải nghĩa quân Lam Sơn (chống Minh thế kỉ XV).",
-            "citation_quote": "Vào sáng ngày mồng 5 Tết, tiếng súng nổ liên hồi ở mạn tây nam làm Tôn Sĩ Nghị tỉnh giấc. Đồn Ngọc Hồi đã bị tấn công..."
+            "citation_quote": "Vào sáng ngày mồng 5 Tết, tiếng súng nổ liên hồi ở mạn tây nam làm Tôn Sĩ Nghị tỉnh giấc. Đồn Ngọc Hồi đã bị tấn công...",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -12958,7 +13456,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu miêu tả trực tiếp trận quyết chiến chiến lược diễn ra vào sáng mồng 5 Tết Kỷ Dậu (1789) tại đồn Ngọc Hồi và Đống Đa (Hà Nội).",
             "explanation": "Đúng. Tư liệu miêu tả trực tiếp trận quyết chiến chiến lược diễn ra vào sáng mồng 5 Tết Kỷ Dậu (1789) tại đồn Ngọc Hồi và Đống Đa (Hà Nội).",
-            "citation_quote": "Đồn Ngọc Hồi đã bị tấn công. Đang lo lắng hướng về phía đó đợi tin, Tôn Sĩ Nghị bỗng thấy lửa rực cháy ở phía Đống Đa"
+            "citation_quote": "Đồn Ngọc Hồi đã bị tấn công. Đang lo lắng hướng về phía đó đợi tin, Tôn Sĩ Nghị bỗng thấy lửa rực cháy ở phía Đống Đa",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -12967,7 +13466,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở vai trò 'vị tướng chỉ huy của quân ta'. Tôn Sĩ Nghị là Tổng đốc Lưỡng Quảng — tướng tổng chỉ huy của đạo quân xâm lược nhà Thanh bị quân Tây Sơn đánh bại phải tháo chạy, không phải tướng chỉ huy của quân ta (chỉ huy tối cao quân ta là vua Quang Trung).",
             "explanation": "Sai ở vai trò 'vị tướng chỉ huy của quân ta'. Tôn Sĩ Nghị là Tổng đốc Lưỡng Quảng — tướng tổng chỉ huy của đạo quân xâm lược nhà Thanh bị quân Tây Sơn đánh bại phải tháo chạy, không phải tướng chỉ huy của quân ta (chỉ huy tối cao quân ta là vua Quang Trung).",
-            "citation_quote": "Y hốt hoảng, không còn biết xử trí sao nữa, đành nhảy lên “ngựa không kịp đóng yên, người không kịp mặc áo giáp” cùng một số tùy tùng chạy qua cầu phao"
+            "citation_quote": "Y hốt hoảng, không còn biết xử trí sao nữa, đành nhảy lên “ngựa không kịp đóng yên, người không kịp mặc áo giáp” cùng một số tùy tùng chạy qua cầu phao",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -12976,7 +13476,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai về nội dung trọng tâm của tư liệu. Đoạn trích chủ yếu khắc họa sức tấn công thần tốc, áp đảo của quân Tây Sơn tại Ngọc Hồi - Đống Đa và sự hoảng loạn, thất bại thảm hại của chủ tướng giặc Tôn Sĩ Nghị cùng quân Thanh, chứ không tập trung miêu tả tinh thần đoàn kết nội bộ của quân ta.",
             "explanation": "Sai về nội dung trọng tâm của tư liệu. Đoạn trích chủ yếu khắc họa sức tấn công thần tốc, áp đảo của quân Tây Sơn tại Ngọc Hồi - Đống Đa và sự hoảng loạn, thất bại thảm hại của chủ tướng giặc Tôn Sĩ Nghị cùng quân Thanh, chứ không tập trung miêu tả tinh thần đoàn kết nội bộ của quân ta.",
-            "citation_quote": "Quân sĩ thấy tướng đã chạy, bèn hùa nhau chạy theo chen chúc vượt qua cầu"
+            "citation_quote": "Quân sĩ thấy tướng đã chạy, bèn hùa nhau chạy theo chen chúc vượt qua cầu",
+            "key": "d"
           }
         ],
         "question_id": "ex_6e36764072_q0046",
@@ -13012,7 +13513,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở mốc thời gian 'thế kỉ XVI'. Tư liệu nêu rõ 'Đại cáo bình Ngô' được Nguyễn Trãi soạn thảo vào năm 1428, tức là thuộc đầu thế kỉ XV (không phải thế kỉ XVI).",
             "explanation": "Sai ở mốc thời gian 'thế kỉ XVI'. Tư liệu nêu rõ 'Đại cáo bình Ngô' được Nguyễn Trãi soạn thảo vào năm 1428, tức là thuộc đầu thế kỉ XV (không phải thế kỉ XVI).",
-            "citation_quote": "Đại cáo bình Ngô là bài cáo được viết bằng chữ Hán, do Nguyễn Trãi soạn thảo năm 1428"
+            "citation_quote": "Đại cáo bình Ngô là bài cáo được viết bằng chữ Hán, do Nguyễn Trãi soạn thảo năm 1428",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -13021,7 +13523,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Văn bản khẳng định nền độc lập dân tộc và tư tưởng nhân nghĩa (giá trị tư tưởng), là kiệt tác văn chương (giá trị văn học), đồng thời ghi chép sống động nhân vật, sự kiện khởi nghĩa Lam Sơn (giá trị lịch sử).",
             "explanation": "Đúng. Văn bản khẳng định nền độc lập dân tộc và tư tưởng nhân nghĩa (giá trị tư tưởng), là kiệt tác văn chương (giá trị văn học), đồng thời ghi chép sống động nhân vật, sự kiện khởi nghĩa Lam Sơn (giá trị lịch sử).",
-            "citation_quote": "khẳng định nền độc lập của quốc gia Đại Việt. Văn bản này vừa có giá trị đặc biệt đối với văn học, vừa giúp các nhà sử học tìm hiểu và trình bày lịch sử của cuộc khởi nghĩa Lam Sơn"
+            "citation_quote": "khẳng định nền độc lập của quốc gia Đại Việt. Văn bản này vừa có giá trị đặc biệt đối với văn học, vừa giúp các nhà sử học tìm hiểu và trình bày lịch sử của cuộc khởi nghĩa Lam Sơn",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -13030,7 +13533,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối 'chỉ có thể'. Ngoài 'Đại cáo bình Ngô', lịch sử cuộc khởi nghĩa Lam Sơn còn được khôi phục qua nhiều sử liệu và di tích khác như 'Lam Sơn thực lục', 'Quân trung từ mệnh tập', 'Đại Việt sử ký toàn thư', văn bia Vĩnh Lăng, khu di tích Lam Kinh...",
             "explanation": "Sai ở từ khóa tuyệt đối 'chỉ có thể'. Ngoài 'Đại cáo bình Ngô', lịch sử cuộc khởi nghĩa Lam Sơn còn được khôi phục qua nhiều sử liệu và di tích khác như 'Lam Sơn thực lục', 'Quân trung từ mệnh tập', 'Đại Việt sử ký toàn thư', văn bia Vĩnh Lăng, khu di tích Lam Kinh...",
-            "citation_quote": "vừa giúp các nhà sử học tìm hiểu và trình bày lịch sử của cuộc khởi nghĩa Lam Sơn một cách sống động, chi tiết"
+            "citation_quote": "vừa giúp các nhà sử học tìm hiểu và trình bày lịch sử của cuộc khởi nghĩa Lam Sơn một cách sống động, chi tiết",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -13039,7 +13543,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Do mang giá trị đa diện, 'Đại cáo bình Ngô' là đối tượng nghiên cứu của nhiều ngành khoa học xã hội và nhân văn như Sử học, Văn học, Triết học - Lịch sử tư tưởng, Hán Nôm học và Khoa học quân sự.",
             "explanation": "Đúng. Do mang giá trị đa diện, 'Đại cáo bình Ngô' là đối tượng nghiên cứu của nhiều ngành khoa học xã hội và nhân văn như Sử học, Văn học, Triết học - Lịch sử tư tưởng, Hán Nôm học và Khoa học quân sự.",
-            "citation_quote": "Văn bản này vừa có giá trị đặc biệt đối với văn học, vừa giúp các nhà sử học tìm hiểu và trình bày lịch sử của cuộc khởi nghĩa Lam Sơn"
+            "citation_quote": "Văn bản này vừa có giá trị đặc biệt đối với văn học, vừa giúp các nhà sử học tìm hiểu và trình bày lịch sử của cuộc khởi nghĩa Lam Sơn",
+            "key": "d"
           }
         ],
         "question_id": "ex_6e36764072_q0047",
@@ -13075,7 +13580,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở mốc thời gian 'cuối thế kỉ XV'. Theo bảng dữ kiện, khởi nghĩa Lam Sơn bùng nổ vào năm 1418, tức là vào đầu thế kỉ XV (không phải cuối thế kỉ XV).",
             "explanation": "Sai ở mốc thời gian 'cuối thế kỉ XV'. Theo bảng dữ kiện, khởi nghĩa Lam Sơn bùng nổ vào năm 1418, tức là vào đầu thế kỉ XV (không phải cuối thế kỉ XV).",
-            "citation_quote": "Năm 1418, Lê Lợi dựng cờ khởi nghĩa ở Lam Sơn (Thanh Hóa)."
+            "citation_quote": "Năm 1418, Lê Lợi dựng cờ khởi nghĩa ở Lam Sơn (Thanh Hóa).",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -13084,7 +13590,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'chọn làm căn cứ lâu dài'. Lê Lợi dựng cờ khởi nghĩa ở căn cứ Lam Sơn (và từ năm 1424 chuyển vào lập căn cứ mới ở Nghệ An); còn núi Chí Linh chỉ là nơi hiểm yếu mà nghĩa quân tạm thời rút lên lánh nạn ba lần để bảo toàn lực lượng khi bị quân Minh bao vây gắt gao.",
             "explanation": "Sai ở cụm từ 'chọn làm căn cứ lâu dài'. Lê Lợi dựng cờ khởi nghĩa ở căn cứ Lam Sơn (và từ năm 1424 chuyển vào lập căn cứ mới ở Nghệ An); còn núi Chí Linh chỉ là nơi hiểm yếu mà nghĩa quân tạm thời rút lên lánh nạn ba lần để bảo toàn lực lượng khi bị quân Minh bao vây gắt gao.",
-            "citation_quote": "Quân Minh liên tục tổ chức tấn công, bao vây căn cứ Lam Sơn. Nghĩa quân ba lần phải rút lên núi Chí Linh, chịu nhiều tổn thất"
+            "citation_quote": "Quân Minh liên tục tổ chức tấn công, bao vây căn cứ Lam Sơn. Nghĩa quân ba lần phải rút lên núi Chí Linh, chịu nhiều tổn thất",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -13093,7 +13600,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Bảng dữ kiện giai đoạn 1426 - 1427 ghi rõ năm 1427, tại trận Chi Lăng - Xương Giang, nghĩa quân Lam Sơn đã đánh tan 15 vạn viện binh (đội quân cứu viện) của nhà Minh.",
             "explanation": "Đúng. Bảng dữ kiện giai đoạn 1426 - 1427 ghi rõ năm 1427, tại trận Chi Lăng - Xương Giang, nghĩa quân Lam Sơn đã đánh tan 15 vạn viện binh (đội quân cứu viện) của nhà Minh.",
-            "citation_quote": "Năm 1427, nghĩa quân đánh tan 15 vạn viện binh trong trận Chi Lăng – Xương Giang."
+            "citation_quote": "Năm 1427, nghĩa quân đánh tan 15 vạn viện binh trong trận Chi Lăng – Xương Giang.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -13102,7 +13610,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Thực hiện kế sách chuyển hướng chiến lược vào Nghệ An năm 1424 (của Nguyễn Chích), nghĩa quân đã nhanh chóng giải phóng Nghệ An, Thanh Hóa, Tân Bình, Thuận Hóa rồi tiến quân ra Bắc, mở rộng vùng giải phóng trên phạm vi lớn.",
             "explanation": "Đúng. Thực hiện kế sách chuyển hướng chiến lược vào Nghệ An năm 1424 (của Nguyễn Chích), nghĩa quân đã nhanh chóng giải phóng Nghệ An, Thanh Hóa, Tân Bình, Thuận Hóa rồi tiến quân ra Bắc, mở rộng vùng giải phóng trên phạm vi lớn.",
-            "citation_quote": "Năm 1424, nghĩa quân chuyển vào Nghệ An, dựa vào đó quay ra đánh lấy Đông Đô. Nghĩa quân nhanh chóng giải phóng Nghệ An, Thanh Hóa rồi tấn công ra Bắc"
+            "citation_quote": "Năm 1424, nghĩa quân chuyển vào Nghệ An, dựa vào đó quay ra đánh lấy Đông Đô. Nghĩa quân nhanh chóng giải phóng Nghệ An, Thanh Hóa rồi tấn công ra Bắc",
+            "key": "d"
           }
         ],
         "question_id": "ex_6e36764072_q0048",
@@ -14510,7 +15019,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu chỉ rõ tiền giấy (Thông bảo hội sao do Hồ Quý Ly ban hành năm 1396) khiến người dân cất giữ dễ bị rách nát và nạn làm tiền giả sinh ra không cùng.",
             "explanation": "Đúng. Tư liệu chỉ rõ tiền giấy (Thông bảo hội sao do Hồ Quý Ly ban hành năm 1396) khiến người dân cất giữ dễ bị rách nát và nạn làm tiền giả sinh ra không cùng.",
-            "citation_quote": "Vả lại, người có tiền giấy cất giữ cũng dễ rách nát, mà kẻ làm giả mạo sinh ra không cùng"
+            "citation_quote": "Vả lại, người có tiền giấy cất giữ cũng dễ rách nát, mà kẻ làm giả mạo sinh ra không cùng",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -14519,7 +15029,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'không ảnh hưởng đến sự phát triển kinh tế hàng hóa'. Tư liệu khẳng định chính sách tiền giấy lúc bấy giờ không bình ổn được vật giá, làm cho 'tiền của hàng hoá thường vẫn lưu thông tức là sinh ra ứ đọng, khiến dân nghe thấy đã sợ, thêm mối xôn xao'.",
             "explanation": "Sai ở cụm từ 'không ảnh hưởng đến sự phát triển kinh tế hàng hóa'. Tư liệu khẳng định chính sách tiền giấy lúc bấy giờ không bình ổn được vật giá, làm cho 'tiền của hàng hoá thường vẫn lưu thông tức là sinh ra ứ đọng, khiến dân nghe thấy đã sợ, thêm mối xôn xao'.",
-            "citation_quote": "để cho tiền của hàng hoá thường vẫn lưu thông tức là sinh ra ứ đọng, khiến dân nghe thấy đã sợ, thêm mối xôn xao"
+            "citation_quote": "để cho tiền của hàng hoá thường vẫn lưu thông tức là sinh ra ứ đọng, khiến dân nghe thấy đã sợ, thêm mối xôn xao",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -14528,7 +15039,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Trong đoạn trích, Phan Huy Chú thẳng thắn phê phán việc Hồ Quý Ly cưỡng bức thay tiền đồng bằng tiền giấy mà chưa xét kỹ gốc lợi hại, làm xáo trộn lưu thông tiền tệ - hàng hóa và đời sống nhân dân.",
             "explanation": "Đúng. Trong đoạn trích, Phan Huy Chú thẳng thắn phê phán việc Hồ Quý Ly cưỡng bức thay tiền đồng bằng tiền giấy mà chưa xét kỹ gốc lợi hại, làm xáo trộn lưu thông tiền tệ - hàng hóa và đời sống nhân dân.",
-            "citation_quote": "Quý Ly không xem xét kĩ đến cái gốc lợi hại, chỉ ham chuộng hư danh sáng chế... thể có phải là chế độ bình trị đâu"
+            "citation_quote": "Quý Ly không xem xét kĩ đến cái gốc lợi hại, chỉ ham chuộng hư danh sáng chế... thể có phải là chế độ bình trị đâu",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -14537,7 +15049,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn trích nêu trực tiếp một trong những nhược điểm lớn nhất của tiền giấy thời Hồ Quý Ly là 'kẻ làm giả mạo sinh ra không cùng' (rất dễ bị làm giả).",
             "explanation": "Đúng. Đoạn trích nêu trực tiếp một trong những nhược điểm lớn nhất của tiền giấy thời Hồ Quý Ly là 'kẻ làm giả mạo sinh ra không cùng' (rất dễ bị làm giả).",
-            "citation_quote": "mà kẻ làm giả mạo sinh ra không cùng, thực không phải là cách bình ổn vật giá mà lưu thông của cải của dân vậy."
+            "citation_quote": "mà kẻ làm giả mạo sinh ra không cùng, thực không phải là cách bình ổn vật giá mà lưu thông của cải của dân vậy.",
+            "key": "d"
           }
         ],
         "question_id": "ex_fede509f5d_q0038",
@@ -14573,7 +15086,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ lượng từ tuyệt đối 'trên tất cả mọi lĩnh vực'. Đoạn tư liệu chỉ đề cập đến cải cách của Hồ Quý Ly trên các lĩnh vực văn hóa, tư tưởng và giáo dục, không đề cập đến các lĩnh vực chính trị, hành chính, quân sự hay kinh tế - xã hội.",
             "explanation": "Sai ở cụm từ lượng từ tuyệt đối 'trên tất cả mọi lĩnh vực'. Đoạn tư liệu chỉ đề cập đến cải cách của Hồ Quý Ly trên các lĩnh vực văn hóa, tư tưởng và giáo dục, không đề cập đến các lĩnh vực chính trị, hành chính, quân sự hay kinh tế - xã hội.",
-            "citation_quote": "Về văn hoá, tư tưởng, cải cách của Hồ Quý Ly thể hiện tinh thần phát huy văn hoá dân tộc... Về giáo dục, nội dung cải cách thể hiện tinh thần yêu nước, tính đại chúng và gắn bó với cuộc sống."
+            "citation_quote": "Về văn hoá, tư tưởng, cải cách của Hồ Quý Ly thể hiện tinh thần phát huy văn hoá dân tộc... Về giáo dục, nội dung cải cách thể hiện tinh thần yêu nước, tính đại chúng và gắn bó với cuộc sống.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -14582,7 +15096,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu khẳng định cải cách về văn hóa, tư tưởng của Hồ Quý Ly mang tinh thần phát huy văn hóa dân tộc, đề cao chữ Nôm và dũng cảm phê phán lối học giáo điều, rập khuôn tư tưởng các thánh hiền Trung Quốc.",
             "explanation": "Đúng. Đoạn tư liệu khẳng định cải cách về văn hóa, tư tưởng của Hồ Quý Ly mang tinh thần phát huy văn hóa dân tộc, đề cao chữ Nôm và dũng cảm phê phán lối học giáo điều, rập khuôn tư tưởng các thánh hiền Trung Quốc.",
-            "citation_quote": "Về văn hoá, tư tưởng, cải cách của Hồ Quý Ly thể hiện tinh thần phát huy văn hoá dân tộc, đề cao chữ Quốc ngữ (chữ Nôm), đồng thời bài bác tư tưởng các thánh hiền Trung Quốc"
+            "citation_quote": "Về văn hoá, tư tưởng, cải cách của Hồ Quý Ly thể hiện tinh thần phát huy văn hoá dân tộc, đề cao chữ Quốc ngữ (chữ Nôm), đồng thời bài bác tư tưởng các thánh hiền Trung Quốc",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -14591,7 +15106,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'đề cao và khuyến khích sử dụng chữ Hán'. Thực tế theo tư liệu và SGK Lịch sử 11, Hồ Quý Ly hạn chế chữ Hán, đề cao và khuyến khích sử dụng chữ Nôm (chữ Quốc ngữ đương thời), cho dịch nhiều sách chữ Hán ra chữ Nôm để dạy học.",
             "explanation": "Sai ở cụm từ 'đề cao và khuyến khích sử dụng chữ Hán'. Thực tế theo tư liệu và SGK Lịch sử 11, Hồ Quý Ly hạn chế chữ Hán, đề cao và khuyến khích sử dụng chữ Nôm (chữ Quốc ngữ đương thời), cho dịch nhiều sách chữ Hán ra chữ Nôm để dạy học.",
-            "citation_quote": "cải cách của Hồ Quý Ly thể hiện tinh thần phát huy văn hoá dân tộc, đề cao chữ Quốc ngữ (chữ Nôm)"
+            "citation_quote": "cải cách của Hồ Quý Ly thể hiện tinh thần phát huy văn hoá dân tộc, đề cao chữ Quốc ngữ (chữ Nôm)",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -14600,7 +15116,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu chỉ rõ về giáo dục, nội dung cải cách của Hồ Quý Ly thể hiện tinh thần yêu nước, tính đại chúng (tính quần chúng rộng rãi) và gắn bó thiết thực với cuộc sống đương thời.",
             "explanation": "Đúng. Tư liệu chỉ rõ về giáo dục, nội dung cải cách của Hồ Quý Ly thể hiện tinh thần yêu nước, tính đại chúng (tính quần chúng rộng rãi) và gắn bó thiết thực với cuộc sống đương thời.",
-            "citation_quote": "Về giáo dục, nội dung cải cách thể hiện tinh thần yêu nước, tính đại chúng và gắn bó với cuộc sống."
+            "citation_quote": "Về giáo dục, nội dung cải cách thể hiện tinh thần yêu nước, tính đại chúng và gắn bó với cuộc sống.",
+            "key": "d"
           }
         ],
         "question_id": "ex_fede509f5d_q0039",
@@ -14636,7 +15153,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Chiếu hạn điền năm 1397 giới hạn diện tích ruộng tư (danh điền) tối đa của thứ dân là 10 mẫu và sung công số ruộng thừa vào Nhà nước, qua đó kiềm chế sự phát triển của chế độ sở hữu lớn ruộng đất tư nhân và suy yếu thế lực kinh tế điền trang của quý tộc nhà Trần.",
             "explanation": "Đúng. Chiếu hạn điền năm 1397 giới hạn diện tích ruộng tư (danh điền) tối đa của thứ dân là 10 mẫu và sung công số ruộng thừa vào Nhà nước, qua đó kiềm chế sự phát triển của chế độ sở hữu lớn ruộng đất tư nhân và suy yếu thế lực kinh tế điền trang của quý tộc nhà Trần.",
-            "citation_quote": "Năm 1397, tháng 6, xuống chiếu hạn chế danh điền (ruộng tư)... Số ruộng thừa phải hiến cho nhà nước."
+            "citation_quote": "Năm 1397, tháng 6, xuống chiếu hạn chế danh điền (ruộng tư)... Số ruộng thừa phải hiến cho nhà nước.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -14645,7 +15163,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ lượng từ tuyệt đối 'tất cả mọi đối tượng trong xã hội, kể cả Đại vương'. Theo nguyên văn tư liệu, Đại vương và Trưởng công chúa thuộc diện ngoại lệ, số ruộng tư không bị hạn chế.",
             "explanation": "Sai ở cụm từ lượng từ tuyệt đối 'tất cả mọi đối tượng trong xã hội, kể cả Đại vương'. Theo nguyên văn tư liệu, Đại vương và Trưởng công chúa thuộc diện ngoại lệ, số ruộng tư không bị hạn chế.",
-            "citation_quote": "Đại vương và trưởng công chúa thì số ruộng không hạn chế; đến thứ dân thì số ruộng là 10 mẫu."
+            "citation_quote": "Đại vương và trưởng công chúa thì số ruộng không hạn chế; đến thứ dân thì số ruộng là 10 mẫu.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -14654,7 +15173,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Phép hạn điền trực tiếp tước bỏ phần ruộng đất vượt mức của tầng lớp quý tộc nhà Trần (trừ Đại vương, Trưởng công chúa) và những chủ đất, dân thường khá giả có trên 10 mẫu ruộng tư, đụng chạm trực tiếp đến quyền lợi kinh tế của họ nên tất yếu dẫn tới sự bất mãn, chống đối.",
             "explanation": "Đúng. Phép hạn điền trực tiếp tước bỏ phần ruộng đất vượt mức của tầng lớp quý tộc nhà Trần (trừ Đại vương, Trưởng công chúa) và những chủ đất, dân thường khá giả có trên 10 mẫu ruộng tư, đụng chạm trực tiếp đến quyền lợi kinh tế của họ nên tất yếu dẫn tới sự bất mãn, chống đối.",
-            "citation_quote": "đến thứ dân thì số ruộng là 10 mẫu... Số ruộng thừa phải hiến cho nhà nước."
+            "citation_quote": "đến thứ dân thì số ruộng là 10 mẫu... Số ruộng thừa phải hiến cho nhà nước.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -14663,7 +15183,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Chiếu hạn điền phân định hạn mức sở hữu ruộng tư giảm dần theo tước vị xã hội (từ Đại vương, Trưởng công chúa không bị hạn chế cho đến thứ dân chỉ tối đa 10 mẫu) và cho phép dùng ruộng chuộc tội khi bị biếm chức, phần thừa sung công nên quy mô ruộng tư của tư nhân thu hẹp dần.",
             "explanation": "Đúng. Chiếu hạn điền phân định hạn mức sở hữu ruộng tư giảm dần theo tước vị xã hội (từ Đại vương, Trưởng công chúa không bị hạn chế cho đến thứ dân chỉ tối đa 10 mẫu) và cho phép dùng ruộng chuộc tội khi bị biếm chức, phần thừa sung công nên quy mô ruộng tư của tư nhân thu hẹp dần.",
-            "citation_quote": "Đại vương và trưởng công chúa thì số ruộng không hạn chế; đến thứ dân thì số ruộng là 10 mẫu. Người nào có nhiều nếu có tội, thì cho tùy ý được lấy ruộng để chuộc tội, bị biếm chức hay mất chức cũng được làm như vậy."
+            "citation_quote": "Đại vương và trưởng công chúa thì số ruộng không hạn chế; đến thứ dân thì số ruộng là 10 mẫu. Người nào có nhiều nếu có tội, thì cho tùy ý được lấy ruộng để chuộc tội, bị biếm chức hay mất chức cũng được làm như vậy.",
+            "key": "d"
           }
         ],
         "question_id": "ex_fede509f5d_q0040",
@@ -14699,7 +15220,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Theo tư liệu năm 1402, triều Hồ điều chỉnh biểu thuế: tô ruộng tăng từ 3 thăng thóc/mẫu thời Trần lên 5 thăng thóc/mẫu; trong khi thuế bãi dâu giảm từ 7 - 9 quan tiền/mẫu xuống còn 3 - 5 quan tiền giấy/mẫu tùy hạng đất.",
             "explanation": "Đúng. Theo tư liệu năm 1402, triều Hồ điều chỉnh biểu thuế: tô ruộng tăng từ 3 thăng thóc/mẫu thời Trần lên 5 thăng thóc/mẫu; trong khi thuế bãi dâu giảm từ 7 - 9 quan tiền/mẫu xuống còn 3 - 5 quan tiền giấy/mẫu tùy hạng đất.",
-            "citation_quote": "Triều trước mỗi mẫu thu 3 thăng thóc, nay thu 5 thăng. Bãi dâu triều trước thu mỗi mẫu 9 quan hoặc 7 quan tiền, nay thu hạng thượng đẳng mỗi mẫu 5 quan tiền giấy, hạng trung đẳng mỗi mẫu 4 quan tiền giấy, hạng hạ đẳng 3 quan tiền giấy."
+            "citation_quote": "Triều trước mỗi mẫu thu 3 thăng thóc, nay thu 5 thăng. Bãi dâu triều trước thu mỗi mẫu 9 quan hoặc 7 quan tiền, nay thu hạng thượng đẳng mỗi mẫu 5 quan tiền giấy, hạng trung đẳng mỗi mẫu 4 quan tiền giấy, hạng hạ đẳng 3 quan tiền giấy.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -14708,7 +15230,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do đánh tráo nội dung chính sách. Đoạn tư liệu đề cập đến cải cách chế độ tô thuế (thuế ruộng, thuế bãi dâu, thuế đinh) năm 1402 nhằm điều tiết nghĩa vụ đóng góp và tăng nguồn thu ngân sách, chứ không phải chính sách hạn điền (1397) vốn mới là biện pháp trực tiếp hạn chế sở hữu ruộng đất lớn của tư nhân.",
             "explanation": "Sai do đánh tráo nội dung chính sách. Đoạn tư liệu đề cập đến cải cách chế độ tô thuế (thuế ruộng, thuế bãi dâu, thuế đinh) năm 1402 nhằm điều tiết nghĩa vụ đóng góp và tăng nguồn thu ngân sách, chứ không phải chính sách hạn điền (1397) vốn mới là biện pháp trực tiếp hạn chế sở hữu ruộng đất lớn của tư nhân.",
-            "citation_quote": "Năm 1402, Định lại các lệ thuế và tô ruộng."
+            "citation_quote": "Năm 1402, Định lại các lệ thuế và tô ruộng.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -14717,7 +15240,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu ghi rõ bãi dâu được phân thành 3 hạng (thượng đẳng, trung đẳng, hạ đẳng) với mức thu khác nhau và thuế đinh nam thu lũy tiến chiểu theo số ruộng sở hữu thay vì thu cào bằng 3 quan như triều trước.",
             "explanation": "Đúng. Tư liệu ghi rõ bãi dâu được phân thành 3 hạng (thượng đẳng, trung đẳng, hạ đẳng) với mức thu khác nhau và thuế đinh nam thu lũy tiến chiểu theo số ruộng sở hữu thay vì thu cào bằng 3 quan như triều trước.",
-            "citation_quote": "nay thu hạng thượng đẳng mỗi mẫu 5 quan tiền giấy, hạng trung đẳng mỗi mẫu 4 quan tiền giấy, hạng hạ đẳng 3 quan tiền giấy. Tiền nộp hàng năm của đinh nam trước thu 3 quan, nay chiểu theo số ruộng"
+            "citation_quote": "nay thu hạng thượng đẳng mỗi mẫu 5 quan tiền giấy, hạng trung đẳng mỗi mẫu 4 quan tiền giấy, hạng hạ đẳng 3 quan tiền giấy. Tiền nộp hàng năm của đinh nam trước thu 3 quan, nay chiểu theo số ruộng",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -14726,7 +15250,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Triều Hồ miễn hoàn toàn thuế đinh cho đinh nam không có ruộng, trẻ mồ côi và phụ nữ góa chồng (kể cả khi có ruộng), thể hiện tính công bằng, nhân đạo đối với người nghèo và nhóm yếu thế trong xã hội.",
             "explanation": "Đúng. Triều Hồ miễn hoàn toàn thuế đinh cho đinh nam không có ruộng, trẻ mồ côi và phụ nữ góa chồng (kể cả khi có ruộng), thể hiện tính công bằng, nhân đạo đối với người nghèo và nhóm yếu thế trong xã hội.",
-            "citation_quote": "Đinh nam không có ruộng và trẻ mồ côi, đàn bà góa, thì dẫu có ruộng cũng thôi không thu"
+            "citation_quote": "Đinh nam không có ruộng và trẻ mồ côi, đàn bà góa, thì dẫu có ruộng cũng thôi không thu",
+            "key": "d"
           }
         ],
         "question_id": "ex_fede509f5d_q0041",
@@ -14762,7 +15287,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'trên lĩnh vực văn hóa, tư tưởng'. Việc lập sổ hộ tịch quản lý nhân khẩu cả nước nhằm nắm thực số dân đinh và huy động quân đội chống giặc Bắc thuộc lĩnh vực hành chính - xã hội và quân sự, quốc phòng, không phải lĩnh vực văn hóa, tư tưởng.",
             "explanation": "Sai ở cụm từ 'trên lĩnh vực văn hóa, tư tưởng'. Việc lập sổ hộ tịch quản lý nhân khẩu cả nước nhằm nắm thực số dân đinh và huy động quân đội chống giặc Bắc thuộc lĩnh vực hành chính - xã hội và quân sự, quốc phòng, không phải lĩnh vực văn hóa, tư tưởng.",
-            "citation_quote": "Năm 1401, mùa hạ, tháng 4, Hán Thương sai làm sổ hộ tịch trong cả nước... Trước đây Quý Ly có lần nói với các quan: làm thế nào để có được 100 vạn quân để chống giặc Bắc?"
+            "citation_quote": "Năm 1401, mùa hạ, tháng 4, Hán Thương sai làm sổ hộ tịch trong cả nước... Trước đây Quý Ly có lần nói với các quan: làm thế nào để có được 100 vạn quân để chống giặc Bắc?",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -14771,7 +15297,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Nhà Hồ bắt buộc biên chép đầy đủ nhân khẩu từ 2 tuổi trở lên, lấy số dân hiện tại làm thực số, cấm ghi tên khống người lưu vong và đưa người Kinh trú ngụ ở các phiên trấn về nguyên quán, qua đó xóa bỏ tệ khai gian, ẩn lậu đinh tráng ở làng xã.",
             "explanation": "Đúng. Nhà Hồ bắt buộc biên chép đầy đủ nhân khẩu từ 2 tuổi trở lên, lấy số dân hiện tại làm thực số, cấm ghi tên khống người lưu vong và đưa người Kinh trú ngụ ở các phiên trấn về nguyên quán, qua đó xóa bỏ tệ khai gian, ẩn lậu đinh tráng ở làng xã.",
-            "citation_quote": "Biên hết vào sổ những nhân khẩu từ 2 tuổi trở lên và lấy sổ hiện tại làm thực số, không cho phép người lưu vong mà vẫn biên tên trong sổ."
+            "citation_quote": "Biên hết vào sổ những nhân khẩu từ 2 tuổi trở lên và lấy sổ hiện tại làm thực số, không cho phép người lưu vong mà vẫn biên tên trong sổ.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -14780,7 +15307,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Kế sách lập sổ hộ tịch do Hoàng Hối Khanh dâng lên trực tiếp nhằm giải quyết mục tiêu của Hồ Quý Ly là có được lực lượng quân đội đông đảo chống giặc Minh; nhờ kiểm soát chặt chẽ nhân khẩu, số dân đinh trong sổ tăng mạnh giúp nhà Hồ tuyển quân với quy mô lớn.",
             "explanation": "Đúng. Kế sách lập sổ hộ tịch do Hoàng Hối Khanh dâng lên trực tiếp nhằm giải quyết mục tiêu của Hồ Quý Ly là có được lực lượng quân đội đông đảo chống giặc Minh; nhờ kiểm soát chặt chẽ nhân khẩu, số dân đinh trong sổ tăng mạnh giúp nhà Hồ tuyển quân với quy mô lớn.",
-            "citation_quote": "Trước đây Quý Ly có lần nói với các quan: làm thế nào để có được 100 vạn quân để chống giặc Bắc? Đồng tri khu mật sứ Hoàng Hối Khanh dâng kế sách này."
+            "citation_quote": "Trước đây Quý Ly có lần nói với các quan: làm thế nào để có được 100 vạn quân để chống giặc Bắc? Đồng tri khu mật sứ Hoàng Hối Khanh dâng kế sách này.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -14789,7 +15317,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Lập sổ hộ tịch thống nhất cả nước giúp chính quyền trung ương quản lý dân cư, ngăn chặn tình trạng dân lưu tán, ổn định trật tự và điều tiết nghĩa vụ xã hội, đồng thời tạo nguồn nhân lực chủ lực phục vụ tuyển quân bảo vệ Tổ quốc trước nguy cơ xâm lược phương Bắc.",
             "explanation": "Đúng. Lập sổ hộ tịch thống nhất cả nước giúp chính quyền trung ương quản lý dân cư, ngăn chặn tình trạng dân lưu tán, ổn định trật tự và điều tiết nghĩa vụ xã hội, đồng thời tạo nguồn nhân lực chủ lực phục vụ tuyển quân bảo vệ Tổ quốc trước nguy cơ xâm lược phương Bắc.",
-            "citation_quote": "Hán Thương sai làm sổ hộ tịch trong cả nước... Yết thị cho các phiên trấn hễ có người Kinh nào trú ngụ thì đuổi về nguyên quán... làm thế nào để có được 100 vạn quân để chống giặc Bắc?"
+            "citation_quote": "Hán Thương sai làm sổ hộ tịch trong cả nước... Yết thị cho các phiên trấn hễ có người Kinh nào trú ngụ thì đuổi về nguyên quán... làm thế nào để có được 100 vạn quân để chống giặc Bắc?",
+            "key": "d"
           }
         ],
         "question_id": "ex_fede509f5d_q0042",
@@ -14825,7 +15354,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu liệt kê các biện pháp củng cố phòng thủ đất nước của Hồ Quý Ly và triều Hồ: xây dựng thành Tây Đô kiên cố có hào sâu và lũy tre gai (1397), đắp sửa đường giao thông chiến lược Tây Đô - Hóa Châu (1402), đóng cọc gỗ ở cửa biển và nơi xung yếu lập phòng tuyến dài hàng trăm km (1405).",
             "explanation": "Đúng. Đoạn tư liệu liệt kê các biện pháp củng cố phòng thủ đất nước của Hồ Quý Ly và triều Hồ: xây dựng thành Tây Đô kiên cố có hào sâu và lũy tre gai (1397), đắp sửa đường giao thông chiến lược Tây Đô - Hóa Châu (1402), đóng cọc gỗ ở cửa biển và nơi xung yếu lập phòng tuyến dài hàng trăm km (1405).",
-            "citation_quote": "Năm 1405, nhà Hồ cho quân đóng cọc gỗ lớn ở cửa biển và những nơi xung yếu trên sông để phòng giặc, xây dựng hệ thống phòng thủ dài hàng trăm ki – lô – mét"
+            "citation_quote": "Năm 1405, nhà Hồ cho quân đóng cọc gỗ lớn ở cửa biển và những nơi xung yếu trên sông để phòng giặc, xây dựng hệ thống phòng thủ dài hàng trăm ki – lô – mét",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -14834,7 +15364,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ lượng từ tuyệt đối 'mục đích duy nhất là bảo vệ quyền lợi vương triều Hồ'. Ngoài mục đích củng cố trung ương tập quyền của vương triều mới, việc xây thành Tây Đô, đắp đường sá và lập phòng tuyến còn nhằm phát triển giao thông và chuẩn bị thế trận quốc phòng bảo vệ độc lập dân tộc trước nguy cơ quân Minh xâm lược.",
             "explanation": "Sai ở cụm từ lượng từ tuyệt đối 'mục đích duy nhất là bảo vệ quyền lợi vương triều Hồ'. Ngoài mục đích củng cố trung ương tập quyền của vương triều mới, việc xây thành Tây Đô, đắp đường sá và lập phòng tuyến còn nhằm phát triển giao thông và chuẩn bị thế trận quốc phòng bảo vệ độc lập dân tộc trước nguy cơ quân Minh xâm lược.",
-            "citation_quote": "Năm 1402, nhà Hồ đắp sửa đường sá từ thành Tây Đô đến Hóa Châu... Năm 1405, nhà Hồ cho quân đóng cọc gỗ lớn ở cửa biển và những nơi xung yếu trên sông để phòng giặc"
+            "citation_quote": "Năm 1402, nhà Hồ đắp sửa đường sá từ thành Tây Đô đến Hóa Châu... Năm 1405, nhà Hồ cho quân đóng cọc gỗ lớn ở cửa biển và những nơi xung yếu trên sông để phòng giặc",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -14843,7 +15374,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai vì xuyên tạc mục đích của đoạn tư liệu. Đoạn trích trong SGK Lịch sử 11 trình bày khách quan các biện pháp xây dựng kinh đô, mạng lưới giao thông và hệ thống phòng thủ quốc gia của Hồ Quý Ly và triều Hồ từ năm 1397 đến năm 1405, không phải nhằm phê phán sự lộng quyền về quân đội.",
             "explanation": "Sai vì xuyên tạc mục đích của đoạn tư liệu. Đoạn trích trong SGK Lịch sử 11 trình bày khách quan các biện pháp xây dựng kinh đô, mạng lưới giao thông và hệ thống phòng thủ quốc gia của Hồ Quý Ly và triều Hồ từ năm 1397 đến năm 1405, không phải nhằm phê phán sự lộng quyền về quân đội.",
-            "citation_quote": "Năm 1397, Hồ Quý Ly cho xây thành Tây Đô... Năm 1405, nhà Hồ cho quân đóng cọc gỗ lớn ở cửa biển và những nơi xung yếu trên sông để phòng giặc"
+            "citation_quote": "Năm 1397, Hồ Quý Ly cho xây thành Tây Đô... Năm 1405, nhà Hồ cho quân đóng cọc gỗ lớn ở cửa biển và những nơi xung yếu trên sông để phòng giặc",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -14852,7 +15384,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Cuối thế kỉ XIV - đầu thế kỉ XV, nhà Minh ở phương Bắc ráo riết chuẩn bị xâm lược nước ta trong khi phía Nam có sự quấy nhiễu của Chiêm Thành; bối cảnh nguy cơ ngoại xâm cận kề đã thúc đẩy nhà Hồ khẩn trương xây dựng thành lũy, đường sá và hệ thống phòng tuyến cửa biển, sông lớn.",
             "explanation": "Đúng. Cuối thế kỉ XIV - đầu thế kỉ XV, nhà Minh ở phương Bắc ráo riết chuẩn bị xâm lược nước ta trong khi phía Nam có sự quấy nhiễu của Chiêm Thành; bối cảnh nguy cơ ngoại xâm cận kề đã thúc đẩy nhà Hồ khẩn trương xây dựng thành lũy, đường sá và hệ thống phòng tuyến cửa biển, sông lớn.",
-            "citation_quote": "nhà Hồ cho quân đóng cọc gỗ lớn ở cửa biển và những nơi xung yếu trên sông để phòng giặc, xây dựng hệ thống phòng thủ dài hàng trăm ki – lô – mét"
+            "citation_quote": "nhà Hồ cho quân đóng cọc gỗ lớn ở cửa biển và những nơi xung yếu trên sông để phòng giặc, xây dựng hệ thống phòng thủ dài hàng trăm ki – lô – mét",
+            "key": "d"
           }
         ],
         "question_id": "ex_fede509f5d_q0043",
@@ -16103,7 +16636,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Lời của vua Lê Nhân Tông phản ánh nỗi lo ngại sâu sắc trước tình trạng thiên tai liên tiếp ảnh hưởng đến mùa màng, kinh tế – đời sống dân lành và những tiêu cực trong bộ máy chính trị (bè cánh, tiến cử bất công, cậy thế công thần).",
             "explanation": "Đúng. Lời của vua Lê Nhân Tông phản ánh nỗi lo ngại sâu sắc trước tình trạng thiên tai liên tiếp ảnh hưởng đến mùa màng, kinh tế – đời sống dân lành và những tiêu cực trong bộ máy chính trị (bè cánh, tiến cử bất công, cậy thế công thần).",
-            "citation_quote": "Nay quan gia còn trẻ thơ mà thiên tai xảy ra luôn, trẫm (tức Lê Nhân Tông) rất lo sợ. Mối hại ngày nay có thể là do gây bè cánh, tiến cử không công bằng"
+            "citation_quote": "Nay quan gia còn trẻ thơ mà thiên tai xảy ra luôn, trẫm (tức Lê Nhân Tông) rất lo sợ. Mối hại ngày nay có thể là do gây bè cánh, tiến cử không công bằng",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -16112,7 +16646,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu dẫn lời vua Lê Nhân Tông chỉ rõ mối họa đầu tiên gây bất ổn trong triều chính là 'do gây bè cánh, tiến cử không công bằng' trong nội bộ quan lại.",
             "explanation": "Đúng. Tư liệu dẫn lời vua Lê Nhân Tông chỉ rõ mối họa đầu tiên gây bất ổn trong triều chính là 'do gây bè cánh, tiến cử không công bằng' trong nội bộ quan lại.",
-            "citation_quote": "Mối hại ngày nay có thể là do gây bè cánh, tiến cử không công bằng"
+            "citation_quote": "Mối hại ngày nay có thể là do gây bè cánh, tiến cử không công bằng",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -16121,7 +16656,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở mệnh đề gán ghép nhân – quả 'thiên tai xảy ra liên tiếp là do triều đình không quan tâm đến sản xuất nông nghiệp và đời sống nhân dân'. Thiên tai là hiện tượng tự nhiên khách quan; mặt khác, việc vua Lê Nhân Tông tự vấn đạo trị nước và lo lắng trước nạn gia nô làm hại dân lành chứng tỏ nhà vua có quan tâm tới đời sống nhân dân (theo quan niệm 'thiên nhân cảm ứng' Nho giáo xưa, vua tự kiểm điểm chính sự khi có thiên tai).",
             "explanation": "Sai ở mệnh đề gán ghép nhân – quả 'thiên tai xảy ra liên tiếp là do triều đình không quan tâm đến sản xuất nông nghiệp và đời sống nhân dân'. Thiên tai là hiện tượng tự nhiên khách quan; mặt khác, việc vua Lê Nhân Tông tự vấn đạo trị nước và lo lắng trước nạn gia nô làm hại dân lành chứng tỏ nhà vua có quan tâm tới đời sống nhân dân (theo quan niệm 'thiên nhân cảm ứng' Nho giáo xưa, vua tự kiểm điểm chính sự khi có thiên tai).",
-            "citation_quote": "Nay quan gia còn trẻ thơ mà thiên tai xảy ra luôn, trẫm (tức Lê Nhân Tông) rất lo sợ... có thể do để bọn gia nô làm hại dân lành"
+            "citation_quote": "Nay quan gia còn trẻ thơ mà thiên tai xảy ra luôn, trẫm (tức Lê Nhân Tông) rất lo sợ... có thể do để bọn gia nô làm hại dân lành",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -16130,7 +16666,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu phản ánh rõ tình trạng một bộ phận công thần cậy thế lộng quyền, cho vợ con chạy chọt quyền thế, dung túng gia nô ức hiếp dân lành và xin xỏ chạy tội.",
             "explanation": "Đúng. Tư liệu phản ánh rõ tình trạng một bộ phận công thần cậy thế lộng quyền, cho vợ con chạy chọt quyền thế, dung túng gia nô ức hiếp dân lành và xin xỏ chạy tội.",
-            "citation_quote": "có thể vì cậy thế công thần nơi tiềm để cho vợ con chạy chọt nhờ vả nơi quyền thế, có thể do để bọn gia nô làm hại dân lành, hay thậm thụt ở các nhà quyền thế để xin khỏi tội"
+            "citation_quote": "có thể vì cậy thế công thần nơi tiềm để cho vợ con chạy chọt nhờ vả nơi quyền thế, có thể do để bọn gia nô làm hại dân lành, hay thậm thụt ở các nhà quyền thế để xin khỏi tội",
+            "key": "d"
           }
         ],
         "question_id": "ex_694a907219_q0033",
@@ -16166,7 +16703,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'quân sự'. Đoạn trích chỉ cung cấp thông tin về cải cách bộ máy quan lại và quản lý hành chính trung ương (lĩnh vực chính trị – hành chính), hoàn toàn không đề cập biện pháp cải cách quân sự.",
             "explanation": "Sai ở cụm từ 'quân sự'. Đoạn trích chỉ cung cấp thông tin về cải cách bộ máy quan lại và quản lý hành chính trung ương (lĩnh vực chính trị – hành chính), hoàn toàn không đề cập biện pháp cải cách quân sự.",
-            "citation_quote": "Lê Thánh Tông đã bãi bỏ một số chức quan đại thần có công nhưng không có học thức, thay vào đó bằng các văn quan được tuyển chọn qua thi cử... Việc ông trực tiếp quản lí các bộ đã hạn chế sự cồng kềnh, quan liêu của bộ máy hành chính"
+            "citation_quote": "Lê Thánh Tông đã bãi bỏ một số chức quan đại thần có công nhưng không có học thức, thay vào đó bằng các văn quan được tuyển chọn qua thi cử... Việc ông trực tiếp quản lí các bộ đã hạn chế sự cồng kềnh, quan liêu của bộ máy hành chính",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -16175,7 +16713,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu ghi rõ vua Lê Thánh Tông đã bãi bỏ một số chức quan đại thần có công nhưng không có học thức, thay thế bằng đội ngũ văn quan có năng lực được tuyển chọn qua thi cử (khoa cử).",
             "explanation": "Đúng. Tư liệu ghi rõ vua Lê Thánh Tông đã bãi bỏ một số chức quan đại thần có công nhưng không có học thức, thay thế bằng đội ngũ văn quan có năng lực được tuyển chọn qua thi cử (khoa cử).",
-            "citation_quote": "Lê Thánh Tông đã bãi bỏ một số chức quan đại thần có công nhưng không có học thức, thay vào đó bằng các văn quan được tuyển chọn qua thi cử"
+            "citation_quote": "Lê Thánh Tông đã bãi bỏ một số chức quan đại thần có công nhưng không có học thức, thay vào đó bằng các văn quan được tuyển chọn qua thi cử",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -16184,7 +16723,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'trọng dụng đặc biệt đối với bộ phận công thần'. Trái lại, cải cách năm 1471 của Lê Thánh Tông hướng tới hạn chế nạn chia bè kéo cánh và sự thao túng quyền lực của các công thần, bãi bỏ những đại thần thiếu học thức để trọng dụng văn quan khoa cử.",
             "explanation": "Sai ở cụm từ 'trọng dụng đặc biệt đối với bộ phận công thần'. Trái lại, cải cách năm 1471 của Lê Thánh Tông hướng tới hạn chế nạn chia bè kéo cánh và sự thao túng quyền lực của các công thần, bãi bỏ những đại thần thiếu học thức để trọng dụng văn quan khoa cử.",
-            "citation_quote": "nhằm hạn chế chia bè, kéo cánh trong triều đình, hạn chế sự thao túng quyền lực của các công thần."
+            "citation_quote": "nhằm hạn chế chia bè, kéo cánh trong triều đình, hạn chế sự thao túng quyền lực của các công thần.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -16193,7 +16733,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Việc bãi bỏ chức quan đại thần trung gian, hạn chế thế lực công thần và nhà vua trực tiếp quản lý các bộ đã giúp tập trung cao độ quyền lực vào tay nhà vua, củng cố chế độ quân chủ chuyên chế trung ương tập quyền.",
             "explanation": "Đúng. Việc bãi bỏ chức quan đại thần trung gian, hạn chế thế lực công thần và nhà vua trực tiếp quản lý các bộ đã giúp tập trung cao độ quyền lực vào tay nhà vua, củng cố chế độ quân chủ chuyên chế trung ương tập quyền.",
-            "citation_quote": "Năm 1471, nhằm tăng cường sự kiểm soát chỉ đạo của vua đối với các triều thần... Việc ông trực tiếp quản lí các bộ đã hạn chế sự cồng kềnh, quan liêu của bộ máy hành chính"
+            "citation_quote": "Năm 1471, nhằm tăng cường sự kiểm soát chỉ đạo của vua đối với các triều thần... Việc ông trực tiếp quản lí các bộ đã hạn chế sự cồng kềnh, quan liêu của bộ máy hành chính",
+            "key": "d"
           }
         ],
         "question_id": "ex_694a907219_q0034",
@@ -16229,7 +16770,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Chế độ quân điền ban hành năm 1477 quy định về quyền sở hữu, quản lý và phân chia ruộng đất công làng xã — đây là biện pháp cải cách tiêu biểu của vua Lê Thánh Tông trên lĩnh vực kinh tế (nông nghiệp).",
             "explanation": "Đúng. Chế độ quân điền ban hành năm 1477 quy định về quyền sở hữu, quản lý và phân chia ruộng đất công làng xã — đây là biện pháp cải cách tiêu biểu của vua Lê Thánh Tông trên lĩnh vực kinh tế (nông nghiệp).",
-            "citation_quote": "Năm 1477, Lê Thánh Tông ban hành chế độ quân điền, chia ruộng đất công làng xã cho người dân"
+            "citation_quote": "Năm 1477, Lê Thánh Tông ban hành chế độ quân điền, chia ruộng đất công làng xã cho người dân",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -16238,7 +16780,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Theo tư liệu, chế độ quân điền chia ruộng đất công làng xã cho các tầng lớp từ quan tam phẩm trở xuống đến binh lính, dân đinh, cư dân thôn xã và cấm mua bán chuyển nhượng ruộng công, đảm bảo cho nông dân có tư liệu sản xuất để cày cấy.",
             "explanation": "Đúng. Theo tư liệu, chế độ quân điền chia ruộng đất công làng xã cho các tầng lớp từ quan tam phẩm trở xuống đến binh lính, dân đinh, cư dân thôn xã và cấm mua bán chuyển nhượng ruộng công, đảm bảo cho nông dân có tư liệu sản xuất để cày cấy.",
-            "citation_quote": "Năm 1477, Lê Thánh Tông ban hành chế độ quân điền, chia ruộng đất công làng xã cho người dân, từ quan tam phẩm trở xuống đến binh lính, dân đinh, cư dân trong thôn xã theo tỉ lệ."
+            "citation_quote": "Năm 1477, Lê Thánh Tông ban hành chế độ quân điền, chia ruộng đất công làng xã cho người dân, từ quan tam phẩm trở xuống đến binh lính, dân đinh, cư dân trong thôn xã theo tỉ lệ.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -16247,7 +16790,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu chỉ rõ quyền chi phối tối cao đối với ruộng đất công thuộc về nhà vua ('Vua trở thành người chủ lớn nhất trong cả nước'), nông dân trở thành tá điền nộp tô thuế cho nhà nước và làng xã trở thành đơn vị quản lý ruộng đất cho triều đình trung ương.",
             "explanation": "Đúng. Tư liệu chỉ rõ quyền chi phối tối cao đối với ruộng đất công thuộc về nhà vua ('Vua trở thành người chủ lớn nhất trong cả nước'), nông dân trở thành tá điền nộp tô thuế cho nhà nước và làng xã trở thành đơn vị quản lý ruộng đất cho triều đình trung ương.",
-            "citation_quote": "Vua trở thành người chủ lớn nhất trong cả nước và nông dân làng xã trở thành tá điền của nhà nước, làng xã quản lí ruộng đất cho nhà nước trung ương và nhà vua"
+            "citation_quote": "Vua trở thành người chủ lớn nhất trong cả nước và nông dân làng xã trở thành tá điền của nhà nước, làng xã quản lí ruộng đất cho nhà nước trung ương và nhà vua",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -16256,7 +16800,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở nhận định 'gây ra nhiều hệ quả tiêu cực hơn là tích cực'. Trong bối cảnh thế kỉ XV, chính sách quân điền có tác dụng tích cực to lớn và chủ đạo: bảo vệ ruộng đất công làng xã khỏi nạn kiêm tính, đảm bảo đời sống nông dân, thúc đẩy nông nghiệp Đại Việt phát triển hưng thịnh và củng cố nguồn thu tài chính vững chắc cho nhà nước Lê sơ.",
             "explanation": "Sai ở nhận định 'gây ra nhiều hệ quả tiêu cực hơn là tích cực'. Trong bối cảnh thế kỉ XV, chính sách quân điền có tác dụng tích cực to lớn và chủ đạo: bảo vệ ruộng đất công làng xã khỏi nạn kiêm tính, đảm bảo đời sống nông dân, thúc đẩy nông nghiệp Đại Việt phát triển hưng thịnh và củng cố nguồn thu tài chính vững chắc cho nhà nước Lê sơ.",
-            "citation_quote": "Với chế độ quân điền, người dân đều được cấp cho ruộng đất công để cày cấy... Việc canh nông được khuyến khích."
+            "citation_quote": "Với chế độ quân điền, người dân đều được cấp cho ruộng đất công để cày cấy... Việc canh nông được khuyến khích.",
+            "key": "d"
           }
         ],
         "question_id": "ex_694a907219_q0035",
@@ -16292,7 +16837,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Lời dụ của vua Lê Thánh Tông mô tả toàn diện cấu trúc tổ chức, chức năng của các cơ quan ở trung ương ('Ở trong') và địa phương ('Bên ngoài'), phản ánh nội dung cải cách bộ máy chính quyền trên lĩnh vực chính trị – hành chính.",
             "explanation": "Đúng. Lời dụ của vua Lê Thánh Tông mô tả toàn diện cấu trúc tổ chức, chức năng của các cơ quan ở trung ương ('Ở trong') và địa phương ('Bên ngoài'), phản ánh nội dung cải cách bộ máy chính quyền trên lĩnh vực chính trị – hành chính.",
-            "citation_quote": "Ở trong, quân vệ đông đúc thì năm phủ chia nhau nắm giữ, việc công bề bộn thì sáu bộ bàn nhau mà làm... Bên ngoài thì mười ba thừa ty cùng tổng binh coi giữ địa phương"
+            "citation_quote": "Ở trong, quân vệ đông đúc thì năm phủ chia nhau nắm giữ, việc công bề bộn thì sáu bộ bàn nhau mà làm... Bên ngoài thì mười ba thừa ty cùng tổng binh coi giữ địa phương",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -16301,7 +16847,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'thừa ty'. Trong lời dụ, 'mười ba thừa ty' được xếp ở 'Bên ngoài' (cùng với Tổng binh coi giữ địa phương tại 13 đạo thừa tuyên), tức là cơ quan cấp địa phương chứ không phải cơ quan trung ương.",
             "explanation": "Sai ở cụm từ 'thừa ty'. Trong lời dụ, 'mười ba thừa ty' được xếp ở 'Bên ngoài' (cùng với Tổng binh coi giữ địa phương tại 13 đạo thừa tuyên), tức là cơ quan cấp địa phương chứ không phải cơ quan trung ương.",
-            "citation_quote": "Bên ngoài thì mười ba thừa ty cùng tổng binh coi giữ địa phương"
+            "citation_quote": "Bên ngoài thì mười ba thừa ty cùng tổng binh coi giữ địa phương",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -16310,7 +16857,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Lời dụ nêu trực tiếp chức danh 'tổng binh' (quan võ phụ trách quân sự ở địa phương cùng với mười ba thừa ty coi giữ các đạo).",
             "explanation": "Đúng. Lời dụ nêu trực tiếp chức danh 'tổng binh' (quan võ phụ trách quân sự ở địa phương cùng với mười ba thừa ty coi giữ các đạo).",
-            "citation_quote": "Bên ngoài thì mười ba thừa ty cùng tổng binh coi giữ địa phương"
+            "citation_quote": "Bên ngoài thì mười ba thừa ty cùng tổng binh coi giữ địa phương",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -16319,7 +16867,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'dân chủ, độc lập, tránh ràng buộc nhau'. Trái ngược hoàn toàn với mệnh đề, câu cuối lời dụ khẳng định nguyên tắc cốt lõi của bộ máy quân chủ chuyên chế thời Lê Thánh Tông là 'Tất cả đều liên quan với nhau, ràng buộc lẫn nhau' nhằm kiểm soát chéo, ngăn chặn sự lộng quyền và tập trung quyền lực tối cao về tay nhà vua.",
             "explanation": "Sai ở cụm từ 'dân chủ, độc lập, tránh ràng buộc nhau'. Trái ngược hoàn toàn với mệnh đề, câu cuối lời dụ khẳng định nguyên tắc cốt lõi của bộ máy quân chủ chuyên chế thời Lê Thánh Tông là 'Tất cả đều liên quan với nhau, ràng buộc lẫn nhau' nhằm kiểm soát chéo, ngăn chặn sự lộng quyền và tập trung quyền lực tối cao về tay nhà vua.",
-            "citation_quote": "Tất cả đều liên quan với nhau, ràng buộc lẫn nhau…"
+            "citation_quote": "Tất cả đều liên quan với nhau, ràng buộc lẫn nhau…",
+            "key": "d"
           }
         ],
         "question_id": "ex_694a907219_q0036",
@@ -16355,7 +16904,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu và chuẩn kiến thức 3 bộ SGK Lịch sử 11 khẳng định cuộc cải cách của vua Lê Thánh Tông diễn ra toàn diện trên nhiều lĩnh vực, trong đó cải cách hành chính là trọng tâm và đạt thành tựu lớn nhất.",
             "explanation": "Đúng. Tư liệu và chuẩn kiến thức 3 bộ SGK Lịch sử 11 khẳng định cuộc cải cách của vua Lê Thánh Tông diễn ra toàn diện trên nhiều lĩnh vực, trong đó cải cách hành chính là trọng tâm và đạt thành tựu lớn nhất.",
-            "citation_quote": "Cuộc cải cách của vua Lê Thánh Tông ở thế kỉ XV diễn ra trên nhiều lĩnh vực, trong đó lĩnh vực hành chính là một trong những thành tựu lớn."
+            "citation_quote": "Cuộc cải cách của vua Lê Thánh Tông ở thế kỉ XV diễn ra trên nhiều lĩnh vực, trong đó lĩnh vực hành chính là một trong những thành tựu lớn.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -16364,7 +16914,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu nêu nguyên văn: 'Đây là bộ bản đồ địa lý và hành chính đầu tiên ở Việt Nam được nhà nước phong kiến trực tiếp chỉ đạo thực hiện vẽ trên giấy một cách hoàn chỉnh và khoa học'.",
             "explanation": "Đúng. Tư liệu nêu nguyên văn: 'Đây là bộ bản đồ địa lý và hành chính đầu tiên ở Việt Nam được nhà nước phong kiến trực tiếp chỉ đạo thực hiện vẽ trên giấy một cách hoàn chỉnh và khoa học'.",
-            "citation_quote": "Đây là bộ bản đồ địa lý và hành chính đầu tiên ở Việt Nam được nhà nước phong kiến trực tiếp chỉ đạo thực hiện vẽ trên giấy một cách hoàn chỉnh và khoa học."
+            "citation_quote": "Đây là bộ bản đồ địa lý và hành chính đầu tiên ở Việt Nam được nhà nước phong kiến trực tiếp chỉ đạo thực hiện vẽ trên giấy một cách hoàn chỉnh và khoa học.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -16373,7 +16924,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ phủ định 'không phải là thành tựu... trên lĩnh vực hành chính'. Ngay trong câu mở đầu và câu kết của đoạn tư liệu SGK Lịch sử 11 (bộ Chân trời sáng tạo, tr. 71) đều khẳng định rõ Bộ bản đồ Hồng Đức là bộ bản đồ địa lý và hành chính phản ánh kết quả to lớn của cuộc cải cách hành chính do vua Lê Thánh Tông tiến hành.",
             "explanation": "Sai ở cụm từ phủ định 'không phải là thành tựu... trên lĩnh vực hành chính'. Ngay trong câu mở đầu và câu kết của đoạn tư liệu SGK Lịch sử 11 (bộ Chân trời sáng tạo, tr. 71) đều khẳng định rõ Bộ bản đồ Hồng Đức là bộ bản đồ địa lý và hành chính phản ánh kết quả to lớn của cuộc cải cách hành chính do vua Lê Thánh Tông tiến hành.",
-            "citation_quote": "Sự ra đời của bộ bản đồ cũng đồng thời phản ánh kết quả to lớn của cuộc cải cách hành chính được vua Lê Thánh Tông tiến hành thời ấy"
+            "citation_quote": "Sự ra đời của bộ bản đồ cũng đồng thời phản ánh kết quả to lớn của cuộc cải cách hành chính được vua Lê Thánh Tông tiến hành thời ấy",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -16382,7 +16934,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Dù bản vẽ gốc thế kỉ XV đã thất lạc, nhưng thông qua các bản sao và tư liệu của Bộ bản đồ Hồng Đức còn lưu lại đến ngày nay, đây vẫn là nguồn tư liệu lịch sử quý giá giúp giới sử học nghiên cứu về cương vực, lãnh thổ và địa giới hành chính Đại Việt thế kỉ XV.",
             "explanation": "Đúng. Dù bản vẽ gốc thế kỉ XV đã thất lạc, nhưng thông qua các bản sao và tư liệu của Bộ bản đồ Hồng Đức còn lưu lại đến ngày nay, đây vẫn là nguồn tư liệu lịch sử quý giá giúp giới sử học nghiên cứu về cương vực, lãnh thổ và địa giới hành chính Đại Việt thế kỉ XV.",
-            "citation_quote": "Dù bộ bản đồ gốc đã bị thất lạc, song qua những tư liệu còn lưu lại đến ngày nay giúp ta phần nào hiểu được cương vực, địa giới Đại Việt thế kỉ XV."
+            "citation_quote": "Dù bộ bản đồ gốc đã bị thất lạc, song qua những tư liệu còn lưu lại đến ngày nay giúp ta phần nào hiểu được cương vực, địa giới Đại Việt thế kỉ XV.",
+            "key": "d"
           }
         ],
         "question_id": "ex_694a907219_q0037",
@@ -16418,7 +16971,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Bộ Quốc triều hình luật (Luật Hồng Đức) hoàn chỉnh và ban hành năm 1483 dưới triều vua Lê Thánh Tông là bộ luật thành văn hoàn chỉnh, tiêu biểu nhất của nhà nước phong kiến Đại Việt.",
             "explanation": "Đúng. Bộ Quốc triều hình luật (Luật Hồng Đức) hoàn chỉnh và ban hành năm 1483 dưới triều vua Lê Thánh Tông là bộ luật thành văn hoàn chỉnh, tiêu biểu nhất của nhà nước phong kiến Đại Việt.",
-            "citation_quote": "Pháp luật: Ban hành bộ Quốc triều hình luật (Luật Hồng Đức, 1483) gồm 722 điều, mang đậm tính dân tộc và nhân đạo tiến bộ."
+            "citation_quote": "Pháp luật: Ban hành bộ Quốc triều hình luật (Luật Hồng Đức, 1483) gồm 722 điều, mang đậm tính dân tộc và nhân đạo tiến bộ.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -16427,7 +16981,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Điều 322 cho phép người con gái chủ động kêu quan hủy hôn ước (trả lại đồ lễ) khi người con trai bị ác tật, phạm tội hoặc phá tán gia sản, đồng thời không bắt người con gái trả lại đồ lễ nếu bản thân không may bị ác tật — thể hiện tinh thần nhân đạo, bảo vệ quyền lợi phụ nữ.",
             "explanation": "Đúng. Điều 322 cho phép người con gái chủ động kêu quan hủy hôn ước (trả lại đồ lễ) khi người con trai bị ác tật, phạm tội hoặc phá tán gia sản, đồng thời không bắt người con gái trả lại đồ lễ nếu bản thân không may bị ác tật — thể hiện tinh thần nhân đạo, bảo vệ quyền lợi phụ nữ.",
-            "citation_quote": "Con gái hứa gả chồng mà chưa thành hôn nếu người con trai bị ác tật hay phạm tội hoặc phá tán gia sản thì cho phép người con gái kêu quan mà trả lại đồ lễ."
+            "citation_quote": "Con gái hứa gả chồng mà chưa thành hôn nếu người con trai bị ác tật hay phạm tội hoặc phá tán gia sản thì cho phép người con gái kêu quan mà trả lại đồ lễ.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -16436,7 +16991,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'vi phạm trên lĩnh vực chính trị'. Điều 596 quy định xử phạt kẻ 'phá trộm đê làm thiệt hại nhà cửa, lúa má của dân' — đây là quy định pháp luật bảo vệ hệ thống đê điều, sản xuất nông nghiệp và tài sản dân sinh (lĩnh vực kinh tế – nông nghiệp và trật tự xã hội), không phải tội phạm chính trị.",
             "explanation": "Sai ở cụm từ 'vi phạm trên lĩnh vực chính trị'. Điều 596 quy định xử phạt kẻ 'phá trộm đê làm thiệt hại nhà cửa, lúa má của dân' — đây là quy định pháp luật bảo vệ hệ thống đê điều, sản xuất nông nghiệp và tài sản dân sinh (lĩnh vực kinh tế – nông nghiệp và trật tự xã hội), không phải tội phạm chính trị.",
-            "citation_quote": "Phá trộm đê làm thiệt hại nhà cửa, lúa má của dân thì xử tội đồ hay tội lưu và bắt đền thiệt hại (Điều 596)."
+            "citation_quote": "Phá trộm đê làm thiệt hại nhà cửa, lúa má của dân thì xử tội đồ hay tội lưu và bắt đền thiệt hại (Điều 596).",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -16445,7 +17001,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Việc trừng trị nghiêm khắc hành vi phá đê và buộc bồi thường thiệt hại nhà cửa, mùa màng cho thấy bộ Quốc triều hình luật chú trọng bảo vệ sản xuất nông nghiệp và quyền lợi thiết thực của người nông dân.",
             "explanation": "Đúng. Việc trừng trị nghiêm khắc hành vi phá đê và buộc bồi thường thiệt hại nhà cửa, mùa màng cho thấy bộ Quốc triều hình luật chú trọng bảo vệ sản xuất nông nghiệp và quyền lợi thiết thực của người nông dân.",
-            "citation_quote": "Phá trộm đê làm thiệt hại nhà cửa, lúa má của dân thì xử tội đồ hay tội lưu và bắt đền thiệt hại (Điều 596)."
+            "citation_quote": "Phá trộm đê làm thiệt hại nhà cửa, lúa má của dân thì xử tội đồ hay tội lưu và bắt đền thiệt hại (Điều 596).",
+            "key": "d"
           }
         ],
         "question_id": "ex_694a907219_q0038",
@@ -16481,7 +17038,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'trên lĩnh vực chính trị, hành chính'. Chính sách lộc điền, quân điền, thuế khóa và khuyến nông được ban hành năm 1477 thuộc lĩnh vực kinh tế (nông nghiệp), không phải lĩnh vực chính trị, hành chính.",
             "explanation": "Sai ở cụm từ 'trên lĩnh vực chính trị, hành chính'. Chính sách lộc điền, quân điền, thuế khóa và khuyến nông được ban hành năm 1477 thuộc lĩnh vực kinh tế (nông nghiệp), không phải lĩnh vực chính trị, hành chính.",
-            "citation_quote": "Năm 1477, vua Lê Thánh Tông ban hành chính sách lộc điền và quân điền. Với chế độ quân điền, người dân đều được cấp cho ruộng đất công để cày cấy."
+            "citation_quote": "Năm 1477, vua Lê Thánh Tông ban hành chính sách lộc điền và quân điền. Với chế độ quân điền, người dân đều được cấp cho ruộng đất công để cày cấy.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -16490,7 +17048,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do đánh tráo khái niệm 'chế độ lộc điền' thay cho 'chế độ quân điền'. Chế độ lộc điền là ruộng đất nhà nước ban cấp cho quý tộc, quan lại cao cấp (từ tứ phẩm trở lên); còn người dân làng xã được cấp ruộng đất công để cày cấy và thực hiện nghĩa vụ nộp thuế với Nhà nước là theo chế độ quân điền.",
             "explanation": "Sai do đánh tráo khái niệm 'chế độ lộc điền' thay cho 'chế độ quân điền'. Chế độ lộc điền là ruộng đất nhà nước ban cấp cho quý tộc, quan lại cao cấp (từ tứ phẩm trở lên); còn người dân làng xã được cấp ruộng đất công để cày cấy và thực hiện nghĩa vụ nộp thuế với Nhà nước là theo chế độ quân điền.",
-            "citation_quote": "Với chế độ quân điền, người dân đều được cấp cho ruộng đất công để cày cấy. Thể lệ thuế khóa (thuế đinh, thuế ruộng, thuế đất bãi trồng dâu) được nhà nước quy định theo hạng."
+            "citation_quote": "Với chế độ quân điền, người dân đều được cấp cho ruộng đất công để cày cấy. Thể lệ thuế khóa (thuế đinh, thuế ruộng, thuế đất bãi trồng dâu) được nhà nước quy định theo hạng.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -16499,7 +17058,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu ghi rõ Nhà nước đặt Hà đê quan và Khuyến nông quan để quản lý việc đê điều, nông nghiệp; đặt Đồn điền quan để khuyến khích khẩn hoang, mở rộng diện tích canh tác.",
             "explanation": "Đúng. Tư liệu ghi rõ Nhà nước đặt Hà đê quan và Khuyến nông quan để quản lý việc đê điều, nông nghiệp; đặt Đồn điền quan để khuyến khích khẩn hoang, mở rộng diện tích canh tác.",
-            "citation_quote": "Nhà nước đặt Hà đê quan và Khuyến nông quan để quản lý việc đê điều, nông nghiệp; đặt Đồn điền quan để khuyến khích việc khẩn hoang, mở rộng diện tích"
+            "citation_quote": "Nhà nước đặt Hà đê quan và Khuyến nông quan để quản lý việc đê điều, nông nghiệp; đặt Đồn điền quan để khuyến khích việc khẩn hoang, mở rộng diện tích",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -16508,7 +17068,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định thể lệ thuế khóa (thuế đinh, thuế ruộng, thuế đất bãi trồng dâu) được nhà nước quy định theo từng hạng chứ không thu cào bằng, đảm bảo sự hợp lý và khuyến khích sản xuất.",
             "explanation": "Đúng. Tư liệu khẳng định thể lệ thuế khóa (thuế đinh, thuế ruộng, thuế đất bãi trồng dâu) được nhà nước quy định theo từng hạng chứ không thu cào bằng, đảm bảo sự hợp lý và khuyến khích sản xuất.",
-            "citation_quote": "Thể lệ thuế khóa (thuế đinh, thuế ruộng, thuế đất bãi trồng dâu) được nhà nước quy định theo hạng."
+            "citation_quote": "Thể lệ thuế khóa (thuế đinh, thuế ruộng, thuế đất bãi trồng dâu) được nhà nước quy định theo hạng.",
+            "key": "d"
           }
         ],
         "question_id": "ex_694a907219_q0039",
@@ -16544,7 +17105,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'quân đội, luật pháp'. Đoạn tư liệu chỉ đề cập đến cải cách tổ chức bộ máy chính quyền trung ương (bãi bỏ chức quan đại thần trung gian, tập trung công việc về Lục bộ và đặt Lục khoa giám sát) — tức thuộc lĩnh vực chính trị – hành chính, không đề cập quân đội và luật pháp.",
             "explanation": "Sai ở cụm từ 'quân đội, luật pháp'. Đoạn tư liệu chỉ đề cập đến cải cách tổ chức bộ máy chính quyền trung ương (bãi bỏ chức quan đại thần trung gian, tập trung công việc về Lục bộ và đặt Lục khoa giám sát) — tức thuộc lĩnh vực chính trị – hành chính, không đề cập quân đội và luật pháp.",
-            "citation_quote": "Trong công cuộc cải cách bộ máy chính quyền, vua Lê Thánh Tông đã bãi bỏ nhiều cơ quan, chức quan có nhiều quyền lực... Mọi công việc trong triều đình tập trung về Lục bộ."
+            "citation_quote": "Trong công cuộc cải cách bộ máy chính quyền, vua Lê Thánh Tông đã bãi bỏ nhiều cơ quan, chức quan có nhiều quyền lực... Mọi công việc trong triều đình tập trung về Lục bộ.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -16553,7 +17115,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Vua Lê Thánh Tông bãi bỏ các chức quan trung gian nhiều quyền lực (như Tể tướng, Đại hành khiển), tập trung mọi công việc triều đình về Lục bộ do nhà vua trực tiếp điều hành và chịu trách nhiệm trực tiếp trước nhà vua.",
             "explanation": "Đúng. Vua Lê Thánh Tông bãi bỏ các chức quan trung gian nhiều quyền lực (như Tể tướng, Đại hành khiển), tập trung mọi công việc triều đình về Lục bộ do nhà vua trực tiếp điều hành và chịu trách nhiệm trực tiếp trước nhà vua.",
-            "citation_quote": "Mọi công việc trong triều đình tập trung về Lục bộ. Lục bộ trở thành sáu cơ quan chức năng cao cấp chủ chốt trong bộ máy triều đình, do nhà vua trực tiếp điều hành, chịu trách nhiệm trước nhà vua."
+            "citation_quote": "Mọi công việc trong triều đình tập trung về Lục bộ. Lục bộ trở thành sáu cơ quan chức năng cao cấp chủ chốt trong bộ máy triều đình, do nhà vua trực tiếp điều hành, chịu trách nhiệm trước nhà vua.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -16562,7 +17125,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định Lục bộ đồng thời chịu sự giám sát của Lục khoa tương ứng (Lại, Hộ, Lễ, Binh, Hình, Công khoa), tạo cơ chế kiểm tra, giám sát chặt chẽ nhằm ngăn ngừa sự chuyên quyền, lạm quyền của Lục bộ.",
             "explanation": "Đúng. Tư liệu khẳng định Lục bộ đồng thời chịu sự giám sát của Lục khoa tương ứng (Lại, Hộ, Lễ, Binh, Hình, Công khoa), tạo cơ chế kiểm tra, giám sát chặt chẽ nhằm ngăn ngừa sự chuyên quyền, lạm quyền của Lục bộ.",
-            "citation_quote": "Lục bộ cũng đồng thời chịu sự giám sát của Lục khoa tương ứng."
+            "citation_quote": "Lục bộ cũng đồng thời chịu sự giám sát của Lục khoa tương ứng.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -16571,7 +17135,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu nêu trực tiếp việc vua Lê Thánh Tông bãi bỏ nhiều cơ quan, chức quan có nhiều quyền lực khiến 'Vị trí và vai trò của các chức quan đại thần suy giảm so với trước'.",
             "explanation": "Đúng. Tư liệu nêu trực tiếp việc vua Lê Thánh Tông bãi bỏ nhiều cơ quan, chức quan có nhiều quyền lực khiến 'Vị trí và vai trò của các chức quan đại thần suy giảm so với trước'.",
-            "citation_quote": "Vị trí và vai trò của các chức quan đại thần suy giảm so với trước."
+            "citation_quote": "Vị trí và vai trò của các chức quan đại thần suy giảm so với trước.",
+            "key": "d"
           }
         ],
         "question_id": "ex_694a907219_q0040",
@@ -17829,7 +18394,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Nội các được vua Minh Mạng thành lập năm 1829 ('là một cơ yếu'), trở thành một trong những cơ quan trung ương chủ chốt bên cạnh Cơ mật viện, Lục bộ và Đô sát viện dưới triều Nguyễn.",
             "explanation": "Đúng. Nội các được vua Minh Mạng thành lập năm 1829 ('là một cơ yếu'), trở thành một trong những cơ quan trung ương chủ chốt bên cạnh Cơ mật viện, Lục bộ và Đô sát viện dưới triều Nguyễn.",
-            "citation_quote": "Nội các là một cơ yếu, phải đặc cách chọn lấy những bề tôi chầu hầu tùy tùng ở bên nhà vua"
+            "citation_quote": "Nội các là một cơ yếu, phải đặc cách chọn lấy những bề tôi chầu hầu tùy tùng ở bên nhà vua",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -17838,7 +18404,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở lượng từ tuyệt đối 'Toàn bộ... đều lấy từ... Lục bộ'. Theo lời dụ của Minh Mạng, người sung vào Nội các được lấy từ hàng quan Tam, Tứ phẩm trong các bộ và các viện, còn các thuộc viên thì lấy người có chức hàm trong Viện Hàn lâm sung vào.",
             "explanation": "Sai ở lượng từ tuyệt đối 'Toàn bộ... đều lấy từ... Lục bộ'. Theo lời dụ của Minh Mạng, người sung vào Nội các được lấy từ hàng quan Tam, Tứ phẩm trong các bộ và các viện, còn các thuộc viên thì lấy người có chức hàm trong Viện Hàn lâm sung vào.",
-            "citation_quote": "Những người sung vào chức đó thì lấy ở hàng quan Tam, Tứ phẩm trong các bộ, các viện, còn các thuộc viên thì lấy những người có chức hàm trong Viện hàn lâm sung vào"
+            "citation_quote": "Những người sung vào chức đó thì lấy ở hàng quan Tam, Tứ phẩm trong các bộ, các viện, còn các thuộc viên thì lấy những người có chức hàm trong Viện hàn lâm sung vào",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -17847,7 +18414,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu quy định rõ mọi việc liên quan đến sắc, chiếu, sớ tấu, sách vở, ghi chép, xem xét giấy tờ đều thuộc chức trách chuyên môn của tòa Nội các giúp việc cho nhà vua.",
             "explanation": "Đúng. Tư liệu quy định rõ mọi việc liên quan đến sắc, chiếu, sớ tấu, sách vở, ghi chép, xem xét giấy tờ đều thuộc chức trách chuyên môn của tòa Nội các giúp việc cho nhà vua.",
-            "citation_quote": "Phàm những sắc, chiếu, sớ tấu, sách vở, ghi chép, hoặc xem xét giấy tờ, đều thuộc tòa Nội các cả"
+            "citation_quote": "Phàm những sắc, chiếu, sớ tấu, sách vở, ghi chép, hoặc xem xét giấy tờ, đều thuộc tòa Nội các cả",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -17856,7 +18424,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở vế 'đồng thời chịu sự giám sát của Lục bộ và các cơ quan chuyên môn khác'. Tuy các bậc phẩm hàm đặt ở dưới Lục bộ, Nội các là cơ quan văn phòng thân cận hoạt động độc lập với Lục bộ, chịu trách nhiệm trực tiếp trước nhà vua; cơ quan chuyên giám sát trăm quan ở trung ương thời Minh Mạng là Đô sát viện và Lục khoa chứ không phải Lục bộ.",
             "explanation": "Sai ở vế 'đồng thời chịu sự giám sát của Lục bộ và các cơ quan chuyên môn khác'. Tuy các bậc phẩm hàm đặt ở dưới Lục bộ, Nội các là cơ quan văn phòng thân cận hoạt động độc lập với Lục bộ, chịu trách nhiệm trực tiếp trước nhà vua; cơ quan chuyên giám sát trăm quan ở trung ương thời Minh Mạng là Đô sát viện và Lục khoa chứ không phải Lục bộ.",
-            "citation_quote": "phải đặc cách chọn lấy những bề tôi chầu hầu tùy tùng ở bên nhà vua khiến cho ra vào gần gụi đề phòng khi cần hỏi han... các bậc thì ở dưới Lục bộ."
+            "citation_quote": "phải đặc cách chọn lấy những bề tôi chầu hầu tùy tùng ở bên nhà vua khiến cho ra vào gần gụi đề phòng khi cần hỏi han... các bậc thì ở dưới Lục bộ.",
+            "key": "d"
           }
         ],
         "question_id": "ex_07d6e3a95b_q0032",
@@ -17892,7 +18461,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'phản ánh sự bất cập, hạn chế'. Đoạn tư liệu tập trung làm nổi bật điểm tích cực, tiến bộ và sự nghiêm minh trong hoạt động xét xử hình án dưới thời vua Minh Mạng (giải oan cho dân, hạn chế sự chuyên quyền của quan lại địa phương), chứ không phản ánh sự bất cập hay hạn chế.",
             "explanation": "Sai ở cụm từ 'phản ánh sự bất cập, hạn chế'. Đoạn tư liệu tập trung làm nổi bật điểm tích cực, tiến bộ và sự nghiêm minh trong hoạt động xét xử hình án dưới thời vua Minh Mạng (giải oan cho dân, hạn chế sự chuyên quyền của quan lại địa phương), chứ không phản ánh sự bất cập hay hạn chế.",
-            "citation_quote": "thể hiện được sự nghiêm minh của pháp luật thời bấy giờ."
+            "citation_quote": "thể hiện được sự nghiêm minh của pháp luật thời bấy giờ.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -17901,7 +18471,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Ngay câu mở đầu đoạn tư liệu xác nhận từ năm 1832, Tam pháp ty được hợp thành từ đại diện của ba cơ quan tư pháp - giám sát trung ương là Đô sát viện, bộ Hình và Đại lý tự.",
             "explanation": "Đúng. Ngay câu mở đầu đoạn tư liệu xác nhận từ năm 1832, Tam pháp ty được hợp thành từ đại diện của ba cơ quan tư pháp - giám sát trung ương là Đô sát viện, bộ Hình và Đại lý tự.",
-            "citation_quote": "Từ năm 1832, đại diện của Đô sát viện, bộ Hình và Đại lý tự tạo thành Tam pháp ty"
+            "citation_quote": "Từ năm 1832, đại diện của Đô sát viện, bộ Hình và Đại lý tự tạo thành Tam pháp ty",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -17910,7 +18481,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định trống Đăng Văn tạo điều kiện cho dân chúng thể hiện tiếng nói khi bị kết án oan, đồng thời góp phần hạn chế sự chuyên quyền, độc đoán và thói ức hiếp dân chúng của một số quan lại địa phương.",
             "explanation": "Đúng. Tư liệu khẳng định trống Đăng Văn tạo điều kiện cho dân chúng thể hiện tiếng nói khi bị kết án oan, đồng thời góp phần hạn chế sự chuyên quyền, độc đoán và thói ức hiếp dân chúng của một số quan lại địa phương.",
-            "citation_quote": "sự tồn tại của trống Đăng Văn đã phần nào hạn chế sự chuyên quyền, độc đoán và thói ức hiếp dân chúng của một số quan lại địa phương"
+            "citation_quote": "sự tồn tại của trống Đăng Văn đã phần nào hạn chế sự chuyên quyền, độc đoán và thói ức hiếp dân chúng của một số quan lại địa phương",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -17919,7 +18491,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Theo tư liệu, Tam pháp ty chuyên nhận đơn của người kêu oan, tố cáo và thẩm tra xét xử định kì vào các ngày cố định là ngày 6, 16, 26 âm lịch hằng tháng.",
             "explanation": "Đúng. Theo tư liệu, Tam pháp ty chuyên nhận đơn của người kêu oan, tố cáo và thẩm tra xét xử định kì vào các ngày cố định là ngày 6, 16, 26 âm lịch hằng tháng.",
-            "citation_quote": "cơ quan chuyên nhận đơn của những người kêu oan, tố cáo, đồng thời thẩm tra, xét xử những việc oan ức. Hàng tháng, vào các ngày 6, 16, 26 âm lịch, Tam pháp ty họp để xét xử."
+            "citation_quote": "cơ quan chuyên nhận đơn của những người kêu oan, tố cáo, đồng thời thẩm tra, xét xử những việc oan ức. Hàng tháng, vào các ngày 6, 16, 26 âm lịch, Tam pháp ty họp để xét xử.",
+            "key": "d"
           }
         ],
         "question_id": "ex_07d6e3a95b_q0033",
@@ -17955,7 +18528,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'ở cấp trung ương'. Đoạn trích mô tả hệ thống quan lại đứng đầu tỉnh (Tổng đốc, Tuần phủ) và hai ty giúp việc ở tỉnh (Bố chính ty, Án sát ty), tức là phản ánh bộ máy chính quyền ở cấp địa phương (cấp tỉnh).",
             "explanation": "Sai ở cụm từ 'ở cấp trung ương'. Đoạn trích mô tả hệ thống quan lại đứng đầu tỉnh (Tổng đốc, Tuần phủ) và hai ty giúp việc ở tỉnh (Bố chính ty, Án sát ty), tức là phản ánh bộ máy chính quyền ở cấp địa phương (cấp tỉnh).",
-            "citation_quote": "Dưới thời vua Minh Mạng, đứng đầu tỉnh là Tổng đốc (phụ trách một tỉnh lớn và một tỉnh nhỏ liền kề) hoặc Tuần phủ (phụ trách một tỉnh nhỏ)."
+            "citation_quote": "Dưới thời vua Minh Mạng, đứng đầu tỉnh là Tổng đốc (phụ trách một tỉnh lớn và một tỉnh nhỏ liền kề) hoặc Tuần phủ (phụ trách một tỉnh nhỏ).",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -17964,7 +18538,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Năm 1831 – 1832, nội dung trọng tâm bậc nhất trong cải cách hành chính địa phương của vua Minh Mạng là bãi bỏ Bắc Thành và Gia Định Thành, chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên.",
             "explanation": "Đúng. Năm 1831 – 1832, nội dung trọng tâm bậc nhất trong cải cách hành chính địa phương của vua Minh Mạng là bãi bỏ Bắc Thành và Gia Định Thành, chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên.",
-            "citation_quote": "Năm 1831 - 1832, bãi bỏ Bắc Thành và Gia Định Thành, chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên đặt dưới sự quản lý trực tiếp của triều đình trung ương."
+            "citation_quote": "Năm 1831 - 1832, bãi bỏ Bắc Thành và Gia Định Thành, chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên đặt dưới sự quản lý trực tiếp của triều đình trung ương.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -17973,7 +18548,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu nêu rõ hai cơ quan giúp việc trực tiếp cho người đứng đầu cấp tỉnh (Tổng đốc và Tuần phủ) là Bố chính ty và Án sát ty.",
             "explanation": "Đúng. Tư liệu nêu rõ hai cơ quan giúp việc trực tiếp cho người đứng đầu cấp tỉnh (Tổng đốc và Tuần phủ) là Bố chính ty và Án sát ty.",
-            "citation_quote": "Hai cơ quan giúp việc cho Tổng đốc và Tuần phủ là Bố chính ty (do Bố chính sứ đứng đầu) và Án sát ty (do Án sát sứ đứng đầu)."
+            "citation_quote": "Hai cơ quan giúp việc cho Tổng đốc và Tuần phủ là Bố chính ty (do Bố chính sứ đứng đầu) và Án sát ty (do Án sát sứ đứng đầu).",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -17982,7 +18558,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Theo cơ chế phân công cấp tỉnh thời Minh Mạng được nêu trong tư liệu và SGK Lịch sử 11, Tổng đốc phụ trách một tỉnh lớn (trực tiếp cai trị) và một tỉnh nhỏ liền kề (tỉnh nhỏ này do Tuần phủ đứng đầu nhưng đặt dưới sự kiêm quản của Tổng đốc).",
             "explanation": "Đúng. Theo cơ chế phân công cấp tỉnh thời Minh Mạng được nêu trong tư liệu và SGK Lịch sử 11, Tổng đốc phụ trách một tỉnh lớn (trực tiếp cai trị) và một tỉnh nhỏ liền kề (tỉnh nhỏ này do Tuần phủ đứng đầu nhưng đặt dưới sự kiêm quản của Tổng đốc).",
-            "citation_quote": "đứng đầu tỉnh là Tổng đốc (phụ trách một tỉnh lớn và một tỉnh nhỏ liền kề) hoặc Tuần phủ (phụ trách một tỉnh nhỏ)."
+            "citation_quote": "đứng đầu tỉnh là Tổng đốc (phụ trách một tỉnh lớn và một tỉnh nhỏ liền kề) hoặc Tuần phủ (phụ trách một tỉnh nhỏ).",
+            "key": "d"
           }
         ],
         "question_id": "ex_07d6e3a95b_q0034",
@@ -18018,7 +18595,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'kinh tế, xã hội'. Đoạn trích chỉ cung cấp thông tin về phạm vi lãnh thổ và tổ chức bộ máy hành chính nhà nước (lĩnh vực chính trị - hành chính) dưới thời vua Gia Long, hoàn toàn không đề cập đến tình hình kinh tế và xã hội.",
             "explanation": "Sai ở cụm từ 'kinh tế, xã hội'. Đoạn trích chỉ cung cấp thông tin về phạm vi lãnh thổ và tổ chức bộ máy hành chính nhà nước (lĩnh vực chính trị - hành chính) dưới thời vua Gia Long, hoàn toàn không đề cập đến tình hình kinh tế và xã hội.",
-            "citation_quote": "Thời Gia Long, triều đình trung ương ở Phú Xuân chỉ trực tiếp kiểm soát 4 dinh và 7 trấn từ Thanh Hóa đến Bình Thuận. Quản lý 11 trấn ở phía bắc là Bắc Thành, quản lý 5 trấn ở phía nam là Gia Định Thành."
+            "citation_quote": "Thời Gia Long, triều đình trung ương ở Phú Xuân chỉ trực tiếp kiểm soát 4 dinh và 7 trấn từ Thanh Hóa đến Bình Thuận. Quản lý 11 trấn ở phía bắc là Bắc Thành, quản lý 5 trấn ở phía nam là Gia Định Thành.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -18027,7 +18605,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Bộ máy chính quyền thời Gia Long vừa kế thừa mô hình nhà Lê trung hưng vừa áp dụng các biện pháp tạm thời, chia cắt thành nhiều cấp trung gian khác nhau (dinh, trấn trực thuộc triều đình; Bắc Thành; Gia Định Thành) nên thiếu thống nhất và đồng bộ.",
             "explanation": "Đúng. Bộ máy chính quyền thời Gia Long vừa kế thừa mô hình nhà Lê trung hưng vừa áp dụng các biện pháp tạm thời, chia cắt thành nhiều cấp trung gian khác nhau (dinh, trấn trực thuộc triều đình; Bắc Thành; Gia Định Thành) nên thiếu thống nhất và đồng bộ.",
-            "citation_quote": "Thời gian đầu, bộ máy chính quyền về cơ bản tiếp tục kế thừa mô hình nhà Lê trung hưng kết hợp với một số biện pháp tạm thời."
+            "citation_quote": "Thời gian đầu, bộ máy chính quyền về cơ bản tiếp tục kế thừa mô hình nhà Lê trung hưng kết hợp với một số biện pháp tạm thời.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -18036,7 +18615,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu chỉ rõ triều đình trung ương ở Phú Xuân chỉ trực tiếp kiểm soát 4 dinh và 7 trấn từ Thanh Hóa đến Bình Thuận, còn 16 trấn ở hai đầu đất nước giao cho hai Tổng trấn cai quản nên quyền lực trực tiếp của nhà vua và triều đình trung ương bị hạn chế.",
             "explanation": "Đúng. Tư liệu chỉ rõ triều đình trung ương ở Phú Xuân chỉ trực tiếp kiểm soát 4 dinh và 7 trấn từ Thanh Hóa đến Bình Thuận, còn 16 trấn ở hai đầu đất nước giao cho hai Tổng trấn cai quản nên quyền lực trực tiếp của nhà vua và triều đình trung ương bị hạn chế.",
-            "citation_quote": "Thời Gia Long, triều đình trung ương ở Phú Xuân chỉ trực tiếp kiểm soát 4 dinh và 7 trấn từ Thanh Hóa đến Bình Thuận."
+            "citation_quote": "Thời Gia Long, triều đình trung ương ở Phú Xuân chỉ trực tiếp kiểm soát 4 dinh và 7 trấn từ Thanh Hóa đến Bình Thuận.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -18045,7 +18625,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Bắc Thành (quản lý 11 trấn phía Bắc) và Gia Định Thành (quản lý 5 trấn phía Nam) là những đơn vị hành chính trung gian rất lớn do chức Tổng trấn nắm giữ nhiều quyền hành, bộc lộ tính phân quyền và tiềm ẩn nguy cơ cát cứ, lạm quyền ở địa phương.",
             "explanation": "Đúng. Bắc Thành (quản lý 11 trấn phía Bắc) và Gia Định Thành (quản lý 5 trấn phía Nam) là những đơn vị hành chính trung gian rất lớn do chức Tổng trấn nắm giữ nhiều quyền hành, bộc lộ tính phân quyền và tiềm ẩn nguy cơ cát cứ, lạm quyền ở địa phương.",
-            "citation_quote": "thời Gia Long còn duy trì hai khu vực tự trị lớn là Bắc Thành và Gia Định Thành tiềm ẩn nguy cơ phân quyền."
+            "citation_quote": "thời Gia Long còn duy trì hai khu vực tự trị lớn là Bắc Thành và Gia Định Thành tiềm ẩn nguy cơ phân quyền.",
+            "key": "d"
           }
         ],
         "question_id": "ex_07d6e3a95b_q0035",
@@ -18081,7 +18662,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'và địa phương'. Lời dụ chỉ đề cập đến các cơ quan đầu não ở triều đình trung ương (Nội các, Cơ mật viện, Ngũ quân Đô thống phủ, Lục bộ; chữ 'trong - ngoài' ở đây chỉ nội đình và ngoại triều ở kinh đô), không phản ánh bộ máy cấp địa phương.",
             "explanation": "Sai ở cụm từ 'và địa phương'. Lời dụ chỉ đề cập đến các cơ quan đầu não ở triều đình trung ương (Nội các, Cơ mật viện, Ngũ quân Đô thống phủ, Lục bộ; chữ 'trong - ngoài' ở đây chỉ nội đình và ngoại triều ở kinh đô), không phản ánh bộ máy cấp địa phương.",
-            "citation_quote": "Trong thì Nội các ở bên tả, Cơ mật viện ở bên hữu, ngoài thì võ có Ngũ quân Đô thống phủ, văn có đường quan Lục bộ"
+            "citation_quote": "Trong thì Nội các ở bên tả, Cơ mật viện ở bên hữu, ngoài thì võ có Ngũ quân Đô thống phủ, văn có đường quan Lục bộ",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -18090,7 +18672,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Trong cải cách hành chính trung ương thời Minh Mạng, Nội các (văn phòng giúp việc), Cơ mật viện (tư vấn việc cơ mật trọng đại) và Lục bộ (6 bộ điều hành quốc sự) là những cơ quan chủ chốt trực tiếp giúp việc và chịu trách nhiệm trước nhà vua.",
             "explanation": "Đúng. Trong cải cách hành chính trung ương thời Minh Mạng, Nội các (văn phòng giúp việc), Cơ mật viện (tư vấn việc cơ mật trọng đại) và Lục bộ (6 bộ điều hành quốc sự) là những cơ quan chủ chốt trực tiếp giúp việc và chịu trách nhiệm trước nhà vua.",
-            "citation_quote": "Hành chính trung ương: Hoàn thiện Nội các (1829) và Cơ mật viện (1834 - bàn việc cơ mật trọng đại), củng cố Lục bộ, Đô sát viện."
+            "citation_quote": "Hành chính trung ương: Hoàn thiện Nội các (1829) và Cơ mật viện (1834 - bàn việc cơ mật trọng đại), củng cố Lục bộ, Đô sát viện.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -18099,7 +18682,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu thể hiện rất rõ nguyên tắc kiểm soát quyền lực chéo của vua Minh Mạng: việc Lục bộ làm chưa đúng thì Nội các hạch ra, việc Nội các làm chưa hợp lẽ thì Cơ mật viện hạch ra để kiềm chế, ràng buộc lẫn nhau.",
             "explanation": "Đúng. Tư liệu thể hiện rất rõ nguyên tắc kiểm soát quyền lực chéo của vua Minh Mạng: việc Lục bộ làm chưa đúng thì Nội các hạch ra, việc Nội các làm chưa hợp lẽ thì Cơ mật viện hạch ra để kiềm chế, ràng buộc lẫn nhau.",
-            "citation_quote": "Phàm những việc Lục bộ làm chưa đúng, thì Nội các hạch ra, những việc Nội các làm chưa hợp lẽ thì Cơ mật viện hạch ra, khiến cho ràng rịt nhau mới mong đến được thịnh trị"
+            "citation_quote": "Phàm những việc Lục bộ làm chưa đúng, thì Nội các hạch ra, những việc Nội các làm chưa hợp lẽ thì Cơ mật viện hạch ra, khiến cho ràng rịt nhau mới mong đến được thịnh trị",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -18108,7 +18692,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'cơ quan chuyên môn giúp đỡ Lục bộ... ở các địa phương'. Ngũ quân Đô thống phủ là cơ quan quân sự tối cao đứng đầu ban võ ở triều đình trung ương, có vị thế ngang hàng và phối hợp với đường quan Lục bộ (đứng đầu ban văn) dưới quyền nhà vua, chứ không phải cơ quan phụ thuộc giúp đỡ Lục bộ ở địa phương.",
             "explanation": "Sai ở cụm từ 'cơ quan chuyên môn giúp đỡ Lục bộ... ở các địa phương'. Ngũ quân Đô thống phủ là cơ quan quân sự tối cao đứng đầu ban võ ở triều đình trung ương, có vị thế ngang hàng và phối hợp với đường quan Lục bộ (đứng đầu ban văn) dưới quyền nhà vua, chứ không phải cơ quan phụ thuộc giúp đỡ Lục bộ ở địa phương.",
-            "citation_quote": "ngoài thì võ có Ngũ quân Đô thống phủ, văn có đường quan Lục bộ: tả hữu có người, trong ngoài giúp nhau."
+            "citation_quote": "ngoài thì võ có Ngũ quân Đô thống phủ, văn có đường quan Lục bộ: tả hữu có người, trong ngoài giúp nhau.",
+            "key": "d"
           }
         ],
         "question_id": "ex_07d6e3a95b_q0036",
@@ -18144,7 +18729,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai niên đại ở cụm từ 'thế kỉ XVIII'. Tư liệu ghi rõ vua Minh Mạng lập ra Đô sát viện vào tháng 9 năm 1832, tức thuộc nửa đầu thế kỉ XIX chứ không phải thế kỉ XVIII.",
             "explanation": "Sai niên đại ở cụm từ 'thế kỉ XVIII'. Tư liệu ghi rõ vua Minh Mạng lập ra Đô sát viện vào tháng 9 năm 1832, tức thuộc nửa đầu thế kỉ XIX chứ không phải thế kỉ XVIII.",
-            "citation_quote": "Tháng 9 năm 1832, Minh Mạng lập ra Đô sát viện."
+            "citation_quote": "Tháng 9 năm 1832, Minh Mạng lập ra Đô sát viện.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -18153,7 +18739,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định Đô sát viện là cơ quan hoạt động độc lập, không chịu sự kiểm soát của bất kì cơ quan nào ở triều đình ngoài nhà vua.",
             "explanation": "Đúng. Tư liệu khẳng định Đô sát viện là cơ quan hoạt động độc lập, không chịu sự kiểm soát của bất kì cơ quan nào ở triều đình ngoài nhà vua.",
-            "citation_quote": "Đây là một cơ quan hoạt động độc lập, không chịu sự kiểm soát của bất kì một cơ quan nào ở triều đình ngoài nhà vua."
+            "citation_quote": "Đây là một cơ quan hoạt động độc lập, không chịu sự kiểm soát của bất kì một cơ quan nào ở triều đình ngoài nhà vua.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -18162,7 +18749,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Theo tư liệu, nhiệm vụ trọng tâm của Đô sát viện là giám sát hoạt động của các quan chức trong hệ thống cơ quan hành chính từ trung ương đến địa phương.",
             "explanation": "Đúng. Theo tư liệu, nhiệm vụ trọng tâm của Đô sát viện là giám sát hoạt động của các quan chức trong hệ thống cơ quan hành chính từ trung ương đến địa phương.",
-            "citation_quote": "Nhiệm vụ của Đô sát viện là giám sát hoạt động của các quan chức trong hệ thống cơ quan hành chính từ trung ương đến địa phương."
+            "citation_quote": "Nhiệm vụ của Đô sát viện là giám sát hoạt động của các quan chức trong hệ thống cơ quan hành chính từ trung ương đến địa phương.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -18171,7 +18759,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'hoạt động độc lập với các Giám sát ngự sử 16 đạo'. Tư liệu chỉ rõ Đô sát viện độc lập với các cơ quan khác ở triều đình, nhưng khi kiểm tra bộ máy quan lại địa phương thì có nhiệm vụ 'phối hợp với các Giám sát ngự sử 16 đạo'.",
             "explanation": "Sai ở cụm từ 'hoạt động độc lập với các Giám sát ngự sử 16 đạo'. Tư liệu chỉ rõ Đô sát viện độc lập với các cơ quan khác ở triều đình, nhưng khi kiểm tra bộ máy quan lại địa phương thì có nhiệm vụ 'phối hợp với các Giám sát ngự sử 16 đạo'.",
-            "citation_quote": "Các quan chức của Đô sát viện có nhiệm vụ phối hợp với các Giám sát ngự sử 16 đạo để hoạt động kiểm soát và kiểm tra công việc của bộ máy quan lại ở địa phương"
+            "citation_quote": "Các quan chức của Đô sát viện có nhiệm vụ phối hợp với các Giám sát ngự sử 16 đạo để hoạt động kiểm soát và kiểm tra công việc của bộ máy quan lại ở địa phương",
+            "key": "d"
           }
         ],
         "question_id": "ex_07d6e3a95b_q0037",
@@ -18207,7 +18796,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'chính trị, xã hội'. Đoạn trích chỉ khái quát cải cách diễn ra trên nhiều lĩnh vực rồi đi sâu cung cấp thông tin cụ thể về dấu ấn trên lĩnh vực văn hóa (việc thành lập và hoạt động của Quốc sử quán), không trình bày nội dung chính trị, xã hội.",
             "explanation": "Sai ở cụm từ 'chính trị, xã hội'. Đoạn trích chỉ khái quát cải cách diễn ra trên nhiều lĩnh vực rồi đi sâu cung cấp thông tin cụ thể về dấu ấn trên lĩnh vực văn hóa (việc thành lập và hoạt động của Quốc sử quán), không trình bày nội dung chính trị, xã hội.",
-            "citation_quote": "Một trong những dấu ấn cải cách trên lĩnh vực văn hóa của vua Minh Mạng là việc thành lập Quốc sử quán vào tháng 7 – 1820."
+            "citation_quote": "Một trong những dấu ấn cải cách trên lĩnh vực văn hóa của vua Minh Mạng là việc thành lập Quốc sử quán vào tháng 7 – 1820.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -18216,7 +18806,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Quốc sử quán được vua Minh Mạng thành lập tháng 7 – 1820 là cơ quan chuyên trách của nhà nước phong kiến triều Nguyễn làm nhiệm vụ sưu tầm tư liệu, ghi chép và biên soạn lịch sử, địa chí quốc gia.",
             "explanation": "Đúng. Quốc sử quán được vua Minh Mạng thành lập tháng 7 – 1820 là cơ quan chuyên trách của nhà nước phong kiến triều Nguyễn làm nhiệm vụ sưu tầm tư liệu, ghi chép và biên soạn lịch sử, địa chí quốc gia.",
-            "citation_quote": "Quốc sử quán vừa là một nội dung trong cải cách của Minh Mạng, vừa là cơ quan ghi lại rõ nhất những nội dung của cuộc cải cách dưới thời Minh Mạng và hoạt động của triều Nguyễn."
+            "citation_quote": "Quốc sử quán vừa là một nội dung trong cải cách của Minh Mạng, vừa là cơ quan ghi lại rõ nhất những nội dung của cuộc cải cách dưới thời Minh Mạng và hoạt động của triều Nguyễn.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -18225,7 +18816,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do từ khóa tuyệt đối 'chỉ có thể'. Tư liệu khẳng định di sản của Quốc sử quán là 'nguồn tài liệu quý giá', nhưng việc nghiên cứu Việt Nam thời Nguyễn còn dựa vào nhiều nguồn tư liệu khác như Châu bản, Mộc bản, bi ký, di tích kiến trúc và tư liệu nước ngoài.",
             "explanation": "Sai do từ khóa tuyệt đối 'chỉ có thể'. Tư liệu khẳng định di sản của Quốc sử quán là 'nguồn tài liệu quý giá', nhưng việc nghiên cứu Việt Nam thời Nguyễn còn dựa vào nhiều nguồn tư liệu khác như Châu bản, Mộc bản, bi ký, di tích kiến trúc và tư liệu nước ngoài.",
-            "citation_quote": "Đây là nguồn tài liệu quý giá cho các nhà nghiên cứu hiện nay trong việc nghiên cứu về Việt Nam thời Nguyễn"
+            "citation_quote": "Đây là nguồn tài liệu quý giá cho các nhà nghiên cứu hiện nay trong việc nghiên cứu về Việt Nam thời Nguyễn",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -18234,7 +18826,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'để lại dấu ấn sâu sắc nhất là lĩnh vực văn hóa'. Trong cuộc cải cách của vua Minh Mạng, lĩnh vực trọng tâm và để lại dấu ấn sâu sắc, căn bản nhất là lĩnh vực hành chính nhà nước (chia cả nước thành 30 tỉnh và phủ Thừa Thiên); ngay trong tư liệu cũng chỉ nêu Quốc sử quán là 'Một trong những dấu ấn cải cách trên lĩnh vực văn hóa'.",
             "explanation": "Sai ở cụm từ 'để lại dấu ấn sâu sắc nhất là lĩnh vực văn hóa'. Trong cuộc cải cách của vua Minh Mạng, lĩnh vực trọng tâm và để lại dấu ấn sâu sắc, căn bản nhất là lĩnh vực hành chính nhà nước (chia cả nước thành 30 tỉnh và phủ Thừa Thiên); ngay trong tư liệu cũng chỉ nêu Quốc sử quán là 'Một trong những dấu ấn cải cách trên lĩnh vực văn hóa'.",
-            "citation_quote": "Hành chính địa phương (quan trọng bậc nhất): Năm 1831 - 1832, bãi bỏ Bắc Thành và Gia Định Thành, chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên"
+            "citation_quote": "Hành chính địa phương (quan trọng bậc nhất): Năm 1831 - 1832, bãi bỏ Bắc Thành và Gia Định Thành, chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên",
+            "key": "d"
           }
         ],
         "question_id": "ex_07d6e3a95b_q0038",
@@ -18270,7 +18863,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu chỉ rõ cả hai chiều: mặt hiệu quả tích cực (tăng cường tính thống nhất quốc gia, củng cố vương triều, ổn định xã hội) và mặt hạn chế (không tạo nên được sức mạnh tổng hợp và quan hệ quốc tế tốt đẹp) của cải cách hành chính thời Minh Mạng.",
             "explanation": "Đúng. Đoạn tư liệu chỉ rõ cả hai chiều: mặt hiệu quả tích cực (tăng cường tính thống nhất quốc gia, củng cố vương triều, ổn định xã hội) và mặt hạn chế (không tạo nên được sức mạnh tổng hợp và quan hệ quốc tế tốt đẹp) của cải cách hành chính thời Minh Mạng.",
-            "citation_quote": "Hiệu quả cải cách hành chính của Minh Mạng là đã tăng cường được tính thống nhất quốc gia... Nhưng bị hạn chế và không tạo nên được sức mạnh kinh tế, chính trị, văn hóa, xã hội và quan hệ quốc tế tốt đẹp"
+            "citation_quote": "Hiệu quả cải cách hành chính của Minh Mạng là đã tăng cường được tính thống nhất quốc gia... Nhưng bị hạn chế và không tạo nên được sức mạnh kinh tế, chính trị, văn hóa, xã hội và quan hệ quốc tế tốt đẹp",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -18279,7 +18873,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'tạo dựng được mối quan hệ tốt đẹp với bên ngoài'. Trái ngược với nhận định này, đoạn tư liệu khẳng định rõ cải cách của Minh Mạng bị hạn chế và 'không tạo nên được... quan hệ quốc tế tốt đẹp' (do chính sách đóng cửa, hạn chế giao thương với phương Tây).",
             "explanation": "Sai ở cụm từ 'tạo dựng được mối quan hệ tốt đẹp với bên ngoài'. Trái ngược với nhận định này, đoạn tư liệu khẳng định rõ cải cách của Minh Mạng bị hạn chế và 'không tạo nên được... quan hệ quốc tế tốt đẹp' (do chính sách đóng cửa, hạn chế giao thương với phương Tây).",
-            "citation_quote": "Nhưng bị hạn chế và không tạo nên được sức mạnh kinh tế, chính trị, văn hóa, xã hội và quan hệ quốc tế tốt đẹp, có khả năng kiềm chế được ngoại xâm"
+            "citation_quote": "Nhưng bị hạn chế và không tạo nên được sức mạnh kinh tế, chính trị, văn hóa, xã hội và quan hệ quốc tế tốt đẹp, có khả năng kiềm chế được ngoại xâm",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -18288,7 +18883,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Việc xóa bỏ Bắc Thành, Gia Định Thành và chia cả nước thành 30 tỉnh cùng phủ Thừa Thiên đã thống nhất các đơn vị hành chính địa phương, qua đó hoàn thành thống nhất quốc gia về mặt hành chính như tư liệu nhận định ('tăng cường được tính thống nhất quốc gia').",
             "explanation": "Đúng. Việc xóa bỏ Bắc Thành, Gia Định Thành và chia cả nước thành 30 tỉnh cùng phủ Thừa Thiên đã thống nhất các đơn vị hành chính địa phương, qua đó hoàn thành thống nhất quốc gia về mặt hành chính như tư liệu nhận định ('tăng cường được tính thống nhất quốc gia').",
-            "citation_quote": "Hiệu quả cải cách hành chính của Minh Mạng là đã tăng cường được tính thống nhất quốc gia"
+            "citation_quote": "Hiệu quả cải cách hành chính của Minh Mạng là đã tăng cường được tính thống nhất quốc gia",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -18297,7 +18893,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định cải cách đã 'phần nào ổn định được xã hội' nhưng bị hạn chế và 'không tạo nên được sức mạnh kinh tế, chính trị, văn hóa, xã hội' để thúc đẩy đất nước bứt phá mạnh mẽ trước nguy cơ ngoại xâm.",
             "explanation": "Đúng. Tư liệu khẳng định cải cách đã 'phần nào ổn định được xã hội' nhưng bị hạn chế và 'không tạo nên được sức mạnh kinh tế, chính trị, văn hóa, xã hội' để thúc đẩy đất nước bứt phá mạnh mẽ trước nguy cơ ngoại xâm.",
-            "citation_quote": "phần nào ổn định được xã hội sau hàng thế kỉ chiến tranh... Nhưng bị hạn chế và không tạo nên được sức mạnh kinh tế, chính trị, văn hóa, xã hội"
+            "citation_quote": "phần nào ổn định được xã hội sau hàng thế kỉ chiến tranh... Nhưng bị hạn chế và không tạo nên được sức mạnh kinh tế, chính trị, văn hóa, xã hội",
+            "key": "d"
           }
         ],
         "question_id": "ex_07d6e3a95b_q0039",
@@ -18333,7 +18930,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Dòng dữ kiện về vua Lê Thánh Tông trong bảng ghi rõ nhà vua đã bãi bỏ nhiều cơ quan, chức quan cũ có nhiều quyền lực và thành lập Lục bộ để đảm trách những công việc chính yếu của quốc gia.",
             "explanation": "Đúng. Dòng dữ kiện về vua Lê Thánh Tông trong bảng ghi rõ nhà vua đã bãi bỏ nhiều cơ quan, chức quan cũ có nhiều quyền lực và thành lập Lục bộ để đảm trách những công việc chính yếu của quốc gia.",
-            "citation_quote": "thành lập Lục bộ đảm trách những công việc chính yếu của quốc gia"
+            "citation_quote": "thành lập Lục bộ đảm trách những công việc chính yếu của quốc gia",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -18342,7 +18940,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do từ khóa tuyệt đối 'chỉ bắt đầu được thực hiện từ thời vua Lê Thánh Tông'. Ngay trong bảng dữ kiện ở phần cải cách của Hồ Quý Ly (diễn ra trước thời Lê Thánh Tông hơn nửa thế kỉ) đã có nội dung 'Tăng cường kiểm tra, giám sát quan lại, đặc biệt ở cấp địa phương' (ngoài ra từ thời Lý – Trần cũng đã có Ngự sử đài giám sát quan lại).",
             "explanation": "Sai do từ khóa tuyệt đối 'chỉ bắt đầu được thực hiện từ thời vua Lê Thánh Tông'. Ngay trong bảng dữ kiện ở phần cải cách của Hồ Quý Ly (diễn ra trước thời Lê Thánh Tông hơn nửa thế kỉ) đã có nội dung 'Tăng cường kiểm tra, giám sát quan lại, đặc biệt ở cấp địa phương' (ngoài ra từ thời Lý – Trần cũng đã có Ngự sử đài giám sát quan lại).",
-            "citation_quote": "Hồ Quý Ly: Tăng cường kiểm tra, giám sát quan lại, đặc biệt ở cấp địa phương"
+            "citation_quote": "Hồ Quý Ly: Tăng cường kiểm tra, giám sát quan lại, đặc biệt ở cấp địa phương",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -18351,7 +18950,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đối chiếu bảng dữ kiện: thời Lê Thánh Tông chia cả nước thành 12 (sau là 13) đạo thừa tuyên; đến thời vua Minh Mạng có điểm mới căn bản là chia cả nước thành các tỉnh (30 tỉnh và phủ Thừa Thiên).",
             "explanation": "Đúng. Đối chiếu bảng dữ kiện: thời Lê Thánh Tông chia cả nước thành 12 (sau là 13) đạo thừa tuyên; đến thời vua Minh Mạng có điểm mới căn bản là chia cả nước thành các tỉnh (30 tỉnh và phủ Thừa Thiên).",
-            "citation_quote": "Vua Minh Mạng: Chia cả nước thành 30 tỉnh và phủ Thừa Thiên"
+            "citation_quote": "Vua Minh Mạng: Chia cả nước thành 30 tỉnh và phủ Thừa Thiên",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -18360,7 +18960,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Cả ba cuộc cải cách của Hồ Quý Ly, Lê Thánh Tông và Minh Mạng đều hướng tới mục đích chung cốt lõi là khắc phục tình trạng phân tán quyền lực, tăng cường kiểm tra quan lại và tập trung quyền lực vào tay nhà vua cùng chính quyền trung ương.",
             "explanation": "Đúng. Cả ba cuộc cải cách của Hồ Quý Ly, Lê Thánh Tông và Minh Mạng đều hướng tới mục đích chung cốt lõi là khắc phục tình trạng phân tán quyền lực, tăng cường kiểm tra quan lại và tập trung quyền lực vào tay nhà vua cùng chính quyền trung ương.",
-            "citation_quote": "Bãi bỏ nhiều cơ quan, chức quan có nhiều quyền lực; thành lập Lục bộ đảm trách những công việc chính yếu của quốc gia... Thực hiện chế độ giám sát, thanh tra chéo"
+            "citation_quote": "Bãi bỏ nhiều cơ quan, chức quan có nhiều quyền lực; thành lập Lục bộ đảm trách những công việc chính yếu của quốc gia... Thực hiện chế độ giám sát, thanh tra chéo",
+            "key": "d"
           }
         ],
         "question_id": "ex_07d6e3a95b_q0040",
@@ -19517,7 +20118,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu chỉ rõ cùng một vùng biển nhưng người Việt Nam gọi là Biển Đông, người Trung Quốc gọi là Nam Hải, người Phi-líp-pin gọi là Biển Tây và tên tiếng Anh quốc tế là South China Sea.",
             "explanation": "Đúng. Đoạn tư liệu chỉ rõ cùng một vùng biển nhưng người Việt Nam gọi là Biển Đông, người Trung Quốc gọi là Nam Hải, người Phi-líp-pin gọi là Biển Tây và tên tiếng Anh quốc tế là South China Sea.",
-            "citation_quote": "Biển Đông là tên do người Việt Nam đặt từ xa xưa... Tên tiếng Anh của Biển Đông là South China Sea... Người Trung Quốc gọi là Nam Hải, người Phi – lip – pin gọi là Biển Tây"
+            "citation_quote": "Biển Đông là tên do người Việt Nam đặt từ xa xưa... Tên tiếng Anh của Biển Đông là South China Sea... Người Trung Quốc gọi là Nam Hải, người Phi – lip – pin gọi là Biển Tây",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -19526,7 +20128,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Theo thông lệ quốc tế, Tổ chức Thủy đạc quốc tế đặt tên tiếng Anh là South China Sea dựa vào tên địa danh của quốc gia ven biển có diện tích lãnh thổ đất liền lớn nhất là Trung Quốc.",
             "explanation": "Đúng. Theo thông lệ quốc tế, Tổ chức Thủy đạc quốc tế đặt tên tiếng Anh là South China Sea dựa vào tên địa danh của quốc gia ven biển có diện tích lãnh thổ đất liền lớn nhất là Trung Quốc.",
-            "citation_quote": "Tên tiếng Anh của Biển Đông là South China Sea, do tổ chức Thủy đạc quốc tế đặt theo thông lệ quốc tế dựa vào tên địa danh của một quốc gia ven biển có diện tích lãnh thổ đất liền lớn nhất"
+            "citation_quote": "Tên tiếng Anh của Biển Đông là South China Sea, do tổ chức Thủy đạc quốc tế đặt theo thông lệ quốc tế dựa vào tên địa danh của một quốc gia ven biển có diện tích lãnh thổ đất liền lớn nhất",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -19535,7 +20138,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'thuộc chủ quyền duy nhất của Trung Quốc'. Đoạn tư liệu khẳng định dứt khoát rằng tên gọi South China Sea của Tổ chức Thủy đạc quốc tế chỉ mang tính định danh địa lý theo thông lệ và 'không hàm ý về chủ quyền'.",
             "explanation": "Sai ở cụm từ 'thuộc chủ quyền duy nhất của Trung Quốc'. Đoạn tư liệu khẳng định dứt khoát rằng tên gọi South China Sea của Tổ chức Thủy đạc quốc tế chỉ mang tính định danh địa lý theo thông lệ và 'không hàm ý về chủ quyền'.",
-            "citation_quote": "nhưng tên gọi này không hàm ý về chủ quyền."
+            "citation_quote": "nhưng tên gọi này không hàm ý về chủ quyền.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -19544,7 +20148,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Cách đặt tên dựa theo phương hướng địa lý từ lãnh thổ mỗi nước nhìn ra biển: biển nằm ở phía đông Việt Nam nên người Việt gọi là Biển Đông, còn nằm ở phía tây quần đảo Phi-líp-pin nên người Phi-líp-pin gọi là Biển Tây.",
             "explanation": "Đúng. Cách đặt tên dựa theo phương hướng địa lý từ lãnh thổ mỗi nước nhìn ra biển: biển nằm ở phía đông Việt Nam nên người Việt gọi là Biển Đông, còn nằm ở phía tây quần đảo Phi-líp-pin nên người Phi-líp-pin gọi là Biển Tây.",
-            "citation_quote": "Biển Đông là tên do người Việt Nam đặt từ xa xưa cho vùng biển nằm ở phía đông đất nước (Dư địa chí của Nguyễn Trãi năm 1435)... người Phi – lip – pin gọi là Biển Tây"
+            "citation_quote": "Biển Đông là tên do người Việt Nam đặt từ xa xưa cho vùng biển nằm ở phía đông đất nước (Dư địa chí của Nguyễn Trãi năm 1435)... người Phi – lip – pin gọi là Biển Tây",
+            "key": "d"
           }
         ],
         "question_id": "ex_db2f3a9494_q0031",
@@ -19574,7 +20179,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn trích chứng minh sự phong phú của nguồn tài nguyên thiên nhiên ở Biển Đông thông qua các số liệu về đa dạng loài sinh vật biển, rừng ngập mặn và tiềm năng dầu khí ở thềm lục địa.",
             "explanation": "Đúng. Đoạn trích chứng minh sự phong phú của nguồn tài nguyên thiên nhiên ở Biển Đông thông qua các số liệu về đa dạng loài sinh vật biển, rừng ngập mặn và tiềm năng dầu khí ở thềm lục địa.",
-            "citation_quote": "Biển Đông là nơi cư trú của 12 nghìn loài sinh vật... Khu vực thềm lục địa của biển Đông có tiềm năng dầu khí cao"
+            "citation_quote": "Biển Đông là nơi cư trú của 12 nghìn loài sinh vật... Khu vực thềm lục địa của biển Đông có tiềm năng dầu khí cao",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -19583,7 +20189,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'chỉ có động vật mà không có thực vật'. Tư liệu nêu rõ Biển Đông có tới '662 loài rong biển' và '221 loài cây nước mặn tạo nên diện tích rừng ngập mặn tương đối lớn', tức rất giàu cả thực vật lẫn động vật.",
             "explanation": "Sai ở cụm từ 'chỉ có động vật mà không có thực vật'. Tư liệu nêu rõ Biển Đông có tới '662 loài rong biển' và '221 loài cây nước mặn tạo nên diện tích rừng ngập mặn tương đối lớn', tức rất giàu cả thực vật lẫn động vật.",
-            "citation_quote": "trong đó có khoảng 2040 loài cá, 350 loài san hô, 662 loài rong biển, 12 loài có vú… Trong khu vực này, tập trung 221 loài cây nước mặn tạo nên diện tích rừng ngập mặn tương đối lớn."
+            "citation_quote": "trong đó có khoảng 2040 loài cá, 350 loài san hô, 662 loài rong biển, 12 loài có vú… Trong khu vực này, tập trung 221 loài cây nước mặn tạo nên diện tích rừng ngập mặn tương đối lớn.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -19592,7 +20199,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Cả đoạn tư liệu và kiến thức chuẩn SGK Lịch sử 11 (Bài 12) đều khẳng định thềm lục địa Biển Đông có tiềm năng dầu khí rất lớn, là một trong những nguồn tài nguyên khoáng sản đặc biệt quan trọng của khu vực.",
             "explanation": "Đúng. Cả đoạn tư liệu và kiến thức chuẩn SGK Lịch sử 11 (Bài 12) đều khẳng định thềm lục địa Biển Đông có tiềm năng dầu khí rất lớn, là một trong những nguồn tài nguyên khoáng sản đặc biệt quan trọng của khu vực.",
-            "citation_quote": "Khu vực thềm lục địa của biển Đông có tiềm năng dầu khí cao như bồn trũng Bru – nây, Nam Côn sơn, Hoàng Sa,…"
+            "citation_quote": "Khu vực thềm lục địa của biển Đông có tiềm năng dầu khí cao như bồn trũng Bru – nây, Nam Côn sơn, Hoàng Sa,…",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -19601,7 +20209,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ tuyệt đối 'chỉ có thể được khai thác ở 3 địa điểm'. Trong tư liệu có từ 'như' và dấu ba chấm '...' mang tính liệt kê ví dụ tiêu biểu; trên thực tế thềm lục địa Biển Đông còn nhiều bồn trũng dầu khí khác như Cửu Long, Sông Hồng, Mã Lai - Thổ Chu, Tư Chính - Vũng Mây...",
             "explanation": "Sai ở cụm từ tuyệt đối 'chỉ có thể được khai thác ở 3 địa điểm'. Trong tư liệu có từ 'như' và dấu ba chấm '...' mang tính liệt kê ví dụ tiêu biểu; trên thực tế thềm lục địa Biển Đông còn nhiều bồn trũng dầu khí khác như Cửu Long, Sông Hồng, Mã Lai - Thổ Chu, Tư Chính - Vũng Mây...",
-            "citation_quote": "Khu vực thềm lục địa của biển Đông có tiềm năng dầu khí cao như bồn trũng Bru – nây, Nam Côn sơn, Hoàng Sa,…"
+            "citation_quote": "Khu vực thềm lục địa của biển Đông có tiềm năng dầu khí cao như bồn trũng Bru – nây, Nam Côn sơn, Hoàng Sa,…",
+            "key": "d"
           }
         ],
         "question_id": "ex_db2f3a9494_q0032",
@@ -19637,7 +20246,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'tiềm năng phát triển du lịch'. Đoạn tư liệu chỉ nêu đơn vị hành chính quản lý và sự phân chia các nhóm/cụm đảo của quần đảo Hoàng Sa và Trường Sa, không đề cập đến hoạt động hay tiềm năng du lịch.",
             "explanation": "Sai ở cụm từ 'tiềm năng phát triển du lịch'. Đoạn tư liệu chỉ nêu đơn vị hành chính quản lý và sự phân chia các nhóm/cụm đảo của quần đảo Hoàng Sa và Trường Sa, không đề cập đến hoạt động hay tiềm năng du lịch.",
-            "citation_quote": "Quần đảo Hoàng Sa (trực thuộc huyện đảo Hoàng Sa, thành phố Đà Nẵng) bao gồm hai nhóm đảo chính... Quần đảo Trường Sa (trực thuộc huyện đảo Trường Sa, tỉnh Khánh Hòa) được chia thành 8 cụm"
+            "citation_quote": "Quần đảo Hoàng Sa (trực thuộc huyện đảo Hoàng Sa, thành phố Đà Nẵng) bao gồm hai nhóm đảo chính... Quần đảo Trường Sa (trực thuộc huyện đảo Trường Sa, tỉnh Khánh Hòa) được chia thành 8 cụm",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -19646,7 +20256,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định rõ quần đảo Hoàng Sa trực thuộc huyện đảo Hoàng Sa (thành phố Đà Nẵng) và quần đảo Trường Sa trực thuộc huyện đảo Trường Sa (tỉnh Khánh Hòa).",
             "explanation": "Đúng. Tư liệu khẳng định rõ quần đảo Hoàng Sa trực thuộc huyện đảo Hoàng Sa (thành phố Đà Nẵng) và quần đảo Trường Sa trực thuộc huyện đảo Trường Sa (tỉnh Khánh Hòa).",
-            "citation_quote": "Quần đảo Hoàng Sa (trực thuộc huyện đảo Hoàng Sa, thành phố Đà Nẵng)... Quần đảo Trường Sa (trực thuộc huyện đảo Trường Sa, tỉnh Khánh Hòa)"
+            "citation_quote": "Quần đảo Hoàng Sa (trực thuộc huyện đảo Hoàng Sa, thành phố Đà Nẵng)... Quần đảo Trường Sa (trực thuộc huyện đảo Trường Sa, tỉnh Khánh Hòa)",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -19655,7 +20266,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'một trong những đảo lớn nhất'. Theo nguyên văn tư liệu, nhóm phía đông gồm các đảo tương đối lớn như Phú Lâm, Đa Cây, Linh Côn, 'trong đó lớn nhất là đảo Phú Lâm' — tức Phú Lâm là hòn đảo lớn nhất (giữ vị trí số một duy nhất), không phải 'một trong những đảo lớn nhất'.",
             "explanation": "Sai ở cụm từ 'một trong những đảo lớn nhất'. Theo nguyên văn tư liệu, nhóm phía đông gồm các đảo tương đối lớn như Phú Lâm, Đa Cây, Linh Côn, 'trong đó lớn nhất là đảo Phú Lâm' — tức Phú Lâm là hòn đảo lớn nhất (giữ vị trí số một duy nhất), không phải 'một trong những đảo lớn nhất'.",
-            "citation_quote": "nhóm phía đông (nhóm An Vĩnh) gồm các đảo tương đối lớn như Phú Lâm, Đa Cây, Linh Côn và các bãi ngầm, trong đó lớn nhất là đảo Phú Lâm."
+            "citation_quote": "nhóm phía đông (nhóm An Vĩnh) gồm các đảo tương đối lớn như Phú Lâm, Đa Cây, Linh Côn và các bãi ngầm, trong đó lớn nhất là đảo Phú Lâm.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -19664,7 +20276,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu liệt kê rõ 8 cụm thuộc quần đảo Trường Sa gồm: Song Tử, Loại Ta, Thị Tứ, Nam Yết, Sinh Tồn, Trường Sa, Thám Hiểm (An Bang) và Bình Nguyên.",
             "explanation": "Đúng. Tư liệu liệt kê rõ 8 cụm thuộc quần đảo Trường Sa gồm: Song Tử, Loại Ta, Thị Tứ, Nam Yết, Sinh Tồn, Trường Sa, Thám Hiểm (An Bang) và Bình Nguyên.",
-            "citation_quote": "Quần đảo Trường Sa (trực thuộc huyện đảo Trường Sa, tỉnh Khánh Hòa) được chia thành 8 cụm là Song Tử, Loại Ta, Thị Tứ, Nam Yết, Sinh Tồn, Trường Sa, Thám Hiểm (An Bang) và Bình Nguyên."
+            "citation_quote": "Quần đảo Trường Sa (trực thuộc huyện đảo Trường Sa, tỉnh Khánh Hòa) được chia thành 8 cụm là Song Tử, Loại Ta, Thị Tứ, Nam Yết, Sinh Tồn, Trường Sa, Thám Hiểm (An Bang) và Bình Nguyên.",
+            "key": "d"
           }
         ],
         "question_id": "ex_db2f3a9494_q0033",
@@ -19694,7 +20307,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Các dẫn chứng về lưu lượng vận tải thương mại (45% đường biển thế giới), vận chuyển dầu mỏ từ Trung Cận Đông sang Đông Á và hệ thống hơn 500 cảng biển khẳng định Biển Đông là tuyến giao thông biển huyết mạch của khu vực châu Á – Thái Bình Dương.",
             "explanation": "Đúng. Các dẫn chứng về lưu lượng vận tải thương mại (45% đường biển thế giới), vận chuyển dầu mỏ từ Trung Cận Đông sang Đông Á và hệ thống hơn 500 cảng biển khẳng định Biển Đông là tuyến giao thông biển huyết mạch của khu vực châu Á – Thái Bình Dương.",
-            "citation_quote": "Biển Đông là mạch đường thiết yếu vận chuyển dầu và các nguồn tài nguyên thương mại từ Trung Cận Đông và Đông Nam Á tới Nhật Bản, Hàn Quốc và Trung Quốc. Hơn 90% lượng vận tải thương mại của thế giới thực hiện bằng đường biển và 45% trong số đó phải đi qua vùng biển Đông."
+            "citation_quote": "Biển Đông là mạch đường thiết yếu vận chuyển dầu và các nguồn tài nguyên thương mại từ Trung Cận Đông và Đông Nam Á tới Nhật Bản, Hàn Quốc và Trung Quốc. Hơn 90% lượng vận tải thương mại của thế giới thực hiện bằng đường biển và 45% trong số đó phải đi qua vùng biển Đông.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -19703,7 +20317,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu chỉ rõ nhiều nước và vùng lãnh thổ ở Đông Bắc Á (Nhật Bản, Hàn Quốc, Đài Loan, Trung Quốc) và Đông Nam Á (Xin-ga-po) có nền kinh tế phụ thuộc sống còn vào tuyến đường hàng hải qua Biển Đông.",
             "explanation": "Đúng. Tư liệu chỉ rõ nhiều nước và vùng lãnh thổ ở Đông Bắc Á (Nhật Bản, Hàn Quốc, Đài Loan, Trung Quốc) và Đông Nam Á (Xin-ga-po) có nền kinh tế phụ thuộc sống còn vào tuyến đường hàng hải qua Biển Đông.",
-            "citation_quote": "Nhiều nước và vùng lãnh thổ ở khu vực Đông Á có nền kinh tế phụ thuộc sống còn vào con đường biển này như: Nhật Bản, Hàn Quốc, Đài Loan, Xingapo và Trung Quốc."
+            "citation_quote": "Nhiều nước và vùng lãnh thổ ở khu vực Đông Á có nền kinh tế phụ thuộc sống còn vào con đường biển này như: Nhật Bản, Hàn Quốc, Đài Loan, Xingapo và Trung Quốc.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -19712,7 +20327,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối 'Tất cả ... đều phải đi qua Biển Đông'. Tư liệu nêu rõ Trung Quốc có 29/39 tuyến đường hàng hải, khoảng 60% lượng hàng hóa xuất nhập khẩu và 70% lượng dầu mỏ nhập khẩu đi qua Biển Đông (tức vẫn còn 10/39 tuyến và 30%–40% lượng hàng hóa, dầu mỏ đi theo các tuyến khác).",
             "explanation": "Sai ở từ khóa tuyệt đối 'Tất cả ... đều phải đi qua Biển Đông'. Tư liệu nêu rõ Trung Quốc có 29/39 tuyến đường hàng hải, khoảng 60% lượng hàng hóa xuất nhập khẩu và 70% lượng dầu mỏ nhập khẩu đi qua Biển Đông (tức vẫn còn 10/39 tuyến và 30%–40% lượng hàng hóa, dầu mỏ đi theo các tuyến khác).",
-            "citation_quote": "Trung Quốc có 29/39 tuyến đường hàng hải và khoảng 60% lượng hàng hóa xuất nhập khẩu, 70% lượng dầu mỏ nhập khẩu được vận chuyển bằng đường biển qua biển Đông."
+            "citation_quote": "Trung Quốc có 29/39 tuyến đường hàng hải và khoảng 60% lượng hàng hóa xuất nhập khẩu, 70% lượng dầu mỏ nhập khẩu được vận chuyển bằng đường biển qua biển Đông.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -19721,7 +20337,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định trong hơn 500 cảng biển ven Biển Đông, Xin-ga-po và Hồng Công là hai cảng biển thuộc loại lớn và hiện đại nhất thế giới (do đó cũng lớn và hiện đại nhất khu vực ven Biển Đông).",
             "explanation": "Đúng. Tư liệu khẳng định trong hơn 500 cảng biển ven Biển Đông, Xin-ga-po và Hồng Công là hai cảng biển thuộc loại lớn và hiện đại nhất thế giới (do đó cũng lớn và hiện đại nhất khu vực ven Biển Đông).",
-            "citation_quote": "Ven Biển Đông có hơn 500 cảng biển, trong đó có 2 cảng vào loại lớn và hiện đại nhất thế giới là cảng Xin – ga – po và Hồng Công."
+            "citation_quote": "Ven Biển Đông có hơn 500 cảng biển, trong đó có 2 cảng vào loại lớn và hiện đại nhất thế giới là cảng Xin – ga – po và Hồng Công.",
+            "key": "d"
           }
         ],
         "question_id": "ex_db2f3a9494_q0034",
@@ -19757,7 +20374,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'chính trị - an ninh'. Các số liệu trong đoạn tư liệu chỉ đề cập đến sản lượng đánh bắt và nuôi trồng hải sản (tầm quan trọng về kinh tế biển/ngư nghiệp), hoàn toàn không phản ánh khía cạnh chính trị - an ninh.",
             "explanation": "Sai ở cụm từ 'chính trị - an ninh'. Các số liệu trong đoạn tư liệu chỉ đề cập đến sản lượng đánh bắt và nuôi trồng hải sản (tầm quan trọng về kinh tế biển/ngư nghiệp), hoàn toàn không phản ánh khía cạnh chính trị - an ninh.",
-            "citation_quote": "Các nước giáp Biển Đông có sản lượng đánh bắt và nuôi trồng hải sản đứng hàng đầu thế giới... Biển Đông là vùng biển có sản lượng đánh bắt hải sản hàng đầu thế giới với khoảng 6 triệu tấn"
+            "citation_quote": "Các nước giáp Biển Đông có sản lượng đánh bắt và nuôi trồng hải sản đứng hàng đầu thế giới... Biển Đông là vùng biển có sản lượng đánh bắt hải sản hàng đầu thế giới với khoảng 6 triệu tấn",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -19766,7 +20384,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở tên tổ chức 'UNESCO'. Theo nguyên văn tư liệu, số liệu đánh giá này là của Tổ chức Lương thực và Nông nghiệp Liên hợp quốc (FAO), không phải UNESCO.",
             "explanation": "Sai ở tên tổ chức 'UNESCO'. Theo nguyên văn tư liệu, số liệu đánh giá này là của Tổ chức Lương thực và Nông nghiệp Liên hợp quốc (FAO), không phải UNESCO.",
-            "citation_quote": "Theo tổ chức Lương thực và Nông nghiệp Liên hợp quốc (FAO), Biển Đông là vùng biển có sản lượng đánh bắt hải sản hàng đầu thế giới"
+            "citation_quote": "Theo tổ chức Lương thực và Nông nghiệp Liên hợp quốc (FAO), Biển Đông là vùng biển có sản lượng đánh bắt hải sản hàng đầu thế giới",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -19775,7 +20394,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu khẳng định rõ Việt Nam nằm trong nhóm các quốc gia giáp Biển Đông có sản lượng đánh bắt và nuôi trồng hải sản đứng hàng đầu thế giới.",
             "explanation": "Đúng. Đoạn tư liệu khẳng định rõ Việt Nam nằm trong nhóm các quốc gia giáp Biển Đông có sản lượng đánh bắt và nuôi trồng hải sản đứng hàng đầu thế giới.",
-            "citation_quote": "Các nước giáp Biển Đông có sản lượng đánh bắt và nuôi trồng hải sản đứng hàng đầu thế giới như: Trung Quốc, Thái Lan, Việt Nam, In – đô – nê – xi – a và Phi – lip – pin."
+            "citation_quote": "Các nước giáp Biển Đông có sản lượng đánh bắt và nuôi trồng hải sản đứng hàng đầu thế giới như: Trung Quốc, Thái Lan, Việt Nam, In – đô – nê – xi – a và Phi – lip – pin.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -19784,7 +20404,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'chiếm tỉ lệ gần như tuyệt đối'. Tư liệu ghi rõ sản lượng đánh bắt hải sản của Biển Đông khoảng 6 triệu tấn, chiếm 10% tổng khối lượng toàn thế giới (không phải tỉ lệ gần như tuyệt đối).",
             "explanation": "Sai ở cụm từ 'chiếm tỉ lệ gần như tuyệt đối'. Tư liệu ghi rõ sản lượng đánh bắt hải sản của Biển Đông khoảng 6 triệu tấn, chiếm 10% tổng khối lượng toàn thế giới (không phải tỉ lệ gần như tuyệt đối).",
-            "citation_quote": "Biển Đông là vùng biển có sản lượng đánh bắt hải sản hàng đầu thế giới với khoảng 6 triệu tấn, chiếm 10% tổng khối lượng toàn thế giới"
+            "citation_quote": "Biển Đông là vùng biển có sản lượng đánh bắt hải sản hàng đầu thế giới với khoảng 6 triệu tấn, chiếm 10% tổng khối lượng toàn thế giới",
+            "key": "d"
           }
         ],
         "question_id": "ex_db2f3a9494_q0035",
@@ -19814,7 +20435,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối 'duy nhất'. Tư liệu ghi rõ đảo Trường Sa chỉ là 'một trong những đảo lớn, quan trọng' bên cạnh nhiều đảo lớn khác như Song Tử Đông, Song Tử Tây, Thị Tứ, Loại Ta, Ba Bình, Nam Yết...",
             "explanation": "Sai ở từ khóa tuyệt đối 'duy nhất'. Tư liệu ghi rõ đảo Trường Sa chỉ là 'một trong những đảo lớn, quan trọng' bên cạnh nhiều đảo lớn khác như Song Tử Đông, Song Tử Tây, Thị Tứ, Loại Ta, Ba Bình, Nam Yết...",
-            "citation_quote": "Đảo Trường Sa thuộc quần đảo Trường Sa (huyện Trường Sa, tỉnh Khánh Hòa) là một trong những đảo lớn, quan trọng (cùng với đảo Song Tử Đông, Song Tử Tây, đảo Thị Tứ, đảo Loại Ta, đảo Ba Bình, đảo Nam Yết…ở quần đảo Trường Sa)."
+            "citation_quote": "Đảo Trường Sa thuộc quần đảo Trường Sa (huyện Trường Sa, tỉnh Khánh Hòa) là một trong những đảo lớn, quan trọng (cùng với đảo Song Tử Đông, Song Tử Tây, đảo Thị Tứ, đảo Loại Ta, đảo Ba Bình, đảo Nam Yết…ở quần đảo Trường Sa).",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -19823,7 +20445,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu nêu rõ hiện nay trên đảo Trường Sa và một số đảo khác thuộc quần đảo đã thành lập đơn vị hành chính cấp xã và xây dựng nhiều công trình dân sinh (trường học, bệnh xá, chùa, cột thu tiếp sóng viễn thông...) phục vụ đời sống quân dân.",
             "explanation": "Đúng. Tư liệu nêu rõ hiện nay trên đảo Trường Sa và một số đảo khác thuộc quần đảo đã thành lập đơn vị hành chính cấp xã và xây dựng nhiều công trình dân sinh (trường học, bệnh xá, chùa, cột thu tiếp sóng viễn thông...) phục vụ đời sống quân dân.",
-            "citation_quote": "Hiện nay, trên đảo Trường Sa và một số đảo khác thuộc quần đảo đã thành lập xã đảo thuộc huyện Trường Sa, tỉnh Khánh Hòa. Nhiều công trình dân sinh như sân bay, cột cờ và đài tưởng niệm, trường học, bệnh xá, chùa, cột thu tiếp sóng viễn thông….đã được xây dựng"
+            "citation_quote": "Hiện nay, trên đảo Trường Sa và một số đảo khác thuộc quần đảo đã thành lập xã đảo thuộc huyện Trường Sa, tỉnh Khánh Hòa. Nhiều công trình dân sinh như sân bay, cột cờ và đài tưởng niệm, trường học, bệnh xá, chùa, cột thu tiếp sóng viễn thông….đã được xây dựng",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -19832,7 +20455,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Việc thiết lập và duy trì hoạt động quản lý hành chính nhà nước (huyện đảo, xã đảo) gắn với đời sống dân cư ổn định là biện pháp pháp lý và thực tiễn quan trọng để thực thi chủ quyền của Việt Nam đối với quần đảo Trường Sa.",
             "explanation": "Đúng. Việc thiết lập và duy trì hoạt động quản lý hành chính nhà nước (huyện đảo, xã đảo) gắn với đời sống dân cư ổn định là biện pháp pháp lý và thực tiễn quan trọng để thực thi chủ quyền của Việt Nam đối với quần đảo Trường Sa.",
-            "citation_quote": "đồng thời góp phần củng cố và tăng cường cho công cuộc bảo vệ, thực thi chủ quyền của Tổ quốc trên quần đảo Trường Sa."
+            "citation_quote": "đồng thời góp phần củng cố và tăng cường cho công cuộc bảo vệ, thực thi chủ quyền của Tổ quốc trên quần đảo Trường Sa.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -19841,7 +20465,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ tuyệt đối 'mục đích duy nhất'. Tư liệu chỉ rõ việc xây dựng các công trình trên quần đảo Trường Sa không chỉ cải thiện, nâng cao đời sống bộ đội và nhân dân mà còn 'góp phần củng cố và tăng cường cho công cuộc bảo vệ, thực thi chủ quyền của Tổ quốc'.",
             "explanation": "Sai ở cụm từ tuyệt đối 'mục đích duy nhất'. Tư liệu chỉ rõ việc xây dựng các công trình trên quần đảo Trường Sa không chỉ cải thiện, nâng cao đời sống bộ đội và nhân dân mà còn 'góp phần củng cố và tăng cường cho công cuộc bảo vệ, thực thi chủ quyền của Tổ quốc'.",
-            "citation_quote": "góp phần cải thiện và nâng cao đời sống của bộ đội và nhân dân trên huyện đảo, đồng thời góp phần củng cố và tăng cường cho công cuộc bảo vệ, thực thi chủ quyền của Tổ quốc trên quần đảo Trường Sa."
+            "citation_quote": "góp phần cải thiện và nâng cao đời sống của bộ đội và nhân dân trên huyện đảo, đồng thời góp phần củng cố và tăng cường cho công cuộc bảo vệ, thực thi chủ quyền của Tổ quốc trên quần đảo Trường Sa.",
+            "key": "d"
           }
         ],
         "question_id": "ex_db2f3a9494_q0036",
@@ -19877,7 +20502,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ giới hạn 'chỉ chủ yếu tập trung ở các loài động vật'. Câu cuối của đoạn tư liệu khẳng định rõ sự đa dạng sinh học điển hình của Biển Đông thể hiện toàn diện 'về cấu trúc thành phần loài động thực vật, hệ sinh thái và nguồn gen' (bao gồm cả hàng trăm loài rong biển, cỏ biển, rừng ngập mặn và các hệ sinh thái biển).",
             "explanation": "Sai ở cụm từ giới hạn 'chỉ chủ yếu tập trung ở các loài động vật'. Câu cuối của đoạn tư liệu khẳng định rõ sự đa dạng sinh học điển hình của Biển Đông thể hiện toàn diện 'về cấu trúc thành phần loài động thực vật, hệ sinh thái và nguồn gen' (bao gồm cả hàng trăm loài rong biển, cỏ biển, rừng ngập mặn và các hệ sinh thái biển).",
-            "citation_quote": "Vị trí, địa lý và khí hậu đặc biệt tạo cho vùng Biển Đông sự đa dạng sinh học điển hình trên thế giới về cấu trúc thành phần loài động thực vật, hệ sinh thái và nguồn gen."
+            "citation_quote": "Vị trí, địa lý và khí hậu đặc biệt tạo cho vùng Biển Đông sự đa dạng sinh học điển hình trên thế giới về cấu trúc thành phần loài động thực vật, hệ sinh thái và nguồn gen.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -19886,7 +20512,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu nêu rõ Biển Đông là khu vực hình thành và hoạt động nhiều của áp thấp nhiệt đới, bão (9 – 10 cơn bão mỗi năm) và sóng thần, gây khó khăn thường xuyên cho đời sống và kinh tế các quốc gia ven biển.",
             "explanation": "Đúng. Tư liệu nêu rõ Biển Đông là khu vực hình thành và hoạt động nhiều của áp thấp nhiệt đới, bão (9 – 10 cơn bão mỗi năm) và sóng thần, gây khó khăn thường xuyên cho đời sống và kinh tế các quốc gia ven biển.",
-            "citation_quote": "Đặc biệt, đây là khu vực hình thành và hoạt động nhiều của áp thấp nhiệt đới, bão, sóng thần. Mỗi năm trung bình có 9 – 10 cơn bão hình thành và hoạt động trên Biển Đông"
+            "citation_quote": "Đặc biệt, đây là khu vực hình thành và hoạt động nhiều của áp thấp nhiệt đới, bão, sóng thần. Mỗi năm trung bình có 9 – 10 cơn bão hình thành và hoạt động trên Biển Đông",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -19895,7 +20522,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ tuyệt đối 'đều xuất phát từ Biển Đông'. Nhiều cơn bão và sóng thần ở khu vực châu Á – Thái Bình Dương hình thành từ vùng biển Tây Bắc Thái Bình Dương hoặc vành đai địa chấn Thái Bình Dương chứ không phải tất cả đều bắt nguồn từ Biển Đông.",
             "explanation": "Sai ở cụm từ tuyệt đối 'đều xuất phát từ Biển Đông'. Nhiều cơn bão và sóng thần ở khu vực châu Á – Thái Bình Dương hình thành từ vùng biển Tây Bắc Thái Bình Dương hoặc vành đai địa chấn Thái Bình Dương chứ không phải tất cả đều bắt nguồn từ Biển Đông.",
-            "citation_quote": "Mỗi năm trung bình có 9 – 10 cơn bão hình thành và hoạt động trên Biển Đông thường từ tháng 5 đến hết tháng 10."
+            "citation_quote": "Mỗi năm trung bình có 9 – 10 cơn bão hình thành và hoạt động trên Biển Đông thường từ tháng 5 đến hết tháng 10.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -19904,7 +20532,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu khẳng định trực tiếp chính vị trí, địa lý và khí hậu đặc biệt là những yếu tố tạo nên sự đa dạng sinh học điển hình của vùng Biển Đông.",
             "explanation": "Đúng. Đoạn tư liệu khẳng định trực tiếp chính vị trí, địa lý và khí hậu đặc biệt là những yếu tố tạo nên sự đa dạng sinh học điển hình của vùng Biển Đông.",
-            "citation_quote": "Vị trí, địa lý và khí hậu đặc biệt tạo cho vùng Biển Đông sự đa dạng sinh học điển hình trên thế giới về cấu trúc thành phần loài động thực vật, hệ sinh thái và nguồn gen."
+            "citation_quote": "Vị trí, địa lý và khí hậu đặc biệt tạo cho vùng Biển Đông sự đa dạng sinh học điển hình trên thế giới về cấu trúc thành phần loài động thực vật, hệ sinh thái và nguồn gen.",
+            "key": "d"
           }
         ],
         "question_id": "ex_db2f3a9494_q0037",
@@ -19940,7 +20569,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối 'chỉ cung cấp thông tin về tiềm năng và những thuận lợi'. Ở câu cuối, đoạn tư liệu còn chỉ rõ những khó khăn lớn trong xây dựng cơ sở kinh tế tại Hoàng Sa và Trường Sa (xa bờ, khí hậu khắc nghiệt, thiếu nước ngọt, bão tố, dân cư thưa thớt).",
             "explanation": "Sai ở từ khóa tuyệt đối 'chỉ cung cấp thông tin về tiềm năng và những thuận lợi'. Ở câu cuối, đoạn tư liệu còn chỉ rõ những khó khăn lớn trong xây dựng cơ sở kinh tế tại Hoàng Sa và Trường Sa (xa bờ, khí hậu khắc nghiệt, thiếu nước ngọt, bão tố, dân cư thưa thớt).",
-            "citation_quote": "Tuy nhiên, do quần đảo Hoàng Sa và Trường Sa cách xa bờ, khí hậu khắc nghiệt, thiếu nước ngọt, bão tố quanh năm, dân cư còn khá thưa thớt nên khó khăn cho xây dựng các cơ sở kinh tế."
+            "citation_quote": "Tuy nhiên, do quần đảo Hoàng Sa và Trường Sa cách xa bờ, khí hậu khắc nghiệt, thiếu nước ngọt, bão tố quanh năm, dân cư còn khá thưa thớt nên khó khăn cho xây dựng các cơ sở kinh tế.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -19949,7 +20579,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối 'chỉ được hình thành ở hai quần đảo Hoàng Sa và Trường Sa'. Ngoài ngư trường Hoàng Sa – Trường Sa, vùng biển Việt Nam ở Biển Đông còn có nhiều ngư trường trọng điểm khác (như Hải Phòng – Quảng Ninh, Ninh Thuận – Bình Thuận – Bà Rịa - Vũng Tàu, Cà Mau – Kiên Giang).",
             "explanation": "Sai ở từ khóa tuyệt đối 'chỉ được hình thành ở hai quần đảo Hoàng Sa và Trường Sa'. Ngoài ngư trường Hoàng Sa – Trường Sa, vùng biển Việt Nam ở Biển Đông còn có nhiều ngư trường trọng điểm khác (như Hải Phòng – Quảng Ninh, Ninh Thuận – Bình Thuận – Bà Rịa - Vũng Tàu, Cà Mau – Kiên Giang).",
-            "citation_quote": "Vùng biển xung quanh các quần đảo Hoàng Sa và quần đảo Trường Sa tạo thành ngư trường khổng lồ cho đánh bắt hải sản xa bờ."
+            "citation_quote": "Vùng biển xung quanh các quần đảo Hoàng Sa và quần đảo Trường Sa tạo thành ngư trường khổng lồ cho đánh bắt hải sản xa bờ.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -19958,7 +20589,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu nêu rõ tại các đảo thuộc quần đảo Hoàng Sa và Trường Sa có thể phát triển ngành đóng tàu, ngư nghiệp, nuôi trồng thủy sản, du lịch, thể thao và nghỉ dưỡng.",
             "explanation": "Đúng. Tư liệu nêu rõ tại các đảo thuộc quần đảo Hoàng Sa và Trường Sa có thể phát triển ngành đóng tàu, ngư nghiệp, nuôi trồng thủy sản, du lịch, thể thao và nghỉ dưỡng.",
-            "citation_quote": "Tại các đảo có thể phát triển ngành đóng tàu, ngư nghiệp và nuôi trồng thủy sản, du lịch, thể thao, nghỉ dưỡng."
+            "citation_quote": "Tại các đảo có thể phát triển ngành đóng tàu, ngư nghiệp và nuôi trồng thủy sản, du lịch, thể thao, nghỉ dưỡng.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -19967,7 +20599,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối 'Trở ngại duy nhất'. Theo tư liệu, ngoài việc dân cư còn thưa thớt, hai quần đảo còn gặp nhiều trở ngại tự nhiên gay gắt như cách xa bờ, khí hậu khắc nghiệt, thiếu nước ngọt và bão tố quanh năm.",
             "explanation": "Sai ở từ khóa tuyệt đối 'Trở ngại duy nhất'. Theo tư liệu, ngoài việc dân cư còn thưa thớt, hai quần đảo còn gặp nhiều trở ngại tự nhiên gay gắt như cách xa bờ, khí hậu khắc nghiệt, thiếu nước ngọt và bão tố quanh năm.",
-            "citation_quote": "do quần đảo Hoàng Sa và Trường Sa cách xa bờ, khí hậu khắc nghiệt, thiếu nước ngọt, bão tố quanh năm, dân cư còn khá thưa thớt nên khó khăn cho xây dựng các cơ sở kinh tế."
+            "citation_quote": "do quần đảo Hoàng Sa và Trường Sa cách xa bờ, khí hậu khắc nghiệt, thiếu nước ngọt, bão tố quanh năm, dân cư còn khá thưa thớt nên khó khăn cho xây dựng các cơ sở kinh tế.",
+            "key": "d"
           }
         ],
         "question_id": "ex_db2f3a9494_q0038",
@@ -20003,7 +20636,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Những dẫn chứng về hành lang hàng hải quốc tế, các eo biển thương mại toàn cầu, mật độ tàu trọng tải lớn và khối lượng dầu khí vận chuyển qua Biển Đông khẳng định đây là địa bàn chiến lược quan trọng về kinh tế ở khu vực châu Á – Thái Bình Dương.",
             "explanation": "Đúng. Những dẫn chứng về hành lang hàng hải quốc tế, các eo biển thương mại toàn cầu, mật độ tàu trọng tải lớn và khối lượng dầu khí vận chuyển qua Biển Đông khẳng định đây là địa bàn chiến lược quan trọng về kinh tế ở khu vực châu Á – Thái Bình Dương.",
-            "citation_quote": "Biển Đông là tuyến đường giao thông biển huyết mạch kết nối Thái Bình Dương với Ấn Độ Dương, châu Âu với châu Á. Khu vực này có nhiều eo biển đặc biệt quan trọng đối với thương mại toàn cầu"
+            "citation_quote": "Biển Đông là tuyến đường giao thông biển huyết mạch kết nối Thái Bình Dương với Ấn Độ Dương, châu Âu với châu Á. Khu vực này có nhiều eo biển đặc biệt quan trọng đối với thương mại toàn cầu",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -20012,7 +20646,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở từ khóa tuyệt đối 'duy nhất'. Biển Đông là tuyến đường biển huyết mạch, ngắn nhất và thuận lợi nhất chứ không phải tuyến đường duy nhất nối Thái Bình Dương với Ấn Độ Dương (tàu biển vẫn có thể đi vòng qua các eo biển khác ở phía nam In-đô-nê-xi-a hoặc vòng qua châu Úc).",
             "explanation": "Sai ở từ khóa tuyệt đối 'duy nhất'. Biển Đông là tuyến đường biển huyết mạch, ngắn nhất và thuận lợi nhất chứ không phải tuyến đường duy nhất nối Thái Bình Dương với Ấn Độ Dương (tàu biển vẫn có thể đi vòng qua các eo biển khác ở phía nam In-đô-nê-xi-a hoặc vòng qua châu Úc).",
-            "citation_quote": "Biển Đông là tuyến đường giao thông biển huyết mạch kết nối Thái Bình Dương với Ấn Độ Dương, châu Âu với châu Á."
+            "citation_quote": "Biển Đông là tuyến đường giao thông biển huyết mạch kết nối Thái Bình Dương với Ấn Độ Dương, châu Âu với châu Á.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -20021,7 +20656,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu nhấn mạnh trong số nhiều eo biển quan trọng của khu vực, eo biển Ma-lắc-ca đặc biệt quan trọng, đóng vai trò là 'hành lang' hàng hải chính kết nối nhiều quốc gia lớn.",
             "explanation": "Đúng. Đoạn tư liệu nhấn mạnh trong số nhiều eo biển quan trọng của khu vực, eo biển Ma-lắc-ca đặc biệt quan trọng, đóng vai trò là 'hành lang' hàng hải chính kết nối nhiều quốc gia lớn.",
-            "citation_quote": "như eo Đài Loan, Ba – si, Ga – xpa, Ca – li – man – tan và đặc biệt là Ma – lắc – ca – “hành lang” hàng hải chính, kết nối nhiều nước"
+            "citation_quote": "như eo Đài Loan, Ba – si, Ga – xpa, Ca – li – man – tan và đặc biệt là Ma – lắc – ca – “hành lang” hàng hải chính, kết nối nhiều nước",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -20030,7 +20666,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ tuyệt đối 'đều có trọng tải từ 30 000 tấn trở lên'. Tư liệu chỉ nêu trong tổng số 150 – 200 tàu các loại qua lại mỗi ngày có 'hơn 10% là tàu có trọng tải từ 30 000 tấn trở lên', hoàn toàn không nói tất cả tàu chở dầu và khí hóa lỏng đều có trọng tải từ 30 000 tấn trở lên.",
             "explanation": "Sai ở cụm từ tuyệt đối 'đều có trọng tải từ 30 000 tấn trở lên'. Tư liệu chỉ nêu trong tổng số 150 – 200 tàu các loại qua lại mỗi ngày có 'hơn 10% là tàu có trọng tải từ 30 000 tấn trở lên', hoàn toàn không nói tất cả tàu chở dầu và khí hóa lỏng đều có trọng tải từ 30 000 tấn trở lên.",
-            "citation_quote": "Mỗi ngày có khoảng từ 150 – 200 tàu các loại qua lại Biển Đông, trong đó có khoảng 50% là tàu có trọng tải trên 5000 tấn, hơn 10% là tàu có trọng tải từ 30 000 tấn trở lên."
+            "citation_quote": "Mỗi ngày có khoảng từ 150 – 200 tàu các loại qua lại Biển Đông, trong đó có khoảng 50% là tàu có trọng tải trên 5000 tấn, hơn 10% là tàu có trọng tải từ 30 000 tấn trở lên.",
+            "key": "d"
           }
         ],
         "question_id": "ex_db2f3a9494_q0039",
@@ -20066,7 +20703,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'đưa ra nhiều bằng chứng khẳng định Hoàng Sa và Trường Sa thuộc chủ quyền của Việt Nam'. Đoạn trích Nghị quyết số 36-NQ/TW đề ra quan điểm, mục tiêu và phương hướng Chiến lược phát triển bền vững kinh tế biển gắn với quốc phòng, an ninh chứ không phải tài liệu công bố các bằng chứng lịch sử - pháp lý về Hoàng Sa, Trường Sa.",
             "explanation": "Sai ở cụm từ 'đưa ra nhiều bằng chứng khẳng định Hoàng Sa và Trường Sa thuộc chủ quyền của Việt Nam'. Đoạn trích Nghị quyết số 36-NQ/TW đề ra quan điểm, mục tiêu và phương hướng Chiến lược phát triển bền vững kinh tế biển gắn với quốc phòng, an ninh chứ không phải tài liệu công bố các bằng chứng lịch sử - pháp lý về Hoàng Sa, Trường Sa.",
-            "citation_quote": "Nghị quyết số 36 – NQ/TW ngày 22 - 10 – 2018 về Chiến lược phát triển bền vững kinh tế biển Việt Nam đến năm 2030, tầm nhìn đến năm 2045"
+            "citation_quote": "Nghị quyết số 36 – NQ/TW ngày 22 - 10 – 2018 về Chiến lược phát triển bền vững kinh tế biển Việt Nam đến năm 2030, tầm nhìn đến năm 2045",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -20075,7 +20713,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Văn kiện khẳng định biển (Biển Đông) là bộ phận cấu thành chủ quyền thiêng liêng, không gian sinh tồn, cửa ngõ giao lưu quốc tế và gắn bó mật thiết với sự nghiệp xây dựng, bảo vệ Tổ quốc Việt Nam.",
             "explanation": "Đúng. Văn kiện khẳng định biển (Biển Đông) là bộ phận cấu thành chủ quyền thiêng liêng, không gian sinh tồn, cửa ngõ giao lưu quốc tế và gắn bó mật thiết với sự nghiệp xây dựng, bảo vệ Tổ quốc Việt Nam.",
-            "citation_quote": "Biển là bộ phận cấu thành chủ quyền thiêng liêng của Tổ quốc, là không gian sinh tồn, cửa ngõ giao lưu quốc tế, gắn bó mật thiết với sự nghiệp xây dựng và bảo vệ Tổ quốc."
+            "citation_quote": "Biển là bộ phận cấu thành chủ quyền thiêng liêng của Tổ quốc, là không gian sinh tồn, cửa ngõ giao lưu quốc tế, gắn bó mật thiết với sự nghiệp xây dựng và bảo vệ Tổ quốc.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -20084,7 +20723,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'không liên quan đến những người dân sống trong khu vực đất liền'. Nghị quyết khẳng định phát triển bền vững kinh tế biển là quyền và nghĩa vụ của 'mọi tổ chức, doanh nghiệp và người dân Việt Nam' trên khắp cả nước, không phân biệt ven biển hay đất liền.",
             "explanation": "Sai ở cụm từ 'không liên quan đến những người dân sống trong khu vực đất liền'. Nghị quyết khẳng định phát triển bền vững kinh tế biển là quyền và nghĩa vụ của 'mọi tổ chức, doanh nghiệp và người dân Việt Nam' trên khắp cả nước, không phân biệt ven biển hay đất liền.",
-            "citation_quote": "Phát triển bền vững kinh tế biển Việt Nam là trách nhiệm của cả hệ thống chính trị, là quyền và nghĩa vụ của mọi tổ chức, doanh nghiệp và người dân Việt Nam"
+            "citation_quote": "Phát triển bền vững kinh tế biển Việt Nam là trách nhiệm của cả hệ thống chính trị, là quyền và nghĩa vụ của mọi tổ chức, doanh nghiệp và người dân Việt Nam",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -20093,7 +20733,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Văn kiện chỉ rõ phát triển bền vững kinh tế biển phải luôn gắn liền chặt chẽ với đảm bảo quốc phòng, an ninh, giữ vững độc lập, chủ quyền và toàn vẹn lãnh thổ.",
             "explanation": "Đúng. Văn kiện chỉ rõ phát triển bền vững kinh tế biển phải luôn gắn liền chặt chẽ với đảm bảo quốc phòng, an ninh, giữ vững độc lập, chủ quyền và toàn vẹn lãnh thổ.",
-            "citation_quote": "phát triển bền vững kinh tế biển gắn liền với đảm bảo quốc phòng, an ninh, giữ vững độc lập, chủ quyền và toàn vẹn lãnh thổ"
+            "citation_quote": "phát triển bền vững kinh tế biển gắn liền với đảm bảo quốc phòng, an ninh, giữ vững độc lập, chủ quyền và toàn vẹn lãnh thổ",
+            "key": "d"
           }
         ],
         "question_id": "ex_db2f3a9494_q0040",
@@ -21159,7 +21800,30 @@ window.GRADE11_ARCHIVE_EXAMS = [
           "Đề nghị chuyển quyền quản lý hai quần đảo cho một quốc gia khác."
         ],
         "ans": 0,
-        "answer": 0
+        "answer": 0,
+        "opts": [
+          "Tái khẳng định chủ quyền của Việt Nam đối với hai quần đảo Hoàng Sa và Trường Sa.",
+          "Đề nghị giao hai quần đảo cho Liên Hợp Quốc quản lý.",
+          "Tuyên bố từ bỏ yêu sách của Việt Nam đối với hai quần đảo.",
+          "Đề nghị chuyển quyền quản lý hai quần đảo cho một quốc gia khác."
+        ],
+        "correct_answer": "A",
+        "explain": "Tại Hội nghị Hòa bình Xan Phran-xi-xcô tháng 9-1951 (với sự tham dự của 51 quốc gia), Thủ tướng kiêm Ngoại trưởng Chính phủ Quốc gia Việt Nam Trần Văn Hữu đã long trọng tuyên bố tái khẳng định chủ quyền lâu đời của Việt Nam đối với hai quần đảo Hoàng Sa và Trường Sa, và tuyên bố này không gặp bất kì sự phản đối nào từ các nước tham dự. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Tại Hội nghị Hòa bình Xan Phran-xi-xcô tháng 9-1951 (với sự tham dự của 51 quốc gia), Thủ tướng kiêm Ngoại trưởng Chính phủ Quốc gia Việt Nam Trần Văn Hữu đã long trọng tuyên bố tái khẳng định chủ quyền lâu đời của Việt Nam đối với hai quần đảo Hoàng Sa và Trường Sa, và tuyên bố này không gặp bất kì sự phản đối nào từ các nước tham dự. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Đại diện Quốc gia Việt Nam đã tuyên bố tái khẳng định chủ quyền đối với Hoàng Sa và Trường Sa tại Hội nghị Xan Phran-xi-xcô năm 1951.",
+          "B": "Sai. Việt Nam không đề nghị giao hai quần đảo thuộc chủ quyền của mình cho Liên Hợp Quốc quản lý.",
+          "C": "Sai. Hoàn toàn trái ngược với tuyên bố khẳng định chủ quyền tại Hội nghị năm 1951.",
+          "D": "Sai. Việt Nam khẳng định chủ quyền không thể tách rời, không chuyển nhượng quyền quản lý cho quốc gia khác."
+        },
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Lich_Su_11_Tong_Hop_3_Bo_Sach.md — Bài 13: Quá trình xác lập và thực thi chủ quyền Hoàng Sa và Trường Sa",
+            "verbatim_quote": "tại Hội nghị Xan Phran-xi-xcô tháng 9-1951, Thủ tướng Chính phủ Quốc gia Việt Nam Trần Văn Hữu tuyên bố khẳng định chủ quyền Việt Nam đối với Hoàng Sa và Trường Sa không gặp bất kỳ sự phản đối nào của 51 quốc gia tham dự.",
+            "confidence": 0.99
+          }
+        ]
       },
       {
         "q": "Nội dung nào sau đây là một trong những khó khăn của Việt Nam trong việc bảo vệ quyền, chủ quyền và các lợi ích hợp pháp trên Biển Đông hiện nay?",
@@ -21256,7 +21920,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do từ khóa tuyệt đối 'Toàn bộ đoạn tư liệu'. Đoạn trích cung cấp thông tin tổng hợp về nhiều tiềm năng kinh tế biển (sinh vật biển, dầu khí ở thềm lục địa, du lịch biển và xây dựng cảng biển), chứ không chỉ nói về ngành khai thác và nuôi trồng thủy, hải sản.",
             "explanation": "Sai do từ khóa tuyệt đối 'Toàn bộ đoạn tư liệu'. Đoạn trích cung cấp thông tin tổng hợp về nhiều tiềm năng kinh tế biển (sinh vật biển, dầu khí ở thềm lục địa, du lịch biển và xây dựng cảng biển), chứ không chỉ nói về ngành khai thác và nuôi trồng thủy, hải sản.",
-            "citation_quote": "Trữ lượng dầu mỏ và khí đốt ở thềm lục địa Việt Nam... là tiềm năng cho phát triển kinh tế du lịch. Đặc biệt, hệ thống ven biển của Việt Nam có nhiều địa điểm thuận lợi cho việc xây dựng các cảng nước sâu và trung bình"
+            "citation_quote": "Trữ lượng dầu mỏ và khí đốt ở thềm lục địa Việt Nam... là tiềm năng cho phát triển kinh tế du lịch. Đặc biệt, hệ thống ven biển của Việt Nam có nhiều địa điểm thuận lợi cho việc xây dựng các cảng nước sâu và trung bình",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21265,7 +21930,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do thu hẹp phiến diện ở cụm từ 'bao gồm hai loại là thực vật và chim'. Tư liệu nêu Biển Đông có hơn 160 000 loài sinh vật, trong đó có gần 10 000 loài thực vật, 260 loài chim sống ở biển cùng hàng trăm nghìn loài động vật biển phong phú khác (như trữ lượng cá khoảng 5 triệu tấn/năm).",
             "explanation": "Sai do thu hẹp phiến diện ở cụm từ 'bao gồm hai loại là thực vật và chim'. Tư liệu nêu Biển Đông có hơn 160 000 loài sinh vật, trong đó có gần 10 000 loài thực vật, 260 loài chim sống ở biển cùng hàng trăm nghìn loài động vật biển phong phú khác (như trữ lượng cá khoảng 5 triệu tấn/năm).",
-            "citation_quote": "Biển Đông có nguồn tài nguyên sinh vật phong phú và đa dạng, có đến hơn 160 000 loài, gần 10 000 loài thực vật và 260 loài chim sống ở biển. Trong đó, trữ lượng cá ở vùng biển nước ta khoảng 5 triệu tấn/năm"
+            "citation_quote": "Biển Đông có nguồn tài nguyên sinh vật phong phú và đa dạng, có đến hơn 160 000 loài, gần 10 000 loài thực vật và 260 loài chim sống ở biển. Trong đó, trữ lượng cá ở vùng biển nước ta khoảng 5 triệu tấn/năm",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21274,7 +21940,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định bờ biển Việt Nam dài, có nhiều bãi cát, vịnh, hang động tự nhiên đẹp (Hạ Long, Hải Phòng, Đà Nẵng, Quy Nhơn, Nha Trang, Vũng Tàu, Hà Tiên...) tạo tiềm năng to lớn để phát triển kinh tế du lịch.",
             "explanation": "Đúng. Tư liệu khẳng định bờ biển Việt Nam dài, có nhiều bãi cát, vịnh, hang động tự nhiên đẹp (Hạ Long, Hải Phòng, Đà Nẵng, Quy Nhơn, Nha Trang, Vũng Tàu, Hà Tiên...) tạo tiềm năng to lớn để phát triển kinh tế du lịch.",
-            "citation_quote": "Bờ biển Việt Nam dài và có nhiều bãi cát, vịnh, hang động tự nhiên đẹp như Hạ Long, Hải Phòng, Đà Nẵng, Quy Nhơn, Nha Trang, Vũng Tàu, Hà Tiên,… là tiềm năng cho phát triển kinh tế du lịch."
+            "citation_quote": "Bờ biển Việt Nam dài và có nhiều bãi cát, vịnh, hang động tự nhiên đẹp như Hạ Long, Hải Phòng, Đà Nẵng, Quy Nhơn, Nha Trang, Vũng Tàu, Hà Tiên,… là tiềm năng cho phát triển kinh tế du lịch.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21283,7 +21950,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Câu cuối của đoạn tư liệu chỉ rõ hệ thống ven biển Việt Nam thuận lợi xây dựng các cảng nước sâu và trung bình, phục vụ tốt cho sự phát triển kinh tế của đất nước.",
             "explanation": "Đúng. Câu cuối của đoạn tư liệu chỉ rõ hệ thống ven biển Việt Nam thuận lợi xây dựng các cảng nước sâu và trung bình, phục vụ tốt cho sự phát triển kinh tế của đất nước.",
-            "citation_quote": "Đặc biệt, hệ thống ven biển của Việt Nam có nhiều địa điểm thuận lợi cho việc xây dựng các cảng nước sâu và trung bình, phục vụ tốt cho sự phát triển kinh tế đất nước."
+            "citation_quote": "Đặc biệt, hệ thống ven biển của Việt Nam có nhiều địa điểm thuận lợi cho việc xây dựng các cảng nước sâu và trung bình, phục vụ tốt cho sự phát triển kinh tế đất nước.",
+            "key": "d"
           }
         ],
         "question_id": "ex_5acc6b8d9a_q0031",
@@ -21319,7 +21987,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai đối tượng phản ánh ở cụm từ 'quá trình hình thành và phát triển của quần đảo Hoàng Sa'. Đoạn trích ghi chép việc chính quyền họ Nguyễn tổ chức đội Hoàng Sa và đội Bắc Hải đi làm nhiệm vụ khai thác sản vật và thực thi chủ quyền tại Hoàng Sa, Bắc Hải (Trường Sa), chứ không trình bày quá trình hình thành tự nhiên hay phát triển của quần đảo.",
             "explanation": "Sai đối tượng phản ánh ở cụm từ 'quá trình hình thành và phát triển của quần đảo Hoàng Sa'. Đoạn trích ghi chép việc chính quyền họ Nguyễn tổ chức đội Hoàng Sa và đội Bắc Hải đi làm nhiệm vụ khai thác sản vật và thực thi chủ quyền tại Hoàng Sa, Bắc Hải (Trường Sa), chứ không trình bày quá trình hình thành tự nhiên hay phát triển của quần đảo.",
-            "citation_quote": "Họ Nguyễn đặt đội Hoàng Sa 70 suất, lấy người xã An Vĩnh sung vào, cắt phiên mỗi năm cứ tháng 2 nhận giấy sai đi... Họ Nguyễn lại đặt đội Bắc Hải."
+            "citation_quote": "Họ Nguyễn đặt đội Hoàng Sa 70 suất, lấy người xã An Vĩnh sung vào, cắt phiên mỗi năm cứ tháng 2 nhận giấy sai đi... Họ Nguyễn lại đặt đội Bắc Hải.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21328,7 +21997,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Chính quyền chúa Nguyễn ở Đàng Trong ('Họ Nguyễn' trong tư liệu) và sau đó là vương triều Nguyễn (vua Gia Long tái lập năm 1803) đặt ra đội Hoàng Sa và đội Bắc Hải hoạt động theo lệnh nhà nước nhằm khai thác kinh tế biển và thực thi quyền quản lý chủ quyền đối với hai quần đảo Hoàng Sa và Trường Sa.",
             "explanation": "Đúng. Chính quyền chúa Nguyễn ở Đàng Trong ('Họ Nguyễn' trong tư liệu) và sau đó là vương triều Nguyễn (vua Gia Long tái lập năm 1803) đặt ra đội Hoàng Sa và đội Bắc Hải hoạt động theo lệnh nhà nước nhằm khai thác kinh tế biển và thực thi quyền quản lý chủ quyền đối với hai quần đảo Hoàng Sa và Trường Sa.",
-            "citation_quote": "Trước năm 1884: Nhà nước phong kiến Việt Nam là nhà nước đầu tiên trong lịch sử chiếm hữu và thực thi chủ quyền liên tục, hòa bình ít nhất từ thế kỉ XVII: Chúa Nguyễn lập đội Hoàng Sa và đội Bắc Hải; các vua triều Nguyễn..."
+            "citation_quote": "Trước năm 1884: Nhà nước phong kiến Việt Nam là nhà nước đầu tiên trong lịch sử chiếm hữu và thực thi chủ quyền liên tục, hòa bình ít nhất từ thế kỉ XVII: Chúa Nguyễn lập đội Hoàng Sa và đội Bắc Hải; các vua triều Nguyễn...",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21337,7 +22007,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai mốc thời gian ở cụm từ 'từ tháng 2 đến tháng 10' (và trong tư liệu là chính quyền 'Họ Nguyễn' – chúa Nguyễn khởi lập). Tư liệu ghi rõ đội Hoàng Sa gồm 70 suất đi làm nhiệm vụ định kì hằng năm từ tháng 2 nhận giấy sai đi, mang lương đủ ăn 6 tháng và 'Đến kì tháng 8 thì về', không phải tháng 10.",
             "explanation": "Sai mốc thời gian ở cụm từ 'từ tháng 2 đến tháng 10' (và trong tư liệu là chính quyền 'Họ Nguyễn' – chúa Nguyễn khởi lập). Tư liệu ghi rõ đội Hoàng Sa gồm 70 suất đi làm nhiệm vụ định kì hằng năm từ tháng 2 nhận giấy sai đi, mang lương đủ ăn 6 tháng và 'Đến kì tháng 8 thì về', không phải tháng 10.",
-            "citation_quote": "cắt phiên mỗi năm cứ tháng 2 nhận giấy sai đi, mang lương đủ ăn sáu tháng... Đến kì tháng 8 thì về."
+            "citation_quote": "cắt phiên mỗi năm cứ tháng 2 nhận giấy sai đi, mang lương đủ ăn sáu tháng... Đến kì tháng 8 thì về.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21346,7 +22017,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu mô tả cụ thể nhiệm vụ thu lượm hóa vật từ các tàu gặp nạn (gươm ngựa, hoa bạc, đồng, chì, súng, ngà voi, đồ sứ...) cùng khai thác hải sản quý (đồi mồi, hải sâm, ốc vân...) tại khu vực quần đảo Hoàng Sa và xứ Bắc Hải (Trường Sa).",
             "explanation": "Đúng. Tư liệu mô tả cụ thể nhiệm vụ thu lượm hóa vật từ các tàu gặp nạn (gươm ngựa, hoa bạc, đồng, chì, súng, ngà voi, đồ sứ...) cùng khai thác hải sản quý (đồi mồi, hải sâm, ốc vân...) tại khu vực quần đảo Hoàng Sa và xứ Bắc Hải (Trường Sa).",
-            "citation_quote": "Lấy được hoá vật của tàu như là gươm ngựa, hoa bạc, hòn bạc, đổ đổng, khối chì, súng, ngà voi, đổ sứ, đổ chiêm, cùng là vỏ đồi mồi, hải sâm, hạt ốc vân rất nhiều..."
+            "citation_quote": "Lấy được hoá vật của tàu như là gươm ngựa, hoa bạc, hòn bạc, đổ đổng, khối chì, súng, ngà voi, đổ sứ, đổ chiêm, cùng là vỏ đồi mồi, hải sâm, hạt ốc vân rất nhiều...",
+            "key": "d"
           }
         ],
         "question_id": "ex_5acc6b8d9a_q0032",
@@ -21382,7 +22054,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai niên đại ở cụm từ 'thế kỉ XVIII'. Các sự kiện trong đoạn tư liệu diễn ra vào các năm 1803, 1815, 1816 (thời Gia Long) và 1833, 1834, 1836 (thời Minh Mạng), đều thuộc nửa đầu thế kỉ XIX chứ không phải thế kỉ XVIII.",
             "explanation": "Sai niên đại ở cụm từ 'thế kỉ XVIII'. Các sự kiện trong đoạn tư liệu diễn ra vào các năm 1803, 1815, 1816 (thời Gia Long) và 1833, 1834, 1836 (thời Minh Mạng), đều thuộc nửa đầu thế kỉ XIX chứ không phải thế kỉ XVIII.",
-            "citation_quote": "Tháng 7 - 1803, vua Gia Long cho lập lại đội Hoàng Sa... Trong các năm 1833, 1834, 1836, vua Minh Mạng đã chỉ thị cho Bộ Công phái người ra Hoàng Sa"
+            "citation_quote": "Tháng 7 - 1803, vua Gia Long cho lập lại đội Hoàng Sa... Trong các năm 1833, 1834, 1836, vua Minh Mạng đã chỉ thị cho Bộ Công phái người ra Hoàng Sa",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21391,7 +22064,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Cụm từ 'cho lập lại đội Hoàng Sa' vào tháng 7 – 1803 chứng tỏ đội Hoàng Sa đã được thành lập từ thời kì trước (thời các chúa Nguyễn ở Đàng Trong từ thế kỉ XVII) và được vua Gia Long tái lập sau khi vương triều Nguyễn ra đời.",
             "explanation": "Đúng. Cụm từ 'cho lập lại đội Hoàng Sa' vào tháng 7 – 1803 chứng tỏ đội Hoàng Sa đã được thành lập từ thời kì trước (thời các chúa Nguyễn ở Đàng Trong từ thế kỉ XVII) và được vua Gia Long tái lập sau khi vương triều Nguyễn ra đời.",
-            "citation_quote": "Tháng 7 - 1803, vua Gia Long cho lập lại đội Hoàng Sa, lấy Cai cơ Võ văn Phú làm Thủ ngự cửa biển Sa Kỳ"
+            "citation_quote": "Tháng 7 - 1803, vua Gia Long cho lập lại đội Hoàng Sa, lấy Cai cơ Võ văn Phú làm Thủ ngự cửa biển Sa Kỳ",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21400,7 +22074,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu ghi rõ sang đời vua Minh Mạng, việc đo đạc thủy trình chủ yếu giao cho thủy quân thực hiện, đồng thời chỉ thị dựng bia chủ quyền, đem bài gỗ làm dấu mốc và vẽ bản đồ tại quần đảo Hoàng Sa.",
             "explanation": "Đúng. Tư liệu ghi rõ sang đời vua Minh Mạng, việc đo đạc thủy trình chủ yếu giao cho thủy quân thực hiện, đồng thời chỉ thị dựng bia chủ quyền, đem bài gỗ làm dấu mốc và vẽ bản đồ tại quần đảo Hoàng Sa.",
-            "citation_quote": "Sang đời Minh Mạng, việc đo đạc thủy trình chủ yếu giao cho thủy quân thực hiện. Trong các năm 1833, 1834, 1836, vua Minh Mạng đã chỉ thị cho Bộ Công phái người ra Hoàng Sa để dựng bia chủ quyền, đo đạc thủy trình, vẽ bản đồ…"
+            "citation_quote": "Sang đời Minh Mạng, việc đo đạc thủy trình chủ yếu giao cho thủy quân thực hiện. Trong các năm 1833, 1834, 1836, vua Minh Mạng đã chỉ thị cho Bộ Công phái người ra Hoàng Sa để dựng bia chủ quyền, đo đạc thủy trình, vẽ bản đồ…",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21409,7 +22084,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'chưa cao'. Việc liên tục tái lập đội Hoàng Sa, cử thủy quân nhà nước ra cắm cờ, đo đạc thủy trình, dựng bia, đóng dấu mốc và vẽ bản đồ chứng minh ý thức xác lập, bảo vệ chủ quyền biển đảo của vua Gia Long và Minh Mạng là rất cao và kiên quyết.",
             "explanation": "Sai ở cụm từ 'chưa cao'. Việc liên tục tái lập đội Hoàng Sa, cử thủy quân nhà nước ra cắm cờ, đo đạc thủy trình, dựng bia, đóng dấu mốc và vẽ bản đồ chứng minh ý thức xác lập, bảo vệ chủ quyền biển đảo của vua Gia Long và Minh Mạng là rất cao và kiên quyết.",
-            "citation_quote": "Năm 1816, vua Gia Long cho lực lượng ra quần đảo Hoàng Sa cắm cờ để xác định chủ quyền... dựng bia chủ quyền, đo đạc thủy trình, vẽ bản đồ"
+            "citation_quote": "Năm 1816, vua Gia Long cho lực lượng ra quần đảo Hoàng Sa cắm cờ để xác định chủ quyền... dựng bia chủ quyền, đo đạc thủy trình, vẽ bản đồ",
+            "key": "d"
           }
         ],
         "question_id": "ex_5acc6b8d9a_q0033",
@@ -21445,7 +22121,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai niên đại ở cụm từ 'thế kỉ XVIII'. Tư liệu ghi rõ Đại Nam nhất thống toàn đồ được vẽ vào khoảng năm 1838 dưới thời Nguyễn, tức thuộc nửa đầu thế kỉ XIX chứ không phải thế kỉ XVIII.",
             "explanation": "Sai niên đại ở cụm từ 'thế kỉ XVIII'. Tư liệu ghi rõ Đại Nam nhất thống toàn đồ được vẽ vào khoảng năm 1838 dưới thời Nguyễn, tức thuộc nửa đầu thế kỉ XIX chứ không phải thế kỉ XVIII.",
-            "citation_quote": "Đại Nam nhất thống toàn đồ là bản đồ Việt Nam dưới thời Nguyễn, được vẽ vào khoảng năm 1838"
+            "citation_quote": "Đại Nam nhất thống toàn đồ là bản đồ Việt Nam dưới thời Nguyễn, được vẽ vào khoảng năm 1838",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21454,7 +22131,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đại Nam nhất thống toàn đồ ghi rõ địa danh 'Hoàng Sa' và 'Vạn Lý Trường Sa' nằm trong cương vực lãnh thổ Việt Nam, là tư liệu bản đồ lịch sử có giá trị pháp lý cao khẳng định chủ quyền của Việt Nam.",
             "explanation": "Đúng. Đại Nam nhất thống toàn đồ ghi rõ địa danh 'Hoàng Sa' và 'Vạn Lý Trường Sa' nằm trong cương vực lãnh thổ Việt Nam, là tư liệu bản đồ lịch sử có giá trị pháp lý cao khẳng định chủ quyền của Việt Nam.",
-            "citation_quote": "ghi rõ “Hoàng Sa”, “Vạn Lý Trường Sa” thuộc lãnh thổ Việt Nam, phía ngoài các đảo ven bờ miền Trung Việt Nam thuộc lãnh thổ Việt Nam."
+            "citation_quote": "ghi rõ “Hoàng Sa”, “Vạn Lý Trường Sa” thuộc lãnh thổ Việt Nam, phía ngoài các đảo ven bờ miền Trung Việt Nam thuộc lãnh thổ Việt Nam.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21463,7 +22141,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu dẫn chứng bài khảo cứu của Gút-láp đăng trên Tạp chí Hội Địa lí Hoàng gia Luân Đôn (Anh, năm 1849) xác nhận Pa-ra-xeo (Hoàng Sa, tên Việt Nam là 'Cát Vàng') thuộc lãnh thổ Việt Nam.",
             "explanation": "Đúng. Đoạn tư liệu dẫn chứng bài khảo cứu của Gút-láp đăng trên Tạp chí Hội Địa lí Hoàng gia Luân Đôn (Anh, năm 1849) xác nhận Pa-ra-xeo (Hoàng Sa, tên Việt Nam là 'Cát Vàng') thuộc lãnh thổ Việt Nam.",
-            "citation_quote": "Trong bài “Địa lý Vương quốc Cô – chin – chi – na” (Tạp chí Hội Địa lí Hoàng gia Luân Đôn, Tập 19, 1849, tr.93) của Gút – láp, có đoạn ghi rõ Pa – ra – xeo (tức Hoàng Sa) thuộc lãnh thổ Việt Nam"
+            "citation_quote": "Trong bài “Địa lý Vương quốc Cô – chin – chi – na” (Tạp chí Hội Địa lí Hoàng gia Luân Đôn, Tập 19, 1849, tr.93) của Gút – láp, có đoạn ghi rõ Pa – ra – xeo (tức Hoàng Sa) thuộc lãnh thổ Việt Nam",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21472,7 +22151,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do từ khóa tuyệt đối 'duy nhất'. Ngoài Đại Nam nhất thống toàn đồ, Việt Nam còn lưu giữ nhiều bản đồ cổ và hiện đại khác thể hiện chủ quyền đối với Hoàng Sa, Trường Sa như Toản tập Thiên Nam tứ chí lộ đồ thư (thế kỉ XVII), Giáp Ngọ niên bình Nam đồ (1774) và hệ thống bản đồ hành chính quốc gia hiện nay.",
             "explanation": "Sai do từ khóa tuyệt đối 'duy nhất'. Ngoài Đại Nam nhất thống toàn đồ, Việt Nam còn lưu giữ nhiều bản đồ cổ và hiện đại khác thể hiện chủ quyền đối với Hoàng Sa, Trường Sa như Toản tập Thiên Nam tứ chí lộ đồ thư (thế kỉ XVII), Giáp Ngọ niên bình Nam đồ (1774) và hệ thống bản đồ hành chính quốc gia hiện nay.",
-            "citation_quote": "Sử liệu - bản đồ gốc chứng minh: Toản tập Thiên Nam tứ chí lộ đồ thư (Đỗ Bá, thế kỉ XVII)... và Đại Nam nhất thống toàn đồ (vẽ khoảng năm 1838 thời Nguyễn)"
+            "citation_quote": "Sử liệu - bản đồ gốc chứng minh: Toản tập Thiên Nam tứ chí lộ đồ thư (Đỗ Bá, thế kỉ XVII)... và Đại Nam nhất thống toàn đồ (vẽ khoảng năm 1838 thời Nguyễn)",
+            "key": "d"
           }
         ],
         "question_id": "ex_5acc6b8d9a_q0034",
@@ -21508,7 +22188,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định Việt Nam có chủ trương nhất quán giải quyết các tranh chấp, bất đồng trên biển bằng biện pháp hòa bình và chủ động đàm phán thương lượng với các quốc gia liên quan.",
             "explanation": "Đúng. Tư liệu khẳng định Việt Nam có chủ trương nhất quán giải quyết các tranh chấp, bất đồng trên biển bằng biện pháp hòa bình và chủ động đàm phán thương lượng với các quốc gia liên quan.",
-            "citation_quote": "Với chủ trương nhất quán giải quyết các tranh chấp, bất đồng trên biển bằng biện pháp hòa bình... Việt Nam đã chủ động cùng các quốc gia có liên quan đàm phán"
+            "citation_quote": "Với chủ trương nhất quán giải quyết các tranh chấp, bất đồng trên biển bằng biện pháp hòa bình... Việt Nam đã chủ động cùng các quốc gia có liên quan đàm phán",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21517,7 +22198,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Đoạn tư liệu nhấn mạnh Việt Nam đã áp dụng có hiệu quả Công ước Liên hợp quốc về Luật Biển năm 1982 (UNCLOS 1982) làm cơ sở pháp lý quốc tế để đàm phán, phân định các vùng biển chồng lấn.",
             "explanation": "Đúng. Đoạn tư liệu nhấn mạnh Việt Nam đã áp dụng có hiệu quả Công ước Liên hợp quốc về Luật Biển năm 1982 (UNCLOS 1982) làm cơ sở pháp lý quốc tế để đàm phán, phân định các vùng biển chồng lấn.",
-            "citation_quote": "Việt Nam đã có nhiều nỗ lực trong việc áp dụng có hiệu quả Công ước Liên hợp quốc về Luật Biển năm 1982 để giải quyết các tranh chấp về phân định biển với các nước láng giềng."
+            "citation_quote": "Việt Nam đã có nhiều nỗ lực trong việc áp dụng có hiệu quả Công ước Liên hợp quốc về Luật Biển năm 1982 để giải quyết các tranh chấp về phân định biển với các nước láng giềng.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21526,7 +22208,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu chứng minh Việt Nam đã chủ động đàm phán, kí kết nhiều thỏa thuận phân định và hợp tác trên biển với Ma-lai-xi-a, Thái Lan, Trung Quốc, In-đô-nê-xi-a, góp phần kiến tạo môi trường ổn định, hòa bình, hợp tác và phát triển.",
             "explanation": "Đúng. Tư liệu chứng minh Việt Nam đã chủ động đàm phán, kí kết nhiều thỏa thuận phân định và hợp tác trên biển với Ma-lai-xi-a, Thái Lan, Trung Quốc, In-đô-nê-xi-a, góp phần kiến tạo môi trường ổn định, hòa bình, hợp tác và phát triển.",
-            "citation_quote": "Việt Nam đã chủ động cùng các quốc gia có liên quan đàm phán, phân định các vùng biển chồng lấn theo quy định của Công ước, góp phần tạo môi trường ổn định, hòa bình, hợp tác và phát triển"
+            "citation_quote": "Việt Nam đã chủ động cùng các quốc gia có liên quan đàm phán, phân định các vùng biển chồng lấn theo quy định của Công ước, góp phần tạo môi trường ổn định, hòa bình, hợp tác và phát triển",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21535,7 +22218,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do đánh tráo nội dung thỏa thuận giữa các nước ở cụm từ 'thỏa thuận hợp tác phát triển dầu khí trên biển năm 2003'. Theo tư liệu, năm 2003 Việt Nam và In-đô-nê-xi-a kí hiệp định 'phân định thềm lục địa'; còn 'thỏa thuận hợp tác cùng phát triển dầu khí' là kí với Ma-lai-xi-a vào năm 1992.",
             "explanation": "Sai do đánh tráo nội dung thỏa thuận giữa các nước ở cụm từ 'thỏa thuận hợp tác phát triển dầu khí trên biển năm 2003'. Theo tư liệu, năm 2003 Việt Nam và In-đô-nê-xi-a kí hiệp định 'phân định thềm lục địa'; còn 'thỏa thuận hợp tác cùng phát triển dầu khí' là kí với Ma-lai-xi-a vào năm 1992.",
-            "citation_quote": "kí thỏa thuận hợp tác cùng phát triển dầu khí với Ma – lai – xi – a (1992)... phân định thềm lục địa với In – đô – nê – xi – a (2003)."
+            "citation_quote": "kí thỏa thuận hợp tác cùng phát triển dầu khí với Ma – lai – xi – a (1992)... phân định thềm lục địa với In – đô – nê – xi – a (2003).",
+            "key": "d"
           }
         ],
         "question_id": "ex_5acc6b8d9a_q0035",
@@ -21571,7 +22255,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. 'Sự kiện 14 – 3' (ngày 14 – 3 – 1988) được nhắc tới trong đoạn trích chính là cuộc chiến đấu anh dũng của các cán bộ, chiến sĩ Hải quân nhân dân Việt Nam bảo vệ chủ quyền tại đảo đá Gạc Ma (thuộc quần đảo Trường Sa) trước sự tấn công của tàu chiến Trung Quốc.",
             "explanation": "Đúng. 'Sự kiện 14 – 3' (ngày 14 – 3 – 1988) được nhắc tới trong đoạn trích chính là cuộc chiến đấu anh dũng của các cán bộ, chiến sĩ Hải quân nhân dân Việt Nam bảo vệ chủ quyền tại đảo đá Gạc Ma (thuộc quần đảo Trường Sa) trước sự tấn công của tàu chiến Trung Quốc.",
-            "citation_quote": "“sự kiện 14 – 3” cũng lùi vào dĩ vãng... Trận chiến Gạc Ma đã được ghi trong chính sử Hải quân. Trận chiến ấy là nỗi đau mang hồn Tổ quốc. 64 liệt sĩ đã ngã xuống"
+            "citation_quote": "“sự kiện 14 – 3” cũng lùi vào dĩ vãng... Trận chiến Gạc Ma đã được ghi trong chính sử Hải quân. Trận chiến ấy là nỗi đau mang hồn Tổ quốc. 64 liệt sĩ đã ngã xuống",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21580,7 +22265,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'vừa để khơi dậy mối thù hằn dân tộc'. Việc nhắc nhớ sự kiện Gạc Ma nhằm tri ân sự hi sinh cao cả của các liệt sĩ và rút ra bài học phát huy sức mạnh dân tộc để bảo vệ hòa bình, chủ quyền biển đảo, hoàn toàn không nhằm kích động thù hằn dân tộc.",
             "explanation": "Sai ở cụm từ 'vừa để khơi dậy mối thù hằn dân tộc'. Việc nhắc nhớ sự kiện Gạc Ma nhằm tri ân sự hi sinh cao cả của các liệt sĩ và rút ra bài học phát huy sức mạnh dân tộc để bảo vệ hòa bình, chủ quyền biển đảo, hoàn toàn không nhằm kích động thù hằn dân tộc.",
-            "citation_quote": "Máu xương hôm qua đổ xuống là bài học để hôm nay chúng ta giữ biển, đảo bằng sức mạnh dân tộc."
+            "citation_quote": "Máu xương hôm qua đổ xuống là bài học để hôm nay chúng ta giữ biển, đảo bằng sức mạnh dân tộc.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21589,7 +22275,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'nỗi đau ấy cần phải được quên đi'. Trái ngược hoàn toàn với nhận định trên, đoạn tư liệu khẳng định 'những trái tim Việt Nam vẫn không thể nào quên khúc bi tráng' và 64 liệt sĩ 'mãi mãi bất tử trong lòng nhân dân'.",
             "explanation": "Sai ở cụm từ 'nỗi đau ấy cần phải được quên đi'. Trái ngược hoàn toàn với nhận định trên, đoạn tư liệu khẳng định 'những trái tim Việt Nam vẫn không thể nào quên khúc bi tráng' và 64 liệt sĩ 'mãi mãi bất tử trong lòng nhân dân'.",
-            "citation_quote": "Dù thời gian, năm tháng trôi, những trái tim Việt Nam vẫn không thể nào quên khúc bi tráng của những chiến sĩ hải quân Việt Nam... 64 liệt sĩ đã ngã xuống, mãi mãi bất tử trong lòng nhân dân."
+            "citation_quote": "Dù thời gian, năm tháng trôi, những trái tim Việt Nam vẫn không thể nào quên khúc bi tráng của những chiến sĩ hải quân Việt Nam... 64 liệt sĩ đã ngã xuống, mãi mãi bất tử trong lòng nhân dân.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21598,7 +22285,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do từ khóa tuyệt đối 'chỉ được ghi chép trong chính sử của Hải quân Việt Nam'. Ngoài chính sử Hải quân, sự kiện Gạc Ma (3 – 1988) còn được ghi nhận trang trọng trong các công trình lịch sử quốc gia, sách giáo khoa Lịch sử THPT (GDPT 2018), văn kiện ngoại giao và báo chí.",
             "explanation": "Sai do từ khóa tuyệt đối 'chỉ được ghi chép trong chính sử của Hải quân Việt Nam'. Ngoài chính sử Hải quân, sự kiện Gạc Ma (3 – 1988) còn được ghi nhận trang trọng trong các công trình lịch sử quốc gia, sách giáo khoa Lịch sử THPT (GDPT 2018), văn kiện ngoại giao và báo chí.",
-            "citation_quote": "Tháng 3-1988, cán bộ, chiến sĩ Hải quân nhân dân Việt Nam anh dũng chiến đấu bảo vệ các đảo đá Gạc Ma, Cô Lin, Len Đao thuộc quần đảo Trường Sa."
+            "citation_quote": "Tháng 3-1988, cán bộ, chiến sĩ Hải quân nhân dân Việt Nam anh dũng chiến đấu bảo vệ các đảo đá Gạc Ma, Cô Lin, Len Đao thuộc quần đảo Trường Sa.",
+            "key": "d"
           }
         ],
         "question_id": "ex_5acc6b8d9a_q0036",
@@ -21634,7 +22322,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. UNCLOS (United Nations Convention on the Law of the Sea) là tên viết tắt tiếng Anh của Công ước Liên hợp quốc về Luật Biển năm 1982, được ghi chú rõ ở cuối đoạn tư liệu.",
             "explanation": "Đúng. UNCLOS (United Nations Convention on the Law of the Sea) là tên viết tắt tiếng Anh của Công ước Liên hợp quốc về Luật Biển năm 1982, được ghi chú rõ ở cuối đoạn tư liệu.",
-            "citation_quote": "phù hợp với Hiến chương Liên hợp quốc và Công ước Luật biển năm 1982 của Liên hợp quốc (UNCLOS)."
+            "citation_quote": "phù hợp với Hiến chương Liên hợp quốc và Công ước Luật biển năm 1982 của Liên hợp quốc (UNCLOS).",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21643,7 +22332,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai mốc thời gian ở cụm từ 'Năm 2021'. Đoạn tư liệu ghi rõ ngày 12 – 7 – 2021 là dịp 'kỉ niệm 5 năm' Tòa trọng tài vụ kiện Biển Đông ra Phán quyết cuối cùng; do đó Phán quyết này được ban hành vào năm 2016 (2021 - 5 = 2016), không phải năm 2021.",
             "explanation": "Sai mốc thời gian ở cụm từ 'Năm 2021'. Đoạn tư liệu ghi rõ ngày 12 – 7 – 2021 là dịp 'kỉ niệm 5 năm' Tòa trọng tài vụ kiện Biển Đông ra Phán quyết cuối cùng; do đó Phán quyết này được ban hành vào năm 2016 (2021 - 5 = 2016), không phải năm 2021.",
-            "citation_quote": "Ngày 12 – 7 – 2021, trả lời câu hỏi của phóng viên đề nghị cho biết bình luận của Việt Nam nhân dịp kỉ niệm 5 năm Tòa trọng tài vụ kiện Biển Đông ra Phán quyết cuối cùng về vụ kiện của Phi – lip – pin"
+            "citation_quote": "Ngày 12 – 7 – 2021, trả lời câu hỏi của phóng viên đề nghị cho biết bình luận của Việt Nam nhân dịp kỉ niệm 5 năm Tòa trọng tài vụ kiện Biển Đông ra Phán quyết cuối cùng về vụ kiện của Phi – lip – pin",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21652,7 +22342,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'chưa thật sự phù hợp'. Lập trường kiên quyết bảo vệ chủ quyền gắn liền với giải quyết tranh chấp bằng biện pháp hòa bình dựa trên luật pháp quốc tế phản ánh đúng truyền thống yêu chuộng hòa bình, lợi ích tối cao và nguyện vọng chính đáng của nhân dân Việt Nam.",
             "explanation": "Sai ở cụm từ 'chưa thật sự phù hợp'. Lập trường kiên quyết bảo vệ chủ quyền gắn liền với giải quyết tranh chấp bằng biện pháp hòa bình dựa trên luật pháp quốc tế phản ánh đúng truyền thống yêu chuộng hòa bình, lợi ích tối cao và nguyện vọng chính đáng của nhân dân Việt Nam.",
-            "citation_quote": "Lập trường của Việt Nam về việc giải quyết các tranh chấp liên quan ở Biển Đông là rõ ràng và nhất quán"
+            "citation_quote": "Lập trường của Việt Nam về việc giải quyết các tranh chấp liên quan ở Biển Đông là rõ ràng và nhất quán",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21661,7 +22352,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu nêu rõ lập trường nhất quán của Việt Nam là luôn ủng hộ giải quyết các tranh chấp về chủ quyền, quyền chủ quyền và quyền tài phán ở Biển Đông thông qua các tiến trình ngoại giao và pháp lý bằng biện pháp hòa bình.",
             "explanation": "Đúng. Tư liệu nêu rõ lập trường nhất quán của Việt Nam là luôn ủng hộ giải quyết các tranh chấp về chủ quyền, quyền chủ quyền và quyền tài phán ở Biển Đông thông qua các tiến trình ngoại giao và pháp lý bằng biện pháp hòa bình.",
-            "citation_quote": "Việt Nam luôn ủng hộ việc giải quyết các tranh chấp về chủ quyền, quyền chủ quyền và quyền tài phán ở Biển Đông thông qua các tiến trình ngoại giao và pháp lý"
+            "citation_quote": "Việt Nam luôn ủng hộ việc giải quyết các tranh chấp về chủ quyền, quyền chủ quyền và quyền tài phán ở Biển Đông thông qua các tiến trình ngoại giao và pháp lý",
+            "key": "d"
           }
         ],
         "question_id": "ex_5acc6b8d9a_q0037",
@@ -21697,7 +22389,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Lễ khao lề thế lính Hoàng Sa là nghi lễ văn hóa dân gian truyền thống lâu đời được các tộc họ người dân huyện đảo Lý Sơn (tỉnh Quảng Ngãi) gìn giữ và lưu truyền.",
             "explanation": "Đúng. Lễ khao lề thế lính Hoàng Sa là nghi lễ văn hóa dân gian truyền thống lâu đời được các tộc họ người dân huyện đảo Lý Sơn (tỉnh Quảng Ngãi) gìn giữ và lưu truyền.",
-            "citation_quote": "Người dân Lý Sơn đến nay vẫn lưu truyền câu ca: “Hoàng Sa trời nước mênh mông... Tháng hai/ba khao lề thế lính Hoàng Sa”"
+            "citation_quote": "Người dân Lý Sơn đến nay vẫn lưu truyền câu ca: “Hoàng Sa trời nước mênh mông... Tháng hai/ba khao lề thế lính Hoàng Sa”",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21706,7 +22399,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định nghi lễ này gắn liền với lịch sử ra đời và hoạt động của đội Hoàng Sa, phản ánh lịch sử bảo vệ chủ quyền của Việt Nam đối với quần đảo Hoàng Sa và quần đảo Trường Sa.",
             "explanation": "Đúng. Tư liệu khẳng định nghi lễ này gắn liền với lịch sử ra đời và hoạt động của đội Hoàng Sa, phản ánh lịch sử bảo vệ chủ quyền của Việt Nam đối với quần đảo Hoàng Sa và quần đảo Trường Sa.",
-            "citation_quote": "Lễ khao lề thế lính Hoàng Sa góp phần phản ánh về lịch sử bảo vệ chủ quyền lãnh thổ của Việt Nam trên vùng Biển Đông, đặc biệt là chủ quyền đối với quần đảo Hoàng Sa và quần đảo Trường Sa. Nghi lễ này gắn liền với lịch sử ra đời và hoạt động của đội Hoàng Sa"
+            "citation_quote": "Lễ khao lề thế lính Hoàng Sa góp phần phản ánh về lịch sử bảo vệ chủ quyền lãnh thổ của Việt Nam trên vùng Biển Đông, đặc biệt là chủ quyền đối với quần đảo Hoàng Sa và quần đảo Trường Sa. Nghi lễ này gắn liền với lịch sử ra đời và hoạt động của đội Hoàng Sa",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21715,7 +22409,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai khái niệm ở cụm từ 'di sản văn hóa vật thể quốc gia'. Tư liệu ghi rõ tháng 4 – 2013, Lễ khao lề thế lính Hoàng Sa được đưa vào danh mục 'Di sản văn hóa phi vật thể quốc gia' (vì lễ hội truyền thống thuộc loại hình văn hóa phi vật thể).",
             "explanation": "Sai khái niệm ở cụm từ 'di sản văn hóa vật thể quốc gia'. Tư liệu ghi rõ tháng 4 – 2013, Lễ khao lề thế lính Hoàng Sa được đưa vào danh mục 'Di sản văn hóa phi vật thể quốc gia' (vì lễ hội truyền thống thuộc loại hình văn hóa phi vật thể).",
-            "citation_quote": "Tháng 4 – 2013, Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch đã kí quyết định đưa lễ khao lề thế lính Hoàng Sa vào danh mục Di sản văn hóa phi vật thể quốc gia."
+            "citation_quote": "Tháng 4 – 2013, Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch đã kí quyết định đưa lễ khao lề thế lính Hoàng Sa vào danh mục Di sản văn hóa phi vật thể quốc gia.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21724,7 +22419,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai thời gian tổ chức lễ hội ở cụm từ 'vào tháng 4 âm lịch hàng năm'. Câu ca truyền thống trong tư liệu ghi rõ: 'Tháng hai/ba khao lề thế lính Hoàng Sa' (lễ hội diễn ra vào tháng 2 – tháng 3 âm lịch hằng năm; còn tháng 4 – 2013 chỉ là thời điểm kí quyết định công nhận di sản).",
             "explanation": "Sai thời gian tổ chức lễ hội ở cụm từ 'vào tháng 4 âm lịch hàng năm'. Câu ca truyền thống trong tư liệu ghi rõ: 'Tháng hai/ba khao lề thế lính Hoàng Sa' (lễ hội diễn ra vào tháng 2 – tháng 3 âm lịch hằng năm; còn tháng 4 – 2013 chỉ là thời điểm kí quyết định công nhận di sản).",
-            "citation_quote": "Tháng hai/ba khao lề thế lính Hoàng Sa"
+            "citation_quote": "Tháng hai/ba khao lề thế lính Hoàng Sa",
+            "key": "d"
           }
         ],
         "question_id": "ex_5acc6b8d9a_q0038",
@@ -21760,7 +22456,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai mốc thời gian ở cụm từ 'Trong các thập niên 80 - 90 của thế kỉ XX'. Đoạn tư liệu ghi rõ Nhà nước Việt Nam công bố Sách trắng vào các năm 1979, 1981 và 1988, tức thuộc cuối thập niên 70 và thập niên 80 của thế kỉ XX (không có năm nào thuộc thập niên 90).",
             "explanation": "Sai mốc thời gian ở cụm từ 'Trong các thập niên 80 - 90 của thế kỉ XX'. Đoạn tư liệu ghi rõ Nhà nước Việt Nam công bố Sách trắng vào các năm 1979, 1981 và 1988, tức thuộc cuối thập niên 70 và thập niên 80 của thế kỉ XX (không có năm nào thuộc thập niên 90).",
-            "citation_quote": "Nhà nước Việt Nam đã nhiều lần công bố “Sách trắng” (năm 1979, 1981, 1988) về chủ quyền của Việt Nam đối với hai quần đảo Hoàng Sa, Trường Sa"
+            "citation_quote": "Nhà nước Việt Nam đã nhiều lần công bố “Sách trắng” (năm 1979, 1981, 1988) về chủ quyền của Việt Nam đối với hai quần đảo Hoàng Sa, Trường Sa",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21769,7 +22466,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Tư liệu khẳng định Hoàng Sa và Trường Sa là bộ phận không thể tách rời thuộc chủ quyền Việt Nam, nhưng ngày 14 – 3 – 1988 Trung Quốc đã gây xung đột vũ trang tại quần đảo Trường Sa nhằm đánh chiếm trái phép một số bãi đá.",
             "explanation": "Đúng. Tư liệu khẳng định Hoàng Sa và Trường Sa là bộ phận không thể tách rời thuộc chủ quyền Việt Nam, nhưng ngày 14 – 3 – 1988 Trung Quốc đã gây xung đột vũ trang tại quần đảo Trường Sa nhằm đánh chiếm trái phép một số bãi đá.",
-            "citation_quote": "Ngày 14 – 3 – 1988, Bộ Ngoại giao nước Cộng hòa xã hội chủ nghĩa Việt Nam ra tuyên bố lên án Trung Quốc gây xung đột vũ trang tại Trường Sa và khẳng định chủ quyền của Việt Nam"
+            "citation_quote": "Ngày 14 – 3 – 1988, Bộ Ngoại giao nước Cộng hòa xã hội chủ nghĩa Việt Nam ra tuyên bố lên án Trung Quốc gây xung đột vũ trang tại Trường Sa và khẳng định chủ quyền của Việt Nam",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21778,7 +22476,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'khẳng định sẽ đáp trả về quân sự'. Theo tư liệu, trong Tuyên bố ngày 14 – 3 – 1988, Bộ Ngoại giao Việt Nam lên án hành động gây xung đột vũ trang của Trung Quốc và khẳng định chủ quyền hợp pháp của Việt Nam (kiên trì chủ trương giải quyết bằng biện pháp hòa bình, không tuyên bố leo thang đáp trả quân sự).",
             "explanation": "Sai ở cụm từ 'khẳng định sẽ đáp trả về quân sự'. Theo tư liệu, trong Tuyên bố ngày 14 – 3 – 1988, Bộ Ngoại giao Việt Nam lên án hành động gây xung đột vũ trang của Trung Quốc và khẳng định chủ quyền hợp pháp của Việt Nam (kiên trì chủ trương giải quyết bằng biện pháp hòa bình, không tuyên bố leo thang đáp trả quân sự).",
-            "citation_quote": "Ngày 14 – 3 – 1988, Bộ Ngoại giao nước Cộng hòa xã hội chủ nghĩa Việt Nam ra tuyên bố lên án Trung Quốc gây xung đột vũ trang tại Trường Sa và khẳng định chủ quyền của Việt Nam đối với Hoàng Sa và Trường Sa."
+            "citation_quote": "Ngày 14 – 3 – 1988, Bộ Ngoại giao nước Cộng hòa xã hội chủ nghĩa Việt Nam ra tuyên bố lên án Trung Quốc gây xung đột vũ trang tại Trường Sa và khẳng định chủ quyền của Việt Nam đối với Hoàng Sa và Trường Sa.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21787,7 +22486,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Việc Chính phủ Việt Nam quyết định thành lập thị trấn Trường Sa, xã Song Tử Tây và xã Sinh Tồn thuộc huyện Trường Sa (tháng 4 – 2007) là biện pháp quản lý nhà nước thiết thực về mặt hành chính để khẳng định và bảo vệ chủ quyền quốc gia.",
             "explanation": "Đúng. Việc Chính phủ Việt Nam quyết định thành lập thị trấn Trường Sa, xã Song Tử Tây và xã Sinh Tồn thuộc huyện Trường Sa (tháng 4 – 2007) là biện pháp quản lý nhà nước thiết thực về mặt hành chính để khẳng định và bảo vệ chủ quyền quốc gia.",
-            "citation_quote": "Tháng 4 – 2007, Chính phủ Việt Nam quyết định thành lập thị trấn Trường Sa, xã Song Tử Tây và xã Sinh Tồn thuộc huyện Trường Sa."
+            "citation_quote": "Tháng 4 – 2007, Chính phủ Việt Nam quyết định thành lập thị trấn Trường Sa, xã Song Tử Tây và xã Sinh Tồn thuộc huyện Trường Sa.",
+            "key": "d"
           }
         ],
         "question_id": "ex_5acc6b8d9a_q0039",
@@ -21823,7 +22523,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do đánh tráo tên viết tắt. Theo đoạn tư liệu, DOC là tên viết tắt của 'Tuyên bố về ứng xử của các bên ở Biển Đông', còn 'Bộ quy tắc ứng xử ở Biển Đông' có tên viết tắt tiếng Anh là COC.",
             "explanation": "Sai do đánh tráo tên viết tắt. Theo đoạn tư liệu, DOC là tên viết tắt của 'Tuyên bố về ứng xử của các bên ở Biển Đông', còn 'Bộ quy tắc ứng xử ở Biển Đông' có tên viết tắt tiếng Anh là COC.",
-            "citation_quote": "thực hiện đầy đủ Tuyên bố về ứng xử của các bên ở Biển Đông (DOC)... tiến tới xây dựng Bộ quy tắc ứng xử ở Biển Đông (COC)."
+            "citation_quote": "thực hiện đầy đủ Tuyên bố về ứng xử của các bên ở Biển Đông (DOC)... tiến tới xây dựng Bộ quy tắc ứng xử ở Biển Đông (COC).",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21832,7 +22533,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'tham vọng xâm chiếm... của các nước phương Tây'. Đoạn tư liệu chỉ rõ từ những năm 2000, tranh chấp ở Biển Đông ngày càng căng thẳng với những hành động sử dụng sức mạnh quân sự gia tăng của Trung Quốc, không phải do tham vọng xâm chiếm của các nước phương Tây.",
             "explanation": "Sai ở cụm từ 'tham vọng xâm chiếm... của các nước phương Tây'. Đoạn tư liệu chỉ rõ từ những năm 2000, tranh chấp ở Biển Đông ngày càng căng thẳng với những hành động sử dụng sức mạnh quân sự gia tăng của Trung Quốc, không phải do tham vọng xâm chiếm của các nước phương Tây.",
-            "citation_quote": "Từ những năm 2000, các tranh chấp ở Biển Đông ngày càng căng thẳng hơn với những hành động sử dụng sức mạnh quân sự của Trung Quốc gia tăng."
+            "citation_quote": "Từ những năm 2000, các tranh chấp ở Biển Đông ngày càng căng thẳng hơn với những hành động sử dụng sức mạnh quân sự của Trung Quốc gia tăng.",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21841,7 +22543,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'nhưng chưa thể hiện sự tích cực, chủ động'. Trái ngược hoàn toàn với nhận định này, tư liệu khẳng định rõ 'Việt Nam tích cực thúc đẩy và thực hiện đầy đủ... DOC' và 'Việt Nam tích cực, chủ động phối hợp với các nước thành viên ASEAN và Trung Quốc đàm phán... COC'.",
             "explanation": "Sai ở cụm từ 'nhưng chưa thể hiện sự tích cực, chủ động'. Trái ngược hoàn toàn với nhận định này, tư liệu khẳng định rõ 'Việt Nam tích cực thúc đẩy và thực hiện đầy đủ... DOC' và 'Việt Nam tích cực, chủ động phối hợp với các nước thành viên ASEAN và Trung Quốc đàm phán... COC'.",
-            "citation_quote": "Việt Nam tích cực, chủ động phối hợp với các nước thành viên ASEAN và Trung Quốc đàm phán, tiến tới xây dựng Bộ quy tắc ứng xử ở Biển Đông (COC)."
+            "citation_quote": "Việt Nam tích cực, chủ động phối hợp với các nước thành viên ASEAN và Trung Quốc đàm phán, tiến tới xây dựng Bộ quy tắc ứng xử ở Biển Đông (COC).",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21850,7 +22553,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Câu cuối của đoạn tư liệu nêu rõ quá trình đàm phán xây dựng Bộ quy tắc ứng xử (COC) nhằm giải quyết tranh chấp, giữ gìn hòa bình ở Biển Đông diễn ra rất khó khăn do sự bất đồng giữa các bên liên quan.",
             "explanation": "Đúng. Câu cuối của đoạn tư liệu nêu rõ quá trình đàm phán xây dựng Bộ quy tắc ứng xử (COC) nhằm giải quyết tranh chấp, giữ gìn hòa bình ở Biển Đông diễn ra rất khó khăn do sự bất đồng giữa các bên liên quan.",
-            "citation_quote": "Tuy nhiên, các cuộc đàm phán xây dựng Bộ quy tắc ứng xử này diễn ra rất khó khăn do bất đồng giữa các bên liên quan."
+            "citation_quote": "Tuy nhiên, các cuộc đàm phán xây dựng Bộ quy tắc ứng xử này diễn ra rất khó khăn do bất đồng giữa các bên liên quan.",
+            "key": "d"
           }
         ],
         "question_id": "ex_5acc6b8d9a_q0040",
@@ -21886,7 +22590,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai do từ khóa tuyệt đối 'Toàn bộ'. Tư liệu ghi rõ năm 1956 Trung Quốc mới chỉ chiếm 'một phần quần đảo Hoàng Sa' (nhóm phía Đông; đến năm 1974 mới cưỡng chiếm nhóm phía Tây) và Đài Loan chỉ chiếm 'đảo Ba Bình thuộc quần đảo Trường Sa', không phải chiếm toàn bộ hai quần đảo.",
             "explanation": "Sai do từ khóa tuyệt đối 'Toàn bộ'. Tư liệu ghi rõ năm 1956 Trung Quốc mới chỉ chiếm 'một phần quần đảo Hoàng Sa' (nhóm phía Đông; đến năm 1974 mới cưỡng chiếm nhóm phía Tây) và Đài Loan chỉ chiếm 'đảo Ba Bình thuộc quần đảo Trường Sa', không phải chiếm toàn bộ hai quần đảo.",
-            "citation_quote": "Năm 1956, lợi dụng việc chuyển giao giữa Pháp và Việt Nam Cộng hòa, Trung Quốc đã chiếm một phần quần đảo Hoàng Sa và Đài Loan chiếm đảo Ba Bình thuộc quần đảo Trường Sa."
+            "citation_quote": "Năm 1956, lợi dụng việc chuyển giao giữa Pháp và Việt Nam Cộng hòa, Trung Quốc đã chiếm một phần quần đảo Hoàng Sa và Đài Loan chiếm đảo Ba Bình thuộc quần đảo Trường Sa.",
+            "key": "a"
           },
           {
             "letter": "b",
@@ -21895,7 +22600,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": true,
             "explain": "Đúng. Sau Hiệp định Giơ-ne-vơ năm 1954, hai quần đảo Hoàng Sa và Trường Sa nằm ở phía Nam vĩ tuyến 17 được Pháp chuyển giao quyền quản lý hành chính cho chính quyền Việt Nam Cộng hòa; lợi dụng thời điểm chuyển giao này năm 1956 (và sau đó năm 1974), Trung Quốc đã tiến hành xâm chiếm Hoàng Sa.",
             "explanation": "Đúng. Sau Hiệp định Giơ-ne-vơ năm 1954, hai quần đảo Hoàng Sa và Trường Sa nằm ở phía Nam vĩ tuyến 17 được Pháp chuyển giao quyền quản lý hành chính cho chính quyền Việt Nam Cộng hòa; lợi dụng thời điểm chuyển giao này năm 1956 (và sau đó năm 1974), Trung Quốc đã tiến hành xâm chiếm Hoàng Sa.",
-            "citation_quote": "Năm 1956, lợi dụng việc chuyển giao giữa Pháp và Việt Nam Cộng hòa, Trung Quốc đã chiếm một phần quần đảo Hoàng Sa"
+            "citation_quote": "Năm 1956, lợi dụng việc chuyển giao giữa Pháp và Việt Nam Cộng hòa, Trung Quốc đã chiếm một phần quần đảo Hoàng Sa",
+            "key": "b"
           },
           {
             "letter": "c",
@@ -21904,7 +22610,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai sự thật lịch sử ở cụm từ 'giành thắng lợi cuối cùng'. Theo tư liệu, năm 1956 chính quyền Việt Nam Cộng hòa lên tiếng phản đối về ngoại giao và đóng quân giữ các đảo còn lại (năm 1974 có giao chiến tại Hoàng Sa nhưng thất thủ), không giành được thắng lợi quân sự cuối cùng để thu hồi phần đảo bị chiếm.",
             "explanation": "Sai sự thật lịch sử ở cụm từ 'giành thắng lợi cuối cùng'. Theo tư liệu, năm 1956 chính quyền Việt Nam Cộng hòa lên tiếng phản đối về ngoại giao và đóng quân giữ các đảo còn lại (năm 1974 có giao chiến tại Hoàng Sa nhưng thất thủ), không giành được thắng lợi quân sự cuối cùng để thu hồi phần đảo bị chiếm.",
-            "citation_quote": "Việt Nam Cộng hòa đã lên tiếng phản đối những hành động này, khẳng định quần đảo Hoàng Sa cùng với quần đảo Trường Sa luôn luôn là một phần của Việt Nam."
+            "citation_quote": "Việt Nam Cộng hòa đã lên tiếng phản đối những hành động này, khẳng định quần đảo Hoàng Sa cùng với quần đảo Trường Sa luôn luôn là một phần của Việt Nam.",
+            "key": "c"
           },
           {
             "letter": "d",
@@ -21913,7 +22620,8 @@ window.GRADE11_ARCHIVE_EXAMS = [
             "is_true": false,
             "explain": "Sai ở cụm từ 'từ Trung Quốc và'. Tư liệu nêu rõ tháng 4 – 1975, Hải quân Nhân dân Việt Nam thu hồi, triển khai lực lượng quản lý và bảo vệ các đảo trên quần đảo Trường Sa 'có quân đội Việt Nam Cộng hòa đóng giữ' (tiếp quản từ quân đội Việt Nam Cộng hòa, không phải từ Trung Quốc).",
             "explanation": "Sai ở cụm từ 'từ Trung Quốc và'. Tư liệu nêu rõ tháng 4 – 1975, Hải quân Nhân dân Việt Nam thu hồi, triển khai lực lượng quản lý và bảo vệ các đảo trên quần đảo Trường Sa 'có quân đội Việt Nam Cộng hòa đóng giữ' (tiếp quản từ quân đội Việt Nam Cộng hòa, không phải từ Trung Quốc).",
-            "citation_quote": "Tháng 4 – 1975, Hải quân Nhân dân Việt Nam đã thu hồi quần đảo Trường Sa, sau đó triển khai lực lượng quản lý và bảo vệ các đảo trên quần đảo Trường Sa có quân đội Việt Nam Cộng hòa đóng giữ."
+            "citation_quote": "Tháng 4 – 1975, Hải quân Nhân dân Việt Nam đã thu hồi quần đảo Trường Sa, sau đó triển khai lực lượng quản lý và bảo vệ các đảo trên quần đảo Trường Sa có quân đội Việt Nam Cộng hòa đóng giữ.",
+            "key": "d"
           }
         ],
         "question_id": "ex_5acc6b8d9a_q0041",
@@ -21939,5 +22647,7533 @@ window.GRADE11_ARCHIVE_EXAMS = [
         "isVerifiedFromKhoTaiLieu": true
       }
     ]
+  },
+  {
+    "id": "de-11-bai-03-de-02",
+    "examGroup": "topic-lesson",
+    "title": "Lịch sử 11 · Bài 3: Quá Trình Thành Lập & Ý Nghĩa Liên Bang Xô Viết (Đề Chuẩn 28 Câu — Đề 02)",
+    "category": "g11-bai-03",
+    "badge": "Đề Chuyên Đề Giải Chi Tiết · Khối 11 (28 câu)",
+    "book": "3 Bộ Sách GDPT 2018 · Lịch sử 11",
+    "level": "Đã kiểm định đáp án & dẫn chứng SGK",
+    "time": 2700,
+    "topic": "Lịch sử 11 · Bài 3: Quá Trình Thành Lập & Ý Nghĩa Liên Bang Xô Viết (Đề Chuẩn 28 Câu — Đề 02)",
+    "desc": "Bộ đề 28 câu chuẩn cấu trúc (24 ABCD + 4 chùm Đúng/Sai) giải chi tiết 4 lớp và trích dẫn dẫn chứng xác thực.",
+    "grade": 11,
+    "difficulty": "medium",
+    "isVerifiedFromKhoTaiLieu": true,
+    "isCuratedSolvedExam": true,
+    "part1": [
+      {
+        "question_id": "ex_ab1439c3e6_q0019",
+        "exam_id": "ex_ab1439c3e6",
+        "seq_no": 19,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây phản ánh đúng sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết năm 1922?",
+        "stem": "Nội dung nào sau đây phản ánh đúng sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết năm 1922?",
+        "options": [
+          "Phù hợp với lợi ích chung của các dân tộc trên đất nước Xô viết.",
+          "Phù hợp với xu thế phát triển chung của thế giới lúc bấy giờ.",
+          "Đáp ứng được nhiệm vụ cấp bách trong đấu tranh chống ngoại xâm.",
+          "Chưa phù hợp với nguyện vọng các dân tộc trên đất nước Xô viết."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Phù hợp với lợi ích chung của các dân tộc trên đất nước Xô viết."
+          },
+          {
+            "key": "B",
+            "text": "Phù hợp với xu thế phát triển chung của thế giới lúc bấy giờ."
+          },
+          {
+            "key": "C",
+            "text": "Đáp ứng được nhiệm vụ cấp bách trong đấu tranh chống ngoại xâm."
+          },
+          {
+            "key": "D",
+            "text": "Chưa phù hợp với nguyện vọng các dân tộc trên đất nước Xô viết."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Đến năm 1922, nước Nga Xô viết và các nước cộng hòa Xô viết đồng minh có sự phát triển không đồng đều về kinh tế, văn hóa, chính trị, đòi hỏi phải liên kết, hợp tác, giúp đỡ lẫn nhau để cùng phát triển và bảo vệ thành quả cách mạng. Ngày 30-12-1922, Liên bang Cộng hòa xã hội chủ nghĩa Xô viết ra đời dựa trên nguyên tắc bình đẳng, tự nguyện, phản ánh đúng lợi ích chung của tất cả các dân tộc trên đất nước Xô viết. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Đến năm 1922, nước Nga Xô viết và các nước cộng hòa Xô viết đồng minh có sự phát triển không đồng đều về kinh tế, văn hóa, chính trị, đòi hỏi phải liên kết, hợp tác, giúp đỡ lẫn nhau để cùng phát triển và bảo vệ thành quả cách mạng. Ngày 30-12-1922, Liên bang Cộng hòa xã hội chủ nghĩa Xô viết ra đời dựa trên nguyên tắc bình đẳng, tự nguyện, phản ánh đúng lợi ích chung của tất cả các dân tộc trên đất nước Xô viết. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng vì Liên bang Cộng hòa xã hội chủ nghĩa Xô viết được thành lập trên cơ sở tự nguyện, bình đẳng, đáp ứng yêu cầu hợp tác phát triển kinh tế, văn hóa và bảo vệ Tổ quốc, phù hợp với lợi ích chung của các dân tộc Xô viết.",
+          "B": "Sai vì năm 1922 chủ nghĩa tư bản vẫn giữ vai trò chi phối phần lớn thế giới và các nước đế quốc đang bao vây, cô lập Nhà nước Xô viết; việc lập nhà nước liên bang XHCN không phải xu thế chung của thế giới lúc đó.",
+          "C": "Sai vì cuộc chiến đấu chống thù trong và can thiệp vũ trang của 14 nước đế quốc (1918 - 1920) đã kết thúc trước năm 1922; nhiệm vụ cấp bách năm 1922 là liên minh khôi phục, phát triển kinh tế - văn hóa đồng đều và củng cố an ninh lâu dài.",
+          "D": "Sai vì trái ngược hoàn toàn với sự thật lịch sử: Liên bang Xô viết ra đời dựa trên tinh thần tự nguyện và đáp ứng nguyện vọng tha thiết của các dân tộc Xô viết."
+        },
+        "visual_summary_md": "Phát triển chưa đồng đều giữa các nước Xô viết (1922) -> Yêu cầu hợp tác kinh tế, văn hóa, quốc phòng -> Thành lập Liên Xô (30-12-1922) -> **Phù hợp lợi ích chung của các dân tộc Xô viết**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 11, Bộ Cánh diều, tr.21 (Tư liệu chuẩn #64 — Kho tài liệu gốc 3 bộ sách GDPT 2018)",
+            "verbatim_quote": "Đến năm 1922, nước Nga Xô viết và các nước cộng hòa Xô viết đồng minh có sự phát triển không đồng đều về kinh tế, văn hóa, chính trị... Điều đó đặt ra yêu cầu phải hợp tác, giúp đỡ lẫn nhau để cùng phát triển.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "3ead3c32b0fc0f650d9a9f8b9d95ffa4798760969df0af5aad7f415dcba6c785",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Phù hợp với lợi ích chung của các dân tộc trên đất nước Xô viết.",
+          "Phù hợp với xu thế phát triển chung của thế giới lúc bấy giờ.",
+          "Đáp ứng được nhiệm vụ cấp bách trong đấu tranh chống ngoại xâm.",
+          "Chưa phù hợp với nguyện vọng các dân tộc trên đất nước Xô viết."
+        ]
+      },
+      {
+        "question_id": "ex_ab1439c3e6_q0001",
+        "exam_id": "ex_ab1439c3e6",
+        "seq_no": 1,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Sau cách mạng tháng Hai năm 1917, giai cấp tư sản ở nước Nga đã thành lập",
+        "stem": "Sau cách mạng tháng Hai năm 1917, giai cấp tư sản ở nước Nga đã thành lập",
+        "options": [
+          "Chính phủ tư sản lâm thời",
+          "Chính phủ dân tộc dân chủ",
+          "Chính quyền Xô viết",
+          "Chính phủ dân chủ cộng hòa"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Chính phủ tư sản lâm thời"
+          },
+          {
+            "key": "B",
+            "text": "Chính phủ dân tộc dân chủ"
+          },
+          {
+            "key": "C",
+            "text": "Chính quyền Xô viết"
+          },
+          {
+            "key": "D",
+            "text": "Chính phủ dân chủ cộng hòa"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Tháng 2-1917 (theo lịch Nga cũ), cuộc Cách mạng dân chủ tư sản tháng Hai ở Nga giành thắng lợi, lật đổ chế độ quân chủ chuyên chế Nga hoàng Ni-cô-lai II. Sau cách mạng, giai cấp tư sản Nga đã nhanh chóng đứng ra thành lập Chính phủ tư sản lâm thời, nắm quyền lực nhà nước song song với các Xô viết của đại biểu công nhân, nông dân và binh lính. Đáp án đúng là A.",
+        "explanation_general": "Tháng 2-1917 (theo lịch Nga cũ), cuộc Cách mạng dân chủ tư sản tháng Hai ở Nga giành thắng lợi, lật đổ chế độ quân chủ chuyên chế Nga hoàng Ni-cô-lai II. Sau cách mạng, giai cấp tư sản Nga đã nhanh chóng đứng ra thành lập Chính phủ tư sản lâm thời, nắm quyền lực nhà nước song song với các Xô viết của đại biểu công nhân, nông dân và binh lính. Đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Sau Cách mạng tháng Hai năm 1917, giai cấp tư sản ở Nga đã thành lập Chính phủ tư sản lâm thời.",
+          "B": "Sai. Không tồn tại thiết chế mang tên 'Chính phủ dân tộc dân chủ' của giai cấp tư sản Nga năm 1917.",
+          "C": "Sai. Chính quyền Xô viết là chính quyền cách mạng của quần chúng công nhân, nông dân và binh lính, không phải do giai cấp tư sản lập ra.",
+          "D": "Sai. Giai cấp tư sản lập Chính phủ lâm thời và tiếp tục theo đuổi chiến tranh đế quốc chứ không thành lập Chính phủ dân chủ cộng hòa chính thức."
+        },
+        "visual_summary_md": "`Cách mạng tháng Hai (2-1917) lật đổ Nga hoàng` -> `Hai chính quyền song song`: `Chính phủ tư sản lâm thời` & `Các Xô viết công - nông - binh`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+            "verbatim_quote": "Cách mạng tháng Hai năm 1917 ở Nga do Đảng Bôn-sê-vích (giai cấp vô sản) lãnh đạo đã lật đổ chế độ quân chủ chuyên chế Nga hoàng, dẫn đến cục diện hai chính quyền song song tồn tại: Chính phủ lâm thời của giai cấp tư sản và các Xô viết đại biểu công nhân, nông dân, binh lính. Tháng 10-1917 (lịch Nga cũ), dưới sự lãnh đạo của V.I. Lê-nin và Đảng Bôn-sê-vích, Cách mạng tháng Mười thắng lợi, lật đổ Chính phủ tư sản lâm thời, Đại hội Xô viết toàn Nga lần thứ hai tuyên bố thành lập Chính phủ Xô viết và thông qua Sắc lệnh Hòa bình, Sắc lệnh Ruộng đất.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "e2e750395e7cfb6c257163f56d27778b53942f9f2051645ee81d2a8b44068882",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Chính phủ tư sản lâm thời",
+          "Chính phủ dân tộc dân chủ",
+          "Chính quyền Xô viết",
+          "Chính phủ dân chủ cộng hòa"
+        ]
+      },
+      {
+        "question_id": "ex_ab1439c3e6_q0002",
+        "exam_id": "ex_ab1439c3e6",
+        "seq_no": 2,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Sau Cách mạng tháng Hai năm 1917, chính quyền cách mạng của quần chúng nhân dân được thiết lập ở nước Nga được gọi là",
+        "stem": "Sau Cách mạng tháng Hai năm 1917, chính quyền cách mạng của quần chúng nhân dân được thiết lập ở nước Nga được gọi là",
+        "options": [
+          "chính phủ tư sản lâm thời",
+          "chính phủ dân tộc dân chủ",
+          "chính quyền Xô viết",
+          "chính phủ dân chủ cộng hòa"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "chính phủ tư sản lâm thời"
+          },
+          {
+            "key": "B",
+            "text": "chính phủ dân tộc dân chủ"
+          },
+          {
+            "key": "C",
+            "text": "chính quyền Xô viết"
+          },
+          {
+            "key": "D",
+            "text": "chính phủ dân chủ cộng hòa"
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Trong cao trào Cách mạng tháng Hai năm 1917 ở Nga, dưới sự lãnh đạo của Đảng Bôn-sê-vích, quần chúng công nhân, nông dân và binh lính khởi nghĩa đã bầu ra các Xô viết đại biểu công nhân, nông dân và binh lính — được gọi chung là chính quyền Xô viết, tồn tại song song với Chính phủ lâm thời của giai cấp tư sản. Đáp án đúng là C.",
+        "explanation_general": "Trong cao trào Cách mạng tháng Hai năm 1917 ở Nga, dưới sự lãnh đạo của Đảng Bôn-sê-vích, quần chúng công nhân, nông dân và binh lính khởi nghĩa đã bầu ra các Xô viết đại biểu công nhân, nông dân và binh lính — được gọi chung là chính quyền Xô viết, tồn tại song song với Chính phủ lâm thời của giai cấp tư sản. Đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. Chính phủ tư sản lâm thời là cơ quan quyền lực đại diện cho lợi ích của giai cấp tư sản và đại địa chủ tư sản hóa.",
+          "B": "Sai. Khái niệm 'chính phủ dân tộc dân chủ' không phải tên gọi của chính quyền quần chúng ở Nga năm 1917.",
+          "C": "Đúng. Các Xô viết đại biểu công nhân, nông dân và binh lính chính là chính quyền Xô viết của quần chúng nhân dân lao động.",
+          "D": "Sai. Chính quyền cách mạng của quần chúng ở Nga năm 1917 mang hình thức các Xô viết chứ không gọi là chính phủ dân chủ cộng hòa."
+        },
+        "visual_summary_md": "`Quần chúng công nhân, nông dân, binh lính Nga (2-1917)` -> `Thành lập các Xô viết đại biểu` -> `Chính quyền Xô viết`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+            "verbatim_quote": "Cách mạng tháng Hai năm 1917 ở Nga do Đảng Bôn-sê-vích (giai cấp vô sản) lãnh đạo đã lật đổ chế độ quân chủ chuyên chế Nga hoàng, dẫn đến cục diện hai chính quyền song song tồn tại: Chính phủ lâm thời của giai cấp tư sản và các Xô viết đại biểu công nhân, nông dân, binh lính. Tháng 10-1917 (lịch Nga cũ), dưới sự lãnh đạo của V.I. Lê-nin và Đảng Bôn-sê-vích, Cách mạng tháng Mười thắng lợi, lật đổ Chính phủ tư sản lâm thời, Đại hội Xô viết toàn Nga lần thứ hai tuyên bố thành lập Chính phủ Xô viết và thông qua Sắc lệnh Hòa bình, Sắc lệnh Ruộng đất.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "d1966dd2594777b0d6d7c6604e0294ac073325d873b15db8c640396df00d2bdf",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "chính phủ tư sản lâm thời",
+          "chính phủ dân tộc dân chủ",
+          "chính quyền Xô viết",
+          "chính phủ dân chủ cộng hòa"
+        ]
+      },
+      {
+        "question_id": "ex_ab1439c3e6_q0003",
+        "exam_id": "ex_ab1439c3e6",
+        "seq_no": 3,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Đại hội Xô viết toàn Nga lần thứ hai họp (25/10/ 1917) đã tuyên bố",
+        "stem": "Đại hội Xô viết toàn Nga lần thứ hai họp (25/10/ 1917) đã tuyên bố",
+        "options": [
+          "thành lập chính phủ Xô viết",
+          "tham chiến chống Nhật ở châu Á.",
+          "thành lập khối Đồng minh chống phát xít.",
+          "thành lập chính phủ tư sản lâm thời."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "thành lập chính phủ Xô viết"
+          },
+          {
+            "key": "B",
+            "text": "tham chiến chống Nhật ở châu Á."
+          },
+          {
+            "key": "C",
+            "text": "thành lập khối Đồng minh chống phát xít."
+          },
+          {
+            "key": "D",
+            "text": "thành lập chính phủ tư sản lâm thời."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Đêm 25-10-1917 theo lịch Nga cũ (tức ngày 7-11-1917 theo lịch mới), ngay khi quân khởi nghĩa đánh chiếm Cung điện Mùa Đông và lật đổ Chính phủ lâm thời tư sản, Đại hội Xô viết toàn Nga lần thứ hai đã khai mạc tại Điện Xmôn-nưi (Pê-tơ-rô-grát). Đại hội tuyên bố xóa bỏ bộ máy chính quyền tư sản, chuyển giao toàn bộ quyền lực về tay các Xô viết và thành lập Chính phủ Xô viết đầu tiên (Hội đồng Ủy viên Nhân dân) do V.I. Lê-nin làm Chủ tịch. Đáp án đúng là A.",
+        "explanation_general": "Đêm 25-10-1917 theo lịch Nga cũ (tức ngày 7-11-1917 theo lịch mới), ngay khi quân khởi nghĩa đánh chiếm Cung điện Mùa Đông và lật đổ Chính phủ lâm thời tư sản, Đại hội Xô viết toàn Nga lần thứ hai đã khai mạc tại Điện Xmôn-nưi (Pê-tơ-rô-grát). Đại hội tuyên bố xóa bỏ bộ máy chính quyền tư sản, chuyển giao toàn bộ quyền lực về tay các Xô viết và thành lập Chính phủ Xô viết đầu tiên (Hội đồng Ủy viên Nhân dân) do V.I. Lê-nin làm Chủ tịch. Đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Đại hội Xô viết toàn Nga lần thứ hai (25-10-1917) đã tuyên bố xác lập quyền lực Xô viết và thành lập Chính phủ Xô viết do Lê-nin đứng đầu.",
+          "B": "Sai. Liên Xô tham chiến chống quân phiệt Nhật ở châu Á diễn ra vào tháng 8-1945 (cuối Chiến tranh thế giới thứ hai).",
+          "C": "Sai. Khối Đồng minh chống phát xít hình thành vào đầu năm 1942 trong Chiến tranh thế giới thứ hai.",
+          "D": "Sai. Chính phủ tư sản lâm thời được lập từ sau Cách mạng tháng Hai và vừa bị Cách mạng tháng Mười lật đổ."
+        },
+        "visual_summary_md": "`Khởi nghĩa tháng Mười thắng lợi (25-10-1917)` -> `Đại hội Xô viết toàn Nga lần II` -> `Tuyên bố thành lập Chính phủ Xô viết (Lê-nin đứng đầu)`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+            "verbatim_quote": "Cách mạng tháng Hai năm 1917 ở Nga do Đảng Bôn-sê-vích (giai cấp vô sản) lãnh đạo đã lật đổ chế độ quân chủ chuyên chế Nga hoàng, dẫn đến cục diện hai chính quyền song song tồn tại: Chính phủ lâm thời của giai cấp tư sản và các Xô viết đại biểu công nhân, nông dân, binh lính. Tháng 10-1917 (lịch Nga cũ), dưới sự lãnh đạo của V.I. Lê-nin và Đảng Bôn-sê-vích, Cách mạng tháng Mười thắng lợi, lật đổ Chính phủ tư sản lâm thời, Đại hội Xô viết toàn Nga lần thứ hai tuyên bố thành lập Chính phủ Xô viết và thông qua Sắc lệnh Hòa bình, Sắc lệnh Ruộng đất.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "5587391a6ea23cdef99d9d834acafc101e0cfb987bab0439a3fa1419a17be25c",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "thành lập chính phủ Xô viết",
+          "tham chiến chống Nhật ở châu Á.",
+          "thành lập khối Đồng minh chống phát xít.",
+          "thành lập chính phủ tư sản lâm thời."
+        ]
+      },
+      {
+        "question_id": "ex_ab1439c3e6_q0004",
+        "exam_id": "ex_ab1439c3e6",
+        "seq_no": 4,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Ngay sau khi thành lập (1917), chính quyền Xô viết ở Nga do Lê-nin đứng đầu đã",
+        "stem": "Ngay sau khi thành lập (1917), chính quyền Xô viết ở Nga do Lê-nin đứng đầu đã",
+        "options": [
+          "ban hành “Sắc lệnh hoà bình” và “Sắc lệnh ruộng đất”.",
+          "giúp đỡ các nước xã hội chủ nghĩa xây dựng đất nước.",
+          "tiến hành công cuộc cải tổ toàn diện đất nước.",
+          "lãnh đạo nhân dân lật đổ chế độ Nga hoàng."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "ban hành “Sắc lệnh hoà bình” và “Sắc lệnh ruộng đất”."
+          },
+          {
+            "key": "B",
+            "text": "giúp đỡ các nước xã hội chủ nghĩa xây dựng đất nước."
+          },
+          {
+            "key": "C",
+            "text": "tiến hành công cuộc cải tổ toàn diện đất nước."
+          },
+          {
+            "key": "D",
+            "text": "lãnh đạo nhân dân lật đổ chế độ Nga hoàng."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Ngay sau khi thành lập tại Đại hội Xô viết toàn Nga lần thứ hai (tháng 10-1917), Chính quyền Xô viết do V.I. Lê-nin đứng đầu đã thông qua và ban hành hai văn kiện lịch sử đầu tiên là 'Sắc lệnh Hòa bình' (kêu gọi chấm dứt chiến tranh đế quốc, thiết lập hòa bình dân chủ không thôn tính) và 'Sắc lệnh Ruộng đất' (tịch thu ruộng đất của địa chủ, hoàng gia, nhà thờ giao cho nông dân canh tác không phải chuộc), đáp ứng nguyện vọng tha thiết nhất của quần chúng nhân dân Nga. Đáp án đúng là A.",
+        "explanation_general": "Ngay sau khi thành lập tại Đại hội Xô viết toàn Nga lần thứ hai (tháng 10-1917), Chính quyền Xô viết do V.I. Lê-nin đứng đầu đã thông qua và ban hành hai văn kiện lịch sử đầu tiên là 'Sắc lệnh Hòa bình' (kêu gọi chấm dứt chiến tranh đế quốc, thiết lập hòa bình dân chủ không thôn tính) và 'Sắc lệnh Ruộng đất' (tịch thu ruộng đất của địa chủ, hoàng gia, nhà thờ giao cho nông dân canh tác không phải chuộc), đáp ứng nguyện vọng tha thiết nhất của quần chúng nhân dân Nga. Đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Ban hành 'Sắc lệnh Hòa bình' và 'Sắc lệnh Ruộng đất' là quyết sách đầu tiên của Chính quyền Xô viết do Lê-nin đứng đầu năm 1917.",
+          "B": "Sai. Năm 1917 nước Nga Xô viết là nhà nước xã hội chủ nghĩa duy nhất trên thế giới, hệ thống các nước xã hội chủ nghĩa chỉ hình thành sau năm 1945.",
+          "C": "Sai. Công cuộc 'cải tổ' (Perestroika) ở Liên Xô do Goóc-ba-chốp tiến hành từ tháng 3-1985.",
+          "D": "Sai. Chế độ Nga hoàng đã bị lật đổ từ trước đó trong cuộc Cách mạng tháng Hai năm 1917."
+        },
+        "visual_summary_md": "`Chính quyền Xô viết ra đời (10-1917)` -> `Ban hành 'Sắc lệnh Hòa bình' & 'Sắc lệnh Ruộng đất'` -> `Đáp ứng khát vọng hòa bình và ruộng đất của nhân dân`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+            "verbatim_quote": "Cách mạng tháng Hai năm 1917 ở Nga do Đảng Bôn-sê-vích (giai cấp vô sản) lãnh đạo đã lật đổ chế độ quân chủ chuyên chế Nga hoàng, dẫn đến cục diện hai chính quyền song song tồn tại: Chính phủ lâm thời của giai cấp tư sản và các Xô viết đại biểu công nhân, nông dân, binh lính. Tháng 10-1917 (lịch Nga cũ), dưới sự lãnh đạo của V.I. Lê-nin và Đảng Bôn-sê-vích, Cách mạng tháng Mười thắng lợi, lật đổ Chính phủ tư sản lâm thời, Đại hội Xô viết toàn Nga lần thứ hai tuyên bố thành lập Chính phủ Xô viết và thông qua Sắc lệnh Hòa bình, Sắc lệnh Ruộng đất.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "bf5030ec023d0ae365bd66ba46c3b1aaf063873238560fd0995823415d433a96",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "ban hành “Sắc lệnh hoà bình” và “Sắc lệnh ruộng đất”.",
+          "giúp đỡ các nước xã hội chủ nghĩa xây dựng đất nước.",
+          "tiến hành công cuộc cải tổ toàn diện đất nước.",
+          "lãnh đạo nhân dân lật đổ chế độ Nga hoàng."
+        ]
+      },
+      {
+        "question_id": "ex_ab1439c3e6_q0005",
+        "exam_id": "ex_ab1439c3e6",
+        "seq_no": 5,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Quốc gia nào sau đây đã thành lập nhà nước chuyên chính vô sản đầu tiên trên thế giới?",
+        "stem": "Quốc gia nào sau đây đã thành lập nhà nước chuyên chính vô sản đầu tiên trên thế giới?",
+        "options": [
+          "Trung Quốc.",
+          "Pháp.",
+          "Liên Xô.",
+          "Mĩ."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Trung Quốc."
+          },
+          {
+            "key": "B",
+            "text": "Pháp."
+          },
+          {
+            "key": "C",
+            "text": "Liên Xô."
+          },
+          {
+            "key": "D",
+            "text": "Mĩ."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Thắng lợi của Cách mạng tháng Mười Nga năm 1917 và sự ra đời của Nhà nước Xô viết (sau đó hợp nhất thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết — Liên Xô năm 1922) đã đánh dấu sự xác lập của Nhà nước chuyên chính vô sản đầu tiên trên thế giới trên phạm vi một quốc gia rộng lớn, mở ra thời đại mới quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội. Đáp án đúng là C.",
+        "explanation_general": "Thắng lợi của Cách mạng tháng Mười Nga năm 1917 và sự ra đời của Nhà nước Xô viết (sau đó hợp nhất thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết — Liên Xô năm 1922) đã đánh dấu sự xác lập của Nhà nước chuyên chính vô sản đầu tiên trên thế giới trên phạm vi một quốc gia rộng lớn, mở ra thời đại mới quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội. Đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. Cộng hòa Nhân dân Trung Hoa ra đời vào ngày 1-10-1949, sau Liên Xô hơn ba thập kỉ.",
+          "B": "Sai. Công xã Pa-ri (1871) ở Pháp mới chỉ là một chính quyền kiểu mới của giai cấp công nhân tồn tại 72 ngày tại thủ đô Pa-ri rồi thất bại, chưa hình thành nhà nước chuyên chính vô sản trên toàn nước Pháp.",
+          "C": "Đúng. Nước Nga Xô viết / Liên Xô là nhà nước chuyên chính vô sản đầu tiên trên thế giới.",
+          "D": "Sai. Hợp chúng quốc Mỹ là nhà nước cộng hòa tư sản, không phải nhà nước chuyên chính vô sản."
+        },
+        "visual_summary_md": "`Cách mạng tháng Mười Nga (1917)` -> `Sự ra đời của Nhà nước Xô viết / Liên Xô` -> `Nhà nước chuyên chính vô sản đầu tiên trên thế giới`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 11, Bộ Cánh diều, tr. 22",
+            "verbatim_quote": "Liên Xô, nhà nước chuyên chính vô sản đầu tiên, đã tỏ ra có sức mạnh phi thường. Ngay từ khi mới thành lập, Liên Xô chẳng những đập tan được bọn phản cách mạng trong nước, mà còn đánh thắng cuộc can thiệp vũ trang của 14 nước đế quốc, chưa đầy 30 năm sau lại đánh thắng hoàn toàn bọn phát xít Đức – Ý – Nhật...",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+            "verbatim_quote": "Cách mạng tháng Hai năm 1917 ở Nga do Đảng Bôn-sê-vích (giai cấp vô sản) lãnh đạo đã lật đổ chế độ quân chủ chuyên chế Nga hoàng, dẫn đến cục diện hai chính quyền song song tồn tại: Chính phủ lâm thời của giai cấp tư sản và các Xô viết đại biểu công nhân, nông dân, binh lính. Tháng 10-1917 (lịch Nga cũ), dưới sự lãnh đạo của V.I. Lê-nin và Đảng Bôn-sê-vích, Cách mạng tháng Mười thắng lợi, lật đổ Chính phủ tư sản lâm thời, Đại hội Xô viết toàn Nga lần thứ hai tuyên bố thành lập Chính phủ Xô viết và thông qua Sắc lệnh Hòa bình, Sắc lệnh Ruộng đất.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "dead1598e7b8b56610b654cb5dd6f808e2a781a66c3e7eba8ce129a0333b01fd",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Trung Quốc.",
+          "Pháp.",
+          "Liên Xô.",
+          "Mĩ."
+        ]
+      },
+      {
+        "question_id": "ex_ab1439c3e6_q0006",
+        "exam_id": "ex_ab1439c3e6",
+        "seq_no": 6,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Một trong những quốc gia đầu tiên gia nhập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết năm 1922 là",
+        "stem": "Một trong những quốc gia đầu tiên gia nhập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết năm 1922 là",
+        "options": [
+          "Nga.",
+          "Nhật Bản.",
+          "Campuchia.",
+          "Lào."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Nga."
+          },
+          {
+            "key": "B",
+            "text": "Nhật Bản."
+          },
+          {
+            "key": "C",
+            "text": "Campuchia."
+          },
+          {
+            "key": "D",
+            "text": "Lào."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Ngày 30-12-1922, tại Đại hội lần thứ nhất các Xô viết toàn Liên bang họp ở Mát-xcơ-va, Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (Liên Xô) chính thức được thành lập trên cơ sở sự liên hiệp tự nguyện của 4 nước cộng hòa Xô viết đầu tiên là: Liên bang Cộng hòa xã hội chủ nghĩa Xô viết Nga (gọi tắt là Nga), U-crai-na, Bê-lô-rút-xi-a và Ngoại Cáp-ca-dơ. Đáp án đúng là A.",
+        "explanation_general": "Ngày 30-12-1922, tại Đại hội lần thứ nhất các Xô viết toàn Liên bang họp ở Mát-xcơ-va, Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (Liên Xô) chính thức được thành lập trên cơ sở sự liên hiệp tự nguyện của 4 nước cộng hòa Xô viết đầu tiên là: Liên bang Cộng hòa xã hội chủ nghĩa Xô viết Nga (gọi tắt là Nga), U-crai-na, Bê-lô-rút-xi-a và Ngoại Cáp-ca-dơ. Đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Nga là nước cộng hòa Xô viết lớn nhất và là một trong bốn quốc gia đầu tiên gia nhập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết năm 1922.",
+          "B": "Sai. Nhật Bản là quốc gia tư bản đế quốc ở Đông Á, không gia nhập Liên Xô.",
+          "C": "Sai. Cam-pu-chia là quốc gia ở Đông Nam Á (năm 1922 đang là thuộc địa của Pháp), không thuộc Liên Xô.",
+          "D": "Sai. Lào là quốc gia ở Đông Nam Á (năm 1922 đang thuộc Liên bang Đông Dương của Pháp), không thuộc Liên Xô."
+        },
+        "visual_summary_md": "`Thành lập Liên Xô (30-12-1922)` <- `4 nước cộng hòa đầu tiên`: `Nga` + `U-crai-na` + `Bê-lô-rút-xi-a` + `Ngoại Cáp-ca-dơ`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+            "verbatim_quote": "Ngày 30-12-1922, theo tư tưởng chỉ đạo của V.I. Lê-nin về sự bình đẳng về mọi mặt, quyền dân tộc tự quyết và sự liên hiệp tự nguyện, Đại hội lần thứ nhất các Xô viết toàn Liên bang đã thông qua Tuyên bố thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (Liên Xô) gồm 4 nước cộng hòa đầu tiên là Nga, U-crai-na, Bê-lô-rút-xi-a và Ngoại Cáp-ca-dơ. Tháng 1-1924, bản Hiến pháp đầu tiên của Liên Xô được thông qua, hoàn thành quá trình thành lập Nhà nước Liên Xô.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "f08d1f87f1bb5a8570e8e0456e39e9dcb62428c776ae1ce0ba186f6232009819",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Nga.",
+          "Nhật Bản.",
+          "Campuchia.",
+          "Lào."
+        ]
+      },
+      {
+        "question_id": "ex_ab1439c3e6_q0007",
+        "exam_id": "ex_ab1439c3e6",
+        "seq_no": 7,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Cách mạng tháng Hai năm 1917 ở Nga đã lật đổ",
+        "stem": "Cách mạng tháng Hai năm 1917 ở Nga đã lật đổ",
+        "options": [
+          "chế độ quân chủ chuyên chế",
+          "chế độ độc tài quân sự",
+          "chính phủ tư sản lâm thời.",
+          "Chính quyền Xô viết"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "chế độ quân chủ chuyên chế"
+          },
+          {
+            "key": "B",
+            "text": "chế độ độc tài quân sự"
+          },
+          {
+            "key": "C",
+            "text": "chính phủ tư sản lâm thời."
+          },
+          {
+            "key": "D",
+            "text": "Chính quyền Xô viết"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Tháng 2-1917 (lịch Nga cũ), cuộc tổng bãi công chính trị của công nhân Pê-tơ-rô-grát nhanh chóng chuyển thành khởi nghĩa vũ trang dưới sự lãnh đạo của Đảng Bôn-sê-vích. Cuộc Cách mạng dân chủ tư sản kiểu mới tháng Hai năm 1917 đã lật đổ hoàn toàn chế độ quân chủ chuyên chế Nga hoàng (đứng đầu là Sa hoàng Ni-cô-lai II) vốn kìm hãm nước Nga suốt nhiều thế kỉ. Đáp án đúng là A.",
+        "explanation_general": "Tháng 2-1917 (lịch Nga cũ), cuộc tổng bãi công chính trị của công nhân Pê-tơ-rô-grát nhanh chóng chuyển thành khởi nghĩa vũ trang dưới sự lãnh đạo của Đảng Bôn-sê-vích. Cuộc Cách mạng dân chủ tư sản kiểu mới tháng Hai năm 1917 đã lật đổ hoàn toàn chế độ quân chủ chuyên chế Nga hoàng (đứng đầu là Sa hoàng Ni-cô-lai II) vốn kìm hãm nước Nga suốt nhiều thế kỉ. Đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Cách mạng tháng Hai năm 1917 ở Nga đã lật đổ chế độ quân chủ chuyên chế Nga hoàng.",
+          "B": "Sai. Trước tháng 2-1917, thể chế thống trị ở Nga là chế độ quân chủ chuyên chế của vương triều Rô-ma-nốp chứ không phải chế độ độc tài quân sự.",
+          "C": "Sai. Chính phủ tư sản lâm thời được thành lập sau Cách mạng tháng Hai và bị lật đổ trong Cách mạng tháng Mười năm 1917.",
+          "D": "Sai. Chính quyền Xô viết là thành quả cách mạng của quần chúng công - nông - binh được thiết lập trong cách mạng, không phải đối tượng bị lật đổ."
+        },
+        "visual_summary_md": "| Cuộc cách mạng ở Nga (1917) | Đối tượng bị lật đổ |\n|---|---|\n| **Cách mạng tháng Hai (2-1917)** | **Chế độ quân chủ chuyên chế Nga hoàng** |\n| Cách mạng tháng Mười (10-1917) | Chính phủ tư sản lâm thời |",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+            "verbatim_quote": "Cách mạng tháng Hai năm 1917 ở Nga do Đảng Bôn-sê-vích (giai cấp vô sản) lãnh đạo đã lật đổ chế độ quân chủ chuyên chế Nga hoàng, dẫn đến cục diện hai chính quyền song song tồn tại: Chính phủ lâm thời của giai cấp tư sản và các Xô viết đại biểu công nhân, nông dân, binh lính. Tháng 10-1917 (lịch Nga cũ), dưới sự lãnh đạo của V.I. Lê-nin và Đảng Bôn-sê-vích, Cách mạng tháng Mười thắng lợi, lật đổ Chính phủ tư sản lâm thời, Đại hội Xô viết toàn Nga lần thứ hai tuyên bố thành lập Chính phủ Xô viết và thông qua Sắc lệnh Hòa bình, Sắc lệnh Ruộng đất.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "a6ec6c90a7c47b67069ae6d828598492659ddebb7dfd39a15eccef06b1504e40",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "chế độ quân chủ chuyên chế",
+          "chế độ độc tài quân sự",
+          "chính phủ tư sản lâm thời.",
+          "Chính quyền Xô viết"
+        ]
+      },
+      {
+        "question_id": "ex_ab1439c3e6_q0008",
+        "exam_id": "ex_ab1439c3e6",
+        "seq_no": 8,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Năm 1924, Hiến pháp đầu tiên của Liên Xô đã",
+        "stem": "Năm 1924, Hiến pháp đầu tiên của Liên Xô đã",
+        "options": [
+          "hoàn thành quá trình thành lập nhà nước Liên Xô",
+          "kết thúc cuộc chiến tranh bảo vệ tổ quốc.",
+          "giải quyết yêu cầu hòa bình cho nhân dân",
+          "giải quyết vấn đề ruộng đất cho nông dân."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "hoàn thành quá trình thành lập nhà nước Liên Xô"
+          },
+          {
+            "key": "B",
+            "text": "kết thúc cuộc chiến tranh bảo vệ tổ quốc."
+          },
+          {
+            "key": "C",
+            "text": "giải quyết yêu cầu hòa bình cho nhân dân"
+          },
+          {
+            "key": "D",
+            "text": "giải quyết vấn đề ruộng đất cho nông dân."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Sau khi Tuyên bố thành lập Liên Xô được thông qua tại Đại hội Xô viết toàn Liên bang lần thứ nhất (tháng 12-1922), đến tháng 1-1924, Đại hội Xô viết toàn Liên bang lần thứ hai đã chính thức thông qua bản Hiến pháp đầu tiên của Liên Xô. Bản Hiến pháp năm 1924 đã hiến định nguyên tắc hợp nhất tự nguyện, bình đẳng giữa các nước cộng hòa Xô viết và cơ cấu tổ chức nhà nước liên bang, đánh dấu việc hoàn thành quá trình thành lập Nhà nước Liên bang Cộng hòa xã hội chủ nghĩa Xô viết. Đáp án đúng là A.",
+        "explanation_general": "Sau khi Tuyên bố thành lập Liên Xô được thông qua tại Đại hội Xô viết toàn Liên bang lần thứ nhất (tháng 12-1922), đến tháng 1-1924, Đại hội Xô viết toàn Liên bang lần thứ hai đã chính thức thông qua bản Hiến pháp đầu tiên của Liên Xô. Bản Hiến pháp năm 1924 đã hiến định nguyên tắc hợp nhất tự nguyện, bình đẳng giữa các nước cộng hòa Xô viết và cơ cấu tổ chức nhà nước liên bang, đánh dấu việc hoàn thành quá trình thành lập Nhà nước Liên bang Cộng hòa xã hội chủ nghĩa Xô viết. Đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Hiến pháp năm 1924 đã ghi nhận về mặt pháp lí tối cao và hoàn thành quá trình thành lập Nhà nước Liên Xô.",
+          "B": "Sai. Cuộc chiến đấu chống thù trong giặc ngoài bảo vệ chính quyền Xô viết diễn ra từ năm 1918 và kết thúc thắng lợi vào cuối năm 1920.",
+          "C": "Sai. Yêu cầu hòa bình rút khỏi Chiến tranh thế giới thứ nhất được giải quyết qua Sắc lệnh Hòa bình (1917) và Hòa ước Brét - Li-tốp (3-1918).",
+          "D": "Sai. Vấn đề ruộng đất cho nông dân đã được Chính quyền Xô viết giải quyết ngay từ năm 1917 thông qua Sắc lệnh Ruộng đất."
+        },
+        "visual_summary_md": "`Tháng 12-1922: Tuyên bố thành lập Liên Xô` -> `Tháng 1-1924: Thông qua Hiến pháp đầu tiên` -> `Hoàn thành quá trình thành lập Nhà nước Liên Xô`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+            "verbatim_quote": "Ngày 30-12-1922, theo tư tưởng chỉ đạo của V.I. Lê-nin về sự bình đẳng về mọi mặt, quyền dân tộc tự quyết và sự liên hiệp tự nguyện, Đại hội lần thứ nhất các Xô viết toàn Liên bang đã thông qua Tuyên bố thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (Liên Xô) gồm 4 nước cộng hòa đầu tiên là Nga, U-crai-na, Bê-lô-rút-xi-a và Ngoại Cáp-ca-dơ. Tháng 1-1924, bản Hiến pháp đầu tiên của Liên Xô được thông qua, hoàn thành quá trình thành lập Nhà nước Liên Xô.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "1e2f989d07dca88f92eb609cfbb3bba88d29827cc54249002e82ac8551d77a68",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "hoàn thành quá trình thành lập nhà nước Liên Xô",
+          "kết thúc cuộc chiến tranh bảo vệ tổ quốc.",
+          "giải quyết yêu cầu hòa bình cho nhân dân",
+          "giải quyết vấn đề ruộng đất cho nông dân."
+        ]
+      },
+      {
+        "question_id": "ex_ab1439c3e6_q0009",
+        "exam_id": "ex_ab1439c3e6",
+        "seq_no": 9,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Sự ra đời của Liên bang cộng hòa xã hội chủ nghĩa Xô Viết (1922) đã",
+        "stem": "Sự ra đời của Liên bang cộng hòa xã hội chủ nghĩa Xô Viết (1922) đã",
+        "options": [
+          "giải phóng các dân tộc trên toàn thế giới.",
+          "liên kết phong trào công nhân các nươc tư bản.",
+          "tạo sức mạnh tổng hợp để xây dựng đất nước.",
+          "đập tan âm mưu xâm lược của các nước đế quốc."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "giải phóng các dân tộc trên toàn thế giới."
+          },
+          {
+            "key": "B",
+            "text": "liên kết phong trào công nhân các nươc tư bản."
+          },
+          {
+            "key": "C",
+            "text": "tạo sức mạnh tổng hợp để xây dựng đất nước."
+          },
+          {
+            "key": "D",
+            "text": "đập tan âm mưu xâm lược của các nước đế quốc."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (tháng 12-1922) đã khắc phục tình trạng phát triển không đồng đều và thiếu thống nhất chính sách giữa các nước cộng hòa Xô viết riêng lẻ, củng cố khối liên minh công - nông và tình đoàn kết gắn bó giữa các dân tộc. Qua đó, Liên Xô tạo nên sức mạnh tổng hợp to lớn để nhân dân các nước cộng hòa hợp tác khôi phục kinh tế, xây dựng chủ nghĩa xã hội và bảo vệ vững chắc Tổ quốc. Đáp án đúng là C.",
+        "explanation_general": "Sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (tháng 12-1922) đã khắc phục tình trạng phát triển không đồng đều và thiếu thống nhất chính sách giữa các nước cộng hòa Xô viết riêng lẻ, củng cố khối liên minh công - nông và tình đoàn kết gắn bó giữa các dân tộc. Qua đó, Liên Xô tạo nên sức mạnh tổng hợp to lớn để nhân dân các nước cộng hòa hợp tác khôi phục kinh tế, xây dựng chủ nghĩa xã hội và bảo vệ vững chắc Tổ quốc. Đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. Sự ra đời của Liên Xô cổ vũ mạnh mẽ phong trào giải phóng dân tộc chứ chưa thể giải phóng ngay các dân tộc thuộc địa trên toàn thế giới năm 1922.",
+          "B": "Sai. Tổ chức trực tiếp chỉ đạo và liên kết phong trào cộng sản, công nhân quốc tế là Quốc tế Cộng sản (thành lập năm 1919).",
+          "C": "Đúng. Việc hợp nhất thành Liên bang Xô viết đã tạo ra sức mạnh tổng hợp về kinh tế, chính trị, quốc phòng để xây dựng và bảo vệ đất nước.",
+          "D": "Sai. Sau năm 1922, các nước đế quốc vẫn duy trì chính sách thù địch, bao vây cấm vận và chưa từ bỏ âm mưu xâm lược Liên Xô."
+        },
+        "visual_summary_md": "`Thành lập Liên Xô (1922)` -> `Đoàn kết các dân tộc Xô viết` -> `Tạo sức mạnh tổng hợp để xây dựng CNXH và bảo vệ đất nước`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 11, Bộ Cánh diều, tr. 21",
+            "verbatim_quote": "Đến năm 1922, nước Nga Xô viết và các nước cộng hòa Xô viết đồng minh có sự phát triển không đồng đều về kinh tế, văn hóa, chính trị. Trong khi Nga là nước có nền kinh tế công nghiệp tương đối phát triển (nhờ thực hiện chính sách Kinh tế mới), các nước khác vẫn trong tình trạng nông nghiệp lạc hậu. Các nước cộng hòa Xô viết cũng chưa có sự thống nhất về các chính sách phát triển kinh tế, văn hóa, giáo dục,… Điều đó đặt ra yêu cầu phải hợp tác, giúp đỡ lẫn nhau để cùng phát triển.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+            "verbatim_quote": "Ngày 30-12-1922, theo tư tưởng chỉ đạo của V.I. Lê-nin về sự bình đẳng về mọi mặt, quyền dân tộc tự quyết và sự liên hiệp tự nguyện, Đại hội lần thứ nhất các Xô viết toàn Liên bang đã thông qua Tuyên bố thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (Liên Xô) gồm 4 nước cộng hòa đầu tiên là Nga, U-crai-na, Bê-lô-rút-xi-a và Ngoại Cáp-ca-dơ. Tháng 1-1924, bản Hiến pháp đầu tiên của Liên Xô được thông qua, hoàn thành quá trình thành lập Nhà nước Liên Xô.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "12ce5450e3a745daa00ef2edf6a202d03614637c58544463febaf5fb6afd2cec",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "giải phóng các dân tộc trên toàn thế giới.",
+          "liên kết phong trào công nhân các nươc tư bản.",
+          "tạo sức mạnh tổng hợp để xây dựng đất nước.",
+          "đập tan âm mưu xâm lược của các nước đế quốc."
+        ]
+      },
+      {
+        "question_id": "ex_ab1439c3e6_q0010",
+        "exam_id": "ex_ab1439c3e6",
+        "seq_no": 10,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Lãnh đạo cách mạng tháng Mười Nga năm 1917 là",
+        "stem": "Lãnh đạo cách mạng tháng Mười Nga năm 1917 là",
+        "options": [
+          "Các Mác.",
+          "Ănghen.",
+          "Xtalin.",
+          "Lênin."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Các Mác."
+          },
+          {
+            "key": "B",
+            "text": "Ănghen."
+          },
+          {
+            "key": "C",
+            "text": "Xtalin."
+          },
+          {
+            "key": "D",
+            "text": "Lênin."
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "V.I. Lê-nin là lãnh tụ vĩ đại của giai cấp vô sản Nga và Đảng Bôn-sê-vích, người đã vạch ra Luận cương tháng Tư (chuyển từ cách mạng dân chủ tư sản sang cách mạng xã hội chủ nghĩa) và trực tiếp chỉ đạo cuộc khởi nghĩa vũ trang tháng Mười năm 1917 giành thắng lợi hoàn toàn tại Pê-tơ-rô-grát. Đáp án đúng là D.",
+        "explanation_general": "V.I. Lê-nin là lãnh tụ vĩ đại của giai cấp vô sản Nga và Đảng Bôn-sê-vích, người đã vạch ra Luận cương tháng Tư (chuyển từ cách mạng dân chủ tư sản sang cách mạng xã hội chủ nghĩa) và trực tiếp chỉ đạo cuộc khởi nghĩa vũ trang tháng Mười năm 1917 giành thắng lợi hoàn toàn tại Pê-tơ-rô-grát. Đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai. Các Mác (1818 - 1883) là nhà sáng lập chủ nghĩa xã hội khoa học ở thế kỉ XIX, đã qua đời trước Cách mạng tháng Mười năm 1917.",
+          "B": "Sai. Ph. Ăng-ghen (1820 - 1895) là người đồng sáng lập chủ nghĩa Mác, đã qua đời cuối thế kỉ XIX.",
+          "C": "Sai. I. Xta-lin là một trong các ủy viên tham gia ban lãnh đạo khởi nghĩa và sau khi Lê-nin mất (1924) mới trở thành người đứng đầu Liên Xô.",
+          "D": "Đúng. V.I. Lê-nin là lãnh tụ tối cao trực tiếp lãnh đạo thắng lợi Cách mạng tháng Mười Nga năm 1917."
+        },
+        "visual_summary_md": "`V.I. Lê-nin & Đảng Bôn-sê-vích` -> `Đề ra Luận cương tháng Tư (4-1917)` -> `Trực tiếp lãnh đạo thắng lợi Cách mạng tháng Mười Nga (10-1917)`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+            "verbatim_quote": "Cách mạng tháng Hai năm 1917 ở Nga do Đảng Bôn-sê-vích (giai cấp vô sản) lãnh đạo đã lật đổ chế độ quân chủ chuyên chế Nga hoàng, dẫn đến cục diện hai chính quyền song song tồn tại: Chính phủ lâm thời của giai cấp tư sản và các Xô viết đại biểu công nhân, nông dân, binh lính. Tháng 10-1917 (lịch Nga cũ), dưới sự lãnh đạo của V.I. Lê-nin và Đảng Bôn-sê-vích, Cách mạng tháng Mười thắng lợi, lật đổ Chính phủ tư sản lâm thời, Đại hội Xô viết toàn Nga lần thứ hai tuyên bố thành lập Chính phủ Xô viết và thông qua Sắc lệnh Hòa bình, Sắc lệnh Ruộng đất.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "8b0af8f2692ea93670b11b24cd8861dc945f1b7011bc088876a90b7fc3e9decf",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Các Mác.",
+          "Ănghen.",
+          "Xtalin.",
+          "Lênin."
+        ]
+      },
+      {
+        "question_id": "ex_ab1439c3e6_q0011",
+        "exam_id": "ex_ab1439c3e6",
+        "seq_no": 11,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Liên bang Cộng hoà xã hội chủ nghĩa Xô viết được thành lập trong bối cảnh lịch sử nào sau đây?",
+        "stem": "Liên bang Cộng hoà xã hội chủ nghĩa Xô viết được thành lập trong bối cảnh lịch sử nào sau đây?",
+        "options": [
+          "Các nước cộng hòa Xô viết phát triển không đồng đều về kinh tế.",
+          "Mâu thuẫn giữa các dân tộc Nga với chế độ Nga hoàng gay gắt.",
+          "Các nước cộng hòa Xô Viết có sự thống nhất về chính sách phát triển.",
+          "Mâu thuẫn giữa nước Nga với các nước cộng hòa Xô viết gay gắt."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Các nước cộng hòa Xô viết phát triển không đồng đều về kinh tế."
+          },
+          {
+            "key": "B",
+            "text": "Mâu thuẫn giữa các dân tộc Nga với chế độ Nga hoàng gay gắt."
+          },
+          {
+            "key": "C",
+            "text": "Các nước cộng hòa Xô Viết có sự thống nhất về chính sách phát triển."
+          },
+          {
+            "key": "D",
+            "text": "Mâu thuẫn giữa nước Nga với các nước cộng hòa Xô viết gay gắt."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Sau khi đập tan thù trong giặc ngoài (1918 - 1920), bước sang năm 1922, nước Nga Xô viết và các nước cộng hòa Xô viết đồng minh (U-crai-na, Bê-lô-rút-xi-a, Ngoại Cáp-ca-dơ) bước vào khôi phục đất nước nhưng lại có sự phát triển không đồng đều về kinh tế, văn hóa, chính trị (Nga có công nghiệp tương đối phát triển trong khi các nước khác còn nông nghiệp lạc hậu) và chưa thống nhất về chính sách phát triển. Bối cảnh đó đặt ra yêu cầu khách quan phải liên kết thành một nhà nước liên bang thống nhất. Đáp án đúng là A.",
+        "explanation_general": "Sau khi đập tan thù trong giặc ngoài (1918 - 1920), bước sang năm 1922, nước Nga Xô viết và các nước cộng hòa Xô viết đồng minh (U-crai-na, Bê-lô-rút-xi-a, Ngoại Cáp-ca-dơ) bước vào khôi phục đất nước nhưng lại có sự phát triển không đồng đều về kinh tế, văn hóa, chính trị (Nga có công nghiệp tương đối phát triển trong khi các nước khác còn nông nghiệp lạc hậu) và chưa thống nhất về chính sách phát triển. Bối cảnh đó đặt ra yêu cầu khách quan phải liên kết thành một nhà nước liên bang thống nhất. Đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Sự phát triển không đồng đều về kinh tế, văn hóa, chính trị giữa các nước cộng hòa Xô viết là bối cảnh trực tiếp dẫn tới việc thành lập Liên Xô năm 1922.",
+          "B": "Sai. Chế độ Nga hoàng đã bị lật đổ từ Cách mạng tháng Hai năm 1917, không còn tồn tại vào năm 1922.",
+          "C": "Sai. Ngược với thực tế lịch sử: đến năm 1922, các nước cộng hòa Xô viết vẫn CHƯA có sự thống nhất về chính sách phát triển kinh tế, văn hóa, giáo dục.",
+          "D": "Sai. Giữa nước Nga Xô viết và các nước cộng hòa Xô viết là mối quan hệ đồng minh đoàn kết cùng ý thức hệ vô sản, không phải mâu thuẫn đối kháng gay gắt."
+        },
+        "visual_summary_md": "`Bối cảnh năm 1922`: `Các nước cộng hòa Xô viết phát triển không đồng đều + Chưa thống nhất chính sách + Bị đế quốc bao vây` -> `Thành lập Liên Xô`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 11, Bộ Cánh diều, tr. 21",
+            "verbatim_quote": "Đến năm 1922, nước Nga Xô viết và các nước cộng hòa Xô viết đồng minh có sự phát triển không đồng đều về kinh tế, văn hóa, chính trị. Trong khi Nga là nước có nền kinh tế công nghiệp tương đối phát triển (nhờ thực hiện chính sách Kinh tế mới), các nước khác vẫn trong tình trạng nông nghiệp lạc hậu. Các nước cộng hòa Xô viết cũng chưa có sự thống nhất về các chính sách phát triển kinh tế, văn hóa, giáo dục,… Điều đó đặt ra yêu cầu phải hợp tác, giúp đỡ lẫn nhau để cùng phát triển.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "37d3da0facda653d080f94bd5398afaf8ca403c24051d78772be1064d36fc9f7",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Các nước cộng hòa Xô viết phát triển không đồng đều về kinh tế.",
+          "Mâu thuẫn giữa các dân tộc Nga với chế độ Nga hoàng gay gắt.",
+          "Các nước cộng hòa Xô Viết có sự thống nhất về chính sách phát triển.",
+          "Mâu thuẫn giữa nước Nga với các nước cộng hòa Xô viết gay gắt."
+        ]
+      },
+      {
+        "question_id": "ex_ab1439c3e6_q0012",
+        "exam_id": "ex_ab1439c3e6",
+        "seq_no": 12,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Đặc điểm nổi bật của tình hình nước Nga sau cách mạng tháng Hai năm 1917 là",
+        "stem": "Đặc điểm nổi bật của tình hình nước Nga sau cách mạng tháng Hai năm 1917 là",
+        "options": [
+          "hai chính quyền song song tồn tại.",
+          "Nhân dân lên nắm chính quyền.",
+          "ba chính quyền tồn tại đồng thời.",
+          "giai cấp tư sản nắm chính quyền."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "hai chính quyền song song tồn tại."
+          },
+          {
+            "key": "B",
+            "text": "Nhân dân lên nắm chính quyền."
+          },
+          {
+            "key": "C",
+            "text": "ba chính quyền tồn tại đồng thời."
+          },
+          {
+            "key": "D",
+            "text": "giai cấp tư sản nắm chính quyền."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Sau khi chế độ Nga hoàng sụp đổ trong Cách mạng tháng Hai năm 1917, ở nước Nga xuất hiện một cục diện chính trị hết sức đặc biệt chưa từng có tiền lệ: hai chính quyền đại diện cho lợi ích của các giai cấp khác nhau cùng song song tồn tại là Chính phủ lâm thời của giai cấp tư sản và các Xô viết của đại biểu công nhân, nông dân, binh lính. Hai chính quyền đối lập này không thể cùng tồn tại lâu dài, tất yếu dẫn tới cuộc Cách mạng tháng Mười năm 1917. Đáp án đúng là A.",
+        "explanation_general": "Sau khi chế độ Nga hoàng sụp đổ trong Cách mạng tháng Hai năm 1917, ở nước Nga xuất hiện một cục diện chính trị hết sức đặc biệt chưa từng có tiền lệ: hai chính quyền đại diện cho lợi ích của các giai cấp khác nhau cùng song song tồn tại là Chính phủ lâm thời của giai cấp tư sản và các Xô viết của đại biểu công nhân, nông dân, binh lính. Hai chính quyền đối lập này không thể cùng tồn tại lâu dài, tất yếu dẫn tới cuộc Cách mạng tháng Mười năm 1917. Đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Hai chính quyền song song tồn tại (Chính phủ tư sản lâm thời và các Xô viết công - nông - binh) là đặc điểm nổi bật nhất của nước Nga sau tháng 2-1917.",
+          "B": "Sai. Nhân dân lao động mới nắm các Xô viết chứ chưa nắm trọn vẹn toàn bộ quyền lực nhà nước (vì Chính phủ tư sản lâm thời vẫn tồn tại).",
+          "C": "Sai. Chế độ Nga hoàng đã bị lật đổ nên chỉ có hai chính quyền song song chứ không có ba chính quyền tồn tại đồng thời.",
+          "D": "Sai. Giai cấp tư sản lập Chính phủ lâm thời nhưng không nắm độc quyền thống trị do có sự đối trọng mạnh mẽ từ hệ thống các Xô viết."
+        },
+        "visual_summary_md": "`Sau Cách mạng tháng Hai (2-1917)` -> `Cục diện đặc biệt: Hai chính quyền song song tồn tại` (`Chính phủ lâm thời tư sản` >< `Các Xô viết`)",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+            "verbatim_quote": "Cách mạng tháng Hai năm 1917 ở Nga do Đảng Bôn-sê-vích (giai cấp vô sản) lãnh đạo đã lật đổ chế độ quân chủ chuyên chế Nga hoàng, dẫn đến cục diện hai chính quyền song song tồn tại: Chính phủ lâm thời của giai cấp tư sản và các Xô viết đại biểu công nhân, nông dân, binh lính. Tháng 10-1917 (lịch Nga cũ), dưới sự lãnh đạo của V.I. Lê-nin và Đảng Bôn-sê-vích, Cách mạng tháng Mười thắng lợi, lật đổ Chính phủ tư sản lâm thời, Đại hội Xô viết toàn Nga lần thứ hai tuyên bố thành lập Chính phủ Xô viết và thông qua Sắc lệnh Hòa bình, Sắc lệnh Ruộng đất.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "639068cfaa4b0beb7fd937467b3aea082b3e8ce61a4bb70cd510f902bace3e46",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "hai chính quyền song song tồn tại.",
+          "Nhân dân lên nắm chính quyền.",
+          "ba chính quyền tồn tại đồng thời.",
+          "giai cấp tư sản nắm chính quyền."
+        ]
+      },
+      {
+        "question_id": "ex_ab1439c3e6_q0013",
+        "exam_id": "ex_ab1439c3e6",
+        "seq_no": 13,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Mục tiêu của việc thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết là",
+        "stem": "Mục tiêu của việc thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết là",
+        "options": [
+          "chống lại sự tấn công của 14 nước đế quốc.",
+          "thực hiện hiệu quả chính sách kinh tế mới.",
+          "hợp tác, giúp đỡ lẫn nhau để cùng phát triển.",
+          "chống lại cuộc tấn công của phát xít Đức."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "chống lại sự tấn công của 14 nước đế quốc."
+          },
+          {
+            "key": "B",
+            "text": "thực hiện hiệu quả chính sách kinh tế mới."
+          },
+          {
+            "key": "C",
+            "text": "hợp tác, giúp đỡ lẫn nhau để cùng phát triển."
+          },
+          {
+            "key": "D",
+            "text": "chống lại cuộc tấn công của phát xít Đức."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Trước thực trạng các nước cộng hòa Xô viết phát triển chênh lệch về trình độ kinh tế - văn hóa, chưa thống nhất về chính sách quản lí trong khi vẫn đứng trước sự bao vây thù địch của các nước tư bản đế quốc, việc thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (tháng 12-1922) hướng tới mục tiêu cốt lõi là hợp tác, tương trợ, giúp đỡ lẫn nhau giữa các dân tộc Xô viết để cùng phát triển kinh tế - văn hóa và bảo vệ vững chắc thành quả cách mạng. Đáp án đúng là C.",
+        "explanation_general": "Trước thực trạng các nước cộng hòa Xô viết phát triển chênh lệch về trình độ kinh tế - văn hóa, chưa thống nhất về chính sách quản lí trong khi vẫn đứng trước sự bao vây thù địch của các nước tư bản đế quốc, việc thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (tháng 12-1922) hướng tới mục tiêu cốt lõi là hợp tác, tương trợ, giúp đỡ lẫn nhau giữa các dân tộc Xô viết để cùng phát triển kinh tế - văn hóa và bảo vệ vững chắc thành quả cách mạng. Đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. Cuộc can thiệp vũ trang của 14 nước đế quốc diễn ra từ năm 1918 đến năm 1920 và đã bị Hồng quân đánh bại trước khi Liên Xô thành lập cuối năm 1922.",
+          "B": "Sai. Chính sách Kinh tế mới (NEP) được đề ra từ tháng 3-1921 tại nước Nga Xô viết; mục tiêu thành lập Liên bang Xô viết rộng lớn và chiến lược hơn nhiều.",
+          "C": "Đúng. Mục tiêu trực tiếp và lâu dài của việc thành lập Liên Xô là hợp tác, giúp đỡ lẫn nhau giữa các nước cộng hòa để cùng phát triển và bảo vệ Tổ quốc.",
+          "D": "Sai. Phát xít Đức chỉ lên cầm quyền năm 1933 và tấn công Liên Xô vào tháng 6-1941, không phải bối cảnh năm 1922."
+        },
+        "visual_summary_md": "`Yêu cầu lịch sử năm 1922` -> `Thành lập Liên Xô` -> `Mục tiêu: Hợp tác, giúp đỡ lẫn nhau để cùng phát triển & bảo vệ Tổ quốc Xô viết`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 11, Bộ Cánh diều, tr. 21",
+            "verbatim_quote": "Đến năm 1922, nước Nga Xô viết và các nước cộng hòa Xô viết đồng minh có sự phát triển không đồng đều về kinh tế, văn hóa, chính trị. Trong khi Nga là nước có nền kinh tế công nghiệp tương đối phát triển (nhờ thực hiện chính sách Kinh tế mới), các nước khác vẫn trong tình trạng nông nghiệp lạc hậu. Các nước cộng hòa Xô viết cũng chưa có sự thống nhất về các chính sách phát triển kinh tế, văn hóa, giáo dục,… Điều đó đặt ra yêu cầu phải hợp tác, giúp đỡ lẫn nhau để cùng phát triển.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "7da61a7951fe722a26039cbac1436bdee5f20ac3872303308ed5270415ef83f1",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "chống lại sự tấn công của 14 nước đế quốc.",
+          "thực hiện hiệu quả chính sách kinh tế mới.",
+          "hợp tác, giúp đỡ lẫn nhau để cùng phát triển.",
+          "chống lại cuộc tấn công của phát xít Đức."
+        ]
+      },
+      {
+        "question_id": "ex_ab1439c3e6_q0014",
+        "exam_id": "ex_ab1439c3e6",
+        "seq_no": 14,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Năm 1917, nước Nga diễn ra hai cuộc cách mạng xã hội đều gắn với sự lãnh đạo của",
+        "stem": "Năm 1917, nước Nga diễn ra hai cuộc cách mạng xã hội đều gắn với sự lãnh đạo của",
+        "options": [
+          "giai cấp tư sản.",
+          "giai cấp vô sản.",
+          "tiểu tư sản trí thức.",
+          "địa chủ phong kiến."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "giai cấp tư sản."
+          },
+          {
+            "key": "B",
+            "text": "giai cấp vô sản."
+          },
+          {
+            "key": "C",
+            "text": "tiểu tư sản trí thức."
+          },
+          {
+            "key": "D",
+            "text": "địa chủ phong kiến."
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Trong năm 1917, nước Nga liên tiếp diễn ra hai cuộc cách mạng là Cách mạng dân chủ tư sản kiểu mới tháng Hai (lật đổ chế độ Nga hoàng) và Cách mạng xã hội chủ nghĩa tháng Mười (lật đổ Chính phủ tư sản lâm thời). Điểm chung nổi bật của cả hai cuộc cách mạng này là đều đặt dưới sự lãnh đạo thống nhất của giai cấp vô sản Nga thông qua đội tiên phong chính trị là Đảng Công nhân xã hội dân chủ Nga (phái Bôn-sê-vích) đứng đầu là V.I. Lê-nin. Đáp án đúng là B.",
+        "explanation_general": "Trong năm 1917, nước Nga liên tiếp diễn ra hai cuộc cách mạng là Cách mạng dân chủ tư sản kiểu mới tháng Hai (lật đổ chế độ Nga hoàng) và Cách mạng xã hội chủ nghĩa tháng Mười (lật đổ Chính phủ tư sản lâm thời). Điểm chung nổi bật của cả hai cuộc cách mạng này là đều đặt dưới sự lãnh đạo thống nhất của giai cấp vô sản Nga thông qua đội tiên phong chính trị là Đảng Công nhân xã hội dân chủ Nga (phái Bôn-sê-vích) đứng đầu là V.I. Lê-nin. Đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Giai cấp tư sản Nga yếu ớt, thỏa hiệp nên không nắm quyền lãnh đạo Cách mạng tháng Hai và là đối tượng bị lật đổ trong Cách mạng tháng Mười.",
+          "B": "Đúng. Cả Cách mạng tháng Hai (dân chủ tư sản kiểu mới) và Cách mạng tháng Mười (xã hội chủ nghĩa) năm 1917 ở Nga đều do giai cấp vô sản lãnh đạo.",
+          "C": "Sai. Tầng lớp tiểu tư sản trí thức chỉ là lực lượng tham gia phong trào chứ không giữ vai trò giai cấp lãnh đạo hai cuộc cách mạng ở Nga.",
+          "D": "Sai. Địa chủ phong kiến gắn liền với chế độ Nga hoàng phản động, là đối tượng bị cách mạng đánh đổ."
+        },
+        "visual_summary_md": "`Cách mạng tháng Hai (2-1917)` + `Cách mạng tháng Mười (10-1917)` -> `Điểm chung: Đều do giai cấp vô sản (Đảng Bôn-sê-vích) lãnh đạo`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+            "verbatim_quote": "Cách mạng tháng Hai năm 1917 ở Nga do Đảng Bôn-sê-vích (giai cấp vô sản) lãnh đạo đã lật đổ chế độ quân chủ chuyên chế Nga hoàng, dẫn đến cục diện hai chính quyền song song tồn tại: Chính phủ lâm thời của giai cấp tư sản và các Xô viết đại biểu công nhân, nông dân, binh lính. Tháng 10-1917 (lịch Nga cũ), dưới sự lãnh đạo của V.I. Lê-nin và Đảng Bôn-sê-vích, Cách mạng tháng Mười thắng lợi, lật đổ Chính phủ tư sản lâm thời, Đại hội Xô viết toàn Nga lần thứ hai tuyên bố thành lập Chính phủ Xô viết và thông qua Sắc lệnh Hòa bình, Sắc lệnh Ruộng đất.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "d40a55e054727d00e8dee3409bb3749695884730be0c69962523d436129bdebf",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "giai cấp tư sản.",
+          "giai cấp vô sản.",
+          "tiểu tư sản trí thức.",
+          "địa chủ phong kiến."
+        ]
+      },
+      {
+        "question_id": "ex_ab1439c3e6_q0015",
+        "exam_id": "ex_ab1439c3e6",
+        "seq_no": 15,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Cách mạng tháng Mười Nga năm 1917 đã",
+        "stem": "Cách mạng tháng Mười Nga năm 1917 đã",
+        "options": [
+          "lật đổ được Chính phủ tư sản lâm thời.",
+          "lật đổ được chế độ quân chủ chuyên chế.",
+          "đưa nước Nga ra khỏi cuộc Chiến tranh thế giới.",
+          "giải phóng các dân tộc khỏi chế độ tư bản chủ nghĩa."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "lật đổ được Chính phủ tư sản lâm thời."
+          },
+          {
+            "key": "B",
+            "text": "lật đổ được chế độ quân chủ chuyên chế."
+          },
+          {
+            "key": "C",
+            "text": "đưa nước Nga ra khỏi cuộc Chiến tranh thế giới."
+          },
+          {
+            "key": "D",
+            "text": "giải phóng các dân tộc khỏi chế độ tư bản chủ nghĩa."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Đêm 25-10-1917 (tức ngày 7-11-1917 theo lịch mới), dưới sự chỉ đạo trực tiếp của V.I. Lê-nin và Đảng Bôn-sê-vích, các đội Cận vệ đỏ cùng quần chúng cách mạng tại thủ đô Pê-tơ-rô-grát đã tấn công chiếm Cung điện Mùa Đông, bắt giữ toàn bộ các bộ trưởng, qua đó lật đổ hoàn toàn Chính phủ tư sản lâm thời, chấm dứt cục diện hai chính quyền song song và đưa toàn bộ chính quyền về tay nhân dân lao động. Đáp án đúng là A.",
+        "explanation_general": "Đêm 25-10-1917 (tức ngày 7-11-1917 theo lịch mới), dưới sự chỉ đạo trực tiếp của V.I. Lê-nin và Đảng Bôn-sê-vích, các đội Cận vệ đỏ cùng quần chúng cách mạng tại thủ đô Pê-tơ-rô-grát đã tấn công chiếm Cung điện Mùa Đông, bắt giữ toàn bộ các bộ trưởng, qua đó lật đổ hoàn toàn Chính phủ tư sản lâm thời, chấm dứt cục diện hai chính quyền song song và đưa toàn bộ chính quyền về tay nhân dân lao động. Đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Kết quả trực tiếp của Cách mạng tháng Mười Nga năm 1917 là lật đổ Chính phủ tư sản lâm thời và thiết lập chuyên chính vô sản.",
+          "B": "Sai. Chế độ quân chủ chuyên chế Nga hoàng đã bị lật đổ trước đó trong cuộc Cách mạng tháng Hai năm 1917.",
+          "C": "Sai. Tháng 10-1917 Chính quyền Xô viết ban hành Sắc lệnh Hòa bình, còn nước Nga chính thức rút khỏi Chiến tranh thế giới thứ nhất khi kí Hòa ước Brét - Li-tốp vào tháng 3-1918.",
+          "D": "Sai. Cách mạng tháng Mười giải phóng các dân tộc trong đế quốc Nga chứ chưa giải phóng toàn bộ các dân tộc trên thế giới khỏi chế độ tư bản chủ nghĩa."
+        },
+        "visual_summary_md": "`Cách mạng tháng Mười Nga (10-1917)` -> `Chiếm Cung điện Mùa Đông` -> `Lật đổ Chính phủ tư sản lâm thời, lập Nhà nước Xô viết`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+            "verbatim_quote": "Cách mạng tháng Hai năm 1917 ở Nga do Đảng Bôn-sê-vích (giai cấp vô sản) lãnh đạo đã lật đổ chế độ quân chủ chuyên chế Nga hoàng, dẫn đến cục diện hai chính quyền song song tồn tại: Chính phủ lâm thời của giai cấp tư sản và các Xô viết đại biểu công nhân, nông dân, binh lính. Tháng 10-1917 (lịch Nga cũ), dưới sự lãnh đạo của V.I. Lê-nin và Đảng Bôn-sê-vích, Cách mạng tháng Mười thắng lợi, lật đổ Chính phủ tư sản lâm thời, Đại hội Xô viết toàn Nga lần thứ hai tuyên bố thành lập Chính phủ Xô viết và thông qua Sắc lệnh Hòa bình, Sắc lệnh Ruộng đất.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "57707d0166b6072e545e74a252bf04fbc479035a317220a2711d3d9250d684e7",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "lật đổ được Chính phủ tư sản lâm thời.",
+          "lật đổ được chế độ quân chủ chuyên chế.",
+          "đưa nước Nga ra khỏi cuộc Chiến tranh thế giới.",
+          "giải phóng các dân tộc khỏi chế độ tư bản chủ nghĩa."
+        ]
+      },
+      {
+        "question_id": "ex_ab1439c3e6_q0016",
+        "exam_id": "ex_ab1439c3e6",
+        "seq_no": 16,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Năm 1922, Đại hội lần thứ nhất các Xô viết toàn Liên bang đã thông qua",
+        "stem": "Năm 1922, Đại hội lần thứ nhất các Xô viết toàn Liên bang đã thông qua",
+        "options": [
+          "Tuyên ngôn thành lập Cộng hòa xã hội chủ nghĩa Xô viết.",
+          "Hiến pháp đầu tiến của Cộng hòa xã hội chủ nghĩa Xô viết.",
+          "Cương lĩnh xây dựng đất nước tiến lên chủ nghĩa xã hội.",
+          "Báo cáo chính trị và báo cáo sửa đổi điều lệ Đảng Cộng sản."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Tuyên ngôn thành lập Cộng hòa xã hội chủ nghĩa Xô viết."
+          },
+          {
+            "key": "B",
+            "text": "Hiến pháp đầu tiến của Cộng hòa xã hội chủ nghĩa Xô viết."
+          },
+          {
+            "key": "C",
+            "text": "Cương lĩnh xây dựng đất nước tiến lên chủ nghĩa xã hội."
+          },
+          {
+            "key": "D",
+            "text": "Báo cáo chính trị và báo cáo sửa đổi điều lệ Đảng Cộng sản."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Ngày 30-12-1922, tại thủ đô Mát-xcơ-va, Đại hội lần thứ nhất các Xô viết toàn Liên bang đã họp và nhất trí thông qua bản Tuyên bố (Tuyên ngôn) thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (gọi tắt là Liên Xô) cùng Hiệp ước Liên bang dựa trên cơ sở tự nguyện của bốn nước cộng hòa Xô viết đầu tiên. Đáp án đúng là A.",
+        "explanation_general": "Ngày 30-12-1922, tại thủ đô Mát-xcơ-va, Đại hội lần thứ nhất các Xô viết toàn Liên bang đã họp và nhất trí thông qua bản Tuyên bố (Tuyên ngôn) thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (gọi tắt là Liên Xô) cùng Hiệp ước Liên bang dựa trên cơ sở tự nguyện của bốn nước cộng hòa Xô viết đầu tiên. Đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Đại hội lần thứ nhất các Xô viết toàn Liên bang (12-1922) đã thông qua Tuyên ngôn (Tuyên bố) thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết.",
+          "B": "Sai. Bản Hiến pháp đầu tiên của Liên Xô được thông qua vào tháng 1-1924 tại Đại hội Xô viết toàn Liên bang lần thứ hai.",
+          "C": "Sai. Đại hội Xô viết toàn Liên bang lần thứ nhất là đại hội cơ quan quyền lực nhà nước thông qua Tuyên bố và Hiệp ước thành lập Liên bang, không phải thông qua Cương lĩnh Đảng.",
+          "D": "Sai. Báo cáo chính trị và sửa đổi điều lệ Đảng là nội dung của Đại hội Đảng Cộng sản, không phải của Đại hội các Xô viết toàn Liên bang năm 1922."
+        },
+        "visual_summary_md": "`30-12-1922: Đại hội lần thứ nhất các Xô viết toàn Liên bang` -> `Thông qua Tuyên ngôn & Hiệp ước thành lập Liên Xô` (`1-1924: Thông qua Hiến pháp đầu tiên`)",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+            "verbatim_quote": "Ngày 30-12-1922, theo tư tưởng chỉ đạo của V.I. Lê-nin về sự bình đẳng về mọi mặt, quyền dân tộc tự quyết và sự liên hiệp tự nguyện, Đại hội lần thứ nhất các Xô viết toàn Liên bang đã thông qua Tuyên bố thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (Liên Xô) gồm 4 nước cộng hòa đầu tiên là Nga, U-crai-na, Bê-lô-rút-xi-a và Ngoại Cáp-ca-dơ. Tháng 1-1924, bản Hiến pháp đầu tiên của Liên Xô được thông qua, hoàn thành quá trình thành lập Nhà nước Liên Xô.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "57a38bd48af138adc3ad175c5e41ab346c2606d1c50ae44cadc695f16706226b",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Tuyên ngôn thành lập Cộng hòa xã hội chủ nghĩa Xô viết.",
+          "Hiến pháp đầu tiến của Cộng hòa xã hội chủ nghĩa Xô viết.",
+          "Cương lĩnh xây dựng đất nước tiến lên chủ nghĩa xã hội.",
+          "Báo cáo chính trị và báo cáo sửa đổi điều lệ Đảng Cộng sản."
+        ]
+      },
+      {
+        "question_id": "ex_ab1439c3e6_q0017",
+        "exam_id": "ex_ab1439c3e6",
+        "seq_no": 17,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Một trong những tư tưởng chỉ đạo của Lê-nin trong việc thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết năm 1922 là",
+        "stem": "Một trong những tư tưởng chỉ đạo của Lê-nin trong việc thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết năm 1922 là",
+        "options": [
+          "sự bình đẳng về mọi mặt.",
+          "phân biệt về tôn giáo.",
+          "đồng hóa về văn hóa.",
+          "phân biệt về chủng tộc."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "sự bình đẳng về mọi mặt."
+          },
+          {
+            "key": "B",
+            "text": "phân biệt về tôn giáo."
+          },
+          {
+            "key": "C",
+            "text": "đồng hóa về văn hóa."
+          },
+          {
+            "key": "D",
+            "text": "phân biệt về chủng tộc."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Trong quá trình chuẩn bị thành lập nhà nước liên bang năm 1922, V.I. Lê-nin đã trực tiếp đề ra tư tưởng chỉ đạo mang tính nguyên tắc nền tảng: các nước cộng hòa Xô viết liên kết thành một liên bang mới dựa trên sự bình đẳng về mọi mặt (quyền lợi và nghĩa vụ ngang nhau giữa mọi dân tộc lớn nhỏ), quyền dân tộc tự quyết và tinh thần hoàn toàn tự nguyện, nhằm xóa bỏ triệt để mọi áp bức dân tộc từng tồn tại dưới thời Nga hoàng. Đáp án đúng là A.",
+        "explanation_general": "Trong quá trình chuẩn bị thành lập nhà nước liên bang năm 1922, V.I. Lê-nin đã trực tiếp đề ra tư tưởng chỉ đạo mang tính nguyên tắc nền tảng: các nước cộng hòa Xô viết liên kết thành một liên bang mới dựa trên sự bình đẳng về mọi mặt (quyền lợi và nghĩa vụ ngang nhau giữa mọi dân tộc lớn nhỏ), quyền dân tộc tự quyết và tinh thần hoàn toàn tự nguyện, nhằm xóa bỏ triệt để mọi áp bức dân tộc từng tồn tại dưới thời Nga hoàng. Đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Sự bình đẳng về mọi mặt, quyền dân tộc tự quyết và sự tự nguyện liên hiệp là tư tưởng chỉ đạo cốt lõi của Lê-nin khi thành lập Liên Xô.",
+          "B": "Sai. Phân biệt tôn giáo trái ngược hoàn toàn với nguyên tắc đoàn kết, bình đẳng dân tộc của Nhà nước Xô viết.",
+          "C": "Sai. Chủ nghĩa xã hội tôn trọng bản sắc ngôn ngữ, văn hóa riêng của từng dân tộc chứ không thực hiện chính sách đồng hóa cưỡng bức.",
+          "D": "Sai. Phân biệt chủng tộc là bản chất của chủ nghĩa thực dân, phát xít phản động, đối lập hoàn toàn với tư tưởng nhân văn vô sản của Lê-nin."
+        },
+        "visual_summary_md": "`Tư tưởng chỉ đạo của V.I. Lê-nin (1922)` -> `Sự bình đẳng về mọi mặt` + `Quyền dân tộc tự quyết` + `Liên hiệp tự nguyện` -> `Thành lập Liên Xô`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+            "verbatim_quote": "Ngày 30-12-1922, theo tư tưởng chỉ đạo của V.I. Lê-nin về sự bình đẳng về mọi mặt, quyền dân tộc tự quyết và sự liên hiệp tự nguyện, Đại hội lần thứ nhất các Xô viết toàn Liên bang đã thông qua Tuyên bố thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (Liên Xô) gồm 4 nước cộng hòa đầu tiên là Nga, U-crai-na, Bê-lô-rút-xi-a và Ngoại Cáp-ca-dơ. Tháng 1-1924, bản Hiến pháp đầu tiên của Liên Xô được thông qua, hoàn thành quá trình thành lập Nhà nước Liên Xô.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "d15b629f714be69c1ff772db0603b91622af345af63deb03bf366968ae0b8f13",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "sự bình đẳng về mọi mặt.",
+          "phân biệt về tôn giáo.",
+          "đồng hóa về văn hóa.",
+          "phân biệt về chủng tộc."
+        ]
+      },
+      {
+        "question_id": "ex_ab1439c3e6_q0018",
+        "exam_id": "ex_ab1439c3e6",
+        "seq_no": 18,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Đối với Liên Xô, sự ra đời của Liên bang Cộng hoà xã hội chủ nghĩa Xô viết không có ý nghĩa nào sau đây?",
+        "stem": "Đối với Liên Xô, sự ra đời của Liên bang Cộng hoà xã hội chủ nghĩa Xô viết không có ý nghĩa nào sau đây?",
+        "options": [
+          "Thể hiện sức mạnh đoàn kết, giúp đỡ nhau giữa các dân tộc Xô viết.",
+          "Phù hợp với lợi ích chung của các dân tộc trên đất nước Xô viết.",
+          "Tăng cường vị thế của Nhà nước Liên Xô trên trường quốc tế.",
+          "Tạo tiền đề cho sự ra đời của hệ thống xã hội chủ nghĩa trên thế giới."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Thể hiện sức mạnh đoàn kết, giúp đỡ nhau giữa các dân tộc Xô viết."
+          },
+          {
+            "key": "B",
+            "text": "Phù hợp với lợi ích chung của các dân tộc trên đất nước Xô viết."
+          },
+          {
+            "key": "C",
+            "text": "Tăng cường vị thế của Nhà nước Liên Xô trên trường quốc tế."
+          },
+          {
+            "key": "D",
+            "text": "Tạo tiền đề cho sự ra đời của hệ thống xã hội chủ nghĩa trên thế giới."
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Câu hỏi yêu cầu xác định nội dung KHÔNG phải là ý nghĩa đối với Liên Xô khi Liên bang Cộng hòa xã hội chủ nghĩa Xô viết ra đời (12-1922). Theo chương trình Lịch sử 11 (GDPT 2018), ý nghĩa của sự thành lập Liên Xô được chia thành hai phương diện: đối với Liên Xô (xác lập chế độ xã hội chủ nghĩa trên toàn lãnh thổ, phù hợp lợi ích chung, thể hiện sức mạnh đoàn kết các dân tộc Xô viết, củng cố quốc phòng và nâng cao vị thế quốc tế của Nhà nước Liên Xô) và đối với thế giới (chứng minh tính khoa học của chủ nghĩa Mác - Lênin, cổ vũ phong trào giải phóng dân tộc, tạo tiền đề cho sự ra đời của hệ thống xã hội chủ nghĩa thế giới). Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Câu hỏi yêu cầu xác định nội dung KHÔNG phải là ý nghĩa đối với Liên Xô khi Liên bang Cộng hòa xã hội chủ nghĩa Xô viết ra đời (12-1922). Theo chương trình Lịch sử 11 (GDPT 2018), ý nghĩa của sự thành lập Liên Xô được chia thành hai phương diện: đối với Liên Xô (xác lập chế độ xã hội chủ nghĩa trên toàn lãnh thổ, phù hợp lợi ích chung, thể hiện sức mạnh đoàn kết các dân tộc Xô viết, củng cố quốc phòng và nâng cao vị thế quốc tế của Nhà nước Liên Xô) và đối với thế giới (chứng minh tính khoa học của chủ nghĩa Mác - Lênin, cổ vũ phong trào giải phóng dân tộc, tạo tiền đề cho sự ra đời của hệ thống xã hội chủ nghĩa thế giới). Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Không chọn vì đây là ý nghĩa đối với Liên Xô: sự ra đời của Liên bang thể hiện sức mạnh đoàn kết, tương trợ và giúp đỡ lẫn nhau giữa các dân tộc Xô viết.",
+          "B": "Không chọn vì đây là ý nghĩa đối với Liên Xô: việc thành lập nhà nước Liên bang hoàn toàn phù hợp với lợi ích chung và nguyện vọng của các dân tộc trên đất nước Xô viết.",
+          "C": "Không chọn vì theo chuẩn kiến thức Lịch sử 11 (GDPT 2018), tăng cường vị thế của Liên Xô trên trường quốc tế nằm trong nhóm ý nghĩa trực tiếp đối với Nhà nước Liên Xô.",
+          "D": "Đúng (cần chọn) vì tạo tiền đề cho sự ra đời của hệ thống xã hội chủ nghĩa trên thế giới là ý nghĩa quốc tế (đối với thế giới), không phải ý nghĩa trong nước đối với Liên Xô."
+        },
+        "visual_summary_md": "| Phạm vi tác động | Nội dung ý nghĩa thành lập Liên Xô (1922) |\n| :--- | :--- |\n| **Đối với Liên Xô** | Phù hợp lợi ích chung -> Đoàn kết các dân tộc Xô viết -> Tăng cường sức mạnh & vị thế Liên Xô |\n| **Đối với thế giới** | Cổ vũ giải phóng dân tộc -> **Tạo tiền đề ra đời hệ thống XHCN thế giới** |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tài liệu tổng hợp chuẩn kiến thức Lịch sử 11 — Đối chiếu 3 bộ SGK GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Bài 3",
+            "verbatim_quote": "Sự thành lập Liên Xô (30-12-1922): Đại hội lần thứ nhất các Xô viết toàn Liên bang thông qua Tuyên bố thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (Liên Xô) gồm 4 nước cộng hòa đầu tiên: Nga, Bê-lô-rút-xi-a, U-crai-na và Ngoại Cáp-ca-dơ, dựa trên nguyên tắc tự nguyện và bình đẳng, quyền dân tộc tự quyết.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (3 bộ Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo - Chương trình GDPT 2018), Bài 3",
+            "verbatim_quote": "Đối với thế giới: Sự ra đời của Liên Xô chứng minh tính khoa học, đúng đắn của học thuyết Mác - Lênin, cổ vũ phong trào giải phóng dân tộc và tạo tiền đề cho sự ra đời của hệ thống xã hội chủ nghĩa trên thế giới.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "57e2ff1da237634c684360dea10b32d0147051df1d924bc75ad0e30aacf1336e",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Thể hiện sức mạnh đoàn kết, giúp đỡ nhau giữa các dân tộc Xô viết.",
+          "Phù hợp với lợi ích chung của các dân tộc trên đất nước Xô viết.",
+          "Tăng cường vị thế của Nhà nước Liên Xô trên trường quốc tế.",
+          "Tạo tiền đề cho sự ra đời của hệ thống xã hội chủ nghĩa trên thế giới."
+        ]
+      },
+      {
+        "question_id": "ex_ab1439c3e6_q0020",
+        "exam_id": "ex_ab1439c3e6",
+        "seq_no": 20,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Đối với thế giới, sự ra đời của Liên bang Cộng hoà xã hội chủ nghĩa Xô viết không có ý nghĩa nào sau đây?",
+        "stem": "Đối với thế giới, sự ra đời của Liên bang Cộng hoà xã hội chủ nghĩa Xô viết không có ý nghĩa nào sau đây?",
+        "options": [
+          "Tăng cường vị thế của Nhà nước Liên Xô trên trường quốc tế.",
+          "Cổ vũ mạnh mẽ phong trào giải phóng dân tộc trên thế giới",
+          "Để lại nhiều bài học kinh nghiệm quý báu về mô hình nhà nước",
+          "Chứng minh học thuyết Mác – Lênin là đúng đắn, khoa học"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Tăng cường vị thế của Nhà nước Liên Xô trên trường quốc tế."
+          },
+          {
+            "key": "B",
+            "text": "Cổ vũ mạnh mẽ phong trào giải phóng dân tộc trên thế giới"
+          },
+          {
+            "key": "C",
+            "text": "Để lại nhiều bài học kinh nghiệm quý báu về mô hình nhà nước"
+          },
+          {
+            "key": "D",
+            "text": "Chứng minh học thuyết Mác – Lênin là đúng đắn, khoa học"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Đề bài hỏi ý nghĩa KHÔNG thuộc phương diện 'đối với thế giới' của sự ra đời Liên bang Cộng hòa xã hội chủ nghĩa Xô viết. Đối với thế giới, sự ra đời của Liên Xô đã chứng minh tính đúng đắn, khoa học của học thuyết Mác - Lênin, để lại bài học quý báu về mô hình xây dựng nhà nước mới, cổ vũ mạnh mẽ phong trào giải phóng dân tộc và tạo tiền đề cho sự hình thành hệ thống xã hội chủ nghĩa. Trong khi đó, 'tăng cường vị thế của Nhà nước Liên Xô trên trường quốc tế' là ý nghĩa đối với bản thân Nhà nước Liên Xô. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Đề bài hỏi ý nghĩa KHÔNG thuộc phương diện 'đối với thế giới' của sự ra đời Liên bang Cộng hòa xã hội chủ nghĩa Xô viết. Đối với thế giới, sự ra đời của Liên Xô đã chứng minh tính đúng đắn, khoa học của học thuyết Mác - Lênin, để lại bài học quý báu về mô hình xây dựng nhà nước mới, cổ vũ mạnh mẽ phong trào giải phóng dân tộc và tạo tiền đề cho sự hình thành hệ thống xã hội chủ nghĩa. Trong khi đó, 'tăng cường vị thế của Nhà nước Liên Xô trên trường quốc tế' là ý nghĩa đối với bản thân Nhà nước Liên Xô. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng (cần chọn) vì việc tăng cường vị thế của Nhà nước Liên Xô trên trường quốc tế là ý nghĩa trực tiếp đối với Liên Xô (ý nghĩa dân tộc/quốc gia), không được xếp vào nhóm ý nghĩa đối với thế giới.",
+          "B": "Không chọn vì đây là ý nghĩa đối với thế giới: sự lớn mạnh của Liên Xô trở thành chỗ dựa và cổ vũ mạnh mẽ phong trào giải phóng dân tộc ở các nước thuộc địa, phụ thuộc.",
+          "C": "Không chọn vì đây là ý nghĩa đối với thế giới: Liên Xô để lại nhiều bài học kinh nghiệm quý báu về mô hình nhà nước chuyên chính vô sản và cách giải quyết vấn đề dân tộc.",
+          "D": "Không chọn vì đây là ý nghĩa đối với thế giới: hiện thực hóa và chứng minh học thuyết Mác - Lênin là đúng đắn, khoa học."
+        },
+        "visual_summary_md": "Sự ra đời của Liên Xô (1922):\n- **Ý nghĩa đối với Liên Xô**: Củng cố đoàn kết dân tộc + Bảo vệ Tổ quốc + **Tăng cường vị thế của Liên Xô**\n- **Ý nghĩa đối với thế giới**: Chứng minh học thuyết Mác - Lênin + Bài học mô hình nhà nước + Cổ vũ giải phóng dân tộc",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 11, Bộ Cánh diều, tr.22 (Tư liệu chuẩn #65 — Kho tài liệu gốc 3 bộ sách GDPT 2018)",
+            "verbatim_quote": "Liên Xô, nhà nước chuyên chính vô sản đầu tiên, đã tỏ ra có sức mạnh phi thường... chẳng những bảo vệ được Nhà nước Xô viết mình mà còn góp phần to lớn giải phóng nhiều nước khác.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (3 bộ Kết nối tri thức, Cánh diều, Chân trời sáng tạo - Chương trình GDPT 2018), Bài 3",
+            "verbatim_quote": "Đối với Liên Xô: Tăng cường vị thế của Liên Xô trên trường quốc tế. Đối với thế giới: Chứng minh học thuyết Mác - Lênin là đúng đắn, khoa học; cổ vũ phong trào giải phóng dân tộc; để lại bài học kinh nghiệm về mô hình nhà nước.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "0107d2cde8f3ffdce685253178981f1579854edea08e2d5f01bf078ebbfa2d04",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Tăng cường vị thế của Nhà nước Liên Xô trên trường quốc tế.",
+          "Cổ vũ mạnh mẽ phong trào giải phóng dân tộc trên thế giới",
+          "Để lại nhiều bài học kinh nghiệm quý báu về mô hình nhà nước",
+          "Chứng minh học thuyết Mác – Lênin là đúng đắn, khoa học"
+        ]
+      },
+      {
+        "question_id": "orig_su11_b3_mc_03",
+        "exam_id": "orig_su11_b3",
+        "seq_no": 201,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Tại thời điểm thành lập (30-12-1922), Liên bang Cộng hòa xã hội chủ nghĩa Xô viết gồm bốn nước cộng hòa đầu tiên nào sau đây?",
+        "stem": "Tại thời điểm thành lập (30-12-1922), Liên bang Cộng hòa xã hội chủ nghĩa Xô viết gồm bốn nước cộng hòa đầu tiên nào sau đây?",
+        "options": [
+          "Nga, U-crai-na, Bê-lô-rút-xi-a và Ngoại Cáp-ca-dơ.",
+          "Nga, U-crai-na, Ba Lan và Ngoại Cáp-ca-dơ.",
+          "Nga, Bê-lô-rút-xi-a, Ca-dắc-xtan và U-dơ-bê-ki-xtan.",
+          "Nga, U-crai-na, Phần Lan và Li-tu-a-ni-a."
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Ngày 30-12-1922, Đại hội lần thứ nhất các Xô viết toàn Liên bang tại Mát-xcơ-va đã thông qua Tuyên ngôn thành lập Liên Xô gồm 4 nước Cộng hòa Xô viết đầu tiên là Nga, U-crai-na, Bê-lô-rút-xi-a và Ngoại Cáp-ca-dơ. Đến năm 1940, Liên Xô mở rộng lên 15 nước cộng hòa. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Ngày 30-12-1922, Đại hội lần thứ nhất các Xô viết toàn Liên bang tại Mát-xcơ-va đã thông qua Tuyên ngôn thành lập Liên Xô gồm 4 nước Cộng hòa Xô viết đầu tiên là Nga, U-crai-na, Bê-lô-rút-xi-a và Ngoại Cáp-ca-dơ. Đến năm 1940, Liên Xô mở rộng lên 15 nước cộng hòa. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Đây là 4 nước Cộng hòa Xô viết đầu tiên tham gia ký Tuyên ngôn và Hiệp ước thành lập Liên bang CHXHCN Xô viết ngày 30-12-1922.",
+          "B": "Sai. Ba Lan không thuộc 4 nước cộng hòa đầu tiên sáng lập Liên Xô năm 1922.",
+          "C": "Sai. Ca-dắc-xtan và U-dơ-bê-ki-xtan được nâng lên cấp nước cộng hòa liên bang trong những giai đoạn mở rộng sau năm 1922.",
+          "D": "Sai. Phần Lan tách khỏi Nga từ cuối năm 1917 và Li-tu-a-ni-a chỉ gia nhập Liên Xô vào năm 1940."
+        },
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK_Chi_Tiet_SU11.md — Bài 3: Sự hình thành Liên bang Cộng hoà xã hội chủ nghĩa Xô viết",
+            "verbatim_quote": "Sự kiện thành lập (30 – 12 – 1922): Tại Mát-xcơ-va, dưới sự chỉ đạo trực tiếp của Lê-nin, Đại hội lần thứ nhất các Xô viết toàn Liên bang đã thông qua Tuyên ngôn thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (gọi tắt là Liên Xô) cùng bản Hiệp ước Liên bang. Lúc mới thành lập, Liên Xô gồm 4 nước Cộng hoà Xô viết: Nga, U-crai-na, Bê-lô-rút-xi-a và Ngoại Cáp-ca-dơ.",
+            "confidence": 0.99
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Nga, U-crai-na, Bê-lô-rút-xi-a và Ngoại Cáp-ca-dơ.",
+          "Nga, U-crai-na, Ba Lan và Ngoại Cáp-ca-dơ.",
+          "Nga, Bê-lô-rút-xi-a, Ca-dắc-xtan và U-dơ-bê-ki-xtan.",
+          "Nga, U-crai-na, Phần Lan và Li-tu-a-ni-a."
+        ]
+      },
+      {
+        "question_id": "orig_su11_b3_mc_04",
+        "exam_id": "orig_su11_b3",
+        "seq_no": 202,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Bản Hiến pháp đầu tiên của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (tháng 1-1924) có ý nghĩa pháp lí quan trọng nào sau đây?",
+        "stem": "Bản Hiến pháp đầu tiên của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (tháng 1-1924) có ý nghĩa pháp lí quan trọng nào sau đây?",
+        "options": [
+          "Mở đầu cuộc Cách mạng tháng Hai lật đổ chế độ Nga hoàng.",
+          "Hoàn tất quá trình xác lập Nhà nước Liên bang Xô viết đầu tiên trên thế giới.",
+          "Chuyển toàn bộ quyền lực ở Nga cho Chính phủ lâm thời tư sản.",
+          "Đánh dấu sự ra đời của Hội đồng Tương trợ kinh tế (SEV)."
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Tháng 1-1924, bản Hiến pháp đầu tiên của Liên Xô được thông qua, ghi nhận sự liên kết tự nguyện của các nước cộng hòa và phân định rõ thẩm quyền giữa Liên bang với từng nước cộng hòa, qua đó chính thức hoàn tất quá trình xác lập Nhà nước Liên bang CHXHCN đầu tiên trên thế giới. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Tháng 1-1924, bản Hiến pháp đầu tiên của Liên Xô được thông qua, ghi nhận sự liên kết tự nguyện của các nước cộng hòa và phân định rõ thẩm quyền giữa Liên bang với từng nước cộng hòa, qua đó chính thức hoàn tất quá trình xác lập Nhà nước Liên bang CHXHCN đầu tiên trên thế giới. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Cách mạng tháng Hai lật đổ chế độ Nga hoàng diễn ra năm 1917, trước khi Hiến pháp 1-1924 ra đời.",
+          "B": "Đúng. Hiến pháp tháng 1-1924 hoàn chỉnh cơ sở pháp lí, chính thức hoàn tất quá trình thành lập Nhà nước Liên bang Xô viết.",
+          "C": "Sai. Chính phủ lâm thời tư sản đã bị Cách mạng tháng Mười năm 1917 lật đổ.",
+          "D": "Sai. Hội đồng Tương trợ kinh tế (SEV) được thành lập năm 1949 sau Chiến tranh thế giới thứ hai."
+        },
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK_Chi_Tiet_SU11.md — Bài 3: Sự hình thành Liên bang Cộng hoà xã hội chủ nghĩa Xô viết",
+            "verbatim_quote": "Hoàn chỉnh cơ sở pháp lí (1 – 1924): Bản Hiến pháp đầu tiên của Liên Xô được thông qua, chính thức hoàn tất quá trình xác lập Nhà nước Liên bang Cộng hoà xã hội chủ nghĩa đầu tiên trên thế giới: Ghi nhận sự liên kết tự nguyện của các nước Cộng hoà Xô viết thành một nhà nước Liên bang, phân định thẩm quyền giữa Liên bang với từng nước Cộng hoà...",
+            "confidence": 0.99
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Mở đầu cuộc Cách mạng tháng Hai lật đổ chế độ Nga hoàng.",
+          "Hoàn tất quá trình xác lập Nhà nước Liên bang Xô viết đầu tiên trên thế giới.",
+          "Chuyển toàn bộ quyền lực ở Nga cho Chính phủ lâm thời tư sản.",
+          "Đánh dấu sự ra đời của Hội đồng Tương trợ kinh tế (SEV)."
+        ]
+      },
+      {
+        "question_id": "orig_su11_b3_mc_05",
+        "exam_id": "orig_su11_b3",
+        "seq_no": 203,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Theo tư tưởng chỉ đạo của V.I. Lê-nin, quá trình thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (1922) được thực hiện dựa trên nguyên tắc cốt lõi nào sau đây?",
+        "stem": "Theo tư tưởng chỉ đạo của V.I. Lê-nin, quá trình thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (1922) được thực hiện dựa trên nguyên tắc cốt lõi nào sau đây?",
+        "options": [
+          "Sáp nhập cưỡng bức các dân tộc nhỏ vào nước Nga.",
+          "Ưu tiên tuyệt đối quyền lợi kinh tế của nước Nga Xô viết.",
+          "Bình đẳng toàn diện, tự nguyện và tôn trọng quyền dân tộc tự quyết.",
+          "Xóa bỏ hoàn toàn mọi đặc trưng văn hóa riêng của các dân tộc."
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Dưới sự chỉ đạo trực tiếp của V.I. Lê-nin, việc liên kết các nước Cộng hòa Xô viết thành Liên bang được tiến hành dựa trên nguyên tắc tự nguyện, bình đẳng toàn diện và tôn trọng quyền dân tộc tự quyết, xây dựng tình hữu nghị anh em giữa các dân tộc. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Dưới sự chỉ đạo trực tiếp của V.I. Lê-nin, việc liên kết các nước Cộng hòa Xô viết thành Liên bang được tiến hành dựa trên nguyên tắc tự nguyện, bình đẳng toàn diện và tôn trọng quyền dân tộc tự quyết, xây dựng tình hữu nghị anh em giữa các dân tộc. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. V.I. Lê-nin kiên quyết phản đối khuynh hướng sáp nhập cưỡng bức hay phân biệt đối xử giữa các dân tộc.",
+          "B": "Sai. Liên bang bảo đảm lợi ích chung và sự tương trợ lẫn nhau giữa tất cả các nước cộng hòa thành viên.",
+          "C": "Đúng. Bình đẳng toàn diện, tự nguyện và tôn trọng quyền dân tộc tự quyết là tư tưởng chỉ đạo xuyên suốt của V.I. Lê-nin.",
+          "D": "Sai. Chính sách dân tộc của Liên Xô tôn trọng quyền bình đẳng và bản sắc của các dân tộc trong quốc gia đa dân tộc."
+        },
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK_Chi_Tiet_SU11.md — Bài 3: Sự hình thành Liên bang Cộng hoà xã hội chủ nghĩa Xô viết",
+            "verbatim_quote": "Tư tưởng chỉ đạo của V.I. Lê-nin: Quá trình thành lập Liên bang dựa trên nguyên tắc bình đẳng toàn diện, tôn trọng quyền dân tộc tự quyết và kiến tạo một cộng đồng hữu nghị anh em giữa các dân tộc.",
+            "confidence": 0.99
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Sáp nhập cưỡng bức các dân tộc nhỏ vào nước Nga.",
+          "Ưu tiên tuyệt đối quyền lợi kinh tế của nước Nga Xô viết.",
+          "Bình đẳng toàn diện, tự nguyện và tôn trọng quyền dân tộc tự quyết.",
+          "Xóa bỏ hoàn toàn mọi đặc trưng văn hóa riêng của các dân tộc."
+        ]
+      },
+      {
+        "question_id": "orig_su11_b3_mc_06",
+        "exam_id": "orig_su11_b3",
+        "seq_no": 204,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "van_dung",
+        "shared_context": "",
+        "q": "Sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (1922) có ý nghĩa quốc tế to lớn nào sau đây đối với phong trào cách mạng thế giới?",
+        "stem": "Sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (1922) có ý nghĩa quốc tế to lớn nào sau đây đối với phong trào cách mạng thế giới?",
+        "options": [
+          "Trực tiếp đưa các nước Đông Âu hoàn thành xây dựng chủ nghĩa xã hội ngay năm 1922.",
+          "Làm sụp đổ hoàn toàn hệ thống thuộc địa của chủ nghĩa thực dân kiểu mới.",
+          "Mở đầu cuộc Chiến tranh lạnh đối đầu giữa hai phe tư bản và xã hội chủ nghĩa.",
+          "Trở thành chỗ dựa tinh thần, vật chất vững chắc và cổ vũ phong trào giải phóng dân tộc."
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Về mặt quốc tế, sự ra đời của Liên Xô đưa nhà nước Xô viết trở thành biểu tượng và chỗ dựa vững chắc cả về tinh thần lẫn vật chất cho phong trào cách mạng thế giới, cổ vũ mạnh mẽ phong trào giải phóng dân tộc ở châu Á, châu Phi, Mỹ La-tinh và đặt tiền đề cho hệ thống xã hội chủ nghĩa thế giới sau này. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Về mặt quốc tế, sự ra đời của Liên Xô đưa nhà nước Xô viết trở thành biểu tượng và chỗ dựa vững chắc cả về tinh thần lẫn vật chất cho phong trào cách mạng thế giới, cổ vũ mạnh mẽ phong trào giải phóng dân tộc ở châu Á, châu Phi, Mỹ La-tinh và đặt tiền đề cho hệ thống xã hội chủ nghĩa thế giới sau này. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai. Các nước dân chủ nhân dân Đông Âu chỉ ra đời và đi lên chủ nghĩa xã hội sau Chiến tranh thế giới thứ hai (1944–1949).",
+          "B": "Sai. Năm 1922 hệ thống thuộc địa thực dân cũ vẫn tồn tại; chủ nghĩa thực dân kiểu mới chỉ xuất hiện phổ biến sau năm 1945.",
+          "C": "Sai. Chiến tranh lạnh do Mỹ phát động sau Chiến tranh thế giới thứ hai (từ năm 1947).",
+          "D": "Đúng. Liên Xô trở thành chỗ dựa tinh thần, vật chất vững chắc đối với phong trào cách mạng và giải phóng dân tộc trên toàn thế giới."
+        },
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK_Chi_Tiet_SU11.md — Bài 3: Ý nghĩa của sự ra đời Liên bang Cộng hoà xã hội chủ nghĩa Xô viết",
+            "verbatim_quote": "Đưa Liên Xô trở thành biểu tượng và chỗ dựa vững chắc cả về tinh thần lẫn vật chất đối với phong trào cách mạng thế giới. Những thành tựu của Liên Xô cổ vũ mạnh mẽ phong trào giải phóng dân tộc tại châu Á, châu Phi và khu vực Mỹ La-tinh, đồng thời đặt tiền đề cho sự hình thành hệ thống xã hội chủ nghĩa thế giới.",
+            "confidence": 0.99
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Trực tiếp đưa các nước Đông Âu hoàn thành xây dựng chủ nghĩa xã hội ngay năm 1922.",
+          "Làm sụp đổ hoàn toàn hệ thống thuộc địa của chủ nghĩa thực dân kiểu mới.",
+          "Mở đầu cuộc Chiến tranh lạnh đối đầu giữa hai phe tư bản và xã hội chủ nghĩa.",
+          "Trở thành chỗ dựa tinh thần, vật chất vững chắc và cổ vũ phong trào giải phóng dân tộc."
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "question_id": "ex_ab1439c3e6_q0024",
+        "exam_id": "ex_ab1439c3e6",
+        "seq_no": 24,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Đến năm 1922, nước Nga Xô viết và các nước cộng hòa Xô viết đồng minh có sự phát triển không đồng đều về kinh tế, văn hóa, chính trị. Trong khi Nga là nước có nền kinh tế công nghiệp tương đối phát triển (nhờ thực hiện chính sách Kinh tế mới), các nước khác vẫn trong tình trạng nông nghiệp lạc hậu. Các nước cộng hòa Xô viết cũng chưa có sự thống nhất về các chính sách phát triển kinh tế, văn hóa, giáo dục,… Điều đó đặt ra yêu cầu phải hợp tác, giúp đỡ lẫn nhau để cùng phát triển”\n(Sách giáo khoa Lịch sử 11, Bộ Cánh diều, tr.21)",
+        "passage": "Đọc đoạn tư liệu sau đây:\n“Đến năm 1922, nước Nga Xô viết và các nước cộng hòa Xô viết đồng minh có sự phát triển không đồng đều về kinh tế, văn hóa, chính trị. Trong khi Nga là nước có nền kinh tế công nghiệp tương đối phát triển (nhờ thực hiện chính sách Kinh tế mới), các nước khác vẫn trong tình trạng nông nghiệp lạc hậu. Các nước cộng hòa Xô viết cũng chưa có sự thống nhất về các chính sách phát triển kinh tế, văn hóa, giáo dục,… Điều đó đặt ra yêu cầu phải hợp tác, giúp đỡ lẫn nhau để cùng phát triển”\n(Sách giáo khoa Lịch sử 11, Bộ Cánh diều, tr.21)",
+        "source": "Tư liệu đề thi — Sách giáo khoa Lịch sử 11, Bộ Cánh diều",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Liên bang Cộng hòa xã hội chủ nghĩa Xô viết được thành lập năm 1922 trong bối cảnh kinh tế nước Nga và các nước Xô viết khác có sự phát triển tương đối đồng đều",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ 'phát triển tương đối đồng đều'. Tư liệu khẳng định rõ đến năm 1922, nước Nga Xô viết và các nước cộng hòa Xô viết đồng minh có sự phát triển 'không đồng đều' về kinh tế, văn hóa, chính trị (Nga có công nghiệp tương đối phát triển, các nước khác vẫn nông nghiệp lạc hậu).",
+            "explanation": "Sai ở cụm từ 'phát triển tương đối đồng đều'. Tư liệu khẳng định rõ đến năm 1922, nước Nga Xô viết và các nước cộng hòa Xô viết đồng minh có sự phát triển 'không đồng đều' về kinh tế, văn hóa, chính trị (Nga có công nghiệp tương đối phát triển, các nước khác vẫn nông nghiệp lạc hậu).",
+            "citation_quote": "Đến năm 1922, nước Nga Xô viết và các nước cộng hòa Xô viết đồng minh có sự phát triển không đồng đều về kinh tế, văn hóa, chính trị."
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Một trong những nguyên nhân thúc đẩy sự thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết là do nhu cầu hợp tác, giúp đỡ nhau để cùng phát triển",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Sự chênh lệch trình độ phát triển và yêu cầu khắc phục khó khăn chung đặt ra nhu cầu cấp thiết phải liên minh, hợp tác, giúp đỡ lẫn nhau cùng phát triển — đây là nguyên nhân quan trọng dẫn đến sự thành lập Liên Xô năm 1922.",
+            "explanation": "Đúng. Sự chênh lệch trình độ phát triển và yêu cầu khắc phục khó khăn chung đặt ra nhu cầu cấp thiết phải liên minh, hợp tác, giúp đỡ lẫn nhau cùng phát triển — đây là nguyên nhân quan trọng dẫn đến sự thành lập Liên Xô năm 1922.",
+            "citation_quote": "Điều đó đặt ra yêu cầu phải hợp tác, giúp đỡ lẫn nhau để cùng phát triển"
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Trước khi thành lập Liên bang Xô viết, các nước cộng hòa Xô viết đã có sự thống nhất bước đầu về các chính sách phát triển",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ 'đã có sự thống nhất bước đầu'. Tư liệu ghi rõ trước khi thành lập Liên bang, các nước cộng hòa Xô viết 'chưa có sự thống nhất về các chính sách phát triển kinh tế, văn hóa, giáo dục'.",
+            "explanation": "Sai ở cụm từ 'đã có sự thống nhất bước đầu'. Tư liệu ghi rõ trước khi thành lập Liên bang, các nước cộng hòa Xô viết 'chưa có sự thống nhất về các chính sách phát triển kinh tế, văn hóa, giáo dục'.",
+            "citation_quote": "Các nước cộng hòa Xô viết cũng chưa có sự thống nhất về các chính sách phát triển kinh tế, văn hóa, giáo dục,…"
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Năm 1922, kinh tế nước Nga phát triển là do thực hiện chính sách Kinh tế mới do lê – nin đề xướng",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Tư liệu nêu rõ năm 1922 nước Nga có nền kinh tế công nghiệp tương đối phát triển là nhờ thực hiện Chính sách Kinh tế mới (NEP, ban hành từ tháng 3-1921 do V.I. Lê-nin đề xướng).",
+            "explanation": "Đúng. Tư liệu nêu rõ năm 1922 nước Nga có nền kinh tế công nghiệp tương đối phát triển là nhờ thực hiện Chính sách Kinh tế mới (NEP, ban hành từ tháng 3-1921 do V.I. Lê-nin đề xướng).",
+            "citation_quote": "Trong khi Nga là nước có nền kinh tế công nghiệp tương đối phát triển (nhờ thực hiện chính sách Kinh tế mới)"
+          }
+        ],
+        "explain": "Đoạn tư liệu trích từ SGK Lịch sử 11 (bộ Cánh diều) phân tích bối cảnh kinh tế - xã hội năm 1922 thúc đẩy việc thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết. Qua đối chiếu trực tiếp tư liệu: ý a sai vì các nước phát triển 'không đồng đều' chứ không phải 'tương đối đồng đều'; ý c sai vì các nước 'chưa có sự thống nhất' về chính sách; hai ý b và d hoàn toàn chính xác.",
+        "explanation_general": "Đoạn tư liệu trích từ SGK Lịch sử 11 (bộ Cánh diều) phân tích bối cảnh kinh tế - xã hội năm 1922 thúc đẩy việc thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết. Qua đối chiếu trực tiếp tư liệu: ý a sai vì các nước phát triển 'không đồng đều' chứ không phải 'tương đối đồng đều'; ý c sai vì các nước 'chưa có sự thống nhất' về chính sách; hai ý b và d hoàn toàn chính xác.",
+        "visual_summary_md": "**Bối cảnh thành lập Liên Xô (1922)**:\n- Trình độ giữa Nga Xô viết (công nghiệp khôi phục nhờ **Chính sách Kinh tế mới - NEP** của Lê-nin) và các nước Xô viết khác (nông nghiệp lạc hậu) **không đồng đều**\n- Chưa thống nhất chính sách kinh tế, văn hóa, giáo dục\n-> Yêu cầu tất yếu: **Liên minh, hợp tác, giúp đỡ nhau cùng phát triển** -> Thành lập **Liên Xô (30-12-1922)**",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề thi — Sách giáo khoa Lịch sử 11, Bộ Cánh diều",
+            "verbatim_quote": "Đến năm 1922, nước Nga Xô viết và các nước cộng hòa Xô viết đồng minh có sự phát triển không đồng đều về kinh tế, văn hóa, chính trị. Trong khi Nga là nước có nền kinh tế công nghiệp tương đối phát triển (nhờ thực hiện chính sách Kinh tế mới), các nước khác vẫn trong tình trạng nông nghiệp lạc hậu. Các nước cộng hòa Xô viết cũng chưa có sự thống nhất về các chính sách phát triển kinh tế, văn hóa, giáo dục,… Điều đó đặt ra yêu cầu phải hợp tác, giúp đỡ lẫn nhau để cùng phát triển.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 (Đối chiếu 3 bộ SGK: Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Bài 3",
+            "verbatim_quote": "Sự thành lập Liên Xô (30-12-1922): Đại hội lần thứ nhất các Xô viết toàn Liên bang thông qua Tuyên bố thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (Liên Xô) gồm 4 nước cộng hòa đầu tiên: Nga, Bê-lô-rút-xi-a, U-crai-na và Ngoại Cáp-ca-dơ, dựa trên nguyên tắc tự nguyện và bình đẳng.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "2760b95a395f7a9d4ebdc7736f2668e1d36b1cb678bc17d90362e6b7731ae5f6",
+        "isVerifiedFromKhoTaiLieu": true
+      },
+      {
+        "question_id": "ex_ab1439c3e6_q0025",
+        "exam_id": "ex_ab1439c3e6",
+        "seq_no": 25,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "van_dung",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Liên Xô, nhà nước chuyên chính vô sản đầu tiên, đã tỏ ra có sức mạnh phi thường. Ngay từ khi mới thành lập, Liên Xô chẳng những đập tan được bọn phản cách mạng trong nước, mà còn đánh thắng cuộc can thiệp vũ trang của 14 nước đế quốc, chưa đầy 30 năm sau lại đánh thắng hoàn toàn bọn phát xít Đức – Ý – Nhật, chẳng những bảo vệ được Nhà nước Xô viết mình mà còn góp phần to lớn giải phóng nhiều nước khác, cứu cả loài người khỏi ách nô lệ của chủ nghĩa phát xít”\n(Sách giáo khoa Lịch sử 11, Bộ Cánh diều, tr.22)",
+        "passage": "Đọc đoạn tư liệu sau đây:\n“Liên Xô, nhà nước chuyên chính vô sản đầu tiên, đã tỏ ra có sức mạnh phi thường. Ngay từ khi mới thành lập, Liên Xô chẳng những đập tan được bọn phản cách mạng trong nước, mà còn đánh thắng cuộc can thiệp vũ trang của 14 nước đế quốc, chưa đầy 30 năm sau lại đánh thắng hoàn toàn bọn phát xít Đức – Ý – Nhật, chẳng những bảo vệ được Nhà nước Xô viết mình mà còn góp phần to lớn giải phóng nhiều nước khác, cứu cả loài người khỏi ách nô lệ của chủ nghĩa phát xít”\n(Sách giáo khoa Lịch sử 11, Bộ Cánh diều, tr.22)",
+        "source": "Tư liệu đề thi — Sách giáo khoa Lịch sử 11, Bộ Cánh diều",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Liên Xô là một trong những nhà nước chuyên chính vô sản đầu tiên trên thế giới",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ 'một trong những nhà nước... đầu tiên'. Nhà nước Xô viết (Liên Xô) là nhà nước chuyên chính vô sản ĐẦU TIÊN (duy nhất đầu tiên) trên thế giới ra đời từ thắng lợi của Cách mạng tháng Mười Nga, không phải 'một trong những' nhà nước đầu tiên.",
+            "explanation": "Sai ở cụm từ 'một trong những nhà nước... đầu tiên'. Nhà nước Xô viết (Liên Xô) là nhà nước chuyên chính vô sản ĐẦU TIÊN (duy nhất đầu tiên) trên thế giới ra đời từ thắng lợi của Cách mạng tháng Mười Nga, không phải 'một trong những' nhà nước đầu tiên.",
+            "citation_quote": "Liên Xô, nhà nước chuyên chính vô sản đầu tiên, đã tỏ ra có sức mạnh phi thường."
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Nhà nước Liên Xô bắt đầu tỏ ra có sức mạnh phi thường từ sau khi đánh bại phát xít",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở mốc thời gian 'bắt đầu... từ sau khi đánh bại phát xít'. Tư liệu ghi rõ 'Ngay từ khi mới thành lập', Liên Xô đã tỏ rõ sức mạnh phi thường khi đập tan phản cách mạng trong nước và đánh thắng cuộc can thiệp vũ trang của 14 nước đế quốc, chứ không phải đợi đến sau khi đánh bại phát xít năm 1945.",
+            "explanation": "Sai ở mốc thời gian 'bắt đầu... từ sau khi đánh bại phát xít'. Tư liệu ghi rõ 'Ngay từ khi mới thành lập', Liên Xô đã tỏ rõ sức mạnh phi thường khi đập tan phản cách mạng trong nước và đánh thắng cuộc can thiệp vũ trang của 14 nước đế quốc, chứ không phải đợi đến sau khi đánh bại phát xít năm 1945.",
+            "citation_quote": "Ngay từ khi mới thành lập, Liên Xô chẳng những đập tan được bọn phản cách mạng trong nước, mà còn đánh thắng cuộc can thiệp vũ trang của 14 nước đế quốc"
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Việc Liên Xô đánh thắng phát xít đã tạo điều kiện cho nhiều nước khác đứng lên tự giải phóng",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Chiến thắng chủ nghĩa phát xít Đức - Ý - Nhật của Liên Xô không chỉ bảo vệ Nhà nước Xô viết mà còn góp phần to lớn giải phóng nhiều dân tộc và tạo thời cơ thuận lợi cho nhiều nước đứng lên tự giải phóng (như các nước Đông Âu, Việt Nam, In-đô-nê-xi-a, Lào...).",
+            "explanation": "Đúng. Chiến thắng chủ nghĩa phát xít Đức - Ý - Nhật của Liên Xô không chỉ bảo vệ Nhà nước Xô viết mà còn góp phần to lớn giải phóng nhiều dân tộc và tạo thời cơ thuận lợi cho nhiều nước đứng lên tự giải phóng (như các nước Đông Âu, Việt Nam, In-đô-nê-xi-a, Lào...).",
+            "citation_quote": "chẳng những bảo vệ được Nhà nước Xô viết mình mà còn góp phần to lớn giải phóng nhiều nước khác, cứu cả loài người khỏi ách nô lệ của chủ nghĩa phát xít"
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Đoạn trích đã tóm tắt quá trình thành lập Liên bang cộng hòa xã hội chủ nghĩa Xô viết",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai về nội dung khái quát của đoạn trích. Đoạn trích không tóm tắt diễn biến hay quá trình thành lập Liên Xô năm 1922, mà khẳng định sức mạnh phi thường, vai trò và ý nghĩa quốc tế vĩ đại của Nhà nước Liên Xô trong bảo vệ thành quả cách mạng và tiêu diệt chủ nghĩa phát xít.",
+            "explanation": "Sai về nội dung khái quát của đoạn trích. Đoạn trích không tóm tắt diễn biến hay quá trình thành lập Liên Xô năm 1922, mà khẳng định sức mạnh phi thường, vai trò và ý nghĩa quốc tế vĩ đại của Nhà nước Liên Xô trong bảo vệ thành quả cách mạng và tiêu diệt chủ nghĩa phát xít.",
+            "citation_quote": "Liên Xô, nhà nước chuyên chính vô sản đầu tiên, đã tỏ ra có sức mạnh phi thường... cứu cả loài người khỏi ách nô lệ của chủ nghĩa phát xít"
+          }
+        ],
+        "explain": "Đoạn tư liệu trong SGK Lịch sử 11 (bộ Cánh diều) ca ngợi sức mạnh phi thường và sứ mệnh lịch sử quốc tế của Liên Xô — nhà nước chuyên chính vô sản đầu tiên trên thế giới. Phân tích bẫy từ ngữ ở từng mệnh đề: chỉ có ý c đúng; ý a sai ở cụm 'một trong những' (làm mất tính duy nhất đầu tiên của Liên Xô); ý b sai vì Liên Xô thể hiện sức mạnh ngay từ khi mới thành lập chứ không phải từ sau khi thắng phát xít; ý d sai vì đoạn trích nêu ý nghĩa/vai trò chứ không tóm tắt quá trình thành lập.",
+        "explanation_general": "Đoạn tư liệu trong SGK Lịch sử 11 (bộ Cánh diều) ca ngợi sức mạnh phi thường và sứ mệnh lịch sử quốc tế của Liên Xô — nhà nước chuyên chính vô sản đầu tiên trên thế giới. Phân tích bẫy từ ngữ ở từng mệnh đề: chỉ có ý c đúng; ý a sai ở cụm 'một trong những' (làm mất tính duy nhất đầu tiên của Liên Xô); ý b sai vì Liên Xô thể hiện sức mạnh ngay từ khi mới thành lập chứ không phải từ sau khi thắng phát xít; ý d sai vì đoạn trích nêu ý nghĩa/vai trò chứ không tóm tắt quá trình thành lập.",
+        "visual_summary_md": "**Sức mạnh & Ý nghĩa quốc tế của Nhà nước Liên Xô**:\n- **Vị thế**: Nhà nước chuyên chính vô sản **đầu tiên** trên thế giới (duy nhất thời điểm ra đời)\n- **Khi mới thành lập**: Đập tan thù trong + đánh thắng **14 nước đế quốc** can thiệp\n- **Trong CTTG II**: Đánh thắng phát xít **Đức - Ý - Nhật** -> Cứu nhân loại, tạo điều kiện cho nhiều dân tộc giải phóng",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề thi — Sách giáo khoa Lịch sử 11, Bộ Cánh diều",
+            "verbatim_quote": "Liên Xô, nhà nước chuyên chính vô sản đầu tiên, đã tỏ ra có sức mạnh phi thường. Ngay từ khi mới thành lập, Liên Xô chẳng những đập tan được bọn phản cách mạng trong nước, mà còn đánh thắng cuộc can thiệp vũ trang của 14 nước đế quốc, chưa đầy 30 năm sau lại đánh thắng hoàn toàn bọn phát xít Đức – Ý – Nhật, chẳng những bảo vệ được Nhà nước Xô viết mình mà còn góp phần to lớn giải phóng nhiều nước khác...",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 (Đối chiếu 3 bộ SGK: Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Bài 3",
+            "verbatim_quote": "Cách mạng tháng Mười Nga năm 1917... thiết lập Nhà nước chuyên chính vô sản đầu tiên trên thế giới... Sự thành lập Liên Xô (30-12-1922).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "64a51dd8ad7c5f8ae103197057147dcc9bbebaafcd6561199dd52d9b9aed23b0",
+        "isVerifiedFromKhoTaiLieu": true
+      },
+      {
+        "question_id": "orig_su11_b3_tf_03",
+        "exam_id": "orig_su11_b3",
+        "seq_no": 205,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây về quá trình thành lập và hoàn chỉnh cơ sở pháp lí của Liên Xô:\n“Tại Mát-xcơ-va, dưới sự chỉ đạo trực tiếp của Lê-nin, Đại hội lần thứ nhất các Xô viết toàn Liên bang (30-12-1922) đã thông qua Tuyên ngôn thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết cùng bản Hiệp ước Liên bang... Đến tháng 1-1924, bản Hiến pháp đầu tiên của Liên Xô được thông qua, ghi nhận sự liên kết tự nguyện của các nước Cộng hoà Xô viết, phân định thẩm quyền giữa Liên bang với từng nước Cộng hoà.”",
+        "passage": "Đọc đoạn tư liệu sau đây về quá trình thành lập và hoàn chỉnh cơ sở pháp lí của Liên Xô:\n“Tại Mát-xcơ-va, dưới sự chỉ đạo trực tiếp của Lê-nin, Đại hội lần thứ nhất các Xô viết toàn Liên bang (30-12-1922) đã thông qua Tuyên ngôn thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết cùng bản Hiệp ước Liên bang... Đến tháng 1-1924, bản Hiến pháp đầu tiên của Liên Xô được thông qua, ghi nhận sự liên kết tự nguyện của các nước Cộng hoà Xô viết, phân định thẩm quyền giữa Liên bang với từng nước Cộng hoà.”",
+        "source": "Tổng hợp từ SGK Lịch sử 11 (Kết nối tri thức với cuộc sống) — Bài 3",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Liên bang Cộng hòa xã hội chủ nghĩa Xô viết được tuyên bố thành lập ngày 30-12-1922 tại Đại hội lần thứ nhất các Xô viết toàn Liên bang.",
+            "isTrue": true,
+            "is_true": true,
+            "explanation": "Đúng. Tư liệu ghi rõ ngày 30-12-1922 tại Mát-xcơ-va, Đại hội lần thứ nhất các Xô viết toàn Liên bang đã thông qua Tuyên ngôn thành lập Liên Xô và Hiệp ước Liên bang.",
+            "explain": "Đúng. Tư liệu ghi rõ ngày 30-12-1922 tại Mát-xcơ-va, Đại hội lần thứ nhất các Xô viết toàn Liên bang đã thông qua Tuyên ngôn thành lập Liên Xô và Hiệp ước Liên bang.",
+            "citation_quote": "Đại hội lần thứ nhất các Xô viết toàn Liên bang (30-12-1922) đã thông qua Tuyên ngôn thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết cùng bản Hiệp ước Liên bang."
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Quá trình xác lập Nhà nước Liên bang Xô viết đã hoàn tất hoàn toàn ngay trong ngày 30-12-1922 mà không cần ban hành Hiến pháp.",
+            "isTrue": false,
+            "is_true": false,
+            "explanation": "Sai ở cụm từ 'hoàn tất hoàn toàn ngay trong ngày 30-12-1922 mà không cần ban hành Hiến pháp'. Phải đến khi Hiến pháp đầu tiên của Liên Xô được thông qua vào tháng 1-1924 thì cơ sở pháp lí mới hoàn chỉnh và quá trình xác lập nhà nước Liên bang mới hoàn tất.",
+            "explain": "Sai ở cụm từ 'hoàn tất hoàn toàn ngay trong ngày 30-12-1922 mà không cần ban hành Hiến pháp'. Phải đến khi Hiến pháp đầu tiên của Liên Xô được thông qua vào tháng 1-1924 thì cơ sở pháp lí mới hoàn chỉnh và quá trình xác lập nhà nước Liên bang mới hoàn tất.",
+            "citation_quote": "Đến tháng 1-1924, bản Hiến pháp đầu tiên của Liên Xô được thông qua, ghi nhận sự liên kết tự nguyện của các nước Cộng hoà Xô viết"
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Hiến pháp tháng 1-1924 ghi nhận nguyên tắc tự nguyện liên kết và phân định thẩm quyền giữa Liên bang với từng nước Cộng hòa.",
+            "isTrue": true,
+            "is_true": true,
+            "explanation": "Đúng. Tư liệu xác nhận Hiến pháp đầu tiên (1-1924) ghi nhận sự liên kết tự nguyện của các nước Cộng hòa Xô viết và phân định thẩm quyền giữa cấp Liên bang với từng nước Cộng hòa.",
+            "explain": "Đúng. Tư liệu xác nhận Hiến pháp đầu tiên (1-1924) ghi nhận sự liên kết tự nguyện của các nước Cộng hòa Xô viết và phân định thẩm quyền giữa cấp Liên bang với từng nước Cộng hòa.",
+            "citation_quote": "ghi nhận sự liên kết tự nguyện của các nước Cộng hoà Xô viết, phân định thẩm quyền giữa Liên bang với từng nước Cộng hoà."
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Lúc mới thành lập năm 1922, Liên Xô đã bao gồm đầy đủ 15 nước cộng hòa Xô viết như năm 1940.",
+            "isTrue": false,
+            "is_true": false,
+            "explanation": "Sai về số lượng thành viên ban đầu. Khi mới thành lập tháng 12-1922, Liên Xô chỉ gồm 4 nước cộng hòa (Nga, U-crai-na, Bê-lô-rút-xi-a và Ngoại Cáp-ca-dơ); đến năm 1940 mới mở rộng lên 15 nước cộng hòa.",
+            "explain": "Sai về số lượng thành viên ban đầu. Khi mới thành lập tháng 12-1922, Liên Xô chỉ gồm 4 nước cộng hòa (Nga, U-crai-na, Bê-lô-rút-xi-a và Ngoại Cáp-ca-dơ); đến năm 1940 mới mở rộng lên 15 nước cộng hòa.",
+            "citation_quote": "Lúc mới thành lập, Liên Xô gồm 4 nước Cộng hoà Xô viết: Nga, U-crai-na, Bê-lô-rút-xi-a và Ngoại Cáp-ca-dơ. Đến năm 1940, Liên Xô mở rộng lên 15 nước cộng hoà."
+          }
+        ],
+        "explain": "Đoạn tư liệu phản ánh hai dấu mốc pháp lí quan trọng trong tiến trình hình thành Liên bang CHXHCN Xô viết: ngày 30-12-1922 thông qua Tuyên ngôn và Hiệp ước Liên bang (4 nước đầu tiên) và tháng 1-1924 thông qua Hiến pháp đầu tiên hoàn chỉnh cơ cấu nhà nước Liên bang trên nguyên tắc tự nguyện, bình đẳng.",
+        "explanation_general": "Đoạn tư liệu phản ánh hai dấu mốc pháp lí quan trọng trong tiến trình hình thành Liên bang CHXHCN Xô viết: ngày 30-12-1922 thông qua Tuyên ngôn và Hiệp ước Liên bang (4 nước đầu tiên) và tháng 1-1924 thông qua Hiến pháp đầu tiên hoàn chỉnh cơ cấu nhà nước Liên bang trên nguyên tắc tự nguyện, bình đẳng.",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề bài — Bài 3: Sự hình thành Liên bang CHXHCN Xô viết",
+            "verbatim_quote": "Đại hội lần thứ nhất các Xô viết toàn Liên bang (30-12-1922) đã thông qua Tuyên ngôn thành lập Liên bang Cộng hoà xã hội chủ nghĩa Xô viết cùng bản Hiệp ước Liên bang... Đến tháng 1-1924, bản Hiến pháp đầu tiên của Liên Xô được thông qua",
+            "confidence": 0.99
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK_Chi_Tiet_SU11.md — Bài 3: Sự hình thành Liên bang Cộng hoà xã hội chủ nghĩa Xô viết",
+            "verbatim_quote": "Lúc mới thành lập, Liên Xô gồm 4 nước Cộng hoà Xô viết: Nga, U-crai-na, Bê-lô-rút-xi-a và Ngoại Cáp-ca-dơ. Đến năm 1940, Liên Xô mở rộng lên 15 nước cộng hoà.",
+            "confidence": 0.99
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
+      },
+      {
+        "question_id": "orig_su11_b3_tf_04",
+        "exam_id": "orig_su11_b3",
+        "seq_no": 206,
+        "topic": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+        "difficulty": "van_dung",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây về lời phát biểu của V.I. Lê-nin và ý nghĩa sự ra đời Liên Xô:\n“Nhiệm vụ trọng tâm của nước Nga lúc bấy giờ là tập trung toàn bộ tâm sức xây dựng nhà nước vô sản xã hội chủ nghĩa... Sau khi bảo vệ chính quyền cách mạng trong giai đoạn 1918–1921, sự ra đời của Liên bang CHXHCN Xô viết đã mở ra hướng giải quyết đúng đắn vấn đề dân tộc trên cơ sở bình đẳng và giúp đỡ lẫn nhau, đồng thời đặt tiền đề cho sự hình thành hệ thống xã hội chủ nghĩa thế giới.”",
+        "passage": "Đọc đoạn tư liệu sau đây về lời phát biểu của V.I. Lê-nin và ý nghĩa sự ra đời Liên Xô:\n“Nhiệm vụ trọng tâm của nước Nga lúc bấy giờ là tập trung toàn bộ tâm sức xây dựng nhà nước vô sản xã hội chủ nghĩa... Sau khi bảo vệ chính quyền cách mạng trong giai đoạn 1918–1921, sự ra đời của Liên bang CHXHCN Xô viết đã mở ra hướng giải quyết đúng đắn vấn đề dân tộc trên cơ sở bình đẳng và giúp đỡ lẫn nhau, đồng thời đặt tiền đề cho sự hình thành hệ thống xã hội chủ nghĩa thế giới.”",
+        "source": "Tổng hợp từ V.I. Lê-nin, Toàn tập, Tập 35 và SGK Lịch sử 11 (Kết nối tri thức) — Bài 3",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Đoạn tư liệu cho thấy yêu cầu liên minh giữa các nước cộng hòa Xô viết xuất phát từ nhiệm vụ khôi phục kinh tế, xây dựng CNXH và củng cố quốc phòng.",
+            "isTrue": true,
+            "is_true": true,
+            "explanation": "Đúng. Sau giai đoạn chiến đấu bảo vệ chính quyền (1918–1921), nhiệm vụ xây dựng nhà nước XHCN, phát triển kinh tế và giữ vững quốc phòng đòi hỏi các nước cộng hòa Xô viết phải liên kết chặt chẽ.",
+            "explain": "Đúng. Sau giai đoạn chiến đấu bảo vệ chính quyền (1918–1921), nhiệm vụ xây dựng nhà nước XHCN, phát triển kinh tế và giữ vững quốc phòng đòi hỏi các nước cộng hòa Xô viết phải liên kết chặt chẽ.",
+            "citation_quote": "Sau khi bảo vệ chính quyền cách mạng trong giai đoạn 1918–1921, sự ra đời của Liên bang CHXHCN Xô viết đã mở ra hướng giải quyết đúng đắn vấn đề dân tộc"
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Sự ra đời của Liên Xô góp phần giải quyết đúng đắn vấn đề dân tộc trong một quốc gia đa dân tộc trên cơ sở bình đẳng và tương trợ.",
+            "isTrue": true,
+            "is_true": true,
+            "explanation": "Đúng. Tư liệu khẳng định Liên Xô đã mở ra hướng giải quyết đúng đắn vấn đề dân tộc trên cơ sở bình đẳng, hữu nghị và giúp đỡ lẫn nhau.",
+            "explain": "Đúng. Tư liệu khẳng định Liên Xô đã mở ra hướng giải quyết đúng đắn vấn đề dân tộc trên cơ sở bình đẳng, hữu nghị và giúp đỡ lẫn nhau.",
+            "citation_quote": "mở ra hướng giải quyết đúng đắn vấn đề dân tộc trên cơ sở bình đẳng và giúp đỡ lẫn nhau"
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Sự ra đời của Liên Xô năm 1922 chỉ có ý nghĩa đối với nhân dân các dân tộc trong nước, không có tác động quốc tế.",
+            "isTrue": false,
+            "is_true": false,
+            "explanation": "Sai ở cụm từ phủ định 'không có tác động quốc tế'. Liên Xô trở thành chỗ dựa tinh thần, vật chất cho phong trào cách mạng thế giới, cổ vũ phong trào giải phóng dân tộc và đặt tiền đề cho hệ thống XHCN thế giới.",
+            "explain": "Sai ở cụm từ phủ định 'không có tác động quốc tế'. Liên Xô trở thành chỗ dựa tinh thần, vật chất cho phong trào cách mạng thế giới, cổ vũ phong trào giải phóng dân tộc và đặt tiền đề cho hệ thống XHCN thế giới.",
+            "citation_quote": "đồng thời đặt tiền đề cho sự hình thành hệ thống xã hội chủ nghĩa thế giới."
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Ngay sau Cách mạng tháng Mười 1917, hệ thống xã hội chủ nghĩa thế giới đã được hình thành hoàn chỉnh với sự tham gia của nhiều nước ở châu Á và Mỹ La-tinh.",
+            "isTrue": false,
+            "is_true": false,
+            "explanation": "Sai về mốc thời gian. Sau năm 1917 chỉ có nhà nước Xô viết (và từ 1922 là Liên Xô) là nước XHCN duy nhất; hệ thống XHCN thế giới chỉ hình thành từ sau Chiến tranh thế giới thứ hai (sau năm 1945).",
+            "explain": "Sai về mốc thời gian. Sau năm 1917 chỉ có nhà nước Xô viết (và từ 1922 là Liên Xô) là nước XHCN duy nhất; hệ thống XHCN thế giới chỉ hình thành từ sau Chiến tranh thế giới thứ hai (sau năm 1945).",
+            "citation_quote": "đặt tiền đề cho sự hình thành hệ thống xã hội chủ nghĩa thế giới."
+          }
+        ],
+        "explain": "Đoạn tư liệu nhấn mạnh cả bối cảnh lịch sử lẫn ý nghĩa trong nước và quốc tế của sự kiện thành lập Liên bang CHXHCN Xô viết (1922): thống nhất sức mạnh xây dựng CNXH, giải quyết vấn đề dân tộc theo nguyên tắc bình đẳng và mở đường cổ vũ phong trào cách mạng, giải phóng dân tộc toàn cầu.",
+        "explanation_general": "Đoạn tư liệu nhấn mạnh cả bối cảnh lịch sử lẫn ý nghĩa trong nước và quốc tế của sự kiện thành lập Liên bang CHXHCN Xô viết (1922): thống nhất sức mạnh xây dựng CNXH, giải quyết vấn đề dân tộc theo nguyên tắc bình đẳng và mở đường cổ vũ phong trào cách mạng, giải phóng dân tộc toàn cầu.",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề bài — Bài 3: Sự hình thành Liên bang CHXHCN Xô viết",
+            "verbatim_quote": "sự ra đời của Liên bang CHXHCN Xô viết đã mở ra hướng giải quyết đúng đắn vấn đề dân tộc trên cơ sở bình đẳng và giúp đỡ lẫn nhau, đồng thời đặt tiền đề cho sự hình thành hệ thống xã hội chủ nghĩa thế giới.",
+            "confidence": 0.99
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK_Chi_Tiet_SU11.md — Bài 3 (dẫn V.I. Lê-nin, Toàn tập, Tập 35, NXB Chính trị quốc gia, 2006, tr. 3)",
+            "verbatim_quote": "Phát biểu tại Đại hội Xô viết toàn Nga lần thứ hai, Lê-nin nhấn mạnh nhiệm vụ trọng tâm của nước Nga lúc bấy giờ là tập trung toàn bộ tâm sức xây dựng nhà nước vô sản xã hội chủ nghĩa.",
+            "confidence": 0.99
+          }
+        ],
+        "isVerifiedFromKhoTaiLieu": true
+      }
+    ],
+    "part3": []
+  },
+  {
+    "id": "de-11-bai-05-de-02",
+    "examGroup": "topic-lesson",
+    "title": "Lịch sử 11 · Bài 5: Chính Sách Cai Trị Thực Dân Ở Đông Nam Á (Đề Chuẩn 28 Câu — Đề 02)",
+    "category": "g11-bai-05",
+    "badge": "Đề Chuyên Đề Giải Chi Tiết · Khối 11 (28 câu)",
+    "book": "3 Bộ Sách GDPT 2018 · Lịch sử 11",
+    "level": "Đã kiểm định đáp án & dẫn chứng SGK",
+    "time": 2700,
+    "topic": "Lịch sử 11 · Bài 5: Chính Sách Cai Trị Thực Dân Ở Đông Nam Á (Đề Chuẩn 28 Câu — Đề 02)",
+    "desc": "Bộ đề 28 câu chuẩn cấu trúc (24 ABCD + 4 chùm Đúng/Sai) giải chi tiết 4 lớp và trích dẫn dẫn chứng xác thực.",
+    "grade": 11,
+    "difficulty": "medium",
+    "isVerifiedFromKhoTaiLieu": true,
+    "isCuratedSolvedExam": true,
+    "part1": [
+      {
+        "question_id": "ex_6ea6038955_q0007",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 7,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Sự kiện nào sau đây đã mở đầu quá trình xâm lược của chủ nghĩa thực dân ở khu vực Đông Nam Á?",
+        "stem": "Sự kiện nào sau đây đã mở đầu quá trình xâm lược của chủ nghĩa thực dân ở khu vực Đông Nam Á?",
+        "options": [
+          "Bồ Đào Nha đánh chiếm Ma – lắc – ca (Ma – lai – xi – a)",
+          "Tây Ban Nha xâm lược và thống trị Phi – lip – pin",
+          "Thực dân Pháp đánh chiếm Đà Nẵng (Việt Nam)",
+          "Hà Lan xâm lược In – đô – nê – xi – a"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Bồ Đào Nha đánh chiếm Ma – lắc – ca (Ma – lai – xi – a)"
+          },
+          {
+            "key": "B",
+            "text": "Tây Ban Nha xâm lược và thống trị Phi – lip – pin"
+          },
+          {
+            "key": "C",
+            "text": "Thực dân Pháp đánh chiếm Đà Nẵng (Việt Nam)"
+          },
+          {
+            "key": "D",
+            "text": "Hà Lan xâm lược In – đô – nê – xi – a"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Năm 1511, hạm đội hùng mạnh của thực dân Bồ Đào Nha đã tấn công và đánh chiếm Vương quốc Hồi giáo Ma-lắc-ca (nằm trên eo biển chiến lược Ma-lắc-ca, nay thuộc Ma-lai-xi-a) — một trung tâm thương mại hương liệu sầm uất bậc nhất khu vực. Sự kiện năm 1511 này đã chính thức mở đầu cho quá trình xâm lược và thống trị kéo dài nhiều thế kỉ của chủ nghĩa thực dân phương Tây ở Đông Nam Á. Đáp án đúng là A.",
+        "explanation_general": "Năm 1511, hạm đội hùng mạnh của thực dân Bồ Đào Nha đã tấn công và đánh chiếm Vương quốc Hồi giáo Ma-lắc-ca (nằm trên eo biển chiến lược Ma-lắc-ca, nay thuộc Ma-lai-xi-a) — một trung tâm thương mại hương liệu sầm uất bậc nhất khu vực. Sự kiện năm 1511 này đã chính thức mở đầu cho quá trình xâm lược và thống trị kéo dài nhiều thế kỉ của chủ nghĩa thực dân phương Tây ở Đông Nam Á. Đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Bồ Đào Nha đánh chiếm Ma-lắc-ca năm 1511 là mốc mở đầu quá trình xâm lược của thực dân phương Tây ở Đông Nam Á.",
+          "B": "Sai. Tây Ban Nha bắt đầu thực dân hóa Phi-líp-pin từ giữa thế kỉ XVI (1542 - 1565), diễn ra sau sự kiện Ma-lắc-ca năm 1511.",
+          "C": "Sai. Thực dân Pháp nổ súng đánh chiếm Đà Nẵng (Việt Nam) vào tháng 9-1858 (giữa thế kỉ XIX).",
+          "D": "Sai. Thực dân Hà Lan xâm lược In-đô-nê-xi-a từ cuối thế kỉ XVI - đầu thế kỉ XVII, sau Bồ Đào Nha."
+        },
+        "visual_summary_md": "`Năm 1511: Bồ Đào Nha chiếm Ma-lắc-ca` -> `Mở đầu quá trình thực dân phương Tây xâm lược Đông Nam Á`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 11, Bộ Kết nối tri thức với cuộc sống, tr. 29",
+            "verbatim_quote": "Đây là một trong số những con tàu thuộc hạm thuyền hùng mạnh của thực dân Bồ Đào Nha tấn công xâm lược Vương quốc Ma-lắc-ca, cũng là một thương cảng sầm uất ở Đông Nam Á vào năm 1511. Sự kiện này đã mở đầu cho quá trình xâm lược và thống trị kéo dài nhiều thế kỉ của thực dân phương Tây ở Đông Nam Á.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 11, Bộ Chân trời sáng tạo, tr. 30",
+            "verbatim_quote": "Thế kỉ XVI, các mặt hàng hương liệu như tiêu, gừng, đinh hương, nhục đậu khấu, trầm hương,… của Đông Nam Á có sức hút mạnh mẽ đối với châu Âu. Bồ Đào Nha là cường quốc đầu tiên chinh phục quốc gia Hồi giáo Ma-lắc-ca (năm 1511)... Tây Ban Nha bắt đầu thực dân hóa Phi-líp-pin từ năm 1542.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "3356d6f13330fcec26816e6f771653513478abb7c91c2230b96be740f8bb66ac",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Bồ Đào Nha đánh chiếm Ma – lắc – ca (Ma – lai – xi – a)",
+          "Tây Ban Nha xâm lược và thống trị Phi – lip – pin",
+          "Thực dân Pháp đánh chiếm Đà Nẵng (Việt Nam)",
+          "Hà Lan xâm lược In – đô – nê – xi – a"
+        ]
+      },
+      {
+        "question_id": "ex_6ea6038955_q0029",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 29,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Quốc gia nào sau đây đã mở đầu cho quá trình xâm lược của thực dân phương Tây vào khu vực Đông Nam Á",
+        "stem": "Quốc gia nào sau đây đã mở đầu cho quá trình xâm lược của thực dân phương Tây vào khu vực Đông Nam Á",
+        "options": [
+          "Bồ Đào Nha.",
+          "Tây Ban Nha.",
+          "Anh.",
+          "Pháp."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Bồ Đào Nha."
+          },
+          {
+            "key": "B",
+            "text": "Tây Ban Nha."
+          },
+          {
+            "key": "C",
+            "text": "Anh."
+          },
+          {
+            "key": "D",
+            "text": "Pháp."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Là một trong những quốc gia đi tiên phong trong các cuộc phát kiến địa lí tìm đường sang phương Đông, năm 1511, thực dân Bồ Đào Nha đã đưa hạm đội đánh chiếm Vương quốc Hồi giáo và thương cảng Ma-lắc-ca. Với sự kiện này, Bồ Đào Nha chính là quốc gia phương Tây đầu tiên mở đầu quá trình xâm lược thực dân tại khu vực Đông Nam Á. Đáp án đúng là A.",
+        "explanation_general": "Là một trong những quốc gia đi tiên phong trong các cuộc phát kiến địa lí tìm đường sang phương Đông, năm 1511, thực dân Bồ Đào Nha đã đưa hạm đội đánh chiếm Vương quốc Hồi giáo và thương cảng Ma-lắc-ca. Với sự kiện này, Bồ Đào Nha chính là quốc gia phương Tây đầu tiên mở đầu quá trình xâm lược thực dân tại khu vực Đông Nam Á. Đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Bồ Đào Nha mở đầu quá trình xâm lược của thực dân phương Tây vào Đông Nam Á khi đánh chiếm Ma-lắc-ca năm 1511.",
+          "B": "Sai. Tây Ban Nha bắt đầu thực dân hóa Phi-líp-pin từ giữa thế kỉ XVI (1542 - 1565), sau Bồ Đào Nha.",
+          "C": "Sai. Thực dân Anh mở rộng xâm lược Mã Lai, Xin-ga-po và Miến Điện chủ yếu vào cuối thế kỉ XVIII - thế kỉ XIX.",
+          "D": "Sai. Thực dân Pháp bắt đầu nổ súng xâm lược Đông Dương từ giữa thế kỉ XIX (tháng 9-1858)."
+        },
+        "visual_summary_md": "`Bồ Đào Nha (tiên phong hàng hải)` -> `Đánh chiếm Ma-lắc-ca (1511)` -> `Quốc gia mở đầu xâm lược thực dân ở Đông Nam Á`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 11, Bộ Kết nối tri thức với cuộc sống, tr. 29",
+            "verbatim_quote": "Đây là một trong số những con tàu thuộc hạm thuyền hùng mạnh của thực dân Bồ Đào Nha tấn công xâm lược Vương quốc Ma-lắc-ca, cũng là một thương cảng sầm uất ở Đông Nam Á vào năm 1511. Sự kiện này đã mở đầu cho quá trình xâm lược và thống trị kéo dài nhiều thế kỉ của thực dân phương Tây ở Đông Nam Á.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 11, Bộ Chân trời sáng tạo, tr. 30",
+            "verbatim_quote": "Thế kỉ XVI, các mặt hàng hương liệu như tiêu, gừng, đinh hương, nhục đậu khấu, trầm hương,… của Đông Nam Á có sức hút mạnh mẽ đối với châu Âu. Bồ Đào Nha là cường quốc đầu tiên chinh phục quốc gia Hồi giáo Ma-lắc-ca (năm 1511)... Tây Ban Nha bắt đầu thực dân hóa Phi-líp-pin từ năm 1542.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "d92084ce82447938b653f17860ca2baffdc15a995d8c19a4084d5a5bf14fc8db",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Bồ Đào Nha.",
+          "Tây Ban Nha.",
+          "Anh.",
+          "Pháp."
+        ]
+      },
+      {
+        "question_id": "ex_6ea6038955_q0016",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 16,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nhận thức được mối đe dọa của chủ nghĩa thực dân và nhu cầu phát triển đất nước, từ nửa sau thế kỉ XIX, triều đình Xiêm đã có hoạt động nào sau đây?",
+        "stem": "Nhận thức được mối đe dọa của chủ nghĩa thực dân và nhu cầu phát triển đất nước, từ nửa sau thế kỉ XIX, triều đình Xiêm đã có hoạt động nào sau đây?",
+        "options": [
+          "Tiến hành công cuộc cải cách đất nước theo hướng hiện đại",
+          "Mở lớp dạy tiếng Anh và tiếng Pháp cho quan lại theo học",
+          "Mua các phát minh của nước ngoài ứng dụng vào sản xuất",
+          "Cắt một phần đất đai cho Anh và Pháp để đổi lấy hòa bình"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Tiến hành công cuộc cải cách đất nước theo hướng hiện đại"
+          },
+          {
+            "key": "B",
+            "text": "Mở lớp dạy tiếng Anh và tiếng Pháp cho quan lại theo học"
+          },
+          {
+            "key": "C",
+            "text": "Mua các phát minh của nước ngoài ứng dụng vào sản xuất"
+          },
+          {
+            "key": "D",
+            "text": "Cắt một phần đất đai cho Anh và Pháp để đổi lấy hòa bình"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Nhận thức sâu sắc mối đe dọa xâm lược từ chủ nghĩa thực dân phương Tây (Anh, Pháp) cũng như nhu cầu cấp bách phải tự cường phát triển đất nước, từ giữa và nửa sau thế kỉ XIX, triều đình Xiêm (mở đầu là vua Ra-ma IV và toàn diện dưới thời vua Ra-ma V) đã từ bỏ chính sách đóng cửa lạc hậu để tiến hành công cuộc cải cách toàn diện đất nước theo hướng hiện đại, kết hợp với đường lối ngoại giao mềm dẻo. Đáp án đúng là A.",
+        "explanation_general": "Nhận thức sâu sắc mối đe dọa xâm lược từ chủ nghĩa thực dân phương Tây (Anh, Pháp) cũng như nhu cầu cấp bách phải tự cường phát triển đất nước, từ giữa và nửa sau thế kỉ XIX, triều đình Xiêm (mở đầu là vua Ra-ma IV và toàn diện dưới thời vua Ra-ma V) đã từ bỏ chính sách đóng cửa lạc hậu để tiến hành công cuộc cải cách toàn diện đất nước theo hướng hiện đại, kết hợp với đường lối ngoại giao mềm dẻo. Đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Tiến hành cải cách toàn diện đất nước theo hướng hiện đại đáp ứng đồng thời hai mục tiêu: bảo vệ độc lập trước thực dân và thúc đẩy phát triển đất nước.",
+          "B": "Sai. Việc học ngoại ngữ chỉ là một chi tiết nhỏ trong lĩnh vực giáo dục, không phản ánh chủ trương chiến lược toàn diện của triều đình Xiêm.",
+          "C": "Sai. Xiêm cải cách thể chế, kinh tế, giáo dục, hành chính đồng bộ chứ không chỉ đơn thuần mua phát minh nước ngoài.",
+          "D": "Sai. Nhượng bộ một số vùng lãnh thổ phụ thuộc chỉ là giải pháp ngoại giao tình thế để giữ hòa bình chứ không giải quyết nhu cầu phát triển nội lực đất nước."
+        },
+        "visual_summary_md": "`Nguy cơ thực dân xâm lược + Nhu cầu phát triển đất nước` -> `Triều đình Xiêm cải cách toàn diện theo hướng hiện đại` -> `Giữ vững độc lập tương đối`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 5: Công cuộc cải cách ở Xiêm",
+            "verbatim_quote": "Trước sự đe dọa xâm lược của thực dân phương Tây (Anh, Pháp), từ nửa sau thế kỉ XIX, vua Ra-ma IV và đặc biệt là vua Chu-la-long-con (Ra-ma V) đã tiến hành cải cách toàn diện về chính trị, kinh tế, xã hội, quân sự, giáo dục theo mô hình phương Tây kết hợp ngoại giao mềm dẻo, giúp Xiêm phát triển theo hướng tư bản chủ nghĩa và giữ được nền độc lập tương đối.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "aa1debb18eb6c48b3f9c256ab24578fbb2808f0f4b59a7ce6ecbb3f59a5dcc45",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Tiến hành công cuộc cải cách đất nước theo hướng hiện đại",
+          "Mở lớp dạy tiếng Anh và tiếng Pháp cho quan lại theo học",
+          "Mua các phát minh của nước ngoài ứng dụng vào sản xuất",
+          "Cắt một phần đất đai cho Anh và Pháp để đổi lấy hòa bình"
+        ]
+      },
+      {
+        "question_id": "ex_6ea6038955_q0022",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 22,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Vùng đất đầu tiên ở Đông Nam Á bị thực dân phương Tây xâm lược là",
+        "stem": "Vùng đất đầu tiên ở Đông Nam Á bị thực dân phương Tây xâm lược là",
+        "options": [
+          "bán đảo Sơn Trà – Đà Nẵng (Việt Nam)",
+          "Ma – lắc – ca (Ma – lai – xi – a)",
+          "Tiểu quốc Hồi giáo Kê – đa (In – đô – nê – xi – a)",
+          "Thương cảng Xin – ga – po"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "bán đảo Sơn Trà – Đà Nẵng (Việt Nam)"
+          },
+          {
+            "key": "B",
+            "text": "Ma – lắc – ca (Ma – lai – xi – a)"
+          },
+          {
+            "key": "C",
+            "text": "Tiểu quốc Hồi giáo Kê – đa (In – đô – nê – xi – a)"
+          },
+          {
+            "key": "D",
+            "text": "Thương cảng Xin – ga – po"
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Vào năm 1511, thực dân Bồ Đào Nha dùng hạm thuyền tấn công xâm lược và chiếm đóng Vương quốc Hồi giáo Ma-lắc-ca (một thương cảng sầm uất kiểm soát eo biển chiến lược Ma-lắc-ca, nay thuộc lãnh thổ Ma-lai-xi-a). Ma-lắc-ca chính là vùng đất đầu tiên ở Đông Nam Á bị thực dân phương Tây xâm lược. Đáp án đúng là B.",
+        "explanation_general": "Vào năm 1511, thực dân Bồ Đào Nha dùng hạm thuyền tấn công xâm lược và chiếm đóng Vương quốc Hồi giáo Ma-lắc-ca (một thương cảng sầm uất kiểm soát eo biển chiến lược Ma-lắc-ca, nay thuộc lãnh thổ Ma-lai-xi-a). Ma-lắc-ca chính là vùng đất đầu tiên ở Đông Nam Á bị thực dân phương Tây xâm lược. Đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Bán đảo Sơn Trà – Đà Nẵng (Việt Nam) bị liên quân Pháp - Tây Ban Nha tấn công vào tháng 9-1858, muộn hơn hơn 3 thế kỉ.",
+          "B": "Đúng. Ma-lắc-ca (nay thuộc Ma-lai-xi-a) bị Bồ Đào Nha đánh chiếm năm 1511 là vùng đất đầu tiên ở Đông Nam Á rơi vào tay thực dân phương Tây.",
+          "C": "Sai. Kê-đa thuộc bán đảo Mã Lai (không thuộc In-đô-nê-xi-a) và bị thực dân Anh can thiệp muộn hơn nhiều so với sự kiện Ma-lắc-ca năm 1511.",
+          "D": "Sai. Thương cảng Xin-ga-po bị Công ty Đông Ấn Anh chiếm lập căn cứ thương mại vào năm 1819 (thế kỉ XIX)."
+        },
+        "visual_summary_md": "`Năm 1511` -> `Bồ Đào Nha đánh chiếm Ma-lắc-ca (Ma-lai-xi-a)` -> `Vùng đất đầu tiên ở Đông Nam Á bị phương Tây xâm lược`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 11, Bộ Kết nối tri thức với cuộc sống, tr. 29",
+            "verbatim_quote": "Đây là một trong số những con tàu thuộc hạm thuyền hùng mạnh của thực dân Bồ Đào Nha tấn công xâm lược Vương quốc Ma-lắc-ca, cũng là một thương cảng sầm uất ở Đông Nam Á vào năm 1511. Sự kiện này đã mở đầu cho quá trình xâm lược và thống trị kéo dài nhiều thế kỉ của thực dân phương Tây ở Đông Nam Á.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 11, Bộ Chân trời sáng tạo, tr. 30",
+            "verbatim_quote": "Thế kỉ XVI, các mặt hàng hương liệu như tiêu, gừng, đinh hương, nhục đậu khấu, trầm hương,… của Đông Nam Á có sức hút mạnh mẽ đối với châu Âu. Bồ Đào Nha là cường quốc đầu tiên chinh phục quốc gia Hồi giáo Ma-lắc-ca (năm 1511)... Tây Ban Nha bắt đầu thực dân hóa Phi-líp-pin từ năm 1542.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "61d9c4941437bf0b67b8ee862c91038f9bc01c7266684288c511a79e7ba7e84e",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "bán đảo Sơn Trà – Đà Nẵng (Việt Nam)",
+          "Ma – lắc – ca (Ma – lai – xi – a)",
+          "Tiểu quốc Hồi giáo Kê – đa (In – đô – nê – xi – a)",
+          "Thương cảng Xin – ga – po"
+        ]
+      },
+      {
+        "question_id": "ex_6ea6038955_q0019",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 19,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Trong quá trình thống trị hơn 3 thế kỉ ở Phi -lip – pin, thực dân Tây Ban Nha đã",
+        "stem": "Trong quá trình thống trị hơn 3 thế kỉ ở Phi -lip – pin, thực dân Tây Ban Nha đã",
+        "options": [
+          "Áp đặt và mở rộng Hồi giáo",
+          "Xây dựng nhiều trường đại học hiện đại",
+          "Áp đặt và mở rộng Thiên chúa giáo",
+          "Phát triển văn hóa truyền thống Philippin"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Áp đặt và mở rộng Hồi giáo"
+          },
+          {
+            "key": "B",
+            "text": "Xây dựng nhiều trường đại học hiện đại"
+          },
+          {
+            "key": "C",
+            "text": "Áp đặt và mở rộng Thiên chúa giáo"
+          },
+          {
+            "key": "D",
+            "text": "Phát triển văn hóa truyền thống Philippin"
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Trong suốt hơn ba thế kỉ thống trị quần đảo Phi-líp-pin (từ thế kỉ XVI đến năm 1898), thực dân Tây Ban Nha đã gắn chặt ách cai trị thực dân với quyền lực của Giáo hội, ra sức truyền bá, áp đặt và mở rộng Thiên Chúa giáo (Công giáo) cùng ngôn ngữ, văn hóa Tây Ban Nha lên đời sống cư dân bản địa. Chính sách này để lại dấu ấn sâu sắc khiến Phi-líp-pin trở thành quốc gia có đa số dân cư theo Thiên Chúa giáo lớn nhất ở Đông Nam Á hiện nay. Đáp án đúng là C.",
+        "explanation_general": "Trong suốt hơn ba thế kỉ thống trị quần đảo Phi-líp-pin (từ thế kỉ XVI đến năm 1898), thực dân Tây Ban Nha đã gắn chặt ách cai trị thực dân với quyền lực của Giáo hội, ra sức truyền bá, áp đặt và mở rộng Thiên Chúa giáo (Công giáo) cùng ngôn ngữ, văn hóa Tây Ban Nha lên đời sống cư dân bản địa. Chính sách này để lại dấu ấn sâu sắc khiến Phi-líp-pin trở thành quốc gia có đa số dân cư theo Thiên Chúa giáo lớn nhất ở Đông Nam Á hiện nay. Đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. Tây Ban Nha là vương quốc Công giáo châu Âu nên tìm cách hạn chế và xung đột với các tiểu quốc Hồi giáo ở miền Nam Phi-líp-pin chứ không mở rộng Hồi giáo.",
+          "B": "Sai. Thực dân Tây Ban Nha thực hiện nền giáo dục giáo hội bảo thủ phục vụ tầng lớp trên và nô dịch tư tưởng chứ không xây dựng nhiều trường đại học hiện đại cho đại chúng.",
+          "C": "Đúng. Thực dân Tây Ban Nha đã áp đặt và mở rộng Thiên Chúa giáo trên khắp Phi-líp-pin trong hơn ba thế kỉ thống trị.",
+          "D": "Sai. Chính sách cai trị thực dân kìm hãm, xóa nhòa nhiều yếu tố văn hóa bản địa truyền thống để áp đặt văn hóa chính quốc."
+        },
+        "visual_summary_md": "`Tây Ban Nha thống trị Phi-líp-pin (TK XVI - 1898)` -> `Áp đặt và mở rộng Thiên Chúa giáo` -> `Công cụ cai trị văn hóa - tinh thần`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 11, Bộ Chân trời sáng tạo, tr. 30",
+            "verbatim_quote": "Thế kỉ XVI, các mặt hàng hương liệu như tiêu, gừng, đinh hương, nhục đậu khấu, trầm hương,… của Đông Nam Á có sức hút mạnh mẽ đối với châu Âu. Bồ Đào Nha là cường quốc đầu tiên chinh phục quốc gia Hồi giáo Ma-lắc-ca (năm 1511)... Tây Ban Nha bắt đầu thực dân hóa Phi-líp-pin từ năm 1542.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 5: Chính sách cai trị của thực dân phương Tây ở Đông Nam Á",
+            "verbatim_quote": "Chính sách cai trị của thực dân phương Tây ở Đông Nam Á: Về chính trị, thực hiện chính sách 'chia để trị', duy trì thế lực phong kiến bản xứ làm tay sai; về kinh tế, vơ vét tài nguyên, bóc lột nhân công rẻ mạt, kìm hãm công nghiệp nặng khiến kinh tế thuộc địa lạc hậu, lệ thuộc; về văn hóa - xã hội, thi hành chính sách nô dịch và ngu dân.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "024ca064d14e9c175d4b5790195ba445254411e53c7fdeabf579a5817b9ae8c5",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Áp đặt và mở rộng Hồi giáo",
+          "Xây dựng nhiều trường đại học hiện đại",
+          "Áp đặt và mở rộng Thiên chúa giáo",
+          "Phát triển văn hóa truyền thống Philippin"
+        ]
+      },
+      {
+        "question_id": "ex_6ea6038955_q0028",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 28,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Về mặt chính trị, sau khi hoàn thành xâm lược Đông Nam Á, các nước thực dân phương Tây đã thi hành chính sách nào sau đây?",
+        "stem": "Về mặt chính trị, sau khi hoàn thành xâm lược Đông Nam Á, các nước thực dân phương Tây đã thi hành chính sách nào sau đây?",
+        "options": [
+          "chia để trị.",
+          "tăng thuế.",
+          "đồng hóa văn hóa.",
+          "tập trung khai mỏ."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "chia để trị."
+          },
+          {
+            "key": "B",
+            "text": "tăng thuế."
+          },
+          {
+            "key": "C",
+            "text": "đồng hóa văn hóa."
+          },
+          {
+            "key": "D",
+            "text": "tập trung khai mỏ."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Sau khi hoàn thành xâm lược quân sự ở Đông Nam Á, về mặt chính trị, các nước thực dân phương Tây đều thi hành chính sách 'chia để trị' hết sức thâm độc: chia cắt một quốc gia thành nhiều xứ/vùng hành chính với chế độ cai trị khác nhau, kích động mâu thuẫn giữa các dân tộc, tôn giáo và tầng lớp xã hội nhằm làm suy yếu tinh thần đoàn kết đấu tranh của nhân dân thuộc địa. Đáp án đúng là A.",
+        "explanation_general": "Sau khi hoàn thành xâm lược quân sự ở Đông Nam Á, về mặt chính trị, các nước thực dân phương Tây đều thi hành chính sách 'chia để trị' hết sức thâm độc: chia cắt một quốc gia thành nhiều xứ/vùng hành chính với chế độ cai trị khác nhau, kích động mâu thuẫn giữa các dân tộc, tôn giáo và tầng lớp xã hội nhằm làm suy yếu tinh thần đoàn kết đấu tranh của nhân dân thuộc địa. Đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. 'Chia để trị' là chính sách cai trị đặc trưng nhất về mặt chính trị của thực dân phương Tây tại Đông Nam Á.",
+          "B": "Sai. Tăng thuế là biện pháp bóc lột thuộc lĩnh vực kinh tế - tài chính.",
+          "C": "Sai. Đồng hóa và nô dịch văn hóa thuộc về lĩnh vực văn hóa - giáo dục.",
+          "D": "Sai. Tập trung khai mỏ vơ vét khoáng sản thuộc về lĩnh vực khai thác kinh tế."
+        },
+        "visual_summary_md": "`Chính sách cai trị chính trị của thực dân ở Đông Nam Á` -> `Thi hành 'chia để trị'` -> `Làm suy yếu khối đoàn kết dân tộc bản địa`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 5: Chính sách cai trị của thực dân phương Tây ở Đông Nam Á",
+            "verbatim_quote": "Chính sách cai trị của thực dân phương Tây ở Đông Nam Á: Về chính trị, thực hiện chính sách 'chia để trị', duy trì thế lực phong kiến bản xứ làm tay sai; về kinh tế, vơ vét tài nguyên, bóc lột nhân công rẻ mạt, kìm hãm công nghiệp nặng khiến kinh tế thuộc địa lạc hậu, lệ thuộc; về văn hóa - xã hội, thi hành chính sách nô dịch và ngu dân.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Hồ Chí Minh, Tuyên ngôn Độc lập (Hồ Chí Minh, Toàn tập, tập 4, NXB Chính trị quốc gia Sự thật, Hà Nội, 2011, tr. 1–2)",
+            "verbatim_quote": "Chúng lập ba chế độ khác nhau ở Trung, Nam, Bắc để ngăn cản việc thống nhất nước nhà của ta, để ngăn cản dân tộc ta đoàn kết. … Chúng ràng buộc dư luận, thi hành chính sách ngu dân... Về kinh tế, chúng bóc lột dân ta đến tận xương tủy, khiến cho dân ta nghèo nàn, thiếu thốn, nước ta xơ xác, tiêu điều.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "348721a8455b1d1ea763608c3f90a484b9e3b2892e0cd00a2e2ca61d951bce32",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "chia để trị.",
+          "tăng thuế.",
+          "đồng hóa văn hóa.",
+          "tập trung khai mỏ."
+        ]
+      },
+      {
+        "question_id": "ex_6ea6038955_q0008",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 8,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Một trong những chính sách cai trị về kinh tế của thực dân phương Tây đối với các nước Đông Nam Á từ cuối thế kỉ XIX là",
+        "stem": "Một trong những chính sách cai trị về kinh tế của thực dân phương Tây đối với các nước Đông Nam Á từ cuối thế kỉ XIX là",
+        "options": [
+          "vơ vét tài nguyên thiên nhiên.",
+          "đưa quân đội trực tiếp cai trị.",
+          "tập trung phát triển công nghiệp nặng.",
+          "truyền bá và áp đặt Thiên chúa giáo"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "vơ vét tài nguyên thiên nhiên."
+          },
+          {
+            "key": "B",
+            "text": "đưa quân đội trực tiếp cai trị."
+          },
+          {
+            "key": "C",
+            "text": "tập trung phát triển công nghiệp nặng."
+          },
+          {
+            "key": "D",
+            "text": "truyền bá và áp đặt Thiên chúa giáo"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Từ cuối thế kỉ XIX, sau khi căn bản hoàn thành xâm lược quân sự, các nước thực dân phương Tây đẩy mạnh các chương trình khai thác thuộc địa quy mô lớn ở Đông Nam Á. Về kinh tế, chính sách xuyên suốt của chúng là ra sức vơ vét tài nguyên thiên nhiên (khoáng sản, cao su, lúa gạo, hương liệu), cướp đoạt ruộng đất lập đồn điền, bóc lột nhân công rẻ mạt, đặt ra nhiều thứ thuế vô lí và độc chiếm thị trường thuộc địa. Đáp án đúng là A.",
+        "explanation_general": "Từ cuối thế kỉ XIX, sau khi căn bản hoàn thành xâm lược quân sự, các nước thực dân phương Tây đẩy mạnh các chương trình khai thác thuộc địa quy mô lớn ở Đông Nam Á. Về kinh tế, chính sách xuyên suốt của chúng là ra sức vơ vét tài nguyên thiên nhiên (khoáng sản, cao su, lúa gạo, hương liệu), cướp đoạt ruộng đất lập đồn điền, bóc lột nhân công rẻ mạt, đặt ra nhiều thứ thuế vô lí và độc chiếm thị trường thuộc địa. Đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Vơ vét tài nguyên thiên nhiên và bóc lột sức lao động là chính sách cai trị cốt lõi về kinh tế của thực dân phương Tây.",
+          "B": "Sai. Đưa quân đội trực tiếp cai trị thuộc về lĩnh vực chính trị - quân sự, không phải chính sách kinh tế.",
+          "C": "Sai. Thực dân phương Tây kìm hãm sự phát triển công nghiệp nặng ở thuộc địa để buộc kinh tế bản địa phải lệ thuộc vào chính quốc.",
+          "D": "Sai. Truyền bá và áp đặt Thiên Chúa giáo thuộc về lĩnh vực văn hóa - tư tưởng, tôn giáo."
+        },
+        "visual_summary_md": "`Chính sách kinh tế thực dân` -> `Vơ vét tài nguyên + Lập đồn điền + Thuế khóa nặng + Kìm hãm công nghiệp nặng` -> `Thuộc địa nghèo nàn, lệ thuộc`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 5: Chính sách cai trị của thực dân phương Tây ở Đông Nam Á",
+            "verbatim_quote": "Chính sách cai trị của thực dân phương Tây ở Đông Nam Á: Về chính trị, thực hiện chính sách 'chia để trị', duy trì thế lực phong kiến bản xứ làm tay sai; về kinh tế, vơ vét tài nguyên, bóc lột nhân công rẻ mạt, kìm hãm công nghiệp nặng khiến kinh tế thuộc địa lạc hậu, lệ thuộc; về văn hóa - xã hội, thi hành chính sách nô dịch và ngu dân.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Hồ Chí Minh, Tuyên ngôn Độc lập (Hồ Chí Minh, Toàn tập, tập 4, NXB Chính trị quốc gia Sự thật, Hà Nội, 2011, tr. 1–2)",
+            "verbatim_quote": "Chúng lập ba chế độ khác nhau ở Trung, Nam, Bắc để ngăn cản việc thống nhất nước nhà của ta, để ngăn cản dân tộc ta đoàn kết. … Chúng ràng buộc dư luận, thi hành chính sách ngu dân... Về kinh tế, chúng bóc lột dân ta đến tận xương tủy, khiến cho dân ta nghèo nàn, thiếu thốn, nước ta xơ xác, tiêu điều.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "56496d2164ab18a2b7f1ba111de4cbc64eb64b03dbb3aa422927cfd77827daa6",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "vơ vét tài nguyên thiên nhiên.",
+          "đưa quân đội trực tiếp cai trị.",
+          "tập trung phát triển công nghiệp nặng.",
+          "truyền bá và áp đặt Thiên chúa giáo"
+        ]
+      },
+      {
+        "question_id": "ex_6ea6038955_q0011",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 11,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Công cuộc cải cách toàn diện ở nước Xiêm cuối thế kỉ XIX chủ yếu được tiến hành dưới thời trị vì của vua",
+        "stem": "Công cuộc cải cách toàn diện ở nước Xiêm cuối thế kỉ XIX chủ yếu được tiến hành dưới thời trị vì của vua",
+        "options": [
+          "Rama V.",
+          "Nô -rô - đôm.",
+          "Minh Trị .",
+          "Quang Tự."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Rama V."
+          },
+          {
+            "key": "B",
+            "text": "Nô -rô - đôm."
+          },
+          {
+            "key": "C",
+            "text": "Minh Trị ."
+          },
+          {
+            "key": "D",
+            "text": "Quang Tự."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Ở Vương quốc Xiêm (Thái Lan), tiếp nối chính sách mở cửa của vua cha Ra-ma IV (Mong-kút, trị vì 1851 - 1868), vua Chu-la-long-con tức Ra-ma V (trị vì 1868 - 1910) đã tiến hành công cuộc cải cách toàn diện, sâu rộng trên tất cả các lĩnh vực chính trị - hành chính, kinh tế, tài chính, xã hội, quân sự, giáo dục và ngoại giao vào cuối thế kỉ XIX - đầu thế kỉ XX, đưa đất nước phát triển theo hướng hiện đại. Đáp án đúng là A.",
+        "explanation_general": "Ở Vương quốc Xiêm (Thái Lan), tiếp nối chính sách mở cửa của vua cha Ra-ma IV (Mong-kút, trị vì 1851 - 1868), vua Chu-la-long-con tức Ra-ma V (trị vì 1868 - 1910) đã tiến hành công cuộc cải cách toàn diện, sâu rộng trên tất cả các lĩnh vực chính trị - hành chính, kinh tế, tài chính, xã hội, quân sự, giáo dục và ngoại giao vào cuối thế kỉ XIX - đầu thế kỉ XX, đưa đất nước phát triển theo hướng hiện đại. Đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Vua Ra-ma V (Chu-la-long-con) là người trực tiếp thực hiện công cuộc cải cách toàn diện ở Xiêm cuối thế kỉ XIX.",
+          "B": "Sai. Nô-rô-đôm là quốc vương của Vương quốc Cam-pu-chia, không phải vua nước Xiêm.",
+          "C": "Sai. Minh Trị là Thiên hoàng tiến hành cuộc Duy tân Minh Trị (1868) ở Nhật Bản.",
+          "D": "Sai. Quang Tự là hoàng đế nhà Thanh ủng hộ cuộc Bách nhật Duy tân (1898) ở Trung Quốc."
+        },
+        "visual_summary_md": "`Vua Ra-ma IV (mở cửa)` -> `Vua Ra-ma V / Chu-la-long-con (1868-1910)` -> `Cải cách toàn diện ở Xiêm theo hướng hiện đại`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 5: Công cuộc cải cách ở Xiêm",
+            "verbatim_quote": "Trước sự đe dọa xâm lược của thực dân phương Tây (Anh, Pháp), từ nửa sau thế kỉ XIX, vua Ra-ma IV và đặc biệt là vua Chu-la-long-con (Ra-ma V) đã tiến hành cải cách toàn diện về chính trị, kinh tế, xã hội, quân sự, giáo dục theo mô hình phương Tây kết hợp ngoại giao mềm dẻo, giúp Xiêm phát triển theo hướng tư bản chủ nghĩa và giữ được nền độc lập tương đối.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "0042e9b7b7f602d23e14277c4975f43f7e95f322f81d632e16cb9f6f1abe4b08",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Rama V.",
+          "Nô -rô - đôm.",
+          "Minh Trị .",
+          "Quang Tự."
+        ]
+      },
+      {
+        "question_id": "ex_6ea6038955_q0021",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 21,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây phản ánh đúng ý nghĩa công cuộc cải cách ở Xiêm cuối thế kỉ XIX?",
+        "stem": "Nội dung nào sau đây phản ánh đúng ý nghĩa công cuộc cải cách ở Xiêm cuối thế kỉ XIX?",
+        "options": [
+          "Thúc đẩy nền kinh tế tư bản chủ nghĩa ở Xiêm phát triển mạnh",
+          "Giúp Xiêm trở thành đế quốc hùng mạnh duy nhất ở châu Á.",
+          "Lật đổ hoàn toàn chế độ phong kiến, thiết lập chế độ Cộng hòa",
+          "Giúp Xiêm trở thành một trong ba trung tâm kinh tế của thế giới."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Thúc đẩy nền kinh tế tư bản chủ nghĩa ở Xiêm phát triển mạnh"
+          },
+          {
+            "key": "B",
+            "text": "Giúp Xiêm trở thành đế quốc hùng mạnh duy nhất ở châu Á."
+          },
+          {
+            "key": "C",
+            "text": "Lật đổ hoàn toàn chế độ phong kiến, thiết lập chế độ Cộng hòa"
+          },
+          {
+            "key": "D",
+            "text": "Giúp Xiêm trở thành một trong ba trung tâm kinh tế của thế giới."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Công cuộc cải cách toàn diện của vua Ra-ma V cuối thế kỉ XIX - đầu thế kỉ XX mang ý nghĩa lịch sử to lớn đối với Vương quốc Xiêm: xóa bỏ nhiều rào cản phong kiến lỗi thời (như chế độ lao dịch, nô lệ vì nợ), mở đường và thúc đẩy nền kinh tế tư bản chủ nghĩa ở Xiêm phát triển mạnh mẽ, đưa đất nước tiến lên theo hướng hiện đại, đồng thời tạo thực lực bên trong kết hợp với ngoại giao mềm dẻo để bảo vệ vững chắc nền độc lập tương đối của quốc gia. Đáp án đúng là A.",
+        "explanation_general": "Công cuộc cải cách toàn diện của vua Ra-ma V cuối thế kỉ XIX - đầu thế kỉ XX mang ý nghĩa lịch sử to lớn đối với Vương quốc Xiêm: xóa bỏ nhiều rào cản phong kiến lỗi thời (như chế độ lao dịch, nô lệ vì nợ), mở đường và thúc đẩy nền kinh tế tư bản chủ nghĩa ở Xiêm phát triển mạnh mẽ, đưa đất nước tiến lên theo hướng hiện đại, đồng thời tạo thực lực bên trong kết hợp với ngoại giao mềm dẻo để bảo vệ vững chắc nền độc lập tương đối của quốc gia. Đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Cải cách đã giải phóng sức lao động, thu hút vốn đầu tư và thúc đẩy nền kinh tế tư bản chủ nghĩa ở Xiêm phát triển.",
+          "B": "Sai. Quốc gia châu Á duy nhất vươn lên trở thành nước đế quốc hùng mạnh cuối thế kỉ XIX - đầu thế kỉ XX là Nhật Bản, không phải Xiêm.",
+          "C": "Sai. Cải cách ở Xiêm là cải cách từ trên xuống do nhà vua tiến hành, vẫn duy trì chế độ quân chủ chứ không thiết lập chế độ Cộng hòa.",
+          "D": "Sai. Xiêm không hề trở thành một trong ba trung tâm kinh tế - tài chính của thế giới."
+        },
+        "visual_summary_md": "`Cải cách Xiêm cuối TK XIX` -> `Ý nghĩa đối nội: Thúc đẩy kinh tế TBCN phát triển` + `Ý nghĩa đối ngoại: Giữ được nền độc lập tương đối`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 5: Công cuộc cải cách ở Xiêm",
+            "verbatim_quote": "Trước sự đe dọa xâm lược của thực dân phương Tây (Anh, Pháp), từ nửa sau thế kỉ XIX, vua Ra-ma IV và đặc biệt là vua Chu-la-long-con (Ra-ma V) đã tiến hành cải cách toàn diện về chính trị, kinh tế, xã hội, quân sự, giáo dục theo mô hình phương Tây kết hợp ngoại giao mềm dẻo, giúp Xiêm phát triển theo hướng tư bản chủ nghĩa và giữ được nền độc lập tương đối.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "0376f35df87bbcbc3eadfb38da2703e968564952d71732404a9eb4a978598347",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Thúc đẩy nền kinh tế tư bản chủ nghĩa ở Xiêm phát triển mạnh",
+          "Giúp Xiêm trở thành đế quốc hùng mạnh duy nhất ở châu Á.",
+          "Lật đổ hoàn toàn chế độ phong kiến, thiết lập chế độ Cộng hòa",
+          "Giúp Xiêm trở thành một trong ba trung tâm kinh tế của thế giới."
+        ]
+      },
+      {
+        "question_id": "ex_6ea6038955_q0005",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 5,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Cuối thế kỉ XIX, Việt Nam, Lào, Campuchia đã trở thành thuộc địa của thực dân",
+        "stem": "Cuối thế kỉ XIX, Việt Nam, Lào, Campuchia đã trở thành thuộc địa của thực dân",
+        "options": [
+          "Anh",
+          "Pháp",
+          "Tây Ban Nha",
+          "Bồ Đào Nha"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Anh"
+          },
+          {
+            "key": "B",
+            "text": "Pháp"
+          },
+          {
+            "key": "C",
+            "text": "Tây Ban Nha"
+          },
+          {
+            "key": "D",
+            "text": "Bồ Đào Nha"
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Mở đầu bằng cuộc tấn công bán đảo Sơn Trà - Đà Nẵng (tháng 9-1858), thực dân Pháp từng bước mở rộng chiến tranh xâm lược trên toàn bán đảo Đông Dương. Đến cuối thế kỉ XIX (Hiệp ước Pa-tơ-nốt năm 1884 ở Việt Nam, Hiệp ước bảo hộ Cam-pu-chia 1863-1884 và Hiệp ước Pháp - Xiêm năm 1893 đối với Lào), ba nước Việt Nam, Lào và Cam-pu-chia đều trở thành thuộc địa của thực dân Pháp, bị gộp chung vào Liên bang Đông Dương thuộc Pháp. Đáp án đúng là B.",
+        "explanation_general": "Mở đầu bằng cuộc tấn công bán đảo Sơn Trà - Đà Nẵng (tháng 9-1858), thực dân Pháp từng bước mở rộng chiến tranh xâm lược trên toàn bán đảo Đông Dương. Đến cuối thế kỉ XIX (Hiệp ước Pa-tơ-nốt năm 1884 ở Việt Nam, Hiệp ước bảo hộ Cam-pu-chia 1863-1884 và Hiệp ước Pháp - Xiêm năm 1893 đối với Lào), ba nước Việt Nam, Lào và Cam-pu-chia đều trở thành thuộc địa của thực dân Pháp, bị gộp chung vào Liên bang Đông Dương thuộc Pháp. Đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Thực dân Anh xâm lược Miến Điện, Mã Lai, Xin-ga-po và Bru-nây.",
+          "B": "Đúng. Cuối thế kỉ XIX, ba nước Đông Dương gồm Việt Nam, Lào, Cam-pu-chia trở thành thuộc địa của thực dân Pháp.",
+          "C": "Sai. Thực dân Tây Ban Nha thống trị Phi-líp-pin (và có liên quân với Pháp giai đoạn đầu tại Đà Nẵng nhưng rút sớm năm 1862, không chiếm Đông Dương làm thuộc địa).",
+          "D": "Sai. Bồ Đào Nha chiếm Ma-lắc-ca (năm 1511) và Đông Ti-mo, không thống trị ba nước Đông Dương."
+        },
+        "visual_summary_md": "`Pháp nổ súng ở Đà Nẵng (9-1858)` -> `Mở rộng đánh chiếm Việt Nam, Cam-pu-chia, Lào` -> `Thiết lập Liên bang Đông Dương thuộc Pháp (cuối TK XIX)`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+            "verbatim_quote": "Sau các cuộc phát kiến địa lí, từ thế kỉ XVI, các nước tư bản phương Tây bắt đầu xâm nhập vào Đông Nam Á thông qua hoạt động buôn bán và truyền giáo, từng bước tiến hành xâm lược thuộc địa trong bối cảnh chế độ phong kiến ở các nước Đông Nam Á suy thoái, khủng hoảng.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "c8faa5b06a1798ab5a6e14293778302cdaab5f0bb782a6877a5ffa2ce9ac529d",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Anh",
+          "Pháp",
+          "Tây Ban Nha",
+          "Bồ Đào Nha"
+        ]
+      },
+      {
+        "question_id": "ex_6ea6038955_q0012",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 12,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây phản ánh đúng bổi cảnh lịch sử của vương quốc Xiêm cuối thế kỉ XIX?",
+        "stem": "Nội dung nào sau đây phản ánh đúng bổi cảnh lịch sử của vương quốc Xiêm cuối thế kỉ XIX?",
+        "options": [
+          "Đất nước phát triển mạnh theo con đường tư bản chủ nghĩa.",
+          "Đứng trước sự đe dọa xâm lược của thực dân phương Tây.",
+          "Chế độ phong kiến bước vào thời kì phát triển thịnh đạt.",
+          "Các cuộc khởi nghĩa của nông dân diễn ra liên tiếp."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Đất nước phát triển mạnh theo con đường tư bản chủ nghĩa."
+          },
+          {
+            "key": "B",
+            "text": "Đứng trước sự đe dọa xâm lược của thực dân phương Tây."
+          },
+          {
+            "key": "C",
+            "text": "Chế độ phong kiến bước vào thời kì phát triển thịnh đạt."
+          },
+          {
+            "key": "D",
+            "text": "Các cuộc khởi nghĩa của nông dân diễn ra liên tiếp."
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Vào nửa sau và cuối thế kỉ XIX, chủ nghĩa thực dân phương Tây mở rộng xâm lược các quốc gia Đông Nam Á lục địa: thực dân Anh thôn tính Miến Điện ở phía tây và Mã Lai ở phía nam, trong khi thực dân Pháp đánh chiếm ba nước Đông Dương (Việt Nam, Cam-pu-chia, Lào) ở phía đông. Nằm kẹp giữa hai thế lực đế quốc hùng mạnh Anh và Pháp, Vương quốc Xiêm đứng trước nguy cơ bị xâm lược và mất độc lập nghiêm trọng. Đáp án đúng là B.",
+        "explanation_general": "Vào nửa sau và cuối thế kỉ XIX, chủ nghĩa thực dân phương Tây mở rộng xâm lược các quốc gia Đông Nam Á lục địa: thực dân Anh thôn tính Miến Điện ở phía tây và Mã Lai ở phía nam, trong khi thực dân Pháp đánh chiếm ba nước Đông Dương (Việt Nam, Cam-pu-chia, Lào) ở phía đông. Nằm kẹp giữa hai thế lực đế quốc hùng mạnh Anh và Pháp, Vương quốc Xiêm đứng trước nguy cơ bị xâm lược và mất độc lập nghiêm trọng. Đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Trước khi cải cách, nền kinh tế Xiêm vẫn là nông nghiệp phong kiến lạc hậu; kinh tế tư bản chủ nghĩa chỉ từng bước hình thành nhờ kết quả của cuộc cải cách.",
+          "B": "Đúng. Cuối thế kỉ XIX, Vương quốc Xiêm đứng trước sự đe dọa xâm lược trực tiếp của thực dân phương Tây (Anh và Pháp).",
+          "C": "Sai. Chế độ phong kiến ở Xiêm lúc này đã bộc lộ sự lạc hậu, trì trệ trước sức ép của tư bản phương Tây chứ không phải thời kì thịnh đạt.",
+          "D": "Sai. Bối cảnh bao trùm đặt ra yêu cầu sống còn cho triều đình Xiêm cuối thế kỉ XIX là mối đe dọa ngoại xâm từ thực dân Anh - Pháp."
+        },
+        "visual_summary_md": "`Phía Tây: Thực dân Anh chiếm Miến Điện` + `Phía Đông: Thực dân Pháp chiếm Đông Dương` -> `Vương quốc Xiêm bị đe dọa xâm lược trực tiếp`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 5: Công cuộc cải cách ở Xiêm",
+            "verbatim_quote": "Trước sự đe dọa xâm lược của thực dân phương Tây (Anh, Pháp), từ nửa sau thế kỉ XIX, vua Ra-ma IV và đặc biệt là vua Chu-la-long-con (Ra-ma V) đã tiến hành cải cách toàn diện về chính trị, kinh tế, xã hội, quân sự, giáo dục theo mô hình phương Tây kết hợp ngoại giao mềm dẻo, giúp Xiêm phát triển theo hướng tư bản chủ nghĩa và giữ được nền độc lập tương đối.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "3279cfcbc2eece63038fc3dbbc27697811bbd97e1150116841a42a9407dc0a26",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Đất nước phát triển mạnh theo con đường tư bản chủ nghĩa.",
+          "Đứng trước sự đe dọa xâm lược của thực dân phương Tây.",
+          "Chế độ phong kiến bước vào thời kì phát triển thịnh đạt.",
+          "Các cuộc khởi nghĩa của nông dân diễn ra liên tiếp."
+        ]
+      },
+      {
+        "question_id": "ex_6ea6038955_q0014",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 14,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Trong công cuộc cải cách cuối thế kỉ XIX, chính phủ Xiêm đã thực hiện chính sách nào sau đây về mặt kinh tế?",
+        "stem": "Trong công cuộc cải cách cuối thế kỉ XIX, chính phủ Xiêm đã thực hiện chính sách nào sau đây về mặt kinh tế?",
+        "options": [
+          "Khuyến khích đầu tư vào các ngành công nghiệp, giao thông",
+          "Công bố chương trình giáo dục quốc gia đầu tiên ở Xiêm",
+          "Cắt nhượng một số vùng lãnh thổ thuộc ảnh hưởng của Xiêm.",
+          "Xây dựng mô hình nhà nước thống nhất, tập trung, hiện đại"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Khuyến khích đầu tư vào các ngành công nghiệp, giao thông"
+          },
+          {
+            "key": "B",
+            "text": "Công bố chương trình giáo dục quốc gia đầu tiên ở Xiêm"
+          },
+          {
+            "key": "C",
+            "text": "Cắt nhượng một số vùng lãnh thổ thuộc ảnh hưởng của Xiêm."
+          },
+          {
+            "key": "D",
+            "text": "Xây dựng mô hình nhà nước thống nhất, tập trung, hiện đại"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Về mặt kinh tế trong công cuộc cải cách cuối thế kỉ XIX, chính phủ Xiêm dưới thời vua Ra-ma V đã thực hiện nhiều biện pháp thúc đẩy sản xuất theo hướng tư bản chủ nghĩa: giảm nhẹ thuế ruộng và xóa bỏ chế độ lao dịch để khuyến khích nông nghiệp xuất khẩu lúa gạo, đồng thời sử dụng cố vấn nước ngoài, khuyến khích tư nhân bỏ vốn đầu tư vào các ngành công thương nghiệp, khai mỏ, ngân hàng và xây dựng mạng lưới giao thông vận tải (đường sắt, kênh đào, bưu điện). Đáp án đúng là A.",
+        "explanation_general": "Về mặt kinh tế trong công cuộc cải cách cuối thế kỉ XIX, chính phủ Xiêm dưới thời vua Ra-ma V đã thực hiện nhiều biện pháp thúc đẩy sản xuất theo hướng tư bản chủ nghĩa: giảm nhẹ thuế ruộng và xóa bỏ chế độ lao dịch để khuyến khích nông nghiệp xuất khẩu lúa gạo, đồng thời sử dụng cố vấn nước ngoài, khuyến khích tư nhân bỏ vốn đầu tư vào các ngành công thương nghiệp, khai mỏ, ngân hàng và xây dựng mạng lưới giao thông vận tải (đường sắt, kênh đào, bưu điện). Đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Khuyến khích đầu tư vào các ngành công nghiệp, thương mại, giao thông vận tải là chính sách cải cách trọng tâm về kinh tế của chính phủ Xiêm.",
+          "B": "Sai. Công bố chương trình giáo dục quốc gia thuộc về lĩnh vực cải cách văn hóa - giáo dục.",
+          "C": "Sai. Cắt nhượng một số vùng lãnh thổ phụ thuộc cho Anh, Pháp để giữ chủ quyền trung tâm là hoạt động trên lĩnh vực đối ngoại.",
+          "D": "Sai. Xây dựng mô hình nhà nước thống nhất, tập trung theo hướng hiện đại thuộc về lĩnh vực chính trị - hành chính."
+        },
+        "visual_summary_md": "`Cải cách kinh tế ở Xiêm` -> `Giảm thuế nông nghiệp + Khuyến khích đầu tư công nghiệp, giao thông, ngân hàng` -> `Thúc đẩy kinh tế TBCN phát triển`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 5: Công cuộc cải cách ở Xiêm",
+            "verbatim_quote": "Trước sự đe dọa xâm lược của thực dân phương Tây (Anh, Pháp), từ nửa sau thế kỉ XIX, vua Ra-ma IV và đặc biệt là vua Chu-la-long-con (Ra-ma V) đã tiến hành cải cách toàn diện về chính trị, kinh tế, xã hội, quân sự, giáo dục theo mô hình phương Tây kết hợp ngoại giao mềm dẻo, giúp Xiêm phát triển theo hướng tư bản chủ nghĩa và giữ được nền độc lập tương đối.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "687c6df6f89d8e9b3dd73035072a703038d2d40c4ad0dfd279c22613f2aff2f2",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Khuyến khích đầu tư vào các ngành công nghiệp, giao thông",
+          "Công bố chương trình giáo dục quốc gia đầu tiên ở Xiêm",
+          "Cắt nhượng một số vùng lãnh thổ thuộc ảnh hưởng của Xiêm.",
+          "Xây dựng mô hình nhà nước thống nhất, tập trung, hiện đại"
+        ]
+      },
+      {
+        "question_id": "ex_6ea6038955_q0030",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 30,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Trong chính sách cai trị về văn hóa - giáo dục ở Đông Nam Á từ cuối thế kỉ XIX, thực dân phương Tây đã",
+        "stem": "Trong chính sách cai trị về văn hóa - giáo dục ở Đông Nam Á từ cuối thế kỉ XIX, thực dân phương Tây đã",
+        "options": [
+          "kìm hãm người dân thuộc địa trong tình trạng lạc hậu.",
+          "phát triển kinh tế ở những nơi có điều kiện phù hợp.",
+          "chú trọng xây dựng hệ thống đường giao thông.",
+          "xây dựng nhiều trường đại học có quy mô lớn"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "kìm hãm người dân thuộc địa trong tình trạng lạc hậu."
+          },
+          {
+            "key": "B",
+            "text": "phát triển kinh tế ở những nơi có điều kiện phù hợp."
+          },
+          {
+            "key": "C",
+            "text": "chú trọng xây dựng hệ thống đường giao thông."
+          },
+          {
+            "key": "D",
+            "text": "xây dựng nhiều trường đại học có quy mô lớn"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Từ cuối thế kỉ XIX, trong chính sách cai trị về văn hóa - giáo dục tại Đông Nam Á, thực dân phương Tây chủ trương thực hiện chính sách 'ngu dân', hạn chế tối đa việc mở trường học, xuyên tạc lịch sử - văn hóa dân tộc, đồng thời dung túng các hủ tục mê tín dị đoan và tệ nạn xã hội (rượu cồn, thuốc phiện). Mục đích sâu xa là kìm hãm người dân thuộc địa trong tình trạng mù chữ, lạc hậu để dễ bề áp bức, cai trị lâu dài. Đáp án đúng là A.",
+        "explanation_general": "Từ cuối thế kỉ XIX, trong chính sách cai trị về văn hóa - giáo dục tại Đông Nam Á, thực dân phương Tây chủ trương thực hiện chính sách 'ngu dân', hạn chế tối đa việc mở trường học, xuyên tạc lịch sử - văn hóa dân tộc, đồng thời dung túng các hủ tục mê tín dị đoan và tệ nạn xã hội (rượu cồn, thuốc phiện). Mục đích sâu xa là kìm hãm người dân thuộc địa trong tình trạng mù chữ, lạc hậu để dễ bề áp bức, cai trị lâu dài. Đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Thông qua chính sách ngu dân và nô dịch văn hóa, thực dân đã kìm hãm người dân thuộc địa trong tình trạng lạc hậu.",
+          "B": "Sai. Nội dung này đề cập đến lĩnh vực kinh tế, không phải chính sách văn hóa - giáo dục.",
+          "C": "Sai. Xây dựng hệ thống đường giao thông thuộc lĩnh vực kinh tế - hạ tầng phục vụ khai thác thuộc địa và quân sự.",
+          "D": "Sai. Thực dân rất hạn chế giáo dục đại học ở thuộc địa, chỉ mở nhỏ giọt vài cơ sở đào tạo nhân viên hành chính, tay sai phục vụ chế độ thực dân."
+        },
+        "visual_summary_md": "`Chính sách văn hóa - giáo dục thực dân` -> `Hạn chế giáo dục + Duy trì hủ tục + Nô dịch tư tưởng` -> `Kìm hãm người dân thuộc địa lạc hậu`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 11, Bộ Kết nối tri thức với cuộc sống, tr. 33",
+            "verbatim_quote": "Hầu hết người dân thuộc địa các nước Đông Nam Á đều mù chữ. Ở Mã Lai, năm 1931 chỉ có 8,5% dân số biết chữ; ở Việt Nam, năm 1926 chỉ có khoảng 6% trẻ em ở độ tuổi đi học được tới trường, hơn 90% dân số không biết chữ.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 5: Chính sách cai trị của thực dân phương Tây ở Đông Nam Á",
+            "verbatim_quote": "Chính sách cai trị của thực dân phương Tây ở Đông Nam Á: Về chính trị, thực hiện chính sách 'chia để trị', duy trì thế lực phong kiến bản xứ làm tay sai; về kinh tế, vơ vét tài nguyên, bóc lột nhân công rẻ mạt, kìm hãm công nghiệp nặng khiến kinh tế thuộc địa lạc hậu, lệ thuộc; về văn hóa - xã hội, thi hành chính sách nô dịch và ngu dân.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "a9cf6c7fa1d6f28b24b46497ca966a784c71b42e001097ccc32006377b8ddfe9",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "kìm hãm người dân thuộc địa trong tình trạng lạc hậu.",
+          "phát triển kinh tế ở những nơi có điều kiện phù hợp.",
+          "chú trọng xây dựng hệ thống đường giao thông.",
+          "xây dựng nhiều trường đại học có quy mô lớn"
+        ]
+      },
+      {
+        "question_id": "ex_6ea6038955_q0031",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 31,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Vào giữa thế kỉ XIX, Vương quốc Xiêm đứng trước sự đe dọa xâm lược của",
+        "stem": "Vào giữa thế kỉ XIX, Vương quốc Xiêm đứng trước sự đe dọa xâm lược của",
+        "options": [
+          "thực dân phương Tây.",
+          "phong kiến Trung Quốc.",
+          "quân phiệt Nhật Bản.",
+          "đế quốc Mông Cổ."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "thực dân phương Tây."
+          },
+          {
+            "key": "B",
+            "text": "phong kiến Trung Quốc."
+          },
+          {
+            "key": "C",
+            "text": "quân phiệt Nhật Bản."
+          },
+          {
+            "key": "D",
+            "text": "đế quốc Mông Cổ."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Giữa thế kỉ XIX, làn sóng xâm lược thuộc địa của chủ nghĩa tư bản Âu - Mỹ lan rộng khắp khu vực Đông Nam Á lục địa (Anh đánh chiếm Miến Điện ở phía tây, Pháp nổ súng xâm lược Đông Dương ở phía đông). Do đó, Vương quốc Xiêm đứng trước sự đe dọa xâm lược trực tiếp từ các nước thực dân phương Tây. Đáp án đúng là A.",
+        "explanation_general": "Giữa thế kỉ XIX, làn sóng xâm lược thuộc địa của chủ nghĩa tư bản Âu - Mỹ lan rộng khắp khu vực Đông Nam Á lục địa (Anh đánh chiếm Miến Điện ở phía tây, Pháp nổ súng xâm lược Đông Dương ở phía đông). Do đó, Vương quốc Xiêm đứng trước sự đe dọa xâm lược trực tiếp từ các nước thực dân phương Tây. Đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Giữa thế kỉ XIX, Vương quốc Xiêm đứng trước nguy cơ bị thực dân phương Tây (Anh, Pháp) xâm lược.",
+          "B": "Sai. Nhà Thanh ở Trung Quốc giữa thế kỉ XIX cũng đang khủng hoảng và bị các nước đế quốc phương Tây xâu xé sau Chiến tranh Thuốc phiện (1840 - 1842).",
+          "C": "Sai. Giữa thế kỉ XIX, Nhật Bản dưới chế độ Mạc phủ Tô-cư-ga-oa cũng đang bị phương Tây ép mở cửa; chủ nghĩa quân phiệt Nhật chỉ xâm lược Đông Nam Á vào Chiến tranh thế giới thứ hai (1940 - 1945).",
+          "D": "Sai. Đế quốc Mông Cổ chỉ tồn tại và bành trướng vào thế kỉ XIII, không tồn tại ở thế kỉ XIX."
+        },
+        "visual_summary_md": "`Giữa thế kỉ XIX` -> `Anh xâm lược Miến Điện + Pháp xâm lược Đông Dương` -> `Xiêm đứng trước sự đe dọa của thực dân phương Tây`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 5: Công cuộc cải cách ở Xiêm",
+            "verbatim_quote": "Trước sự đe dọa xâm lược của thực dân phương Tây (Anh, Pháp), từ nửa sau thế kỉ XIX, vua Ra-ma IV và đặc biệt là vua Chu-la-long-con (Ra-ma V) đã tiến hành cải cách toàn diện về chính trị, kinh tế, xã hội, quân sự, giáo dục theo mô hình phương Tây kết hợp ngoại giao mềm dẻo, giúp Xiêm phát triển theo hướng tư bản chủ nghĩa và giữ được nền độc lập tương đối.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "b890534d32a125338703fa6b50ef0436688cf6f5cdcde37d3dc871e351fe111b",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "thực dân phương Tây.",
+          "phong kiến Trung Quốc.",
+          "quân phiệt Nhật Bản.",
+          "đế quốc Mông Cổ."
+        ]
+      },
+      {
+        "question_id": "ex_6ea6038955_q0006",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 6,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Đầu thế kỉ XX, hầu hết các nước trong khu vực Đông Nam Á đều trở thành",
+        "stem": "Đầu thế kỉ XX, hầu hết các nước trong khu vực Đông Nam Á đều trở thành",
+        "options": [
+          "các nước dân chủ cộng hòa độc lập",
+          "thuộc địa của thực dân phương Tây.",
+          "trung tâm hàng hải lớn trên thế giới.",
+          "các quốc gia phong kiến độc lập, tự chủ"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "các nước dân chủ cộng hòa độc lập"
+          },
+          {
+            "key": "B",
+            "text": "thuộc địa của thực dân phương Tây."
+          },
+          {
+            "key": "C",
+            "text": "trung tâm hàng hải lớn trên thế giới."
+          },
+          {
+            "key": "D",
+            "text": "các quốc gia phong kiến độc lập, tự chủ"
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Trải qua quá trình xâm lược từ thế kỉ XVI đến cuối thế kỉ XIX - đầu thế kỉ XX, các cường quốc thực dân Âu - Mỹ (Anh, Pháp, Hà Lan, Tây Ban Nha/Mỹ, Bồ Đào Nha) đã hoàn thành việc phân chia phạm vi thống trị tại Đông Nam Á. Đến đầu thế kỉ XX, ngoại trừ Vương quốc Xiêm (Thái Lan) giữ được nền độc lập tương đối nhờ cải cách và ngoại giao khôn khéo, hầu hết các quốc gia còn lại trong khu vực đều trở thành thuộc địa của thực dân phương Tây. Đáp án đúng là B.",
+        "explanation_general": "Trải qua quá trình xâm lược từ thế kỉ XVI đến cuối thế kỉ XIX - đầu thế kỉ XX, các cường quốc thực dân Âu - Mỹ (Anh, Pháp, Hà Lan, Tây Ban Nha/Mỹ, Bồ Đào Nha) đã hoàn thành việc phân chia phạm vi thống trị tại Đông Nam Á. Đến đầu thế kỉ XX, ngoại trừ Vương quốc Xiêm (Thái Lan) giữ được nền độc lập tương đối nhờ cải cách và ngoại giao khôn khéo, hầu hết các quốc gia còn lại trong khu vực đều trở thành thuộc địa của thực dân phương Tây. Đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Phải đến từ năm 1945 trở đi các quốc gia Đông Nam Á mới lần lượt giành lại độc lập dân tộc.",
+          "B": "Đúng. Đầu thế kỉ XX, hầu hết các nước Đông Nam Á (trừ Xiêm) đều rơi vào thân phận thuộc địa của thực dân phương Tây.",
+          "C": "Sai. Các nước Đông Nam Á bị biến thành thị trường tiêu thụ và nơi cung cấp nguyên liệu phụ thuộc chính quốc chứ không phải các trung tâm hàng hải độc lập chi phối thế giới.",
+          "D": "Sai. Các vương triều phong kiến độc lập tự chủ đã sụp đổ hoặc biến thành tay sai phụ thuộc vào chính quyền thực dân."
+        },
+        "visual_summary_md": "`Thế kỉ XVI - đầu thế kỉ XX` -> `Thực dân phương Tây hoàn tất xâm lược` -> `Hầu hết Đông Nam Á trở thành thuộc địa (trừ Xiêm giữ độc lập tương đối)`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+            "verbatim_quote": "Sau các cuộc phát kiến địa lí, từ thế kỉ XVI, các nước tư bản phương Tây bắt đầu xâm nhập vào Đông Nam Á thông qua hoạt động buôn bán và truyền giáo, từng bước tiến hành xâm lược thuộc địa trong bối cảnh chế độ phong kiến ở các nước Đông Nam Á suy thoái, khủng hoảng.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 11, Bộ Kết nối tri thức với cuộc sống, tr. 29",
+            "verbatim_quote": "Đây là một trong số những con tàu thuộc hạm thuyền hùng mạnh của thực dân Bồ Đào Nha tấn công xâm lược Vương quốc Ma-lắc-ca, cũng là một thương cảng sầm uất ở Đông Nam Á vào năm 1511. Sự kiện này đã mở đầu cho quá trình xâm lược và thống trị kéo dài nhiều thế kỉ của thực dân phương Tây ở Đông Nam Á.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "3bcfc0fe68e92e198901b55134f9b9481887ae333c5371242263fee790e2e844",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "các nước dân chủ cộng hòa độc lập",
+          "thuộc địa của thực dân phương Tây.",
+          "trung tâm hàng hải lớn trên thế giới.",
+          "các quốc gia phong kiến độc lập, tự chủ"
+        ]
+      },
+      {
+        "question_id": "ex_6ea6038955_q0027",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 27,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Sau cuộc chiến tranh Mỹ - Tây Ban Nha (1898), Phi-lip-pin trở thành thuộc địa của",
+        "stem": "Sau cuộc chiến tranh Mỹ - Tây Ban Nha (1898), Phi-lip-pin trở thành thuộc địa của",
+        "options": [
+          "Mỹ.",
+          "Tây Ban Nha.",
+          "Bồ Đào Nha.",
+          "Pháp."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Mỹ."
+          },
+          {
+            "key": "B",
+            "text": "Tây Ban Nha."
+          },
+          {
+            "key": "C",
+            "text": "Bồ Đào Nha."
+          },
+          {
+            "key": "D",
+            "text": "Pháp."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Cuối thế kỉ XIX, đế quốc Mỹ đẩy mạnh bành trướng sang khu vực châu Á - Thái Bình Dương và phát động cuộc chiến tranh Mỹ - Tây Ban Nha (năm 1898). Sau khi đánh bại Tây Ban Nha, theo Hiệp ước Pa-ri (1898), Tây Ban Nha buộc phải nhượng quyền kiểm soát Phi-líp-pin cho Mỹ. Tiếp đó, Mỹ tiến hành chiến tranh đàn áp phong trào đấu tranh giành độc lập của nhân dân Phi-líp-pin (1899 - 1902) và biến quần đảo này thành thuộc địa của Mỹ đến năm 1946. Đáp án đúng là A.",
+        "explanation_general": "Cuối thế kỉ XIX, đế quốc Mỹ đẩy mạnh bành trướng sang khu vực châu Á - Thái Bình Dương và phát động cuộc chiến tranh Mỹ - Tây Ban Nha (năm 1898). Sau khi đánh bại Tây Ban Nha, theo Hiệp ước Pa-ri (1898), Tây Ban Nha buộc phải nhượng quyền kiểm soát Phi-líp-pin cho Mỹ. Tiếp đó, Mỹ tiến hành chiến tranh đàn áp phong trào đấu tranh giành độc lập của nhân dân Phi-líp-pin (1899 - 1902) và biến quần đảo này thành thuộc địa của Mỹ đến năm 1946. Đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Sau chiến tranh Mỹ - Tây Ban Nha năm 1898, Phi-líp-pin chuyển từ tay Tây Ban Nha sang trở thành thuộc địa của Mỹ.",
+          "B": "Sai. Tây Ban Nha là nước thất bại trong cuộc chiến năm 1898 nên chấm dứt hơn 3 thế kỉ thống trị tại Phi-líp-pin.",
+          "C": "Sai. Bồ Đào Nha không tham gia cuộc chiến này và chỉ còn giữ thuộc địa nhỏ là Đông Ti-mo ở Đông Nam Á.",
+          "D": "Sai. Thực dân Pháp cai trị khu vực ba nước Đông Dương, không chiếm đóng Phi-líp-pin."
+        },
+        "visual_summary_md": "`Phi-líp-pin thuộc Tây Ban Nha (giữa TK XVI)` -> `Chiến tranh Mỹ - Tây Ban Nha (1898)` -> `Trở thành thuộc địa của Mỹ`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+            "verbatim_quote": "Sau các cuộc phát kiến địa lí, từ thế kỉ XVI, các nước tư bản phương Tây bắt đầu xâm nhập vào Đông Nam Á thông qua hoạt động buôn bán và truyền giáo, từng bước tiến hành xâm lược thuộc địa trong bối cảnh chế độ phong kiến ở các nước Đông Nam Á suy thoái, khủng hoảng.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "57d3a6705f5d65afe11412bc86d1d4e65a311983b1e72cd4c4cbbce40eb20339",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Mỹ.",
+          "Tây Ban Nha.",
+          "Bồ Đào Nha.",
+          "Pháp."
+        ]
+      },
+      {
+        "question_id": "ex_6ea6038955_q0020",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 20,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Những cải cách của triều đình Xiêm cuối thế kỉ XIX được tiến hành theo mô hình của",
+        "stem": "Những cải cách của triều đình Xiêm cuối thế kỉ XIX được tiến hành theo mô hình của",
+        "options": [
+          "Nhật Bản.",
+          "Trung Quốc.",
+          "phương Tây.",
+          "Ấn Độ."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Nhật Bản."
+          },
+          {
+            "key": "B",
+            "text": "Trung Quốc."
+          },
+          {
+            "key": "C",
+            "text": "phương Tây."
+          },
+          {
+            "key": "D",
+            "text": "Ấn Độ."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Cuối thế kỉ XIX, nhận thấy ưu thế vượt trội về kinh tế, khoa học - kĩ thuật và tổ chức nhà nước của các cường quốc Âu - Mỹ, triều đình Xiêm dưới thời vua Ra-ma V (Chu-la-long-con) đã tiến hành công cuộc cải cách toàn diện theo mô hình của các nước phương Tây (cử hoàng thân và thanh niên sang châu Âu học tập, thuê chuyên gia cố vấn phương Tây cải tổ tài chính, luật pháp, quân đội, hành chính và giáo dục). Đáp án đúng là C.",
+        "explanation_general": "Cuối thế kỉ XIX, nhận thấy ưu thế vượt trội về kinh tế, khoa học - kĩ thuật và tổ chức nhà nước của các cường quốc Âu - Mỹ, triều đình Xiêm dưới thời vua Ra-ma V (Chu-la-long-con) đã tiến hành công cuộc cải cách toàn diện theo mô hình của các nước phương Tây (cử hoàng thân và thanh niên sang châu Âu học tập, thuê chuyên gia cố vấn phương Tây cải tổ tài chính, luật pháp, quân đội, hành chính và giáo dục). Đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. Nhật Bản tiến hành Duy tân Minh Trị cùng thời kì (1868) cũng học tập phương Tây; Xiêm cải cách trực tiếp theo mô hình phương Tây.",
+          "B": "Sai. Trung Quốc cuối thế kỉ XIX dưới triều Thanh đang khủng hoảng nặng nề và trở thành nước nửa thuộc địa, không phải hình mẫu hiện đại hóa của Xiêm.",
+          "C": "Đúng. Những cải cách của triều đình Xiêm cuối thế kỉ XIX được tiến hành theo mô hình của phương Tây.",
+          "D": "Sai. Ấn Độ lúc này đã trở thành thuộc địa của thực dân Anh nên không phải mô hình nhà nước hiện đại để Xiêm học tập."
+        },
+        "visual_summary_md": "`Cải cách của vua Ra-ma V ở Xiêm (cuối TK XIX)` -> `Học tập mô hình phương Tây` -> `Hiện đại hóa hành chính, kinh tế, quân đội, giáo dục`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 5: Công cuộc cải cách ở Xiêm",
+            "verbatim_quote": "Trước sự đe dọa xâm lược của thực dân phương Tây (Anh, Pháp), từ nửa sau thế kỉ XIX, vua Ra-ma IV và đặc biệt là vua Chu-la-long-con (Ra-ma V) đã tiến hành cải cách toàn diện về chính trị, kinh tế, xã hội, quân sự, giáo dục theo mô hình phương Tây kết hợp ngoại giao mềm dẻo, giúp Xiêm phát triển theo hướng tư bản chủ nghĩa và giữ được nền độc lập tương đối.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "b5c5ebe8b4447fdd98f6b23ff1a7a1d93ffcdb8b94de38d62ea8125ae9528627",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Nhật Bản.",
+          "Trung Quốc.",
+          "phương Tây.",
+          "Ấn Độ."
+        ]
+      },
+      {
+        "question_id": "ex_6ea6038955_q0023",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 23,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "“Chúng lập ra ba chế độ khác nhau ở Trung, Nam, Bắc để ngăn cản việc thống nhất nước nhà của ta, để ngăn cản dân tộc ta đoàn kết”\n(Hồ Chí Minh toàn tập, tập 4, NXB Chính trị Quốc gia Sự thật, Hà Nội, 2011, trang 2,3)\nĐoạn tư liệu trên phản ánh chính sách cai trị của thực dân Pháp ở Việt Nam trên lĩnh vực nào?",
+        "stem": "“Chúng lập ra ba chế độ khác nhau ở Trung, Nam, Bắc để ngăn cản việc thống nhất nước nhà của ta, để ngăn cản dân tộc ta đoàn kết”\n(Hồ Chí Minh toàn tập, tập 4, NXB Chính trị Quốc gia Sự thật, Hà Nội, 2011, trang 2,3)\nĐoạn tư liệu trên phản ánh chính sách cai trị của thực dân Pháp ở Việt Nam trên lĩnh vực nào?",
+        "options": [
+          "Văn hóa",
+          "Tôn giáo",
+          "Kinh tế",
+          "Chính trị"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Văn hóa"
+          },
+          {
+            "key": "B",
+            "text": "Tôn giáo"
+          },
+          {
+            "key": "C",
+            "text": "Kinh tế"
+          },
+          {
+            "key": "D",
+            "text": "Chính trị"
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Đoạn tư liệu trích từ bản Tuyên ngôn Độc lập của Chủ tịch Hồ Chí Minh tố cáo tội ác của thực dân Pháp khi chia cắt đất nước Việt Nam thống nhất thành ba kì với ba chế độ cai trị khác nhau: Nam Kì là xứ thuộc địa, Bắc Kì là xứ nửa bảo hộ và Trung Kì là xứ bảo hộ. Mục đích của thủ đoạn này là ngăn cản sự thống nhất quốc gia và phá hoại khối đại đoàn kết dân tộc, phản ánh rõ nét chính sách cai trị 'chia để trị' của thực dân Pháp trên lĩnh vực chính trị. Đáp án đúng là D.",
+        "explanation_general": "Đoạn tư liệu trích từ bản Tuyên ngôn Độc lập của Chủ tịch Hồ Chí Minh tố cáo tội ác của thực dân Pháp khi chia cắt đất nước Việt Nam thống nhất thành ba kì với ba chế độ cai trị khác nhau: Nam Kì là xứ thuộc địa, Bắc Kì là xứ nửa bảo hộ và Trung Kì là xứ bảo hộ. Mục đích của thủ đoạn này là ngăn cản sự thống nhất quốc gia và phá hoại khối đại đoàn kết dân tộc, phản ánh rõ nét chính sách cai trị 'chia để trị' của thực dân Pháp trên lĩnh vực chính trị. Đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai. Chính sách văn hóa được Hồ Chí Minh nêu ở câu tiếp theo của Tuyên ngôn ('thi hành chính sách ngu dân'), không phải câu trích trong đề.",
+          "B": "Sai. Đoạn trích đề cập việc thiết lập ba chế độ hành chính - cai trị ở Bắc, Trung, Nam chứ không nói về chính sách tôn giáo.",
+          "C": "Sai. Lĩnh vực kinh tế gắn với hoạt động bóc lột thuế khóa, cướp ruộng đất, độc quyền thương mại và tài chính.",
+          "D": "Đúng. Lập ba chế độ cai trị khác nhau ở Trung, Nam, Bắc để chia rẽ dân tộc là chính sách 'chia để trị' trên lĩnh vực chính trị."
+        },
+        "visual_summary_md": "`Tư liệu: Lập 3 chế độ khác nhau ở Trung, Nam, Bắc` -> `Thủ đoạn 'chia để trị' ngăn cản thống nhất & đoàn kết` -> `Lĩnh vực: Chính trị`",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề bài — Hồ Chí Minh, Toàn tập, tập 4, NXB Chính trị quốc gia Sự thật, Hà Nội, 2011",
+            "verbatim_quote": "Chúng lập ra ba chế độ khác nhau ở Trung, Nam, Bắc để ngăn cản việc thống nhất nước nhà của ta, để ngăn cản dân tộc ta đoàn kết.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 5: Chính sách cai trị của thực dân phương Tây ở Đông Nam Á",
+            "verbatim_quote": "Chính sách cai trị của thực dân phương Tây ở Đông Nam Á: Về chính trị, thực hiện chính sách 'chia để trị', duy trì thế lực phong kiến bản xứ làm tay sai; về kinh tế, vơ vét tài nguyên, bóc lột nhân công rẻ mạt, kìm hãm công nghiệp nặng khiến kinh tế thuộc địa lạc hậu, lệ thuộc; về văn hóa - xã hội, thi hành chính sách nô dịch và ngu dân.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "10c1ff9677ec7ad62232620a74c63db6135e1052f2fd78debd6ab49e89ea4ae0",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Văn hóa",
+          "Tôn giáo",
+          "Kinh tế",
+          "Chính trị"
+        ]
+      },
+      {
+        "question_id": "ex_6ea6038955_q0025",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 25,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Một trong những cơ hội thuận lợi để các nước tư bản phương Tây tiến hành xâm lược các nước Đông Nam Á (thế kỉ XVI- XIX) là các quốc gia phong kiến ở đây",
+        "stem": "Một trong những cơ hội thuận lợi để các nước tư bản phương Tây tiến hành xâm lược các nước Đông Nam Á (thế kỉ XVI- XIX) là các quốc gia phong kiến ở đây",
+        "options": [
+          "giàu tài nguyên.",
+          "suy yếu, khủng hoảng.",
+          "có vị trí chiến lược.",
+          "vừa mới hình thành."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "giàu tài nguyên."
+          },
+          {
+            "key": "B",
+            "text": "suy yếu, khủng hoảng."
+          },
+          {
+            "key": "C",
+            "text": "có vị trí chiến lược."
+          },
+          {
+            "key": "D",
+            "text": "vừa mới hình thành."
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Cần phân biệt rõ giữa nguyên nhân thu hút thực dân (tài nguyên phong phú, vị trí chiến lược) với điều kiện nội tại tạo cơ hội thuận lợi để thực dân dễ dàng thôn tính. Từ thế kỉ XVI đến thế kỉ XIX, các quốc gia phong kiến ở Đông Nam Á lâm vào tình trạng suy yếu, khủng hoảng toàn diện về chính trị, kinh tế và xã hội, làm suy giảm nghiêm trọng tiềm lực quốc phòng và khối đoàn kết dân tộc. Chính sự suy yếu, khủng hoảng này đã tạo cơ hội thuận lợi cho tư bản phương Tây từng bước can thiệp và xâm lược thành công. Đáp án đúng là B.",
+        "explanation_general": "Cần phân biệt rõ giữa nguyên nhân thu hút thực dân (tài nguyên phong phú, vị trí chiến lược) với điều kiện nội tại tạo cơ hội thuận lợi để thực dân dễ dàng thôn tính. Từ thế kỉ XVI đến thế kỉ XIX, các quốc gia phong kiến ở Đông Nam Á lâm vào tình trạng suy yếu, khủng hoảng toàn diện về chính trị, kinh tế và xã hội, làm suy giảm nghiêm trọng tiềm lực quốc phòng và khối đoàn kết dân tộc. Chính sự suy yếu, khủng hoảng này đã tạo cơ hội thuận lợi cho tư bản phương Tây từng bước can thiệp và xâm lược thành công. Đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Giàu tài nguyên là nguyên nhân hấp dẫn lòng tham của tư bản phương Tây, không phải trạng thái suy yếu của chế độ phong kiến tạo cơ hội dễ thôn tính.",
+          "B": "Đúng. Sự suy yếu, khủng hoảng của các triều đại phong kiến Đông Nam Á tạo cơ hội thuận lợi cho thực dân phương Tây đánh chiếm.",
+          "C": "Sai. Vị trí địa - chiến lược ngã tư đường hàng hải là yếu tố tự nhiên thu hút phương Tây nhòm ngó, không phải biểu hiện nội tại của nhà nước phong kiến.",
+          "D": "Sai. Các quốc gia phong kiến Đông Nam Á đã hình thành và phát triển lâu đời trước thế kỉ XVI chứ không phải vừa mới hình thành."
+        },
+        "visual_summary_md": "| Nhóm yếu tố | Nội dung cụ thể |\n|---|---|\n| Sức hút đối với phương Tây | Tài nguyên hương liệu phong phú, vị trí chiến lược, thị trường đông dân |\n| **Cơ hội thuận lợi để xâm lược** | **Các quốc gia phong kiến Đông Nam Á suy yếu, khủng hoảng trầm trọng** |",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+            "verbatim_quote": "Sau các cuộc phát kiến địa lí, từ thế kỉ XVI, các nước tư bản phương Tây bắt đầu xâm nhập vào Đông Nam Á thông qua hoạt động buôn bán và truyền giáo, từng bước tiến hành xâm lược thuộc địa trong bối cảnh chế độ phong kiến ở các nước Đông Nam Á suy thoái, khủng hoảng.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "100f498df26eee3b5ff11f05c4b824b8d2375fac78858080a3e519f5e85c2a18",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "giàu tài nguyên.",
+          "suy yếu, khủng hoảng.",
+          "có vị trí chiến lược.",
+          "vừa mới hình thành."
+        ]
+      },
+      {
+        "question_id": "ex_6ea6038955_q0018",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 18,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Đâu không phải là thủ đoạn thực dân phương Tây thực hiện để xâm nhập vào khu vực Đông Nam Á từ thế kỉ XVI?",
+        "stem": "Đâu không phải là thủ đoạn thực dân phương Tây thực hiện để xâm nhập vào khu vực Đông Nam Á từ thế kỉ XVI?",
+        "options": [
+          "Buôn bán.",
+          "Truyền đạo.",
+          "Cải cách.",
+          "Chiến tranh xâm lược."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Buôn bán."
+          },
+          {
+            "key": "B",
+            "text": "Truyền đạo."
+          },
+          {
+            "key": "C",
+            "text": "Cải cách."
+          },
+          {
+            "key": "D",
+            "text": "Chiến tranh xâm lược."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Câu hỏi yêu cầu tìm nội dung KHÔNG PHẢI là thủ đoạn xâm nhập của thực dân phương Tây vào Đông Nam Á từ thế kỉ XVI. Trong lịch sử, các nước tư bản phương Tây đã sử dụng thương nhân để buôn bán (lập thương điếm), giáo sĩ để truyền đạo (nắm tình hình, gây dựng cơ sở) và quân đội để tiến hành chiến tranh xâm lược vũ trang. Ngược lại, 'cải cách' là con đường đổi mới tự cường do chính quyền bản địa tiến hành (tiêu biểu là cuộc cải cách của vua Ra-ma V ở Xiêm) để chống lại nguy cơ xâm lược, không phải thủ đoạn xâm nhập của thực dân. Đáp án đúng là C.",
+        "explanation_general": "Câu hỏi yêu cầu tìm nội dung KHÔNG PHẢI là thủ đoạn xâm nhập của thực dân phương Tây vào Đông Nam Á từ thế kỉ XVI. Trong lịch sử, các nước tư bản phương Tây đã sử dụng thương nhân để buôn bán (lập thương điếm), giáo sĩ để truyền đạo (nắm tình hình, gây dựng cơ sở) và quân đội để tiến hành chiến tranh xâm lược vũ trang. Ngược lại, 'cải cách' là con đường đổi mới tự cường do chính quyền bản địa tiến hành (tiêu biểu là cuộc cải cách của vua Ra-ma V ở Xiêm) để chống lại nguy cơ xâm lược, không phải thủ đoạn xâm nhập của thực dân. Đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai (không chọn vì đúng với thực tế lịch sử). Buôn bán qua các thương điếm và công ty Đông Ấn là con đường thâm nhập kinh tế đầu tiên của phương Tây.",
+          "B": "Sai (không chọn vì đúng với thực tế lịch sử). Truyền đạo bị chủ nghĩa thực dân lợi dụng làm công cụ thâm nhập văn hóa - chính trị và tạo cớ can thiệp.",
+          "C": "Đúng. 'Cải cách' không phải là thủ đoạn xâm nhập của thực dân phương Tây vào Đông Nam Á.",
+          "D": "Sai (không chọn vì đúng với thực tế lịch sử). Chiến tranh xâm lược bằng vũ lực là biện pháp quyết định để thực dân phương Tây thôn tính các nước Đông Nam Á."
+        },
+        "visual_summary_md": "`Thủ đoạn xâm nhập của phương Tây (TK XVI - XIX)`: `Buôn bán` + `Truyền đạo` + `Chiến tranh xâm lược` (Loại trừ: `Cải cách`)",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+            "verbatim_quote": "Sau các cuộc phát kiến địa lí, từ thế kỉ XVI, các nước tư bản phương Tây bắt đầu xâm nhập vào Đông Nam Á thông qua hoạt động buôn bán và truyền giáo, từng bước tiến hành xâm lược thuộc địa trong bối cảnh chế độ phong kiến ở các nước Đông Nam Á suy thoái, khủng hoảng.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 11, Bộ Chân trời sáng tạo, tr. 30",
+            "verbatim_quote": "Thế kỉ XVI, các mặt hàng hương liệu như tiêu, gừng, đinh hương, nhục đậu khấu, trầm hương,… của Đông Nam Á có sức hút mạnh mẽ đối với châu Âu. Bồ Đào Nha là cường quốc đầu tiên chinh phục quốc gia Hồi giáo Ma-lắc-ca (năm 1511)... Tây Ban Nha bắt đầu thực dân hóa Phi-líp-pin từ năm 1542.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "df7f1977d795aa56bd2d88e9ba688554a67b1cf7182774297849976d709c161d",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Buôn bán.",
+          "Truyền đạo.",
+          "Cải cách.",
+          "Chiến tranh xâm lược."
+        ]
+      },
+      {
+        "question_id": "ex_6ea6038955_q0001",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 1,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Từ thế kỉ XVI, các nước phương Tây bắt đầu xâm nhập vào khu vực Đông Nam Á thông qua hoạt động",
+        "stem": "Từ thế kỉ XVI, các nước phương Tây bắt đầu xâm nhập vào khu vực Đông Nam Á thông qua hoạt động",
+        "options": [
+          "buôn bán và truyền giáo.",
+          "đầu tư phát triển kinh tế.",
+          "mở rộng giao lưu văn hóa.",
+          "xây dựng cơ sở hạ tầng."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "buôn bán và truyền giáo."
+          },
+          {
+            "key": "B",
+            "text": "đầu tư phát triển kinh tế."
+          },
+          {
+            "key": "C",
+            "text": "mở rộng giao lưu văn hóa."
+          },
+          {
+            "key": "D",
+            "text": "xây dựng cơ sở hạ tầng."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Sau các cuộc phát kiến địa lí cuối thế kỉ XV - đầu thế kỉ XVI, các nước tư bản phương Tây bị thu hút bởi nguồn hương liệu, tài nguyên phong phú và vị trí giao thương chiến lược của Đông Nam Á. Từ thế kỉ XVI, họ bắt đầu xâm nhập vào khu vực này chủ yếu thông qua hoạt động buôn bán (thành lập các thương điếm, công ty Đông Ấn) kết hợp với truyền bá Thiên Chúa giáo nhằm tạo cơ sở xã hội và dọn đường cho các cuộc chiến tranh xâm lược thực dân sau đó. Đáp án đúng là A.",
+        "explanation_general": "Sau các cuộc phát kiến địa lí cuối thế kỉ XV - đầu thế kỉ XVI, các nước tư bản phương Tây bị thu hút bởi nguồn hương liệu, tài nguyên phong phú và vị trí giao thương chiến lược của Đông Nam Á. Từ thế kỉ XVI, họ bắt đầu xâm nhập vào khu vực này chủ yếu thông qua hoạt động buôn bán (thành lập các thương điếm, công ty Đông Ấn) kết hợp với truyền bá Thiên Chúa giáo nhằm tạo cơ sở xã hội và dọn đường cho các cuộc chiến tranh xâm lược thực dân sau đó. Đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Buôn bán thương mại (qua các thương điếm) và truyền giáo là hai con đường chủ yếu giúp phương Tây thâm nhập vào Đông Nam Á từ thế kỉ XVI.",
+          "B": "Sai. Tư bản phương Tây đến Đông Nam Á nhằm tìm kiếm lợi nhuận hương liệu và vơ vét thuộc địa chứ không đầu tư phát triển kinh tế cho bản địa.",
+          "C": "Sai. Giao lưu văn hóa bình đẳng không phải là phương thức xâm nhập của chủ nghĩa thực dân phương Tây.",
+          "D": "Sai. Xây dựng cơ sở hạ tầng chỉ diễn ra ở giai đoạn khai thác thuộc địa muộn hơn (cuối thế kỉ XIX - đầu thế kỉ XX) nhằm phục vụ bóc lột, không phải hoạt động mở đường thế kỉ XVI."
+        },
+        "visual_summary_md": "`Phát kiến địa lí (TK XV-XVI)` -> `Phương Tây đến Đông Nam Á qua Buôn bán & Truyền giáo` -> `Dọn đường xâm lược thuộc địa`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+            "verbatim_quote": "Sau các cuộc phát kiến địa lí, từ thế kỉ XVI, các nước tư bản phương Tây bắt đầu xâm nhập vào Đông Nam Á thông qua hoạt động buôn bán và truyền giáo, từng bước tiến hành xâm lược thuộc địa trong bối cảnh chế độ phong kiến ở các nước Đông Nam Á suy thoái, khủng hoảng.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 11, Bộ Chân trời sáng tạo, tr. 30",
+            "verbatim_quote": "Thế kỉ XVI, các mặt hàng hương liệu như tiêu, gừng, đinh hương, nhục đậu khấu, trầm hương,… của Đông Nam Á có sức hút mạnh mẽ đối với châu Âu. Bồ Đào Nha là cường quốc đầu tiên chinh phục quốc gia Hồi giáo Ma-lắc-ca (năm 1511)... Tây Ban Nha bắt đầu thực dân hóa Phi-líp-pin từ năm 1542.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "1f03bf9d6b7e60ca8437e9fd7fd5cd89a912115cd63ac25e9dc11de2176c44f5",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "buôn bán và truyền giáo.",
+          "đầu tư phát triển kinh tế.",
+          "mở rộng giao lưu văn hóa.",
+          "xây dựng cơ sở hạ tầng."
+        ]
+      },
+      {
+        "question_id": "ex_6ea6038955_q0003",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 3,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Giữa thế kỉ XVI, Phi-líp-pin bị thực dân phương Tây nào xâm lược và thống trị ?",
+        "stem": "Giữa thế kỉ XVI, Phi-líp-pin bị thực dân phương Tây nào xâm lược và thống trị ?",
+        "options": [
+          "Anh.",
+          "Pháp.",
+          "Hà Lan.",
+          "Tây Ban Nha."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Anh."
+          },
+          {
+            "key": "B",
+            "text": "Pháp."
+          },
+          {
+            "key": "C",
+            "text": "Hà Lan."
+          },
+          {
+            "key": "D",
+            "text": "Tây Ban Nha."
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Từ giữa thế kỉ XVI (bắt đầu quá trình thực dân hóa từ năm 1542 - 1565), thực dân Tây Ban Nha đã tiến hành xâm lược và từng bước xác lập nền thống trị thực dân kéo dài hơn ba thế kỉ tại quần đảo Phi-líp-pin (tên gọi Phi-líp-pin cũng được đặt theo tên vua Phi-líp II của Tây Ban Nha). Đến năm 1898, sau chiến tranh Mỹ - Tây Ban Nha, Phi-líp-pin mới chuyển sang làm thuộc địa của Mỹ. Đáp án đúng là D.",
+        "explanation_general": "Từ giữa thế kỉ XVI (bắt đầu quá trình thực dân hóa từ năm 1542 - 1565), thực dân Tây Ban Nha đã tiến hành xâm lược và từng bước xác lập nền thống trị thực dân kéo dài hơn ba thế kỉ tại quần đảo Phi-líp-pin (tên gọi Phi-líp-pin cũng được đặt theo tên vua Phi-líp II của Tây Ban Nha). Đến năm 1898, sau chiến tranh Mỹ - Tây Ban Nha, Phi-líp-pin mới chuyển sang làm thuộc địa của Mỹ. Đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai. Thực dân Anh xâm lược Miến Điện, Mã Lai, Xin-ga-po và Bru-nây, không thống trị Phi-líp-pin giữa thế kỉ XVI.",
+          "B": "Sai. Thực dân Pháp xâm lược ba nước Đông Dương (Việt Nam, Lào, Cam-pu-chia) vào nửa sau thế kỉ XIX.",
+          "C": "Sai. Thực dân Hà Lan tập trung xâm lược và thống trị quần đảo In-đô-nê-xi-a.",
+          "D": "Đúng. Thực dân Tây Ban Nha xâm lược và thống trị Phi-líp-pin từ giữa thế kỉ XVI đến cuối thế kỉ XIX."
+        },
+        "visual_summary_md": "| Quốc gia Đông Nam Á | Thực dân xâm lược (TK XVI - XIX) |\n|---|---|\n| **Phi-líp-pin** | **Tây Ban Nha** (giữa TK XVI) -> Mỹ (1898) |\n| In-đô-nê-xi-a | Hà Lan |\n| Mã Lai, Xin-ga-po, Miến Điện | Anh |\n| Việt Nam, Lào, Cam-pu-chia | Pháp |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 11, Bộ Chân trời sáng tạo, tr. 30",
+            "verbatim_quote": "Thế kỉ XVI, các mặt hàng hương liệu như tiêu, gừng, đinh hương, nhục đậu khấu, trầm hương,… của Đông Nam Á có sức hút mạnh mẽ đối với châu Âu. Bồ Đào Nha là cường quốc đầu tiên chinh phục quốc gia Hồi giáo Ma-lắc-ca (năm 1511)... Tây Ban Nha bắt đầu thực dân hóa Phi-líp-pin từ năm 1542.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+            "verbatim_quote": "Sau các cuộc phát kiến địa lí, từ thế kỉ XVI, các nước tư bản phương Tây bắt đầu xâm nhập vào Đông Nam Á thông qua hoạt động buôn bán và truyền giáo, từng bước tiến hành xâm lược thuộc địa trong bối cảnh chế độ phong kiến ở các nước Đông Nam Á suy thoái, khủng hoảng.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "44e9a88b2ec06798c4de636305b369c9056f393190dc97546aa49722c02c8768",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Anh.",
+          "Pháp.",
+          "Hà Lan.",
+          "Tây Ban Nha."
+        ]
+      },
+      {
+        "question_id": "ex_6ea6038955_q0009",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 9,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Một trong những chính sách cai trị về văn hóa, xã hội của thực dân phương Tây đối với các nước Đông Nam Á từ cuối thế kỉ XIX là",
+        "stem": "Một trong những chính sách cai trị về văn hóa, xã hội của thực dân phương Tây đối với các nước Đông Nam Á từ cuối thế kỉ XIX là",
+        "options": [
+          "thực hiện chính sách chia để trị",
+          "cử học sinh giỏi đi du học phương Tây.",
+          "thực hiện chính sách ngu dân.",
+          "xây dựng cơ sở hạ tầng hiện đại."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "thực hiện chính sách chia để trị"
+          },
+          {
+            "key": "B",
+            "text": "cử học sinh giỏi đi du học phương Tây."
+          },
+          {
+            "key": "C",
+            "text": "thực hiện chính sách ngu dân."
+          },
+          {
+            "key": "D",
+            "text": "xây dựng cơ sở hạ tầng hiện đại."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Trên lĩnh vực văn hóa - xã hội, để dễ bề thống trị và làm suy yếu ý chí đấu tranh giành độc lập của nhân dân các nước Đông Nam Á, thực dân phương Tây đã thi hành chính sách nô dịch văn hóa và chính sách 'ngu dân' thâm độc (hạn chế mở trường học, bưng bít dư luận, duy trì các hủ tục lạc hậu, đầu độc người dân bằng rượu cồn và thuốc phiện). Hệ quả là hơn 90% dân số nhiều nước thuộc địa bị mù chữ. Đáp án đúng là C.",
+        "explanation_general": "Trên lĩnh vực văn hóa - xã hội, để dễ bề thống trị và làm suy yếu ý chí đấu tranh giành độc lập của nhân dân các nước Đông Nam Á, thực dân phương Tây đã thi hành chính sách nô dịch văn hóa và chính sách 'ngu dân' thâm độc (hạn chế mở trường học, bưng bít dư luận, duy trì các hủ tục lạc hậu, đầu độc người dân bằng rượu cồn và thuốc phiện). Hệ quả là hơn 90% dân số nhiều nước thuộc địa bị mù chữ. Đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. 'Chia để trị' là chính sách cai trị cốt lõi trên lĩnh vực chính trị - hành chính, không phải văn hóa.",
+          "B": "Sai. Thực dân hạn chế tối đa giáo dục bậc cao đối với người bản xứ, chỉ đào tạo một số ít nhân viên thông ngôn, tay sai phục vụ bộ máy cai trị.",
+          "C": "Đúng. Thực hiện chính sách 'ngu dân' và nô dịch văn hóa là thủ đoạn cai trị điển hình về văn hóa, xã hội của thực dân phương Tây.",
+          "D": "Sai. Xây dựng hạ tầng giao thông (đường sắt, cầu cảng) thuộc về khai thác kinh tế - quân sự nhằm phục vụ vận chuyển nguyên liệu và đàn áp khởi nghĩa."
+        },
+        "visual_summary_md": "`Chính sách văn hóa - xã hội thực dân` -> `Thi hành chính sách ngu dân + Nô dịch văn hóa + Đầu độc rượu cồn, thuốc phiện` -> `Kìm hãm dân trí thuộc địa`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Hồ Chí Minh, Tuyên ngôn Độc lập (Hồ Chí Minh, Toàn tập, tập 4, NXB Chính trị quốc gia Sự thật, Hà Nội, 2011, tr. 1–2)",
+            "verbatim_quote": "Chúng lập ba chế độ khác nhau ở Trung, Nam, Bắc để ngăn cản việc thống nhất nước nhà của ta, để ngăn cản dân tộc ta đoàn kết. … Chúng ràng buộc dư luận, thi hành chính sách ngu dân... Về kinh tế, chúng bóc lột dân ta đến tận xương tủy, khiến cho dân ta nghèo nàn, thiếu thốn, nước ta xơ xác, tiêu điều.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 11, Bộ Kết nối tri thức với cuộc sống, tr. 33",
+            "verbatim_quote": "Hầu hết người dân thuộc địa các nước Đông Nam Á đều mù chữ. Ở Mã Lai, năm 1931 chỉ có 8,5% dân số biết chữ; ở Việt Nam, năm 1926 chỉ có khoảng 6% trẻ em ở độ tuổi đi học được tới trường, hơn 90% dân số không biết chữ.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "930be29240fe3788c37811d17d2f04ca7188cfcf410f2e7d004b91a181d7696b",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "thực hiện chính sách chia để trị",
+          "cử học sinh giỏi đi du học phương Tây.",
+          "thực hiện chính sách ngu dân.",
+          "xây dựng cơ sở hạ tầng hiện đại."
+        ]
+      },
+      {
+        "question_id": "ex_6ea6038955_q0013",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 13,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Trong công cuộc cải cách cuối thế kỉ XIX, chính phủ Xiêm đã thực hiện chính sách nào sau đây về mặt văn hóa – giáo dục?",
+        "stem": "Trong công cuộc cải cách cuối thế kỉ XIX, chính phủ Xiêm đã thực hiện chính sách nào sau đây về mặt văn hóa – giáo dục?",
+        "options": [
+          "Xây dựng hệ thống luật pháp hiện đại",
+          "Thành lập các trường đại học hiện dại",
+          "Xóa bỏ chế lao dịch và nô lệ vì nợ",
+          "Phát triển nông nghiệp và giảm thuế"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Xây dựng hệ thống luật pháp hiện đại"
+          },
+          {
+            "key": "B",
+            "text": "Thành lập các trường đại học hiện dại"
+          },
+          {
+            "key": "C",
+            "text": "Xóa bỏ chế lao dịch và nô lệ vì nợ"
+          },
+          {
+            "key": "D",
+            "text": "Phát triển nông nghiệp và giảm thuế"
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Trong công cuộc cải cách cuối thế kỉ XIX - đầu thế kỉ XX dưới thời vua Ra-ma V, chính phủ Xiêm đặc biệt chú trọng cải cách văn hóa - giáo dục: công bố chương trình giáo dục quốc gia, mở rộng hệ thống trường học nhà nước dạy các môn khoa học tự nhiên và ngoại ngữ theo kiểu phương Tây, cử sinh viên ưu tú đi du học châu Âu và từng bước thành lập các trường đại học hiện đại phục vụ đào tạo nhân lực quản lí đất nước. Đáp án đúng là B.",
+        "explanation_general": "Trong công cuộc cải cách cuối thế kỉ XIX - đầu thế kỉ XX dưới thời vua Ra-ma V, chính phủ Xiêm đặc biệt chú trọng cải cách văn hóa - giáo dục: công bố chương trình giáo dục quốc gia, mở rộng hệ thống trường học nhà nước dạy các môn khoa học tự nhiên và ngoại ngữ theo kiểu phương Tây, cử sinh viên ưu tú đi du học châu Âu và từng bước thành lập các trường đại học hiện đại phục vụ đào tạo nhân lực quản lí đất nước. Đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Xây dựng hệ thống luật pháp hiện đại thuộc lĩnh vực cải cách chính trị - hành chính và tư pháp.",
+          "B": "Đúng. Cải cách hệ thống trường học và thành lập các cơ sở giáo dục, trường đại học theo hướng hiện đại là nội dung thuộc lĩnh vực văn hóa - giáo dục.",
+          "C": "Sai. Xóa bỏ chế độ lao dịch và chế độ nô lệ vì nợ là chính sách cải cách thuộc lĩnh vực xã hội.",
+          "D": "Sai. Khuyến khích phát triển nông nghiệp và giảm thuế là chính sách cải cách thuộc lĩnh vực kinh tế - tài chính."
+        },
+        "visual_summary_md": "| Lĩnh vực cải cách ở Xiêm | Chính sách tiêu biểu |\n|---|---|\n| Chính trị - Luật pháp | Nhà nước tập trung hiện đại, lập 12 bộ, luật pháp mới |\n| Kinh tế | Giảm thuế nông nghiệp, đầu tư công thương nghiệp, giao thông |\n| Xã hội | Xóa bỏ chế độ nô lệ vì nợ và chế độ lao dịch |\n| **Văn hóa - Giáo dục** | **Chương trình giáo dục quốc gia, mở trường học & đại học hiện đại** |",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh diều) — Bài 5: Công cuộc cải cách ở Xiêm",
+            "verbatim_quote": "Trước sự đe dọa xâm lược của thực dân phương Tây (Anh, Pháp), từ nửa sau thế kỉ XIX, vua Ra-ma IV và đặc biệt là vua Chu-la-long-con (Ra-ma V) đã tiến hành cải cách toàn diện về chính trị, kinh tế, xã hội, quân sự, giáo dục theo mô hình phương Tây kết hợp ngoại giao mềm dẻo, giúp Xiêm phát triển theo hướng tư bản chủ nghĩa và giữ được nền độc lập tương đối.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "9a834975b7b875990577bff8027122bfa7e96ecbf5dd3b11bee579b6268f938a",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Xây dựng hệ thống luật pháp hiện đại",
+          "Thành lập các trường đại học hiện dại",
+          "Xóa bỏ chế lao dịch và nô lệ vì nợ",
+          "Phát triển nông nghiệp và giảm thuế"
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "question_id": "ex_6ea6038955_q0038",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 38,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Thế kỉ XVI, các mặt hàng hương liệu như tiêu, gừng, đinh hương, nhục đậu khấu, trầm hương,…của Đông Nam Á có sức hút mạnh mẽ đối với châu Âu. Bồ Đào Nha là cường quốc đầu tiên chinh phục quốc gia Hồi giáo Ma – lắc – ca (năm 1511). Nhanh chóng, người Hà Lan chiếm Ma – lắc – ca từ tay người Bồ Đào Nha (năm 1641), thiết lập thành phố Ba – ta – vi – a thông qua công ty Đông Ấn; Tây Ban Nha bắt đầu thực dân hóa Phi – lip – pin từ năm 1542; công ty Đông Ấn Anh chiếm Xin – ga – po, làm cơ sở thương mại chính của người Anh để cạnh tranh với người Hà Lan”.\n(Sách giáo khoa Lịch sử 11, Bộ chân trời sáng tạo, tr.30)",
+        "passage": "Đọc đoạn tư liệu sau đây:\n“Thế kỉ XVI, các mặt hàng hương liệu như tiêu, gừng, đinh hương, nhục đậu khấu, trầm hương,…của Đông Nam Á có sức hút mạnh mẽ đối với châu Âu. Bồ Đào Nha là cường quốc đầu tiên chinh phục quốc gia Hồi giáo Ma – lắc – ca (năm 1511). Nhanh chóng, người Hà Lan chiếm Ma – lắc – ca từ tay người Bồ Đào Nha (năm 1641), thiết lập thành phố Ba – ta – vi – a thông qua công ty Đông Ấn; Tây Ban Nha bắt đầu thực dân hóa Phi – lip – pin từ năm 1542; công ty Đông Ấn Anh chiếm Xin – ga – po, làm cơ sở thương mại chính của người Anh để cạnh tranh với người Hà Lan”.\n(Sách giáo khoa Lịch sử 11, Bộ chân trời sáng tạo, tr.30)",
+        "source": "Tư liệu đề thi — Sách giáo khoa Lịch sử 11, Bộ Chân trời sáng tạo",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Đoạn trích phản ánh quá trình xâm nhập của thực dân phương Tây đối với khu vực Đông Nam Á lục địa từ thế kỉ XVI",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở phạm vi không gian 'Đông Nam Á lục địa'. Các địa danh được nhắc tới trong đoạn trích (Ma-lắc-ca, Ba-ta-vi-a thuộc In-đô-nê-xi-a, Phi-líp-pin, Xin-ga-po) thuộc khu vực Đông Nam Á hải đảo (các nước Đông Nam Á lục địa bị thực dân phương Tây đánh chiếm muộn hơn vào thế kỉ XIX).",
+            "explanation": "Sai ở phạm vi không gian 'Đông Nam Á lục địa'. Các địa danh được nhắc tới trong đoạn trích (Ma-lắc-ca, Ba-ta-vi-a thuộc In-đô-nê-xi-a, Phi-líp-pin, Xin-ga-po) thuộc khu vực Đông Nam Á hải đảo (các nước Đông Nam Á lục địa bị thực dân phương Tây đánh chiếm muộn hơn vào thế kỉ XIX).",
+            "citation_quote": "Bồ Đào Nha là cường quốc đầu tiên chinh phục quốc gia Hồi giáo Ma – lắc – ca (năm 1511)... thiết lập thành phố Ba – ta – vi – a... thực dân hóa Phi – lip – pin từ năm 1542; công ty Đông Ấn Anh chiếm Xin – ga – po"
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Phi – lip – pin bị thực dân Tây Ban Nha xâm lược từ giữa thế kỉ XVI",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Tư liệu ghi rõ Tây Ban Nha bắt đầu thực dân hóa Phi-líp-pin từ năm 1542 (tức khoảng giữa thế kỉ XVI).",
+            "explanation": "Đúng. Tư liệu ghi rõ Tây Ban Nha bắt đầu thực dân hóa Phi-líp-pin từ năm 1542 (tức khoảng giữa thế kỉ XVI).",
+            "citation_quote": "Tây Ban Nha bắt đầu thực dân hóa Phi – lip – pin từ năm 1542"
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Quốc gia Hồi giáo Ma – lắc – ca từng là thuộc địa của Bồ Đào Nha và Hà Lan",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Theo đoạn trích, quốc gia Hồi giáo Ma-lắc-ca lần lượt bị Bồ Đào Nha chinh phục năm 1511, sau đó bị người Hà Lan đánh chiếm từ tay Bồ Đào Nha vào năm 1641.",
+            "explanation": "Đúng. Theo đoạn trích, quốc gia Hồi giáo Ma-lắc-ca lần lượt bị Bồ Đào Nha chinh phục năm 1511, sau đó bị người Hà Lan đánh chiếm từ tay Bồ Đào Nha vào năm 1641.",
+            "citation_quote": "Bồ Đào Nha là cường quốc đầu tiên chinh phục quốc gia Hồi giáo Ma – lắc – ca (năm 1511). Nhanh chóng, người Hà Lan chiếm Ma – lắc – ca từ tay người Bồ Đào Nha (năm 1641)"
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Đông Nam Á là khu vực có nguồn hương liệu phong phú, có giá trị cao nên đã nhanh chóng trở thành đối tượng xâm lược của thực dân phương Tây",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Nguồn hương liệu quý giá, dồi dào (tiêu, gừng, đinh hương, nhục đậu khấu, trầm hương...) có sức hút lợi nhuận khổng lồ đối với thị trường châu Âu, trở thành động lực trực tiếp thúc đẩy thực dân phương Tây sớm xâm lược Đông Nam Á.",
+            "explanation": "Đúng. Nguồn hương liệu quý giá, dồi dào (tiêu, gừng, đinh hương, nhục đậu khấu, trầm hương...) có sức hút lợi nhuận khổng lồ đối với thị trường châu Âu, trở thành động lực trực tiếp thúc đẩy thực dân phương Tây sớm xâm lược Đông Nam Á.",
+            "citation_quote": "Thế kỉ XVI, các mặt hàng hương liệu như tiêu, gừng, đinh hương, nhục đậu khấu, trầm hương,… của Đông Nam Á có sức hút mạnh mẽ đối với châu Âu."
+          }
+        ],
+        "explain": "Đoạn tư liệu trích từ SGK Lịch sử 11 (bộ Chân trời sáng tạo) trình bày nguyên nhân kinh tế (sức hút hương liệu) và quá trình các cường quốc phương Tây (Bồ Đào Nha, Hà Lan, Tây Ban Nha, Anh) xâm lược Đông Nam Á hải đảo từ thế kỉ XVI. Đối chiếu từng ý: ý a sai vì nhầm 'Đông Nam Á hải đảo' thành 'Đông Nam Á lục địa'; các ý b, c, d hoàn toàn khớp với tư liệu và sự thật lịch sử.",
+        "explanation_general": "Đoạn tư liệu trích từ SGK Lịch sử 11 (bộ Chân trời sáng tạo) trình bày nguyên nhân kinh tế (sức hút hương liệu) và quá trình các cường quốc phương Tây (Bồ Đào Nha, Hà Lan, Tây Ban Nha, Anh) xâm lược Đông Nam Á hải đảo từ thế kỉ XVI. Đối chiếu từng ý: ý a sai vì nhầm 'Đông Nam Á hải đảo' thành 'Đông Nam Á lục địa'; các ý b, c, d hoàn toàn khớp với tư liệu và sự thật lịch sử.",
+        "visual_summary_md": "**Thực dân phương Tây xâm lược Đông Nam Á hải đảo (từ thế kỉ XVI)**:\n- **Nguyên nhân thúc đẩy**: Sức hút từ nguồn **hương liệu** quý giá (tiêu, đinh hương, nhục đậu khấu, trầm hương...)\n- **Diễn biến chính**: Bồ Đào Nha chiếm **Ma-lắc-ca (1511)** -> Tây Ban Nha thực dân hóa **Phi-líp-pin (từ 1542)** -> Hà Lan chiếm Ma-lắc-ca **(1641)** & lập Ba-ta-vi-a -> Anh chiếm **Xin-ga-po**",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề thi — Sách giáo khoa Lịch sử 11, Bộ Chân trời sáng tạo",
+            "verbatim_quote": "Thế kỉ XVI, các mặt hàng hương liệu như tiêu, gừng, đinh hương, nhục đậu khấu, trầm hương,… của Đông Nam Á có sức hút mạnh mẽ đối với châu Âu. Bồ Đào Nha là cường quốc đầu tiên chinh phục quốc gia Hồi giáo Ma – lắc – ca (năm 1511). Nhanh chóng, người Hà Lan chiếm Ma – lắc – ca từ tay người Bồ Đào Nha (năm 1641)... Tây Ban Nha bắt đầu thực dân hóa Phi – lip – pin từ năm 1542.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 (Đối chiếu 3 bộ SGK: Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Bài 5",
+            "verbatim_quote": "Đông Nam Á hải đảo: Tây Ban Nha xâm lược Phi-líp-pin từ thế kỉ XVI (sau năm 1898 chuyển sang Mỹ); Bồ Đào Nha chiếm Ma-lắc-ca (1511), Hà Lan xâm lược In-đô-nê-xi-a; Anh xâm lược Mã Lai, Xin-ga-po, Bru-nây.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "195f20c4b1ec316bac2c607a37d13852a8c0c09317c11761d58c7a3d281e6246",
+        "isVerifiedFromKhoTaiLieu": true
+      },
+      {
+        "question_id": "ex_6ea6038955_q0039",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 39,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\nCông cuộc xâm lược Đông Nam Á của thực dân phương Tây diễn ra trong khoảng gần bốn thế kỉ. Từ thế kỉ XVI, bằng nhiều thủ đoạn khác nhau, từ xâm nhập thị trường đến các cuộc chiến tranh xâm lược và cạnh tranh quyết liệt với nhau, đến đầu thế kỉ XX, thực dân phương Tây, các nước thực dân phương Tây đã hoàn thành quá trình thôn tính Đông Nam Á. Đến đầu thế kỉ XX, các nước trong khu vực đều trở thành thuộc địa của chủ nghĩa thực dân, trừ Vương quốc Xiêm giữ được nền độc lập nhưng bị lệ thuộc nước ngoài về nhiều mặt và trở thành “vùng đệm” giữa khu vực thuộc địa của Anh và Pháp",
+        "passage": "Đọc đoạn tư liệu sau đây:\nCông cuộc xâm lược Đông Nam Á của thực dân phương Tây diễn ra trong khoảng gần bốn thế kỉ. Từ thế kỉ XVI, bằng nhiều thủ đoạn khác nhau, từ xâm nhập thị trường đến các cuộc chiến tranh xâm lược và cạnh tranh quyết liệt với nhau, đến đầu thế kỉ XX, thực dân phương Tây, các nước thực dân phương Tây đã hoàn thành quá trình thôn tính Đông Nam Á. Đến đầu thế kỉ XX, các nước trong khu vực đều trở thành thuộc địa của chủ nghĩa thực dân, trừ Vương quốc Xiêm giữ được nền độc lập nhưng bị lệ thuộc nước ngoài về nhiều mặt và trở thành “vùng đệm” giữa khu vực thuộc địa của Anh và Pháp",
+        "source": "Tư liệu đề thi — Khái quát quá trình thực dân phương Tây xâm lược Đông Nam Á (SGK Lịch sử 11)",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Quá trình xâm lược của thực dân phương Tây đối với khu vực Đông Nam Á diễn ra trong thời gian dài, từ thế kỉ XVI đến đầu thế kỉ XX",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Tư liệu khẳng định công cuộc xâm lược Đông Nam Á của thực dân phương Tây kéo dài khoảng gần bốn thế kỉ, bắt đầu từ thế kỉ XVI và hoàn thành vào đầu thế kỉ XX.",
+            "explanation": "Đúng. Tư liệu khẳng định công cuộc xâm lược Đông Nam Á của thực dân phương Tây kéo dài khoảng gần bốn thế kỉ, bắt đầu từ thế kỉ XVI và hoàn thành vào đầu thế kỉ XX.",
+            "citation_quote": "Công cuộc xâm lược Đông Nam Á của thực dân phương Tây diễn ra trong khoảng gần bốn thế kỉ. Từ thế kỉ XVI... đến đầu thế kỉ XX, các nước thực dân phương Tây đã hoàn thành quá trình thôn tính Đông Nam Á."
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Chiến tranh xâm lược là hình thức duy nhất các nước thực dân phương Tây sử dụng để xâm lược Đông Nam Á",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở từ khóa tuyệt đối 'hình thức duy nhất'. Tư liệu chỉ rõ thực dân phương Tây sử dụng 'nhiều thủ đoạn khác nhau, từ xâm nhập thị trường đến các cuộc chiến tranh xâm lược' (kèm truyền giáo, ngoại giao ép ký hiệp ước...), không phải chỉ dùng duy nhất chiến tranh xâm lược.",
+            "explanation": "Sai ở từ khóa tuyệt đối 'hình thức duy nhất'. Tư liệu chỉ rõ thực dân phương Tây sử dụng 'nhiều thủ đoạn khác nhau, từ xâm nhập thị trường đến các cuộc chiến tranh xâm lược' (kèm truyền giáo, ngoại giao ép ký hiệp ước...), không phải chỉ dùng duy nhất chiến tranh xâm lược.",
+            "citation_quote": "Từ thế kỉ XVI, bằng nhiều thủ đoạn khác nhau, từ xâm nhập thị trường đến các cuộc chiến tranh xâm lược"
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Đến đầu thế kỉ XX, Xiêm là quốc gia duy nhất khu vực Đông Nam Á giữ được độc lập hoàn toàn trước làn sóng xâm lược của thực dân phương Tây",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ mức độ tuyệt đối 'độc lập hoàn toàn'. Theo tư liệu và lịch sử khu vực, Vương quốc Xiêm tuy không trở thành thuộc địa nhưng 'bị lệ thuộc nước ngoài về nhiều mặt và trở thành vùng đệm giữa khu vực thuộc địa của Anh và Pháp', tức chỉ giữ được nền độc lập tương đối.",
+            "explanation": "Sai ở cụm từ mức độ tuyệt đối 'độc lập hoàn toàn'. Theo tư liệu và lịch sử khu vực, Vương quốc Xiêm tuy không trở thành thuộc địa nhưng 'bị lệ thuộc nước ngoài về nhiều mặt và trở thành vùng đệm giữa khu vực thuộc địa của Anh và Pháp', tức chỉ giữ được nền độc lập tương đối.",
+            "citation_quote": "trừ Vương quốc Xiêm giữ được nền độc lập nhưng bị lệ thuộc nước ngoài về nhiều mặt và trở thành “vùng đệm” giữa khu vực thuộc địa của Anh và Pháp"
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Trong quá trình xâm lược Đông Nam Á, các nước thực dân phương Tây có sự cạnh tranh quyết liệt với nhau.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Trong suốt quá trình bành trướng và phân chia phạm vi ảnh hưởng tại Đông Nam Á, các nước thực dân phương Tây (Bồ Đào Nha, Tây Ban Nha, Hà Lan, Anh, Pháp, Mỹ) đã cạnh tranh quyết liệt với nhau.",
+            "explanation": "Đúng. Trong suốt quá trình bành trướng và phân chia phạm vi ảnh hưởng tại Đông Nam Á, các nước thực dân phương Tây (Bồ Đào Nha, Tây Ban Nha, Hà Lan, Anh, Pháp, Mỹ) đã cạnh tranh quyết liệt với nhau.",
+            "citation_quote": "từ xâm nhập thị trường đến các cuộc chiến tranh xâm lược và cạnh tranh quyết liệt với nhau"
+          }
+        ],
+        "explain": "Đoạn tư liệu khái quát tiến trình gần bốn thế kỉ thực dân phương Tây xâm lược Đông Nam Á (thế kỉ XVI - đầu thế kỉ XX) bằng nhiều thủ đoạn và sự cạnh tranh gay gắt, khiến hầu hết các nước mất độc lập trừ Vương quốc Xiêm giữ được nền độc lập tương đối. Do đó, các ý a và d đúng; ý b sai ở lượng từ 'duy nhất'; ý c sai ở mức độ 'độc lập hoàn toàn' (vì Xiêm vẫn bị lệ thuộc về nhiều mặt).",
+        "explanation_general": "Đoạn tư liệu khái quát tiến trình gần bốn thế kỉ thực dân phương Tây xâm lược Đông Nam Á (thế kỉ XVI - đầu thế kỉ XX) bằng nhiều thủ đoạn và sự cạnh tranh gay gắt, khiến hầu hết các nước mất độc lập trừ Vương quốc Xiêm giữ được nền độc lập tương đối. Do đó, các ý a và d đúng; ý b sai ở lượng từ 'duy nhất'; ý c sai ở mức độ 'độc lập hoàn toàn' (vì Xiêm vẫn bị lệ thuộc về nhiều mặt).",
+        "visual_summary_md": "**Toàn cảnh quá trình thực dân hóa Đông Nam Á (thế kỉ XVI - đầu thế kỉ XX)**:\n- **Thủ đoạn**: Đa dạng (xâm nhập thị trường, truyền giáo -> chiến tranh xâm lược) + cạnh tranh quyết liệt giữa các đế quốc\n- **Kết quả đầu thế kỉ XX**: Hầu hết các nước thành thuộc địa; riêng **Xiêm (Thái Lan)** giữ được **độc lập tương đối** (vùng đệm Anh - Pháp, lệ thuộc nhiều mặt)",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề thi — Khái quát quá trình thực dân phương Tây xâm lược Đông Nam Á (SGK Lịch sử 11)",
+            "verbatim_quote": "Từ thế kỉ XVI, bằng nhiều thủ đoạn khác nhau, từ xâm nhập thị trường đến các cuộc chiến tranh xâm lược và cạnh tranh quyết liệt với nhau, đến đầu thế kỉ XX... các nước trong khu vực đều trở thành thuộc địa của chủ nghĩa thực dân, trừ Vương quốc Xiêm giữ được nền độc lập nhưng bị lệ thuộc nước ngoài về nhiều mặt.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 (Đối chiếu 3 bộ SGK: Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Bài 5",
+            "verbatim_quote": "Xiêm (Thái Lan) là quốc gia duy nhất ở Đông Nam Á giữ được nền độc lập tương đối nhờ chính sách cải cách toàn diện mở cửa theo hướng tư bản chủ nghĩa của vua Mong-kút (Ra-ma IV) và Chu-la-long-con (Ra-ma V) kết hợp ngoại giao mềm dẻo (\"cây sậy\"), lợi dụng vị trí \"vùng đệm\" và mâu thuẫn giữa hai đế quốc Anh - Pháp.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "1c10ce224b18a563b1cb74d3e993fb0ecbf0d08015cd2499a3d7e9b525aacc55",
+        "isVerifiedFromKhoTaiLieu": true
+      },
+      {
+        "question_id": "ex_6ea6038955_q0040",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 40,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Từ năm 1892, Ra – ma V tiến hành cuộc cải cách hành chính. Sau khi cử nhiều đoàn đi nghiên cứu thể chế của một số nước châu Âu, giai cấp thống trị Xiêm coi mô hình nhà nước quân chủ lập hiến của đế quốc Đức là phù hợp với tình hình Xiêm. Vua vẫn là người có quyền lực tối cao trong toàn quốc. Bên cạnh vua có Hội đồng nhà nước đóng vai trò cơ quan tư vấn, khởi thảo luật pháp. Bộ máy hành pháp của triều đình được thay thế bằng Hội đồng Chính phủ gồm 12 bộ trưởng”\n(Vũ Dương Ninh, Lịch sử Vương quốc Thái Lan, NXB Giáo dục, 1994, tr.92)",
+        "passage": "Đọc đoạn tư liệu sau đây:\n“Từ năm 1892, Ra – ma V tiến hành cuộc cải cách hành chính. Sau khi cử nhiều đoàn đi nghiên cứu thể chế của một số nước châu Âu, giai cấp thống trị Xiêm coi mô hình nhà nước quân chủ lập hiến của đế quốc Đức là phù hợp với tình hình Xiêm. Vua vẫn là người có quyền lực tối cao trong toàn quốc. Bên cạnh vua có Hội đồng nhà nước đóng vai trò cơ quan tư vấn, khởi thảo luật pháp. Bộ máy hành pháp của triều đình được thay thế bằng Hội đồng Chính phủ gồm 12 bộ trưởng”\n(Vũ Dương Ninh, Lịch sử Vương quốc Thái Lan, NXB Giáo dục, 1994, tr.92)",
+        "source": "Tư liệu đề thi — Vũ Dương Ninh, Lịch sử Vương quốc Thái Lan (NXB Giáo dục, 1994)",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Đoạn trích cung cấp thông tin về cải cách của vua Ra – ma V trên tất cả mọi lĩnh vực",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở lượng từ tuyệt đối 'trên tất cả mọi lĩnh vực'. Đoạn trích chỉ cung cấp thông tin về cuộc cải cách hành chính và tổ chức bộ máy nhà nước năm 1892 của vua Ra-ma V, không đề cập tới các lĩnh vực kinh tế, tài chính, xã hội, giáo dục hay ngoại giao.",
+            "explanation": "Sai ở lượng từ tuyệt đối 'trên tất cả mọi lĩnh vực'. Đoạn trích chỉ cung cấp thông tin về cuộc cải cách hành chính và tổ chức bộ máy nhà nước năm 1892 của vua Ra-ma V, không đề cập tới các lĩnh vực kinh tế, tài chính, xã hội, giáo dục hay ngoại giao.",
+            "citation_quote": "Từ năm 1892, Ra – ma V tiến hành cuộc cải cách hành chính."
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Cuộc cải cách hành chính của vua Ra – ma V bắt đầu được tiến hành từ cuối thế kỉ XVIII",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở mốc thời gian 'cuối thế kỉ XVIII'. Tư liệu ghi rõ cuộc cải cách hành chính được tiến hành từ năm 1892, tức là vào cuối thế kỉ XIX (không phải cuối thế kỉ XVIII).",
+            "explanation": "Sai ở mốc thời gian 'cuối thế kỉ XVIII'. Tư liệu ghi rõ cuộc cải cách hành chính được tiến hành từ năm 1892, tức là vào cuối thế kỉ XIX (không phải cuối thế kỉ XVIII).",
+            "citation_quote": "Từ năm 1892, Ra – ma V tiến hành cuộc cải cách hành chính."
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Thể chế nhà nước quân chủ lập hiến mà Xiêm xây dựng từ cuộc cải cách của vua Ra – ma V là học tập theo mô hình của phương Tây",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Sau khi cử các phái đoàn đi khảo sát châu Âu, giai cấp thống trị Xiêm đã lựa chọn học tập mô hình nhà nước quân chủ lập hiến của đế quốc Đức — một quốc gia phương Tây.",
+            "explanation": "Đúng. Sau khi cử các phái đoàn đi khảo sát châu Âu, giai cấp thống trị Xiêm đã lựa chọn học tập mô hình nhà nước quân chủ lập hiến của đế quốc Đức — một quốc gia phương Tây.",
+            "citation_quote": "Sau khi cử nhiều đoàn đi nghiên cứu thể chế của một số nước châu Âu, giai cấp thống trị Xiêm coi mô hình nhà nước quân chủ lập hiến của đế quốc Đức là phù hợp với tình hình Xiêm."
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Với cải cách của vua Ra- ma V, Hội đồng nhà nước đóng vai trò lập pháp, còn Hội đồng Chính phủ đóng vai trò hành pháp",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Theo tư liệu và chuẩn kiến thức SGK Lịch sử 11, bên cạnh vua có Hội đồng nhà nước đóng vai trò tư vấn, khởi thảo luật pháp (hoạt động gần như cơ quan lập pháp), còn bộ máy hành pháp của triều đình được thay bằng Hội đồng Chính phủ gồm 12 bộ trưởng.",
+            "explanation": "Đúng. Theo tư liệu và chuẩn kiến thức SGK Lịch sử 11, bên cạnh vua có Hội đồng nhà nước đóng vai trò tư vấn, khởi thảo luật pháp (hoạt động gần như cơ quan lập pháp), còn bộ máy hành pháp của triều đình được thay bằng Hội đồng Chính phủ gồm 12 bộ trưởng.",
+            "citation_quote": "Bên cạnh vua có Hội đồng nhà nước đóng vai trò cơ quan tư vấn, khởi thảo luật pháp. Bộ máy hành pháp của triều đình được thay thế bằng Hội đồng Chính phủ gồm 12 bộ trưởng"
+          }
+        ],
+        "explain": "Đoạn tư liệu trình bày nội dung cuộc cải cách hành chính từ năm 1892 của vua Ra-ma V (Chu-la-long-con) ở Vương quốc Xiêm theo mô hình phương Tây. Phân tích từng mệnh đề: ý a sai ở cụm 'tất cả mọi lĩnh vực' (đoạn trích chỉ nêu cải cách hành chính); ý b sai vì năm 1892 thuộc cuối thế kỉ XIX chứ không phải cuối thế kỉ XVIII; hai ý c và d hoàn toàn đúng với tư liệu.",
+        "explanation_general": "Đoạn tư liệu trình bày nội dung cuộc cải cách hành chính từ năm 1892 của vua Ra-ma V (Chu-la-long-con) ở Vương quốc Xiêm theo mô hình phương Tây. Phân tích từng mệnh đề: ý a sai ở cụm 'tất cả mọi lĩnh vực' (đoạn trích chỉ nêu cải cách hành chính); ý b sai vì năm 1892 thuộc cuối thế kỉ XIX chứ không phải cuối thế kỉ XVIII; hai ý c và d hoàn toàn đúng với tư liệu.",
+        "visual_summary_md": "**Cải cách hành chính của vua Ra-ma V ở Xiêm (từ năm 1892 — cuối thế kỉ XIX)**:\n- **Hình mẫu tham khảo**: Quân chủ lập hiến phương Tây (Đế quốc Đức) — Vua nắm quyền tối cao\n- **Cơ cấu mới**: **Hội đồng nhà nước** (tư vấn, khởi thảo luật pháp / lập pháp) + **Hội đồng Chính phủ 12 bộ trưởng** (nắm quyền hành pháp)",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề thi — Vũ Dương Ninh, Lịch sử Vương quốc Thái Lan (NXB Giáo dục, 1994)",
+            "verbatim_quote": "Từ năm 1892, Ra – ma V tiến hành cuộc cải cách hành chính. Sau khi cử nhiều đoàn đi nghiên cứu thể chế của một số nước châu Âu, giai cấp thống trị Xiêm coi mô hình nhà nước quân chủ lập hiến của đế quốc Đức là phù hợp với tình hình Xiêm... Bên cạnh vua có Hội đồng nhà nước đóng vai trò cơ quan tư vấn, khởi thảo luật pháp. Bộ máy hành pháp của triều đình được thay thế bằng Hội đồng Chính phủ gồm 12 bộ trưởng.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 (Đối chiếu 3 bộ SGK: Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Bài 5",
+            "verbatim_quote": "Xiêm (Thái Lan) là quốc gia duy nhất ở Đông Nam Á giữ được nền độc lập tương đối nhờ chính sách cải cách toàn diện mở cửa theo hướng tư bản chủ nghĩa của vua Mong-kút (Ra-ma IV) và Chu-la-long-con (Ra-ma V).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "49e64dc294c946a1e0a34a23ea111f9fe8900de212e06282a13145e09b4b3ed9",
+        "isVerifiedFromKhoTaiLieu": true
+      },
+      {
+        "question_id": "ex_6ea6038955_q0037",
+        "exam_id": "ex_6ea6038955",
+        "seq_no": 37,
+        "topic": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Chính quyền thực dân thường chia một nước hoặc vùng thuộc địa thành các vùng miền với các hình thức cai trị khác nhau và do đó, dân cư mỗi vùng trong một nước lại chịu nhiều hình thức cai trị khác nhau, tạo ra sự mâu thuẫn giữa họ với nhau để thực dân dễ bề cai trị... Ví dụ, khi thống trị ở Ma-lai-xi-a, Xin-ga-po và Bru-nây, thực dân Anh đã hoà trộn ba khu vực này vào nhau, sau đó chia thành bốn khu vực mới với chế độ cai trị khác nhau.”\n(Theo Lương Ninh (Chủ biên), Lịch sử Đông Nam Á, NXB Giáo dục, 2005, tr. 233-234)",
+        "passage": "Đọc đoạn tư liệu sau đây:\n“Chính quyền thực dân thường chia một nước hoặc vùng thuộc địa thành các vùng miền với các hình thức cai trị khác nhau và do đó, dân cư mỗi vùng trong một nước lại chịu nhiều hình thức cai trị khác nhau, tạo ra sự mâu thuẫn giữa họ với nhau để thực dân dễ bề cai trị... Ví dụ, khi thống trị ở Ma-lai-xi-a, Xin-ga-po và Bru-nây, thực dân Anh đã hoà trộn ba khu vực này vào nhau, sau đó chia thành bốn khu vực mới với chế độ cai trị khác nhau.”\n(Theo Lương Ninh (Chủ biên), Lịch sử Đông Nam Á, NXB Giáo dục, 2005, tr. 233-234)",
+        "source": "Tư liệu đề thi — Lương Ninh (Chủ biên), Lịch sử Đông Nam Á (NXB Giáo dục, 2005)",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Đoạn trích tóm tắt quá trình thực dân Anh xâm lược một số quốc gia trong khu vực Đông Nam Á",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ 'quá trình thực dân Anh xâm lược'. Đoạn trích phản ánh chính sách cai trị về chính trị ('chia để trị') của thực dân phương Tây ở Đông Nam Á (trong đó lấy việc cai trị của Anh ở Ma-lai-xi-a, Xin-ga-po, Bru-nây làm ví dụ), không phải tóm tắt diễn biến quá trình xâm lược.",
+            "explanation": "Sai ở cụm từ 'quá trình thực dân Anh xâm lược'. Đoạn trích phản ánh chính sách cai trị về chính trị ('chia để trị') của thực dân phương Tây ở Đông Nam Á (trong đó lấy việc cai trị của Anh ở Ma-lai-xi-a, Xin-ga-po, Bru-nây làm ví dụ), không phải tóm tắt diễn biến quá trình xâm lược.",
+            "citation_quote": "Chính quyền thực dân thường chia một nước hoặc vùng thuộc địa thành các vùng miền với các hình thức cai trị khác nhau... để thực dân dễ bề cai trị"
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "“Chính quyền thực dân thường chia một nước hoặc vùng thuộc địa thành các vùng miền với các hình thức cai trị khác nhau….” là biểu hiện rõ nét của chính sách “chia để trị”",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Thủ đoạn chia nhỏ một quốc gia hoặc vùng thuộc địa thành nhiều đơn vị hành chính với các chế độ cai trị khác nhau chính là biểu hiện đặc trưng nhất của chính sách 'chia để trị'.",
+            "explanation": "Đúng. Thủ đoạn chia nhỏ một quốc gia hoặc vùng thuộc địa thành nhiều đơn vị hành chính với các chế độ cai trị khác nhau chính là biểu hiện đặc trưng nhất của chính sách 'chia để trị'.",
+            "citation_quote": "Chính quyền thực dân thường chia một nước hoặc vùng thuộc địa thành các vùng miền với các hình thức cai trị khác nhau"
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Chính quyền thực dân chia một nước hoặc vùng thuộc địa thành các vùng miền với các hình thức cai trị khác nhau nhằm mục đích chia rẽ khối đoàn kết dân tộc ở các nước thuộc địa",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Tư liệu chỉ rõ mục đích của việc áp dụng nhiều chế độ cai trị khác nhau là nhằm tạo ra sự mâu thuẫn, nghi kị giữa cư dân các vùng, qua đó làm suy yếu và chia rẽ khối đoàn kết dân tộc ở thuộc địa để thực dân dễ bề thống trị.",
+            "explanation": "Đúng. Tư liệu chỉ rõ mục đích của việc áp dụng nhiều chế độ cai trị khác nhau là nhằm tạo ra sự mâu thuẫn, nghi kị giữa cư dân các vùng, qua đó làm suy yếu và chia rẽ khối đoàn kết dân tộc ở thuộc địa để thực dân dễ bề thống trị.",
+            "citation_quote": "dân cư mỗi vùng trong một nước lại chịu nhiều hình thức cai trị khác nhau, tạo ra sự mâu thuẫn giữa họ với nhau để thực dân dễ bề cai trị"
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "“Chia để trị” là chính sách cai trị độc đáo, khác biệt của thực dân Anh so với các nước thực dân khác trong quá trình cai trị Đông Nam Á.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ 'độc đáo, khác biệt của thực dân Anh so với các nước thực dân khác'. Chính sách 'chia để trị' là thủ đoạn cai trị phổ biến của hầu hết các nước thực dân phương Tây ở Đông Nam Á (tư liệu viết 'Chính quyền thực dân thường chia...'; ví dụ thực dân Pháp cũng chia Việt Nam thành 3 kì với 3 chế độ khác nhau).",
+            "explanation": "Sai ở cụm từ 'độc đáo, khác biệt của thực dân Anh so với các nước thực dân khác'. Chính sách 'chia để trị' là thủ đoạn cai trị phổ biến của hầu hết các nước thực dân phương Tây ở Đông Nam Á (tư liệu viết 'Chính quyền thực dân thường chia...'; ví dụ thực dân Pháp cũng chia Việt Nam thành 3 kì với 3 chế độ khác nhau).",
+            "citation_quote": "Chính quyền thực dân thường chia một nước hoặc vùng thuộc địa thành các vùng miền với các hình thức cai trị khác nhau"
+          }
+        ],
+        "explain": "Đoạn tư liệu phân tích thủ đoạn chính trị 'chia để trị' phổ biến của chủ nghĩa thực dân ở Đông Nam Á và minh họa qua chính sách của thực dân Anh tại Mã Lai, Xin-ga-po, Bru-nây. Kiểm tra từng mệnh đề: ý b và c đúng; ý a sai vì nhầm 'chính sách cai trị' thành 'quá trình xâm lược'; ý d sai vì 'chia để trị' là điểm chung của các nước thực dân chứ không phải nét riêng độc đáo của thực dân Anh.",
+        "explanation_general": "Đoạn tư liệu phân tích thủ đoạn chính trị 'chia để trị' phổ biến của chủ nghĩa thực dân ở Đông Nam Á và minh họa qua chính sách của thực dân Anh tại Mã Lai, Xin-ga-po, Bru-nây. Kiểm tra từng mệnh đề: ý b và c đúng; ý a sai vì nhầm 'chính sách cai trị' thành 'quá trình xâm lược'; ý d sai vì 'chia để trị' là điểm chung của các nước thực dân chứ không phải nét riêng độc đáo của thực dân Anh.",
+        "visual_summary_md": "**Chính sách \"Chia để trị\" của thực dân phương Tây ở Đông Nam Á**:\n- **Cách thức**: Chia một nước/thuộc địa thành nhiều vùng với chế độ cai trị khác nhau (VD: Anh chia Mã Lai - Xin-ga-po - Bru-nây thành 4 khu vực; Pháp chia Việt Nam thành 3 kì)\n- **Mục đích**: Gây mâu thuẫn nội bộ, phá vỡ khối đoàn kết dân tộc -> Dễ bề thống trị",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề thi — Lương Ninh (Chủ biên), Lịch sử Đông Nam Á (NXB Giáo dục, 2005)",
+            "verbatim_quote": "Chính quyền thực dân thường chia một nước hoặc vùng thuộc địa thành các vùng miền với các hình thức cai trị khác nhau và do đó, dân cư mỗi vùng trong một nước lại chịu nhiều hình thức cai trị khác nhau, tạo ra sự mâu thuẫn giữa họ với nhau để thực dân dễ bề cai trị...",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 (Đối chiếu 3 bộ SGK: Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Bài 5",
+            "verbatim_quote": "Về chính trị thực hiện chính sách \"chia để trị\" thâm độc (như Pháp chia Việt Nam làm 3 kì Bắc Kì, Trung Kì, Nam Kì với 3 chế độ cai trị khác nhau nằm trong Liên bang Đông Dương).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "e212c41864cb58c91e41fcd9dc9ea011846338d126e1db1250593610340cf407",
+        "isVerifiedFromKhoTaiLieu": true
+      }
+    ],
+    "part3": []
+  },
+  {
+    "id": "de-11-bai-11-de-02",
+    "examGroup": "topic-lesson",
+    "title": "Lịch sử 11 · Bài 11: Cuộc Cải Cách Của Vua Minh Mạng Thế Kỉ XIX (Đề Chuẩn 28 Câu — Đề 02)",
+    "category": "g11-bai-11",
+    "badge": "Đề Chuyên Đề Giải Chi Tiết · Khối 11 (28 câu)",
+    "book": "3 Bộ Sách GDPT 2018 · Lịch sử 11",
+    "level": "Đã kiểm định đáp án & dẫn chứng SGK",
+    "time": 2700,
+    "topic": "Lịch sử 11 · Bài 11: Cuộc Cải Cách Của Vua Minh Mạng Thế Kỉ XIX (Đề Chuẩn 28 Câu — Đề 02)",
+    "desc": "Bộ đề 28 câu chuẩn cấu trúc (24 ABCD + 4 chùm Đúng/Sai) giải chi tiết 4 lớp và trích dẫn dẫn chứng xác thực.",
+    "grade": 11,
+    "difficulty": "hard",
+    "isVerifiedFromKhoTaiLieu": true,
+    "isCuratedSolvedExam": true,
+    "part1": [
+      {
+        "question_id": "ex_07d6e3a95b_q0021",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 21,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Cuộc cải cách hành chính của vua Minh Mạng được thực hiện trên cơ sở học tập chủ yếu mô hình của vương triều nào sau đây ở Trung Quốc?",
+        "stem": "Cuộc cải cách hành chính của vua Minh Mạng được thực hiện trên cơ sở học tập chủ yếu mô hình của vương triều nào sau đây ở Trung Quốc?",
+        "options": [
+          "Nhà Nguyên",
+          "Nhà Thanh",
+          "Nhà Tống",
+          "Nhà Đường"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Nhà Nguyên"
+          },
+          {
+            "key": "B",
+            "text": "Nhà Thanh"
+          },
+          {
+            "key": "C",
+            "text": "Nhà Tống"
+          },
+          {
+            "key": "D",
+            "text": "Nhà Đường"
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Trong quá trình cải tổ bộ máy nhà nước nửa đầu thế kỉ XIX, bên cạnh việc kế thừa kinh nghiệm quản lí đất nước của các triều đại phong kiến Việt Nam trước đó (nhất là cải cách Lê Thánh Tông), vua Minh Mạng đã nghiên cứu, tham khảo và học tập chủ yếu mô hình tổ chức hành chính của vương triều đương thời ở Trung Quốc là nhà Thanh (tiêu biểu qua thiết chế Nội các, Cơ mật viện tương tự Quân cơ xứ, Đô sát viện và hệ thống Tổng đốc - Tuần phủ, Bố chính sứ - Án sát sứ ở cấp tỉnh) nhưng có sự cải biến phù hợp với thực tiễn Việt Nam. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Trong quá trình cải tổ bộ máy nhà nước nửa đầu thế kỉ XIX, bên cạnh việc kế thừa kinh nghiệm quản lí đất nước của các triều đại phong kiến Việt Nam trước đó (nhất là cải cách Lê Thánh Tông), vua Minh Mạng đã nghiên cứu, tham khảo và học tập chủ yếu mô hình tổ chức hành chính của vương triều đương thời ở Trung Quốc là nhà Thanh (tiêu biểu qua thiết chế Nội các, Cơ mật viện tương tự Quân cơ xứ, Đô sát viện và hệ thống Tổng đốc - Tuần phủ, Bố chính sứ - Án sát sứ ở cấp tỉnh) nhưng có sự cải biến phù hợp với thực tiễn Việt Nam. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai vì nhà Nguyên (thế kỉ XIII - XIV) ở Trung Quốc không phải hình mẫu tổ chức hành chính được vua Minh Mạng tham khảo.",
+          "B": "Đúng vì cuộc cải cách hành chính của vua Minh Mạng được thực hiện trên cơ sở kế thừa truyền thống trong nước (thời Lê Thánh Tông) kết hợp học tập có chọn lọc mô hình tổ chức bộ máy nhà nước của vương triều nhà Thanh (Trung Quốc).",
+          "C": "Sai vì mô hình nhà Tống (thế kỉ X - XIII) ảnh hưởng nhiều đến thể chế thời Lý - Trần trước kia hơn là triều Nguyễn thế kỉ XIX.",
+          "D": "Sai vì mô hình nhà Đường (thế kỉ VII - X) cách xa thời đại triều Nguyễn hơn một thiên niên kỉ, không phải mô hình trực tiếp mà vua Minh Mạng học tập."
+        },
+        "visual_summary_md": "`Kế thừa mô hình Lê Thánh Tông (Đại Việt)` + `Học tập có cải biến mô hình NHÀ THANH (Trung Quốc)` -> `Mô hình hành chính tập quyền thời Minh Mạng (Nội các, Cơ mật viện, Tổng đốc - Tuần phủ)`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 - Bộ Kết nối tri thức, Cánh diều, Chân trời sáng tạo (Bài Cuộc cải cách của Minh Mạng)",
+            "verbatim_quote": "Cuộc cải cách hành chính của vua Minh Mạng được tiến hành trên cơ sở kế thừa mô hình thời Lê Thánh Tông và học tập một số yếu tố trong mô hình tổ chức nhà nước của triều Thanh (Trung Quốc) phù hợp với điều kiện cụ thể của Việt Nam.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "d48bd7c1fa623c2a21901a9aa904c5cd296f87f801d4705933864253b46cbf74",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Nhà Nguyên",
+          "Nhà Thanh",
+          "Nhà Tống",
+          "Nhà Đường"
+        ]
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0029",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 29,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "van_dung",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây phản ánh đúng điểm giống nhau trong cải cách của Hồ Quý Ly (thế kỉ XV) và vua Minh Mạng (nửa đầu thế kỉ XIX)?",
+        "stem": "Nội dung nào sau đây phản ánh đúng điểm giống nhau trong cải cách của Hồ Quý Ly (thế kỉ XV) và vua Minh Mạng (nửa đầu thế kỉ XIX)?",
+        "options": [
+          "Được tiến hành khi đất nước đang lâm vào tình trang khủng hoảng trầm trọng.",
+          "Cải cách nhằm tăng cường quyền lực của vua và hiệu quả của bộ máy nhà nước",
+          "Cải cách nhằm hướng đến cải thiện dân sinh, phát triển kinh tế - xã hội đất nước",
+          "Cải cách nặng về mô phỏng, dập khuôn bên ngoài mà ít có sự sáng tạo, cải biến"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Được tiến hành khi đất nước đang lâm vào tình trang khủng hoảng trầm trọng."
+          },
+          {
+            "key": "B",
+            "text": "Cải cách nhằm tăng cường quyền lực của vua và hiệu quả của bộ máy nhà nước"
+          },
+          {
+            "key": "C",
+            "text": "Cải cách nhằm hướng đến cải thiện dân sinh, phát triển kinh tế - xã hội đất nước"
+          },
+          {
+            "key": "D",
+            "text": "Cải cách nặng về mô phỏng, dập khuôn bên ngoài mà ít có sự sáng tạo, cải biến"
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Mặc dù diễn ra ở hai thời kì lịch sử và bối cảnh cụ thể khác nhau (Hồ Quý Ly cải cách cuối thế kỉ XIV - đầu thế kỉ XV để giải quyết khủng hoảng cuối thời Trần; vua Minh Mạng cải cách nửa đầu thế kỉ XIX để hoàn thiện bộ máy hành chính đầu thời Nguyễn), hai cuộc cải cách có điểm gặp gỡ quan trọng về mục tiêu chính trị: đều chú trọng củng cố chế độ quân chủ trung ương tập quyền, hạn chế các thế lực phân tán/cát cứ để tăng cường quyền lực của nhà vua (triều đình trung ương) và nâng cao hiệu lực, hiệu quả hoạt động của bộ máy nhà nước. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Mặc dù diễn ra ở hai thời kì lịch sử và bối cảnh cụ thể khác nhau (Hồ Quý Ly cải cách cuối thế kỉ XIV - đầu thế kỉ XV để giải quyết khủng hoảng cuối thời Trần; vua Minh Mạng cải cách nửa đầu thế kỉ XIX để hoàn thiện bộ máy hành chính đầu thời Nguyễn), hai cuộc cải cách có điểm gặp gỡ quan trọng về mục tiêu chính trị: đều chú trọng củng cố chế độ quân chủ trung ương tập quyền, hạn chế các thế lực phân tán/cát cứ để tăng cường quyền lực của nhà vua (triều đình trung ương) và nâng cao hiệu lực, hiệu quả hoạt động của bộ máy nhà nước. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai vì chỉ cải cách của Hồ Quý Ly diễn ra khi triều Trần lâm vào khủng hoảng suy vong trầm trọng; còn cải cách của Minh Mạng diễn ra khi triều Nguyễn mới xác lập và cần kiện toàn bộ máy thống nhất.",
+          "B": "Đúng vì cả Hồ Quý Ly và vua Minh Mạng đều tiến hành cải tổ hệ thống chính trị - hành chính nhằm hạn chế thế lực phân quyền địa phương/quý tộc, tăng cường quyền lực của nhà nước trung ương (nhà vua) và nâng cao hiệu quả quản lí của bộ máy nhà nước.",
+          "C": "Sai vì cải cách của Minh Mạng nặng về củng cố quyền lực hành chính của vương triều mà ít chú ý cải thiện dân sinh.",
+          "D": "Sai vì cả hai cuộc cải cách đều thể hiện tinh thần chủ động, sáng tạo, cải biến cho phù hợp với thực tiễn đất nước chứ không dập khuôn máy móc bên ngoài."
+        },
+        "visual_summary_md": "`Cải cách Hồ Quý Ly (cuối TK XIV - đầu TK XV)` & `Cải cách Minh Mạng (nửa đầu TK XIX)` -> **Điểm giống nhau cốt lõi:** `Củng cố trung ương tập quyền, tăng cường quyền lực của vua và hiệu quả bộ máy nhà nước`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 - 3 bộ sách GDPT 2018, Bài 9 & Bài 11",
+            "verbatim_quote": "Cuộc cải cách của Hồ Quý Ly: Chính trị - Quân sự (củng cố tập quyền...)... hạn chế thế lực quý tộc nhà Trần. Cuộc cải cách của Minh Mạng: Hoàn thiện Nội các (1829) và Cơ mật viện (1834), củng cố Lục bộ, Đô sát viện; chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên đặt dưới sự quản lý trực tiếp của triều đình trung ương.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 - Bộ Kết nối tri thức, Cánh diều, Chân trời sáng tạo (Chủ đề Một số cuộc cải cách lớn trong lịch sử Việt Nam)",
+            "verbatim_quote": "Các cuộc cải cách của Hồ Quý Ly, Lê Thánh Tông và Minh Mạng đều hướng tới củng cố chế độ quân chủ trung ương tập quyền, tăng cường quyền lực của nhà vua và nâng cao hiệu quả quản lí của bộ máy nhà nước.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "b30389d241f649511f8b1da52a9572e7bc2713e59a517bed484c4a097bab904d",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Được tiến hành khi đất nước đang lâm vào tình trang khủng hoảng trầm trọng.",
+          "Cải cách nhằm tăng cường quyền lực của vua và hiệu quả của bộ máy nhà nước",
+          "Cải cách nhằm hướng đến cải thiện dân sinh, phát triển kinh tế - xã hội đất nước",
+          "Cải cách nặng về mô phỏng, dập khuôn bên ngoài mà ít có sự sáng tạo, cải biến"
+        ]
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0031",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 31,
+        "topic": "Bài 11: Cuộc cải cách của Minh Mạng (nửa đầu thế kỉ XIX)",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Một trong những đặc điểm cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX) là",
+        "stem": "Một trong những đặc điểm cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX) là",
+        "options": [
+          "mang tính cưỡng bức, nặng về mô phỏng bên ngoài",
+          "chủ yếu diễn ra trên lĩnh vực chính trị, hành chính",
+          "ảnh hưởng trực tiếp đến khối đại đoàn kết dân tộc",
+          "không tạo điều kiện cho sự phát triển kinh tế đất nước"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "mang tính cưỡng bức, nặng về mô phỏng bên ngoài"
+          },
+          {
+            "key": "B",
+            "text": "chủ yếu diễn ra trên lĩnh vực chính trị, hành chính"
+          },
+          {
+            "key": "C",
+            "text": "ảnh hưởng trực tiếp đến khối đại đoàn kết dân tộc"
+          },
+          {
+            "key": "D",
+            "text": "không tạo điều kiện cho sự phát triển kinh tế đất nước"
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX, trọng tâm là các năm 1831 – 1832) được triển khai trên nhiều mặt nhưng chủ yếu và nổi bật nhất là trên lĩnh vực chính trị, hành chính. Ở trung ương, nhà vua hoàn thiện Nội các, lập Cơ mật viện, củng cố Lục bộ và Đô sát viện; ở địa phương, xóa bỏ Bắc Thành và Gia Định Thành, chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên, đồng thời thực hiện chính sách 'cải thổ quy lưu' đối với vùng dân tộc thiểu số nhằm tập trung quyền lực cao độ về triều đình trung ương. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX, trọng tâm là các năm 1831 – 1832) được triển khai trên nhiều mặt nhưng chủ yếu và nổi bật nhất là trên lĩnh vực chính trị, hành chính. Ở trung ương, nhà vua hoàn thiện Nội các, lập Cơ mật viện, củng cố Lục bộ và Đô sát viện; ở địa phương, xóa bỏ Bắc Thành và Gia Định Thành, chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên, đồng thời thực hiện chính sách 'cải thổ quy lưu' đối với vùng dân tộc thiểu số nhằm tập trung quyền lực cao độ về triều đình trung ương. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai vì cuộc cải cách của vua Minh Mạng xuất phát từ yêu cầu thực tiễn thống nhất quản lý đất nước, kế thừa truyền thống quân chủ Đại Việt chứ không mang tính cưỡng bức hay mô phỏng máy móc bên ngoài.",
+          "B": "Đúng vì cải cách tổ chức bộ máy nhà nước và đơn vị hành chính từ trung ương đến địa phương (chia 30 tỉnh và 1 phủ Thừa Thiên) là trọng tâm cốt lõi nhất của cuộc cải cách Minh Mạng.",
+          "C": "Sai vì chính sách hành chính thống nhất và 'cải thổ quy lưu' góp phần củng cố sự thống nhất quốc gia chứ không gây chia rẽ khối đại đoàn kết dân tộc.",
+          "D": "Sai vì bộ máy hành chính thống nhất cùng việc đo đạc lại ruộng đất (lập địa bạ Nam Kì năm 1836), khẩn hoang, trị thủy đã góp phần ổn định và thúc đẩy kinh tế phát triển."
+        },
+        "visual_summary_md": "**Đặc điểm trọng tâm cải cách Minh Mạng (nửa đầu thế kỉ XIX):**\n- **Bối cảnh:** Bắc Thành & Gia Định Thành mang tính phân quyền $\\rightarrow$ cần thống nhất quản lý.\n- **Trọng tâm (Chính trị - Hành chính):**\n  + *Trung ương:* Hoàn thiện Nội các (1829), lập Cơ mật viện (1834), Lục bộ, Đô sát viện.\n  + *Địa phương (1831 – 1832):* Chia cả nước thành **30 tỉnh + 1 phủ Thừa Thiên**; thực hiện *\"cải thổ quy lưu\"*.\n- **Ý nghĩa:** Thống nhất đơn vị hành chính cả nước, đặt nền móng phân chia tỉnh thành Việt Nam hiện nay.",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 — 3 bộ SGK GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Bài 11",
+            "verbatim_quote": "Hành chính trung ương: Hoàn thiện Nội các (1829) và Cơ mật viện (1834 - bàn việc cơ mật trọng đại), củng cố Lục bộ, Đô sát viện. Hành chính địa phương (quan trọng bậc nhất): Năm 1831 - 1832, bãi bỏ Bắc Thành và Gia Định Thành, chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên đặt dưới sự quản lý trực tiếp của triều đình trung ương.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 11, Bộ Chân trời sáng tạo, tr. 75 (Tư liệu chuẩn #55)",
+            "verbatim_quote": "Cuộc cải cách của vua Minh Mạng diễn ra trên nhiều lĩnh vực và lĩnh vực nào cũng để lại dấu ấn tích cực và bài học lịch sử cho hậu thế.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "c932899987dc7bedd5dcc876ee6ae68bc51f6f3ad2952948d5e7a0a06f5ea380",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "mang tính cưỡng bức, nặng về mô phỏng bên ngoài",
+          "chủ yếu diễn ra trên lĩnh vực chính trị, hành chính",
+          "ảnh hưởng trực tiếp đến khối đại đoàn kết dân tộc",
+          "không tạo điều kiện cho sự phát triển kinh tế đất nước"
+        ]
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0019",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 19,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "van_dung",
+        "shared_context": "",
+        "q": "Một trong những di sản lớn nhất trong cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX) còn giá trị đến ngày nay là",
+        "stem": "Một trong những di sản lớn nhất trong cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX) còn giá trị đến ngày nay là",
+        "options": [
+          "cách thức tổ chức bộ máy nhà nước ở trung ương.",
+          "cách thức phân chia đơn vị hành chính cấp tỉnh.",
+          "tập trung cao độ quyền lực vào trong tay nhà vua.",
+          "ưu tiên bổ nhiệm quan lại là người ở địa phương."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "cách thức tổ chức bộ máy nhà nước ở trung ương."
+          },
+          {
+            "key": "B",
+            "text": "cách thức phân chia đơn vị hành chính cấp tỉnh."
+          },
+          {
+            "key": "C",
+            "text": "tập trung cao độ quyền lực vào trong tay nhà vua."
+          },
+          {
+            "key": "D",
+            "text": "ưu tiên bổ nhiệm quan lại là người ở địa phương."
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Trong toàn bộ những cải cách của vua Minh Mạng nửa đầu thế kỉ XIX, việc bãi bỏ các trấn/thành trung gian để xác lập đơn vị hành chính cấp tỉnh thống nhất từ Bắc vào Nam (30 tỉnh và 1 phủ Thừa Thiên) được thực hiện trên cơ sở khảo sát kĩ lưỡng về địa hình, kinh tế, dân số và văn hóa. Đây chính là di sản lớn nhất còn nguyên giá trị kế thừa đối với quy hoạch đơn vị hành chính cấp tỉnh của Việt Nam ngày nay (nhiều địa danh tỉnh như Hà Nội, Ninh Bình, Thanh Hóa, Nghệ An, Hà Tĩnh, Quảng Bình, Quảng Trị, Quảng Nam, Quảng Ngãi, Bình Định, Phú Yên, Khánh Hòa, Bình Thuận, Vĩnh Long, An Giang... ra đời hoặc định hình từ thời Minh Mạng). Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Trong toàn bộ những cải cách của vua Minh Mạng nửa đầu thế kỉ XIX, việc bãi bỏ các trấn/thành trung gian để xác lập đơn vị hành chính cấp tỉnh thống nhất từ Bắc vào Nam (30 tỉnh và 1 phủ Thừa Thiên) được thực hiện trên cơ sở khảo sát kĩ lưỡng về địa hình, kinh tế, dân số và văn hóa. Đây chính là di sản lớn nhất còn nguyên giá trị kế thừa đối với quy hoạch đơn vị hành chính cấp tỉnh của Việt Nam ngày nay (nhiều địa danh tỉnh như Hà Nội, Ninh Bình, Thanh Hóa, Nghệ An, Hà Tĩnh, Quảng Bình, Quảng Trị, Quảng Nam, Quảng Ngãi, Bình Định, Phú Yên, Khánh Hòa, Bình Thuận, Vĩnh Long, An Giang... ra đời hoặc định hình từ thời Minh Mạng). Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai vì cách thức tổ chức bộ máy trung ương của nhà nước quân chủ chuyên chế (Lục bộ, Nội các, Cơ mật viện của hoàng đế) không còn phù hợp với nhà nước pháp quyền hiện đại.",
+          "B": "Đúng vì việc phân chia đơn vị hành chính cấp tỉnh trên phạm vi cả nước dựa vào vị trí địa lí, quy mô dân cư, phong tục tập quán và tên gọi nhiều tỉnh thời Minh Mạng vẫn là di sản lớn còn giá trị thực tiễn đến ngày nay.",
+          "C": "Sai vì nguyên tắc tập trung cao độ quyền lực vào cá nhân nhà vua thuộc thể chế quân chủ chuyên chế đã kết thúc sau Cách mạng tháng Tám năm 1945.",
+          "D": "Sai vì vua Minh Mạng thực thi nghiêm ngặt chế độ 'hồi tỵ' (không bổ nhiệm quan lại cai trị chính quê hương mình) và 'cải thổ quy lưu', chứ không ưu tiên bổ nhiệm người địa phương."
+        },
+        "visual_summary_md": "`Cải cách hành chính địa phương thời Minh Mạng (1831 - 1832)` -> **Di sản lớn nhất còn giá trị đến ngày nay:** `Cách thức phân chia đơn vị hành chính cấp tỉnh trên phạm vi toàn quốc`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 - 3 bộ sách GDPT 2018, Bài 11",
+            "verbatim_quote": "Ý nghĩa: Thống nhất đơn vị hành chính quốc gia trên cả nước, đặt nền móng cho sự phân chia tỉnh thành của Việt Nam hiện nay.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 - Bộ Kết nối tri thức, Cánh diều, Chân trời sáng tạo (Bài Cuộc cải cách của Minh Mạng)",
+            "verbatim_quote": "Cách thức phân chia đơn vị hành chính cấp tỉnh thời Minh Mạng dựa trên cơ sở khoa học, phù hợp về địa lí, dân cư là một trong những di sản lớn nhất còn giá trị đến ngày nay.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "58aa0bce7651f587a94291017e79e30f35e80a57990ae1081662e71aa8e5f126",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "cách thức tổ chức bộ máy nhà nước ở trung ương.",
+          "cách thức phân chia đơn vị hành chính cấp tỉnh.",
+          "tập trung cao độ quyền lực vào trong tay nhà vua.",
+          "ưu tiên bổ nhiệm quan lại là người ở địa phương."
+        ]
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0016",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 16,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Cuộc cải cách hành chính của vua Minh Mạng (nửa đầu thế kỉ XIX) không nhằm mục đích nào sau đây?",
+        "stem": "Cuộc cải cách hành chính của vua Minh Mạng (nửa đầu thế kỉ XIX) không nhằm mục đích nào sau đây?",
+        "options": [
+          "Khắc phục tình trạng phân quyền, thiếu thống nhất.",
+          "Tăng cường tính thống nhất và tiềm lực của đất nước.",
+          "Tập trung quyền lực và hoàn thiện bộ máy nhà nước.",
+          "Xóa bỏ tình trạng “bế quan tỏa cảng” của đất nước."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Khắc phục tình trạng phân quyền, thiếu thống nhất."
+          },
+          {
+            "key": "B",
+            "text": "Tăng cường tính thống nhất và tiềm lực của đất nước."
+          },
+          {
+            "key": "C",
+            "text": "Tập trung quyền lực và hoàn thiện bộ máy nhà nước."
+          },
+          {
+            "key": "D",
+            "text": "Xóa bỏ tình trạng “bế quan tỏa cảng” của đất nước."
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Cuộc cải cách hành chính của vua Minh Mạng hướng tới các mục tiêu trọng tâm: khắc phục triệt để tình trạng phân quyền thiếu thống nhất từ thời Gia Long, hoàn thiện bộ máy nhà nước từ trung ương đến địa phương, tập trung quyền lực vào tay nhà vua và tăng cường tính thống nhất của quốc gia. Tuy nhiên, do hạn chế của tư duy phong kiến bảo thủ trước sự bành trướng của tư bản phương Tây, vua Minh Mạng vẫn duy trì chính sách khép kín chứ hoàn toàn không nhằm xóa bỏ tình trạng 'bế quan tỏa cảng'. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Cuộc cải cách hành chính của vua Minh Mạng hướng tới các mục tiêu trọng tâm: khắc phục triệt để tình trạng phân quyền thiếu thống nhất từ thời Gia Long, hoàn thiện bộ máy nhà nước từ trung ương đến địa phương, tập trung quyền lực vào tay nhà vua và tăng cường tính thống nhất của quốc gia. Tuy nhiên, do hạn chế của tư duy phong kiến bảo thủ trước sự bành trướng của tư bản phương Tây, vua Minh Mạng vẫn duy trì chính sách khép kín chứ hoàn toàn không nhằm xóa bỏ tình trạng 'bế quan tỏa cảng'. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai (loại) vì khắc phục tình trạng phân quyền, thiếu thống nhất của Bắc Thành và Gia Định Thành là mục đích trực tiếp hàng đầu của cải cách Minh Mạng.",
+          "B": "Sai (loại) vì thông qua việc thống nhất bộ máy quản lí quốc gia, vua Minh Mạng hướng tới tăng cường tính thống nhất và củng cố tiềm lực của đất nước.",
+          "C": "Sai (loại) vì tập trung quyền lực tuyệt đối vào tay hoàng đế và hoàn thiện bộ máy nhà nước quân chủ chuyên chế là mục tiêu cốt lõi của cải cách.",
+          "D": "Đúng (chọn) vì dưới thời Minh Mạng, nhà Nguyễn không xóa bỏ mà ngược lại càng siết chặt chính sách hạn chế giao thương với phương Tây ('bế quan tỏa cảng') và cấm đạo Thiên Chúa."
+        },
+        "visual_summary_md": "**Mục đích cải cách Minh Mạng:**\n- Khắc phục phân quyền, thiếu thống nhất.\n- Tập trung quyền lực vào tay vua, hoàn thiện bộ máy.\n- Tăng cường tính thống nhất quốc gia.\n- *(KHÔNG xóa bỏ 'bế quan tỏa cảng' — đây là hạn chế đối ngoại của triều Nguyễn).*",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 - 3 bộ sách GDPT 2018, Bài 11",
+            "verbatim_quote": "Năm 1831 - 1832, bãi bỏ Bắc Thành và Gia Định Thành, chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên đặt dưới sự quản lý trực tiếp của triều đình trung ương... Ý nghĩa: Thống nhất đơn vị hành chính quốc gia trên cả nước.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 - Bộ Kết nối tri thức, Cánh diều, Chân trời sáng tạo (Bài Cuộc cải cách của Minh Mạng)",
+            "verbatim_quote": "Cải cách hành chính của vua Minh Mạng nhằm tập trung quyền lực vào tay vua, khắc phục tình trạng phân quyền và nâng cao hiệu quả quản lí đất nước, nhưng triều Nguyễn vẫn duy trì chính sách đóng cửa với phương Tây.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "e6859196b092753c2c9ee6a8211309b3d877dcc2010f5755e20999fd0a156994",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Khắc phục tình trạng phân quyền, thiếu thống nhất.",
+          "Tăng cường tính thống nhất và tiềm lực của đất nước.",
+          "Tập trung quyền lực và hoàn thiện bộ máy nhà nước.",
+          "Xóa bỏ tình trạng “bế quan tỏa cảng” của đất nước."
+        ]
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0024",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 24,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "van_dung",
+        "shared_context": "",
+        "q": "Cuộc cải cách của vua Minh Mạng nửa đầu thế kỉ XIX đã đưa đến",
+        "stem": "Cuộc cải cách của vua Minh Mạng nửa đầu thế kỉ XIX đã đưa đến",
+        "options": [
+          "sự phát triển thịnh trị đạt đến đỉnh cao trong lịch sử của chế độ quân chủ Việt Nam",
+          "sự xác lập của mô hình quản lý nhà nước hoàn toàn độc đáo so với thế giới lúc bấy giờ",
+          "sự xác lập của nền quân chủ chuyên chế trung ương tập quyền cao độ mang tính quan liêu.",
+          "sự xác lập của nền quân chủ chuyên chế trung ương tập quyền cao độ mang tính quý tộc."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "sự phát triển thịnh trị đạt đến đỉnh cao trong lịch sử của chế độ quân chủ Việt Nam"
+          },
+          {
+            "key": "B",
+            "text": "sự xác lập của mô hình quản lý nhà nước hoàn toàn độc đáo so với thế giới lúc bấy giờ"
+          },
+          {
+            "key": "C",
+            "text": "sự xác lập của nền quân chủ chuyên chế trung ương tập quyền cao độ mang tính quan liêu."
+          },
+          {
+            "key": "D",
+            "text": "sự xác lập của nền quân chủ chuyên chế trung ương tập quyền cao độ mang tính quý tộc."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Thông qua việc xóa bỏ các thiết chế phân quyền (Bắc Thành, Gia Định Thành, thổ quan thế tập), hoàn thiện hệ thống cơ quan tham mưu - giám sát ở trung ương (Nội các, Cơ mật viện, Đô sát viện, Lục bộ, Lục khoa) và vận hành bộ máy bằng hệ thống quy chế hành chính - pháp luật nghiêm ngặt với đội ngũ quan lại khoa bảng hưởng lương bổng nhà nước, cuộc cải cách của vua Minh Mạng đã đưa đến sự xác lập của nền quân chủ chuyên chế trung ương tập quyền cao độ mang tính quan liêu. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Thông qua việc xóa bỏ các thiết chế phân quyền (Bắc Thành, Gia Định Thành, thổ quan thế tập), hoàn thiện hệ thống cơ quan tham mưu - giám sát ở trung ương (Nội các, Cơ mật viện, Đô sát viện, Lục bộ, Lục khoa) và vận hành bộ máy bằng hệ thống quy chế hành chính - pháp luật nghiêm ngặt với đội ngũ quan lại khoa bảng hưởng lương bổng nhà nước, cuộc cải cách của vua Minh Mạng đã đưa đến sự xác lập của nền quân chủ chuyên chế trung ương tập quyền cao độ mang tính quan liêu. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai vì thời kì phát triển thịnh trị đạt đến đỉnh cao của chế độ quân chủ phong kiến Việt Nam là thời Lê sơ (triều vua Lê Thánh Tông ở thế kỉ XV), không phải thời Nguyễn thế kỉ XIX.",
+          "B": "Sai vì mô hình nhà nước thời Minh Mạng kế thừa cải cách Lê Thánh Tông và học tập mô hình nhà Thanh (Trung Quốc) nên không phải hoàn toàn độc đáo, khác biệt tuyệt đối với thế giới.",
+          "C": "Đúng vì cuộc cải cách của vua Minh Mạng đã hoàn thiện bộ máy hành chính quy củ, tuyển chọn quan lại qua khoa cử Nho học và tập trung mọi quyền hành về tay hoàng đế, đưa đến sự xác lập nền quân chủ chuyên chế trung ương tập quyền cao độ mang tính quan liêu.",
+          "D": "Sai vì nền quân chủ mang tính quý tộc (quý tộc tông thất nắm giữ các chức vụ then chốt, chế độ thái ấp điền trang) là đặc trưng của thời Lý - Trần, không phải thời Minh Mạng."
+        },
+        "visual_summary_md": "**Tiến trình thể chế quân chủ Việt Nam:**\n`Thời Lý - Trần: Quân chủ tập quyền mang tính QUÝ TỘC` -> `Thời Lê Thánh Tông (TK XV): Đỉnh cao thịnh trị quân chủ quan liêu` -> `Thời Minh Mạng (nửa đầu TK XIX): Quân chủ chuyên chế trung ương tập quyền cao độ mang tính QUAN LIÊU`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 - 3 bộ sách GDPT 2018, Bài 10 & Bài 11",
+            "verbatim_quote": "Cải cách của Lê Thánh Tông: Đưa chế độ quân chủ chuyên chế trung ương tập quyền và văn minh Đại Việt đạt tới đỉnh cao phát triển rực rỡ nhất trong lịch sử phong kiến Việt Nam. Cải cách của Minh Mạng: Hoàn thiện Nội các và Cơ mật viện, củng cố Lục bộ, Đô sát viện; chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên đặt dưới sự quản lý trực tiếp của triều đình trung ương.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 - Bộ Kết nối tri thức, Cánh diều, Chân trời sáng tạo (Bài Cuộc cải cách của Minh Mạng)",
+            "verbatim_quote": "Cuộc cải cách của vua Minh Mạng đã đưa đến sự xác lập của nền quân chủ chuyên chế trung ương tập quyền cao độ mang tính quan liêu ở Việt Nam nửa đầu thế kỉ XIX.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "b0b5ce1df27e8af6af3814f8070473215e7e93eed5a4ee18ec310662baceedc0",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "sự phát triển thịnh trị đạt đến đỉnh cao trong lịch sử của chế độ quân chủ Việt Nam",
+          "sự xác lập của mô hình quản lý nhà nước hoàn toàn độc đáo so với thế giới lúc bấy giờ",
+          "sự xác lập của nền quân chủ chuyên chế trung ương tập quyền cao độ mang tính quan liêu.",
+          "sự xác lập của nền quân chủ chuyên chế trung ương tập quyền cao độ mang tính quý tộc."
+        ]
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0015",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 15,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX) được thực hiện trong bối cảnh",
+        "stem": "Cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX) được thực hiện trong bối cảnh",
+        "options": [
+          "tình hình an ninh – xã hội ở nhiều địa phương bất ổn",
+          "bộ máy nhà nước phong kiến cơ bản đã hoàn chỉnh.",
+          "tình trạng phân quyền, thiếu thống nhất đã khắc phục.",
+          "phương thức sản xuất tư bản chủ nghĩa thâm nhập mạnh"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "tình hình an ninh – xã hội ở nhiều địa phương bất ổn"
+          },
+          {
+            "key": "B",
+            "text": "bộ máy nhà nước phong kiến cơ bản đã hoàn chỉnh."
+          },
+          {
+            "key": "C",
+            "text": "tình trạng phân quyền, thiếu thống nhất đã khắc phục."
+          },
+          {
+            "key": "D",
+            "text": "phương thức sản xuất tư bản chủ nghĩa thâm nhập mạnh"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX) diễn ra trong bối cảnh nhà Nguyễn tuy đã xác lập vương quyền trên toàn quốc từ năm 1802 nhưng tổ chức bộ máy nhà nước còn thiếu đồng bộ, phân tán (tồn tại Bắc Thành, Gia Định Thành với quyền lực lớn của quan Tổng trấn); đồng thời tình hình kinh tế khó khăn, nạn tham nhũng của quan lại và tình hình an ninh - xã hội ở nhiều địa phương bất ổn với hàng trăm cuộc khởi nghĩa nổ ra. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX) diễn ra trong bối cảnh nhà Nguyễn tuy đã xác lập vương quyền trên toàn quốc từ năm 1802 nhưng tổ chức bộ máy nhà nước còn thiếu đồng bộ, phân tán (tồn tại Bắc Thành, Gia Định Thành với quyền lực lớn của quan Tổng trấn); đồng thời tình hình kinh tế khó khăn, nạn tham nhũng của quan lại và tình hình an ninh - xã hội ở nhiều địa phương bất ổn với hàng trăm cuộc khởi nghĩa nổ ra. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng vì đầu thế kỉ XIX trước khi cải cách, bộ máy hành chính còn phân tán trong khi tình hình an ninh - xã hội ở nhiều địa phương bất ổn, nhiều cuộc nổi dậy của nông dân và dân tộc thiểu số diễn ra.",
+          "B": "Sai vì bộ máy nhà nước thời Gia Long mới dừng ở mức thiết lập bước đầu, chưa hoàn chỉnh và thiếu thống nhất.",
+          "C": "Sai vì tình trạng phân quyền, thiếu thống nhất (biểu hiện qua Bắc Thành, Gia Định Thành và chế độ thổ quan) vẫn còn tồn tại và chính là vấn đề cần cải cách.",
+          "D": "Sai vì phương thức sản xuất tư bản chủ nghĩa không thâm nhập mạnh vào Việt Nam nửa đầu thế kỉ XIX do chính sách đóng cửa và kinh tế tiểu nông tự cấp tự túc."
+        },
+        "visual_summary_md": "**Bối cảnh lịch sử trước cải cách Minh Mạng:**\n`Bộ máy nhà nước phân tán, thiếu thống nhất` + `Tình hình an ninh - xã hội ở nhiều địa phương bất ổn (khởi nghĩa nổ ra nhiều nơi)` -> `Vua Minh Mạng tiến hành cải cách toàn diện`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 - 3 bộ sách GDPT 2018, Bài 11",
+            "verbatim_quote": "Nhà Nguyễn thành lập (1802) trên lãnh thổ thống nhất rộng lớn từ ải Nam Quan đến mũi Cà Mau nhưng thời Gia Long còn duy trì hai khu vực tự trị lớn là Bắc Thành và Gia Định Thành tiềm ẩn nguy cơ phân quyền.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 - Bộ Kết nối tri thức, Cánh diều, Chân trời sáng tạo (Bài Cuộc cải cách của Minh Mạng)",
+            "verbatim_quote": "Trong những thập niên đầu thế kỉ XIX, bộ máy chính quyền chưa hoàn thiện, nạn quan lại tham nhũng và tình hình an ninh - xã hội ở nhiều địa phương bất ổn đặt ra yêu cầu cấp thiết phải cải cách nhà nước.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "389e29563980831a4472f814aaebdf8effaea34a0fe604a1a825704fc6cc8028",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "tình hình an ninh – xã hội ở nhiều địa phương bất ổn",
+          "bộ máy nhà nước phong kiến cơ bản đã hoàn chỉnh.",
+          "tình trạng phân quyền, thiếu thống nhất đã khắc phục.",
+          "phương thức sản xuất tư bản chủ nghĩa thâm nhập mạnh"
+        ]
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0020",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 20,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "van_dung",
+        "shared_context": "",
+        "q": "Cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX) và cuộc cải cách của vua Lê Thánh Tông (thế kỉ XV) có điểm khác biệt nào sau đây?",
+        "stem": "Cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX) và cuộc cải cách của vua Lê Thánh Tông (thế kỉ XV) có điểm khác biệt nào sau đây?",
+        "options": [
+          "Thành lập lục Bộ để giúp việc cho nhà vua.",
+          "Tăng cường quyền lực tuyệt đối của nhà vua.",
+          "Thành lập các cơ quan Nội các và Cơ mật viện.",
+          "Củng cố chế độ quân chủ chuyên chế tập quyền."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Thành lập lục Bộ để giúp việc cho nhà vua."
+          },
+          {
+            "key": "B",
+            "text": "Tăng cường quyền lực tuyệt đối của nhà vua."
+          },
+          {
+            "key": "C",
+            "text": "Thành lập các cơ quan Nội các và Cơ mật viện."
+          },
+          {
+            "key": "D",
+            "text": "Củng cố chế độ quân chủ chuyên chế tập quyền."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Cả hai cuộc cải cách của vua Lê Thánh Tông (thế kỉ XV) và vua Minh Mạng (nửa đầu thế kỉ XIX) đều có điểm chung là duy trì Lục bộ chịu sự chỉ đạo trực tiếp của hoàng đế, tăng cường quyền lực tuyệt đối của nhà vua và củng cố chế độ quân chủ chuyên chế trung ương tập quyền. Điểm khác biệt tiêu biểu về thiết chế trung ương là vua Minh Mạng đã cho thành lập thêm hai cơ quan trọng yếu mới là Nội các (năm 1829) và Cơ mật viện (năm 1834) để tham mưu, xử lí văn thư và bàn việc quốc sự tối mật (trong khi thời Lê Thánh Tông sử dụng Hàn lâm viện và Đông các). Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Cả hai cuộc cải cách của vua Lê Thánh Tông (thế kỉ XV) và vua Minh Mạng (nửa đầu thế kỉ XIX) đều có điểm chung là duy trì Lục bộ chịu sự chỉ đạo trực tiếp của hoàng đế, tăng cường quyền lực tuyệt đối của nhà vua và củng cố chế độ quân chủ chuyên chế trung ương tập quyền. Điểm khác biệt tiêu biểu về thiết chế trung ương là vua Minh Mạng đã cho thành lập thêm hai cơ quan trọng yếu mới là Nội các (năm 1829) và Cơ mật viện (năm 1834) để tham mưu, xử lí văn thư và bàn việc quốc sự tối mật (trong khi thời Lê Thánh Tông sử dụng Hàn lâm viện và Đông các). Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai vì cả thời Lê Thánh Tông và thời Minh Mạng đều tổ chức Lục bộ (Lại, Hộ, Lễ, Binh, Hình, Công) trực tiếp giúp việc cho nhà vua, đây là điểm tương đồng.",
+          "B": "Sai vì tăng cường quyền lực tuyệt đối của nhà vua là điểm giống nhau nổi bật giữa hai cuộc cải cách.",
+          "C": "Đúng vì việc thành lập Nội các (1829) và Cơ mật viện (1834) ở trung ương là nét mới đặc trưng chỉ xuất hiện trong cải cách của vua Minh Mạng, chưa có trong cải cách của vua Lê Thánh Tông.",
+          "D": "Sai vì củng cố chế độ quân chủ chuyên chế trung ương tập quyền là mục tiêu và kết quả chung của cả hai cuộc cải cách."
+        },
+        "visual_summary_md": "| Nội dung đối chiếu | Lê Thánh Tông (TK XV) | Minh Mạng (nửa đầu TK XIX) |\n| --- | --- | --- |\n| **Giống nhau** | Vua nắm quyền tuyệt đối, chỉ đạo Lục bộ, củng cố quân chủ chuyên chế tập quyền |\n| **Khác biệt ở TW** | Hàn lâm viện, Đông các, Ngự sử đài | **Thành lập mới Nội các (1829), Đô sát viện (1832) và Cơ mật viện (1834)** |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 - 3 bộ sách GDPT 2018, Bài 10 & Bài 11",
+            "verbatim_quote": "Cải cách của Lê Thánh Tông: Bãi bỏ chức Tể tướng và Đại hành khiển, vua trực tiếp nắm mọi quyền hành và chỉ đạo 6 Bộ; đặt Lục khoa để giám sát Lục bộ và Ngự sử đài giám sát quan lại. Cải cách của Minh Mạng: Hoàn thiện Nội các (1829) và Cơ mật viện (1834 - bàn việc cơ mật trọng đại), củng cố Lục bộ, Đô sát viện.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "acf260486cc2c60819334bfdc892900bdce06994e49012f4e41c09a908eab0be",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Thành lập lục Bộ để giúp việc cho nhà vua.",
+          "Tăng cường quyền lực tuyệt đối của nhà vua.",
+          "Thành lập các cơ quan Nội các và Cơ mật viện.",
+          "Củng cố chế độ quân chủ chuyên chế tập quyền."
+        ]
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0011",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 11,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Công cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX) đã đem lại một trong những kết quả nào sau đây?",
+        "stem": "Công cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX) đã đem lại một trong những kết quả nào sau đây?",
+        "options": [
+          "Đưa đất nước phát triển lên chế độ tư bản chủ nghĩa.",
+          "Thúc đẩy bộ máy chính quyền các cấp hoạt động hiệu quả.",
+          "Góp phần mở cửa và hội nhập nền kinh tế khu vực.",
+          "Hoàn thành thống nhất đất nước về mặt lãnh thổ."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Đưa đất nước phát triển lên chế độ tư bản chủ nghĩa."
+          },
+          {
+            "key": "B",
+            "text": "Thúc đẩy bộ máy chính quyền các cấp hoạt động hiệu quả."
+          },
+          {
+            "key": "C",
+            "text": "Góp phần mở cửa và hội nhập nền kinh tế khu vực."
+          },
+          {
+            "key": "D",
+            "text": "Hoàn thành thống nhất đất nước về mặt lãnh thổ."
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Công cuộc cải cách của vua Minh Mạng nửa đầu thế kỉ XIX đã xóa bỏ tình trạng phân quyền cát cứ tiềm ẩn ở Bắc Thành, Gia Định Thành và vùng biên viễn, xác lập hệ thống hành chính đồng bộ từ trung ương xuống tỉnh, phủ, huyện/châu, tổng, xã. Kết quả nổi bật là hoàn thành thống nhất đất nước về mặt hành chính và thúc đẩy bộ máy chính quyền các cấp vận hành gọn nhẹ, chặt chẽ, hiệu quả hơn hẳn thời kì trước. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Công cuộc cải cách của vua Minh Mạng nửa đầu thế kỉ XIX đã xóa bỏ tình trạng phân quyền cát cứ tiềm ẩn ở Bắc Thành, Gia Định Thành và vùng biên viễn, xác lập hệ thống hành chính đồng bộ từ trung ương xuống tỉnh, phủ, huyện/châu, tổng, xã. Kết quả nổi bật là hoàn thành thống nhất đất nước về mặt hành chính và thúc đẩy bộ máy chính quyền các cấp vận hành gọn nhẹ, chặt chẽ, hiệu quả hơn hẳn thời kì trước. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai vì cải cách Minh Mạng nhằm củng cố chế độ quân chủ chuyên chế phong kiến, hoàn toàn không đưa đất nước phát triển lên chủ nghĩa tư bản.",
+          "B": "Đúng vì việc phân định rõ chức năng cơ quan trung ương, thống nhất cấp tỉnh địa phương và thiết lập cơ chế giám sát chặt chẽ đã thúc đẩy bộ máy chính quyền các cấp hoạt động thông suốt, hiệu quả hơn.",
+          "C": "Sai vì triều Nguyễn dưới thời Minh Mạng thực thi chính sách ngoại thương khép kín ('đóng cửa' hạn chế thương nhân phương Tây), không mở cửa hội nhập kinh tế khu vực.",
+          "D": "Sai vì đất nước đã thống nhất về mặt lãnh thổ trước khi vua Minh Mạng lên ngôi; cải cách Minh Mạng hoàn thành thống nhất đất nước về mặt hành chính - tổ chức nhà nước."
+        },
+        "visual_summary_md": "`Cải cách hành chính đồng bộ từ TW đến địa phương` -> **Kết quả:** `Hoàn thành thống nhất đất nước về hành chính` + `Bộ máy chính quyền các cấp hoạt động chặt chẽ, hiệu quả`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 11 - Bộ Chân trời sáng tạo, Bài 11 (Tư liệu chuẩn #55, tr.75)",
+            "verbatim_quote": "Cuộc cải cách của vua Minh Mạng diễn ra trên nhiều lĩnh vực và lĩnh vực nào cũng để lại dấu ấn tích cực và bài học lịch sử cho hậu thế.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 - Bộ Kết nối tri thức, Cánh diều, Chân trời sáng tạo (Bài Cuộc cải cách của Minh Mạng)",
+            "verbatim_quote": "Cải cách của vua Minh Mạng đã thống nhất hệ thống hành chính trong cả nước, kiện toàn bộ máy nhà nước gọn nhẹ, chặt chẽ, thúc đẩy chính quyền các cấp hoạt động hiệu quả.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "3e2df02774a86fbe4c9c643c1ad850aad81031e4e032c8c93eb02601cec31b8c",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Đưa đất nước phát triển lên chế độ tư bản chủ nghĩa.",
+          "Thúc đẩy bộ máy chính quyền các cấp hoạt động hiệu quả.",
+          "Góp phần mở cửa và hội nhập nền kinh tế khu vực.",
+          "Hoàn thành thống nhất đất nước về mặt lãnh thổ."
+        ]
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0007",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 7,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây không phải là hoạt động cải cách của vua Minh Mạng nửa đầu thế kỉ XIX?",
+        "stem": "Nội dung nào sau đây không phải là hoạt động cải cách của vua Minh Mạng nửa đầu thế kỉ XIX?",
+        "options": [
+          "Hoàn thiện cơ cấu, chức năng của Lục bộ",
+          "Ban hành chính sách hạn điền và hạn nô",
+          "Tăng cường giám sát lẫn nhau giữa các cơ quan",
+          "Phân chia lại đơn vị hành chính ở cấp địa phương"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Hoàn thiện cơ cấu, chức năng của Lục bộ"
+          },
+          {
+            "key": "B",
+            "text": "Ban hành chính sách hạn điền và hạn nô"
+          },
+          {
+            "key": "C",
+            "text": "Tăng cường giám sát lẫn nhau giữa các cơ quan"
+          },
+          {
+            "key": "D",
+            "text": "Phân chia lại đơn vị hành chính ở cấp địa phương"
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Cuộc cải cách của vua Minh Mạng nửa đầu thế kỉ XIX bao gồm việc kiện toàn cơ cấu Lục bộ, lập Nội các, Cơ mật viện, tăng cường giám sát quyền lực qua Đô sát viện - Lục khoa và chia lại đơn vị hành chính địa phương trên toàn quốc. Trong khi đó, chính sách 'hạn điền' và 'hạn nô' là nội dung cải cách nổi tiếng của Hồ Quý Ly vào cuối thời Trần - đầu thời Hồ nhằm hạn chế thế lực điền trang, thái ấp của quý tộc nhà Trần. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Cuộc cải cách của vua Minh Mạng nửa đầu thế kỉ XIX bao gồm việc kiện toàn cơ cấu Lục bộ, lập Nội các, Cơ mật viện, tăng cường giám sát quyền lực qua Đô sát viện - Lục khoa và chia lại đơn vị hành chính địa phương trên toàn quốc. Trong khi đó, chính sách 'hạn điền' và 'hạn nô' là nội dung cải cách nổi tiếng của Hồ Quý Ly vào cuối thời Trần - đầu thời Hồ nhằm hạn chế thế lực điền trang, thái ấp của quý tộc nhà Trần. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai (loại) vì hoàn thiện cơ cấu, quy định chặt chẽ chức năng của Lục bộ (Lại, Hộ, Lễ, Binh, Hình, Công) là nội dung quan trọng trong cải cách trung ương của Minh Mạng.",
+          "B": "Đúng (chọn) vì chính sách hạn điền (1397) và hạn nô (1401) là biện pháp cải cách kinh tế - xã hội của Hồ Quý Ly cuối thế kỉ XIV - đầu thế kỉ XV, không phải hoạt động cải cách của vua Minh Mạng.",
+          "C": "Sai (loại) vì vua Minh Mạng đặc biệt chú trọng cơ chế giám sát lẫn nhau giữa các cơ quan thông qua Đô sát viện, Lục khoa và phép 'hồi tỵ'.",
+          "D": "Sai (loại) vì phân chia lại đơn vị hành chính địa phương thành 30 tỉnh và 1 phủ Thừa Thiên chính là thành tựu nổi bật nhất của cải cách Minh Mạng."
+        },
+        "visual_summary_md": "| Nhà cải cách | Biện pháp đặc trưng phân biệt |\n| --- | --- |\n| **Hồ Quý Ly (cuối TK XIV - đầu TK XV)** | Phát hành tiền giấy, **chính sách hạn điền (1397) và hạn nô (1401)** |\n| **Minh Mạng (nửa đầu TK XIX)** | Hoàn thiện Lục bộ, lập Nội các, Cơ mật viện, Đô sát viện, chia 30 tỉnh |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 - 3 bộ sách GDPT 2018, Bài 9 & Bài 11",
+            "verbatim_quote": "Cuộc cải cách của Hồ Quý Ly: ban hành chính sách hạn điền năm 1397 và hạn nô năm 1401 để hạn chế thế lực quý tộc nhà Trần... Cuộc cải cách của Minh Mạng: Hoàn thiện Nội các (1829) và Cơ mật viện (1834), củng cố Lục bộ, Đô sát viện; chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "dbe24d4f5041e549fd7f9b3ba8049460118de59200c137d439b671ee330f67bf",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Hoàn thiện cơ cấu, chức năng của Lục bộ",
+          "Ban hành chính sách hạn điền và hạn nô",
+          "Tăng cường giám sát lẫn nhau giữa các cơ quan",
+          "Phân chia lại đơn vị hành chính ở cấp địa phương"
+        ]
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0018",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 18,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "van_dung",
+        "shared_context": "",
+        "q": "Cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX) và cuộc cải cách của vua Lê Thánh Tông (thế kỉ XV) có điểm giống nhau nào sau đây?",
+        "stem": "Cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX) và cuộc cải cách của vua Lê Thánh Tông (thế kỉ XV) có điểm giống nhau nào sau đây?",
+        "options": [
+          "Nâng cao vai trò quản lí của chính quyền ở trung ương.",
+          "Khuyến khích, tạo điều kiện cho ngoại thương phát triển.",
+          "Ưu tiên cho sự nghiệp thống nhất đất nước về lãnh thổ.",
+          "Chú trọng phát triển kinh tế, xã hội theo hướng tư bản."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Nâng cao vai trò quản lí của chính quyền ở trung ương."
+          },
+          {
+            "key": "B",
+            "text": "Khuyến khích, tạo điều kiện cho ngoại thương phát triển."
+          },
+          {
+            "key": "C",
+            "text": "Ưu tiên cho sự nghiệp thống nhất đất nước về lãnh thổ."
+          },
+          {
+            "key": "D",
+            "text": "Chú trọng phát triển kinh tế, xã hội theo hướng tư bản."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "So sánh cuộc cải cách của vua Lê Thánh Tông (nửa sau thế kỉ XV) và cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX), điểm tương đồng cốt lõi nhất là cả hai đều lấy cải cách hành chính - chính trị làm trọng tâm, kiên quyết xóa bỏ các khâu trung gian dễ dẫn tới cát cứ phân quyền (Lê Thánh Tông bỏ Tể tướng, chia 13 đạo thừa tuyên; Minh Mạng bỏ Bắc Thành, Gia Định Thành, chia 30 tỉnh), qua đó nâng cao vai trò quản lí trực tiếp, thống nhất của chính quyền trung ương và tập trung quyền lực vào tay nhà vua. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "So sánh cuộc cải cách của vua Lê Thánh Tông (nửa sau thế kỉ XV) và cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX), điểm tương đồng cốt lõi nhất là cả hai đều lấy cải cách hành chính - chính trị làm trọng tâm, kiên quyết xóa bỏ các khâu trung gian dễ dẫn tới cát cứ phân quyền (Lê Thánh Tông bỏ Tể tướng, chia 13 đạo thừa tuyên; Minh Mạng bỏ Bắc Thành, Gia Định Thành, chia 30 tỉnh), qua đó nâng cao vai trò quản lí trực tiếp, thống nhất của chính quyền trung ương và tập trung quyền lực vào tay nhà vua. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng vì cả hai cuộc cải cách của vua Lê Thánh Tông và vua Minh Mạng đều bãi bỏ các thiết chế trung gian/phân quyền, củng cố chế độ quân chủ chuyên chế tập quyền và nâng cao vai trò quản lí thống nhất của chính quyền trung ương.",
+          "B": "Sai vì cả vương triều Lê sơ và vương triều Nguyễn đều thực thi chính sách 'trọng nông ức thương', kiểm soát chặt chẽ ngoại thương chứ không khuyến khích ngoại thương tự do phát triển.",
+          "C": "Sai vì trước khi hai nhà vua tiến hành cải cách, lãnh thổ quốc gia đều đã thống nhất dưới một triều đình trung ương.",
+          "D": "Sai vì cả hai cuộc cải cách đều diễn ra trên nền tảng hệ tư tưởng Nho giáo nhằm củng cố chế độ phong kiến, không phát triển kinh tế - xã hội theo hướng tư bản chủ nghĩa."
+        },
+        "visual_summary_md": "| Tiêu chí so sánh | Cải cách Lê Thánh Tông (TK XV) | Cải cách Minh Mạng (nửa đầu TK XIX) |\n| --- | --- | --- |\n| **Điểm giống nhau** | Trọng tâm hành chính; xóa bỏ phân quyền; **nâng cao vai trò quản lí của chính quyền trung ương** & quyền lực tuyệt đối của vua; đề cao Nho giáo |\n| **Đơn vị địa phương** | 13 đạo thừa tuyên + phủ Trung Đô | 30 tỉnh + 1 phủ Thừa Thiên |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 - 3 bộ sách GDPT 2018, Bài 10 & Bài 11",
+            "verbatim_quote": "Cải cách của Lê Thánh Tông: Bãi bỏ chức Tể tướng và Đại hành khiển, vua trực tiếp nắm mọi quyền hành và chỉ đạo 6 Bộ... chia cả nước thành 13 đạo thừa tuyên. Cải cách của Minh Mạng: Năm 1831 - 1832, bãi bỏ Bắc Thành và Gia Định Thành, chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên đặt dưới sự quản lý trực tiếp của triều đình trung ương.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "c6d3862a231a223fa0524049dc3741de1a0ff0ed09c5201ff3516357eab90b99",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Nâng cao vai trò quản lí của chính quyền ở trung ương.",
+          "Khuyến khích, tạo điều kiện cho ngoại thương phát triển.",
+          "Ưu tiên cho sự nghiệp thống nhất đất nước về lãnh thổ.",
+          "Chú trọng phát triển kinh tế, xã hội theo hướng tư bản."
+        ]
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0017",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 17,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX) có ý nghĩa quan trọng nào sau đây?",
+        "stem": "Cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX) có ý nghĩa quan trọng nào sau đây?",
+        "options": [
+          "xóa bỏ tình trạng “bế quan tỏa cảng” của đất nước.",
+          "ngăn chặn mọi nguy cơ xâm lược từ bên ngoài.",
+          "đặt cơ sở cho sự phân chia tỉnh, huyện hiện nay.",
+          "hoàn thành thống nhất đất nước về mặt lãnh thổ."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "xóa bỏ tình trạng “bế quan tỏa cảng” của đất nước."
+          },
+          {
+            "key": "B",
+            "text": "ngăn chặn mọi nguy cơ xâm lược từ bên ngoài."
+          },
+          {
+            "key": "C",
+            "text": "đặt cơ sở cho sự phân chia tỉnh, huyện hiện nay."
+          },
+          {
+            "key": "D",
+            "text": "hoàn thành thống nhất đất nước về mặt lãnh thổ."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Một trong những ý nghĩa lịch sử to lớn và bền vững nhất của cuộc cải cách Minh Mạng là việc xóa bỏ các khu trấn trung gian để chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên một cách khoa học dựa trên địa hình, diện tích, dân số và truyền thống văn hóa vùng miền. Thành tựu này không chỉ hoàn thành việc thống nhất đất nước về mặt hành chính đương thời mà còn đặt cơ sở trực tiếp cho sự phân chia đơn vị hành chính cấp tỉnh, huyện của Việt Nam hiện nay. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Một trong những ý nghĩa lịch sử to lớn và bền vững nhất của cuộc cải cách Minh Mạng là việc xóa bỏ các khu trấn trung gian để chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên một cách khoa học dựa trên địa hình, diện tích, dân số và truyền thống văn hóa vùng miền. Thành tựu này không chỉ hoàn thành việc thống nhất đất nước về mặt hành chính đương thời mà còn đặt cơ sở trực tiếp cho sự phân chia đơn vị hành chính cấp tỉnh, huyện của Việt Nam hiện nay. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai vì cải cách Minh Mạng không xóa bỏ chính sách hạn chế giao thương ('bế quan tỏa cảng') của vương triều Nguyễn.",
+          "B": "Sai vì cải cách thiên về củng cố bộ máy hành chính phong kiến cổ truyền, chưa canh tân tiềm lực kinh tế - quân sự theo hướng hiện đại nên không ngăn chặn được thực dân Pháp xâm lược năm 1858.",
+          "C": "Đúng vì cách thức phân chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên dựa trên điều kiện địa lí, dân cư, phong tục đã đặt nền móng trực tiếp cho hệ thống tỉnh, huyện của Việt Nam hiện nay.",
+          "D": "Sai vì sự nghiệp thống nhất đất nước về mặt lãnh thổ đã hoàn thành trước thời Minh Mạng; cải cách Minh Mạng có ý nghĩa hoàn thành thống nhất đất nước về mặt hành chính."
+        },
+        "visual_summary_md": "`Chia cả nước thành 30 tỉnh & 1 phủ Thừa Thiên (1831 - 1832)` -> `Hoàn thành thống nhất đất nước về mặt hành chính` -> **Ý nghĩa lâu dài: Đặt cơ sở cho sự phân chia tỉnh, huyện Việt Nam hiện nay**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 - 3 bộ sách GDPT 2018, Bài 11",
+            "verbatim_quote": "Ý nghĩa: Thống nhất đơn vị hành chính quốc gia trên cả nước, đặt nền móng cho sự phân chia tỉnh thành của Việt Nam hiện nay.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "b768733268d8a49610d04ed79dc2cb906d5cedfecd52ccd48d16c459ea0a5c1c",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "xóa bỏ tình trạng “bế quan tỏa cảng” của đất nước.",
+          "ngăn chặn mọi nguy cơ xâm lược từ bên ngoài.",
+          "đặt cơ sở cho sự phân chia tỉnh, huyện hiện nay.",
+          "hoàn thành thống nhất đất nước về mặt lãnh thổ."
+        ]
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0027",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 27,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "van_dung",
+        "shared_context": "",
+        "q": "Vua Minh Mạng cải cách hệ thống chính trị - hành chính chặt chẽ, gọn nhẹ từ trung ương đến địa phương không nhằm mục tiêu nào dưới đây?",
+        "stem": "Vua Minh Mạng cải cách hệ thống chính trị - hành chính chặt chẽ, gọn nhẹ từ trung ương đến địa phương không nhằm mục tiêu nào dưới đây?",
+        "options": [
+          "Nâng cao năng lực hệ thống quan chức ở trung ương.",
+          "Thống nhất đất nước, xác lập chủ quyền lãnh thổ.",
+          "Thiết lập nên nhà nước quân chủ phong kiến tập quyền.",
+          "Hạn chế tối đa quyền tự trị của làng xã, địa phương."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Nâng cao năng lực hệ thống quan chức ở trung ương."
+          },
+          {
+            "key": "B",
+            "text": "Thống nhất đất nước, xác lập chủ quyền lãnh thổ."
+          },
+          {
+            "key": "C",
+            "text": "Thiết lập nên nhà nước quân chủ phong kiến tập quyền."
+          },
+          {
+            "key": "D",
+            "text": "Hạn chế tối đa quyền tự trị của làng xã, địa phương."
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Trước khi vua Minh Mạng lên ngôi (1820) và tiến hành cải cách hành chính (1831 - 1832), lãnh thổ Việt Nam kéo dài từ ải Nam Quan đến mũi Cà Mau đã được thống nhất dưới sự cai quản của vương triều Nguyễn từ năm 1802. Do đó, việc vua Minh Mạng cải tổ hệ thống chính trị - hành chính chặt chẽ, gọn nhẹ từ trung ương đến địa phương nhằm mục tiêu nâng cao năng lực bộ máy quan chức, hạn chế quyền phân quyền tự trị ở địa phương và củng cố nhà nước quân chủ tập quyền cao độ (thống nhất về mặt hành chính), chứ không phải nhằm mục tiêu 'thống nhất đất nước, xác lập chủ quyền lãnh thổ' vốn đã hoàn thành từ trước. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Trước khi vua Minh Mạng lên ngôi (1820) và tiến hành cải cách hành chính (1831 - 1832), lãnh thổ Việt Nam kéo dài từ ải Nam Quan đến mũi Cà Mau đã được thống nhất dưới sự cai quản của vương triều Nguyễn từ năm 1802. Do đó, việc vua Minh Mạng cải tổ hệ thống chính trị - hành chính chặt chẽ, gọn nhẹ từ trung ương đến địa phương nhằm mục tiêu nâng cao năng lực bộ máy quan chức, hạn chế quyền phân quyền tự trị ở địa phương và củng cố nhà nước quân chủ tập quyền cao độ (thống nhất về mặt hành chính), chứ không phải nhằm mục tiêu 'thống nhất đất nước, xác lập chủ quyền lãnh thổ' vốn đã hoàn thành từ trước. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai (loại) vì kiện toàn Lục bộ, lập Nội các, Cơ mật viện, Đô sát viện nhằm nâng cao năng lực điều hành của hệ thống quan chức trung ương là mục tiêu đúng của cải cách.",
+          "B": "Đúng (chọn) vì đất nước đã thống nhất về mặt lãnh thổ dưới vương triều Nguyễn từ năm 1802 (trước đó bước đầu từ phong trào Tây Sơn), nên cải cách hành chính nội trị của Minh Mạng chỉ nhằm thống nhất về mặt tổ chức hành chính nhà nước chứ không nhằm mục tiêu thống nhất đất nước về lãnh thổ.",
+          "C": "Sai (loại) vì thiết lập và hoàn thiện nhà nước quân chủ phong kiến chuyên chế trung ương tập quyền cao độ là mục tiêu bao trùm của cải cách Minh Mạng.",
+          "D": "Sai (loại) vì việc bãi bỏ Bắc Thành, Gia Định Thành, thực thi 'cải thổ quy lưu' và quản lí chặt đến cấp tổng, xã chính là nhằm hạn chế tối đa tính phân quyền, tự trị của địa phương."
+        },
+        "visual_summary_md": "**Phân biệt chính xác bối cảnh & mục tiêu cải cách Minh Mạng:**\n- **Trước cải cách (từ 1802):** Đã thống nhất đất nước về **LÃNH THỔ**.\n- **Mục tiêu cải cách Minh Mạng (1831 - 1832):** Thống nhất đất nước về **HÀNH CHÍNH**, nâng cao năng lực quan chức TW, hạn chế tự trị địa phương, củng cố quân chủ tập quyền.",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 - 3 bộ sách GDPT 2018, Bài 11",
+            "verbatim_quote": "Bối cảnh: Nhà Nguyễn thành lập (1802) trên lãnh thổ thống nhất rộng lớn từ ải Nam Quan đến mũi Cà Mau nhưng thời Gia Long còn duy trì hai khu vực tự trị lớn là Bắc Thành và Gia Định Thành tiềm ẩn nguy cơ phân quyền.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 - Bộ Kết nối tri thức, Cánh diều, Chân trời sáng tạo (Bài Cuộc cải cách của Minh Mạng)",
+            "verbatim_quote": "Cải cách hành chính của vua Minh Mạng nhằm hoàn thành thống nhất đất nước về mặt hành chính - nhà nước, khắc phục tính phân quyền địa phương và củng cố chế độ quân chủ chuyên chế trung ương tập quyền.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "01b5edb6aef55b818cf58ef9e3c6987082761c5bf43220b8022567c73f33dec6",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Nâng cao năng lực hệ thống quan chức ở trung ương.",
+          "Thống nhất đất nước, xác lập chủ quyền lãnh thổ.",
+          "Thiết lập nên nhà nước quân chủ phong kiến tập quyền.",
+          "Hạn chế tối đa quyền tự trị của làng xã, địa phương."
+        ]
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0010",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 10,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Trong cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX), đứng đầu tỉnh là",
+        "stem": "Trong cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX), đứng đầu tỉnh là",
+        "options": [
+          "Đô ty, Thừa ty, Hiến ty.",
+          "Lục bộ, Lục khoa",
+          "Tổng đốc, Tuần phủ.",
+          "Lục khoa, Lục tự"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Đô ty, Thừa ty, Hiến ty."
+          },
+          {
+            "key": "B",
+            "text": "Lục bộ, Lục khoa"
+          },
+          {
+            "key": "C",
+            "text": "Tổng đốc, Tuần phủ."
+          },
+          {
+            "key": "D",
+            "text": "Lục khoa, Lục tự"
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Sau khi bãi bỏ Bắc Thành, Gia Định Thành và chia cả nước thành 30 tỉnh (cùng 1 phủ Thừa Thiên) vào năm 1831 - 1832, vua Minh Mạng đặt hệ thống quan lại cai trị cấp tỉnh gồm Tổng đốc (cai quản 2 tỉnh liên hoàn hoặc 1 tỉnh trọng yếu) và Tuần phủ (cai quản 1 tỉnh dưới sự kiêm quản hoặc độc lập), giúp việc có Bố chính sứ (phụ trách tài chính, hộ tịch), Án sát sứ (phụ trách hình án, luật pháp) và Lãnh binh (phụ trách quân sự). Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Sau khi bãi bỏ Bắc Thành, Gia Định Thành và chia cả nước thành 30 tỉnh (cùng 1 phủ Thừa Thiên) vào năm 1831 - 1832, vua Minh Mạng đặt hệ thống quan lại cai trị cấp tỉnh gồm Tổng đốc (cai quản 2 tỉnh liên hoàn hoặc 1 tỉnh trọng yếu) và Tuần phủ (cai quản 1 tỉnh dưới sự kiêm quản hoặc độc lập), giúp việc có Bố chính sứ (phụ trách tài chính, hộ tịch), Án sát sứ (phụ trách hình án, luật pháp) và Lãnh binh (phụ trách quân sự). Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai vì Đô ty, Thừa ty, Hiến ty (Tam ty) là ba cơ quan đứng đầu đạo thừa tuyên dưới thời vua Lê Thánh Tông ở thế kỉ XV.",
+          "B": "Sai vì Lục bộ và Lục khoa là các cơ quan hành pháp và giám sát ở triều đình trung ương, không phải chức quan đứng đầu cấp tỉnh.",
+          "C": "Đúng vì theo quy chế cải cách năm 1831 - 1832 của vua Minh Mạng, đứng đầu các tỉnh là Tổng đốc (phụ trách một tỉnh lớn hoặc hai tỉnh kiêm hạt) và Tuần phủ (phụ trách một tỉnh vừa/nhỏ).",
+          "D": "Sai vì Lục khoa và Lục tự đều là các cơ quan chuyên trách thuộc bộ máy chính quyền trung ương tại kinh đô Phú Xuân (Huế)."
+        },
+        "visual_summary_md": "**Bộ máy quan lại cấp tỉnh thời Minh Mạng:**\n`Đứng đầu tỉnh / liên tỉnh: Tổng đốc, Tuần phủ` -> `Giúp việc chuyên môn: Bố chính sứ (tài chính - dân sự), Án sát sứ (tư pháp), Lãnh binh (quân sự)`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 - 3 bộ sách GDPT 2018, Bài 11",
+            "verbatim_quote": "Năm 1831 - 1832, bãi bỏ Bắc Thành và Gia Định Thành, chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên đặt dưới sự quản lý trực tiếp của triều đình trung ương (đứng đầu liên tỉnh/tỉnh là Tổng đốc, Tuần phủ cùng Bố chính sứ, Án sát sứ, Lãnh binh).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "3750ddc8e1969c8fb9c2990ae89acdec386ff5e3ec33c829c393e125fb41406d",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Đô ty, Thừa ty, Hiến ty.",
+          "Lục bộ, Lục khoa",
+          "Tổng đốc, Tuần phủ.",
+          "Lục khoa, Lục tự"
+        ]
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0012",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 12,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây không phản ánh đúng kết quả cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX)?",
+        "stem": "Nội dung nào sau đây không phản ánh đúng kết quả cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX)?",
+        "options": [
+          "Xây dựng được chế độ quân chủ trung ương tập quyền cao độ.",
+          "Thống nhất đơn vị hành chính địa phương trong cả nước.",
+          "Tổ chức cơ cấu bộ máy nhà nước gọn nhẹ, chặt chẽ.",
+          "Xây dựng chế độ quân chủ trung ương phân quyền cao độ."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Xây dựng được chế độ quân chủ trung ương tập quyền cao độ."
+          },
+          {
+            "key": "B",
+            "text": "Thống nhất đơn vị hành chính địa phương trong cả nước."
+          },
+          {
+            "key": "C",
+            "text": "Tổ chức cơ cấu bộ máy nhà nước gọn nhẹ, chặt chẽ."
+          },
+          {
+            "key": "D",
+            "text": "Xây dựng chế độ quân chủ trung ương phân quyền cao độ."
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Cuộc cải cách của vua Minh Mạng nửa đầu thế kỉ XIX đã giải quyết triệt để tình trạng phân quyền thời Gia Long (bãi bỏ Bắc Thành, Gia Định Thành và quyền thế tập thổ quan), qua đó thống nhất đơn vị hành chính địa phương trong cả nước, kiện toàn cơ cấu nhà nước gọn nhẹ, chặt chẽ và xây dựng chế độ quân chủ chuyên chế trung ương tập quyền cao độ. Do đó, nhận định 'Xây dựng chế độ quân chủ trung ương phân quyền cao độ' là sai hoàn toàn. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Cuộc cải cách của vua Minh Mạng nửa đầu thế kỉ XIX đã giải quyết triệt để tình trạng phân quyền thời Gia Long (bãi bỏ Bắc Thành, Gia Định Thành và quyền thế tập thổ quan), qua đó thống nhất đơn vị hành chính địa phương trong cả nước, kiện toàn cơ cấu nhà nước gọn nhẹ, chặt chẽ và xây dựng chế độ quân chủ chuyên chế trung ương tập quyền cao độ. Do đó, nhận định 'Xây dựng chế độ quân chủ trung ương phân quyền cao độ' là sai hoàn toàn. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai (loại) vì xây dựng được chế độ quân chủ chuyên chế trung ương tập quyền cao độ là kết quả tiêu biểu nhất của cải cách Minh Mạng.",
+          "B": "Sai (loại) vì thống nhất hệ thống đơn vị hành chính địa phương trong cả nước (30 tỉnh và 1 phủ Thừa Thiên) là kết quả trực tiếp của cải cách năm 1831 - 1832.",
+          "C": "Sai (loại) vì tổ chức cơ cấu bộ máy nhà nước gọn nhẹ, phân công rõ ràng, kiểm soát chặt chẽ là kết quả nổi bật của cuộc cải cách.",
+          "D": "Đúng (chọn) vì từ khóa 'phân quyền' trái ngược hoàn toàn với bản chất cải cách Minh Mạng: nhà vua xóa bỏ phân quyền để xác lập chế độ trung ương tập quyền cao độ."
+        },
+        "visual_summary_md": "**Kết quả cải cách Minh Mạng:**\n- Thống nhất đơn vị hành chính cả nước (`30 tỉnh + 1 phủ Thừa Thiên`).\n- Cơ cấu nhà nước gọn nhẹ, giám sát chặt chẽ.\n- Xác lập quân chủ chuyên chế trung ương **TẬP QUYỀN** cao độ *(bác bỏ từ khóa bẫy 'phân quyền')*.",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 - 3 bộ sách GDPT 2018, Bài 11",
+            "verbatim_quote": "Năm 1831 - 1832, bãi bỏ Bắc Thành và Gia Định Thành, chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên đặt dưới sự quản lý trực tiếp của triều đình trung ương... Ý nghĩa: Thống nhất đơn vị hành chính quốc gia trên cả nước.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 - Bộ Kết nối tri thức, Cánh diều, Chân trời sáng tạo (Bài Cuộc cải cách của Minh Mạng)",
+            "verbatim_quote": "Cuộc cải cách của vua Minh Mạng đã hoàn thành việc xây dựng chế độ quân chủ chuyên chế trung ương tập quyền cao độ, thống nhất bộ máy hành chính từ trung ương đến địa phương.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "891f674613d33739dc2a97fa2cdee1836df899ac4724b935adbf09bf63d43c0b",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Xây dựng được chế độ quân chủ trung ương tập quyền cao độ.",
+          "Thống nhất đơn vị hành chính địa phương trong cả nước.",
+          "Tổ chức cơ cấu bộ máy nhà nước gọn nhẹ, chặt chẽ.",
+          "Xây dựng chế độ quân chủ trung ương phân quyền cao độ."
+        ]
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0023",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 23,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Dưới thời Minh Mạng, triều đình tăng cường quyền kiểm soát đối với vùng dân tộc thiểu số thông qua việc",
+        "stem": "Dưới thời Minh Mạng, triều đình tăng cường quyền kiểm soát đối với vùng dân tộc thiểu số thông qua việc",
+        "options": [
+          "thiết lập chế độ thổ quan",
+          "bãi bỏ quyền thế tập của tù trưởng.",
+          "gả công chúa cho các tù trưởng",
+          "bỏ lưu quan (quan lại người Kinh)"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "thiết lập chế độ thổ quan"
+          },
+          {
+            "key": "B",
+            "text": "bãi bỏ quyền thế tập của tù trưởng."
+          },
+          {
+            "key": "C",
+            "text": "gả công chúa cho các tù trưởng"
+          },
+          {
+            "key": "D",
+            "text": "bỏ lưu quan (quan lại người Kinh)"
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Đối với vùng dân tộc thiểu số ở miền núi và biên giới, nhằm xóa bỏ tình trạng biệt lập và nguy cơ cát cứ của các thế lực địa phương, vua Minh Mạng đã quyết liệt thực thi chính sách 'cải thổ quy lưu': đổi các động, sách thành xã như vùng đồng bằng, bãi bỏ chế độ thổ ty, thổ quan thế tập (cha truyền con nối) của các tù trưởng dân tộc ít người, thay vào đó là bổ nhiệm 'lưu quan' (quan lại do triều đình trực tiếp tuyển chọn, điều động và trả lương) đến cai quản trực tiếp. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Đối với vùng dân tộc thiểu số ở miền núi và biên giới, nhằm xóa bỏ tình trạng biệt lập và nguy cơ cát cứ của các thế lực địa phương, vua Minh Mạng đã quyết liệt thực thi chính sách 'cải thổ quy lưu': đổi các động, sách thành xã như vùng đồng bằng, bãi bỏ chế độ thổ ty, thổ quan thế tập (cha truyền con nối) của các tù trưởng dân tộc ít người, thay vào đó là bổ nhiệm 'lưu quan' (quan lại do triều đình trực tiếp tuyển chọn, điều động và trả lương) đến cai quản trực tiếp. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai vì trước cải cách đã tồn tại chế độ thổ quan thế tập, còn vua Minh Mạng thực hiện chủ trương xóa bỏ dần chế độ thổ quan để thay bằng lưu quan.",
+          "B": "Đúng vì thông qua chính sách 'cải thổ quy lưu', vua Minh Mạng đổi các châu, động miền núi thành huyện, bãi bỏ quyền thế tập cha truyền con nối của các tù trưởng địa phương và bổ nhiệm lưu quan của triều đình tới cai quản.",
+          "C": "Sai vì chính sách nhu viễn gả công chúa cho các tù trưởng miền núi là biện pháp tiêu biểu của vương triều Lý - Trần, không phải chính sách cải cách của vua Minh Mạng.",
+          "D": "Sai vì vua Minh Mạng tăng cường cử lưu quan (quan lại của triều đình bổ nhiệm có thời hạn) lên thay thế thổ quan chứ không phải bỏ lưu quan."
+        },
+        "visual_summary_md": "**Chính sách 'Cải thổ quy lưu' thời Minh Mạng:**\n`Bãi bỏ quyền thế tập (cha truyền con nối) của tù trưởng / thổ quan` -> `Bổ nhiệm lưu quan của triều đình đến cai quản` -> `Thống nhất quản lí vùng dân tộc thiểu số & biên cương`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 - 3 bộ sách GDPT 2018, Bài 11",
+            "verbatim_quote": "Đối với vùng dân tộc thiểu số: thực hiện chính sách 'Cải thổ quy lưu' (bãi bỏ chức thổ quan cha truyền con nối, bổ nhiệm quan lưu động của triều đình đến cai quản).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "47a73f437d3ba26563d163a71ac7e4e1103555bed35e4cf88104d86ed9354be5",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "thiết lập chế độ thổ quan",
+          "bãi bỏ quyền thế tập của tù trưởng.",
+          "gả công chúa cho các tù trưởng",
+          "bỏ lưu quan (quan lại người Kinh)"
+        ]
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0008",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 8,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Trong công cuộc cải cách của vua Minh Mạng, Nội các được thành lập có vai trò nào sau đây?",
+        "stem": "Trong công cuộc cải cách của vua Minh Mạng, Nội các được thành lập có vai trò nào sau đây?",
+        "options": [
+          "Giúp vua khởi thảo các văn bản hành chính",
+          "Kiểm tra, giám sát hoạt động của Lục bộ",
+          "Phụ trách nhân khẩu, thu thuế trong cả nước",
+          "Xướng danh những người đỗ trong kì thi Đình"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Giúp vua khởi thảo các văn bản hành chính"
+          },
+          {
+            "key": "B",
+            "text": "Kiểm tra, giám sát hoạt động của Lục bộ"
+          },
+          {
+            "key": "C",
+            "text": "Phụ trách nhân khẩu, thu thuế trong cả nước"
+          },
+          {
+            "key": "D",
+            "text": "Xướng danh những người đỗ trong kì thi Đình"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Năm 1829, vua Minh Mạng cho giải thể Văn thư phòng để thành lập Nội các (gồm các quan văn hàm tam, tứ phẩm phụ trách dưới sự điều hành trực tiếp của nhà vua). Nội các giữ vai trò như một văn phòng hành chính tổng hợp ở trung ương, chuyên giúp nhà vua khởi thảo chiếu, chỉ, dụ, sắc, tiếp nhận tấu sớ từ các bộ và địa phương, đồng thời bảo quản ấn tín, lưu trữ châu bản triều Nguyễn. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Năm 1829, vua Minh Mạng cho giải thể Văn thư phòng để thành lập Nội các (gồm các quan văn hàm tam, tứ phẩm phụ trách dưới sự điều hành trực tiếp của nhà vua). Nội các giữ vai trò như một văn phòng hành chính tổng hợp ở trung ương, chuyên giúp nhà vua khởi thảo chiếu, chỉ, dụ, sắc, tiếp nhận tấu sớ từ các bộ và địa phương, đồng thời bảo quản ấn tín, lưu trữ châu bản triều Nguyễn. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng vì Nội các (thành lập năm 1829 thay cho Văn thư phòng) đóng vai trò là cơ quan văn phòng trung ương giúp vua khởi thảo các văn bản hành chính, tiếp nhận - chuyển giao công văn và lưu trữ châu bản.",
+          "B": "Sai vì kiểm tra, giám sát hoạt động của Lục bộ là chức năng của Đô sát viện và Lục khoa, không phải của Nội các.",
+          "C": "Sai vì quản lí nhân khẩu, ruộng đất, tài chính và thu thuế trong cả nước là chức trách chuyên môn của Bộ Hộ.",
+          "D": "Sai vì tổ chức thi Đình, lễ xướng danh các tân Tiến sĩ thuộc thẩm quyền của Bộ Lễ phối hợp với Hồng lô tự."
+        },
+        "visual_summary_md": "**Phân công chức năng 3 cơ quan trung ương thời Minh Mạng:**\n- **Nội các (1829):** Khởi thảo văn bản hành chính, tiếp nhận công văn, lưu trữ châu bản.\n- **Đô sát viện (1832):** Can gián vua, giám sát Lục bộ & quan lại các cấp.\n- **Cơ mật viện (1834):** Tư vấn tối cao về quân sự, an ninh, quốc sự trọng đại.",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 - 3 bộ sách GDPT 2018, Bài 11",
+            "verbatim_quote": "Hành chính trung ương: Hoàn thiện Nội các (1829) và Cơ mật viện (1834 - bàn việc cơ mật trọng đại), củng cố Lục bộ, Đô sát viện.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 - Bộ Kết nối tri thức, Cánh diều, Chân trời sáng tạo (Bài Cuộc cải cách của Minh Mạng)",
+            "verbatim_quote": "Năm 1829, Nội các được thành lập thay thế Văn thư phòng, làm nhiệm vụ giúp vua khởi thảo văn bản hành chính, thu nhận và xử lí công văn, lưu trữ tài liệu, ấn tín.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "41fbde482d38de87e33152090aad69ed602156fa2dbded853ac29e6253d897d7",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Giúp vua khởi thảo các văn bản hành chính",
+          "Kiểm tra, giám sát hoạt động của Lục bộ",
+          "Phụ trách nhân khẩu, thu thuế trong cả nước",
+          "Xướng danh những người đỗ trong kì thi Đình"
+        ]
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0002",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 2,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX) được thực hiện trong bối cảnh lịch sử nào sau đây?",
+        "stem": "Cuộc cải cách của vua Minh Mạng (nửa đầu thế kỉ XIX) được thực hiện trong bối cảnh lịch sử nào sau đây?",
+        "options": [
+          "Chế độ quân chủ chuyên chế đang trong thời kì thịnh trị.",
+          "Phương thức sản xuất tư bản chủ nghĩa phát triển mạnh",
+          "Bộ máy chính quyền nhà nước chưa hoàn thiện, đồng bộ",
+          "Đất nước đứng trước nguy cơ xâm lược từ nhà Thanh"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Chế độ quân chủ chuyên chế đang trong thời kì thịnh trị."
+          },
+          {
+            "key": "B",
+            "text": "Phương thức sản xuất tư bản chủ nghĩa phát triển mạnh"
+          },
+          {
+            "key": "C",
+            "text": "Bộ máy chính quyền nhà nước chưa hoàn thiện, đồng bộ"
+          },
+          {
+            "key": "D",
+            "text": "Đất nước đứng trước nguy cơ xâm lược từ nhà Thanh"
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Dưới thời vua Gia Long (1802 - 1820), do mới thiết lập vương triều trên lãnh thổ rộng lớn kéo dài từ Bắc vào Nam nên tổ chức bộ máy nhà nước chưa hoàn thiện, thiếu tính đồng bộ: triều đình trung ương chỉ trực tiếp cai quản 4 doanh và 7 trấn miền Trung, còn ở hai đầu đất nước vẫn duy trì Bắc Thành và Gia Định Thành với quyền hạn rất lớn của quan Tổng trấn, tiềm ẩn nguy cơ phân quyền cát cứ. Đây chính là bối cảnh trực tiếp thúc đẩy vua Minh Mạng tiến hành cải cách. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Dưới thời vua Gia Long (1802 - 1820), do mới thiết lập vương triều trên lãnh thổ rộng lớn kéo dài từ Bắc vào Nam nên tổ chức bộ máy nhà nước chưa hoàn thiện, thiếu tính đồng bộ: triều đình trung ương chỉ trực tiếp cai quản 4 doanh và 7 trấn miền Trung, còn ở hai đầu đất nước vẫn duy trì Bắc Thành và Gia Định Thành với quyền hạn rất lớn của quan Tổng trấn, tiềm ẩn nguy cơ phân quyền cát cứ. Đây chính là bối cảnh trực tiếp thúc đẩy vua Minh Mạng tiến hành cải cách. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai vì đầu thế kỉ XIX chế độ phong kiến Việt Nam đã bộc lộ nhiều khủng hoảng và suy thoái chứ không còn ở thời kì thịnh trị đỉnh cao như thế kỉ XV.",
+          "B": "Sai vì nền kinh tế dưới thời Nguyễn vẫn là nông nghiệp phong kiến lạc hậu kết hợp chính sách 'trọng nông ức thương', phương thức sản xuất tư bản chủ nghĩa chưa phát triển mạnh.",
+          "C": "Đúng vì sau thời Gia Long, bộ máy nhà nước của triều Nguyễn vẫn mang tính phân quyền tạm thời (duy trì Bắc Thành, Gia Định Thành, chế độ thổ quan), chưa hoàn thiện và thiếu đồng bộ.",
+          "D": "Sai vì nửa đầu thế kỉ XIX triều Nguyễn có quan hệ bang giao hòa hiếu với nhà Thanh, nguy cơ nhòm ngó bên ngoài đang manh nha từ tư bản phương Tây chứ không phải nhà Thanh."
+        },
+        "visual_summary_md": "**Bối cảnh cải cách Minh Mạng (nửa đầu thế kỉ XIX):**\n`Bộ máy nhà nước thời Gia Long chưa hoàn thiện, thiếu đồng bộ (tồn tại Bắc Thành & Gia Định Thành phân quyền)` + `An ninh xã hội nhiều nơi bất ổn` -> `Yêu cầu cấp thiết phải cải cách hành chính`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 - 3 bộ sách GDPT 2018, Bài 11",
+            "verbatim_quote": "Bối cảnh: Nhà Nguyễn thành lập (1802) trên lãnh thổ thống nhất rộng lớn từ ải Nam Quan đến mũi Cà Mau nhưng thời Gia Long còn duy trì hai khu vực tự trị lớn là Bắc Thành và Gia Định Thành tiềm ẩn nguy cơ phân quyền.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 - Bộ Kết nối tri thức, Cánh diều, Chân trời sáng tạo (Bài Cuộc cải cách của Minh Mạng)",
+            "verbatim_quote": "Đầu thời Nguyễn, bộ máy chính quyền nhà nước từ trung ương đến địa phương chưa hoàn chỉnh, thiếu tính thống nhất và đồng bộ, quyền lực của quan Tổng trấn quá lớn.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "93959f1666a55d7fd727bf94d867e34e92acf6e3731d35abf0404441269076b4",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Chế độ quân chủ chuyên chế đang trong thời kì thịnh trị.",
+          "Phương thức sản xuất tư bản chủ nghĩa phát triển mạnh",
+          "Bộ máy chính quyền nhà nước chưa hoàn thiện, đồng bộ",
+          "Đất nước đứng trước nguy cơ xâm lược từ nhà Thanh"
+        ]
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0014",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 14,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Ở địa phương, trong công cuộc cải cách hành chính nửa đầu thế kỉ XIX, vua Minh Mạng đã chia cả nước thành",
+        "stem": "Ở địa phương, trong công cuộc cải cách hành chính nửa đầu thế kỉ XIX, vua Minh Mạng đã chia cả nước thành",
+        "options": [
+          "30 tỉnh và 1 phủ Thừa Thiên.",
+          "Bắc Thành, Gia Định thành",
+          "13 đạo thừa tuyên và các phủ",
+          "các lộ, trấn, phủ, huyện/châu"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "30 tỉnh và 1 phủ Thừa Thiên."
+          },
+          {
+            "key": "B",
+            "text": "Bắc Thành, Gia Định thành"
+          },
+          {
+            "key": "C",
+            "text": "13 đạo thừa tuyên và các phủ"
+          },
+          {
+            "key": "D",
+            "text": "các lộ, trấn, phủ, huyện/châu"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Điểm nhấn quan trọng bậc nhất trong cải cách hành chính địa phương của vua Minh Mạng diễn ra vào hai năm 1831 - 1832: năm 1831, nhà vua xóa bỏ Bắc Thành, chia khu vực từ Quảng Trị trở ra Bắc thành 18 tỉnh cùng 1 phủ Thừa Thiên (vùng kinh sư Huế); năm 1832, nhà vua xóa bỏ Gia Định Thành, chia khu vực từ Quảng Nam trở vào Nam thành 12 tỉnh. Như vậy, cả nước được chia thống nhất thành 30 tỉnh và 1 phủ Thừa Thiên. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Điểm nhấn quan trọng bậc nhất trong cải cách hành chính địa phương của vua Minh Mạng diễn ra vào hai năm 1831 - 1832: năm 1831, nhà vua xóa bỏ Bắc Thành, chia khu vực từ Quảng Trị trở ra Bắc thành 18 tỉnh cùng 1 phủ Thừa Thiên (vùng kinh sư Huế); năm 1832, nhà vua xóa bỏ Gia Định Thành, chia khu vực từ Quảng Nam trở vào Nam thành 12 tỉnh. Như vậy, cả nước được chia thống nhất thành 30 tỉnh và 1 phủ Thừa Thiên. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng vì trong cuộc cải cách hành chính năm 1831 - 1832, vua Minh Mạng đã chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên trực thuộc triều đình trung ương.",
+          "B": "Sai vì Bắc Thành và Gia Định Thành là hai khu vực hành chính trung gian phân quyền thời Gia Long đã bị vua Minh Mạng bãi bỏ vào năm 1831 - 1832.",
+          "C": "Sai vì chia cả nước thành 13 đạo thừa tuyên và phủ Trung Đô (Phụng Thiên) là nội dung cải cách hành chính địa phương của vua Lê Thánh Tông ở thế kỉ XV.",
+          "D": "Sai vì hệ thống lộ, trấn, phủ, huyện/châu là tổ chức hành chính địa phương phổ biến dưới thời Lý - Trần."
+        },
+        "visual_summary_md": "**Cải cách cấp tỉnh của vua Minh Mạng (1831 - 1832):**\n`Năm 1831: Xóa Bắc Thành -> Lập 18 tỉnh phía Bắc + 1 phủ Thừa Thiên` + `Năm 1832: Xóa Gia Định Thành -> Lập 12 tỉnh phía Nam` = **Tổng cộng: 30 tỉnh và 1 phủ Thừa Thiên**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 - 3 bộ sách GDPT 2018, Bài 11",
+            "verbatim_quote": "Hành chính địa phương (quan trọng bậc nhất): Năm 1831 - 1832, bãi bỏ Bắc Thành và Gia Định Thành, chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên đặt dưới sự quản lý trực tiếp của triều đình trung ương.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "a67ff8188c28825401911608a3d64ca59d32dabd4096ff36eeecf53b99efe342",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "30 tỉnh và 1 phủ Thừa Thiên.",
+          "Bắc Thành, Gia Định thành",
+          "13 đạo thừa tuyên và các phủ",
+          "các lộ, trấn, phủ, huyện/châu"
+        ]
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0001",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 1,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Cuộc cải cách hành chính lớn nhất của vương triều Nguyễn được tiến hành dưới thời vua",
+        "stem": "Cuộc cải cách hành chính lớn nhất của vương triều Nguyễn được tiến hành dưới thời vua",
+        "options": [
+          "Gia Long.",
+          "Minh Mạng.",
+          "Tự Đức.",
+          "Thiệu Trị."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Gia Long."
+          },
+          {
+            "key": "B",
+            "text": "Minh Mạng."
+          },
+          {
+            "key": "C",
+            "text": "Tự Đức."
+          },
+          {
+            "key": "D",
+            "text": "Thiệu Trị."
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Sau khi nhà Nguyễn thành lập năm 1802, bộ máy hành chính dưới thời vua Gia Long vẫn chưa thống nhất, còn duy trì các khu trấn tự trị lớn là Bắc Thành và Gia Định Thành. Lên ngôi năm 1820, vua Minh Mạng đã tiến hành cuộc cải cách hành chính lớn nhất của vương triều Nguyễn vào nửa đầu thế kỉ XIX (trọng tâm là các năm 1831 - 1832), thống nhất hệ thống hành chính cả nước thành 30 tỉnh và 1 phủ Thừa Thiên. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Sau khi nhà Nguyễn thành lập năm 1802, bộ máy hành chính dưới thời vua Gia Long vẫn chưa thống nhất, còn duy trì các khu trấn tự trị lớn là Bắc Thành và Gia Định Thành. Lên ngôi năm 1820, vua Minh Mạng đã tiến hành cuộc cải cách hành chính lớn nhất của vương triều Nguyễn vào nửa đầu thế kỉ XIX (trọng tâm là các năm 1831 - 1832), thống nhất hệ thống hành chính cả nước thành 30 tỉnh và 1 phủ Thừa Thiên. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai vì vua Gia Long (1802 - 1820) mới thiết lập vương triều Nguyễn nên tổ chức bộ máy nhà nước còn mang tính quyền nghi, duy trì Bắc Thành và Gia Định Thành.",
+          "B": "Đúng vì vua Minh Mạng (trị vì 1820 - 1841) đã tiến hành cuộc cải cách hành chính quy mô lớn nhất, toàn diện và đồng bộ nhất của vương triều Nguyễn từ trung ương đến địa phương.",
+          "C": "Sai vì dưới thời vua Tự Đức (nửa sau thế kỉ XIX), triều Nguyễn rơi vào khủng hoảng và phải đối phó với cuộc xâm lược của thực dân Pháp, không có cuộc cải cách hành chính toàn quốc nào lớn như thời Minh Mạng.",
+          "D": "Sai vì vua Thiệu Trị (1841 - 1847) chủ yếu kế thừa và duy trì mô hình bộ máy hành chính đã được vua Minh Mạng xác lập."
+        },
+        "visual_summary_md": "`Thời Gia Long (1802 - 1820): Duy trì Bắc Thành & Gia Định Thành` -> `Thời Minh Mạng (1820 - 1841): Cải cách hành chính lớn nhất triều Nguyễn (30 tỉnh + 1 phủ Thừa Thiên)`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 - 3 bộ sách GDPT 2018, Bài 11",
+            "verbatim_quote": "Cuộc cải cách của Minh Mạng (nửa đầu thế kỉ XIX, trọng tâm năm 1831 - 1832)... Năm 1831 - 1832, bãi bỏ Bắc Thành và Gia Định Thành, chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên đặt dưới sự quản lý trực tiếp của triều đình trung ương.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "SGK Lịch sử 11 - Bộ Chân trời sáng tạo, Bài 11 (Tư liệu chuẩn #55, tr.75)",
+            "verbatim_quote": "Cuộc cải cách của vua Minh Mạng diễn ra trên nhiều lĩnh vực và lĩnh vực nào cũng để lại dấu ấn tích cực và bài học lịch sử cho hậu thế.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "677f6acdccf02ff31e1fb9f41c7fb87751269e28b85ea79461cdf1d1fd555c26",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Gia Long.",
+          "Minh Mạng.",
+          "Tự Đức.",
+          "Thiệu Trị."
+        ]
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0004",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 4,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Để hoàn thiện bộ máy chính quyền Trung ương, vua Minh Mạng đã cho thành lập một số cơ quan mới có tên là",
+        "stem": "Để hoàn thiện bộ máy chính quyền Trung ương, vua Minh Mạng đã cho thành lập một số cơ quan mới có tên là",
+        "options": [
+          "Lục bộ, Lục khoa, Lục tự",
+          "Đô ty, Thừa ty, Hiến ty",
+          "Đô sát viện, Cơ mật viện",
+          "Thông chính ty, Quốc Tử Giám"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Lục bộ, Lục khoa, Lục tự"
+          },
+          {
+            "key": "B",
+            "text": "Đô ty, Thừa ty, Hiến ty"
+          },
+          {
+            "key": "C",
+            "text": "Đô sát viện, Cơ mật viện"
+          },
+          {
+            "key": "D",
+            "text": "Thông chính ty, Quốc Tử Giám"
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Trong quá trình cải cách bộ máy chính quyền trung ương, bên cạnh việc củng cố Lục bộ, vua Minh Mạng đã cho thành lập các cơ quan trọng yếu mới làm đầu mối giúp việc trực tiếp cho hoàng đế, nổi bật là Nội các (năm 1829, phụ trách văn thư hành chính), Đô sát viện (năm 1832, phụ trách can gián vua và giám sát trăm quan) và Cơ mật viện (năm 1834, tư vấn các vấn đề quân sự, an ninh tối mật). Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Trong quá trình cải cách bộ máy chính quyền trung ương, bên cạnh việc củng cố Lục bộ, vua Minh Mạng đã cho thành lập các cơ quan trọng yếu mới làm đầu mối giúp việc trực tiếp cho hoàng đế, nổi bật là Nội các (năm 1829, phụ trách văn thư hành chính), Đô sát viện (năm 1832, phụ trách can gián vua và giám sát trăm quan) và Cơ mật viện (năm 1834, tư vấn các vấn đề quân sự, an ninh tối mật). Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai vì Lục bộ, Lục khoa, Lục tự là hệ thống cơ quan trung ương đã được định hình hoàn chỉnh từ cuộc cải cách của vua Lê Thánh Tông ở thế kỉ XV.",
+          "B": "Sai vì Đô ty, Thừa ty, Hiến ty (Tam ty) là các cơ quan cai quản cấp đạo thừa tuyên ở địa phương dưới thời Lê Thánh Tông, không phải cơ quan mới ở trung ương thời Minh Mạng.",
+          "C": "Đúng vì ở trung ương, bên cạnh Nội các (1829), vua Minh Mạng đã cho thành lập mới Đô sát viện (1832) và Cơ mật viện (1834) để trực tiếp giúp việc và giám sát bộ máy nhà nước.",
+          "D": "Sai vì Thông chính ty và Quốc Tử Giám là những cơ quan đã tồn tại từ các triều đại Lý, Trần, Lê trước đó, không phải cơ quan mới sáng lập thời Minh Mạng."
+        },
+        "visual_summary_md": "**Các cơ quan trung ương mới thành lập thời Minh Mạng:**\n- **Nội các (1829):** Văn phòng hành chính trung ương.\n- **Đô sát viện (1832):** Cơ quan can gián & thanh tra, giám sát tối cao.\n- **Cơ mật viện (1834):** Cơ quan tư vấn quân sự, quốc sự trọng đại.",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 - 3 bộ sách GDPT 2018, Bài 11",
+            "verbatim_quote": "Hành chính trung ương: Hoàn thiện Nội các (1829) và Cơ mật viện (1834 - bàn việc cơ mật trọng đại), củng cố Lục bộ, Đô sát viện.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "59f965d5b4149c9ef36601b678fdc99a26714996abf1cc1c189d5bb7bac5499b",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Lục bộ, Lục khoa, Lục tự",
+          "Đô ty, Thừa ty, Hiến ty",
+          "Đô sát viện, Cơ mật viện",
+          "Thông chính ty, Quốc Tử Giám"
+        ]
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0006",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 6,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Trong cuộc cải cách nửa đầu thế kỉ XIX, vua Minh Mạng đã phân chia bộ máy chính quyền địa phương thành các cấp nào sau đây?",
+        "stem": "Trong cuộc cải cách nửa đầu thế kỉ XIX, vua Minh Mạng đã phân chia bộ máy chính quyền địa phương thành các cấp nào sau đây?",
+        "options": [
+          "Đạo thừa tuyên, phủ, huyện/châu, xã.",
+          "Tỉnh/thành phố, huyện/châu, xã",
+          "Lộ, trấn, phủ, huyện/châu, xã",
+          "Tỉnh, phủ, huyện/châu, tổng, xã."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Đạo thừa tuyên, phủ, huyện/châu, xã."
+          },
+          {
+            "key": "B",
+            "text": "Tỉnh/thành phố, huyện/châu, xã"
+          },
+          {
+            "key": "C",
+            "text": "Lộ, trấn, phủ, huyện/châu, xã"
+          },
+          {
+            "key": "D",
+            "text": "Tỉnh, phủ, huyện/châu, tổng, xã."
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Trong cuộc cải cách hành chính địa phương năm 1831 - 1832, vua Minh Mạng đã bãi bỏ Bắc Thành, Gia Định Thành và đổi các dinh, trấn thành tỉnh (gồm 30 tỉnh và 1 phủ Thừa Thiên). Hệ thống hành chính địa phương được quy hoạch thống nhất từ trên xuống dưới gồm các cấp: Tỉnh -> Phủ -> Huyện (ở đồng bằng) hoặc Châu (ở miền núi) -> Tổng -> Xã. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Trong cuộc cải cách hành chính địa phương năm 1831 - 1832, vua Minh Mạng đã bãi bỏ Bắc Thành, Gia Định Thành và đổi các dinh, trấn thành tỉnh (gồm 30 tỉnh và 1 phủ Thừa Thiên). Hệ thống hành chính địa phương được quy hoạch thống nhất từ trên xuống dưới gồm các cấp: Tỉnh -> Phủ -> Huyện (ở đồng bằng) hoặc Châu (ở miền núi) -> Tổng -> Xã. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai vì hệ thống 'Đạo thừa tuyên, phủ, huyện/châu, xã' là mô hình phân cấp hành chính địa phương dưới thời vua Lê Thánh Tông ở thế kỉ XV.",
+          "B": "Sai vì cấp 'thành phố' trực thuộc tỉnh hoặc trung ương là đơn vị hành chính thời kì cận - hiện đại, không tồn tại trong cải cách của vua Minh Mạng.",
+          "C": "Sai vì hệ thống 'Lộ, trấn, phủ, huyện/châu, xã' là cách tổ chức đơn vị hành chính địa phương dưới thời Lý - Trần.",
+          "D": "Đúng vì trong cải cách năm 1831 - 1832, vua Minh Mạng chia cả nước thành 30 tỉnh (và 1 phủ Thừa Thiên); dưới cấp tỉnh lần lượt là phủ, huyện/châu, tổng và xã."
+        },
+        "visual_summary_md": "**Hệ thống hành chính địa phương thời Minh Mạng (từ 1831 - 1832):**\n`Tỉnh (30 tỉnh + Phủ Thừa Thiên)` -> `Phủ` -> `Huyện / Châu` -> `Tổng` -> `Xã`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 - 3 bộ sách GDPT 2018, Bài 11",
+            "verbatim_quote": "Năm 1831 - 1832, bãi bỏ Bắc Thành và Gia Định Thành, chia cả nước thành 30 tỉnh và 1 phủ Thừa Thiên đặt dưới sự quản lý trực tiếp của triều đình trung ương.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 - Bộ Kết nối tri thức, Cánh diều, Chân trời sáng tạo (Bài Cuộc cải cách của Minh Mạng)",
+            "verbatim_quote": "Dưới thời Minh Mạng, hệ thống hành chính địa phương được phân chia thống nhất theo các cấp: tỉnh, phủ, huyện/châu, tổng, xã.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "7a5061a7e749c614938a5b5e0ee8de817a1fbd1293e4fa5f3ba3ef5191535cee",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Đạo thừa tuyên, phủ, huyện/châu, xã.",
+          "Tỉnh/thành phố, huyện/châu, xã",
+          "Lộ, trấn, phủ, huyện/châu, xã",
+          "Tỉnh, phủ, huyện/châu, tổng, xã."
+        ]
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0030",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 30,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Một trong những cơ quan chủ chốt của triều đình phong kiến trung ương được thành lập từ thời vua Minh Mạng là",
+        "stem": "Một trong những cơ quan chủ chốt của triều đình phong kiến trung ương được thành lập từ thời vua Minh Mạng là",
+        "options": [
+          "Đô sát viện.",
+          "Quốc tử giám.",
+          "Hồng lô tự.",
+          "Thông chính ty ."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Đô sát viện."
+          },
+          {
+            "key": "B",
+            "text": "Quốc tử giám."
+          },
+          {
+            "key": "C",
+            "text": "Hồng lô tự."
+          },
+          {
+            "key": "D",
+            "text": "Thông chính ty ."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Trong cải cách bộ máy chính quyền trung ương, vua Minh Mạng đã cho thành lập ba cơ quan chủ chốt mới bên cạnh Lục bộ là Nội các (năm 1829), Đô sát viện (năm 1832, thay thế Ngự sử đài trước đây để giữ trọng trách can gián vua và thanh tra trăm quan) và Cơ mật viện (năm 1834). Trong khi đó, Quốc Tử Giám (có từ thời Lý), Hồng lô tự và Thông chính ty (có từ thời Lê sơ) đều là những thiết chế đã ra đời từ nhiều thế kỉ trước. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Trong cải cách bộ máy chính quyền trung ương, vua Minh Mạng đã cho thành lập ba cơ quan chủ chốt mới bên cạnh Lục bộ là Nội các (năm 1829), Đô sát viện (năm 1832, thay thế Ngự sử đài trước đây để giữ trọng trách can gián vua và thanh tra trăm quan) và Cơ mật viện (năm 1834). Trong khi đó, Quốc Tử Giám (có từ thời Lý), Hồng lô tự và Thông chính ty (có từ thời Lê sơ) đều là những thiết chế đã ra đời từ nhiều thế kỉ trước. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng vì Đô sát viện được vua Minh Mạng chính thức thành lập năm 1832 (cùng với Nội các năm 1829 và Cơ mật viện năm 1834), trở thành một trong những cơ quan chủ chốt mới của triều đình trung ương.",
+          "B": "Sai vì Quốc Tử Giám đã được thành lập từ năm 1076 dưới vương triều Lý, không phải cơ quan mới được thành lập từ thời vua Minh Mạng.",
+          "C": "Sai vì Hồng lô tự (thuộc Lục tự phụ trách nghi lễ triều hội, xướng danh) đã được thành lập từ thời Lê sơ (thế kỉ XV).",
+          "D": "Sai vì Thông chính ty (cơ quan chuyển đệ công văn, đơn từ) đã có từ thời Lê Thánh Tông ở thế kỉ XV, không phải cơ quan mới lập thời Minh Mạng."
+        },
+        "visual_summary_md": "| Cơ quan trung ương | Thời điểm ra đời đầu tiên ở Việt Nam |\n| --- | --- |\n| Quốc Tử Giám | Thời Lý (năm 1076) |\n| Hồng lô tự, Thông chính ty | Thời Lê sơ (thế kỉ XV) |\n| **Đô sát viện** (cùng Nội các, Cơ mật viện) | **Thời vua Minh Mạng (năm 1832)** |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 - 3 bộ sách GDPT 2018, Bài 11",
+            "verbatim_quote": "Hành chính trung ương: Hoàn thiện Nội các (1829) và Cơ mật viện (1834 - bàn việc cơ mật trọng đại), củng cố Lục bộ, Đô sát viện.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 - Bộ Kết nối tri thức, Cánh diều, Chân trời sáng tạo (Bài Cuộc cải cách của Minh Mạng)",
+            "verbatim_quote": "Ở trung ương, vua Minh Mạng cho thành lập các cơ quan chủ chốt mới gồm Nội các (1829), Đô sát viện (1832) và Cơ mật viện (1834).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "43c4b15e4249b62d7abb140be85d0738a08d8d4433ec2cbd4b446533527d65e0",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Đô sát viện.",
+          "Quốc tử giám.",
+          "Hồng lô tự.",
+          "Thông chính ty ."
+        ]
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0022",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 22,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Một trong những hạn chế trong cải cách của vua Minh Mạng nửa đầu thế kỉ XIX là",
+        "stem": "Một trong những hạn chế trong cải cách của vua Minh Mạng nửa đầu thế kỉ XIX là",
+        "options": [
+          "cải cách nặng về củng cố vương triều, ít chú ý đến cải thiện dân sinh",
+          "cải cách làm tăng thêm tình trạng cát cứ, phân quyền ở các địa phương",
+          "sự giám sát, ràng buộc lẫn nhau giữa các cơ quan, chức quan mờ nhạt",
+          "bộ máy nhà nước cồng kềnh, hoạt động kém hiệu quả hơn thời kì trước"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "cải cách nặng về củng cố vương triều, ít chú ý đến cải thiện dân sinh"
+          },
+          {
+            "key": "B",
+            "text": "cải cách làm tăng thêm tình trạng cát cứ, phân quyền ở các địa phương"
+          },
+          {
+            "key": "C",
+            "text": "sự giám sát, ràng buộc lẫn nhau giữa các cơ quan, chức quan mờ nhạt"
+          },
+          {
+            "key": "D",
+            "text": "bộ máy nhà nước cồng kềnh, hoạt động kém hiệu quả hơn thời kì trước"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Mặc dù đạt được thành tựu to lớn trong việc thống nhất đơn vị hành chính và kiện toàn bộ máy nhà nước tinh gọn, chặt chẽ, cuộc cải cách của vua Minh Mạng vẫn mang những hạn chế lịch sử rõ rệt: cải cách chủ yếu hướng vào việc tập trung quyền lực tuyệt đối nhằm bảo vệ vương triều phong kiến nhà Nguyễn, ít chú trọng cải thiện đời sống dân sinh, chưa giải quyết được mâu thuẫn xã hội gay gắt ở nông thôn và vẫn duy trì tư duy kinh tế - đối ngoại khép kín lạc hậu so với xu thế thời đại. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Mặc dù đạt được thành tựu to lớn trong việc thống nhất đơn vị hành chính và kiện toàn bộ máy nhà nước tinh gọn, chặt chẽ, cuộc cải cách của vua Minh Mạng vẫn mang những hạn chế lịch sử rõ rệt: cải cách chủ yếu hướng vào việc tập trung quyền lực tuyệt đối nhằm bảo vệ vương triều phong kiến nhà Nguyễn, ít chú trọng cải thiện đời sống dân sinh, chưa giải quyết được mâu thuẫn xã hội gay gắt ở nông thôn và vẫn duy trì tư duy kinh tế - đối ngoại khép kín lạc hậu so với xu thế thời đại. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng vì hạn chế lớn của cải cách Minh Mạng là tập trung nặng về củng cố quyền lực chuyên chế của vương triều, ít chú ý giải quyết triệt để vấn đề ruộng đất, cải thiện dân sinh và canh tân kinh tế - xã hội.",
+          "B": "Sai vì cải cách đã xóa bỏ Bắc Thành, Gia Định Thành và quyền thế tập thổ quan, khắc phục thành công tình trạng phân quyền cát cứ chứ không làm tăng thêm.",
+          "C": "Sai vì hệ thống giám sát, ràng buộc chéo giữa các cơ quan và chức quan thời Minh Mạng rất chặt chẽ (Đô sát viện, Lục khoa, luật hồi tỵ).",
+          "D": "Sai vì cải cách Minh Mạng giúp bộ máy nhà nước trở nên tinh gọn, thống nhất và hoạt động hiệu quả hơn hẳn thời Gia Long trước đó."
+        },
+        "visual_summary_md": "**Đánh giá hai mặt cải cách Minh Mạng:**\n- **Tích cực:** Thống nhất hành chính (30 tỉnh), bộ máy gọn nhẹ, giám sát chặt chẽ, xác lập tập quyền cao độ.\n- **Hạn chế:** **Nặng về củng cố quyền lực vương triều, ít chú ý cải thiện dân sinh** & chưa mở cửa canh tân đất nước.",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 - Bộ Kết nối tri thức, Cánh diều, Chân trời sáng tạo (Bài Cuộc cải cách của Minh Mạng)",
+            "verbatim_quote": "Hạn chế trong cải cách của vua Minh Mạng là nặng về củng cố quyền lực của vương triều quân chủ chuyên chế, ít chú ý đến cải thiện dân sinh và chưa tạo được động lực thúc đẩy kinh tế - xã hội phát triển theo hướng mới.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "658b7355244b9db7c3072370b8668e894a7ad6a733e189e81a19f5e58155c584",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "cải cách nặng về củng cố vương triều, ít chú ý đến cải thiện dân sinh",
+          "cải cách làm tăng thêm tình trạng cát cứ, phân quyền ở các địa phương",
+          "sự giám sát, ràng buộc lẫn nhau giữa các cơ quan, chức quan mờ nhạt",
+          "bộ máy nhà nước cồng kềnh, hoạt động kém hiệu quả hơn thời kì trước"
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "question_id": "ex_07d6e3a95b_q0033",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 33,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\nTừ năm 1832, đại diện của Đô sát viện, bộ Hình và Đại lý tự tạo thành Tam pháp ty – cơ quan chuyên nhận đơn của những người kêu oan, tố cáo, đồng thời thẩm tra, xét xử những việc oan ức. Hàng tháng, vào các ngày 6, 16, 26 âm lịch, Tam pháp ty họp để xét xử. Nếu không đúng những ngày đó, người đưa đơn có thể đến trước của Tam pháp ty đánh trống Đăng Văn để báo hiệu. Trống Đăng Văn đã phát huy được chức năng trong việc tạo điều kiện cho dân chúng thể hiện tiếng nói của mình mỗi khi bị kết án oan. Đồng thời, sự tồn tại của trống Đăng Văn đã phần nào hạn chế sự chuyên quyền, độc đoán và thói ức hiếp dân chúng của một số quan lại địa phương, thể hiện được sự nghiêm minh của pháp luật thời bấy giờ.",
+        "passage": "Đọc đoạn tư liệu sau đây:\nTừ năm 1832, đại diện của Đô sát viện, bộ Hình và Đại lý tự tạo thành Tam pháp ty – cơ quan chuyên nhận đơn của những người kêu oan, tố cáo, đồng thời thẩm tra, xét xử những việc oan ức. Hàng tháng, vào các ngày 6, 16, 26 âm lịch, Tam pháp ty họp để xét xử. Nếu không đúng những ngày đó, người đưa đơn có thể đến trước của Tam pháp ty đánh trống Đăng Văn để báo hiệu. Trống Đăng Văn đã phát huy được chức năng trong việc tạo điều kiện cho dân chúng thể hiện tiếng nói của mình mỗi khi bị kết án oan. Đồng thời, sự tồn tại của trống Đăng Văn đã phần nào hạn chế sự chuyên quyền, độc đoán và thói ức hiếp dân chúng của một số quan lại địa phương, thể hiện được sự nghiêm minh của pháp luật thời bấy giờ.",
+        "source": "Tư liệu đề thi — Bài 11: Cuộc cải cách của Minh Mạng (nửa đầu thế kỉ XIX)",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Đoạn trích tập trung phản ánh sự bất cập, hạn chế trong xử lý các hình án dưới thời kì nhà Nguyễn.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ 'phản ánh sự bất cập, hạn chế'. Đoạn tư liệu tập trung làm nổi bật điểm tích cực, tiến bộ và sự nghiêm minh trong hoạt động xét xử hình án dưới thời vua Minh Mạng (giải oan cho dân, hạn chế sự chuyên quyền của quan lại địa phương), chứ không phản ánh sự bất cập hay hạn chế.",
+            "explanation": "Sai ở cụm từ 'phản ánh sự bất cập, hạn chế'. Đoạn tư liệu tập trung làm nổi bật điểm tích cực, tiến bộ và sự nghiêm minh trong hoạt động xét xử hình án dưới thời vua Minh Mạng (giải oan cho dân, hạn chế sự chuyên quyền của quan lại địa phương), chứ không phản ánh sự bất cập hay hạn chế.",
+            "citation_quote": "thể hiện được sự nghiêm minh của pháp luật thời bấy giờ."
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Tam pháp ty được tạo nên bởi các thành viên của 3 cơ quan, gồm: Đô sát viện, bộ Hình và Đại lý tự.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Ngay câu mở đầu đoạn tư liệu xác nhận từ năm 1832, Tam pháp ty được hợp thành từ đại diện của ba cơ quan tư pháp - giám sát trung ương là Đô sát viện, bộ Hình và Đại lý tự.",
+            "explanation": "Đúng. Ngay câu mở đầu đoạn tư liệu xác nhận từ năm 1832, Tam pháp ty được hợp thành từ đại diện của ba cơ quan tư pháp - giám sát trung ương là Đô sát viện, bộ Hình và Đại lý tự.",
+            "citation_quote": "Từ năm 1832, đại diện của Đô sát viện, bộ Hình và Đại lý tự tạo thành Tam pháp ty"
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Trống Đăng Văn có thể coi là một biểu tượng dân chủ dưới triều Nguyễn, góp phần hạn chế sự chuyên quyền, độc đoán của một số quan lại.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Tư liệu khẳng định trống Đăng Văn tạo điều kiện cho dân chúng thể hiện tiếng nói khi bị kết án oan, đồng thời góp phần hạn chế sự chuyên quyền, độc đoán và thói ức hiếp dân chúng của một số quan lại địa phương.",
+            "explanation": "Đúng. Tư liệu khẳng định trống Đăng Văn tạo điều kiện cho dân chúng thể hiện tiếng nói khi bị kết án oan, đồng thời góp phần hạn chế sự chuyên quyền, độc đoán và thói ức hiếp dân chúng của một số quan lại địa phương.",
+            "citation_quote": "sự tồn tại của trống Đăng Văn đã phần nào hạn chế sự chuyên quyền, độc đoán và thói ức hiếp dân chúng của một số quan lại địa phương"
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Tam pháp ty là cơ quan chuyên nhận đơn của những người kêu oan và họp bàn xét xử vào một số ngày cố định trong tháng.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Theo tư liệu, Tam pháp ty chuyên nhận đơn của người kêu oan, tố cáo và thẩm tra xét xử định kì vào các ngày cố định là ngày 6, 16, 26 âm lịch hằng tháng.",
+            "explanation": "Đúng. Theo tư liệu, Tam pháp ty chuyên nhận đơn của người kêu oan, tố cáo và thẩm tra xét xử định kì vào các ngày cố định là ngày 6, 16, 26 âm lịch hằng tháng.",
+            "citation_quote": "cơ quan chuyên nhận đơn của những người kêu oan, tố cáo, đồng thời thẩm tra, xét xử những việc oan ức. Hàng tháng, vào các ngày 6, 16, 26 âm lịch, Tam pháp ty họp để xét xử."
+          }
+        ],
+        "explain": "Đoạn tư liệu phản ánh điểm tiến bộ trong cải cách pháp luật và tư pháp dưới thời vua Minh Mạng từ năm 1832 thông qua việc thiết lập Tam pháp ty (gồm đại diện của Đô sát viện, bộ Hình, Đại lý tự) và duy trì trống Đăng Văn. Cơ chế này tạo điều kiện cho người dân kêu oan, xét xử các vụ án oan khuất vào các ngày cố định (6, 16, 26 âm lịch) hoặc khẩn cấp, qua đó hạn chế nạn quan lại địa phương lạm quyền, ức hiếp dân chúng và đề cao tính nghiêm minh của pháp luật triều Nguyễn.",
+        "explanation_general": "Đoạn tư liệu phản ánh điểm tiến bộ trong cải cách pháp luật và tư pháp dưới thời vua Minh Mạng từ năm 1832 thông qua việc thiết lập Tam pháp ty (gồm đại diện của Đô sát viện, bộ Hình, Đại lý tự) và duy trì trống Đăng Văn. Cơ chế này tạo điều kiện cho người dân kêu oan, xét xử các vụ án oan khuất vào các ngày cố định (6, 16, 26 âm lịch) hoặc khẩn cấp, qua đó hạn chế nạn quan lại địa phương lạm quyền, ức hiếp dân chúng và đề cao tính nghiêm minh của pháp luật triều Nguyễn.",
+        "visual_summary_md": "**Cơ chế xét xử oan ức thời Minh Mạng (từ năm 1832):**\n- **Thành phần Tam pháp ty:** Đô sát viện + Bộ Hình + Đại lý tự\n- **Phương thức hoạt động:** Họp xét xử ngày 6, 16, 26 âm lịch hằng tháng (ngoài lịch có thể đánh **trống Đăng Văn**)\n- **Tác dụng:** Giải quyết án oan cho dân -> Hạn chế quan lại chuyên quyền, ức hiếp -> Tăng tính nghiêm minh của pháp luật",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề thi — Bài 11: Cuộc cải cách của Minh Mạng (nửa đầu thế kỉ XIX)",
+            "verbatim_quote": "Từ năm 1832, đại diện của Đô sát viện, bộ Hình và Đại lý tự tạo thành Tam pháp ty – cơ quan chuyên nhận đơn của những người kêu oan, tố cáo, đồng thời thẩm tra, xét xử những việc oan ức. Hàng tháng, vào các ngày 6, 16, 26 âm lịch, Tam pháp ty họp để xét xử.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo) — Bài 11: Cuộc cải cách của Minh Mạng",
+            "verbatim_quote": "Dưới thời vua Minh Mạng, hệ thống giám sát và tư pháp ở trung ương được củng cố chặt chẽ với sự phối hợp giữa Đô sát viện, bộ Hình và Đại lý tự nhằm kiểm soát quan lại và giữ nghiêm phép nước.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "f4115f1081adf0640d971ce0e49d044175a9367b24e5d8533781f56bbbd4af12",
+        "isVerifiedFromKhoTaiLieu": true
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0032",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 32,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Nội các là một cơ yếu, phải đặc cách chọn lấy những bề tôi chầu hầu tùy tùng ở bên nhà vua khiến cho ra vào gần gụi đề phòng khi cần hỏi han. Những người sung vào chức đó thì lấy ở hàng quan Tam, Tứ phẩm trong các bộ, các viện, còn các thuộc viên thì lấy những người có chức hàm trong Viện hàn lâm sung vào, các bậc thì ở dưới Lục bộ. Phàm những sắc, chiếu, sớ tấu, sách vở, ghi chép, hoặc xem xét giấy tờ, đều thuộc tòa Nội các cả; những viên chức đó đều tùy theo công việc nặng nhẹ, nhiều ít, chước lượng mà chia ra từng tào để cho có chuyên trách”.\n(Lời dụ của Minh Mạng, trích trong: Quốc sử quán triều Nguyễn, Đại Nam thực lục, Tập 3, NXB Giáo dục, Hà Nội, 2004)",
+        "passage": "Đọc đoạn tư liệu sau đây:\n“Nội các là một cơ yếu, phải đặc cách chọn lấy những bề tôi chầu hầu tùy tùng ở bên nhà vua khiến cho ra vào gần gụi đề phòng khi cần hỏi han. Những người sung vào chức đó thì lấy ở hàng quan Tam, Tứ phẩm trong các bộ, các viện, còn các thuộc viên thì lấy những người có chức hàm trong Viện hàn lâm sung vào, các bậc thì ở dưới Lục bộ. Phàm những sắc, chiếu, sớ tấu, sách vở, ghi chép, hoặc xem xét giấy tờ, đều thuộc tòa Nội các cả; những viên chức đó đều tùy theo công việc nặng nhẹ, nhiều ít, chước lượng mà chia ra từng tào để cho có chuyên trách”.\n(Lời dụ của Minh Mạng, trích trong: Quốc sử quán triều Nguyễn, Đại Nam thực lục, Tập 3, NXB Giáo dục, Hà Nội, 2004)",
+        "source": "Lời dụ của Minh Mạng, Quốc sử quán triều Nguyễn, Đại Nam thực lục, Tập 3, NXB Giáo dục, Hà Nội, 2004",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Nội các là một trong những cơ quan chủ chốt của triều đình phong kiến trung ương nhà Nguyễn từ thời vua Minh Mạng.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Nội các được vua Minh Mạng thành lập năm 1829 ('là một cơ yếu'), trở thành một trong những cơ quan trung ương chủ chốt bên cạnh Cơ mật viện, Lục bộ và Đô sát viện dưới triều Nguyễn.",
+            "explanation": "Đúng. Nội các được vua Minh Mạng thành lập năm 1829 ('là một cơ yếu'), trở thành một trong những cơ quan trung ương chủ chốt bên cạnh Cơ mật viện, Lục bộ và Đô sát viện dưới triều Nguyễn.",
+            "citation_quote": "Nội các là một cơ yếu, phải đặc cách chọn lấy những bề tôi chầu hầu tùy tùng ở bên nhà vua"
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Toàn bộ các thành viên của Nội các đều lấy từ các chức quan ở trong Lục bộ",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở lượng từ tuyệt đối 'Toàn bộ... đều lấy từ... Lục bộ'. Theo lời dụ của Minh Mạng, người sung vào Nội các được lấy từ hàng quan Tam, Tứ phẩm trong các bộ và các viện, còn các thuộc viên thì lấy người có chức hàm trong Viện Hàn lâm sung vào.",
+            "explanation": "Sai ở lượng từ tuyệt đối 'Toàn bộ... đều lấy từ... Lục bộ'. Theo lời dụ của Minh Mạng, người sung vào Nội các được lấy từ hàng quan Tam, Tứ phẩm trong các bộ và các viện, còn các thuộc viên thì lấy người có chức hàm trong Viện Hàn lâm sung vào.",
+            "citation_quote": "Những người sung vào chức đó thì lấy ở hàng quan Tam, Tứ phẩm trong các bộ, các viện, còn các thuộc viên thì lấy những người có chức hàm trong Viện hàn lâm sung vào"
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Theo lời dụ của Minh Mạng, một trong những nhiệm vụ của Nội các là giúp vua khởi thảo sắc, chiếu, sớ tấu…",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Tư liệu quy định rõ mọi việc liên quan đến sắc, chiếu, sớ tấu, sách vở, ghi chép, xem xét giấy tờ đều thuộc chức trách chuyên môn của tòa Nội các giúp việc cho nhà vua.",
+            "explanation": "Đúng. Tư liệu quy định rõ mọi việc liên quan đến sắc, chiếu, sớ tấu, sách vở, ghi chép, xem xét giấy tờ đều thuộc chức trách chuyên môn của tòa Nội các giúp việc cho nhà vua.",
+            "citation_quote": "Phàm những sắc, chiếu, sớ tấu, sách vở, ghi chép, hoặc xem xét giấy tờ, đều thuộc tòa Nội các cả"
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Nội các chịu trách nhiệm trực tiếp trước nhà vua, đồng thời chịu sự giám sát của Lục bộ và các cơ quan chuyên môn khác.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở vế 'đồng thời chịu sự giám sát của Lục bộ và các cơ quan chuyên môn khác'. Tuy các bậc phẩm hàm đặt ở dưới Lục bộ, Nội các là cơ quan văn phòng thân cận hoạt động độc lập với Lục bộ, chịu trách nhiệm trực tiếp trước nhà vua; cơ quan chuyên giám sát trăm quan ở trung ương thời Minh Mạng là Đô sát viện và Lục khoa chứ không phải Lục bộ.",
+            "explanation": "Sai ở vế 'đồng thời chịu sự giám sát của Lục bộ và các cơ quan chuyên môn khác'. Tuy các bậc phẩm hàm đặt ở dưới Lục bộ, Nội các là cơ quan văn phòng thân cận hoạt động độc lập với Lục bộ, chịu trách nhiệm trực tiếp trước nhà vua; cơ quan chuyên giám sát trăm quan ở trung ương thời Minh Mạng là Đô sát viện và Lục khoa chứ không phải Lục bộ.",
+            "citation_quote": "phải đặc cách chọn lấy những bề tôi chầu hầu tùy tùng ở bên nhà vua khiến cho ra vào gần gụi đề phòng khi cần hỏi han... các bậc thì ở dưới Lục bộ."
+          }
+        ],
+        "explain": "Đoạn tư liệu trích lời dụ của vua Minh Mạng trong bộ 'Đại Nam thực lục' làm rõ vị trí, cách thức tuyển chọn nhân sự và chức năng, nhiệm vụ của Nội các — cơ quan văn phòng trung ương trọng yếu được vua Minh Mạng thành lập năm 1829 trong cuộc cải cách bộ máy hành chính nhà nước nhằm tăng cường quyền lực quân chủ chuyên chế trung ương tập quyền.",
+        "explanation_general": "Đoạn tư liệu trích lời dụ của vua Minh Mạng trong bộ 'Đại Nam thực lục' làm rõ vị trí, cách thức tuyển chọn nhân sự và chức năng, nhiệm vụ của Nội các — cơ quan văn phòng trung ương trọng yếu được vua Minh Mạng thành lập năm 1829 trong cuộc cải cách bộ máy hành chính nhà nước nhằm tăng cường quyền lực quân chủ chuyên chế trung ương tập quyền.",
+        "visual_summary_md": "**Nội các thời Minh Mạng (1829)**:\n- **Nhân sự**: Quan Tam, Tứ phẩm ở các bộ, viện + Thuộc viên từ Viện Hàn lâm (phẩm hàm dưới Lục bộ).\n- **Chức năng**: Cơ quan văn phòng cơ yếu trực thuộc Hoàng đế -> Khởi thảo, xem xét, lưu trữ sắc, chiếu, sớ tấu, sách vở.",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Lời dụ của Minh Mạng, Quốc sử quán triều Nguyễn, Đại Nam thực lục, Tập 3, NXB Giáo dục, Hà Nội, 2004",
+            "verbatim_quote": "Những người sung vào chức đó thì lấy ở hàng quan Tam, Tứ phẩm trong các bộ, các viện, còn các thuộc viên thì lấy những người có chức hàm trong Viện hàn lâm sung vào, các bậc thì ở dưới Lục bộ. Phàm những sắc, chiếu, sớ tấu, sách vở, ghi chép, hoặc xem xét giấy tờ, đều thuộc tòa Nội các cả.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 — 3 bộ SGK GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Bài 11",
+            "verbatim_quote": "Hành chính trung ương: Hoàn thiện Nội các (1829) và Cơ mật viện (1834 - bàn việc cơ mật trọng đại), củng cố Lục bộ, Đô sát viện.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "6c371f2aa85d7fc53c5c864cbe5ed9a9848d8d8814a5f92599e1aeeae9942786",
+        "isVerifiedFromKhoTaiLieu": true
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0035",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 35,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\nNăm 1802, nhà Nguyễn thành lập với lãnh thổ mới rộng lớn, kéo dài từ ải Nam Quan đến mũi Cà Mau. Thời gian đầu, bộ máy chính quyền về cơ bản tiếp tục kế thừa mô hình nhà Lê trung hưng kết hợp với một số biện pháp tạm thời. Thời Gia Long, triều đình trung ương ở Phú Xuân chỉ trực tiếp kiểm soát 4 dinh và 7 trấn từ Thanh Hóa đến Bình Thuận. Quản lý 11 trấn ở phía bắc là Bắc Thành, quản lý 5 trấn ở phía nam là Gia Định Thành. Đứng đầu Bắc Thành và Gia Định Thành là chức Tổng trấn.",
+        "passage": "Đọc đoạn tư liệu sau đây:\nNăm 1802, nhà Nguyễn thành lập với lãnh thổ mới rộng lớn, kéo dài từ ải Nam Quan đến mũi Cà Mau. Thời gian đầu, bộ máy chính quyền về cơ bản tiếp tục kế thừa mô hình nhà Lê trung hưng kết hợp với một số biện pháp tạm thời. Thời Gia Long, triều đình trung ương ở Phú Xuân chỉ trực tiếp kiểm soát 4 dinh và 7 trấn từ Thanh Hóa đến Bình Thuận. Quản lý 11 trấn ở phía bắc là Bắc Thành, quản lý 5 trấn ở phía nam là Gia Định Thành. Đứng đầu Bắc Thành và Gia Định Thành là chức Tổng trấn.",
+        "source": "Tư liệu đề thi — Bài 11: Cuộc cải cách của Minh Mạng (nửa đầu thế kỉ XIX)",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Đoạn trích cung cấp thông tin về tình hình nhà Nguyễn dưới thời vua Gia Long trên các mặt chính trị, kinh tế, xã hội",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ 'kinh tế, xã hội'. Đoạn trích chỉ cung cấp thông tin về phạm vi lãnh thổ và tổ chức bộ máy hành chính nhà nước (lĩnh vực chính trị - hành chính) dưới thời vua Gia Long, hoàn toàn không đề cập đến tình hình kinh tế và xã hội.",
+            "explanation": "Sai ở cụm từ 'kinh tế, xã hội'. Đoạn trích chỉ cung cấp thông tin về phạm vi lãnh thổ và tổ chức bộ máy hành chính nhà nước (lĩnh vực chính trị - hành chính) dưới thời vua Gia Long, hoàn toàn không đề cập đến tình hình kinh tế và xã hội.",
+            "citation_quote": "Thời Gia Long, triều đình trung ương ở Phú Xuân chỉ trực tiếp kiểm soát 4 dinh và 7 trấn từ Thanh Hóa đến Bình Thuận. Quản lý 11 trấn ở phía bắc là Bắc Thành, quản lý 5 trấn ở phía nam là Gia Định Thành."
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Bộ máy chính quyền dưới thời vua Gia Long thiếu sự thống nhất và đồng bộ trên phạm vi cả nước.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Bộ máy chính quyền thời Gia Long vừa kế thừa mô hình nhà Lê trung hưng vừa áp dụng các biện pháp tạm thời, chia cắt thành nhiều cấp trung gian khác nhau (dinh, trấn trực thuộc triều đình; Bắc Thành; Gia Định Thành) nên thiếu thống nhất và đồng bộ.",
+            "explanation": "Đúng. Bộ máy chính quyền thời Gia Long vừa kế thừa mô hình nhà Lê trung hưng vừa áp dụng các biện pháp tạm thời, chia cắt thành nhiều cấp trung gian khác nhau (dinh, trấn trực thuộc triều đình; Bắc Thành; Gia Định Thành) nên thiếu thống nhất và đồng bộ.",
+            "citation_quote": "Thời gian đầu, bộ máy chính quyền về cơ bản tiếp tục kế thừa mô hình nhà Lê trung hưng kết hợp với một số biện pháp tạm thời."
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Dưới thời vua Gia Long, quyền lực của nhà vua và triều đình phong kiến trung ương bị hạn chế.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Tư liệu chỉ rõ triều đình trung ương ở Phú Xuân chỉ trực tiếp kiểm soát 4 dinh và 7 trấn từ Thanh Hóa đến Bình Thuận, còn 16 trấn ở hai đầu đất nước giao cho hai Tổng trấn cai quản nên quyền lực trực tiếp của nhà vua và triều đình trung ương bị hạn chế.",
+            "explanation": "Đúng. Tư liệu chỉ rõ triều đình trung ương ở Phú Xuân chỉ trực tiếp kiểm soát 4 dinh và 7 trấn từ Thanh Hóa đến Bình Thuận, còn 16 trấn ở hai đầu đất nước giao cho hai Tổng trấn cai quản nên quyền lực trực tiếp của nhà vua và triều đình trung ương bị hạn chế.",
+            "citation_quote": "Thời Gia Long, triều đình trung ương ở Phú Xuân chỉ trực tiếp kiểm soát 4 dinh và 7 trấn từ Thanh Hóa đến Bình Thuận."
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Sự tồn tại của Bắc Thành và Gia Định thành bộc lộ tính phân quyền và tiềm ẩn nhiều nguy cơ lạm quyền ở địa phương.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Bắc Thành (quản lý 11 trấn phía Bắc) và Gia Định Thành (quản lý 5 trấn phía Nam) là những đơn vị hành chính trung gian rất lớn do chức Tổng trấn nắm giữ nhiều quyền hành, bộc lộ tính phân quyền và tiềm ẩn nguy cơ cát cứ, lạm quyền ở địa phương.",
+            "explanation": "Đúng. Bắc Thành (quản lý 11 trấn phía Bắc) và Gia Định Thành (quản lý 5 trấn phía Nam) là những đơn vị hành chính trung gian rất lớn do chức Tổng trấn nắm giữ nhiều quyền hành, bộc lộ tính phân quyền và tiềm ẩn nguy cơ cát cứ, lạm quyền ở địa phương.",
+            "citation_quote": "thời Gia Long còn duy trì hai khu vực tự trị lớn là Bắc Thành và Gia Định Thành tiềm ẩn nguy cơ phân quyền."
+          }
+        ],
+        "explain": "Đoạn tư liệu trình bày bối cảnh tổ chức bộ máy hành chính nhà nước thời vua Gia Long (đầu triều Nguyễn) trước cuộc cải cách của vua Minh Mạng. Do mới xác lập vương triều trên lãnh thổ rộng lớn, vua Gia Long áp dụng mô hình quản lý thiếu đồng bộ: triều đình Phú Xuân chỉ trực tiếp cai quản miền Trung (4 dinh, 7 trấn), còn hai miền Bắc – Nam giao cho Bắc Thành và Gia Định Thành do Tổng trấn đứng đầu, làm hạn chế quyền lực trung ương và tiềm ẩn nguy cơ phân quyền.",
+        "explanation_general": "Đoạn tư liệu trình bày bối cảnh tổ chức bộ máy hành chính nhà nước thời vua Gia Long (đầu triều Nguyễn) trước cuộc cải cách của vua Minh Mạng. Do mới xác lập vương triều trên lãnh thổ rộng lớn, vua Gia Long áp dụng mô hình quản lý thiếu đồng bộ: triều đình Phú Xuân chỉ trực tiếp cai quản miền Trung (4 dinh, 7 trấn), còn hai miền Bắc – Nam giao cho Bắc Thành và Gia Định Thành do Tổng trấn đứng đầu, làm hạn chế quyền lực trung ương và tiềm ẩn nguy cơ phân quyền.",
+        "visual_summary_md": "**Tổ chức hành chính thời Gia Long (trước cải cách Minh Mạng):**\n- **Miền Bắc (11 trấn):** Thuộc **Bắc Thành** (Tổng trấn đứng đầu)\n- **Miền Trung (4 dinh, 7 trấn):** Triều đình trung ương **Phú Xuân** trực tiếp kiểm soát\n- **Miền Nam (5 trấn):** Thuộc **Gia Định Thành** (Tổng trấn đứng đầu)\n-> **Hệ quả:** Thiếu thống nhất, mang tính phân quyền, tiềm ẩn nguy cơ lạm quyền địa phương -> Đặt ra yêu cầu cải cách thời Minh Mạng",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề thi — Bài 11: Cuộc cải cách của Minh Mạng (nửa đầu thế kỉ XIX)",
+            "verbatim_quote": "Thời Gia Long, triều đình trung ương ở Phú Xuân chỉ trực tiếp kiểm soát 4 dinh và 7 trấn từ Thanh Hóa đến Bình Thuận. Quản lý 11 trấn ở phía bắc là Bắc Thành, quản lý 5 trấn ở phía nam là Gia Định Thành. Đứng đầu Bắc Thành và Gia Định Thành là chức Tổng trấn.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 (3 bộ sách Kết nối tri thức, Cánh diều, Chân trời sáng tạo) — Bài 11",
+            "verbatim_quote": "Bối cảnh: Nhà Nguyễn thành lập (1802) trên lãnh thổ thống nhất rộng lớn từ ải Nam Quan đến mũi Cà Mau nhưng thời Gia Long còn duy trì hai khu vực tự trị lớn là Bắc Thành và Gia Định Thành tiềm ẩn nguy cơ phân quyền.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "8f702c8cbf689f0bd5649ed2a63a889816e550d37d8824b0da2dbd49d8a46574",
+        "isVerifiedFromKhoTaiLieu": true
+      },
+      {
+        "question_id": "ex_07d6e3a95b_q0037",
+        "exam_id": "ex_07d6e3a95b",
+        "seq_no": 37,
+        "topic": "BÀI 11: CUỘC CẢI CÁCH CỦA MINH MẠNG (NỬA ĐẦU THẾ KỈ XIX)",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Tháng 9 năm 1832, Minh Mạng lập ra Đô sát viện. Nhiệm vụ của Đô sát viện là giám sát hoạt động của các quan chức trong hệ thống cơ quan hành chính từ trung ương đến địa phương. Đây là một cơ quan hoạt động độc lập, không chịu sự kiểm soát của bất kì một cơ quan nào ở triều đình ngoài nhà vua. Các quan chức của Đô sát viện có nhiệm vụ phối hợp với các Giám sát ngự sử 16 đạo để hoạt động kiểm soát và kiểm tra công việc của bộ máy quan lại ở địa phương”\n(Nguyễn Cảnh Minh, Đào Tố Uyên, Một số chuyên đề lịch sử cổ trung đại Việt Nam, NXB Đại học Sư phạm, 2009, tr.104)",
+        "passage": "Đọc đoạn tư liệu sau đây:\n“Tháng 9 năm 1832, Minh Mạng lập ra Đô sát viện. Nhiệm vụ của Đô sát viện là giám sát hoạt động của các quan chức trong hệ thống cơ quan hành chính từ trung ương đến địa phương. Đây là một cơ quan hoạt động độc lập, không chịu sự kiểm soát của bất kì một cơ quan nào ở triều đình ngoài nhà vua. Các quan chức của Đô sát viện có nhiệm vụ phối hợp với các Giám sát ngự sử 16 đạo để hoạt động kiểm soát và kiểm tra công việc của bộ máy quan lại ở địa phương”\n(Nguyễn Cảnh Minh, Đào Tố Uyên, Một số chuyên đề lịch sử cổ trung đại Việt Nam, NXB Đại học Sư phạm, 2009, tr.104)",
+        "source": "Nguyễn Cảnh Minh, Đào Tố Uyên, Một số chuyên đề lịch sử cổ trung đại Việt Nam, NXB Đại học Sư phạm, 2009, tr. 104",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Đô sát viện là một cơ quan chủ chốt của triều đình phong kiến trung ương được vua Minh Mạng thành lập thế kỉ XVIII",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai niên đại ở cụm từ 'thế kỉ XVIII'. Tư liệu ghi rõ vua Minh Mạng lập ra Đô sát viện vào tháng 9 năm 1832, tức thuộc nửa đầu thế kỉ XIX chứ không phải thế kỉ XVIII.",
+            "explanation": "Sai niên đại ở cụm từ 'thế kỉ XVIII'. Tư liệu ghi rõ vua Minh Mạng lập ra Đô sát viện vào tháng 9 năm 1832, tức thuộc nửa đầu thế kỉ XIX chứ không phải thế kỉ XVIII.",
+            "citation_quote": "Tháng 9 năm 1832, Minh Mạng lập ra Đô sát viện."
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Đô sát viện là cơ quan chỉ chịu sự kiểm soát và giám sát duy nhất của nhà vua",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Tư liệu khẳng định Đô sát viện là cơ quan hoạt động độc lập, không chịu sự kiểm soát của bất kì cơ quan nào ở triều đình ngoài nhà vua.",
+            "explanation": "Đúng. Tư liệu khẳng định Đô sát viện là cơ quan hoạt động độc lập, không chịu sự kiểm soát của bất kì cơ quan nào ở triều đình ngoài nhà vua.",
+            "citation_quote": "Đây là một cơ quan hoạt động độc lập, không chịu sự kiểm soát của bất kì một cơ quan nào ở triều đình ngoài nhà vua."
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Đô sát viện có nhiệm vụ giám sát các cơ quan, quan lại các cấp từ trung ương đến địa phương",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Theo tư liệu, nhiệm vụ trọng tâm của Đô sát viện là giám sát hoạt động của các quan chức trong hệ thống cơ quan hành chính từ trung ương đến địa phương.",
+            "explanation": "Đúng. Theo tư liệu, nhiệm vụ trọng tâm của Đô sát viện là giám sát hoạt động của các quan chức trong hệ thống cơ quan hành chính từ trung ương đến địa phương.",
+            "citation_quote": "Nhiệm vụ của Đô sát viện là giám sát hoạt động của các quan chức trong hệ thống cơ quan hành chính từ trung ương đến địa phương."
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Trong việc kiểm tra, giám sát công việc của bộ máy quan lại ở địa phương, Đô sát viện hoạt động độc lập với các Giám sát ngự sử 16 đạo.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ 'hoạt động độc lập với các Giám sát ngự sử 16 đạo'. Tư liệu chỉ rõ Đô sát viện độc lập với các cơ quan khác ở triều đình, nhưng khi kiểm tra bộ máy quan lại địa phương thì có nhiệm vụ 'phối hợp với các Giám sát ngự sử 16 đạo'.",
+            "explanation": "Sai ở cụm từ 'hoạt động độc lập với các Giám sát ngự sử 16 đạo'. Tư liệu chỉ rõ Đô sát viện độc lập với các cơ quan khác ở triều đình, nhưng khi kiểm tra bộ máy quan lại địa phương thì có nhiệm vụ 'phối hợp với các Giám sát ngự sử 16 đạo'.",
+            "citation_quote": "Các quan chức của Đô sát viện có nhiệm vụ phối hợp với các Giám sát ngự sử 16 đạo để hoạt động kiểm soát và kiểm tra công việc của bộ máy quan lại ở địa phương"
+          }
+        ],
+        "explain": "Đoạn tư liệu cung cấp thông tin chính xác về thời điểm thành lập (tháng 9 năm 1832 – nửa đầu thế kỉ XIX), vị trí độc lập và chức năng thanh tra, giám sát của Đô sát viện dưới triều vua Minh Mạng. Đô sát viện chỉ chịu sự quản lý trực tiếp của nhà vua, giám sát toàn bộ hệ thống quan lại từ trung ương đến địa phương và phối hợp chặt chẽ với Giám sát ngự sử 16 đạo để kiểm tra bộ máy chính quyền địa phương.",
+        "explanation_general": "Đoạn tư liệu cung cấp thông tin chính xác về thời điểm thành lập (tháng 9 năm 1832 – nửa đầu thế kỉ XIX), vị trí độc lập và chức năng thanh tra, giám sát của Đô sát viện dưới triều vua Minh Mạng. Đô sát viện chỉ chịu sự quản lý trực tiếp của nhà vua, giám sát toàn bộ hệ thống quan lại từ trung ương đến địa phương và phối hợp chặt chẽ với Giám sát ngự sử 16 đạo để kiểm tra bộ máy chính quyền địa phương.",
+        "visual_summary_md": "**Tổ chức & Hoạt động của Đô sát viện thời Minh Mạng:**\n- **Thành lập:** Tháng 9 năm 1832 (nửa đầu thế kỉ XIX)\n- **Vị thế pháp lý:** Độc lập với mọi cơ quan triều đình, **chỉ chịu sự kiểm soát duy nhất của nhà vua**\n- **Chức năng:** Giám sát quan chức từ trung ương đến địa phương + **Phối hợp với Giám sát ngự sử 16 đạo** kiểm tra quan lại địa phương",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Nguyễn Cảnh Minh, Đào Tố Uyên, Một số chuyên đề lịch sử cổ trung đại Việt Nam, NXB Đại học Sư phạm, 2009, tr. 104",
+            "verbatim_quote": "Tháng 9 năm 1832, Minh Mạng lập ra Đô sát viện. Nhiệm vụ của Đô sát viện là giám sát hoạt động của các quan chức trong hệ thống cơ quan hành chính từ trung ương đến địa phương. Đây là một cơ quan hoạt động độc lập, không chịu sự kiểm soát của bất kì một cơ quan nào ở triều đình ngoài nhà vua.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo) — Bài 11: Cuộc cải cách của Minh Mạng",
+            "verbatim_quote": "Đô sát viện cùng hệ thống Lục khoa và Giám sát ngự sử các đạo tạo thành mạng lưới thanh tra, giám sát chặt chẽ từ triều đình trung ương tới các tỉnh dưới thời Minh Mạng.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "a817aee0c1bc041fdafb0ed10ae5240acd43d8b3aa8e06e2e6c26936d62d714c",
+        "isVerifiedFromKhoTaiLieu": true
+      }
+    ],
+    "part3": []
+  },
+  {
+    "id": "de-11-bai-12-de-02",
+    "examGroup": "topic-lesson",
+    "title": "Lịch sử 11 · Bài 12: Vị Trí & Tầm Quan Trọng Chiến Lược Biển Đông (Đề Chuẩn 28 Câu — Đề 02)",
+    "category": "g11-bai-12",
+    "badge": "Đề Chuyên Đề Giải Chi Tiết · Khối 11 (28 câu)",
+    "book": "3 Bộ Sách GDPT 2018 · Lịch sử 11",
+    "level": "Đã kiểm định đáp án & dẫn chứng SGK",
+    "time": 2700,
+    "topic": "Lịch sử 11 · Bài 12: Vị Trí & Tầm Quan Trọng Chiến Lược Biển Đông (Đề Chuẩn 28 Câu — Đề 02)",
+    "desc": "Bộ đề 28 câu chuẩn cấu trúc (24 ABCD + 4 chùm Đúng/Sai) giải chi tiết 4 lớp và trích dẫn dẫn chứng xác thực.",
+    "grade": 11,
+    "difficulty": "medium",
+    "isVerifiedFromKhoTaiLieu": true,
+    "isCuratedSolvedExam": true,
+    "part1": [
+      {
+        "question_id": "ex_db2f3a9494_q0004",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 4,
+        "topic": "Bài 12: Vị trí và tầm quan trọng của Biển Đông",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Phía tây nam của biển Đông nối với biển An – đa – man của Ấn Độ Dương thông qua eo biển",
+        "stem": "Phía tây nam của biển Đông nối với biển An – đa – man của Ấn Độ Dương thông qua eo biển",
+        "options": [
+          "La – li – man – tan",
+          "Ma – lắc – ca",
+          "Lu – dông",
+          "Đài Loan"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "La – li – man – tan"
+          },
+          {
+            "key": "B",
+            "text": "Ma – lắc – ca"
+          },
+          {
+            "key": "C",
+            "text": "Lu – dông"
+          },
+          {
+            "key": "D",
+            "text": "Đài Loan"
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Theo kiến thức địa lí - lịch sử chuẩn trong SGK Lịch sử 11 (Bài 12 - GDPT 2018), Biển Đông thông ra các biển và đại dương xung quanh qua nhiều eo biển quan trọng: phía bắc nối với biển Hoa Đông qua eo biển Đài Loan; phía đông bắc nối với Thái Bình Dương qua eo biển Lu-dông (Ba-si); phía nam nối với biển Gia-va qua eo biển Ca-li-man-tan; và đặc biệt ở phía tây nam nối với biển An-đa-man của Ấn Độ Dương qua eo biển Ma-lắc-ca. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Theo kiến thức địa lí - lịch sử chuẩn trong SGK Lịch sử 11 (Bài 12 - GDPT 2018), Biển Đông thông ra các biển và đại dương xung quanh qua nhiều eo biển quan trọng: phía bắc nối với biển Hoa Đông qua eo biển Đài Loan; phía đông bắc nối với Thái Bình Dương qua eo biển Lu-dông (Ba-si); phía nam nối với biển Gia-va qua eo biển Ca-li-man-tan; và đặc biệt ở phía tây nam nối với biển An-đa-man của Ấn Độ Dương qua eo biển Ma-lắc-ca. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai vì ở phía nam, Biển Đông thông với biển Gia-va qua eo biển Ca-li-man-tan (Ka-ri-ma-ta), không phải phía tây nam thông ra biển An-đa-man.",
+          "B": "Đúng vì ở phía tây nam, Biển Đông nối thông trực tiếp với biển An-đa-man thuộc Ấn Độ Dương thông qua eo biển huyết mạch Ma-lắc-ca.",
+          "C": "Sai vì eo biển Lu-dông (Ba-si) nằm ở phía đông bắc Biển Đông, nối Biển Đông với biển Phi-líp-pin và Thái Bình Dương.",
+          "D": "Sai vì eo biển Đài Loan nằm ở phía bắc Biển Đông, nối Biển Đông với biển Hoa Đông."
+        },
+        "visual_summary_md": "| Hướng kết nối từ Biển Đông | Eo biển thông thương | Vùng biển / Đại dương tiếp nối |\n| :--- | :--- | :--- |\n| Phía Bắc | Eo biển Đài Loan | Biển Hoa Đông |\n| Phía Đông Bắc | Eo biển Lu-dông (Ba-si) | Biển Phi-líp-pin / Thái Bình Dương |\n| Phía Nam | Eo biển Ca-li-man-tan | Biển Gia-va |\n| **Phía Tây Nam** | **Eo biển Ma-lắc-ca** | **Biển An-đa-man (Ấn Độ Dương)** |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tài liệu tổng hợp chuẩn kiến thức Lịch sử 11 — Đối chiếu 3 bộ SGK GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Bài 12",
+            "verbatim_quote": "Khoảng 45% khối lượng hàng hóa thương mại đường biển thế giới (và phần lớn lượng dầu mỏ nhập khẩu của Nhật Bản, Hàn Quốc, Trung Quốc, ASEAN) đi qua Biển Đông (đặc biệt qua eo biển Ma-lắc-ca).",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (3 bộ Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo - Chương trình GDPT 2018), Bài 12",
+            "verbatim_quote": "Phía tây nam của Biển Đông nối với biển An-đa-man của Ấn Độ Dương thông qua eo biển Ma-lắc-ca.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "ff7c7798a8a3fdd8ce228c36a456b979e7aa7413f15e938475973b52367083ca",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "La – li – man – tan",
+          "Ma – lắc – ca",
+          "Lu – dông",
+          "Đài Loan"
+        ]
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0023",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 23,
+        "topic": "BÀI 12: VỊ TRÍ VÀ TẦM QUAN TRỌNG CỦA BIỂN ĐÔNG",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Hiện nay, quần đảo Trường Sa trực thuộc quyền quản lí hành chính của",
+        "stem": "Hiện nay, quần đảo Trường Sa trực thuộc quyền quản lí hành chính của",
+        "options": [
+          "thành phố Đà Nẵng.",
+          "tỉnh Kiên Giang.",
+          "tỉnh Khánh Hòa.",
+          "tỉnh Nghệ An."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "thành phố Đà Nẵng."
+          },
+          {
+            "key": "B",
+            "text": "tỉnh Kiên Giang."
+          },
+          {
+            "key": "C",
+            "text": "tỉnh Khánh Hòa."
+          },
+          {
+            "key": "D",
+            "text": "tỉnh Nghệ An."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Theo địa giới quản lý hành chính của nước Cộng hòa xã hội chủ nghĩa Việt Nam và chuẩn kiến thức Lịch sử 11, quần đảo Trường Sa nằm ở phía Đông Nam bờ biển Việt Nam, hiện trực thuộc huyện đảo Trường Sa, tỉnh Khánh Hòa (gồm thị trấn Trường Sa và các xã đảo Song Tử Tây, Sinh Tồn). Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Theo địa giới quản lý hành chính của nước Cộng hòa xã hội chủ nghĩa Việt Nam và chuẩn kiến thức Lịch sử 11, quần đảo Trường Sa nằm ở phía Đông Nam bờ biển Việt Nam, hiện trực thuộc huyện đảo Trường Sa, tỉnh Khánh Hòa (gồm thị trấn Trường Sa và các xã đảo Song Tử Tây, Sinh Tồn). Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. Thành phố Đà Nẵng là đơn vị quản lý hành chính đối với huyện đảo Hoàng Sa (quần đảo Hoàng Sa).",
+          "B": "Sai. Tỉnh Kiên Giang quản lý thành phố đảo Phú Quốc, huyện đảo Kiên Hải (quần đảo Nam Du, Bà Lụa, Hải Tặc, Thổ Chu) ở vùng biển Tây Nam.",
+          "C": "Đúng. Hiện nay, quần đảo Trường Sa là đơn vị hành chính cấp huyện (huyện đảo Trường Sa) trực thuộc tỉnh Khánh Hòa.",
+          "D": "Sai. Tỉnh Nghệ An ở Bắc Trung Bộ quản lý các đảo ven bờ như đảo Ngư (Hòn Ngư), đảo Mắt, không quản lý quần đảo Trường Sa."
+        },
+        "visual_summary_md": "`Quần đảo Trường Sa (8 cụm đảo)` -> `Huyện đảo Trường Sa` -> `Trực thuộc tỉnh Khánh Hòa`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Sách giáo khoa Lịch sử 11, Bộ Cánh diều, tr.81 (Tư liệu chuẩn #57 — Bài 12)",
+            "verbatim_quote": "Quần đảo Hoàng Sa (trực thuộc huyện đảo Hoàng Sa, thành phố Đà Nẵng) bao gồm hai nhóm đảo chính: nhóm phía tây (nhóm Lưỡi Liềm hay Trăng Khuyết)... nhóm phía đông (nhóm An Vĩnh)... Quần đảo Trường Sa (trực thuộc huyện đảo Trường Sa, tỉnh Khánh Hòa) được chia thành 8 cụm là Song Tử, Loại Ta, Thị Tứ, Nam Yết, Sinh Tồn, Trường Sa, Thám Hiểm (An Bang) và Bình Nguyên.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "eebd0ff62a5295727b3bda3e987dbb4c29bb9cc35dd190d1394dba380e195025",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "thành phố Đà Nẵng.",
+          "tỉnh Kiên Giang.",
+          "tỉnh Khánh Hòa.",
+          "tỉnh Nghệ An."
+        ]
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0010",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 10,
+        "topic": "BÀI 12: VỊ TRÍ VÀ TẦM QUAN TRỌNG CỦA BIỂN ĐÔNG",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Các cảng biển lớn trên Biển Đông có vai trò nào sau đây?",
+        "stem": "Các cảng biển lớn trên Biển Đông có vai trò nào sau đây?",
+        "options": [
+          "Điểm trung chuyển của tàu thuyền.",
+          "Nơi khai thác và chế biến dầu khí.",
+          "Điểm tập trung phát triển du lịch.",
+          "Nơi giải quyết các vấn đề xã hội."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Điểm trung chuyển của tàu thuyền."
+          },
+          {
+            "key": "B",
+            "text": "Nơi khai thác và chế biến dầu khí."
+          },
+          {
+            "key": "C",
+            "text": "Điểm tập trung phát triển du lịch."
+          },
+          {
+            "key": "D",
+            "text": "Nơi giải quyết các vấn đề xã hội."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Ven Biển Đông hiện có hơn 530 cảng biển lớn nhỏ, trong đó nổi bật là những cảng biển trung chuyển quốc tế bậc nhất thế giới như Xin-ga-po và Hồng Kông. Vai trò trọng yếu của hệ thống cảng biển lớn này là làm điểm neo đậu, tiếp nhiên liệu và trung chuyển tàu thuyền, hàng hóa thương mại giữa Thái Bình Dương và Ấn Độ Dương. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Ven Biển Đông hiện có hơn 530 cảng biển lớn nhỏ, trong đó nổi bật là những cảng biển trung chuyển quốc tế bậc nhất thế giới như Xin-ga-po và Hồng Kông. Vai trò trọng yếu của hệ thống cảng biển lớn này là làm điểm neo đậu, tiếp nhiên liệu và trung chuyển tàu thuyền, hàng hóa thương mại giữa Thái Bình Dương và Ấn Độ Dương. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Các cảng biển lớn trên Biển Đông (tiêu biểu như cảng Xin-ga-po, Hồng Kông, Đà Nẵng, Cao Hùng...) đóng vai trò là điểm trung chuyển tàu thuyền, bốc dỡ hàng hóa và tiếp vận hậu cần hàng hải quốc tế.",
+          "B": "Sai. Hoạt động khai thác dầu khí diễn ra tại các mỏ dầu khí ngoài thềm lục địa (thông qua hệ thống giàn khoan), không phải vai trò của cảng biển thương mại.",
+          "C": "Sai. Phát triển du lịch nghỉ dưỡng gắn liền với hệ thống vịnh đẹp, bãi biển, khu sinh thái biển đảo chứ không phải chức năng cốt lõi của các cảng container trung chuyển lớn.",
+          "D": "Sai. Cảng biển là kết cấu hạ tầng giao thông - thương mại hàng hải, không phải thiết chế trực tiếp giải quyết các vấn đề xã hội."
+        },
+        "visual_summary_md": "`Trên 530 cảng biển ven Biển Đông (Xin-ga-po, Hồng Kông...)` -> `Điểm trung chuyển tàu thuyền & hàng hóa quốc tế` -> `Kết nối thương mại toàn cầu`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 — Đối chiếu 3 bộ SGK GDPT 2018 (Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo), Bài 12: Vị trí và tầm quan trọng của Biển Đông",
+            "verbatim_quote": "Biển Đông là biển nửa kín rộng khoảng 3,5 triệu km² thuộc Thái Bình Dương, nằm trên tuyến giao thông đường biển huyết mạch nhộn nhịp thứ hai thế giới nối Thái Bình Dương với Ấn Độ Dương (châu Âu - Trung Đông - châu Á). Ven Biển Đông có trên 530 cảng biển, nổi bật là hai cảng trung chuyển quốc tế hàng đầu Xin-ga-po và Hồng Kông; khoảng 45% khối lượng hàng hóa thương mại đường biển thế giới đi qua Biển Đông (đặc biệt qua eo biển Ma-lắc-ca).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "ad865ff69a104afb5eaa88b9c16fbdb58823efc0f88419e3427077f6bdafa881",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Điểm trung chuyển của tàu thuyền.",
+          "Nơi khai thác và chế biến dầu khí.",
+          "Điểm tập trung phát triển du lịch.",
+          "Nơi giải quyết các vấn đề xã hội."
+        ]
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0012",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 12,
+        "topic": "BÀI 12: VỊ TRÍ VÀ TẦM QUAN TRỌNG CỦA BIỂN ĐÔNG",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Vùng biển nào sau đây là tuyến đường di chuyển ngắn nhất nối Thái Bình Dương và Ấn Độ Dương?",
+        "stem": "Vùng biển nào sau đây là tuyến đường di chuyển ngắn nhất nối Thái Bình Dương và Ấn Độ Dương?",
+        "options": [
+          "Biển Địa Trung Hải.",
+          "Biển Đông.",
+          "Biển Đỏ.",
+          "Biển Đen."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Biển Địa Trung Hải."
+          },
+          {
+            "key": "B",
+            "text": "Biển Đông."
+          },
+          {
+            "key": "C",
+            "text": "Biển Đỏ."
+          },
+          {
+            "key": "D",
+            "text": "Biển Đen."
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Nhờ vị trí địa chiến lược nằm giữa lục địa châu Á và các quần đảo Đông Nam Á, Biển Đông tạo thành hành lang hàng hải di chuyển ngắn nhất nối liền hai đại dương lớn là Thái Bình Dương và Ấn Độ Dương. Nếu không đi qua Biển Đông, tàu thuyền quốc tế sẽ phải đi vòng rất xa tốn kém thời gian và chi phí nhiên liệu. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Nhờ vị trí địa chiến lược nằm giữa lục địa châu Á và các quần đảo Đông Nam Á, Biển Đông tạo thành hành lang hàng hải di chuyển ngắn nhất nối liền hai đại dương lớn là Thái Bình Dương và Ấn Độ Dương. Nếu không đi qua Biển Đông, tàu thuyền quốc tế sẽ phải đi vòng rất xa tốn kém thời gian và chi phí nhiên liệu. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Biển Địa Trung Hải nằm giữa châu Âu, Bắc Phi và Tây Á, nối Đại Tây Dương (qua eo Gi-bran-ta) với Biển Đỏ (qua kênh đào Xuy-ê).",
+          "B": "Đúng. Biển Đông (kết hợp với các eo biển như Ma-lắc-ca, Xun-đa, Lôm-bốc) là tuyến đường hàng hải ngắn nhất và thuận tiện nhất nối liền Thái Bình Dương và Ấn Độ Dương.",
+          "C": "Sai. Biển Đỏ nằm giữa Đông Bắc châu Phi và bán đảo Ả Rập, là tuyến nối Địa Trung Hải với Ấn Độ Dương chứ không nối với Thái Bình Dương.",
+          "D": "Sai. Biển Đen là biển nội địa nằm giữa Đông Nam Âu và vùng Tiểu Á, thông ra Địa Trung Hải chứ không nối Thái Bình Dương với Ấn Độ Dương."
+        },
+        "visual_summary_md": "`Thái Bình Dương` <-> `Biển Đông & eo biển Ma-lắc-ca (tuyến ngắn nhất)` <-> `Ấn Độ Dương`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 — Đối chiếu 3 bộ SGK GDPT 2018 (Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo), Bài 12: Vị trí và tầm quan trọng của Biển Đông",
+            "verbatim_quote": "Biển Đông là biển nửa kín rộng khoảng 3,5 triệu km² thuộc Thái Bình Dương, nằm trên tuyến giao thông đường biển huyết mạch nhộn nhịp thứ hai thế giới nối Thái Bình Dương với Ấn Độ Dương (châu Âu - Trung Đông - châu Á). Ven Biển Đông có trên 530 cảng biển, nổi bật là hai cảng trung chuyển quốc tế hàng đầu Xin-ga-po và Hồng Kông; khoảng 45% khối lượng hàng hóa thương mại đường biển thế giới đi qua Biển Đông (đặc biệt qua eo biển Ma-lắc-ca).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "1a275574641e8268e6214560e42e84fa87d0a40d76609d7f4aa34ee052589785",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Biển Địa Trung Hải.",
+          "Biển Đông.",
+          "Biển Đỏ.",
+          "Biển Đen."
+        ]
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0005",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 5,
+        "topic": "Bài 12: Vị trí và tầm quan trọng của Biển Đông",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Tuyến đường vận tải quốc tế qua Biển Đông được coi là nhộn nhịp thứ 2 trên thế giới chỉ sau biển",
+        "stem": "Tuyến đường vận tải quốc tế qua Biển Đông được coi là nhộn nhịp thứ 2 trên thế giới chỉ sau biển",
+        "options": [
+          "Địa Trung Hải",
+          "Hoa Đông.",
+          "Caribê.",
+          "Gia - va."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Địa Trung Hải"
+          },
+          {
+            "key": "B",
+            "text": "Hoa Đông."
+          },
+          {
+            "key": "C",
+            "text": "Caribê."
+          },
+          {
+            "key": "D",
+            "text": "Gia - va."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Với vị trí chiến lược nằm trên tuyến hàng hải huyết mạch nối liền Thái Bình Dương và Ấn Độ Dương, trung chuyển khoảng 45% khối lượng hàng hóa thương mại đường biển toàn cầu, tuyến đường vận tải quốc tế qua Biển Đông được đánh giá là nhộn nhịp thứ hai trên thế giới, chỉ đứng sau vùng biển Địa Trung Hải. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Với vị trí chiến lược nằm trên tuyến hàng hải huyết mạch nối liền Thái Bình Dương và Ấn Độ Dương, trung chuyển khoảng 45% khối lượng hàng hóa thương mại đường biển toàn cầu, tuyến đường vận tải quốc tế qua Biển Đông được đánh giá là nhộn nhịp thứ hai trên thế giới, chỉ đứng sau vùng biển Địa Trung Hải. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng vì theo chuẩn SGK Lịch sử 11 (Bài 12 - GDPT 2018), tuyến đường vận tải hàng hải quốc tế qua Biển Đông có lưu lượng tàu thuyền nhộn nhịp thứ hai trên thế giới, chỉ đứng sau Địa Trung Hải.",
+          "B": "Sai vì biển Hoa Đông là vùng biển ở Đông Bắc Á, có mật độ vận tải nối tiếp từ Biển Đông lên Nhật Bản - Hàn Quốc nhưng không phải vùng biển nhộn nhịp số một thế giới xếp trên Biển Đông.",
+          "C": "Sai vì biển Ca-ri-bê ở Trung Mĩ có lưu lượng hàng hải thấp hơn tuyến Địa Trung Hải và Biển Đông.",
+          "D": "Sai vì biển Gia-va ở Đông Nam Á hải đảo không phải tuyến vận tải biển nhộn nhịp nhất thế giới."
+        },
+        "visual_summary_md": "Xếp hạng mật độ vận tải đường biển quốc tế:\n**Hạng 1: Biển Địa Trung Hải** -> **Hạng 2: Biển Đông** (khoảng 45% khối lượng hàng hóa thương mại biển thế giới đi qua)",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tài liệu tổng hợp chuẩn kiến thức Lịch sử 11 — Đối chiếu 3 bộ SGK GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Bài 12",
+            "verbatim_quote": "Biển Đông là biển nửa kín rộng khoảng 3,5 triệu km2 thuộc Thái Bình Dương, nằm trên tuyến giao thông đường biển huyết mạch nhộn nhịp thứ hai thế giới nối Thái Bình Dương với Ấn Độ Dương.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (3 bộ Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo - Chương trình GDPT 2018), Bài 12",
+            "verbatim_quote": "Tuyến đường vận tải quốc tế qua Biển Đông được coi là nhộn nhịp thứ hai trên thế giới, chỉ sau Địa Trung Hải.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "ef671da5c0719d0a6d11c59a9300affeb22fa17745451563b116bc560ff5eef5",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Địa Trung Hải",
+          "Hoa Đông.",
+          "Caribê.",
+          "Gia - va."
+        ]
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0002",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 2,
+        "topic": "Bài 12: Vị trí và tầm quan trọng của Biển Đông",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Về vị trí địa lý, biển Đông được coi là cầu nối giữa Thái Bình Dương và",
+        "stem": "Về vị trí địa lý, biển Đông được coi là cầu nối giữa Thái Bình Dương và",
+        "options": [
+          "Bắc Băng Dương.",
+          "Ấn Độ Dương.",
+          "Đại Tây Dương.",
+          "Địa Trung Hải."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Bắc Băng Dương."
+          },
+          {
+            "key": "B",
+            "text": "Ấn Độ Dương."
+          },
+          {
+            "key": "C",
+            "text": "Đại Tây Dương."
+          },
+          {
+            "key": "D",
+            "text": "Địa Trung Hải."
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Về vị trí địa lí chiến lược, Biển Đông nằm ở ngã tư đường hàng hải và hàng không quốc tế sôi động, là cầu nối quan trọng bậc nhất nối liền Thái Bình Dương với Ấn Độ Dương, gắn kết khu vực Đông Bắc Á, Đông Nam Á với Nam Á, Trung Đông và châu Âu. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Về vị trí địa lí chiến lược, Biển Đông nằm ở ngã tư đường hàng hải và hàng không quốc tế sôi động, là cầu nối quan trọng bậc nhất nối liền Thái Bình Dương với Ấn Độ Dương, gắn kết khu vực Đông Bắc Á, Đông Nam Á với Nam Á, Trung Đông và châu Âu. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai vì Bắc Băng Dương nằm ở vùng cực Bắc Trái Đất, nối với Thái Bình Dương qua eo biển Bê-rinh ở Đông Bắc Á - Bắc Mĩ.",
+          "B": "Đúng vì về vị trí địa lí, Biển Đông nằm trên tuyến đường hàng hải huyết mạch, đóng vai trò là cầu nối trực tiếp giữa Thái Bình Dương và Ấn Độ Dương.",
+          "C": "Sai vì Đại Tây Dương không tiếp giáp hay nối trực tiếp với Biển Đông.",
+          "D": "Sai vì Địa Trung Hải nằm ở khu vực giữa Nam Âu, Bắc Phi và Tây Á, chỉ kết nối gián tiếp qua kênh đào Xuy-ê - Biển Đỏ - Ấn Độ Dương."
+        },
+        "visual_summary_md": "**Thái Bình Dương** (Đông Bắc Á, châu Mĩ) <-> **Biển Đông (Cầu nối chiến lược)** <-> Eo biển Ma-lắc-ca <-> **Ấn Độ Dương** (Nam Á, Trung Đông, châu Âu)",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tài liệu tổng hợp chuẩn kiến thức Lịch sử 11 — Đối chiếu 3 bộ SGK GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Bài 12",
+            "verbatim_quote": "Biển Đông là biển nửa kín rộng khoảng 3,5 triệu km2 thuộc Thái Bình Dương, nằm trên tuyến giao thông đường biển huyết mạch nhộn nhịp thứ hai thế giới nối Thái Bình Dương với Ấn Độ Dương (châu Âu - Trung Đông - châu Á).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "e87792d92ad76facf0402c0752809f1b199d843a20690d19932ecc376d0fc707",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Bắc Băng Dương.",
+          "Ấn Độ Dương.",
+          "Đại Tây Dương.",
+          "Địa Trung Hải."
+        ]
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0006",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 6,
+        "topic": "Bài 12: Vị trí và tầm quan trọng của Biển Đông",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Eo biển Ma-lắc-ca là điểm điều tiết giao thông quan trọng bậc nhất ở châu lục nào sau đây?",
+        "stem": "Eo biển Ma-lắc-ca là điểm điều tiết giao thông quan trọng bậc nhất ở châu lục nào sau đây?",
+        "options": [
+          "Châu Âu.",
+          "Châu Mĩ.",
+          "Châu Phi.",
+          "Châu Á."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Châu Âu."
+          },
+          {
+            "key": "B",
+            "text": "Châu Mĩ."
+          },
+          {
+            "key": "C",
+            "text": "Châu Phi."
+          },
+          {
+            "key": "D",
+            "text": "Châu Á."
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Eo biển Ma-lắc-ca nằm ở phía tây nam Biển Đông (thuộc khu vực Đông Nam Á, châu Á), là hành lang hàng hải ngắn nhất nối Ấn Độ Dương với Biển Đông và Thái Bình Dương. Hằng năm, phần lớn lượng dầu mỏ, khí đốt và hàng hóa xuất nhập khẩu của các nền kinh tế lớn tại châu Á (Nhật Bản, Hàn Quốc, Trung Quốc, Ấn Độ và các nước ASEAN) đều đi qua đây, biến eo biển Ma-lắc-ca thành điểm điều tiết giao thông quan trọng bậc nhất ở châu Á. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Eo biển Ma-lắc-ca nằm ở phía tây nam Biển Đông (thuộc khu vực Đông Nam Á, châu Á), là hành lang hàng hải ngắn nhất nối Ấn Độ Dương với Biển Đông và Thái Bình Dương. Hằng năm, phần lớn lượng dầu mỏ, khí đốt và hàng hóa xuất nhập khẩu của các nền kinh tế lớn tại châu Á (Nhật Bản, Hàn Quốc, Trung Quốc, Ấn Độ và các nước ASEAN) đều đi qua đây, biến eo biển Ma-lắc-ca thành điểm điều tiết giao thông quan trọng bậc nhất ở châu Á. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai vì eo biển Ma-lắc-ca nằm ở khu vực Đông Nam Á thuộc châu Á, không nằm ở châu Âu (ở châu Âu nổi tiếng với eo biển Măng-sơ hoặc Gi-bran-ta).",
+          "B": "Sai vì châu Mĩ gắn liền với kênh đào điều tiết hàng hải Pa-na-ma, không phải eo biển Ma-lắc-ca.",
+          "C": "Sai vì châu Phi gắn liền với khu vực kênh đào Xuy-ê (giáp Tây Á) và mũi Hảo Vọng, không phải eo biển Ma-lắc-ca.",
+          "D": "Đúng vì eo biển Ma-lắc-ca nằm giữa bán đảo Mã Lai và đảo Xu-ma-tra (Đông Nam Á), là 'yết hầu' và điểm điều tiết giao thông đường biển quan trọng bậc nhất ở châu Á."
+        },
+        "visual_summary_md": "**Eo biển Ma-lắc-ca** (Đông Nam Á) -> Nối Ấn Độ Dương với Biển Đông - Thái Bình Dương -> **Điểm điều tiết giao thông hàng hải quan trọng bậc nhất ở Châu Á**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tài liệu tổng hợp chuẩn kiến thức Lịch sử 11 — Đối chiếu 3 bộ SGK GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Bài 12",
+            "verbatim_quote": "Khoảng 45% khối lượng hàng hóa thương mại đường biển thế giới (và phần lớn lượng dầu mỏ nhập khẩu của Nhật Bản, Hàn Quốc, Trung Quốc, ASEAN) đi qua Biển Đông (đặc biệt qua eo biển Ma-lắc-ca).",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "SGK Lịch sử 11 (3 bộ Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo - Chương trình GDPT 2018), Bài 12",
+            "verbatim_quote": "Eo biển Ma-lắc-ca là điểm điều tiết giao thông đường biển quan trọng bậc nhất ở châu Á, tạo ra hành lang hàng hải chính kết nối Ấn Độ Dương và Thái Bình Dương.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "948386f8d760a500013523b514b00b21d6f72787adfa8ff54582aa836bd8ba80",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Châu Âu.",
+          "Châu Mĩ.",
+          "Châu Phi.",
+          "Châu Á."
+        ]
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0019",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 19,
+        "topic": "BÀI 12: VỊ TRÍ VÀ TẦM QUAN TRỌNG CỦA BIỂN ĐÔNG",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây thể hiện tầm quan trọng chiến lược của Biển Đông?",
+        "stem": "Nội dung nào sau đây thể hiện tầm quan trọng chiến lược của Biển Đông?",
+        "options": [
+          "Là tuyến hàng hải quốc tế nhộn nhịp nhất trên thế giới.",
+          "Là tuyến hàng hải nối Thái Bình Dương với Bắc Băng Dương",
+          "Có nguồi tài nguyên thiên nhiên biển phong phú.",
+          "Là tuyến giao thông hàng hải duy nhất trên biển."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Là tuyến hàng hải quốc tế nhộn nhịp nhất trên thế giới."
+          },
+          {
+            "key": "B",
+            "text": "Là tuyến hàng hải nối Thái Bình Dương với Bắc Băng Dương"
+          },
+          {
+            "key": "C",
+            "text": "Có nguồi tài nguyên thiên nhiên biển phong phú."
+          },
+          {
+            "key": "D",
+            "text": "Là tuyến giao thông hàng hải duy nhất trên biển."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Phân tích các phương án theo chuẩn kiến thức Lịch sử 11: phương án A sai cấp độ (nhộn nhịp thứ hai thế giới chứ không phải nhất); phương án B sai tên đại dương (nối Thái Bình Dương với Ấn Độ Dương, không phải Bắc Băng Dương); phương án D sai do từ khóa tuyệt đối \"duy nhất\". Chỉ có phương án C khẳng định đúng tầm quan trọng chiến lược của Biển Đông nhờ nguồn tài nguyên thiên nhiên biển phong phú. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Phân tích các phương án theo chuẩn kiến thức Lịch sử 11: phương án A sai cấp độ (nhộn nhịp thứ hai thế giới chứ không phải nhất); phương án B sai tên đại dương (nối Thái Bình Dương với Ấn Độ Dương, không phải Bắc Băng Dương); phương án D sai do từ khóa tuyệt đối \"duy nhất\". Chỉ có phương án C khẳng định đúng tầm quan trọng chiến lược của Biển Đông nhờ nguồn tài nguyên thiên nhiên biển phong phú. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai ở từ \"nhộn nhịp nhất\". Theo chuẩn sách giáo khoa, Biển Đông là tuyến vận tải hàng hải quốc tế nhộn nhịp thứ hai trên thế giới (tính theo tổng lượng hàng hóa thương mại hằng năm).",
+          "B": "Sai về đại dương kết nối. Biển Đông là tuyến hàng hải nối liền Thái Bình Dương với Ấn Độ Dương chứ không phải nối với Bắc Băng Dương.",
+          "C": "Đúng. Biển Đông sở hữu nguồn tài nguyên thiên nhiên biển hết sức phong phú (sinh vật biển đa dạng, trữ lượng dầu khí lớn, năng lượng tái tạo...), tạo nên tầm quan trọng chiến lược về kinh tế và năng lượng.",
+          "D": "Sai ở từ tuyệt đối hóa \"duy nhất\". Thế giới có nhiều tuyến giao thông hàng hải lớn qua Đại Tây Dương, Địa Trung Hải, Ấn Độ Dương, Thái Bình Dương..."
+        },
+        "visual_summary_md": "| Tiêu chí đánh giá Biển Đông | Chuẩn kiến thức đúng | Bẫy sai thường gặp |\n| :--- | :--- | :--- |\n| **Độ nhộn nhịp hàng hải** | Đứng **thứ hai** thế giới | \"Nhộn nhịp nhất\" / \"Duy nhất\" |\n| **Kết nối hai đại dương** | **Thái Bình Dương - Ấn Độ Dương** | \"Nối Bắc Băng Dương\" |\n| **Tài nguyên thiên nhiên** | **Đa dạng, phong phú** (hải sản, dầu khí...) | — |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 — Đối chiếu 3 bộ SGK GDPT 2018 (Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo), Bài 12: Vị trí và tầm quan trọng của Biển Đông",
+            "verbatim_quote": "Biển Đông là biển nửa kín rộng khoảng 3,5 triệu km² thuộc Thái Bình Dương, nằm trên tuyến giao thông đường biển huyết mạch nhộn nhịp thứ hai thế giới nối Thái Bình Dương với Ấn Độ Dương (châu Âu - Trung Đông - châu Á). Ven Biển Đông có trên 530 cảng biển, nổi bật là hai cảng trung chuyển quốc tế hàng đầu Xin-ga-po và Hồng Kông; khoảng 45% khối lượng hàng hóa thương mại đường biển thế giới đi qua Biển Đông (đặc biệt qua eo biển Ma-lắc-ca). Nguồn tài nguyên biển phong phú: Sinh vật biển đa dạng sinh học cao; khoáng sản nổi bật nhất là dầu mỏ và khí tự nhiên (thềm lục địa), băng cháy, ti-tan, cát thủy tinh, muối; tiềm năng lớn về năng lượng tái tạo (gió, sóng, thủy triều) và du lịch biển.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "e9d48e1a2591ac03afbc1ba3c08e1d52475f81abeef5c142e6b60ae7349c0a70",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Là tuyến hàng hải quốc tế nhộn nhịp nhất trên thế giới.",
+          "Là tuyến hàng hải nối Thái Bình Dương với Bắc Băng Dương",
+          "Có nguồi tài nguyên thiên nhiên biển phong phú.",
+          "Là tuyến giao thông hàng hải duy nhất trên biển."
+        ]
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0014",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 14,
+        "topic": "BÀI 12: VỊ TRÍ VÀ TẦM QUAN TRỌNG CỦA BIỂN ĐÔNG",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Các quốc gia ở khu vực nào sau đây có nền kinh tế gắn trực tiếp với con đường thương mại, hệ thống cảng biển và tài nguyên trên Biển Đông?",
+        "stem": "Các quốc gia ở khu vực nào sau đây có nền kinh tế gắn trực tiếp với con đường thương mại, hệ thống cảng biển và tài nguyên trên Biển Đông?",
+        "options": [
+          "Đông Bắc Á và Tây Âu",
+          "Đông Bắc Á và Đông Nam Á",
+          "Đông Nam Á và Nam Á",
+          "Nam Á và Tây Á"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Đông Bắc Á và Tây Âu"
+          },
+          {
+            "key": "B",
+            "text": "Đông Bắc Á và Đông Nam Á"
+          },
+          {
+            "key": "C",
+            "text": "Đông Nam Á và Nam Á"
+          },
+          {
+            "key": "D",
+            "text": "Nam Á và Tây Á"
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Biển Đông tác động trực tiếp và sống còn tới nền kinh tế của hai khu vực kế cận thuộc châu Á - Thái Bình Dương là Đông Nam Á (các nước ven biển khai thác trực tiếp thủy sản, dầu khí, du lịch và hệ thống cảng biển) và Đông Bắc Á (Nhật Bản, Hàn Quốc, Trung Quốc vận chuyển phần lớn lượng dầu mỏ nhập khẩu và hàng hóa xuất nhập khẩu qua Biển Đông). Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Biển Đông tác động trực tiếp và sống còn tới nền kinh tế của hai khu vực kế cận thuộc châu Á - Thái Bình Dương là Đông Nam Á (các nước ven biển khai thác trực tiếp thủy sản, dầu khí, du lịch và hệ thống cảng biển) và Đông Bắc Á (Nhật Bản, Hàn Quốc, Trung Quốc vận chuyển phần lớn lượng dầu mỏ nhập khẩu và hàng hóa xuất nhập khẩu qua Biển Đông). Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Các nước Tây Âu nằm bên bờ Đại Tây Dương và Địa Trung Hải, không khai thác trực tiếp hệ thống cảng biển nội vùng hay tài nguyên trên Biển Đông.",
+          "B": "Đúng. Các quốc gia Đông Nam Á trực tiếp khai thác cảng biển, tài nguyên và thương mại trên Biển Đông; đồng thời các nền kinh tế lớn ở Đông Bắc Á (Nhật Bản, Hàn Quốc, Trung Quốc...) phụ thuộc sống còn vào tuyến vận chuyển hàng hóa và năng lượng đi qua Biển Đông.",
+          "C": "Sai. Các quốc gia Nam Á (Ấn Độ, Xri Lan-ca, Băng-la-đét...) gắn trực tiếp với hệ thống cảng biển và tài nguyên thuộc Ấn Độ Dương chứ không phải tài nguyên trên Biển Đông.",
+          "D": "Sai. Cả Nam Á và Tây Á đều nằm ở khu vực Ấn Độ Dương - vịnh Péc-xích - Biển Đỏ, không tiếp giáp và không khai thác tài nguyên Biển Đông."
+        },
+        "visual_summary_md": "| Khu vực | Mối gắn kết kinh tế trực tiếp với Biển Đông |\n| :--- | :--- |\n| **Đông Nam Á** | Tiếp giáp trực tiếp: khai thác hải sản, dầu khí, du lịch biển, cảng trung chuyển (Xin-ga-po...) |\n| **Đông Bắc Á** | Phụ thuộc huyết mạch vận tải năng lượng (dầu mỏ) & thương mại xuất nhập khẩu (Nhật Bản, Hàn Quốc, Trung Quốc) |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 — Đối chiếu 3 bộ SGK GDPT 2018 (Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo), Bài 12: Vị trí và tầm quan trọng của Biển Đông",
+            "verbatim_quote": "Biển Đông là biển nửa kín rộng khoảng 3,5 triệu km² thuộc Thái Bình Dương, nằm trên tuyến giao thông đường biển huyết mạch nhộn nhịp thứ hai thế giới nối Thái Bình Dương với Ấn Độ Dương (châu Âu - Trung Đông - châu Á). Ven Biển Đông có trên 530 cảng biển, nổi bật là hai cảng trung chuyển quốc tế hàng đầu Xin-ga-po và Hồng Kông; khoảng 45% khối lượng hàng hóa thương mại đường biển thế giới đi qua Biển Đông (đặc biệt qua eo biển Ma-lắc-ca).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "2a1a8b710c2d8edb92a48ff5f4153d5cc320272e511df4d4fc0a990e13fbec1b",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Đông Bắc Á và Tây Âu",
+          "Đông Bắc Á và Đông Nam Á",
+          "Đông Nam Á và Nam Á",
+          "Nam Á và Tây Á"
+        ]
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0013",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 13,
+        "topic": "BÀI 12: VỊ TRÍ VÀ TẦM QUAN TRỌNG CỦA BIỂN ĐÔNG",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Trong lịch sử, Biển Đông được coi là tuyến đường thiết yếu trong giao thông, giao thương, di cư,…giữa",
+        "stem": "Trong lịch sử, Biển Đông được coi là tuyến đường thiết yếu trong giao thông, giao thương, di cư,…giữa",
+        "options": [
+          "Trung Quốc và Nhật Bản",
+          "Trung Quốc và Đông Á",
+          "Ấn Độ và Nam Á",
+          "Ấn Độ và Trung Quốc"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Trung Quốc và Nhật Bản"
+          },
+          {
+            "key": "B",
+            "text": "Trung Quốc và Đông Á"
+          },
+          {
+            "key": "C",
+            "text": "Ấn Độ và Nam Á"
+          },
+          {
+            "key": "D",
+            "text": "Ấn Độ và Trung Quốc"
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Trong suốt chiều dài lịch sử châu Á, Biển Đông nằm ở ngã tư đường hàng hải kết nối Ấn Độ Dương với Thái Bình Dương, đóng vai trò là tuyến đường thiết yếu trong hoạt động giao thông, giao thương hàng hóa (tơ lụa, gốm sứ, hương liệu), di cư và truyền bá tôn giáo - văn hóa giữa Ấn Độ và Trung Quốc cũng như cả khu vực Đông Nam Á. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Trong suốt chiều dài lịch sử châu Á, Biển Đông nằm ở ngã tư đường hàng hải kết nối Ấn Độ Dương với Thái Bình Dương, đóng vai trò là tuyến đường thiết yếu trong hoạt động giao thông, giao thương hàng hóa (tơ lụa, gốm sứ, hương liệu), di cư và truyền bá tôn giáo - văn hóa giữa Ấn Độ và Trung Quốc cũng như cả khu vực Đông Nam Á. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai. Giao thương đường biển trực tiếp giữa Trung Quốc và Nhật Bản diễn ra qua biển Hoa Đông (Đông Hải), không cần đi xuống phía Nam qua Biển Đông.",
+          "B": "Sai. Bản thân Trung Quốc đã là quốc gia nằm trong khu vực Đông Á nên cách diễn đạt \"giữa Trung Quốc và Đông Á\" không phản ánh trục kết nối liên khu vực qua Biển Đông.",
+          "C": "Sai. Bản thân Ấn Độ là quốc gia trung tâm của khu vực Nam Á (tiếp giáp Ấn Độ Dương), không kết nối nội vùng qua Biển Đông.",
+          "D": "Đúng. Từ thời cổ - trung đại, Biển Đông nằm trên \"Con đường tơ lụa/hương liệu trên biển\", là cầu nối thiết yếu về giao thông, thương mại, di cư và giao lưu văn hóa giữa hai trung tâm văn minh lớn là Ấn Độ và Trung Quốc."
+        },
+        "visual_summary_md": "`Văn minh Ấn Độ (Ấn Độ Dương)` <-> `Tuyến hàng hải Biển Đông` <-> `Văn minh Trung Quốc (Thái Bình Dương)`",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 — Đối chiếu 3 bộ SGK GDPT 2018 (Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo), Bài 12: Vị trí và tầm quan trọng của Biển Đông",
+            "verbatim_quote": "Trong lịch sử, Biển Đông là tuyến đường thiết yếu trong giao thông, giao thương, di cư và giao lưu văn hóa giữa Ấn Độ và Trung Quốc, đồng thời là không gian tiếp biến của nhiều nền văn hóa lớn.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "c9383af0de6377f06b495051655126a0b01bf3db247211e5580479ec5297db74",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Trung Quốc và Nhật Bản",
+          "Trung Quốc và Đông Á",
+          "Ấn Độ và Nam Á",
+          "Ấn Độ và Trung Quốc"
+        ]
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0028",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 28,
+        "topic": "BÀI 12: VỊ TRÍ VÀ TẦM QUAN TRỌNG CỦA BIỂN ĐÔNG",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây phản ánh đúng về tầm quan trọng chiến lược của Biển Đông đối với sự phát triển kinh tế Việt Nam?",
+        "stem": "Nội dung nào sau đây phản ánh đúng về tầm quan trọng chiến lược của Biển Đông đối với sự phát triển kinh tế Việt Nam?",
+        "options": [
+          "Hệ thống đảo, quần đảo trên Biển Đông chỉ thuận lợi để đầu tư và phát triển du lịch.",
+          "Việt Nam được đánh giá là quốc gia có lợi thế và tiềm năng to lớn về tài nguyên biển.",
+          "Vùng biển rộng lớn với nhiều đảo là không gian trọng yếu để phát triển văn hóa.",
+          "Biển đảo là nguồn cung cấp lương thực chủ yếu cho cuộc sống của nhân dân Việt Nam."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Hệ thống đảo, quần đảo trên Biển Đông chỉ thuận lợi để đầu tư và phát triển du lịch."
+          },
+          {
+            "key": "B",
+            "text": "Việt Nam được đánh giá là quốc gia có lợi thế và tiềm năng to lớn về tài nguyên biển."
+          },
+          {
+            "key": "C",
+            "text": "Vùng biển rộng lớn với nhiều đảo là không gian trọng yếu để phát triển văn hóa."
+          },
+          {
+            "key": "D",
+            "text": "Biển đảo là nguồn cung cấp lương thực chủ yếu cho cuộc sống của nhân dân Việt Nam."
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Xét về phát triển kinh tế, Biển Đông đem lại cho Việt Nam không gian sinh tồn và nguồn lực phát triển vô cùng to lớn: trữ lượng cá biển dồi dào, tiềm năng dầu mỏ và khí đốt lớn ở thềm lục địa, địa hình bờ biển thuận lợi xây dựng cảng nước sâu và phát triển du lịch biển đảo. Nhờ đó, Việt Nam được đánh giá là quốc gia có lợi thế và tiềm năng to lớn về tài nguyên biển trong khu vực. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Xét về phát triển kinh tế, Biển Đông đem lại cho Việt Nam không gian sinh tồn và nguồn lực phát triển vô cùng to lớn: trữ lượng cá biển dồi dào, tiềm năng dầu mỏ và khí đốt lớn ở thềm lục địa, địa hình bờ biển thuận lợi xây dựng cảng nước sâu và phát triển du lịch biển đảo. Nhờ đó, Việt Nam được đánh giá là quốc gia có lợi thế và tiềm năng to lớn về tài nguyên biển trong khu vực. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai ở từ khóa hạn chế \"chỉ\". Hệ thống đảo, quần đảo của Việt Nam không chỉ thuận lợi cho du lịch mà còn phát triển khai thác hải sản, dịch vụ hàng hải, hậu cần nghề cá và bảo vệ quốc phòng - an ninh.",
+          "B": "Đúng. Với đường bờ biển dài trên 3.260 km cùng vùng biển rộng lớn giàu hải sản, dầu khí, cảng nước sâu và cảnh quan đẹp trên Biển Đông, Việt Nam có lợi thế và tiềm năng to lớn về tài nguyên biển để phát triển kinh tế biển đa ngành.",
+          "C": "Sai về trọng tâm lĩnh vực. Phương án này nhấn mạnh \"không gian trọng yếu để phát triển văn hóa\", không trả lời đúng yêu cầu câu hỏi là tầm quan trọng đối với sự phát triển kinh tế.",
+          "D": "Sai thực tế sản xuất. Nguồn cung cấp lương thực chủ yếu cho nhân dân Việt Nam là ngành trồng lúa nước trên đất liền, còn biển đảo cung cấp nguồn thực phẩm thủy hải sản và khoáng sản."
+        },
+        "visual_summary_md": "`Việt Nam ven Biển Đông (bờ biển > 3.260 km)` -> `Giàu hải sản + Dầu khí + Cảng nước sâu + Bãi biển đẹp` -> `Tiềm năng to lớn phát triển tổng hợp kinh tế biển`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Sách giáo khoa Lịch sử 11, Bộ Chân trời sáng tạo, tr.85 (Tư liệu chuẩn #85 — Bài 13)",
+            "verbatim_quote": "Biển Đông có nguồn tài nguyên sinh vật phong phú và đa dạng, có đến hơn 160 000 loài, gần 10 000 loài thực vật và 260 loài chim sống ở biển... Trữ lượng dầu mỏ và khí đốt ở thềm lục địa Việt Nam được xác minh là gần 550 triệu tấn dầu và trên 610 tỉ m³ khí... Bờ biển Việt Nam dài và có nhiều bãi cát, vịnh, hang động tự nhiên đẹp... là tiềm năng cho phát triển kinh tế du lịch.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "4f509ac01ba3dbcb246ce90d54e8203a1f7f5bf0e141747bbfa2997e3a2f660d",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Hệ thống đảo, quần đảo trên Biển Đông chỉ thuận lợi để đầu tư và phát triển du lịch.",
+          "Việt Nam được đánh giá là quốc gia có lợi thế và tiềm năng to lớn về tài nguyên biển.",
+          "Vùng biển rộng lớn với nhiều đảo là không gian trọng yếu để phát triển văn hóa.",
+          "Biển đảo là nguồn cung cấp lương thực chủ yếu cho cuộc sống của nhân dân Việt Nam."
+        ]
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0027",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 27,
+        "topic": "BÀI 12: VỊ TRÍ VÀ TẦM QUAN TRỌNG CỦA BIỂN ĐÔNG",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Đối với Việt Nam, tầm quan trọng chiến lược của quần đảo Trường Sa và quần đảo Hoàng Sa được thể hiện ở điểm nào sau đây ?",
+        "stem": "Đối với Việt Nam, tầm quan trọng chiến lược của quần đảo Trường Sa và quần đảo Hoàng Sa được thể hiện ở điểm nào sau đây ?",
+        "options": [
+          "Là tuyến đường duy nhất để Việt Nam xuất khẩu hàng nông sản.",
+          "Đảm bảo nguồn an ninh lương thực cho nhân dân Việt Nam.",
+          "Có ý nghĩa về chiến lược quốc phòng, an ninh, kinh tế biển.",
+          "Là nền tảng duy nhất để Việt Nam phát triển công nghiệp nặng."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Là tuyến đường duy nhất để Việt Nam xuất khẩu hàng nông sản."
+          },
+          {
+            "key": "B",
+            "text": "Đảm bảo nguồn an ninh lương thực cho nhân dân Việt Nam."
+          },
+          {
+            "key": "C",
+            "text": "Có ý nghĩa về chiến lược quốc phòng, an ninh, kinh tế biển."
+          },
+          {
+            "key": "D",
+            "text": "Là nền tảng duy nhất để Việt Nam phát triển công nghiệp nặng."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Đối với sự nghiệp xây dựng và bảo vệ Tổ quốc Việt Nam, quần đảo Hoàng Sa và quần đảo Trường Sa hợp thành một chỉnh thể không thể tách rời với đất liền, hội tụ tầm quan trọng chiến lược toàn diện cả về quốc phòng, an ninh (lá chắn tiền tiêu bảo vệ chủ quyền vùng biển, vùng trời) lẫn phát triển kinh tế biển bền vững (hàng hải, đánh bắt và hậu cần thủy sản, năng lượng, du lịch biển đảo). Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Đối với sự nghiệp xây dựng và bảo vệ Tổ quốc Việt Nam, quần đảo Hoàng Sa và quần đảo Trường Sa hợp thành một chỉnh thể không thể tách rời với đất liền, hội tụ tầm quan trọng chiến lược toàn diện cả về quốc phòng, an ninh (lá chắn tiền tiêu bảo vệ chủ quyền vùng biển, vùng trời) lẫn phát triển kinh tế biển bền vững (hàng hải, đánh bắt và hậu cần thủy sản, năng lượng, du lịch biển đảo). Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai ở từ \"duy nhất\". Việt Nam xuất khẩu hàng nông sản bằng cả đường biển, đường bộ, đường sắt và đường hàng không đi nhiều thị trường khác nhau.",
+          "B": "Sai. Đảm bảo an ninh lương thực quốc gia của Việt Nam dựa chủ yếu vào sản xuất lúa gạo tại hai đồng bằng châu thổ lớn (Đồng bằng sông Cửu Long và Đồng bằng sông Hồng).",
+          "C": "Đúng. Đối với Việt Nam, hai quần đảo Hoàng Sa và Trường Sa có vị trí chiến lược sống còn kết hợp chặt chẽ giữa bảo vệ quốc phòng - an ninh từ hướng biển với phát triển bền vững các ngành kinh tế biển.",
+          "D": "Sai ở từ \"duy nhất\" và sai thực tế cơ cấu ngành. Công nghiệp nặng của Việt Nam phát triển dựa trên hệ thống mỏ khoáng sản, năng lượng và các khu công nghiệp trên đất liền lẫn thềm lục địa chứ không lấy hai quần đảo xa bờ làm nền tảng duy nhất."
+        },
+        "visual_summary_md": "`Quần đảo Hoàng Sa & Trường Sa đối với Việt Nam` -> `Trụ cột Quốc phòng - An ninh (phòng thủ tiền tiêu)` + `Trụ cột Kinh tế biển (thủy sản, hàng hải, du lịch, dầu khí)`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 — Đối chiếu 3 bộ SGK GDPT 2018 (Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo), Bài 12: Vị trí và tầm quan trọng của Biển Đông",
+            "verbatim_quote": "Quần đảo Hoàng Sa (trực thuộc huyện đảo Hoàng Sa, thành phố Đà Nẵng) chia thành 2 nhóm đảo chính... Quần đảo Trường Sa (trực thuộc huyện đảo Trường Sa, tỉnh Khánh Hòa) nằm ở phía Đông Nam bờ biển Việt Nam, chia thành 8 cụm đảo... Giữ vị trí trung tâm Biển Đông, là \"tuyến phòng thủ tiền tiêu\" bảo vệ sườn phía Đông đất nước, thuận lợi xây dựng trạm thông tin, hải đăng, trạm dừng chân tiếp nhiên liệu và hậu cần nghề cá.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "576aab117ffa971617a598aedbf82c97c6f8e49afd26b7ab42b10ed6737f2d3c",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Là tuyến đường duy nhất để Việt Nam xuất khẩu hàng nông sản.",
+          "Đảm bảo nguồn an ninh lương thực cho nhân dân Việt Nam.",
+          "Có ý nghĩa về chiến lược quốc phòng, an ninh, kinh tế biển.",
+          "Là nền tảng duy nhất để Việt Nam phát triển công nghiệp nặng."
+        ]
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0021",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 21,
+        "topic": "BÀI 12: VỊ TRÍ VÀ TẦM QUAN TRỌNG CỦA BIỂN ĐÔNG",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Quần đảo Hoàng Sa và quần đảo Trường Sa thuộc chủ quyền của quốc gia nào sau đây?",
+        "stem": "Quần đảo Hoàng Sa và quần đảo Trường Sa thuộc chủ quyền của quốc gia nào sau đây?",
+        "options": [
+          "Trung Quốc.",
+          "Hàn Quốc.",
+          "Việt Nam.",
+          "Nhật Bản."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Trung Quốc."
+          },
+          {
+            "key": "B",
+            "text": "Hàn Quốc."
+          },
+          {
+            "key": "C",
+            "text": "Việt Nam."
+          },
+          {
+            "key": "D",
+            "text": "Nhật Bản."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Nhà nước Việt Nam qua các thời kì lịch sử đã xác lập và thực thi chủ quyền liên tục, hòa bình, rõ ràng đối với hai quần đảo Hoàng Sa và Trường Sa từ sớm (lập đội Hoàng Sa, đội Bắc Hải từ thế kỉ XVII; cắm cờ, đo đạc thủy trình, dựng bia, vẽ Đại Nam nhất thống toàn đồ thời Nguyễn và quản lý hành chính liên tục đến nay). Việt Nam có đầy đủ bằng chứng lịch sử và cơ sở pháp lý quốc tế khẳng định chủ quyền đối với hai quần đảo này. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Nhà nước Việt Nam qua các thời kì lịch sử đã xác lập và thực thi chủ quyền liên tục, hòa bình, rõ ràng đối với hai quần đảo Hoàng Sa và Trường Sa từ sớm (lập đội Hoàng Sa, đội Bắc Hải từ thế kỉ XVII; cắm cờ, đo đạc thủy trình, dựng bia, vẽ Đại Nam nhất thống toàn đồ thời Nguyễn và quản lý hành chính liên tục đến nay). Việt Nam có đầy đủ bằng chứng lịch sử và cơ sở pháp lý quốc tế khẳng định chủ quyền đối với hai quần đảo này. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. Việc Trung Quốc dùng vũ lực xâm chiếm trái phép một số thực thể ở Hoàng Sa (1974) và Trường Sa (1988) là vi phạm luật pháp quốc tế, không làm phát sinh chủ quyền hợp pháp.",
+          "B": "Sai. Hàn Quốc nằm ở bán đảo Triều Tiên thuộc Đông Bắc Á, không tiếp giáp Biển Đông và không liên quan đến hai quần đảo này.",
+          "C": "Đúng. Việt Nam là quốc gia đầu tiên trong lịch sử đã xác lập và thực thi chủ quyền liên tục, hòa bình đối với hai quần đảo Hoàng Sa và Trường Sa ít nhất từ thế kỉ XVII, phù hợp với luật pháp quốc tế.",
+          "D": "Sai. Nhật Bản nằm ở Đông Bắc Á; tại Hội nghị Xan Phran-xi-xcô (9-1951), Nhật Bản đã từ bỏ mọi danh nghĩa đối với Hoàng Sa, Trường Sa và đại diện Việt Nam đã khẳng định rõ chủ quyền không gặp sự phản đối nào."
+        },
+        "visual_summary_md": "`Từ thế kỉ XVII (đội Hoàng Sa, Bắc Hải) -> Triều Nguyễn -> Nay` -> `Xác lập & thực thi chủ quyền liên tục, hòa bình` -> `Hoàng Sa & Trường Sa thuộc chủ quyền Việt Nam`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 — Đối chiếu 3 bộ SGK GDPT 2018 (Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo), Bài 12: Vị trí và tầm quan trọng của Biển Đông",
+            "verbatim_quote": "Quần đảo Hoàng Sa (trực thuộc huyện đảo Hoàng Sa, thành phố Đà Nẵng) chia thành 2 nhóm đảo chính... Quần đảo Trường Sa (trực thuộc huyện đảo Trường Sa, tỉnh Khánh Hòa) nằm ở phía Đông Nam bờ biển Việt Nam, chia thành 8 cụm đảo... Giữ vị trí trung tâm Biển Đông, là \"tuyến phòng thủ tiền tiêu\" bảo vệ sườn phía Đông đất nước, thuận lợi xây dựng trạm thông tin, hải đăng, trạm dừng chân tiếp nhiên liệu và hậu cần nghề cá.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Sách giáo khoa Lịch sử 11, Bộ Cánh diều, tr.81 (Tư liệu chuẩn #57 — Bài 12)",
+            "verbatim_quote": "Quần đảo Hoàng Sa (trực thuộc huyện đảo Hoàng Sa, thành phố Đà Nẵng) bao gồm hai nhóm đảo chính: nhóm phía tây (nhóm Lưỡi Liềm hay Trăng Khuyết)... nhóm phía đông (nhóm An Vĩnh)... Quần đảo Trường Sa (trực thuộc huyện đảo Trường Sa, tỉnh Khánh Hòa) được chia thành 8 cụm là Song Tử, Loại Ta, Thị Tứ, Nam Yết, Sinh Tồn, Trường Sa, Thám Hiểm (An Bang) và Bình Nguyên.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "1ead37d4aae418a34585d827ff315e2fe7577ca8f47a45caf3d206212f3b7663",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Trung Quốc.",
+          "Hàn Quốc.",
+          "Việt Nam.",
+          "Nhật Bản."
+        ]
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0001",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 1,
+        "topic": "Bài 12: Vị trí và tầm quan trọng của Biển Đông",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Biển Đông là vùng biển thuộc",
+        "stem": "Biển Đông là vùng biển thuộc",
+        "options": [
+          "Ấn Độ Dương.",
+          "Thái Bình Dương.",
+          "Đại Tây Dương.",
+          "Địa Trung Hải."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Ấn Độ Dương."
+          },
+          {
+            "key": "B",
+            "text": "Thái Bình Dương."
+          },
+          {
+            "key": "C",
+            "text": "Đại Tây Dương."
+          },
+          {
+            "key": "D",
+            "text": "Địa Trung Hải."
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Theo sách giáo khoa Lịch sử 11 (Bài 12 - Vị trí và tầm quan trọng của Biển Đông), Biển Đông là một biển nửa kín rộng khoảng 3,5 triệu km2, trải dài từ khoảng vĩ tuyến 3 độ Bắc đến vĩ tuyến 26 độ Bắc, nằm ở rìa phía tây của Thái Bình Dương. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Theo sách giáo khoa Lịch sử 11 (Bài 12 - Vị trí và tầm quan trọng của Biển Đông), Biển Đông là một biển nửa kín rộng khoảng 3,5 triệu km2, trải dài từ khoảng vĩ tuyến 3 độ Bắc đến vĩ tuyến 26 độ Bắc, nằm ở rìa phía tây của Thái Bình Dương. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai vì Ấn Độ Dương nằm ở phía tây nam eo biển Ma-lắc-ca; Biển Đông chỉ thông ra Ấn Độ Dương chứ không thuộc Ấn Độ Dương.",
+          "B": "Đúng vì Biển Đông là biển nửa kín có diện tích khoảng 3,5 triệu km2 nằm ở rìa phía tây của Thái Bình Dương.",
+          "C": "Sai vì Đại Tây Dương nằm giữa châu Âu, châu Phi và châu Mĩ, cách rất xa khu vực Đông Nam Á.",
+          "D": "Sai vì Địa Trung Hải là vùng biển nằm giữa châu Âu, châu Phi và Tây Á (thuộc lưu vực Đại Tây Dương)."
+        },
+        "visual_summary_md": "**Biển Đông**: Biển nửa kín (diện tích khoảng 3,5 triệu km2) -> Nằm ở rìa phía tây thuộc **Thái Bình Dương**",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tài liệu tổng hợp chuẩn kiến thức Lịch sử 11 — Đối chiếu 3 bộ SGK GDPT 2018 (Kết nối tri thức, Cánh diều, Chân trời sáng tạo), Bài 12",
+            "verbatim_quote": "Biển Đông là biển nửa kín rộng khoảng 3,5 triệu km2 thuộc Thái Bình Dương, nằm trên tuyến giao thông đường biển huyết mạch nhộn nhịp thứ hai thế giới nối Thái Bình Dương với Ấn Độ Dương.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "774ccd8e829e61e5eb9aa33c0280075f1a6654b9278a2679c64896d51bcc6555",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Ấn Độ Dương.",
+          "Thái Bình Dương.",
+          "Đại Tây Dương.",
+          "Địa Trung Hải."
+        ]
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0015",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 15,
+        "topic": "BÀI 12: VỊ TRÍ VÀ TẦM QUAN TRỌNG CỦA BIỂN ĐÔNG",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Ở Biển Đông, nguồn tài nguyên thiên nhiên nào sau đây có trữ lượng vào loại lớn nhất thế giới?",
+        "stem": "Ở Biển Đông, nguồn tài nguyên thiên nhiên nào sau đây có trữ lượng vào loại lớn nhất thế giới?",
+        "options": [
+          "Muối biển.",
+          "Băng cháy.",
+          "Dầu khí.",
+          "Quặng sắt."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Muối biển."
+          },
+          {
+            "key": "B",
+            "text": "Băng cháy."
+          },
+          {
+            "key": "C",
+            "text": "Dầu khí."
+          },
+          {
+            "key": "D",
+            "text": "Quặng sắt."
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Về tài nguyên khoáng sản, Biển Đông được giới địa chất quốc tế đánh giá là một trong năm bồn trũng chứa dầu khí (dầu mỏ và khí tự nhiên) lớn nhất thế giới, phân bố tập trung ở vùng thềm lục địa của các quốc gia ven biển và có giá trị chiến lược đặc biệt quan trọng đối với an ninh năng lượng khu vực. Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Về tài nguyên khoáng sản, Biển Đông được giới địa chất quốc tế đánh giá là một trong năm bồn trũng chứa dầu khí (dầu mỏ và khí tự nhiên) lớn nhất thế giới, phân bố tập trung ở vùng thềm lục địa của các quốc gia ven biển và có giá trị chiến lược đặc biệt quan trọng đối với an ninh năng lượng khu vực. Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai. Muối biển là tài nguyên phổ biến ở các vùng biển nhiệt đới nhiều nắng nhưng không được xếp hạng là bồn trũng khoáng sản chiến lược lớn nhất thế giới của Biển Đông.",
+          "B": "Sai. Băng cháy (khí mê-tan ngậm nước) ở Biển Đông là nguồn năng lượng tiềm năng của tương lai đang trong giai đoạn thăm dò nghiên cứu, trong khi dầu khí đã được xác định là một trong những bồn trũng lớn nhất thế giới.",
+          "C": "Đúng. Thềm lục địa Biển Đông được đánh giá là một trong những bồn trũng chứa dầu khí (dầu mỏ và khí tự nhiên) có trữ lượng lớn hàng đầu trên thế giới.",
+          "D": "Sai. Quặng sắt chủ yếu phân bố ở các mỏ khoáng sản trên đất liền, không phải tài nguyên khoáng sản đặc trưng có trữ lượng hàng đầu thế giới dưới đáy Biển Đông."
+        },
+        "visual_summary_md": "`Thềm lục địa Biển Đông` -> `Một trong các bồn trũng chứa Dầu khí lớn nhất thế giới` -> `Giá trị chiến lược về năng lượng & kinh tế biển`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 — Đối chiếu 3 bộ SGK GDPT 2018 (Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo), Bài 12: Vị trí và tầm quan trọng của Biển Đông",
+            "verbatim_quote": "Nguồn tài nguyên biển phong phú: Sinh vật biển đa dạng sinh học cao; khoáng sản nổi bật nhất là dầu mỏ và khí tự nhiên (thềm lục địa), băng cháy, ti-tan, cát thủy tinh, muối; tiềm năng lớn về năng lượng tái tạo (gió, sóng, thủy triều) và du lịch biển.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Sách giáo khoa Lịch sử 11, Bộ Chân trời sáng tạo, tr.85 (Tư liệu chuẩn #85 — Bài 13)",
+            "verbatim_quote": "Biển Đông có nguồn tài nguyên sinh vật phong phú và đa dạng, có đến hơn 160 000 loài, gần 10 000 loài thực vật và 260 loài chim sống ở biển... Trữ lượng dầu mỏ và khí đốt ở thềm lục địa Việt Nam được xác minh là gần 550 triệu tấn dầu và trên 610 tỉ m³ khí... Bờ biển Việt Nam dài và có nhiều bãi cát, vịnh, hang động tự nhiên đẹp... là tiềm năng cho phát triển kinh tế du lịch.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "4133c72a7c2039e8ce081294c38a7a15deaa8acd8ca82a79372e9440ccbf7d03",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Muối biển.",
+          "Băng cháy.",
+          "Dầu khí.",
+          "Quặng sắt."
+        ]
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0018",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 18,
+        "topic": "BÀI 12: VỊ TRÍ VÀ TẦM QUAN TRỌNG CỦA BIỂN ĐÔNG",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Ngành kinh tế nào sau đây của Biển Đông được đẩy mạnh nhờ hệ sinh vật đa dạng dưới đáy biển và cảnh quan thiên nhiên tươi đẹp?",
+        "stem": "Ngành kinh tế nào sau đây của Biển Đông được đẩy mạnh nhờ hệ sinh vật đa dạng dưới đáy biển và cảnh quan thiên nhiên tươi đẹp?",
+        "options": [
+          "Du lịch biển.",
+          "Nuôi trồng thủy, hải sản.",
+          "Khai thác khoáng sản.",
+          "Đánh bắt cá."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Du lịch biển."
+          },
+          {
+            "key": "B",
+            "text": "Nuôi trồng thủy, hải sản."
+          },
+          {
+            "key": "C",
+            "text": "Khai thác khoáng sản."
+          },
+          {
+            "key": "D",
+            "text": "Đánh bắt cá."
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Dữ kiện trọng tâm trong câu hỏi là sự kết hợp của hai yếu tố: \"hệ sinh vật đa dạng dưới đáy biển\" (như các rạn san hô phục vụ du lịch sinh thái, lặn biển) và \"cảnh quan thiên nhiên tươi đẹp\" (các vịnh biển, bãi tắm, hang động ven bờ như vịnh Hạ Long, Nha Trang, Phú Quốc, Phu-khẹt, Ba-li...). Đây chính là nguồn tài nguyên du lịch tự nhiên quý giá thúc đẩy mạnh mẽ ngành du lịch biển ở khu vực Biển Đông. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Dữ kiện trọng tâm trong câu hỏi là sự kết hợp của hai yếu tố: \"hệ sinh vật đa dạng dưới đáy biển\" (như các rạn san hô phục vụ du lịch sinh thái, lặn biển) và \"cảnh quan thiên nhiên tươi đẹp\" (các vịnh biển, bãi tắm, hang động ven bờ như vịnh Hạ Long, Nha Trang, Phú Quốc, Phu-khẹt, Ba-li...). Đây chính là nguồn tài nguyên du lịch tự nhiên quý giá thúc đẩy mạnh mẽ ngành du lịch biển ở khu vực Biển Đông. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Sự kết hợp giữa hệ sinh vật đa dạng dưới đáy biển (rạn san hô rực rỡ, sinh vật biển phong phú phục vụ lặn biển sinh thái) và cảnh quan thiên nhiên tươi đẹp (vịnh biển, bãi cát trắng, đảo đá) là lợi thế trực tiếp thúc đẩy ngành du lịch biển.",
+          "B": "Sai. Nuôi trồng thủy, hải sản phụ thuộc vào diện tích mặt nước, vũng vịnh kín gió và nguồn thức ăn sinh học, không phụ thuộc vào yếu tố \"cảnh quan thiên nhiên tươi đẹp\".",
+          "C": "Sai. Khai thác khoáng sản dựa vào trữ lượng dầu mỏ, khí đốt, ti-tan, cát thủy tinh trong lòng đất dưới đáy biển chứ không dựa vào cảnh quan thiên nhiên hay hệ sinh vật.",
+          "D": "Sai. Đánh bắt cá phụ thuộc vào ngư trường và trữ lượng cá biển, không gắn với điều kiện \"cảnh quan thiên nhiên tươi đẹp\"."
+        },
+        "visual_summary_md": "`Hệ sinh vật đáy biển đa dạng (rạn san hô)` + `Cảnh quan vịnh, đảo, bãi biển tươi đẹp` -> `Phát triển mạnh ngành Du lịch biển`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Sách giáo khoa Lịch sử 11, Bộ Chân trời sáng tạo, tr.85 (Tư liệu chuẩn #85 — Bài 13)",
+            "verbatim_quote": "Biển Đông có nguồn tài nguyên sinh vật phong phú và đa dạng, có đến hơn 160 000 loài, gần 10 000 loài thực vật và 260 loài chim sống ở biển... Trữ lượng dầu mỏ và khí đốt ở thềm lục địa Việt Nam được xác minh là gần 550 triệu tấn dầu và trên 610 tỉ m³ khí... Bờ biển Việt Nam dài và có nhiều bãi cát, vịnh, hang động tự nhiên đẹp... là tiềm năng cho phát triển kinh tế du lịch.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "45d48269fe3d0eb33bc89f912cebf0701cdbcca498984aa1a9d934d20ac92903",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Du lịch biển.",
+          "Nuôi trồng thủy, hải sản.",
+          "Khai thác khoáng sản.",
+          "Đánh bắt cá."
+        ]
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0029",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 29,
+        "topic": "BÀI 12: VỊ TRÍ VÀ TẦM QUAN TRỌNG CỦA BIỂN ĐÔNG",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Đặc điểm chung về vị trí địa lý của quần đảo Hoàng Sa và Trường Sa là",
+        "stem": "Đặc điểm chung về vị trí địa lý của quần đảo Hoàng Sa và Trường Sa là",
+        "options": [
+          "gần với khu vực đất liền Việt Nam nhất",
+          "nằm ở vị trí trung tâm của Biển Đông",
+          "đều thuộc khu vực miền Bắc Việt Nam",
+          "đều thuộc khu vực miền Nam Việt Nam"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "gần với khu vực đất liền Việt Nam nhất"
+          },
+          {
+            "key": "B",
+            "text": "nằm ở vị trí trung tâm của Biển Đông"
+          },
+          {
+            "key": "C",
+            "text": "đều thuộc khu vực miền Bắc Việt Nam"
+          },
+          {
+            "key": "D",
+            "text": "đều thuộc khu vực miền Nam Việt Nam"
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Khi đối chiếu đặc điểm vị trí địa lý của quần đảo Hoàng Sa và quần đảo Trường Sa, điểm tương đồng nổi bật nhất được cả ba bộ sách giáo khoa Lịch sử 11 khẳng định là cả hai quần đảo đều nằm ở vị trí trung tâm của Biển Đông, giữ vai trò cầu nối và điểm khống chế chiến lược đối với các tuyến giao thông trên biển trong khu vực. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Khi đối chiếu đặc điểm vị trí địa lý của quần đảo Hoàng Sa và quần đảo Trường Sa, điểm tương đồng nổi bật nhất được cả ba bộ sách giáo khoa Lịch sử 11 khẳng định là cả hai quần đảo đều nằm ở vị trí trung tâm của Biển Đông, giữ vai trò cầu nối và điểm khống chế chiến lược đối với các tuyến giao thông trên biển trong khu vực. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Hoàng Sa và Trường Sa là hai quần đảo xa bờ (cách đất liền hàng trăm hải lý), trong khi các đảo gần đất liền nhất là hệ thống đảo ven bờ như Cát Bà, Lý Sơn, Cồn Cỏ, Phú Quốc...",
+          "B": "Đúng. Cả hai quần đảo Hoàng Sa và Trường Sa đều tọa lạc ở vị trí trung tâm của Biển Đông, nơi hội tụ các tuyến đường hàng hải và hàng không quốc tế quan trọng nối Thái Bình Dương với Ấn Độ Dương.",
+          "C": "Sai. Xét theo phân vùng địa lý - hành chính, Hoàng Sa trực thuộc thành phố Đà Nẵng và Trường Sa trực thuộc tỉnh Khánh Hòa (đều thuộc dải miền Trung Việt Nam chứ không thuộc miền Bắc).",
+          "D": "Sai. Quần đảo Hoàng Sa nằm ngang vĩ độ khu vực Bắc - Trung Trung Bộ (trực thuộc thành phố Đà Nẵng), không thuộc khu vực miền Nam Việt Nam."
+        },
+        "visual_summary_md": "`Quần đảo Hoàng Sa` + `Quần đảo Trường Sa` -> `Điểm chung địa lý: Đều nằm ở vị trí trung tâm của Biển Đông` -> `Án ngữ tuyến hàng hải quốc tế & bảo vệ sườn Đông Tổ quốc`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 — Đối chiếu 3 bộ SGK GDPT 2018 (Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo), Bài 12: Vị trí và tầm quan trọng của Biển Đông",
+            "verbatim_quote": "Quần đảo Hoàng Sa (trực thuộc huyện đảo Hoàng Sa, thành phố Đà Nẵng) chia thành 2 nhóm đảo chính... Quần đảo Trường Sa (trực thuộc huyện đảo Trường Sa, tỉnh Khánh Hòa) nằm ở phía Đông Nam bờ biển Việt Nam, chia thành 8 cụm đảo... Giữ vị trí trung tâm Biển Đông, là \"tuyến phòng thủ tiền tiêu\" bảo vệ sườn phía Đông đất nước, thuận lợi xây dựng trạm thông tin, hải đăng, trạm dừng chân tiếp nhiên liệu và hậu cần nghề cá.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "875265ab4235d872a451db30872cf1bd19931fd8aea20fea4c4cf4daf632f051",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "gần với khu vực đất liền Việt Nam nhất",
+          "nằm ở vị trí trung tâm của Biển Đông",
+          "đều thuộc khu vực miền Bắc Việt Nam",
+          "đều thuộc khu vực miền Nam Việt Nam"
+        ]
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0022",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 22,
+        "topic": "BÀI 12: VỊ TRÍ VÀ TẦM QUAN TRỌNG CỦA BIỂN ĐÔNG",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Hiện nay, quần đảo Hoàng Sa trực thuộc quyền quản lý hành chính của",
+        "stem": "Hiện nay, quần đảo Hoàng Sa trực thuộc quyền quản lý hành chính của",
+        "options": [
+          "thành phố Đà Nẵng.",
+          "tỉnh Bà Rịa – Vũng Tàu.",
+          "tỉnh Cà Mau.",
+          "tỉnh Khánh Hòa"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "thành phố Đà Nẵng."
+          },
+          {
+            "key": "B",
+            "text": "tỉnh Bà Rịa – Vũng Tàu."
+          },
+          {
+            "key": "C",
+            "text": "tỉnh Cà Mau."
+          },
+          {
+            "key": "D",
+            "text": "tỉnh Khánh Hòa"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Theo phân công quản lý đơn vị hành chính hiện hành của nước Cộng hòa xã hội chủ nghĩa Việt Nam được ghi nhận thống nhất trong cả ba bộ sách giáo khoa Lịch sử 11, quần đảo Hoàng Sa trực thuộc huyện đảo Hoàng Sa, thành phố Đà Nẵng. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Theo phân công quản lý đơn vị hành chính hiện hành của nước Cộng hòa xã hội chủ nghĩa Việt Nam được ghi nhận thống nhất trong cả ba bộ sách giáo khoa Lịch sử 11, quần đảo Hoàng Sa trực thuộc huyện đảo Hoàng Sa, thành phố Đà Nẵng. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Hiện nay, quần đảo Hoàng Sa là đơn vị hành chính cấp huyện (huyện đảo Hoàng Sa) trực thuộc thành phố Đà Nẵng.",
+          "B": "Sai. Tỉnh Bà Rịa - Vũng Tàu quản lý huyện Côn Đảo (quần đảo Côn Sơn), không quản lý hành chính quần đảo Hoàng Sa.",
+          "C": "Sai. Tỉnh Cà Mau quản lý cụm đảo Hòn Khoai, Hòn Chuối ở vùng biển Tây Nam và cực Nam Tổ quốc.",
+          "D": "Sai. Tỉnh Khánh Hòa là đơn vị quản lý hành chính đối với huyện đảo Trường Sa (quần đảo Trường Sa), không phải quần đảo Hoàng Sa."
+        },
+        "visual_summary_md": "| Quần đảo | Đơn vị hành chính cấp huyện | Tỉnh / Thành phố trực thuộc |\n| :--- | :--- | :--- |\n| **Quần đảo Hoàng Sa** | Huyện đảo Hoàng Sa | **Thành phố Đà Nẵng** |\n| **Quần đảo Trường Sa** | Huyện đảo Trường Sa | **Tỉnh Khánh Hòa** |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Sách giáo khoa Lịch sử 11, Bộ Cánh diều, tr.81 (Tư liệu chuẩn #57 — Bài 12)",
+            "verbatim_quote": "Quần đảo Hoàng Sa (trực thuộc huyện đảo Hoàng Sa, thành phố Đà Nẵng) bao gồm hai nhóm đảo chính: nhóm phía tây (nhóm Lưỡi Liềm hay Trăng Khuyết)... nhóm phía đông (nhóm An Vĩnh)... Quần đảo Trường Sa (trực thuộc huyện đảo Trường Sa, tỉnh Khánh Hòa) được chia thành 8 cụm là Song Tử, Loại Ta, Thị Tứ, Nam Yết, Sinh Tồn, Trường Sa, Thám Hiểm (An Bang) và Bình Nguyên.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "71ed95674120e7b8990ca7078a1ededb53630f96d8c3cd266ad37af235613a55",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "thành phố Đà Nẵng.",
+          "tỉnh Bà Rịa – Vũng Tàu.",
+          "tỉnh Cà Mau.",
+          "tỉnh Khánh Hòa"
+        ]
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0017",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 17,
+        "topic": "BÀI 12: VỊ TRÍ VÀ TẦM QUAN TRỌNG CỦA BIỂN ĐÔNG",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây không phản ánh đúng vai trò quan trọng của Biển Đông về mặt kinh tế?",
+        "stem": "Nội dung nào sau đây không phản ánh đúng vai trò quan trọng của Biển Đông về mặt kinh tế?",
+        "options": [
+          "Biển Đông là nơi diễn ra quá trình giao thoa của nhiều nền văn hóa lớn",
+          "Biển Đông là tuyến đường vận tải hàng hải nhộn nhịp thứ hai thế giới",
+          "Các nước Đông Nam Á ven biển hưởng lợi trực tiếp về kinh tế từ biển Đông",
+          "Các nước ven biển Đông có hoạt động khai thác hải sản và dầu khí sôi động"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Biển Đông là nơi diễn ra quá trình giao thoa của nhiều nền văn hóa lớn"
+          },
+          {
+            "key": "B",
+            "text": "Biển Đông là tuyến đường vận tải hàng hải nhộn nhịp thứ hai thế giới"
+          },
+          {
+            "key": "C",
+            "text": "Các nước Đông Nam Á ven biển hưởng lợi trực tiếp về kinh tế từ biển Đông"
+          },
+          {
+            "key": "D",
+            "text": "Các nước ven biển Đông có hoạt động khai thác hải sản và dầu khí sôi động"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Đọc kĩ từ khóa phủ định của câu hỏi: nội dung KHÔNG phản ánh đúng vai trò về mặt kinh tế của Biển Đông. Vận tải hàng hải thương mại (B), nguồn lợi kinh tế trực tiếp cho các nước ven biển (C) và khai thác hải sản, dầu khí (D) đều thuộc lĩnh vực kinh tế. Riêng việc Biển Đông là không gian giao thoa của nhiều nền văn hóa lớn (Ấn Độ, Trung Hoa, phương Tây, bản địa Đông Nam Á) thuộc về lĩnh vực văn hóa - xã hội. Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Đọc kĩ từ khóa phủ định của câu hỏi: nội dung KHÔNG phản ánh đúng vai trò về mặt kinh tế của Biển Đông. Vận tải hàng hải thương mại (B), nguồn lợi kinh tế trực tiếp cho các nước ven biển (C) và khai thác hải sản, dầu khí (D) đều thuộc lĩnh vực kinh tế. Riêng việc Biển Đông là không gian giao thoa của nhiều nền văn hóa lớn (Ấn Độ, Trung Hoa, phương Tây, bản địa Đông Nam Á) thuộc về lĩnh vực văn hóa - xã hội. Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng (là phương án cần chọn vì đề hỏi nội dung KHÔNG phản ánh vai trò kinh tế). Giao thoa giữa các nền văn hóa lớn là vai trò về mặt văn hóa - lịch sử, không phải vai trò kinh tế.",
+          "B": "Sai (phản ánh đúng vai trò kinh tế). Tuyến đường vận tải hàng hải nhộn nhịp thứ hai thế giới phục vụ trực tiếp thương mại quốc tế.",
+          "C": "Sai (phản ánh đúng vai trò kinh tế). Các quốc gia Đông Nam Á ven biển thu lợi lớn từ vận tải biển, du lịch, thủy sản và khoáng sản.",
+          "D": "Sai (phản ánh đúng vai trò kinh tế). Đánh bắt, nuôi trồng hải sản và khai thác dầu khí là hai ngành kinh tế biển mũi nhọn tại Biển Đông."
+        },
+        "visual_summary_md": "| Lĩnh vực | Biểu hiện tại Biển Đông |\n| :--- | :--- |\n| **Kinh tế** | Tuyến vận tải hàng hải thứ 2 thế giới; khai thác hải sản, dầu khí, du lịch biển |\n| **Văn hóa - Lịch sử** | Nơi diễn ra quá trình giao thoa của nhiều nền văn hóa lớn *(không phải kinh tế)* |",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 — Đối chiếu 3 bộ SGK GDPT 2018 (Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo), Bài 12: Vị trí và tầm quan trọng của Biển Đông",
+            "verbatim_quote": "Biển Đông là biển nửa kín rộng khoảng 3,5 triệu km² thuộc Thái Bình Dương, nằm trên tuyến giao thông đường biển huyết mạch nhộn nhịp thứ hai thế giới nối Thái Bình Dương với Ấn Độ Dương (châu Âu - Trung Đông - châu Á). Ven Biển Đông có trên 530 cảng biển, nổi bật là hai cảng trung chuyển quốc tế hàng đầu Xin-ga-po và Hồng Kông; khoảng 45% khối lượng hàng hóa thương mại đường biển thế giới đi qua Biển Đông (đặc biệt qua eo biển Ma-lắc-ca).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "29f3bc63ddab08f93e1238f5d5dd0e142137f4ae56c63fee877cd2f994984f9a",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Biển Đông là nơi diễn ra quá trình giao thoa của nhiều nền văn hóa lớn",
+          "Biển Đông là tuyến đường vận tải hàng hải nhộn nhịp thứ hai thế giới",
+          "Các nước Đông Nam Á ven biển hưởng lợi trực tiếp về kinh tế từ biển Đông",
+          "Các nước ven biển Đông có hoạt động khai thác hải sản và dầu khí sôi động"
+        ]
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0009",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 9,
+        "topic": "BÀI 12: VỊ TRÍ VÀ TẦM QUAN TRỌNG CỦA BIỂN ĐÔNG",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Biển Đông là vùng biển chung của 9 quốc gia ở châu Á, trong đó có",
+        "stem": "Biển Đông là vùng biển chung của 9 quốc gia ở châu Á, trong đó có",
+        "options": [
+          "Ma – lai – xi - a",
+          "Mĩ",
+          "Liên bang Nga",
+          "Mi – an - ma"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Ma – lai – xi - a"
+          },
+          {
+            "key": "B",
+            "text": "Mĩ"
+          },
+          {
+            "key": "C",
+            "text": "Liên bang Nga"
+          },
+          {
+            "key": "D",
+            "text": "Mi – an - ma"
+          }
+        ],
+        "ans": 0,
+        "answer": 0,
+        "correct_answer": "A",
+        "image": "",
+        "images": [],
+        "explain": "Chín quốc gia châu Á tiếp giáp Biển Đông bao gồm: Việt Nam, Trung Quốc, Phi-líp-pin, In-đô-nê-xi-a, Bru-nây, Ma-lai-xi-a, Xin-ga-po, Thái Lan và Cam-pu-chia (ngoài ra còn có vùng lãnh thổ Đài Loan). Trong 4 phương án đã cho, chỉ có Ma-lai-xi-a nằm trong nhóm 9 quốc gia ven Biển Đông (cần lưu ý tránh nhầm với Mi-an-ma vốn giáp Ấn Độ Dương). Vì vậy, đáp án đúng là A.",
+        "explanation_general": "Chín quốc gia châu Á tiếp giáp Biển Đông bao gồm: Việt Nam, Trung Quốc, Phi-líp-pin, In-đô-nê-xi-a, Bru-nây, Ma-lai-xi-a, Xin-ga-po, Thái Lan và Cam-pu-chia (ngoài ra còn có vùng lãnh thổ Đài Loan). Trong 4 phương án đã cho, chỉ có Ma-lai-xi-a nằm trong nhóm 9 quốc gia ven Biển Đông (cần lưu ý tránh nhầm với Mi-an-ma vốn giáp Ấn Độ Dương). Vì vậy, đáp án đúng là A.",
+        "option_explanations": {
+          "A": "Đúng. Ma-lai-xi-a (cả bán đảo Mã Lai và phần Đông Ma-lai-xi-a trên đảo Boóc-nê-ô) là một trong 9 quốc gia châu Á tiếp giáp trực tiếp với Biển Đông.",
+          "B": "Sai. Mĩ là quốc gia thuộc khu vực Bắc Mĩ (châu Mĩ), không nằm ở châu Á và không tiếp giáp Biển Đông.",
+          "C": "Sai. Liên bang Nga trải dài ở Bắc Á và Đông Âu, tiếp giáp Bắc Băng Dương và vùng Tây Bắc Thái Bình Dương (biển Ô-khốt, biển Nhật Bản), không giáp Biển Đông.",
+          "D": "Sai. Mi-an-ma tuy thuộc Đông Nam Á nhưng bờ biển nằm hoàn toàn ở phía Tây giáp vịnh Ben-gan và biển An-đa-man thuộc Ấn Độ Dương, không giáp Biển Đông."
+        },
+        "visual_summary_md": "| Quốc gia | Tiếp giáp Biển Đông? | Vùng biển tiếp giáp thực tế |\n| :--- | :--- | :--- |\n| **Ma-lai-xi-a** | **Có** (thuộc 9 nước ven Biển Đông) | Biển Đông & eo biển Ma-lắc-ca |\n| **Mi-an-ma** | Không | Vịnh Ben-gan, biển An-đa-man (Ấn Độ Dương) |\n| **Liên bang Nga / Mĩ** | Không | Bắc Thái Bình Dương, Đại Tây Dương, Bắc Băng Dương |",
+        "evidence_citations": [
+          {
+            "source_type": "curriculum_standard",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 — Đối chiếu 3 bộ SGK GDPT 2018 (Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo), Bài 12: Vị trí và tầm quan trọng của Biển Đông",
+            "verbatim_quote": "Biển Đông là vùng biển chung tiếp giáp 9 quốc gia ở châu Á gồm: Việt Nam, Trung Quốc, Phi-líp-pin, In-đô-nê-xi-a, Bru-nây, Ma-lai-xi-a, Xin-ga-po, Thái Lan, Cam-pu-chia và 1 vùng lãnh thổ (Đài Loan).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "a82d46a991a72d9b9752b10ca491c3fb76e06a4f9982e08236d45967281c15aa",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Ma – lai – xi - a",
+          "Mĩ",
+          "Liên bang Nga",
+          "Mi – an - ma"
+        ]
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0026",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 26,
+        "topic": "BÀI 12: VỊ TRÍ VÀ TẦM QUAN TRỌNG CỦA BIỂN ĐÔNG",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Tầm quan trọng chiến lược của quần đảo Hoàng Sa và Trường Sa được thể hiện ở nội dung nào sau đây?",
+        "stem": "Tầm quan trọng chiến lược của quần đảo Hoàng Sa và Trường Sa được thể hiện ở nội dung nào sau đây?",
+        "options": [
+          "Đây là hai quần đảo duy nhất thuộc khu vực Biển Đông",
+          "Đây là hai quần đảo lớn nhất thuộc khu vực Biển Đông",
+          "Phục vụ tuyến hàng hải huyết mạch trên Biển Đông",
+          "Là nơi tiếp nhiên liệu duy nhất cho các tàu trên biển"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Đây là hai quần đảo duy nhất thuộc khu vực Biển Đông"
+          },
+          {
+            "key": "B",
+            "text": "Đây là hai quần đảo lớn nhất thuộc khu vực Biển Đông"
+          },
+          {
+            "key": "C",
+            "text": "Phục vụ tuyến hàng hải huyết mạch trên Biển Đông"
+          },
+          {
+            "key": "D",
+            "text": "Là nơi tiếp nhiên liệu duy nhất cho các tàu trên biển"
+          }
+        ],
+        "ans": 2,
+        "answer": 2,
+        "correct_answer": "C",
+        "image": "",
+        "images": [],
+        "explain": "Quần đảo Hoàng Sa và quần đảo Trường Sa nằm trải rộng ở vùng trung tâm của Biển Đông, ngay sát các tuyến đường hàng hải quốc tế nhộn nhịp nhất khu vực. Nhờ vị trí đó, hai quần đảo có tầm quan trọng chiến lược đặc biệt trong việc xây dựng hệ thống hải đăng, trạm khí tượng, thông tin liên lạc, cứu nạn và dừng chân tiếp tế phục vụ tuyến hàng hải huyết mạch trên Biển Đông. Các phương án A, B, D đều mắc lỗi sai số liệu địa lý hoặc dùng từ tuyệt đối hóa \"duy nhất\". Vì vậy, đáp án đúng là C.",
+        "explanation_general": "Quần đảo Hoàng Sa và quần đảo Trường Sa nằm trải rộng ở vùng trung tâm của Biển Đông, ngay sát các tuyến đường hàng hải quốc tế nhộn nhịp nhất khu vực. Nhờ vị trí đó, hai quần đảo có tầm quan trọng chiến lược đặc biệt trong việc xây dựng hệ thống hải đăng, trạm khí tượng, thông tin liên lạc, cứu nạn và dừng chân tiếp tế phục vụ tuyến hàng hải huyết mạch trên Biển Đông. Các phương án A, B, D đều mắc lỗi sai số liệu địa lý hoặc dùng từ tuyệt đối hóa \"duy nhất\". Vì vậy, đáp án đúng là C.",
+        "option_explanations": {
+          "A": "Sai ở từ \"duy nhất\". Trên Biển Đông có hàng nghìn đảo, đá, bãi cạn và nhiều quần đảo khác nhau (như Côn Sơn, Nam Du, Anambas, Natuna, Đông Sa...), không chỉ có hai quần đảo này.",
+          "B": "Sai về thực tế địa lý. Xét về diện tích đất nổi tự nhiên trên Biển Đông, nhiều đảo và quần đảo khác (như đảo Hải Nam, Phú Quốc, quần đảo Natuna...) có diện tích đất nổi lớn hơn nhiều so với các đảo san hô nhỏ ở Hoàng Sa và Trường Sa.",
+          "C": "Đúng. Nằm ở khu vực trung tâm Biển Đông, quần đảo Hoàng Sa và Trường Sa án ngữ và phục vụ trực tiếp tuyến hàng hải quốc tế huyết mạch (thuận lợi đặt hải đăng, trạm thông tin, cứu hộ hàng hải, tiếp nhiên liệu).",
+          "D": "Sai ở từ tuyệt đối hóa \"duy nhất\". Tàu thuyền trên Biển Đông tiếp nhiên liệu chủ yếu tại hệ thống hơn 530 cảng biển lớn nhỏ dọc bờ biển các nước (như Xin-ga-po, Hồng Kông...)."
+        },
+        "visual_summary_md": "`Hoàng Sa & Trường Sa nằm giữa trung tâm Biển Đông` -> `Xây dựng hải đăng, trạm thông tin, cứu hộ, tiếp tế` -> `Phục vụ tuyến hàng hải huyết mạch trên Biển Đông`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 — Đối chiếu 3 bộ SGK GDPT 2018 (Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo), Bài 12: Vị trí và tầm quan trọng của Biển Đông",
+            "verbatim_quote": "Quần đảo Hoàng Sa (trực thuộc huyện đảo Hoàng Sa, thành phố Đà Nẵng) chia thành 2 nhóm đảo chính... Quần đảo Trường Sa (trực thuộc huyện đảo Trường Sa, tỉnh Khánh Hòa) nằm ở phía Đông Nam bờ biển Việt Nam, chia thành 8 cụm đảo... Giữ vị trí trung tâm Biển Đông, là \"tuyến phòng thủ tiền tiêu\" bảo vệ sườn phía Đông đất nước, thuận lợi xây dựng trạm thông tin, hải đăng, trạm dừng chân tiếp nhiên liệu và hậu cần nghề cá.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "c9b4c4a55a285f5a910d1faefb0ea95442c498696858674d0b8b2d63b45650bf",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Đây là hai quần đảo duy nhất thuộc khu vực Biển Đông",
+          "Đây là hai quần đảo lớn nhất thuộc khu vực Biển Đông",
+          "Phục vụ tuyến hàng hải huyết mạch trên Biển Đông",
+          "Là nơi tiếp nhiên liệu duy nhất cho các tàu trên biển"
+        ]
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0024",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 24,
+        "topic": "BÀI 12: VỊ TRÍ VÀ TẦM QUAN TRỌNG CỦA BIỂN ĐÔNG",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "q": "Nội dung nào sau đây phản ánh đúng tầm quan trọng của quần đảo Hoàng Sa và Trường Sa đối với Việt Nam về mặt quốc phòng – an ninh?",
+        "stem": "Nội dung nào sau đây phản ánh đúng tầm quan trọng của quần đảo Hoàng Sa và Trường Sa đối với Việt Nam về mặt quốc phòng – an ninh?",
+        "options": [
+          "Xây dựng các trạm thông tin, dừng chân, tiếp nhiên liệu cho các tàu.",
+          "Hình thành tuyến phòng thủ nhiều tầng, từ xa đến gần bảo vệ đất liền.",
+          "Tạo thế mạnh cho dịch vụ hàng hải và đánh bắt hải sản trong khu vực",
+          "Giúp xây dựng các khu bảo tồn, trung tâm nghiên cứu sinh vật biển."
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Xây dựng các trạm thông tin, dừng chân, tiếp nhiên liệu cho các tàu."
+          },
+          {
+            "key": "B",
+            "text": "Hình thành tuyến phòng thủ nhiều tầng, từ xa đến gần bảo vệ đất liền."
+          },
+          {
+            "key": "C",
+            "text": "Tạo thế mạnh cho dịch vụ hàng hải và đánh bắt hải sản trong khu vực"
+          },
+          {
+            "key": "D",
+            "text": "Giúp xây dựng các khu bảo tồn, trung tâm nghiên cứu sinh vật biển."
+          }
+        ],
+        "ans": 1,
+        "answer": 1,
+        "correct_answer": "B",
+        "image": "",
+        "images": [],
+        "explain": "Câu hỏi yêu cầu xác định tầm quan trọng của hai quần đảo Hoàng Sa và Trường Sa đối với Việt Nam xét riêng về mặt quốc phòng - an ninh. Nằm vươn xa ở trung tâm Biển Đông và án ngữ sườn phía Đông đất nước, Hoàng Sa và Trường Sa giữ vai trò lá chắn tiền tiêu, giúp Việt Nam kiểm soát vùng biển, vùng trời và hình thành tuyến phòng thủ nhiều tầng từ xa đến gần để bảo vệ an toàn cho phần đất liền. Vì vậy, đáp án đúng là B.",
+        "explanation_general": "Câu hỏi yêu cầu xác định tầm quan trọng của hai quần đảo Hoàng Sa và Trường Sa đối với Việt Nam xét riêng về mặt quốc phòng - an ninh. Nằm vươn xa ở trung tâm Biển Đông và án ngữ sườn phía Đông đất nước, Hoàng Sa và Trường Sa giữ vai trò lá chắn tiền tiêu, giúp Việt Nam kiểm soát vùng biển, vùng trời và hình thành tuyến phòng thủ nhiều tầng từ xa đến gần để bảo vệ an toàn cho phần đất liền. Vì vậy, đáp án đúng là B.",
+        "option_explanations": {
+          "A": "Sai. Việc xây dựng trạm dừng chân, tiếp nhiên liệu cho tàu thuyền qua lại thể hiện vai trò phục vụ giao thông vận tải và dịch vụ hàng hải.",
+          "B": "Đúng. Với vị trí tiền tiêu giữa Biển Đông, hai quần đảo Hoàng Sa và Trường Sa kết hợp cùng hệ thống đảo ven bờ tạo thành thế trận phòng thủ liên hoàn nhiều tầng, nhiều lớp từ xa đến gần bảo vệ vững chắc chủ quyền biển đảo và sườn phía Đông đất liền Tổ quốc.",
+          "C": "Sai. Phát triển dịch vụ hàng hải và đánh bắt hải sản phản ánh tầm quan trọng về mặt kinh tế biển chứ không phải quốc phòng - an ninh.",
+          "D": "Sai. Xây dựng khu bảo tồn, trung tâm nghiên cứu sinh vật biển thuộc lĩnh vực khoa học và bảo vệ môi trường sinh thái biển."
+        },
+        "visual_summary_md": "`Hoàng Sa & Trường Sa (tiền tiêu giữa Biển Đông)` + `Hệ thống đảo ven bờ` -> `Tuyến phòng thủ nhiều tầng từ xa đến gần` -> `Bảo vệ vững chắc đất liền Tổ quốc`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 — Đối chiếu 3 bộ SGK GDPT 2018 (Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo), Bài 12: Vị trí và tầm quan trọng của Biển Đông",
+            "verbatim_quote": "Quần đảo Hoàng Sa (trực thuộc huyện đảo Hoàng Sa, thành phố Đà Nẵng) chia thành 2 nhóm đảo chính... Quần đảo Trường Sa (trực thuộc huyện đảo Trường Sa, tỉnh Khánh Hòa) nằm ở phía Đông Nam bờ biển Việt Nam, chia thành 8 cụm đảo... Giữ vị trí trung tâm Biển Đông, là \"tuyến phòng thủ tiền tiêu\" bảo vệ sườn phía Đông đất nước, thuận lợi xây dựng trạm thông tin, hải đăng, trạm dừng chân tiếp nhiên liệu và hậu cần nghề cá.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "f43c7f09381ebc9a679bc3aa4d3c7b5b80f2a17086913d9671341d21c1a4cdea",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Xây dựng các trạm thông tin, dừng chân, tiếp nhiên liệu cho các tàu.",
+          "Hình thành tuyến phòng thủ nhiều tầng, từ xa đến gần bảo vệ đất liền.",
+          "Tạo thế mạnh cho dịch vụ hàng hải và đánh bắt hải sản trong khu vực",
+          "Giúp xây dựng các khu bảo tồn, trung tâm nghiên cứu sinh vật biển."
+        ]
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0008",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 8,
+        "topic": "BÀI 12: VỊ TRÍ VÀ TẦM QUAN TRỌNG CỦA BIỂN ĐÔNG",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Biển Đông có ảnh hưởng trực tiếp tới cuộc sống của người dân ở một số nước thuộc khu vực nào sau đây?",
+        "stem": "Biển Đông có ảnh hưởng trực tiếp tới cuộc sống của người dân ở một số nước thuộc khu vực nào sau đây?",
+        "options": [
+          "Châu Phi.",
+          "Châu Mĩ.",
+          "Châu Âu.",
+          "Châu Á"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "Châu Phi."
+          },
+          {
+            "key": "B",
+            "text": "Châu Mĩ."
+          },
+          {
+            "key": "C",
+            "text": "Châu Âu."
+          },
+          {
+            "key": "D",
+            "text": "Châu Á"
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Biển Đông nằm ở khu vực Đông Nam Á và tiếp giáp trực tiếp với 9 quốc gia thuộc châu Á (Việt Nam, Trung Quốc, Phi-líp-pin, In-đô-nê-xi-a, Bru-nây, Ma-lai-xi-a, Xin-ga-po, Thái Lan, Cam-pu-chia) cùng vùng lãnh thổ Đài Loan. Nguồn lợi thủy sản, dầu khí, giao thương và khí hậu Biển Đông gắn liền trực tiếp với đời sống người dân ở khu vực châu Á. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Biển Đông nằm ở khu vực Đông Nam Á và tiếp giáp trực tiếp với 9 quốc gia thuộc châu Á (Việt Nam, Trung Quốc, Phi-líp-pin, In-đô-nê-xi-a, Bru-nây, Ma-lai-xi-a, Xin-ga-po, Thái Lan, Cam-pu-chia) cùng vùng lãnh thổ Đài Loan. Nguồn lợi thủy sản, dầu khí, giao thương và khí hậu Biển Đông gắn liền trực tiếp với đời sống người dân ở khu vực châu Á. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai. Châu Phi tiếp giáp Đại Tây Dương, Ấn Độ Dương, Địa Trung Hải và Biển Đỏ, không tiếp giáp Biển Đông.",
+          "B": "Sai. Châu Mĩ nằm ở Tây bán cầu, ngăn cách với châu Á qua toàn bộ Thái Bình Dương rộng lớn nên người dân không chịu tác động sinh kế trực tiếp từ Biển Đông.",
+          "C": "Sai. Châu Âu chỉ có tàu thuyền thương mại đi qua tuyến hàng hải Biển Đông chứ không tiếp giáp trực tiếp với vùng biển này.",
+          "D": "Đúng. Biển Đông được bao bọc bởi 9 quốc gia và 1 vùng lãnh thổ thuộc châu Á (Đông Nam Á và Đông Á), tác động trực tiếp đến đời sống kinh tế, văn hóa và sinh kế của hàng trăm triệu cư dân ven biển."
+        },
+        "visual_summary_md": "`Biển Đông bao bọc bởi 9 nước ven biển thuộc Châu Á` -> `Cung cấp hải sản, dầu khí, giao thương, du lịch` -> `Ảnh hưởng trực tiếp đời sống cư dân Châu Á`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Sách giáo khoa Lịch sử 11, Bộ Kết nối tri thức với cuộc sống, tr.76 (Tư liệu chuẩn #58 — Bài 12)",
+            "verbatim_quote": "Các nước giáp Biển Đông có sản lượng đánh bắt và nuôi trồng hải sản đứng hàng đầu thế giới như: Trung Quốc, Thái Lan, Việt Nam, In-đô-nê-xi-a và Phi-líp-pin. Theo Tổ chức Lương thực và Nông nghiệp Liên hợp quốc (FAO), Biển Đông là vùng biển có sản lượng đánh bắt hải sản hàng đầu thế giới với khoảng 6 triệu tấn, chiếm 10% tổng khối lượng toàn thế giới.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "8c856a2dbb1e0c115ff1e95491c16d62bec5b4ce8063f94bcad1394ac501f8f4",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "Châu Phi.",
+          "Châu Mĩ.",
+          "Châu Âu.",
+          "Châu Á"
+        ]
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0030",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 30,
+        "topic": "BÀI 12: VỊ TRÍ VÀ TẦM QUAN TRỌNG CỦA BIỂN ĐÔNG",
+        "difficulty": "nhan_biet",
+        "shared_context": "",
+        "q": "Cả hai quần đảo Hoàng Sa và Trường Sa đều tạo thuận lợi để Việt Nam phát triển ngành kinh tế nào sau đây?",
+        "stem": "Cả hai quần đảo Hoàng Sa và Trường Sa đều tạo thuận lợi để Việt Nam phát triển ngành kinh tế nào sau đây?",
+        "options": [
+          "nông nghiệp lúa nước",
+          "lâm nghiệp",
+          "công nghiệp chế tạo",
+          "khai thác hải sản"
+        ],
+        "raw_options": [
+          {
+            "key": "A",
+            "text": "nông nghiệp lúa nước"
+          },
+          {
+            "key": "B",
+            "text": "lâm nghiệp"
+          },
+          {
+            "key": "C",
+            "text": "công nghiệp chế tạo"
+          },
+          {
+            "key": "D",
+            "text": "khai thác hải sản"
+          }
+        ],
+        "ans": 3,
+        "answer": 3,
+        "correct_answer": "D",
+        "image": "",
+        "images": [],
+        "explain": "Vùng biển bao quanh hai quần đảo Hoàng Sa và Trường Sa có hệ sinh thái rạn san hô phong phú và nguồn lợi sinh vật biển dồi dào, từ bao đời nay đã là ngư trường đánh bắt truyền thống của ngư dân Việt Nam. Hệ thống âu tàu, làng chài và trung tâm dịch vụ hậu cần nghề cá trên đảo giúp tàu cá ngư dân yên tâm vươn khơi bám biển, phát triển mạnh ngành khai thác hải sản. Vì vậy, đáp án đúng là D.",
+        "explanation_general": "Vùng biển bao quanh hai quần đảo Hoàng Sa và Trường Sa có hệ sinh thái rạn san hô phong phú và nguồn lợi sinh vật biển dồi dào, từ bao đời nay đã là ngư trường đánh bắt truyền thống của ngư dân Việt Nam. Hệ thống âu tàu, làng chài và trung tâm dịch vụ hậu cần nghề cá trên đảo giúp tàu cá ngư dân yên tâm vươn khơi bám biển, phát triển mạnh ngành khai thác hải sản. Vì vậy, đáp án đúng là D.",
+        "option_explanations": {
+          "A": "Sai. Các đảo thuộc Hoàng Sa và Trường Sa chủ yếu là đảo san hô diện tích nhỏ, đất cát nhiễm mặn và khan hiếm nước ngọt nên không thể phát triển nông nghiệp lúa nước.",
+          "B": "Sai. Điều kiện tự nhiên nắng gió khắc nghiệt và diện tích đất nổi hạn hẹp trên các đảo san hô không phù hợp để phát triển ngành lâm nghiệp khai thác gỗ.",
+          "C": "Sai. Công nghiệp chế tạo đòi hỏi mặt bằng lớn, nguồn điện, nước ngọt, nguyên liệu và lao động tập trung ở đất liền, không phải thế mạnh trên các đảo xa bờ.",
+          "D": "Đúng. Vùng biển quanh hai quần đảo Hoàng Sa và Trường Sa là ngư trường truyền thống rộng lớn, giàu nguồn lợi thủy hải sản quý hiếm và thuận lợi xây dựng các âu tàu, cơ sở hậu cần nghề cá phục vụ khai thác hải sản xa bờ."
+        },
+        "visual_summary_md": "`Ngư trường Hoàng Sa & Trường Sa giàu sinh vật biển` + `Hệ thống âu tàu, hậu cần nghề cá trên đảo` -> `Thuận lợi phát triển ngành Khai thác hải sản xa bờ`",
+        "evidence_citations": [
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 — Đối chiếu 3 bộ SGK GDPT 2018 (Kết nối tri thức với cuộc sống, Cánh diều, Chân trời sáng tạo), Bài 12: Vị trí và tầm quan trọng của Biển Đông",
+            "verbatim_quote": "Quần đảo Hoàng Sa (trực thuộc huyện đảo Hoàng Sa, thành phố Đà Nẵng) chia thành 2 nhóm đảo chính... Quần đảo Trường Sa (trực thuộc huyện đảo Trường Sa, tỉnh Khánh Hòa) nằm ở phía Đông Nam bờ biển Việt Nam, chia thành 8 cụm đảo... Giữ vị trí trung tâm Biển Đông, là \"tuyến phòng thủ tiền tiêu\" bảo vệ sườn phía Đông đất nước, thuận lợi xây dựng trạm thông tin, hải đăng, trạm dừng chân tiếp nhiên liệu và hậu cần nghề cá.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Sách giáo khoa Lịch sử 11, Bộ Kết nối tri thức với cuộc sống, tr.76 (Tư liệu chuẩn #58 — Bài 12)",
+            "verbatim_quote": "Các nước giáp Biển Đông có sản lượng đánh bắt và nuôi trồng hải sản đứng hàng đầu thế giới như: Trung Quốc, Thái Lan, Việt Nam, In-đô-nê-xi-a và Phi-líp-pin. Theo Tổ chức Lương thực và Nông nghiệp Liên hợp quốc (FAO), Biển Đông là vùng biển có sản lượng đánh bắt hải sản hàng đầu thế giới với khoảng 6 triệu tấn, chiếm 10% tổng khối lượng toàn thế giới.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "0e8a036b6c4358dd4f5a722f459cf2217a14795aaaaf204c54c2879b5dc4d12b",
+        "isVerifiedFromKhoTaiLieu": true,
+        "opts": [
+          "nông nghiệp lúa nước",
+          "lâm nghiệp",
+          "công nghiệp chế tạo",
+          "khai thác hải sản"
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "question_id": "ex_db2f3a9494_q0040",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 40,
+        "topic": "BÀI 12: VỊ TRÍ VÀ TẦM QUAN TRỌNG CỦA BIỂN ĐÔNG",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Biển là bộ phận cấu thành chủ quyền thiêng liêng của Tổ quốc, là không gian sinh tồn, cửa ngõ giao lưu quốc tế, gắn bó mật thiết với sự nghiệp xây dựng và bảo vệ Tổ quốc. Việt Nam phải trở thành quốc gia mạnh về biển, giàu từ biển, phát triển bền vững, thịnh vượng, an ninh và an toàn; phát triển bền vững kinh tế biển gắn liền với đảm bảo quốc phòng, an ninh, giữ vững độc lập, chủ quyền và toàn vẹn lãnh thổ, tăng cường đối ngoại, hợp tác quốc tế về biển, góp phần duy trì môi trường hòa bình, ổn định cho phát triển. Phát triển bền vững kinh tế biển Việt Nam là trách nhiệm của cả hệ thống chính trị, là quyền và nghĩa vụ của mọi tổ chức, doanh nghiệp và người dân Việt Nam”\n(Nghị quyết số 36 – NQ/TW ngày 22 - 10 – 2018 về Chiến lược phát triển bền vững kinh tế biển Việt Nam đến năm 2030, tầm nhìn đến năm 2045)",
+        "passage": "Đọc đoạn tư liệu sau đây:\n“Biển là bộ phận cấu thành chủ quyền thiêng liêng của Tổ quốc, là không gian sinh tồn, cửa ngõ giao lưu quốc tế, gắn bó mật thiết với sự nghiệp xây dựng và bảo vệ Tổ quốc. Việt Nam phải trở thành quốc gia mạnh về biển, giàu từ biển, phát triển bền vững, thịnh vượng, an ninh và an toàn; phát triển bền vững kinh tế biển gắn liền với đảm bảo quốc phòng, an ninh, giữ vững độc lập, chủ quyền và toàn vẹn lãnh thổ, tăng cường đối ngoại, hợp tác quốc tế về biển, góp phần duy trì môi trường hòa bình, ổn định cho phát triển. Phát triển bền vững kinh tế biển Việt Nam là trách nhiệm của cả hệ thống chính trị, là quyền và nghĩa vụ của mọi tổ chức, doanh nghiệp và người dân Việt Nam”\n(Nghị quyết số 36 – NQ/TW ngày 22 - 10 – 2018 về Chiến lược phát triển bền vững kinh tế biển Việt Nam đến năm 2030, tầm nhìn đến năm 2045)",
+        "source": "Nghị quyết số 36-NQ/TW ngày 22-10-2018 về Chiến lược phát triển bền vững kinh tế biển Việt Nam đến năm 2030, tầm nhìn đến năm 2045",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Nghị quyết số 36 – NQ/TW ngày 22 - 10 – 2018 của Đảng Cộng sản Việt Nam đã đưa ra nhiều bằng chứng khẳng định Hoàng Sa và Trường Sa thuộc chủ quyền của Việt Nam.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ 'đưa ra nhiều bằng chứng khẳng định Hoàng Sa và Trường Sa thuộc chủ quyền của Việt Nam'. Đoạn trích Nghị quyết số 36-NQ/TW đề ra quan điểm, mục tiêu và phương hướng Chiến lược phát triển bền vững kinh tế biển gắn với quốc phòng, an ninh chứ không phải tài liệu công bố các bằng chứng lịch sử - pháp lý về Hoàng Sa, Trường Sa.",
+            "explanation": "Sai ở cụm từ 'đưa ra nhiều bằng chứng khẳng định Hoàng Sa và Trường Sa thuộc chủ quyền của Việt Nam'. Đoạn trích Nghị quyết số 36-NQ/TW đề ra quan điểm, mục tiêu và phương hướng Chiến lược phát triển bền vững kinh tế biển gắn với quốc phòng, an ninh chứ không phải tài liệu công bố các bằng chứng lịch sử - pháp lý về Hoàng Sa, Trường Sa.",
+            "citation_quote": "Nghị quyết số 36 – NQ/TW ngày 22 - 10 – 2018 về Chiến lược phát triển bền vững kinh tế biển Việt Nam đến năm 2030, tầm nhìn đến năm 2045"
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Quá trình xây dựng và bảo vệ Tổ quốc của Việt Nam hiện nay có sự gắn bó mật thiết với Biển Đông.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Văn kiện khẳng định biển (Biển Đông) là bộ phận cấu thành chủ quyền thiêng liêng, không gian sinh tồn, cửa ngõ giao lưu quốc tế và gắn bó mật thiết với sự nghiệp xây dựng, bảo vệ Tổ quốc Việt Nam.",
+            "explanation": "Đúng. Văn kiện khẳng định biển (Biển Đông) là bộ phận cấu thành chủ quyền thiêng liêng, không gian sinh tồn, cửa ngõ giao lưu quốc tế và gắn bó mật thiết với sự nghiệp xây dựng, bảo vệ Tổ quốc Việt Nam.",
+            "citation_quote": "Biển là bộ phận cấu thành chủ quyền thiêng liêng của Tổ quốc, là không gian sinh tồn, cửa ngõ giao lưu quốc tế, gắn bó mật thiết với sự nghiệp xây dựng và bảo vệ Tổ quốc."
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Trách nhiệm phát triển bền vững kinh tế biển không liên quan đến những người dân sống trong khu vực đất liền.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ 'không liên quan đến những người dân sống trong khu vực đất liền'. Nghị quyết khẳng định phát triển bền vững kinh tế biển là quyền và nghĩa vụ của 'mọi tổ chức, doanh nghiệp và người dân Việt Nam' trên khắp cả nước, không phân biệt ven biển hay đất liền.",
+            "explanation": "Sai ở cụm từ 'không liên quan đến những người dân sống trong khu vực đất liền'. Nghị quyết khẳng định phát triển bền vững kinh tế biển là quyền và nghĩa vụ của 'mọi tổ chức, doanh nghiệp và người dân Việt Nam' trên khắp cả nước, không phân biệt ven biển hay đất liền.",
+            "citation_quote": "Phát triển bền vững kinh tế biển Việt Nam là trách nhiệm của cả hệ thống chính trị, là quyền và nghĩa vụ của mọi tổ chức, doanh nghiệp và người dân Việt Nam"
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Nhiệm vụ phát triển kinh tế biển với đảm bảo an ninh quốc phòng luôn có sự gắn bó mật thiết, không tách rời nhau.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Văn kiện chỉ rõ phát triển bền vững kinh tế biển phải luôn gắn liền chặt chẽ với đảm bảo quốc phòng, an ninh, giữ vững độc lập, chủ quyền và toàn vẹn lãnh thổ.",
+            "explanation": "Đúng. Văn kiện chỉ rõ phát triển bền vững kinh tế biển phải luôn gắn liền chặt chẽ với đảm bảo quốc phòng, an ninh, giữ vững độc lập, chủ quyền và toàn vẹn lãnh thổ.",
+            "citation_quote": "phát triển bền vững kinh tế biển gắn liền với đảm bảo quốc phòng, an ninh, giữ vững độc lập, chủ quyền và toàn vẹn lãnh thổ"
+          }
+        ],
+        "explain": "Đoạn trích Nghị quyết số 36-NQ/TW (ngày 22-10-2018) khẳng định quan điểm chiến lược của Đảng Cộng sản Việt Nam: biển là bộ phận cấu thành chủ quyền thiêng liêng, không gian sinh tồn gắn bó mật thiết với sự nghiệp xây dựng và bảo vệ Tổ quốc; phát triển bền vững kinh tế biển luôn gắn chặt với đảm bảo quốc phòng - an ninh và là quyền, nghĩa vụ của toàn hệ thống chính trị cùng mọi người dân Việt Nam.",
+        "explanation_general": "Đoạn trích Nghị quyết số 36-NQ/TW (ngày 22-10-2018) khẳng định quan điểm chiến lược của Đảng Cộng sản Việt Nam: biển là bộ phận cấu thành chủ quyền thiêng liêng, không gian sinh tồn gắn bó mật thiết với sự nghiệp xây dựng và bảo vệ Tổ quốc; phát triển bền vững kinh tế biển luôn gắn chặt với đảm bảo quốc phòng - an ninh và là quyền, nghĩa vụ của toàn hệ thống chính trị cùng mọi người dân Việt Nam.",
+        "visual_summary_md": "**Quan điểm Nghị quyết số 36-NQ/TW (22-10-2018) về Chiến lược biển Việt Nam:**\n- **Vị thế của biển:** Chủ quyền thiêng liêng + Không gian sinh tồn + Cửa ngõ giao lưu quốc tế\n- **Phương châm chiến lược:** Mạnh về biển, giàu từ biển -> **Kinh tế biển bền vững gắn chặt với Quốc phòng - An ninh & Đối ngoại**\n- **Chủ thể thực hiện:** Cả hệ thống chính trị + Mọi tổ chức, doanh nghiệp và người dân Việt Nam",
+        "evidence_citations": [
+          {
+            "source_type": "legal_statute",
+            "source_name": "Nghị quyết số 36-NQ/TW ngày 22-10-2018 về Chiến lược phát triển bền vững kinh tế biển Việt Nam đến năm 2030, tầm nhìn đến năm 2045",
+            "verbatim_quote": "Biển là bộ phận cấu thành chủ quyền thiêng liêng của Tổ quốc, là không gian sinh tồn, cửa ngõ giao lưu quốc tế, gắn bó mật thiết với sự nghiệp xây dựng và bảo vệ Tổ quốc... Phát triển bền vững kinh tế biển Việt Nam là trách nhiệm của cả hệ thống chính trị, là quyền và nghĩa vụ của mọi tổ chức, doanh nghiệp và người dân Việt Nam",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "96ca7109ce83f6222e20eaaf1d8fca8b7e087a97d9954c17c237c6964707b558",
+        "isVerifiedFromKhoTaiLieu": true
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0034",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 34,
+        "topic": "BÀI 12: VỊ TRÍ VÀ TẦM QUAN TRỌNG CỦA BIỂN ĐÔNG",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\nBiển Đông là mạch đường thiết yếu vận chuyển dầu và các nguồn tài nguyên thương mại từ Trung Cận Đông và Đông Nam Á tới Nhật Bản, Hàn Quốc và Trung Quốc. Hơn 90% lượng vận tải thương mại của thế giới thực hiện bằng đường biển và 45% trong số đó phải đi qua vùng biển Đông. Nhiều nước và vùng lãnh thổ ở khu vực Đông Á có nền kinh tế phụ thuộc sống còn vào con đường biển này như: Nhật Bản, Hàn Quốc, Đài Loan, Xingapo và Trung Quốc. Hàng năm, có khoảng 70% khối lượng dầu mỏ nhập khẩu được vận chuyển bằng đường biển qua biển Đông. Trung Quốc có 29/39 tuyến đường hàng hải và khoảng 60% lượng hàng hóa xuất nhập khẩu, 70% lượng dầu mỏ nhập khẩu được vận chuyển bằng đường biển qua biển Đông. Ven Biển Đông có hơn 500 cảng biển, trong đó có 2 cảng vào loại lớn và hiện đại nhất thế giới là cảng Xin – ga – po và Hồng Công. Thương mại và công nghiệp ngày càng gia tăng ở khu vực.",
+        "passage": "Đọc đoạn tư liệu sau đây:\nBiển Đông là mạch đường thiết yếu vận chuyển dầu và các nguồn tài nguyên thương mại từ Trung Cận Đông và Đông Nam Á tới Nhật Bản, Hàn Quốc và Trung Quốc. Hơn 90% lượng vận tải thương mại của thế giới thực hiện bằng đường biển và 45% trong số đó phải đi qua vùng biển Đông. Nhiều nước và vùng lãnh thổ ở khu vực Đông Á có nền kinh tế phụ thuộc sống còn vào con đường biển này như: Nhật Bản, Hàn Quốc, Đài Loan, Xingapo và Trung Quốc. Hàng năm, có khoảng 70% khối lượng dầu mỏ nhập khẩu được vận chuyển bằng đường biển qua biển Đông. Trung Quốc có 29/39 tuyến đường hàng hải và khoảng 60% lượng hàng hóa xuất nhập khẩu, 70% lượng dầu mỏ nhập khẩu được vận chuyển bằng đường biển qua biển Đông. Ven Biển Đông có hơn 500 cảng biển, trong đó có 2 cảng vào loại lớn và hiện đại nhất thế giới là cảng Xin – ga – po và Hồng Công. Thương mại và công nghiệp ngày càng gia tăng ở khu vực.",
+        "source": "Tư liệu đề thi — Bài 12: Vị trí và tầm quan trọng của Biển Đông (Lịch sử 11)",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Những dẫn chứng được đưa ra trong đoạn tư liệu cho thấy Biển Đông là tuyến đường giao thông biển huyết mạch của khu vực châu Á – Thái Bình Dương.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Các dẫn chứng về lưu lượng vận tải thương mại (45% đường biển thế giới), vận chuyển dầu mỏ từ Trung Cận Đông sang Đông Á và hệ thống hơn 500 cảng biển khẳng định Biển Đông là tuyến giao thông biển huyết mạch của khu vực châu Á – Thái Bình Dương.",
+            "explanation": "Đúng. Các dẫn chứng về lưu lượng vận tải thương mại (45% đường biển thế giới), vận chuyển dầu mỏ từ Trung Cận Đông sang Đông Á và hệ thống hơn 500 cảng biển khẳng định Biển Đông là tuyến giao thông biển huyết mạch của khu vực châu Á – Thái Bình Dương.",
+            "citation_quote": "Biển Đông là mạch đường thiết yếu vận chuyển dầu và các nguồn tài nguyên thương mại từ Trung Cận Đông và Đông Nam Á tới Nhật Bản, Hàn Quốc và Trung Quốc. Hơn 90% lượng vận tải thương mại của thế giới thực hiện bằng đường biển và 45% trong số đó phải đi qua vùng biển Đông."
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Nhiều quốc gia và vùng lãnh thổ thuộc khu vực Đông Bắc Á và Đông Nam Á có nền kinh tế phụ thuộc trực tiếp vào Biển Đông.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Tư liệu chỉ rõ nhiều nước và vùng lãnh thổ ở Đông Bắc Á (Nhật Bản, Hàn Quốc, Đài Loan, Trung Quốc) và Đông Nam Á (Xin-ga-po) có nền kinh tế phụ thuộc sống còn vào tuyến đường hàng hải qua Biển Đông.",
+            "explanation": "Đúng. Tư liệu chỉ rõ nhiều nước và vùng lãnh thổ ở Đông Bắc Á (Nhật Bản, Hàn Quốc, Đài Loan, Trung Quốc) và Đông Nam Á (Xin-ga-po) có nền kinh tế phụ thuộc sống còn vào tuyến đường hàng hải qua Biển Đông.",
+            "citation_quote": "Nhiều nước và vùng lãnh thổ ở khu vực Đông Á có nền kinh tế phụ thuộc sống còn vào con đường biển này như: Nhật Bản, Hàn Quốc, Đài Loan, Xingapo và Trung Quốc."
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Tất cả các tuyến đường hàng hải của Trung Quốc để xuất nhập khẩu hàng hóa, đặc biệt là dầu mỏ đều phải đi qua Biển Đông.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở từ khóa tuyệt đối 'Tất cả ... đều phải đi qua Biển Đông'. Tư liệu nêu rõ Trung Quốc có 29/39 tuyến đường hàng hải, khoảng 60% lượng hàng hóa xuất nhập khẩu và 70% lượng dầu mỏ nhập khẩu đi qua Biển Đông (tức vẫn còn 10/39 tuyến và 30%–40% lượng hàng hóa, dầu mỏ đi theo các tuyến khác).",
+            "explanation": "Sai ở từ khóa tuyệt đối 'Tất cả ... đều phải đi qua Biển Đông'. Tư liệu nêu rõ Trung Quốc có 29/39 tuyến đường hàng hải, khoảng 60% lượng hàng hóa xuất nhập khẩu và 70% lượng dầu mỏ nhập khẩu đi qua Biển Đông (tức vẫn còn 10/39 tuyến và 30%–40% lượng hàng hóa, dầu mỏ đi theo các tuyến khác).",
+            "citation_quote": "Trung Quốc có 29/39 tuyến đường hàng hải và khoảng 60% lượng hàng hóa xuất nhập khẩu, 70% lượng dầu mỏ nhập khẩu được vận chuyển bằng đường biển qua biển Đông."
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Xin – ga – po và Hồng Công là hai cảng biển lớn và hiện đại nhất ở khu vực ven Biển Đông.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Tư liệu khẳng định trong hơn 500 cảng biển ven Biển Đông, Xin-ga-po và Hồng Công là hai cảng biển thuộc loại lớn và hiện đại nhất thế giới (do đó cũng lớn và hiện đại nhất khu vực ven Biển Đông).",
+            "explanation": "Đúng. Tư liệu khẳng định trong hơn 500 cảng biển ven Biển Đông, Xin-ga-po và Hồng Công là hai cảng biển thuộc loại lớn và hiện đại nhất thế giới (do đó cũng lớn và hiện đại nhất khu vực ven Biển Đông).",
+            "citation_quote": "Ven Biển Đông có hơn 500 cảng biển, trong đó có 2 cảng vào loại lớn và hiện đại nhất thế giới là cảng Xin – ga – po và Hồng Công."
+          }
+        ],
+        "explain": "Đoạn tư liệu chứng minh tầm quan trọng chiến lược của Biển Đông đối với giao thông hàng hải và thương mại quốc tế: chiếm 45% khối lượng vận tải thương mại đường biển thế giới, vận chuyển khoảng 70% lượng dầu mỏ nhập khẩu đến Đông Á, quy tụ hơn 500 cảng biển (nổi bật là Xin-ga-po và Hồng Kông) và gắn bó sống còn với nền kinh tế nhiều quốc gia Đông Bắc Á, Đông Nam Á.",
+        "explanation_general": "Đoạn tư liệu chứng minh tầm quan trọng chiến lược của Biển Đông đối với giao thông hàng hải và thương mại quốc tế: chiếm 45% khối lượng vận tải thương mại đường biển thế giới, vận chuyển khoảng 70% lượng dầu mỏ nhập khẩu đến Đông Á, quy tụ hơn 500 cảng biển (nổi bật là Xin-ga-po và Hồng Kông) và gắn bó sống còn với nền kinh tế nhiều quốc gia Đông Bắc Á, Đông Nam Á.",
+        "visual_summary_md": "**Tầm quan trọng hàng hải & thương mại của Biển Đông:**\n- **Thương mại toàn cầu:** 45% vận tải thương mại đường biển thế giới đi qua Biển Đông\n- **Phụ thuộc kinh tế Đông Á:** Nhật Bản, Hàn Quốc, Đài Loan, Xin-ga-po, Trung Quốc (29/39 tuyến hàng hải, 60% hàng XNK, 70% dầu mỏ nhập khẩu)\n- **Hệ thống cảng biển:** Hơn 500 cảng -> Hai cảng lớn và hiện đại bậc nhất thế giới: **Xin-ga-po & Hồng Kông**",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề thi — Bài 12: Vị trí và tầm quan trọng của Biển Đông (Lịch sử 11)",
+            "verbatim_quote": "Trung Quốc có 29/39 tuyến đường hàng hải và khoảng 60% lượng hàng hóa xuất nhập khẩu, 70% lượng dầu mỏ nhập khẩu được vận chuyển bằng đường biển qua biển Đông. Ven Biển Đông có hơn 500 cảng biển, trong đó có 2 cảng vào loại lớn và hiện đại nhất thế giới là cảng Xin – ga – po và Hồng Công.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 (3 bộ SGK GDPT 2018) — Bài 12",
+            "verbatim_quote": "Ven Biển Đông có trên 530 cảng biển, nổi bật là hai cảng trung chuyển quốc tế hàng đầu Xin-ga-po và Hồng Kông; khoảng 45% khối lượng hàng hóa thương mại đường biển thế giới đi qua Biển Đông.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "ca6d42134230dbace87bab99aa739428d9d203baad74489340c73638c57e3caa",
+        "isVerifiedFromKhoTaiLieu": true
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0039",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 39,
+        "topic": "BÀI 12: VỊ TRÍ VÀ TẦM QUAN TRỌNG CỦA BIỂN ĐÔNG",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\nBiển Đông là tuyến đường giao thông biển huyết mạch kết nối Thái Bình Dương với Ấn Độ Dương, châu Âu với châu Á. Khu vực này có nhiều eo biển đặc biệt quan trọng đối với thương mại toàn cầu, như eo Đài Loan, Ba – si, Ga – xpa, Ca – li – man – tan và đặc biệt là Ma – lắc – ca – “hành lang” hàng hải chính, kết nối nhiều nước, trong đó có 3 nước đông dân của thế giới là Ấn Độ, In – đô – nê – xi – a và Trung Quốc. Mỗi ngày có khoảng từ 150 – 200 tàu các loại qua lại Biển Đông, trong đó có khoảng 50% là tàu có trọng tải trên 5000 tấn, hơn 10% là tàu có trọng tải từ 30 000 tấn trở lên. Lượng dầu lửa và khí hóa lỏng được vận chuyển qua vùng biển này lớn gấp 15 lần lượng chuyên chở qua kênh đào Pa – na – ma.",
+        "passage": "Đọc đoạn tư liệu sau đây:\nBiển Đông là tuyến đường giao thông biển huyết mạch kết nối Thái Bình Dương với Ấn Độ Dương, châu Âu với châu Á. Khu vực này có nhiều eo biển đặc biệt quan trọng đối với thương mại toàn cầu, như eo Đài Loan, Ba – si, Ga – xpa, Ca – li – man – tan và đặc biệt là Ma – lắc – ca – “hành lang” hàng hải chính, kết nối nhiều nước, trong đó có 3 nước đông dân của thế giới là Ấn Độ, In – đô – nê – xi – a và Trung Quốc. Mỗi ngày có khoảng từ 150 – 200 tàu các loại qua lại Biển Đông, trong đó có khoảng 50% là tàu có trọng tải trên 5000 tấn, hơn 10% là tàu có trọng tải từ 30 000 tấn trở lên. Lượng dầu lửa và khí hóa lỏng được vận chuyển qua vùng biển này lớn gấp 15 lần lượng chuyên chở qua kênh đào Pa – na – ma.",
+        "source": "Tư liệu đề thi — Bài 12: Vị trí và tầm quan trọng của Biển Đông (Lịch sử 11)",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Những thông tin đoạn tư liệu cung cấp cho thấy Biển Đông là địa bàn chiến lược quan trọng về kinh tế ở khu vực châu Á – Thái Bình Dương.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Những dẫn chứng về hành lang hàng hải quốc tế, các eo biển thương mại toàn cầu, mật độ tàu trọng tải lớn và khối lượng dầu khí vận chuyển qua Biển Đông khẳng định đây là địa bàn chiến lược quan trọng về kinh tế ở khu vực châu Á – Thái Bình Dương.",
+            "explanation": "Đúng. Những dẫn chứng về hành lang hàng hải quốc tế, các eo biển thương mại toàn cầu, mật độ tàu trọng tải lớn và khối lượng dầu khí vận chuyển qua Biển Đông khẳng định đây là địa bàn chiến lược quan trọng về kinh tế ở khu vực châu Á – Thái Bình Dương.",
+            "citation_quote": "Biển Đông là tuyến đường giao thông biển huyết mạch kết nối Thái Bình Dương với Ấn Độ Dương, châu Âu với châu Á. Khu vực này có nhiều eo biển đặc biệt quan trọng đối với thương mại toàn cầu"
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Biển Đông là tuyến đường biển duy nhất nối liền Thái Bình Dương với Ấn Độ Dương, châu Âu với châu Á.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở từ khóa tuyệt đối 'duy nhất'. Biển Đông là tuyến đường biển huyết mạch, ngắn nhất và thuận lợi nhất chứ không phải tuyến đường duy nhất nối Thái Bình Dương với Ấn Độ Dương (tàu biển vẫn có thể đi vòng qua các eo biển khác ở phía nam In-đô-nê-xi-a hoặc vòng qua châu Úc).",
+            "explanation": "Sai ở từ khóa tuyệt đối 'duy nhất'. Biển Đông là tuyến đường biển huyết mạch, ngắn nhất và thuận lợi nhất chứ không phải tuyến đường duy nhất nối Thái Bình Dương với Ấn Độ Dương (tàu biển vẫn có thể đi vòng qua các eo biển khác ở phía nam In-đô-nê-xi-a hoặc vòng qua châu Úc).",
+            "citation_quote": "Biển Đông là tuyến đường giao thông biển huyết mạch kết nối Thái Bình Dương với Ấn Độ Dương, châu Âu với châu Á."
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Khu vực Biển Đông có rất nhiều eo biển quan trọng, trong đó quan trọng nhất là eo biển Ma – lắc – ca.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Đoạn tư liệu nhấn mạnh trong số nhiều eo biển quan trọng của khu vực, eo biển Ma-lắc-ca đặc biệt quan trọng, đóng vai trò là 'hành lang' hàng hải chính kết nối nhiều quốc gia lớn.",
+            "explanation": "Đúng. Đoạn tư liệu nhấn mạnh trong số nhiều eo biển quan trọng của khu vực, eo biển Ma-lắc-ca đặc biệt quan trọng, đóng vai trò là 'hành lang' hàng hải chính kết nối nhiều quốc gia lớn.",
+            "citation_quote": "như eo Đài Loan, Ba – si, Ga – xpa, Ca – li – man – tan và đặc biệt là Ma – lắc – ca – “hành lang” hàng hải chính, kết nối nhiều nước"
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Mỗi ngày có khoảng 150 – 200 tàu với các trọng tải khác nhau qua lại Biển Đông, , trong đó tài chở dầu và khí hóa lỏng đều có trọng tải từ 30 000 tấn trở lên.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở cụm từ tuyệt đối 'đều có trọng tải từ 30 000 tấn trở lên'. Tư liệu chỉ nêu trong tổng số 150 – 200 tàu các loại qua lại mỗi ngày có 'hơn 10% là tàu có trọng tải từ 30 000 tấn trở lên', hoàn toàn không nói tất cả tàu chở dầu và khí hóa lỏng đều có trọng tải từ 30 000 tấn trở lên.",
+            "explanation": "Sai ở cụm từ tuyệt đối 'đều có trọng tải từ 30 000 tấn trở lên'. Tư liệu chỉ nêu trong tổng số 150 – 200 tàu các loại qua lại mỗi ngày có 'hơn 10% là tàu có trọng tải từ 30 000 tấn trở lên', hoàn toàn không nói tất cả tàu chở dầu và khí hóa lỏng đều có trọng tải từ 30 000 tấn trở lên.",
+            "citation_quote": "Mỗi ngày có khoảng từ 150 – 200 tàu các loại qua lại Biển Đông, trong đó có khoảng 50% là tàu có trọng tải trên 5000 tấn, hơn 10% là tàu có trọng tải từ 30 000 tấn trở lên."
+          }
+        ],
+        "explain": "Đoạn tư liệu làm rõ vai trò giao thương hàng hải quốc tế của Biển Đông trong việc kết nối Thái Bình Dương với Ấn Độ Dương, châu Âu với châu Á. Khu vực này sở hữu nhiều eo biển chiến lược — quan trọng bậc nhất là eo biển Ma-lắc-ca, với mật độ 150 – 200 tàu thuyền qua lại mỗi ngày và lượng dầu lửa, khí hóa lỏng vận chuyển gấp 15 lần kênh đào Pa-na-ma.",
+        "explanation_general": "Đoạn tư liệu làm rõ vai trò giao thương hàng hải quốc tế của Biển Đông trong việc kết nối Thái Bình Dương với Ấn Độ Dương, châu Âu với châu Á. Khu vực này sở hữu nhiều eo biển chiến lược — quan trọng bậc nhất là eo biển Ma-lắc-ca, với mật độ 150 – 200 tàu thuyền qua lại mỗi ngày và lượng dầu lửa, khí hóa lỏng vận chuyển gấp 15 lần kênh đào Pa-na-ma.",
+        "visual_summary_md": "**Vị trí huyết mạch hàng hải của Biển Đông:**\n- **Kết nối liên đại dương:** Thái Bình Dương <-> Ấn Độ Dương (Châu Âu <-> Châu Á)\n- **Các eo biển chiến lược:** Đài Loan, Ba-si, Ga-xpa, Ca-li-man-tan và quan trọng nhất là **eo biển Ma-lắc-ca**\n- **Lưu lượng vận tải:** 150 – 200 tàu/ngày (50% trên 5.000 tấn, hơn 10% từ 30.000 tấn trở lên); dầu lửa & khí hóa lỏng gấp **15 lần** kênh đào Pa-na-ma",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề thi — Bài 12: Vị trí và tầm quan trọng của Biển Đông (Lịch sử 11)",
+            "verbatim_quote": "Khu vực này có nhiều eo biển đặc biệt quan trọng đối với thương mại toàn cầu, như eo Đài Loan, Ba – si, Ga – xpa, Ca – li – man – tan và đặc biệt là Ma – lắc – ca – “hành lang” hàng hải chính... Mỗi ngày có khoảng từ 150 – 200 tàu các loại qua lại Biển Đông, trong đó có khoảng 50% là tàu có trọng tải trên 5000 tấn, hơn 10% là tàu có trọng tải từ 30 000 tấn trở lên.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 (3 bộ SGK GDPT 2018) — Bài 12",
+            "verbatim_quote": "Biển Đông là biển nửa kín rộng khoảng 3,5 triệu km2 thuộc Thái Bình Dương, nằm trên tuyến giao thông đường biển huyết mạch nhộn nhịp thứ hai thế giới nối Thái Bình Dương với Ấn Độ Dương (đặc biệt qua eo biển Ma-lắc-ca).",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "158420a60aee2f856810365f8772f4fb0cee9423f2bd3ff782c5e375aa09aef9",
+        "isVerifiedFromKhoTaiLieu": true
+      },
+      {
+        "question_id": "ex_db2f3a9494_q0038",
+        "exam_id": "ex_db2f3a9494",
+        "seq_no": 38,
+        "topic": "BÀI 12: VỊ TRÍ VÀ TẦM QUAN TRỌNG CỦA BIỂN ĐÔNG",
+        "difficulty": "thong_hieu",
+        "shared_context": "",
+        "stem": "Đọc đoạn tư liệu sau đây:\nVùng biển xung quanh các quần đảo Hoàng Sa và quần đảo Trường Sa tạo thành ngư trường khổng lồ cho đánh bắt hải sản xa bờ. Tại các đảo có thể phát triển ngành đóng tàu, ngư nghiệp và nuôi trồng thủy sản, du lịch, thể thao, nghỉ dưỡng. Trên các đảo có thể xây dựng các trung tâm bảo tồn sinh vật biển, nghiên cứu sự đa dạng sinh học khu vực Biển Đông. Tuy nhiên, do quần đảo Hoàng Sa và Trường Sa cách xa bờ, khí hậu khắc nghiệt, thiếu nước ngọt, bão tố quanh năm, dân cư còn khá thưa thớt nên khó khăn cho xây dựng các cơ sở kinh tế.",
+        "passage": "Đọc đoạn tư liệu sau đây:\nVùng biển xung quanh các quần đảo Hoàng Sa và quần đảo Trường Sa tạo thành ngư trường khổng lồ cho đánh bắt hải sản xa bờ. Tại các đảo có thể phát triển ngành đóng tàu, ngư nghiệp và nuôi trồng thủy sản, du lịch, thể thao, nghỉ dưỡng. Trên các đảo có thể xây dựng các trung tâm bảo tồn sinh vật biển, nghiên cứu sự đa dạng sinh học khu vực Biển Đông. Tuy nhiên, do quần đảo Hoàng Sa và Trường Sa cách xa bờ, khí hậu khắc nghiệt, thiếu nước ngọt, bão tố quanh năm, dân cư còn khá thưa thớt nên khó khăn cho xây dựng các cơ sở kinh tế.",
+        "source": "Tư liệu đề thi — Bài 12: Vị trí và tầm quan trọng của Biển Đông (Lịch sử 11)",
+        "images": [],
+        "statements": [
+          {
+            "letter": "a",
+            "key": "a",
+            "text": "Đoạn tư liệu chỉ cung cấp thông tin về tiềm năng và những thuận lợi trong quá trình phát triển kinh tế ở quần đảo Hoàng Sa và Trường Sa.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở từ khóa tuyệt đối 'chỉ cung cấp thông tin về tiềm năng và những thuận lợi'. Ở câu cuối, đoạn tư liệu còn chỉ rõ những khó khăn lớn trong xây dựng cơ sở kinh tế tại Hoàng Sa và Trường Sa (xa bờ, khí hậu khắc nghiệt, thiếu nước ngọt, bão tố, dân cư thưa thớt).",
+            "explanation": "Sai ở từ khóa tuyệt đối 'chỉ cung cấp thông tin về tiềm năng và những thuận lợi'. Ở câu cuối, đoạn tư liệu còn chỉ rõ những khó khăn lớn trong xây dựng cơ sở kinh tế tại Hoàng Sa và Trường Sa (xa bờ, khí hậu khắc nghiệt, thiếu nước ngọt, bão tố, dân cư thưa thớt).",
+            "citation_quote": "Tuy nhiên, do quần đảo Hoàng Sa và Trường Sa cách xa bờ, khí hậu khắc nghiệt, thiếu nước ngọt, bão tố quanh năm, dân cư còn khá thưa thớt nên khó khăn cho xây dựng các cơ sở kinh tế."
+          },
+          {
+            "letter": "b",
+            "key": "b",
+            "text": "Các ngư trường đánh bắt hải sản xa bờ của nước ta ở Biển Đông chỉ được hình thành ở hai quần đảo Hoàng Sa và Trường Sa.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở từ khóa tuyệt đối 'chỉ được hình thành ở hai quần đảo Hoàng Sa và Trường Sa'. Ngoài ngư trường Hoàng Sa – Trường Sa, vùng biển Việt Nam ở Biển Đông còn có nhiều ngư trường trọng điểm khác (như Hải Phòng – Quảng Ninh, Ninh Thuận – Bình Thuận – Bà Rịa - Vũng Tàu, Cà Mau – Kiên Giang).",
+            "explanation": "Sai ở từ khóa tuyệt đối 'chỉ được hình thành ở hai quần đảo Hoàng Sa và Trường Sa'. Ngoài ngư trường Hoàng Sa – Trường Sa, vùng biển Việt Nam ở Biển Đông còn có nhiều ngư trường trọng điểm khác (như Hải Phòng – Quảng Ninh, Ninh Thuận – Bình Thuận – Bà Rịa - Vũng Tàu, Cà Mau – Kiên Giang).",
+            "citation_quote": "Vùng biển xung quanh các quần đảo Hoàng Sa và quần đảo Trường Sa tạo thành ngư trường khổng lồ cho đánh bắt hải sản xa bờ."
+          },
+          {
+            "letter": "c",
+            "key": "c",
+            "text": "Ngành đóng tàu và du lịch là một trong những thế mạnh có thể khai thác và phát triển ở hai quần đảo Hoàng Sa và Trường Sa.",
+            "isTrue": true,
+            "is_true": true,
+            "explain": "Đúng. Tư liệu nêu rõ tại các đảo thuộc quần đảo Hoàng Sa và Trường Sa có thể phát triển ngành đóng tàu, ngư nghiệp, nuôi trồng thủy sản, du lịch, thể thao và nghỉ dưỡng.",
+            "explanation": "Đúng. Tư liệu nêu rõ tại các đảo thuộc quần đảo Hoàng Sa và Trường Sa có thể phát triển ngành đóng tàu, ngư nghiệp, nuôi trồng thủy sản, du lịch, thể thao và nghỉ dưỡng.",
+            "citation_quote": "Tại các đảo có thể phát triển ngành đóng tàu, ngư nghiệp và nuôi trồng thủy sản, du lịch, thể thao, nghỉ dưỡng."
+          },
+          {
+            "letter": "d",
+            "key": "d",
+            "text": "Trở ngại duy nhất cho sự phát triển của Hoàng Sa và Trường Sa hiện nay là dân cư còn quá thưa thớt.",
+            "isTrue": false,
+            "is_true": false,
+            "explain": "Sai ở từ khóa tuyệt đối 'Trở ngại duy nhất'. Theo tư liệu, ngoài việc dân cư còn thưa thớt, hai quần đảo còn gặp nhiều trở ngại tự nhiên gay gắt như cách xa bờ, khí hậu khắc nghiệt, thiếu nước ngọt và bão tố quanh năm.",
+            "explanation": "Sai ở từ khóa tuyệt đối 'Trở ngại duy nhất'. Theo tư liệu, ngoài việc dân cư còn thưa thớt, hai quần đảo còn gặp nhiều trở ngại tự nhiên gay gắt như cách xa bờ, khí hậu khắc nghiệt, thiếu nước ngọt và bão tố quanh năm.",
+            "citation_quote": "do quần đảo Hoàng Sa và Trường Sa cách xa bờ, khí hậu khắc nghiệt, thiếu nước ngọt, bão tố quanh năm, dân cư còn khá thưa thớt nên khó khăn cho xây dựng các cơ sở kinh tế."
+          }
+        ],
+        "explain": "Đoạn tư liệu phân tích cả hai mặt tiềm năng thuận lợi và khó khăn trở ngại đối với phát triển kinh tế tại hai quần đảo Hoàng Sa và Trường Sa: thuận lợi để đánh bắt hải sản xa bờ, đóng tàu, nuôi trồng thủy sản, du lịch nghỉ dưỡng và bảo tồn sinh vật biển; song gặp nhiều trở ngại do cách xa đất liền, khí hậu khắc nghiệt, bão tố, thiếu nước ngọt và dân cư thưa thớt.",
+        "explanation_general": "Đoạn tư liệu phân tích cả hai mặt tiềm năng thuận lợi và khó khăn trở ngại đối với phát triển kinh tế tại hai quần đảo Hoàng Sa và Trường Sa: thuận lợi để đánh bắt hải sản xa bờ, đóng tàu, nuôi trồng thủy sản, du lịch nghỉ dưỡng và bảo tồn sinh vật biển; song gặp nhiều trở ngại do cách xa đất liền, khí hậu khắc nghiệt, bão tố, thiếu nước ngọt và dân cư thưa thớt.",
+        "visual_summary_md": "| Khía cạnh | Nội dung tại quần đảo Hoàng Sa & Trường Sa |\n|---|---|\n| **Tiềm năng & Thế mạnh** | Ngư trường đánh bắt hải sản xa bờ; đóng tàu, nuôi trồng thủy sản; du lịch, thể thao, nghỉ dưỡng; trung tâm bảo tồn & nghiên cứu đa dạng sinh học |\n| **Khó khăn & Trở ngại** | Khoảng cách xa bờ; khí hậu khắc nghiệt, bão tố quanh năm; thiếu nước ngọt; dân cư còn thưa thớt |",
+        "evidence_citations": [
+          {
+            "source_type": "exam_passage",
+            "source_name": "Tư liệu đề thi — Bài 12: Vị trí và tầm quan trọng của Biển Đông (Lịch sử 11)",
+            "verbatim_quote": "Tại các đảo có thể phát triển ngành đóng tàu, ngư nghiệp và nuôi trồng thủy sản, du lịch, thể thao, nghỉ dưỡng... Tuy nhiên, do quần đảo Hoàng Sa và Trường Sa cách xa bờ, khí hậu khắc nghiệt, thiếu nước ngọt, bão tố quanh năm, dân cư còn khá thưa thớt nên khó khăn cho xây dựng các cơ sở kinh tế.",
+            "confidence": 0.98
+          },
+          {
+            "source_type": "local_reference",
+            "source_name": "Tổng hợp chuẩn kiến thức Lịch sử 11 (3 bộ SGK GDPT 2018) — Bài 12",
+            "verbatim_quote": "Quần đảo Hoàng Sa và Quần đảo Trường Sa giữ vị trí trung tâm Biển Đông, thuận lợi phát triển kinh tế biển toàn diện (đánh bắt và nuôi trồng thủy sản, dịch vụ hàng hải, du lịch biển đảo) gắn với bảo vệ chủ quyền.",
+            "confidence": 0.98
+          }
+        ],
+        "canonical_sig": "c1a2312f98db626b19e2373778cd0ea30719c129ac4e93037d2e745925da194d",
+        "isVerifiedFromKhoTaiLieu": true
+      }
+    ],
+    "part3": []
   }
 ];

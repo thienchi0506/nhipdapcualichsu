@@ -336,7 +336,7 @@
         var id = (ex && ex.id) ? String(ex.id) : '';
         var p1 = Array.isArray(ex && ex.part1) ? ex.part1.length : 0;
         var p2 = Array.isArray(ex && ex.part2) ? ex.part2.length : 0;
-        return !id.startsWith('de-11-bai-') && p1 >= 25 && p2 >= 4;
+        return !id.startsWith('de-11-bai-') && p1 >= 24 && p2 >= 4;
       });
       return valid.length;
     } catch (_err) {
@@ -484,6 +484,13 @@
   function formatExamCodeLabel(examId) {
     if (!examId) return 'KHẢO THÍ';
     var id = String(examId);
+    var mThpt = id.match(/^de-cs-thpt-(\d+)/);
+    if (mThpt) return 'K12 · THPT ' + mThpt[1];
+    var mCsGrade = id.match(/^de-cs-(10|11|12)-(\d+)/);
+    if (mCsGrade) return 'K' + mCsGrade[1] + ' · ĐỀ ' + mCsGrade[2];
+    if (id.indexOf('kho-de-') === 0) {
+      return 'K' + inferGradeFromExamId(id) + ' · KHO ĐỀ';
+    }
     var m10cd = id.match(/^de-10-chu-de-(\d+)/);
     if (m10cd) return 'K10 · CĐ ' + m10cd[1];
     if (id.indexOf('de-10-tong-on') === 0) return 'K10 · TỔNG ÔN';
@@ -497,8 +504,20 @@
 
   function inferGradeFromExamId(examId) {
     var id = String(examId || '');
-    if (id.indexOf('de-10-') === 0 || id.indexOf('de-th-10-') === 0) return '10';
-    if (id.indexOf('de-11-') === 0 || id.indexOf('de-th-11-') === 0) return '11';
+    try {
+      var exams = (typeof EXAMS_DATA !== 'undefined' && Array.isArray(EXAMS_DATA))
+        ? EXAMS_DATA
+        : (Array.isArray(global.EXAMS_DATA) ? global.EXAMS_DATA : null);
+      if (exams) {
+        for (var i = 0; i < exams.length; i++) {
+          if (exams[i] && exams[i].id === id && typeof exams[i].grade === 'number') {
+            return String(exams[i].grade);
+          }
+        }
+      }
+    } catch (_e) {}
+    if (id.indexOf('de-10-') === 0 || id.indexOf('de-th-10-') === 0 || id.indexOf('de-cs-10-') === 0) return '10';
+    if (id.indexOf('de-11-') === 0 || id.indexOf('de-th-11-') === 0 || id.indexOf('de-cs-11-') === 0) return '11';
     return '12';
   }
 

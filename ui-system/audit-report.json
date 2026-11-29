@@ -7,8 +7,8 @@
     "lead_id": "LEAD-05",
     "task_range": "T1030-T1050"
   },
-  "generated_at": "2026-11-28T22:09:53+07:00",
-  "elapsed_ms": 4625.0,
+  "generated_at": "2026-11-29T05:43:36+07:00",
+  "elapsed_ms": 1094.0,
   "root_dir": "C:/Users/THIEN CHI/Documents/GitHub/nhipdapcualichsu",
   "strict_mode": false,
   "overall_status": "PASS",
@@ -17,14 +17,14 @@
     "html_pages_found": 7,
     "html_pages_passed": 7,
     "html_pages_failed": 0,
-    "local_assets_checked": 160,
+    "local_assets_checked": 166,
     "local_assets_missing_404": 0,
     "external_assets_skipped": 33,
     "pages_with_color_scheme_meta": 7,
     "pages_with_enterprise_core_css": 7,
     "pages_with_enterprise_core_js": 7,
-    "css_files_checked": 42,
-    "css_files_passed": 42,
+    "css_files_checked": 44,
+    "css_files_passed": 44,
     "css_files_failed": 0,
     "css_unbalanced_brace_files": 0,
     "css_transition_all_violations": 0,
@@ -36,7 +36,7 @@
       "status": "PASS",
       "pages_found": 7,
       "pages_expected": 7,
-      "local_assets_checked": 160,
+      "local_assets_checked": 166,
       "missing_404_count": 0
     },
     "check_2_css_braces_and_zero_transition_all": {
@@ -46,7 +46,7 @@
         "ui-pages"
       ],
       "missing_directories": [],
-      "css_files_checked": 42,
+      "css_files_checked": 44,
       "unbalanced_brace_files": 0,
       "transition_all_violations": 0
     },
@@ -129,10 +129,10 @@
       "page": "trang-chinh.html",
       "exists": true,
       "status": "PASS",
-      "line_count": 15859,
-      "local_links_checked": 18,
-      "local_scripts_checked": 19,
-      "local_assets_total": 37,
+      "line_count": 15872,
+      "local_links_checked": 19,
+      "local_scripts_checked": 20,
+      "local_assets_total": 39,
       "external_assets_skipped": 9,
       "missing_assets_404": [],
       "meta_color_scheme": {
@@ -146,14 +146,14 @@
         "href": "ui-system/enterprise-core.css",
         "resolved_exists": true,
         "canonical_target": "ui-system/enterprise-core.css",
-        "line": 5816
+        "line": 5819
       },
       "enterprise_core_js": {
         "linked": true,
         "src": "ui-system/enterprise-core.js",
         "resolved_exists": true,
         "canonical_target": "ui-system/enterprise-core.js",
-        "line": 5825
+        "line": 5828
       },
       "errors": [],
       "warnings": []
@@ -162,10 +162,10 @@
       "page": "tang-thu-cac.html",
       "exists": true,
       "status": "PASS",
-      "line_count": 4014,
-      "local_links_checked": 8,
-      "local_scripts_checked": 13,
-      "local_assets_total": 21,
+      "line_count": 4016,
+      "local_links_checked": 9,
+      "local_scripts_checked": 14,
+      "local_assets_total": 23,
       "external_assets_skipped": 3,
       "missing_assets_404": [],
       "meta_color_scheme": {
@@ -186,7 +186,7 @@
         "src": "ui-system/enterprise-core.js",
         "resolved_exists": true,
         "canonical_target": "ui-system/enterprise-core.js",
-        "line": 1391
+        "line": 1392
       },
       "errors": [],
       "warnings": []
@@ -195,10 +195,10 @@
       "page": "thao-truong.html",
       "exists": true,
       "status": "PASS",
-      "line_count": 60839,
-      "local_links_checked": 16,
-      "local_scripts_checked": 19,
-      "local_assets_total": 35,
+      "line_count": 60854,
+      "local_links_checked": 17,
+      "local_scripts_checked": 20,
+      "local_assets_total": 37,
       "external_assets_skipped": 3,
       "missing_assets_404": [],
       "meta_color_scheme": {
@@ -219,7 +219,7 @@
         "src": "ui-system/enterprise-core.js",
         "resolved_exists": true,
         "canonical_target": "ui-system/enterprise-core.js",
-        "line": 4952
+        "line": 4953
       },
       "errors": [],
       "warnings": []
@@ -228,7 +228,7 @@
       "page": "quan-anh-hoi.html",
       "exists": true,
       "status": "PASS",
-      "line_count": 7099,
+      "line_count": 7318,
       "local_links_checked": 8,
       "local_scripts_checked": 12,
       "local_assets_total": 20,
@@ -407,6 +407,24 @@
         "warnings": []
       },
       {
+        "file": "ui-system/kho-de-chuyen-sau-112.css",
+        "directory_group": "ui-system",
+        "status": "PASS",
+        "line_count": 253,
+        "open_braces": 34,
+        "close_braces": 34,
+        "braces_balanced": true,
+        "brace_errors": [],
+        "lexical_errors": [],
+        "transition_all_count": 0,
+        "transition_all_violations": [],
+        "scrollbar_transition_violations": [],
+        "webkit_scrollbar_unguarded": [],
+        "broken_local_imports": [],
+        "errors": [],
+        "warnings": []
+      },
+      {
         "file": "ui-system/layout-grid.css",
         "directory_group": "ui-system",
         "status": "PASS",
@@ -557,6 +575,24 @@
         "line_count": 1065,
         "open_braces": 115,
         "close_braces": 115,
+        "braces_balanced": true,
+        "brace_errors": [],
+        "lexical_errors": [],
+        "transition_all_count": 0,
+        "transition_all_violations": [],
+        "scrollbar_transition_violations": [],
+        "webkit_scrollbar_unguarded": [],
+        "broken_local_imports": [],
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "ui-system/thi-ca-lich-su-120.css",
+        "directory_group": "ui-system",
+        "status": "PASS",
+        "line_count": 760,
+        "open_braces": 89,
+        "close_braces": 89,
         "braces_balanced": true,
         "brace_errors": [],
         "lexical_errors": [],

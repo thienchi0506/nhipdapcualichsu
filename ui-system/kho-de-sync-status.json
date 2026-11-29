@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-11-26T17:22:16Z",
+  "synced_at": "2026-11-29T00:18:12Z",
   "source_project": "C:\\Users\\THIEN CHI\\Desktop\\kho tài liệu",
   "total_verified_questions": 4124,
   "overlay_from_uncommitted_shards": 0,
@@ -9,6 +9,9 @@
     "grade_11": 567,
     "grade_12": 3039
   },
+  "by_subject": {
+    "lich_su": 4124
+  },
   "enriched_in_place": {
     "grade10_p1": 407,
     "grade10_p2": 91,
@@ -17,16 +20,51 @@
   },
   "copied_media_images": 9,
   "sgk_multimedia": {
-    "synced_at": "2026-11-26T17:22:17Z",
+    "synced_at": "2026-11-29T00:18:14Z",
     "source_project": "C:\\Users\\THIEN CHI\\Desktop\\kho tài liệu",
-    "total_lessons": 43,
-    "deep_expanded_lessons": 43,
-    "total_sgk_color_pages": 169,
-    "total_cropped_figures": 0,
-    "total_infographics": 43,
-    "total_audio_mp3": 43,
-    "total_video_mp4": 0,
-    "total_external_video_links": 172,
-    "total_primary_source_quotes": 120
+    "total_lessons": 130,
+    "deep_expanded_lessons": 130,
+    "total_books": 8,
+    "by_subject_group": {
+      "lich_su": 43,
+      "toan": 40,
+      "vat_li": 47
+    },
+    "by_book": {
+      "su10": 13,
+      "su11": 13,
+      "su12": 17,
+      "toan11_t1": 24,
+      "toan12_t1": 16,
+      "vatli10": 17,
+      "vatli11": 15,
+      "vatli12": 15
+    },
+    "total_sgk_color_pages": 606,
+    "total_cropped_figures": 780,
+    "total_infographics": 130,
+    "total_audio_mp3": 130,
+    "total_video_mp4": 130,
+    "missing_media": 0,
+    "total_external_video_links": 488,
+    "total_primary_source_quotes": 120,
+    "english_status": {
+      "status": "extracted",
+      "english_file_detected": true,
+      "lesson_count": 0,
+      "updated_at": "2026-11-28T22:52:05Z",
+      "message_vi": "Đã phát hiện sách Anh văn: SGK Tiếng Anh 12 - Global Success.pdf (book_code=anh12).",
+      "active_book": {
+        "book_code": "anh12",
+        "filename": "SGK Tiếng Anh 12 - Global Success.pdf",
+        "grade": 12
+      },
+      "ocr_progress": {
+        "total_pages": 159,
+        "pages_rendered": 159,
+        "pages_ocr_completed": 0
+      },
+      "no_fake_lessons_in_export": true
+    }
   }
 }

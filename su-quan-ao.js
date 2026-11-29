@@ -239,6 +239,7 @@
   let examBundleRequested = false;
   let heroesBundleRequested = false;
   let treasuresBundleRequested = false;
+  let poemsBundleRequested = false;
   const bundleLoadPromises = [];
   let lastTriggerEl = null;
   let pointerStartedOutsideModal = false;
@@ -723,6 +724,14 @@
       ) {
         treasuresBundleRequested = true;
         enqueueScriptBundle('ui-system/museum-3d-treasury.js', true);
+      }
+      if (
+        !poemsBundleRequested &&
+        !Array.isArray(window.DCLS_THI_CA_LICH_SU) &&
+        !document.querySelector('script[src*="thi-ca-lich-su-120.js"]')
+      ) {
+        poemsBundleRequested = true;
+        enqueueScriptBundle('ui-system/thi-ca-lich-su-120.js', true);
       }
       if (
         !sgkBundleRequested &&
@@ -2263,6 +2272,59 @@
           { text: '🏰 Khảo cứu Di tích Cổ Loa', url: 'trang-chinh.html?modal=di-tich-coloa' }
         ]
       }, q, model, level, persona);
+    }
+
+    // B1. TRA CỨU TRỰC TIẾP TRONG THI VIỆN 122 BÀI THƠ & HÙNG VĂN LỊCH SỬ KHI CÂU HỎI NHẮC RÕ TÊN BÀI THƠ
+    if (Array.isArray(window.DCLS_THI_CA_LICH_SU) && window.DCLS_THI_CA_LICH_SU.length > 0) {
+      const paddedQ = ' ' + rawNorm + ' ';
+      const isPoemIntent = /\b(tho|bai tho|thi pham|thi ca|ngam tho|dich tho|cau tho|tap tho|khuc ngam|phu song|van te|nhat ky trong tu)\b/.test(rawNorm);
+      let bestPoem = null;
+      let bestScore = 0;
+      for (let i = 0; i < window.DCLS_THI_CA_LICH_SU.length; i++) {
+        const pm = window.DCLS_THI_CA_LICH_SU[i];
+        const shortTitle = String(pm.title || '').split('(')[0].split('—')[0].trim();
+        const tNorm = boDauTiengViet(shortTitle);
+        const tStripped = tNorm.replace(/^(bai tho ve|bai tho|khuc|bai)\s+/, '').trim();
+        const authorClean = boDauTiengViet(String(pm.author || '').split('(')[0].replace(/^(tuong truyen|thien su|hoang de|vua)\s+/, '').trim());
+        const hasAuthor = authorClean.length >= 5 && paddedQ.includes(' ' + authorClean + ' ');
+
+        const candidates = [tNorm];
+        if (tStripped && tStripped !== tNorm && tStripped.length >= 6) candidates.push(tStripped);
+
+        for (let c = 0; c < candidates.length; c++) {
+          const cand = candidates[c];
+          if (cand.length < 3 || !paddedQ.includes(' ' + cand + ' ')) continue;
+          const wordCnt = cand.split(' ').length;
+          const isAmbiguousHistoricalName = /^(dien bien phu|bach dang|nhu nguyet|van lang|au lac|tay son|viet bac|dat nuoc|tuyen ngon doc lap)$/.test(cand);
+          const qualifies =
+            (isPoemIntent && cand.length >= 3) ||
+            (hasAuthor && cand.length >= 4) ||
+            (!isAmbiguousHistoricalName && wordCnt >= 4 && cand.length >= 14);
+          if (qualifies) {
+            const score = cand.length + (hasAuthor ? 20 : 0) + (isPoemIntent ? 10 : 0);
+            if (score > bestScore) {
+              bestPoem = pm;
+              bestScore = score;
+            }
+          }
+        }
+      }
+      if (bestPoem) {
+        return dinhDangPhanHoiTheoMucTuDuy({
+          title: `✍️ Khảo Cứu Thi Ca Lịch Sử: ${escapeText(bestPoem.title)} (${escapeText(bestPoem.year)})`,
+          context: `<strong>Tác giả:</strong> ${escapeText(bestPoem.author)} · <strong>Thời kỳ:</strong> ${escapeText(bestPoem.eraLabel)} · <strong>Thể loại:</strong> ${escapeText(bestPoem.genre)}.<br>${escapeText(bestPoem.hoanCanh)}`,
+          development:
+            (bestPoem.phienAm ? `<strong>🔤 Phiên âm Hán – Việt:</strong><br><em>${escapeText(bestPoem.phienAm).replace(/\n/g, '<br>')}</em><br><br>` : '') +
+            `<strong>📜 Văn bản thi phẩm:</strong><br><em>${escapeText(bestPoem.verses).replace(/\n/g, '<br>')}</em>`,
+          significance: escapeText(bestPoem.giaTri),
+          examTip: `Khi liên hệ tác phẩm <strong>${escapeText(bestPoem.title)}</strong> với sự kiện lịch sử, cần nhớ mốc sáng tác <strong>${escapeText(bestPoem.year)}</strong> gắn với <em>${escapeText(bestPoem.author)}</em>.`,
+          source: `Thi Viện Lịch Sử Đại Việt (122 Bài Thơ Có Ảnh) · ${bestPoem.nguon || 'SGK Ngữ văn & Lịch sử'}`,
+          links: [
+            { text: `✍️ Mở Đọc "${bestPoem.title}" Có Ảnh`, url: `trang-chinh.html?thica=${encodeURIComponent(bestPoem.id)}` },
+            { text: '🎯 Luyện 231 Bộ Đề Giải Chi Tiết', url: 'thao-truong.html' }
+          ]
+        }, q, model, level, persona);
+      }
     }
 
     // B. TRA CỨU TRỰC TIẾP TRONG 172 ANH HÙNG DÂN TỘC VIỆT NAM (Hỗ trợ 1 hoặc nhiều vị Anh hùng)

@@ -37,6 +37,7 @@ from __future__ import annotations
 
 import argparse
 from datetime import datetime, timezone
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -44,6 +45,7 @@ import re
 import shutil
 import sqlite3
 import sys
+import tempfile
 import time
 import unicodedata
 from typing import Any
@@ -129,29 +131,41 @@ def load_solved_shards_overlay() -> dict[str, dict[str, Any]]:
 
 def read_kho_tai_lieu_snapshot() -> tuple[list[dict[str, Any]], list[dict[str, Any]], int]:
     """
-    Đọc toàn bộ bảng `exams` và `questions` từ `exam_bank.db` ở chế độ READ-ONLY,
-    kết hợp với `*.solved.json` mới nhất từ `shards/`.
+    Đọc toàn bộ bảng `exams` và `questions` từ bản snapshot tạm của `exam_bank.db` (+ `-wal`/`-shm`)
+    ở chế độ READ-ONLY, kết hợp với `*.solved.json` mới nhất từ `shards/` (tuyệt đối loại trừ `FLAGGED_REVIEW`).
     """
     if not DB_PATH.exists():
         raise FileNotFoundError(f"Không tìm thấy DB: {DB_PATH}")
 
     overlay = load_solved_shards_overlay()
 
-    uri = DB_PATH.as_uri() + "?mode=ro"
-    conn = sqlite3.connect(uri, uri=True, timeout=5.0)
-    conn.row_factory = sqlite3.Row
-    try:
-        exams_rows = [dict(r) for r in conn.execute("SELECT * FROM exams ORDER BY subject, exam_id").fetchall()]
-        q_rows = [dict(r) for r in conn.execute("SELECT * FROM questions ORDER BY exam_id, seq_no").fetchall()]
-    finally:
-        conn.close()
+    with tempfile.TemporaryDirectory(prefix="dcls_kho_db_snap_") as tmpdir:
+        tmp_dir = Path(tmpdir)
+        tmp_db = tmp_dir / DB_PATH.name
+        shutil.copy2(DB_PATH, tmp_db)
+        for suffix in ("-wal", "-shm"):
+            sidecar = DB_PATH.with_name(DB_PATH.name + suffix)
+            if sidecar.exists():
+                shutil.copy2(sidecar, tmp_dir / sidecar.name)
+
+        uri = tmp_db.as_uri() + "?mode=ro"
+        conn = sqlite3.connect(uri, uri=True, timeout=5.0)
+        conn.row_factory = sqlite3.Row
+        try:
+            exams_rows = [dict(r) for r in conn.execute("SELECT * FROM exams ORDER BY subject, exam_id").fetchall()]
+            q_rows = [dict(r) for r in conn.execute("SELECT * FROM questions ORDER BY exam_id, seq_no").fetchall()]
+        finally:
+            conn.close()
 
     solved_questions: list[dict[str, Any]] = []
     overlay_applied = 0
 
     for row in q_rows:
         qid = row["question_id"]
-        is_verified = row["status"] == "VERIFIED"
+        status_raw = str(row.get("status") or "")
+        if status_raw == "FLAGGED_REVIEW":
+            continue
+        is_verified = status_raw == "VERIFIED"
 
         options = safe_json_loads(row.get("options_json"), [])
         statements = safe_json_loads(row.get("statements_json"), [])
@@ -214,7 +228,7 @@ def read_kho_tai_lieu_snapshot() -> tuple[list[dict[str, Any]], list[dict[str, A
 
 
 def copy_media_images() -> int:
-    """Sao chép nguyên vẹn các tệp hình ảnh câu hỏi sang `media/images/` của web."""
+    """Sao chép nguyên vẹn các tệp hình ảnh câu hỏi sang `media/images/` của web theo `(st_size, st_mtime_ns)`."""
     if not SOURCE_MEDIA_DIR.exists():
         return 0
     TARGET_MEDIA_DIR.mkdir(parents=True, exist_ok=True)
@@ -222,18 +236,88 @@ def copy_media_images() -> int:
     for img in SOURCE_MEDIA_DIR.iterdir():
         if img.is_file():
             dest = TARGET_MEDIA_DIR / img.name
-            if not dest.exists() or dest.stat().st_size != img.stat().st_size:
+            src_st = img.stat()
+            if dest.exists():
+                dest_st = dest.stat()
+                if src_st.st_size == 0 and dest_st.st_size > 0:
+                    copied += 1
+                    continue
+                need_copy = (dest_st.st_size != src_st.st_size) or (dest_st.st_mtime_ns != src_st.st_mtime_ns)
+            else:
+                need_copy = True
+            if need_copy:
                 shutil.copy2(img, dest)
             copied += 1
     return copied
 
 
+def parse_subject_info(subject: str) -> tuple[str, str, int]:
+    """Phân tách `subject` thành `(subject_group, subject_label, grade)` hỗ trợ đa môn GDPT 2018."""
+    raw = unicodedata.normalize("NFKC", str(subject or "")).strip()
+    low = raw.lower()
+    grade_m = re.search(r"(?:^|[_\-\s])(10|11|12)(?:$|[_\-\s])", low)
+    if grade_m:
+        grade = int(grade_m.group(1))
+    elif re.search(r"(?:^|[^0-9])10(?:$|[^0-9])", low):
+        grade = 10
+    elif re.search(r"(?:^|[^0-9])11(?:$|[^0-9])", low):
+        grade = 11
+    else:
+        grade = 12
+
+    raw_tokens = [t for t in re.split(r"[_\-\s]+", low) if t]
+    core_tokens = [
+        re.sub(r"\d+$", "", t)
+        for t in raw_tokens
+        if not re.fullmatch(r"(?:10|11|12|t[12])", t)
+    ]
+    core_tokens = [t for t in core_tokens if t]
+    bigrams = set(zip(core_tokens, core_tokens[1:]))
+
+    if ("lich", "su") in bigrams or ("lịch", "sử") in bigrams or "lichsu" in core_tokens or core_tokens == ["su"] or core_tokens == ["sử"]:
+        return ("lich_su", "Lịch sử", grade)
+    if ("toan", "hoc") in bigrams or ("toán", "học") in bigrams or "toanhoc" in core_tokens or core_tokens in (["toan"], ["toán"]):
+        return ("toan", "Toán", grade)
+    if (
+        ("vat", "li") in bigrams
+        or ("vat", "ly") in bigrams
+        or ("vật", "lí") in bigrams
+        or ("vật", "lý") in bigrams
+        or any(t in ("vatli", "vatly") for t in core_tokens)
+    ):
+        return ("vat_li", "Vật lí", grade)
+    if (
+        ("tieng", "anh") in bigrams
+        or ("tiếng", "anh") in bigrams
+        or ("anh", "van") in bigrams
+        or ("anh", "văn") in bigrams
+        or any(t in ("tienganh", "anhvan") for t in core_tokens)
+        or core_tokens == ["anh"]
+    ):
+        return ("anh_van", "Tiếng Anh", grade)
+    if ("hoa", "hoc") in bigrams or ("hóa", "học") in bigrams or "hoahoc" in core_tokens or core_tokens in (["hoa"], ["hóa"]):
+        return ("hoa_hoc", "Hóa học", grade)
+    if ("sinh", "hoc") in bigrams or ("sinh", "học") in bigrams or "sinhhoc" in core_tokens or core_tokens == ["sinh"]:
+        return ("sinh_hoc", "Sinh học", grade)
+    if (
+        ("dia", "li") in bigrams
+        or ("dia", "ly") in bigrams
+        or ("địa", "lí") in bigrams
+        or ("địa", "lý") in bigrams
+        or any(t in ("diali", "dialy") for t in core_tokens)
+        or core_tokens in (["dia"], ["địa"])
+    ):
+        return ("dia_li", "Địa lí", grade)
+    if ("ngu", "van") in bigrams or ("ngữ", "văn") in bigrams or "nguvan" in core_tokens:
+        return ("ngu_van", "Ngữ văn", grade)
+
+    clean_group = re.sub(r"[^a-z0-9_]+", "_", re.sub(r"[_\-\s]*(10|11|12)$", "", low)).strip("_") or "khac"
+    clean_label = re.sub(r"[_\-]+", " ", re.sub(r"[_\-\s]*(10|11|12)$", "", raw)).strip() or "Tổng hợp"
+    return (clean_group, clean_label, grade)
+
+
 def subject_to_grade(subject: str) -> int:
-    if "10" in str(subject):
-        return 10
-    if "11" in str(subject):
-        return 11
-    return 12
+    return parse_subject_info(subject)[2]
 
 
 def convert_to_web_part1_item(q: dict[str, Any]) -> dict[str, Any]:
@@ -321,7 +405,8 @@ def convert_to_web_part2_item(q: dict[str, Any]) -> dict[str, Any]:
         full_passage = stem_text or passage_text
 
     cits = q.get("evidence_citations") or []
-    source_label = cits[0].get("source_name", "") if cits and isinstance(cits[0], dict) else (q.get("topic") or "Tư liệu Lịch sử GDPT 2018")
+    _, subj_label, _ = parse_subject_info(q.get("subject", ""))
+    source_label = cits[0].get("source_name", "") if cits and isinstance(cits[0], dict) else (q.get("topic") or f"Tư liệu {subj_label} GDPT 2018")
 
     return {
         "question_id": q["question_id"],
@@ -459,7 +544,9 @@ def enrich_archive_js_file(js_path: Path, var_name: str, by_stem_and_opts: dict[
             matched_p2 += 1
 
     out_js = f"window.{var_name} = " + json.dumps(exams_arr, ensure_ascii=False, indent=2) + ";\n"
-    js_path.write_text(out_js, encoding="utf-8")
+    tmp_js = js_path.with_suffix(".js.tmp")
+    tmp_js.write_text(out_js, encoding="utf-8")
+    tmp_js.replace(js_path)
     return matched_p1, matched_p2
 
 
@@ -467,13 +554,15 @@ def sync_once() -> dict[str, Any]:
     exams_rows, solved_questions, overlay_applied = read_kho_tai_lieu_snapshot()
     copied_images = copy_media_images()
 
+    history_questions = [q for q in solved_questions if parse_subject_info(q.get("subject", ""))[0] == "lich_su"]
+    h_by_stem_and_opts, h_by_stem_unique, h_by_tf_passage = build_lookup_indexes(history_questions)
     by_stem_and_opts, by_stem_unique, by_tf_passage = build_lookup_indexes(solved_questions)
 
     g10_p1, g10_p2 = enrich_archive_js_file(
-        GRADE10_JS_PATH, "GRADE10_ARCHIVE_EXAMS", by_stem_and_opts, by_stem_unique, by_tf_passage
+        GRADE10_JS_PATH, "GRADE10_ARCHIVE_EXAMS", h_by_stem_and_opts, h_by_stem_unique, h_by_tf_passage
     )
     g11_p1, g11_p2 = enrich_archive_js_file(
-        GRADE11_JS_PATH, "GRADE11_ARCHIVE_EXAMS", by_stem_and_opts, by_stem_unique, by_tf_passage
+        GRADE11_JS_PATH, "GRADE11_ARCHIVE_EXAMS", h_by_stem_and_opts, h_by_stem_unique, h_by_tf_passage
     )
 
     # Gom câu hỏi theo từng bộ đề trong exam_bank.db
@@ -488,7 +577,7 @@ def sync_once() -> dict[str, Any]:
         if not q_list:
             continue
 
-        grade = subject_to_grade(ex_row["subject"])
+        subj_group, subj_label, grade = parse_subject_info(ex_row["subject"])
         part1: list[dict[str, Any]] = []
         part2: list[dict[str, Any]] = []
 
@@ -502,16 +591,25 @@ def sync_once() -> dict[str, Any]:
             continue
 
         raw_title = str(ex_row["title"] or ex_id).strip()
-        display_title = raw_title if raw_title.lower().startswith("lịch sử") else f"Lịch sử {grade} · {raw_title}"
+        display_title = raw_title if raw_title.lower().startswith(subj_label.lower()) else f"{subj_label} {grade} · {raw_title}"
         total_in_source = int(ex_row.get("question_count") or (len(part1) + len(part2)))
+        if subj_group == "lich_su":
+            category = f"kho-de-g{grade}-{ex_id}"
+            book_label = f"Ngân hàng 3 Bộ Sách GDPT 2018 · Lịch sử {grade}"
+        else:
+            category = f"kho-de-{subj_group}-g{grade}-{ex_id}"
+            book_label = f"Ngân hàng GDPT 2018 · {subj_label} {grade}"
 
         kho_de_exams.append({
             "id": f"kho-de-{ex_id}",
             "sourceExamId": ex_id,
+            "subject": ex_row["subject"],
+            "subjectGroup": subj_group,
+            "subjectLabel": subj_label,
             "title": display_title,
-            "category": f"kho-de-g{grade}-{ex_id}",
+            "category": category,
             "badge": f"Kho Đề Tổng Hợp · Khối {grade} ({len(part1) + len(part2)}/{total_in_source} câu đã kiểm định)",
-            "book": f"Ngân hàng 3 Bộ Sách GDPT 2018 · Lịch sử {grade}",
+            "book": book_label,
             "level": "Đã kiểm định đáp án & dẫn chứng SGK",
             "time": 2700,
             "topic": raw_title,
@@ -535,8 +633,11 @@ def sync_once() -> dict[str, Any]:
 
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     by_grade_counts = {10: 0, 11: 0, 12: 0}
+    by_subject_counts: dict[str, int] = {}
     for q in solved_questions:
-        by_grade_counts[subject_to_grade(q["subject"])] += 1
+        s_group, _, q_grade = parse_subject_info(q["subject"])
+        by_grade_counts[q_grade] += 1
+        by_subject_counts[s_group] = by_subject_counts.get(s_group, 0) + 1
 
     sync_meta = {
         "synced_at": now_iso,
@@ -549,6 +650,7 @@ def sync_once() -> dict[str, Any]:
             "grade_11": by_grade_counts[11],
             "grade_12": by_grade_counts[12],
         },
+        "by_subject": by_subject_counts,
         "enriched_in_place": {
             "grade10_p1": g10_p1,
             "grade10_p2": g10_p2,
@@ -578,7 +680,9 @@ def sync_once() -> dict[str, Any]:
         sync_meta["sgk_multimedia"] = sgk_meta
     except Exception as sgk_err:
         print(f"[SGK SYNC WARN] {sgk_err}", file=sys.stderr, flush=True)
-    TARGET_STATUS_JSON.write_text(json.dumps(sync_meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    tmp_status = TARGET_STATUS_JSON.with_suffix(".json.tmp")
+    tmp_status.write_text(json.dumps(sync_meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    tmp_status.replace(TARGET_STATUS_JSON)
     return sync_meta
 
 
@@ -587,14 +691,20 @@ def compute_source_signature() -> tuple[int, int, int, int]:
     db_mtime = int(DB_PATH.stat().st_mtime_ns) if DB_PATH.exists() else 0
     wal_path = DB_PATH.with_name("exam_bank.db-wal")
     wal_mtime = int(wal_path.stat().st_mtime_ns) if wal_path.exists() else 0
-    shards_sig = 0
+    shard_entries: dict[str, tuple[int, int]] = {}
     if SHARDS_DIR.exists():
         for sf in SHARDS_DIR.glob("*.solved.json"):
             try:
                 st = sf.stat()
-                shards_sig ^= int(st.st_mtime_ns) ^ int(st.st_size)
+                norm_key = os.path.normcase(str(sf.resolve()))
+                shard_entries[norm_key] = (int(st.st_size), int(st.st_mtime_ns))
             except Exception:
                 pass
+    h = hashlib.blake2b(digest_size=8)
+    for path_key in sorted(shard_entries.keys()):
+        sz, mtime_ns = shard_entries[path_key]
+        h.update(f"{path_key}\0{sz}\0{mtime_ns}\n".encode("utf-8", errors="surrogateescape"))
+    shards_sig = int.from_bytes(h.digest(), "big")
     sgk_sig = compute_sgk_source_signature()
     return (db_mtime, wal_mtime, shards_sig, sgk_sig)
 

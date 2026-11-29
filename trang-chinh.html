@@ -56,6 +56,9 @@
     <!-- ĐỀN THỜ & BÁCH KHOA 172 ANH HÙNG DÂN TỘC VIỆT NAM (ẢNH TƯ LIỆU, CUỘC ĐỜI, SỰ NGHIỆP, FACTS, GALLERY, VIDEO & HIỆU ỨNG TÔN VINH) -->
     <link rel="stylesheet" href="ui-system/anh-hung-dan-toc-100.css">
     <script defer src="ui-system/anh-hung-dan-toc-100.js"></script>
+    <!-- THI VIỆN LỊCH SỬ & HÙNG VĂN ĐẠI VIỆT (122 BÀI THƠ CÓ ẢNH TƯ LIỆU, NGÂM ĐỌC AI & KHẢO CỨU) -->
+    <link rel="stylesheet" href="ui-system/thi-ca-lich-su-120.css">
+    <script defer src="ui-system/thi-ca-lich-su-120.js"></script>
     <!-- Tệp dự phòng cho mở trực tiếp file:// được nạp theo yêu cầu, không tải mô hình 3D khổng lồ lúc mở Sảnh Chính. -->
 
     <style>
@@ -12400,6 +12403,7 @@ function renderDanhSachDiTichHtml(activeTab) {
                     <button class="modal-tab-btn ${tab === 'cuongmuc' ? 'active' : ''}" id="btn-tab-sach-cuongmuc" onclick="chuyenTabSach('cuongmuc')">🏛️ Cương Mục Triều Nguyễn</button>
                     <button class="modal-tab-btn ${tab === 'nhatky' ? 'active' : ''}" id="btn-tab-sach-nhatky" onclick="chuyenTabSach('nhatky')">⭐ Nhật Ký Trong Tù</button>
                     <button class="modal-tab-btn ${tab === 'tongket' ? 'active' : ''}" id="btn-tab-sach-tongket" onclick="chuyenTabSach('tongket')">✨ Giá Trị Tư Tưởng & Tra Cứu</button>
+                    <button class="modal-tab-btn" type="button" onclick="dongModalDuLieu(); moModalThiCaLichSu()" style="background: linear-gradient(135deg, #7B1E1E, #4A1212); color: #FFE08A; border-color: #D4AF37;">✍️ Thi Viện 122 Bài Thơ Có Ảnh ➔</button>
                 </div>
 
                 <!-- ========================================== -->
@@ -13090,6 +13094,9 @@ function renderDanhSachDiTichHtml(activeTab) {
                         </div>
 
                         <div style="text-align: center; margin-top: 24px; padding-top: 14px; border-top: 1px dashed #B71C1C;">
+                            <button onclick="dongModalDuLieu(); moModalThiCaLichSu('cach-mang-bac-ho')" style="background: linear-gradient(135deg, #7B1E1E, #4A1212); color: #FFE08A; border: 1.5px solid #D4AF37; padding: 9px 20px; border-radius: 6px; font-weight: 800; cursor: pointer; font-size: 0.88rem; margin-right: 10px; margin-bottom: 8px;">
+                                ✍️ Mở Thi Viện 122 Bài Thơ Lịch Sử & Nhật Ký Trong Tù Có Ảnh ➔
+                            </button>
                             <button onclick="chuyenTabSach('tongquan')" style="background: #B71C1C; color: #FFF; border: none; padding: 9px 20px; border-radius: 6px; font-weight: 700; cursor: pointer; font-size: 0.88rem; box-shadow: 0 2px 6px rgba(183,28,28,0.3); transition: all 0.2s ease; margin-right: 10px;">
                                 📚 Về Danh Mục Tủ Sách
                             </button>
@@ -13281,6 +13288,12 @@ function renderDanhSachDiTichHtml(activeTab) {
                             <span class="modal-card__tag" style="background: #1E4620; color: #FFF;">Di Vật Chiến Trường · Đọc Ngay</span>
                             <h4 class="modal-card__title" style="color: #1E4620;">Bãi Cọc Bạch Đằng & Cao Quỳ</h4>
                             <p class="modal-card__desc">Hiện vật cọc gỗ lim, sến nhựa khai quật tại bãi cọc Cao Quỳ (Hải Phòng) và Yên Giang, minh chứng bất tử cho nghệ thuật thủy chiến thiên tài của Ngô Quyền và Trần Hưng Đạo. <strong>(Bấm đọc toàn văn khảo luận &gt;1000 chữ)</strong>.</p>
+                        </div>
+                        <div class="modal-card" style="cursor: pointer; border: 2px solid #D4AF37; background: linear-gradient(180deg, #FFFDF8, #F9F0DB);" onclick="dongModalDuLieu(); moModalThiCaLichSu()">
+                            <div class="modal-card__icon">✍️</div>
+                            <span class="modal-card__tag" style="background: #7B1E1E; color: #FFE08A;">Tuyển Tập Đặc Biệt · 122 Bài Thơ Có Ảnh</span>
+                            <h4 class="modal-card__title" style="color: #7B1E1E;">Thi Viện Lịch Sử & Hùng Văn Đại Việt (122 Bài)</h4>
+                            <p class="modal-card__desc">Kho tàng 122 bài thơ & hùng văn lịch sử bất hủ suốt hơn 1.000 năm (Lý – Trần – Lê – Tây Sơn – Nguyễn – Bác Hồ – Điện Biên – Trường Sơn – Biển Đảo) kèm ảnh tư liệu, chữ Hán, phiên âm và ngâm thơ AI. <strong>(Khám phá ngay)</strong>.</p>
                         </div>
                     </div>
 

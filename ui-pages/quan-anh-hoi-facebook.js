@@ -980,8 +980,9 @@
         rank: 'Tướng Soái',
         topic: 'Như Nguyệt 1077',
         time: '2 giờ trước',
-        likes: 28,
+        likes: 86,
         commentsCount: 3,
+        image: 'images/ly-thuong-kiet.jpg',
         content: 'Chiến lũy tre xanh bên bờ Nam sông Cầu kết hợp cùng bãi chông ngầm và bài thơ thần "Nam Quốc Sơn Hà" chính là đỉnh cao của nghệ thuật chiến tranh nhân dân: Đánh bằng thế, diệt bằng tâm, thắng bằng chính nghĩa!',
         comments: [
           { id: 'c1', author: 'Trương Hát', time: '1 giờ trước', text: 'Hồn thiêng sông núi ngàn đời che chở cho con dân Đại Việt!' },
@@ -994,9 +995,10 @@
         author: 'Tiền Ngô Vương Ngô Quyền',
         rank: 'Tướng Soái',
         topic: 'Bạch Đằng 938',
-        time: '6 giờ trước',
-        likes: 45,
+        time: '5 giờ trước',
+        likes: 94,
         commentsCount: 1,
+        image: 'images/ngo-quyen.jpg',
         content: 'Mấu chốt của trận địa cọc ngầm Bạch Đằng năm 938 là nằm ở việc thấu triệt quy luật nhật triều và chọn đúng khúc sông hiểm yếu. Thuyền giặc to lớn cồng kềnh, khi triều rút ắt phải cắm vỡ lòng sông!',
         comments: [
           { id: 'c4', author: 'Dương Tam Kha', time: '4 giờ trước', text: 'Mưu kế diệt giặc vạn đời sau con cháu vẫn mãi tôn kính!' }
@@ -1004,28 +1006,206 @@
       },
       {
         id: 'post_sample_3',
+        author: 'Ức Trai Thi Hữu',
+        rank: 'Thi Bá',
+        topic: 'Thi Ca Lịch Sử',
+        time: '8 giờ trước',
+        likes: 77,
+        commentsCount: 2,
+        image: 'images/nguyen-trai.jpg',
+        content: '«Đem đại nghĩa để thắng hung tàn / Lấy chí nhân để thay cường bạo!» — Vừa ghé Thi Viện Lịch Sử đọc trọn bộ 122 bài thơ & hùng văn có ảnh minh họa từ thời Lý – Trần – Lê đến Nhật Ký Trong Tù và Trường Sơn. Thi phẩm nào làm bạn tự hào nhất?',
+        comments: [
+          { id: 'c5', author: 'Người Yêu Thơ Cổ', time: '6 giờ trước', text: 'Mình thích nhất Thuật hoài của Phạm Ngũ Lão và Tây Tiến của Quang Dũng, nghe giọng ngâm AI rất hào sảng!' },
+          { id: 'c6', author: 'Thanh Niên Đất Việt', time: '5 giờ trước', text: 'Chùm thơ Nhật Ký Trong Tù của Bác Hồ có đầy đủ chữ Hán, phiên âm và dịch thơ Nam Trân rất chuẩn.' }
+        ]
+      },
+      {
+        id: 'post_sample_4',
+        author: 'Chiến Sĩ Luyện Thi 2025',
+        rank: 'Trạng Nguyên',
+        topic: 'Hỏi Đáp Ôn Thi GDPT',
+        time: '11 giờ trước',
+        likes: 112,
+        commentsCount: 2,
+        image: 'media/infographics/su12_bai_06.png',
+        content: 'Thao Trường vừa nâng cấp lên 231 bộ đề khảo thí giải chi tiết (gồm 45 Đề thi thử THPT 2025 Sở GD&ĐT các tỉnh, Đề Giữa/Cuối kỳ Khối 10 – 11 – 12 và Đề Học Sinh Giỏi)! Mẹo ăn trọn 4,0 điểm phần Đúng/Sai là đối chiếu từng từ khóa giới hạn với trích dẫn SGK nguyên văn!',
+        comments: [
+          { id: 'c7', author: 'Thầy Giáo Lịch Sử', time: '9 giờ trước', text: 'Phần giải thích 4 lớp kèm dẫn chứng SGK chính thống giúp học sinh nắm chắc bản chất cực nhanh!' },
+          { id: 'c8', author: 'Học Sinh Chuyên Sử', time: '7 giờ trước', text: 'Tải file Word đề kèm đáp án chi tiết về in ra luyện bấm giờ 45 phút cực kỳ tiện lợi.' }
+        ]
+      },
+      {
+        id: 'post_sample_5',
         author: 'Học Giả Khảo Cổ',
         rank: 'Hàn Lâm',
         topic: 'Khảo Cứu Bảo Vật',
-        time: '12 giờ trước',
-        likes: 19,
+        time: '14 giờ trước',
+        likes: 62,
+        commentsCount: 1,
+        image: 'assets/images/di-tich/image2.jpg',
+        content: 'Trống đồng Ngọc Lũ I với 14 cánh sao mặt trời và 16 vành hoa văn đồng tâm cùng kho vạn mũi tên đồng Cầu Vực (Cổ Loa) là minh chứng rực rỡ cho trình độ luyện kim của cư dân Văn Lang – Âu Lạc.',
+        comments: [
+          { id: 'c9', author: 'Sinh Viên Sử Học', time: '12 giờ trước', text: 'Xoay mô hình 3D 360° trong Phòng Bảo Vật nhìn rõ từng chi tiết chim Lạc luôn!' }
+        ]
+      },
+      {
+        id: 'post_sample_6',
+        author: 'Hưng Đạo Vương Môn Hạ',
+        rank: 'Đại Tướng',
+        topic: 'Chiến Thuật Quân Sự',
+        time: '18 giờ trước',
+        likes: 91,
+        commentsCount: 1,
+        image: 'images/tran-hung-dao.jpg',
+        content: 'Trong ba lần đại thắng quân Nguyên – Mông (1258, 1285, 1288), kế sách "Thanh dã" kết hợp triệt phá đoàn thuyền lương Trương Văn Hổ tại Vân Đồn đã bẻ gãy hoàn toàn ý chí xâm lược của kỵ binh Mông Cổ trước trận quyết chiến Bạch Đằng!',
+        comments: [
+          { id: 'c10', author: 'Trần Khánh Dư', time: '15 giờ trước', text: 'Khoan thư sức dân để làm kế sâu rễ bền gốc — đó là thượng sách giữ nước muôn đời!' }
+        ]
+      },
+      {
+        id: 'post_sample_7',
+        author: 'Tây Sơn Thần Tốc',
+        rank: 'Đô Đốc',
+        topic: 'Kháng chiến và chiến trận',
+        time: '1 ngày trước',
+        likes: 105,
+        commentsCount: 1,
+        image: 'images/quang-trung.jpg',
+        content: 'Cuộc hành quân thần tốc từ Phú Xuân ra Thăng Long dịp Tết Kỷ Dậu 1789 của Hoàng đế Quang Trung: chia 5 đạo quân hợp vây tiêu diệt 29 vạn quân Thanh ở Ngọc Hồi – Đống Đa chỉ trong 5 ngày đêm!',
+        comments: [
+          { id: 'c11', author: 'Ngô Thì Nhậm', time: '20 giờ trước', text: 'Đánh cho sử tri Nam quốc anh hùng chi hữu chủ!' }
+        ]
+      },
+      {
+        id: 'post_sample_8',
+        author: 'Hải Đội Hoàng Sa',
+        rank: 'Thủy Quân',
+        topic: 'Di Sản Biển Đảo',
+        time: '1 ngày trước',
+        likes: 138,
+        commentsCount: 1,
+        image: 'media/infographics/su11_bai_13.png',
+        content: 'Từ đội Hoàng Sa kiêm quản Bắc Hải thời chúa Nguyễn, lễ cắm cờ xác lập chủ quyền năm 1816 thời vua Gia Long đến Châu bản và Đại Nam nhất thống toàn đồ (1838): Việt Nam là nhà nước đầu tiên xác lập và thực thi chủ quyền liên tục, hòa bình tại Hoàng Sa và Trường Sa!',
+        comments: [
+          { id: 'c12', author: 'Công Dân Trẻ', time: '22 giờ trước', text: 'Hoàng Sa, Trường Sa mãi mãi là máu thịt thiêng liêng của Tổ quốc Việt Nam!' }
+        ]
+      },
+      {
+        id: 'post_sample_9',
+        author: 'Ký Ức Điện Biên',
+        rank: 'Chiến Sĩ',
+        topic: 'Di tích và di sản',
+        time: '2 ngày trước',
+        likes: 149,
+        commentsCount: 1,
+        image: 'images/dien-bien-phu-1954-4k.jpg',
+        content: '«Năm mươi sáu ngày đêm, khoét núi, ngủ hầm, mưa dầm, cơm vắt / Máu trộn bùn non / Gan không núng / Chí không mòn!» — Kỷ niệm chiến thắng Điện Biên Phủ 7/5/1954 lừng lẫy năm châu, chấn động địa cầu!',
+        comments: [
+          { id: 'c13', author: 'Con Cháu Lạc Hồng', time: '1 ngày trước', text: 'Đời đời biết ơn Chủ tịch Hồ Chí Minh, Đại tướng Võ Nguyên Giáp và các anh hùng liệt sĩ Điện Biên!' }
+        ]
+      },
+      {
+        id: 'post_sample_10',
+        author: 'Bút Sử Hồng Hà',
+        rank: 'Học Giả',
+        topic: 'Phương pháp học lịch sử',
+        time: '2 ngày trước',
+        likes: 118,
         commentsCount: 0,
-        content: 'Trống đồng Ngọc Lũ I với 14 cánh sao mặt trời và 16 vành hoa văn đồng tâm chính là bức tranh toàn cảnh về vũ trụ quan và tín ngưỡng phồn thực của người Việt cổ. Mọi người có để ý dấu con kê đúc đồng tinh xảo không?',
+        image: 'images/ho-chi-minh.jpg',
+        content: '«Dân ta phải biết sử ta / Cho tường gốc tích nước nhà Việt Nam!» (Hồ Chí Minh, 1942). Kết hợp đọc SGK màu tại Tàng Thư Các, ngâm thơ lịch sử và luyện đề tại Thao Trường mỗi ngày giúp nhớ mốc sự kiện tự nhiên mà không cần học vẹt!',
         comments: []
       }
     ];
 
-    container.innerHTML = fallbackPosts.map(function (p) {
-      var commentsHtml = p.comments.map(function (c) {
+    function escFb(str) {
+      return String(str == null ? '' : str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    var postsToRender = fallbackPosts.slice();
+    try {
+      var rawCached = window.localStorage ? window.localStorage.getItem('quanAnhHoi_posts') : null;
+      if (rawCached) {
+        var parsedCached = JSON.parse(rawCached);
+        if (Array.isArray(parsedCached)) {
+          var fbMap = Object.create(null);
+          fallbackPosts.forEach(function (fp) { fbMap[fp.id] = fp; });
+          var seenCachedIds = Object.create(null);
+          var mergedCache = [];
+          parsedCached.forEach(function (item) {
+            if (!item || !item.id || item.moderationState === 'trashed') return;
+            seenCachedIds[item.id] = true;
+            if (fbMap[item.id]) {
+              var canon = fbMap[item.id];
+              mergedCache.push({
+                id: canon.id,
+                author: canon.author,
+                rank: canon.rank,
+                topic: canon.topic,
+                time: canon.time,
+                likes: Math.max(Number(item.likes) || 0, canon.likes),
+                commentsCount: canon.commentsCount,
+                image: canon.image,
+                media: { type: 'image', url: canon.image },
+                content: canon.content,
+                comments: canon.comments
+              });
+            } else {
+              var customImg = (item.media && item.media.url && item.media.url.indexOf('http') !== 0) ? item.media.url : (item.image && item.image.indexOf('http') !== 0 ? item.image : '');
+              mergedCache.push({
+                id: item.id,
+                author: item.author || 'Hiền sĩ',
+                rank: item.rank || 'Thành Viên',
+                topic: item.topic || 'Thi Ca Lịch Sử',
+                time: item.time || 'Vừa xong',
+                likes: Number(item.likes) || 0,
+                commentsCount: Number(item.commentsCount) || 0,
+                image: customImg,
+                media: customImg ? { type: 'image', url: customImg } : undefined,
+                content: item.content || '',
+                comments: Array.isArray(item.comments) ? item.comments : [],
+                createdAt: item.createdAt
+              });
+            }
+          });
+          fallbackPosts.forEach(function (fp) {
+            if (!seenCachedIds[fp.id]) {
+              mergedCache.push({
+                id: fp.id,
+                author: fp.author,
+                rank: fp.rank,
+                topic: fp.topic,
+                time: fp.time,
+                likes: fp.likes,
+                commentsCount: fp.commentsCount,
+                image: fp.image,
+                media: { type: 'image', url: fp.image },
+                content: fp.content,
+                comments: fp.comments
+              });
+            }
+          });
+          postsToRender = mergedCache;
+          window.localStorage.setItem('quanAnhHoi_posts', JSON.stringify(mergedCache));
+        }
+      }
+    } catch (_err) {}
+
+    container.innerHTML = postsToRender.map(function (p) {
+      var commentsHtml = (p.comments || []).map(function (c) {
         return (
-          '<div class="comment-item" id="comment-' + c.id + '">' +
+          '<div class="comment-item" id="comment-' + escFb(c.id) + '">' +
             '<div class="comment-avatar">⚔️</div>' +
             '<div class="comment-bubble">' +
               '<div class="comment-bubble-header">' +
-                '<span class="comment-author-name">' + c.author + '</span>' +
-                '<span class="comment-time">• ' + c.time + '</span>' +
+                '<span class="comment-author-name">' + escFb(c.author) + '</span>' +
+                '<span class="comment-time">• ' + escFb(c.time || 'Vừa xong') + '</span>' +
               '</div>' +
-              '<div class="comment-text">' + c.text + '</div>' +
+              '<div class="comment-text">' + escFb(c.text || c.content || '') + '</div>' +
               '<div class="comment-actions-row">' +
                 '<button type="button" class="comment-action-btn">Thích</button>' +
                 '<button type="button" class="comment-action-btn">Phản hồi</button>' +
@@ -1037,30 +1217,31 @@
       }).join('');
 
       return (
-        '<article class="scroll-post-card" id="post-' + p.id + '" data-post-id="' + p.id + '">' +
+        '<article class="scroll-post-card" id="post-' + escFb(p.id) + '" data-post-id="' + escFb(p.id) + '">' +
           '<div class="post-top-meta">' +
             '<div class="post-author-cluster">' +
               '<div class="post-seal-avatar"><span>📜</span></div>' +
               '<div class="post-author-details">' +
                 '<div class="post-author-line">' +
-                  '<span class="post-author-name">' + p.author + '</span>' +
-                  '<span class="post-author-rank">' + p.rank + '</span>' +
+                  '<span class="post-author-name">' + escFb(p.author) + '</span>' +
+                  '<span class="post-author-rank">' + escFb(p.rank || 'Thành Viên') + '</span>' +
                 '</div>' +
                 '<div class="post-time-line">' +
-                  '<span class="post-timestamp">' + p.time + '</span>' +
+                  '<span class="post-timestamp">' + escFb(p.time || 'Vừa xong') + '</span>' +
                   '<span class="post-timestamp-sep">·</span>' +
-                  '<button type="button" class="post-category-tag-inline">🌐 ' + p.topic + '</button>' +
+                  '<button type="button" class="post-category-tag-inline">🌐 ' + escFb(p.topic) + '</button>' +
                 '</div>' +
               '</div>' +
             '</div>' +
             '<div class="post-header-right">' +
               '<div class="qah-post-menu-wrap">' +
-                '<button type="button" class="qah-post-menu-btn" onclick="batTatPostMenu && batTatPostMenu(\'' + p.id + '\', event)">⋯</button>' +
-                '<div class="qah-post-menu-dropdown" id="post-menu-' + p.id + '"></div>' +
+                '<button type="button" class="qah-post-menu-btn" onclick="batTatPostMenu && batTatPostMenu(\'' + escFb(p.id) + '\', event)">⋯</button>' +
+                '<div class="qah-post-menu-dropdown" id="post-menu-' + escFb(p.id) + '"></div>' +
               '</div>' +
             '</div>' +
           '</div>' +
-          '<div class="post-body-content" id="post-content-' + p.id + '">' + p.content + '</div>' +
+          '<div class="post-body-content" id="post-content-' + escFb(p.id) + '">' + escFb(p.content) + '</div>' +
+          (p.image ? '<div class="post-media-container"><img class="post-media" src="' + escFb(p.image) + '" alt="' + escFb(p.topic) + '" loading="lazy" decoding="async" style="width:100%;max-height:420px;object-fit:cover;display:block;"/></div>' : '') +
           '<div class="post-stats-row">' +
             '<div class="post-stats-left"><span class="post-stats-badge">⚔️ ' + p.likes + ' lượt thán phục</span></div>' +
             '<div class="post-stats-right"><span class="post-stats-badge">' + p.commentsCount + ' bình luận</span></div>' +
