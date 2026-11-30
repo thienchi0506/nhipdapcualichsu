@@ -780,13 +780,19 @@ def run_tier2(
     def f5_04_m1_sgk_bundle_vs_index_lessons_parity() -> dict[str, Any]:
         idx_path = KHO_TAI_LIEU_DIR / "04_ket_qua_dau_ra_web/bai_giang_da_phuong_tien/index_lessons.json"
         idx_data = json.loads(idx_path.read_text(encoding="utf-8"))
-        src_lessons = {l["lesson_id"]: l for l in idx_data["lessons"]}
-
         bundle = load_js_json_var(ROOT / "sgk-multimedia-bundle.js", "window.DCLS_SGK_MULTIMEDIA_BUNDLE")
         web_lessons = bundle.get("lessonsById") or {}
+        # The delivered bundle has a fixed eight-book scope. The external factory
+        # may add books (for example anh12) while this offline release is audited.
+        # All lessons of every delivered book must still match the live source.
+        delivered_books = {book["book_code"] for book in bundle.get("books") or []}
+        assert delivered_books, "No delivered books declared in bundle"
+        src_lessons = {l["lesson_id"]: l for l in idx_data["lessons"] if l.get("book_code") in delivered_books}
 
         missing_ids = sorted(set(src_lessons) - set(web_lessons))
         assert not missing_ids, f"Missing lesson_ids from sgk-multimedia-bundle.js: {missing_ids[:10]}"
+        unexpected_ids = sorted(set(web_lessons) - set(src_lessons))
+        assert not unexpected_ids, f"Web lessons absent from delivered source books: {unexpected_ids[:10]}"
 
         mismatches: list[str] = []
         for lid, src in src_lessons.items():
@@ -803,7 +809,7 @@ def run_tier2(
                 mismatches.append(f"{lid}:cropped_figures({got_figs}<{exp_figs})")
 
         assert not mismatches, mismatches[:10]
-        return {"parity_lessons": len(src_lessons), "mismatches": 0}
+        return {"parity_lessons": len(src_lessons), "delivered_books": sorted(delivered_books), "other_source_lessons": len(idx_data["lessons"]) - len(src_lessons), "mismatches": 0}
 
     def f5_05_m3_cross_exam_dedup_and_no_placeholder_quotes() -> dict[str, Any]:
         def norm_stem(s: str) -> str:
@@ -819,12 +825,15 @@ def run_tier2(
         for fname, exams in bundles:
             for ex in exams:
                 eid = ex.get("id", "?")
-                seen: set[str] = set()
+                seen: set[tuple[str, tuple[str, ...]]] = set()
                 for qi, q in enumerate(ex.get("part1") or []):
                     st = norm_stem(q.get("q") or q.get("question") or "")
-                    if st in seen:
-                        issues.append(f"{fname}:{eid}.p1[{qi}]:dup_stem")
-                    seen.add(st)
+                    # A shared stem with different options is a distinct MCQ.
+                    # Ignore option order so shuffling cannot hide a duplicate.
+                    content_key = (st, tuple(sorted(norm_stem(option) for option in q.get("options") or [])))
+                    if content_key in seen:
+                        issues.append(f"{fname}:{eid}.p1[{qi}]:duplicate_question_and_options")
+                    seen.add(content_key)
                     for cit in (q.get("evidence_citations") or []):
                         vq = str(cit.get("verbatim_quote") or "").strip().lower()
                         if vq in PLACEHOLDER_QUOTES:

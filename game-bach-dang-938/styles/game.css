@@ -259,7 +259,7 @@ body.bd938-page { margin:0; background:#102725; color:#f0e7d4; font-family:syste
   border-radius: 8px;
   color: #fff4d1;
   cursor: pointer;
-  transition: all 0.15s ease-in-out;
+  transition: background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, transform 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
   touch-action: manipulation;
 }
 #bd938-root .bd938-tac-btn:hover {

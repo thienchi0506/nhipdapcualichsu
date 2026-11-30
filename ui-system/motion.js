@@ -469,7 +469,18 @@
   // Hỗ trợ Cross-Document View Transitions (modern-web-guidance: `cross-document-transitions`)
   const supportsViewTransitions = ('onpagereveal' in global);
   if (supportsViewTransitions) {
-    global.addEventListener('pagereveal', function () {
+    // A skipped cross-document transition rejects `ready`, including on the
+    // outgoing page once it becomes hidden. Navigation itself still succeeds.
+    // https://developer.chrome.com/docs/web-platform/view-transitions/cross-document
+    function observeViewTransition(event) {
+      const transition = event.viewTransition;
+      if (!transition) return;
+      transition.ready.catch(function () { /* The browser skipped the animation. */ });
+      transition.finished.catch(function () { /* The destination remains usable. */ });
+    }
+    global.addEventListener('pageswap', observeViewTransition, { passive: true });
+    global.addEventListener('pagereveal', function (event) {
+      observeViewTransition(event);
       syncPageVisibility('pagereveal');
     }, { passive: true });
   }

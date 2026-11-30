@@ -255,7 +255,8 @@
       if (!nameSpan) return;
 
       var rawText = (nameSpan.textContent || '').replace(/^[✅📜\s]+/, '').trim();
-      var mm = findLessonMultimedia(rawText);
+      var rowBundle = getBundle();
+      var mm = (rowBundle && rowBundle.lessonsById && rowBundle.lessonsById[li.dataset.subjectLesson]) || findLessonMultimedia(rawText);
       if (!mm) return;
       li.dataset.sgkMmDecorated = '1';
 
@@ -288,7 +289,8 @@
     var modalTitle = document.getElementById('modal-title');
     if (!modalBox || !modalTitle) return;
 
-    var mm = findLessonMultimedia(lessonObj && lessonObj.title, lessonObj && lessonObj.grade);
+    var lessonBundle = getBundle();
+    var mm = (lessonBundle && lessonBundle.lessonsById && lessonObj && lessonBundle.lessonsById[lessonObj.id]) || findLessonMultimedia(lessonObj && lessonObj.title, lessonObj && lessonObj.grade);
     var existingHub = document.getElementById('dcls-sgk-lesson-hub');
     if (!mm) {
       if (existingHub) existingHub.style.display = 'none';
@@ -298,7 +300,7 @@
     state.activeLessonData = mm;
     state.activeHubTab = 'sgk-visual';
     state.activeSgkPageIdx = 0;
-    state.activeVideoIdx = 0;
+    state.activeVideoIdx = mm.video_lecture_mp4 ? -1 : 0;
 
     if (!existingHub) {
       existingHub = document.createElement('section');
@@ -312,6 +314,7 @@
 
   function renderLessonHubContent(hubEl, mm) {
     var pages = mm.sgk_page_images || [];
+    var figures = Array.isArray(mm.sgk_cropped_figures) ? mm.sgk_cropped_figures : [];
     var videos = mm.external_video_links || [];
     var exams = mm.linked_exams || [];
     var pageCnt = pages.length;
@@ -370,12 +373,24 @@
               '</div>' +
             '</div>'
           : '<p>Chưa có trang ảnh SGK đính kèm.</p>') +
+        (figures.length > 0
+          ? '<section class="dcls-sgk-figures" aria-label="Hình minh họa trong sách giáo khoa">' +
+              '<h3>Hình minh họa trong bài (' + figures.length + ')</h3>' +
+              '<div class="dcls-sgk-figures__grid">' + figures.map(function (figure, idx) {
+                var imagePath = typeof figure === 'string' ? figure : (figure.image_path || '');
+                if (!imagePath) return '';
+                var caption = typeof figure === 'string' ? ('Hình minh họa ' + (idx + 1)) : (figure.caption || ('Hình minh họa ' + (idx + 1)));
+                var description = typeof figure === 'string' ? '' : (figure.description_vi || '');
+                return '<figure class="dcls-sgk-figure-card"><img src="' + escapeHtml(imagePath) + '" alt="' + escapeHtml(caption) + '" loading="lazy"><figcaption><strong>' + escapeHtml(caption) + '</strong>' +
+                  (description ? '<span class="dcls-sgk-figure-description">' + escapeHtml(description) + '</span>' : '') + '</figcaption></figure>';
+              }).join('') + '</div></section>'
+          : '') +
       '</div>' +
 
       '<!-- TAB 2: VIDEO BÀI GIẢNG & PODCAST AI -->' +
       '<div class="dcls-sgk-hub-pane" id="hub-pane-sgk-video">' +
         '<div class="dcls-sgk-video-stage" id="hub-video-stage">' +
-          renderActiveVideoStageHtml(mm, 0) +
+          renderActiveVideoStageHtml(mm, state.activeVideoIdx) +
         '</div>' +
         (videos.length > 0
           ? '<div class="dcls-sgk-video-list" id="hub-video-cards">' +
@@ -462,6 +477,9 @@
         hubEl.querySelectorAll('.dcls-sgk-hub-pane').forEach(function (p) {
           p.classList.toggle('active', p.id === 'hub-pane-' + target);
         });
+        if (window.DclsMathTypeset && (target === 'sgk-content' || target === 'sgk-expansion')) {
+          window.DclsMathTypeset.render(document.getElementById('hub-pane-' + target));
+        }
       });
     });
 
@@ -556,22 +574,25 @@
   function ensureFlipbookModal() {
     var existing = document.getElementById('dcls-sgk-flipbook-modal');
     if (existing) return existing;
+    var bundleForFlipbook = getBundle();
+    var availableBooks = bundleForFlipbook && Array.isArray(bundleForFlipbook.books) ? bundleForFlipbook.books : [];
 
     var modal = document.createElement('div');
     modal.id = 'dcls-sgk-flipbook-modal';
     modal.className = 'dcls-sgk-flipbook-modal';
     modal.setAttribute('role', 'dialog');
     modal.setAttribute('aria-modal', 'true');
-    modal.setAttribute('aria-label', 'Bộ đọc Sách giáo khoa Lịch sử màu 169 trang');
+    modal.setAttribute('aria-label', 'Bộ đọc sách giáo khoa màu đa môn');
 
     modal.innerHTML =
       '<div class="dcls-sgk-flipbook-header">' +
         '<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">' +
-          '<strong id="fbk-book-title" style="font-size:15px;color:#fde68a;">📕 SGK Lịch sử 10 — Kết nối tri thức (Bản màu HD)</strong>' +
+          '<strong id="fbk-book-title" style="font-size:15px;color:#fde68a;">📕 Sách giáo khoa màu</strong>' +
           '<select id="fbk-book-select" class="dcls-sgk-page-btn" style="background:#1e293b;">' +
-            '<option value="su10">📕 SGK Lịch sử 10 (59 trang màu)</option>' +
-            '<option value="su11">📗 SGK Lịch sử 11 (51 trang màu)</option>' +
-            '<option value="su12">📘 SGK Lịch sử 12 (59 trang màu)</option>' +
+            availableBooks.map(function (book) {
+              var pageCount = book.page_count || (book.pages || []).length;
+              return '<option value="' + escapeHtml(book.book_code) + '">' + escapeHtml(book.title) + ' (' + pageCount + ' trang)</option>';
+            }).join('') +
           '</select>' +
         '</div>' +
         '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">' +

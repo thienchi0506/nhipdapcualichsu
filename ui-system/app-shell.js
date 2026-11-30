@@ -482,6 +482,42 @@
         }
       },
       {
+        id: 'page-tang-thu-cac-toan',
+        category: 'pages',
+        icon: '📐',
+        title: 'Toán học · Tàng Thư Các',
+        subtitle: 'Mở kho bài Toán 11–12 và sách giáo khoa Toán màu',
+        badge: '40 bài nguồn',
+        keywords: 'toan hoc tang thu cac toan 11 12 sgk',
+        run: function () {
+          window.location.href = resolveRootHref('tang-thu-cac.html?mon=toan');
+        }
+      },
+      {
+        id: 'page-tang-thu-cac-vat-li',
+        category: 'pages',
+        icon: '⚡',
+        title: 'Vật lí · Tàng Thư Các',
+        subtitle: 'Mở kho bài Vật lí 10–12 và sách giáo khoa Vật lí màu',
+        badge: '47 bài nguồn',
+        keywords: 'vat li vatly tang thu cac sgk',
+        run: function () {
+          window.location.href = resolveRootHref('tang-thu-cac.html?mon=vatli');
+        }
+      },
+      {
+        id: 'page-tang-thu-cac-anh12',
+        category: 'pages',
+        icon: '🌱',
+        title: 'Tiếng Anh 12 · Tàng Thư Các',
+        subtitle: 'Mục học liệu đang chờ OCR · chưa có bài học để hiển thị',
+        badge: 'Đang chờ OCR',
+        keywords: 'anh van tieng anh 12 tang thu cac ocr',
+        run: function () {
+          window.location.href = resolveRootHref('tang-thu-cac.html?mon=anh12');
+        }
+      },
+      {
         id: 'page-thao-truong',
         category: 'pages',
         icon: '🎯',

@@ -812,10 +812,23 @@
     enhanceCatalogCards();
   }
 
+  function applyGradeFromUrl() {
+    var requested = new URLSearchParams(global.location.search).get('grade');
+    if (!/^(10|11|12)$/.test(requested || '')) return;
+    if (typeof global.selectGrade === 'function') global.selectGrade(Number(requested));
+    var select = byId('select-filter-grade');
+    if (select) {
+      select.value = requested;
+      select.dispatchEvent(new Event('change', { bubbles: true }));
+    }
+  }
+
   if (doc.readyState === 'loading') {
     doc.addEventListener('DOMContentLoaded', refreshAll, { once: true });
+    doc.addEventListener('DOMContentLoaded', applyGradeFromUrl, { once: true });
   } else {
     refreshAll();
+    applyGradeFromUrl();
   }
 
   /* Re-sync header fit once custom web fonts finish loading */

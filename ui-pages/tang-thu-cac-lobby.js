@@ -283,23 +283,7 @@
      2. ĐẢM BẢO GOOGLE FONTS & HỆ GIAO DIỆN KÉP SÁNG / TỐI [T0421-T0426]
      ======================================================================== */
   function ensureGoogleFontsLoaded() {
-    if (!document.head) return;
-    var links = document.head.querySelectorAll('link[rel="stylesheet"][href*="fonts.googleapis.com"]');
-    for (var i = 0; i < links.length; i++) {
-      var href = links[i].getAttribute('href') || '';
-      if (
-        href.indexOf('Playfair+Display') !== -1 &&
-        href.indexOf('Be+Vietnam+Pro') !== -1 &&
-        href.indexOf('JetBrains+Mono') !== -1
-      ) {
-        return;
-      }
-    }
-    var fontLink = document.createElement('link');
-    fontLink.rel = 'stylesheet';
-    fontLink.href = GOOGLE_FONTS_HREF;
-    fontLink.setAttribute('data-dcls-ttc-fonts', 'true');
-    document.head.appendChild(fontLink);
+    // Offline-first: use the bundled system font stacks; never request fonts from a CDN.
   }
 
   function resolveCurrentTheme() {
@@ -769,6 +753,10 @@
   }
 
   function lobbyUpdateProgress() {
+    if (window.DclsTangThuCacSubjects && window.DclsTangThuCacSubjects.isActive()) {
+      window.DclsTangThuCacSubjects.updateProgress();
+      return;
+    }
     var curriculum = getCurriculumSafe();
     if (!curriculum) return;
 
@@ -901,6 +889,10 @@
 
   function lobbyRender() {
     if (isInsideSetGrade) return;
+    if (window.DclsTangThuCacSubjects && window.DclsTangThuCacSubjects.isActive()) {
+      window.DclsTangThuCacSubjects.render();
+      return;
+    }
     var container = document.getElementById('topics');
     var curriculum = getCurriculumSafe();
     if (!container || !curriculum) return;

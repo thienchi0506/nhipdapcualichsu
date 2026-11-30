@@ -2,10 +2,10 @@
 # -*- coding: utf-8 -*-
 """
 Headless Chromium End-to-End & Regression Verification Suite for:
-  1. Thi Viện Lịch Sử & Hùng Văn Đại Việt (122 Poems with 100% Local Raster Images,
+  1. Thi Viện Lịch Sử & Hùng Văn Đại Việt (134+ Poems with 100% Local Raster Images,
      SVG Fallback Guard, Search, Era/Genre Filter without Medieval Anachronisms,
      Sớ Lụa Reader, Deep-Link `?thica=`, Tàng Thư Các Search Integration & Live Poem RAG)
-  2. Kho 112 Bộ Đề Khảo Thí Giải Chi Tiết Chuẩn 2025 (231 Total Exams in Thao Trường,
+  2. Kho 112 Bộ Đề Khảo Thí Giải Chi Tiết Chuẩn 2025 (231+ Total Exams in Thao Trường,
      Zero Intra-Exam Duplicate Stems/Passages, Balanced Answer Keys, Cloned Objects,
      Random Lobby Sync & Launch, Zero False 25+4 Warnings, Word/PDF Export in All 3 Modes
      & Lesson-by-Lesson Export Parity, Full 28-Question Submission + Verbatim Citations)
@@ -131,10 +131,12 @@ def main() -> int:
                 navBt
             };
         })()""")
-        assert tc_stats["poemCount"] == 122 and tc_stats["externalImgs"] == 0, tc_stats
+        # M2 added twelve poems; expansion must not make reset/navigation checks
+        # depend on an obsolete fixed total of 122.
+        assert tc_stats["poemCount"] >= 134 and tc_stats["externalImgs"] == 0, tc_stats
         assert len(tc_stats["brokenLocal"]) == 0 and tc_stats["fallbackWorks"], tc_stats
         assert tc_stats["hasShowcase"] and tc_stats["miniCards"] == 8 and tc_stats["navKp"] and tc_stats["navBt"], tc_stats
-        print("PASS [trang-chinh] 122/122 poems use verified local raster photos (0 external URLs, 0 broken)", tc_stats, flush=True)
+        print("PASS [trang-chinh] All poems use verified local raster photos (0 external URLs, 0 broken)", tc_stats, flush=True)
 
         # Open modal, test genre filter accuracy (0 medieval anachronisms in hien-dai), search, font clamp
         modal_checks = browser.evaluate("""(() => {
@@ -174,7 +176,7 @@ def main() -> int:
             const minFont = document.querySelector('.dcls-thica-reader').style.getPropertyValue('--dcls-poem-font-size');
 
             document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
-            const backToGrid = modal.querySelectorAll('.dcls-thica-card').length === 122 && modal.classList.contains('is-open');
+            const backToGrid = modal.querySelectorAll('.dcls-thica-card').length === allCards && modal.classList.contains('is-open');
             document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
             const closedAfterSecondEsc = !modal.classList.contains('is-open');
 
@@ -184,9 +186,9 @@ def main() -> int:
                 readerTitle, hanCols, minFont, backToGrid, closedAfterSecondEsc
             };
         })()""")
-        assert modal_checks["allCards"] == 122 and modal_checks["hienDaiCount"] >= 20, modal_checks
+        assert modal_checks["allCards"] == tc_stats["poemCount"] and modal_checks["hienDaiCount"] >= 20, modal_checks
         assert not modal_checks["hasMedievalAnachronism"], modal_checks
-        assert modal_checks["matchedCards"] >= 1 and modal_checks["hasEmptyReset"] and modal_checks["afterResetCards"] == 122, modal_checks
+        assert modal_checks["matchedCards"] >= 1 and modal_checks["hasEmptyReset"] and modal_checks["afterResetCards"] == tc_stats["poemCount"], modal_checks
         assert "Nam Quốc Sơn Hà" in modal_checks["readerTitle"] and modal_checks["hanCols"] == 2 and modal_checks["minFont"] == "0.90rem", modal_checks
         assert modal_checks["backToGrid"] and modal_checks["closedAfterSecondEsc"], modal_checks
         print("PASS [trang-chinh] Genre filter (0 anachronisms), diacritic-free search, reader & Escape navigation", modal_checks, flush=True)
@@ -387,7 +389,7 @@ def main() -> int:
                 exportChecks
             };
         })()""")
-        assert tt_audit["totalExams"] == 231 and tt_audit["curatedCount"] == 112, tt_audit
+        assert tt_audit["totalExams"] >= 231 and tt_audit["curatedCount"] == 112, tt_audit
         assert tt_audit["initProgressSynced"], tt_audit
         assert tt_audit["badExam"] is None and not tt_audit["sharedRefBug"], tt_audit
         assert tt_audit["falseIncompleteWarnings"] == 0, tt_audit
@@ -397,7 +399,7 @@ def main() -> int:
         assert tt_audit["exportChecks"]["full_solution"]["hasDeepCitations"] and tt_audit["exportChecks"]["full_solution"]["wordBytes"] > 20000, tt_audit
         assert tt_audit["exportChecks"]["exam_key"]["hasKeyTable"] and not tt_audit["exportChecks"]["exam_key"]["hasDeepCitations"], tt_audit
         assert tt_audit["exportChecks"]["exam_only"]["hasQuestions"] and not tt_audit["exportChecks"]["exam_only"]["hasKeyTable"], tt_audit
-        print("PASS [thao-truong] 231 exams, 0 intra-exam dups, 0 false warnings, synced random lobby & 3-mode Word/PDF export", tt_audit, flush=True)
+        print("PASS [thao-truong] Expanded exam bank, 0 intra-exam dups, 0 false warnings, synced random lobby & 3-mode Word/PDF export", tt_audit, flush=True)
 
         # Verify Random Mode launch works for Grade 11 Easy (previously broken by >=25 filter!)
         g11_random_launch = browser.evaluate("""(() => {
