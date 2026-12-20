@@ -7,8 +7,8 @@
     "lead_id": "LEAD-05",
     "task_range": "T1030-T1050"
   },
-  "generated_at": "2026-11-29T05:43:36+07:00",
-  "elapsed_ms": 1094.0,
+  "generated_at": "2026-12-20T21:47:27+07:00",
+  "elapsed_ms": 688.0,
   "root_dir": "C:/Users/THIEN CHI/Documents/GitHub/nhipdapcualichsu",
   "strict_mode": false,
   "overall_status": "PASS",
@@ -17,14 +17,14 @@
     "html_pages_found": 7,
     "html_pages_passed": 7,
     "html_pages_failed": 0,
-    "local_assets_checked": 166,
+    "local_assets_checked": 183,
     "local_assets_missing_404": 0,
-    "external_assets_skipped": 33,
+    "external_assets_skipped": 27,
     "pages_with_color_scheme_meta": 7,
     "pages_with_enterprise_core_css": 7,
     "pages_with_enterprise_core_js": 7,
-    "css_files_checked": 44,
-    "css_files_passed": 44,
+    "css_files_checked": 46,
+    "css_files_passed": 46,
     "css_files_failed": 0,
     "css_unbalanced_brace_files": 0,
     "css_transition_all_violations": 0,
@@ -36,7 +36,7 @@
       "status": "PASS",
       "pages_found": 7,
       "pages_expected": 7,
-      "local_assets_checked": 166,
+      "local_assets_checked": 183,
       "missing_404_count": 0
     },
     "check_2_css_braces_and_zero_transition_all": {
@@ -46,7 +46,7 @@
         "ui-pages"
       ],
       "missing_directories": [],
-      "css_files_checked": 44,
+      "css_files_checked": 46,
       "unbalanced_brace_files": 0,
       "transition_all_violations": 0
     },
@@ -63,10 +63,10 @@
       "page": "index.html",
       "exists": true,
       "status": "PASS",
-      "line_count": 2193,
-      "local_links_checked": 8,
+      "line_count": 2195,
+      "local_links_checked": 9,
       "local_scripts_checked": 9,
-      "local_assets_total": 17,
+      "local_assets_total": 18,
       "external_assets_skipped": 5,
       "missing_assets_404": [],
       "meta_color_scheme": {
@@ -87,7 +87,7 @@
         "src": "ui-system/enterprise-core.js",
         "resolved_exists": true,
         "canonical_target": "ui-system/enterprise-core.js",
-        "line": 1265
+        "line": 1266
       },
       "errors": [],
       "warnings": []
@@ -96,10 +96,10 @@
       "page": "dang-nhap.html",
       "exists": true,
       "status": "PASS",
-      "line_count": 1730,
-      "local_links_checked": 7,
+      "line_count": 1731,
+      "local_links_checked": 8,
       "local_scripts_checked": 9,
-      "local_assets_total": 16,
+      "local_assets_total": 17,
       "external_assets_skipped": 7,
       "missing_assets_404": [],
       "meta_color_scheme": {
@@ -120,7 +120,7 @@
         "src": "ui-system/enterprise-core.js",
         "resolved_exists": true,
         "canonical_target": "ui-system/enterprise-core.js",
-        "line": 1025
+        "line": 1026
       },
       "errors": [],
       "warnings": []
@@ -129,10 +129,10 @@
       "page": "trang-chinh.html",
       "exists": true,
       "status": "PASS",
-      "line_count": 15872,
-      "local_links_checked": 19,
+      "line_count": 15889,
+      "local_links_checked": 20,
       "local_scripts_checked": 20,
-      "local_assets_total": 39,
+      "local_assets_total": 40,
       "external_assets_skipped": 9,
       "missing_assets_404": [],
       "meta_color_scheme": {
@@ -153,7 +153,7 @@
         "src": "ui-system/enterprise-core.js",
         "resolved_exists": true,
         "canonical_target": "ui-system/enterprise-core.js",
-        "line": 5828
+        "line": 5829
       },
       "errors": [],
       "warnings": []
@@ -162,11 +162,11 @@
       "page": "tang-thu-cac.html",
       "exists": true,
       "status": "PASS",
-      "line_count": 4016,
-      "local_links_checked": 9,
-      "local_scripts_checked": 14,
-      "local_assets_total": 23,
-      "external_assets_skipped": 3,
+      "line_count": 4021,
+      "local_links_checked": 12,
+      "local_scripts_checked": 18,
+      "local_assets_total": 30,
+      "external_assets_skipped": 0,
       "missing_assets_404": [],
       "meta_color_scheme": {
         "present": true,
@@ -179,7 +179,7 @@
         "href": "ui-system/enterprise-core.css",
         "resolved_exists": true,
         "canonical_target": "ui-system/enterprise-core.css",
-        "line": 1386
+        "line": 1383
       },
       "enterprise_core_js": {
         "linked": true,
@@ -195,11 +195,11 @@
       "page": "thao-truong.html",
       "exists": true,
       "status": "PASS",
-      "line_count": 60854,
-      "local_links_checked": 17,
-      "local_scripts_checked": 20,
-      "local_assets_total": 37,
-      "external_assets_skipped": 3,
+      "line_count": 142789,
+      "local_links_checked": 19,
+      "local_scripts_checked": 23,
+      "local_assets_total": 42,
+      "external_assets_skipped": 0,
       "missing_assets_404": [],
       "meta_color_scheme": {
         "present": true,
@@ -212,14 +212,14 @@
         "href": "ui-system/enterprise-core.css",
         "resolved_exists": true,
         "canonical_target": "ui-system/enterprise-core.css",
-        "line": 4944
+        "line": 4941
       },
       "enterprise_core_js": {
         "linked": true,
         "src": "ui-system/enterprise-core.js",
         "resolved_exists": true,
         "canonical_target": "ui-system/enterprise-core.js",
-        "line": 4953
+        "line": 4952
       },
       "errors": [],
       "warnings": []
@@ -228,10 +228,10 @@
       "page": "quan-anh-hoi.html",
       "exists": true,
       "status": "PASS",
-      "line_count": 7318,
-      "local_links_checked": 8,
+      "line_count": 7319,
+      "local_links_checked": 9,
       "local_scripts_checked": 12,
-      "local_assets_total": 20,
+      "local_assets_total": 21,
       "external_assets_skipped": 3,
       "missing_assets_404": [],
       "meta_color_scheme": {
@@ -252,7 +252,7 @@
         "src": "ui-system/enterprise-core.js",
         "resolved_exists": true,
         "canonical_target": "ui-system/enterprise-core.js",
-        "line": 3595
+        "line": 3596
       },
       "errors": [],
       "warnings": []
@@ -261,10 +261,10 @@
       "page": "video-phat.html",
       "exists": true,
       "status": "PASS",
-      "line_count": 1727,
-      "local_links_checked": 5,
+      "line_count": 1728,
+      "local_links_checked": 6,
       "local_scripts_checked": 9,
-      "local_assets_total": 14,
+      "local_assets_total": 15,
       "external_assets_skipped": 3,
       "missing_assets_404": [],
       "meta_color_scheme": {
@@ -285,7 +285,7 @@
         "src": "ui-system/enterprise-core.js",
         "resolved_exists": true,
         "canonical_target": "ui-system/enterprise-core.js",
-        "line": 476
+        "line": 477
       },
       "errors": [],
       "warnings": []
@@ -392,7 +392,7 @@
         "file": "ui-system/enterprise-core.css",
         "directory_group": "ui-system",
         "status": "PASS",
-        "line_count": 136,
+        "line_count": 135,
         "open_braces": 15,
         "close_braces": 15,
         "braces_balanced": true,
@@ -467,24 +467,6 @@
         "line_count": 684,
         "open_braces": 89,
         "close_braces": 89,
-        "braces_balanced": true,
-        "brace_errors": [],
-        "lexical_errors": [],
-        "transition_all_count": 0,
-        "transition_all_violations": [],
-        "scrollbar_transition_violations": [],
-        "webkit_scrollbar_unguarded": [],
-        "broken_local_imports": [],
-        "errors": [],
-        "warnings": []
-      },
-      {
-        "file": "ui-system/nasa-3d-stage.css",
-        "directory_group": "ui-system",
-        "status": "PASS",
-        "line_count": 580,
-        "open_braces": 62,
-        "close_braces": 62,
         "braces_balanced": true,
         "brace_errors": [],
         "lexical_errors": [],
@@ -641,6 +623,42 @@
         "warnings": []
       },
       {
+        "file": "ui-system/vendor/katex/katex.min.css",
+        "directory_group": "ui-system",
+        "status": "PASS",
+        "line_count": 2,
+        "open_braces": 250,
+        "close_braces": 250,
+        "braces_balanced": true,
+        "brace_errors": [],
+        "lexical_errors": [],
+        "transition_all_count": 0,
+        "transition_all_violations": [],
+        "scrollbar_transition_violations": [],
+        "webkit_scrollbar_unguarded": [],
+        "broken_local_imports": [],
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "ui-system/youthful-refresh.css",
+        "directory_group": "ui-system",
+        "status": "PASS",
+        "line_count": 401,
+        "open_braces": 61,
+        "close_braces": 61,
+        "braces_balanced": true,
+        "brace_errors": [],
+        "lexical_errors": [],
+        "transition_all_count": 0,
+        "transition_all_violations": [],
+        "scrollbar_transition_violations": [],
+        "webkit_scrollbar_unguarded": [],
+        "broken_local_imports": [],
+        "errors": [],
+        "warnings": []
+      },
+      {
         "file": "ui-pages/dang-nhap-auth.css",
         "directory_group": "ui-pages",
         "status": "PASS",
@@ -770,7 +788,7 @@
         "file": "ui-pages/tang-thu-cac-lobby.css",
         "directory_group": "ui-pages",
         "status": "PASS",
-        "line_count": 1583,
+        "line_count": 1581,
         "open_braces": 134,
         "close_braces": 134,
         "braces_balanced": true,
@@ -806,9 +824,27 @@
         "file": "ui-pages/tang-thu-cac-sgk-multimedia.css",
         "directory_group": "ui-pages",
         "status": "PASS",
-        "line_count": 555,
-        "open_braces": 71,
-        "close_braces": 71,
+        "line_count": 603,
+        "open_braces": 78,
+        "close_braces": 78,
+        "braces_balanced": true,
+        "brace_errors": [],
+        "lexical_errors": [],
+        "transition_all_count": 0,
+        "transition_all_violations": [],
+        "scrollbar_transition_violations": [],
+        "webkit_scrollbar_unguarded": [],
+        "broken_local_imports": [],
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "file": "ui-pages/tang-thu-cac-subjects.css",
+        "directory_group": "ui-pages",
+        "status": "PASS",
+        "line_count": 272,
+        "open_braces": 59,
+        "close_braces": 59,
         "braces_balanced": true,
         "brace_errors": [],
         "lexical_errors": [],

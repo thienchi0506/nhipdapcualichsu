@@ -389,31 +389,6 @@
 }
 
 @media (max-width: 640px) {
-  .dcls-nasa-telemetry-ribbon {
-    flex-wrap: nowrap !important;
-    gap: 8px !important;
-    padding: 6px 10px !important;
-  }
-
-  .dcls-nasa-telemetry-ribbon__left {
-    display: none !important;
-  }
-
-  .dcls-nasa-telemetry-ribbon__right {
-    width: 100%;
-    flex-wrap: nowrap !important;
-    justify-content: space-between;
-    gap: 8px !important;
-  }
-
-  .dcls-nasa-telemetry-btn {
-    min-height: 36px;
-    font-size: 0.66rem !important;
-    padding: 4px 8px !important;
-    white-space: normal;
-    letter-spacing: 0;
-  }
-
   :root:not([data-theme="dark"]) #welcome-banner-3d {
     min-height: 420px !important;
   }
