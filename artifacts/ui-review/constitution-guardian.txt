@@ -1,0 +1,20 @@
+[Constitution Guardian] Dang kiem dinh file: trang-chinh.html (1480521 ky tu)
+  + Di tich 'Hoàng Thành Thăng Long': 13 lan xuat hien.
+  + Di tich 'Cổ Loa': 111 lan xuat hien.
+  + Di tich 'Bạch Đằng': 210 lan xuat hien.
+  + Di tich 'Như Nguyệt': 94 lan xuat hien.
+  + Di tich 'Cố Đô Huế': 13 lan xuat hien.
+  + Di tich 'Điện Biên Phủ': 76 lan xuat hien.
+  + Tuyen ngon 'Nam Quốc Sơn Hà': 19 lan xuat hien.
+  + Tuyen ngon 'Bình Ngô Đại Cáo': 20 lan xuat hien.
+  + Nhan vat 'Ngô Quyền': 90 lan xuat hien.
+  + Nhan vat 'Lý Thường Kiệt': 89 lan xuat hien.
+  + Nhan vat 'Trần Hưng Đạo': 44 lan xuat hien.
+  + Nhan vat 'Lê Lợi': 120 lan xuat hien.
+  + Nhan vat 'Quang Trung': 47 lan xuat hien.
+  + Nhan vat 'Hồ Chí Minh': 100 lan xuat hien.
+  + Nhan vat 'Võ Nguyên Giáp': 23 lan xuat hien.
+  + Nhan vat 'Hai Bà Trưng': 82 lan xuat hien.
+  + Nhan vat 'Bà Triệu': 63 lan xuat hien.
+  + Nhan vat 'Đinh Bộ Lĩnh': 41 lan xuat hien.
+[Constitution Guardian] KET QUA: 100% Noi dung lich su duoc bao toan nguyen ven!

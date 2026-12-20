@@ -1,0 +1,596 @@
+[
+  {
+    "subject": "toan",
+    "title": "Toán học · Lớp 11 · 24 bài",
+    "lessons": 24,
+    "historyLessons": 24,
+    "chapters": 6,
+    "katex": true,
+    "autoRender": true,
+    "viewport": 1440,
+    "scrollWidth": 1440,
+    "subjectRect": {
+      "top": 423.703125,
+      "height": 380.953125,
+      "visible": true
+    },
+    "bodyChildren": [
+      {
+        "tag": "DIV",
+        "id": "",
+        "cls": "dcls-nasa-telemetry-ribbon"
+      },
+      {
+        "tag": "A",
+        "id": "dcls-skip-to-content",
+        "cls": "dcls-skip-link"
+      },
+      {
+        "tag": "HEADER",
+        "id": "",
+        "cls": "header"
+      },
+      {
+        "tag": "SECTION",
+        "id": "dcls-nasa-3d-observatory",
+        "cls": "dcls-nasa-3d-deck"
+      },
+      {
+        "tag": "SECTION",
+        "id": "ttc-subject-switcher",
+        "cls": "ttc-subject-switcher"
+      },
+      {
+        "tag": "MAIN",
+        "id": "dcls-main-content",
+        "cls": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "modal",
+        "cls": "modal"
+      }
+    ],
+    "mainChildren": [
+      {
+        "tag": "SECTION",
+        "id": "dcls-sgk-top-banner",
+        "cls": "dcls-sgk-top-banner"
+      },
+      {
+        "tag": "SECTION",
+        "id": "dcls-ttc-thica-strip",
+        "cls": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "tabs",
+        "cls": "grade-tabs"
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "cls": "toolbar"
+      }
+    ],
+    "english": "🌱\nTiếng Anh 12 · đang chờ OCR\n159/159 trang đã chuyển ảnh · 0 trang đã OCR. Chưa có bài học để hiển thị.",
+    "width": 1440,
+    "status": 200,
+    "errors": [
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED"
+    ],
+    "blockedExternal": [
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js",
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js"
+    ],
+    "modalOpen": true,
+    "mathRendered": true,
+    "mediaHub": true,
+    "figureCount": 0,
+    "coverageNote": "Khối 11 • CHƯƠNG I. HÀM SỐ LƯỢNG GIÁC VÀ PHƯƠNG TRÌNH LƯỢNG GIÁC\n🔦\nĐèn Soi Sử Liệu\n🔊\nNghe đọc bài\nA−\n100%\nA+\nToàn màn hình\n×\nBài 1. Giá trị lượng giác của góc lượng giác\n📕\nTrang SGK Màu (12) & Infographic HD\n🎬\nVideo Bài Giảng (5) & Podcast AI\n📖\nNội Dung SGK & Giải Bài Tập\n⚖️\nMở Rộng & Đối Chiếu 3 Bộ Sách\n🎯\nLuyện Đề Bài Học (0 Câu)\nMục tiêu bài học (SGK Toán 11, Tập một – KNTT, trang 5)\nNhận biết khái niệm góc lượng giác, số đo của góc lượng giác và hệ thức Chasles.\nHiểu đơn vị đo góc rađian, quy đổi thành thạo giữa độ và rađian, tính được độ dài cung tròn \n𝑙\n=\n𝑅\n𝛼\nl=Rα.\nXác định điểm biểu diễn góc \n𝛼\nα trên đường tròn lượng giác và định nghĩa \ncos\n⁡\n𝛼\n,\nsin\n⁡\n𝛼\n,\ntan\n⁡\n𝛼\n,\ncot\n⁡\n𝛼\ncosα,sinα,",
+    "escapedDollar": {
+      "katex": 1,
+      "text": "Giá sách là E = mc^2$."
+    },
+    "englishLessonCount": 0,
+    "englishStatusVisible": false
+  },
+  {
+    "subject": "vatli",
+    "title": "Vật lí · Lớp 10 · 17 bài",
+    "lessons": 17,
+    "historyLessons": 17,
+    "chapters": 4,
+    "katex": true,
+    "autoRender": true,
+    "viewport": 1440,
+    "scrollWidth": 1440,
+    "subjectRect": {
+      "top": 423.703125,
+      "height": 380.953125,
+      "visible": true
+    },
+    "bodyChildren": [
+      {
+        "tag": "DIV",
+        "id": "",
+        "cls": "dcls-nasa-telemetry-ribbon"
+      },
+      {
+        "tag": "A",
+        "id": "dcls-skip-to-content",
+        "cls": "dcls-skip-link"
+      },
+      {
+        "tag": "HEADER",
+        "id": "",
+        "cls": "header"
+      },
+      {
+        "tag": "SECTION",
+        "id": "dcls-nasa-3d-observatory",
+        "cls": "dcls-nasa-3d-deck"
+      },
+      {
+        "tag": "SECTION",
+        "id": "ttc-subject-switcher",
+        "cls": "ttc-subject-switcher"
+      },
+      {
+        "tag": "MAIN",
+        "id": "dcls-main-content",
+        "cls": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "modal",
+        "cls": "modal"
+      }
+    ],
+    "mainChildren": [
+      {
+        "tag": "SECTION",
+        "id": "dcls-sgk-top-banner",
+        "cls": "dcls-sgk-top-banner"
+      },
+      {
+        "tag": "SECTION",
+        "id": "dcls-ttc-thica-strip",
+        "cls": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "tabs",
+        "cls": "grade-tabs"
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "cls": "toolbar"
+      }
+    ],
+    "english": "🌱\nTiếng Anh 12 · đang chờ OCR\n159/159 trang đã chuyển ảnh · 0 trang đã OCR. Chưa có bài học để hiển thị.",
+    "width": 1440,
+    "status": 200,
+    "errors": [
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: the server responded with a status of 503 (Offline Unavailable)",
+      "Failed to load resource: the server responded with a status of 503 (Offline Unavailable)"
+    ],
+    "blockedExternal": [
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js",
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js",
+      "https://www.youtube-nocookie.com/embed/k9J7SCuAR0I?rel=0",
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js",
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js"
+    ],
+    "modalOpen": true,
+    "mathRendered": true,
+    "mediaHub": true,
+    "figureCount": 0,
+    "coverageNote": "Khối 10 • Chương I: Mở đầu\n🔦\nĐèn Soi Sử Liệu\n🔊\nNghe đọc bài\nA−\n100%\nA+\nToàn màn hình\n×\nBài 1: Làm quen với Vật lí\n📕\nTrang SGK Màu (5) & Infographic HD\n🎬\nVideo Bài Giảng (5) & Podcast AI\n📖\nNội Dung SGK & Giải Bài Tập\n⚖️\nMở Rộng & Đối Chiếu 3 Bộ Sách\n🎯\nLuyện Đề Bài Học (0 Câu)\nMục tiêu & Mở đầu (SGK trang 6 – 7, PDF trang 7 – 8)\nKhởi động (trang 7): Ba nhà vật lí tiêu biểu cho ba cột mốc phát triển:\nGalilei (Ga-li-lê, 1564 – 1642): Cha đẻ của phương pháp thực nghiệm, đặt nền móng cho cơ học thực nghiệm bằng thí nghiệm rơi của các vật và kính thiên văn.\nNewton (Niu-tơn, 1642 – 1727): Người xây dựng hệ thống cơ học cổ điển, ba định luật chuyển động và định luật vạn vật hấp dẫn (công bố năm 1687)",
+    "escapedDollar": {
+      "katex": 1,
+      "text": "Giá sách là E = mc^2$."
+    },
+    "englishLessonCount": 0,
+    "englishStatusVisible": false
+  },
+  {
+    "subject": "lichsu",
+    "title": "Chương trình Lịch sử Lớp 10",
+    "lessons": 0,
+    "historyLessons": 13,
+    "chapters": 0,
+    "katex": true,
+    "autoRender": true,
+    "viewport": 1440,
+    "scrollWidth": 1440,
+    "subjectRect": {
+      "top": 1166.671875,
+      "height": 340.953125,
+      "visible": true
+    },
+    "bodyChildren": [
+      {
+        "tag": "DIV",
+        "id": "",
+        "cls": "dcls-nasa-telemetry-ribbon"
+      },
+      {
+        "tag": "A",
+        "id": "dcls-skip-to-content",
+        "cls": "dcls-skip-link"
+      },
+      {
+        "tag": "HEADER",
+        "id": "",
+        "cls": "header"
+      },
+      {
+        "tag": "SECTION",
+        "id": "dcls-nasa-3d-observatory",
+        "cls": "dcls-nasa-3d-deck"
+      },
+      {
+        "tag": "SECTION",
+        "id": "ttc-subject-switcher",
+        "cls": "ttc-subject-switcher"
+      },
+      {
+        "tag": "MAIN",
+        "id": "dcls-main-content",
+        "cls": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "modal",
+        "cls": "modal"
+      }
+    ],
+    "mainChildren": [
+      {
+        "tag": "SECTION",
+        "id": "dcls-sgk-top-banner",
+        "cls": "dcls-sgk-top-banner"
+      },
+      {
+        "tag": "SECTION",
+        "id": "dcls-ttc-thica-strip",
+        "cls": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "tabs",
+        "cls": "grade-tabs"
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "cls": "toolbar"
+      }
+    ],
+    "english": "🌱\nTiếng Anh 12 · đang chờ OCR\n159/159 trang đã chuyển ảnh · 0 trang đã OCR. Chưa có bài học để hiển thị.",
+    "width": 1440,
+    "status": 200,
+    "errors": [
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: the server responded with a status of 503 (Offline Unavailable)",
+      "Failed to load resource: the server responded with a status of 503 (Offline Unavailable)",
+      "Failed to load resource: the server responded with a status of 503 (Offline Unavailable)",
+      "Failed to load resource: the server responded with a status of 503 (Offline Unavailable)"
+    ],
+    "blockedExternal": [
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js",
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js",
+      "https://www.youtube-nocookie.com/embed/k9J7SCuAR0I?rel=0",
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js",
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js",
+      "https://www.youtube-nocookie.com/embed/hp7ObUoXOd4?rel=0",
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js",
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js"
+    ],
+    "englishLessonCount": 0,
+    "englishStatusVisible": false
+  },
+  {
+    "subject": "toan",
+    "title": "Toán học · Lớp 11 · 24 bài",
+    "lessons": 24,
+    "historyLessons": 24,
+    "chapters": 6,
+    "katex": true,
+    "autoRender": true,
+    "viewport": 390,
+    "scrollWidth": 390,
+    "subjectRect": {
+      "top": 594.703125,
+      "height": 524.671875,
+      "visible": true
+    },
+    "bodyChildren": [
+      {
+        "tag": "DIV",
+        "id": "",
+        "cls": "dcls-nasa-telemetry-ribbon"
+      },
+      {
+        "tag": "A",
+        "id": "dcls-skip-to-content",
+        "cls": "dcls-skip-link"
+      },
+      {
+        "tag": "HEADER",
+        "id": "",
+        "cls": "header"
+      },
+      {
+        "tag": "SECTION",
+        "id": "dcls-nasa-3d-observatory",
+        "cls": "dcls-nasa-3d-deck"
+      },
+      {
+        "tag": "SECTION",
+        "id": "ttc-subject-switcher",
+        "cls": "ttc-subject-switcher"
+      },
+      {
+        "tag": "MAIN",
+        "id": "dcls-main-content",
+        "cls": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "modal",
+        "cls": "modal"
+      }
+    ],
+    "mainChildren": [
+      {
+        "tag": "SECTION",
+        "id": "dcls-sgk-top-banner",
+        "cls": "dcls-sgk-top-banner"
+      },
+      {
+        "tag": "SECTION",
+        "id": "dcls-ttc-thica-strip",
+        "cls": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "tabs",
+        "cls": "grade-tabs"
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "cls": "toolbar"
+      }
+    ],
+    "english": "🌱\nTiếng Anh 12 · đang chờ OCR\n159/159 trang đã chuyển ảnh · 0 trang đã OCR. Chưa có bài học để hiển thị.",
+    "width": 390,
+    "status": 200,
+    "errors": [
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED"
+    ],
+    "blockedExternal": [
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js",
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js"
+    ],
+    "modalOpen": true,
+    "mathRendered": true,
+    "mediaHub": true,
+    "figureCount": 0,
+    "coverageNote": "Khối 11 • CHƯƠNG I. HÀM SỐ LƯỢNG GIÁC VÀ PHƯƠNG TRÌNH LƯỢNG GIÁC\n🔦\nĐèn Soi Sử Liệu\n🔊\nNghe đọc bài\nA−\n100%\nA+\n×\nBài 1. Giá trị lượng giác của góc lượng giác\n📕\nTrang SGK Màu (12) & Infographic HD\n🎬\nVideo Bài Giảng (5) & Podcast AI\n📖\nNội Dung SGK & Giải Bài Tập\n⚖️\nMở Rộng & Đối Chiếu 3 Bộ Sách\n🎯\nLuyện Đề Bài Học (0 Câu)\nMục tiêu bài học (SGK Toán 11, Tập một – KNTT, trang 5)\nNhận biết khái niệm góc lượng giác, số đo của góc lượng giác và hệ thức Chasles.\nHiểu đơn vị đo góc rađian, quy đổi thành thạo giữa độ và rađian, tính được độ dài cung tròn \n𝑙\n=\n𝑅\n𝛼\nl=Rα.\nXác định điểm biểu diễn góc \n𝛼\nα trên đường tròn lượng giác và định nghĩa \ncos\n⁡\n𝛼\n,\nsin\n⁡\n𝛼\n,\ntan\n⁡\n𝛼\n,\ncot\n⁡\n𝛼\ncosα,sinα,tanα,cotα.\nVận",
+    "escapedDollar": {
+      "katex": 1,
+      "text": "Giá sách là E = mc^2$."
+    },
+    "englishLessonCount": 0,
+    "englishStatusVisible": false
+  },
+  {
+    "subject": "vatli",
+    "title": "Vật lí · Lớp 10 · 17 bài",
+    "lessons": 17,
+    "historyLessons": 17,
+    "chapters": 4,
+    "katex": true,
+    "autoRender": true,
+    "viewport": 390,
+    "scrollWidth": 390,
+    "subjectRect": {
+      "top": 594.703125,
+      "height": 524.671875,
+      "visible": true
+    },
+    "bodyChildren": [
+      {
+        "tag": "DIV",
+        "id": "",
+        "cls": "dcls-nasa-telemetry-ribbon"
+      },
+      {
+        "tag": "A",
+        "id": "dcls-skip-to-content",
+        "cls": "dcls-skip-link"
+      },
+      {
+        "tag": "HEADER",
+        "id": "",
+        "cls": "header"
+      },
+      {
+        "tag": "SECTION",
+        "id": "dcls-nasa-3d-observatory",
+        "cls": "dcls-nasa-3d-deck"
+      },
+      {
+        "tag": "SECTION",
+        "id": "ttc-subject-switcher",
+        "cls": "ttc-subject-switcher"
+      },
+      {
+        "tag": "MAIN",
+        "id": "dcls-main-content",
+        "cls": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "modal",
+        "cls": "modal"
+      }
+    ],
+    "mainChildren": [
+      {
+        "tag": "SECTION",
+        "id": "dcls-sgk-top-banner",
+        "cls": "dcls-sgk-top-banner"
+      },
+      {
+        "tag": "SECTION",
+        "id": "dcls-ttc-thica-strip",
+        "cls": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "tabs",
+        "cls": "grade-tabs"
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "cls": "toolbar"
+      }
+    ],
+    "english": "🌱\nTiếng Anh 12 · đang chờ OCR\n159/159 trang đã chuyển ảnh · 0 trang đã OCR. Chưa có bài học để hiển thị.",
+    "width": 390,
+    "status": 200,
+    "errors": [
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: the server responded with a status of 503 (Offline Unavailable)",
+      "Failed to load resource: the server responded with a status of 503 (Offline Unavailable)"
+    ],
+    "blockedExternal": [
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js",
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js",
+      "https://www.youtube-nocookie.com/embed/k9J7SCuAR0I?rel=0",
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js",
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js"
+    ],
+    "modalOpen": true,
+    "mathRendered": true,
+    "mediaHub": true,
+    "figureCount": 0,
+    "coverageNote": "Khối 10 • Chương I: Mở đầu\n🔦\nĐèn Soi Sử Liệu\n🔊\nNghe đọc bài\nA−\n100%\nA+\n×\nBài 1: Làm quen với Vật lí\n📕\nTrang SGK Màu (5) & Infographic HD\n🎬\nVideo Bài Giảng (5) & Podcast AI\n📖\nNội Dung SGK & Giải Bài Tập\n⚖️\nMở Rộng & Đối Chiếu 3 Bộ Sách\n🎯\nLuyện Đề Bài Học (0 Câu)\nMục tiêu & Mở đầu (SGK trang 6 – 7, PDF trang 7 – 8)\nKhởi động (trang 7): Ba nhà vật lí tiêu biểu cho ba cột mốc phát triển:\nGalilei (Ga-li-lê, 1564 – 1642): Cha đẻ của phương pháp thực nghiệm, đặt nền móng cho cơ học thực nghiệm bằng thí nghiệm rơi của các vật và kính thiên văn.\nNewton (Niu-tơn, 1642 – 1727): Người xây dựng hệ thống cơ học cổ điển, ba định luật chuyển động và định luật vạn vật hấp dẫn (công bố năm 1687).\nEinstein (An",
+    "escapedDollar": {
+      "katex": 1,
+      "text": "Giá sách là E = mc^2$."
+    },
+    "englishLessonCount": 0,
+    "englishStatusVisible": false
+  },
+  {
+    "subject": "lichsu",
+    "title": "Chương trình Lịch sử Lớp 10",
+    "lessons": 0,
+    "historyLessons": 13,
+    "chapters": 0,
+    "katex": true,
+    "autoRender": true,
+    "viewport": 390,
+    "scrollWidth": 390,
+    "subjectRect": {
+      "top": 1916.25,
+      "height": 484.671875,
+      "visible": true
+    },
+    "bodyChildren": [
+      {
+        "tag": "DIV",
+        "id": "",
+        "cls": "dcls-nasa-telemetry-ribbon"
+      },
+      {
+        "tag": "A",
+        "id": "dcls-skip-to-content",
+        "cls": "dcls-skip-link"
+      },
+      {
+        "tag": "HEADER",
+        "id": "",
+        "cls": "header"
+      },
+      {
+        "tag": "SECTION",
+        "id": "dcls-nasa-3d-observatory",
+        "cls": "dcls-nasa-3d-deck"
+      },
+      {
+        "tag": "SECTION",
+        "id": "ttc-subject-switcher",
+        "cls": "ttc-subject-switcher"
+      },
+      {
+        "tag": "MAIN",
+        "id": "dcls-main-content",
+        "cls": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "modal",
+        "cls": "modal"
+      }
+    ],
+    "mainChildren": [
+      {
+        "tag": "SECTION",
+        "id": "dcls-sgk-top-banner",
+        "cls": "dcls-sgk-top-banner"
+      },
+      {
+        "tag": "SECTION",
+        "id": "dcls-ttc-thica-strip",
+        "cls": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "tabs",
+        "cls": "grade-tabs"
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "cls": "toolbar"
+      }
+    ],
+    "english": "🌱\nTiếng Anh 12 · đang chờ OCR\n159/159 trang đã chuyển ảnh · 0 trang đã OCR. Chưa có bài học để hiển thị.",
+    "width": 390,
+    "status": 200,
+    "errors": [
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: net::ERR_FAILED",
+      "Failed to load resource: the server responded with a status of 503 (Offline Unavailable)",
+      "Failed to load resource: the server responded with a status of 503 (Offline Unavailable)",
+      "Failed to load resource: the server responded with a status of 503 (Offline Unavailable)",
+      "Failed to load resource: the server responded with a status of 503 (Offline Unavailable)"
+    ],
+    "blockedExternal": [
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js",
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js",
+      "https://www.youtube-nocookie.com/embed/k9J7SCuAR0I?rel=0",
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js",
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js",
+      "https://www.youtube-nocookie.com/embed/hp7ObUoXOd4?rel=0",
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js",
+      "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js"
+    ],
+    "englishLessonCount": 0,
+    "englishStatusVisible": false
+  }
+]

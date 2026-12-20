@@ -1,0 +1,124 @@
+[
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "title": "Dấu Chân Lịch Sử — Hành Trình Bốn Ngàn Năm",
+    "h1": "DẤU CHÂN\nLỊCH SỬ",
+    "grade11": null,
+    "page": "index.html"
+  },
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "title": "Đại Việt Hùng Ca - Báo Danh Nhập Ngũ",
+    "h1": "ĐẠI VIỆT HÙNG CA",
+    "grade11": null,
+    "page": "dang-nhap.html"
+  },
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "title": "Dấu Chân Lịch Sử — Sảnh Chính",
+    "h1": "Chọn Hành Trình Của Bạn",
+    "grade11": null,
+    "page": "trang-chinh.html"
+  },
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "title": "Tàng Thư Các - Kho Tàng Tri Thức Lịch Sử",
+    "h1": "TÀNG THƯ CÁC - KHO TÀNG TRI THỨC LỊCH SỬ",
+    "grade11": null,
+    "page": "tang-thu-cac.html?mon=toan",
+    "subjectTop": 423.703125,
+    "markedTitleKept": true,
+    "doneLessons": 1,
+    "scienceProgress": "Toán học · Đã học: 1 / 40 bài\n3%",
+    "savedProgress": "Toán học · Đã học: 1 / 40 bài\n3%"
+  },
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "title": "Thao Trường Khảo Thí Lịch Sử 12 - Chuẩn Bộ GD&ĐT 2025",
+    "h1": "⚔️ THAO TRƯỜNG KHẢO THÍ",
+    "grade11": true,
+    "page": "thao-truong.html?grade=11"
+  },
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "title": "Quần Anh Hội — Diễn Đàn Đàm Luận Lịch Sử Đại Việt",
+    "h1": "QUẦN ANH HỘI",
+    "grade11": null,
+    "page": "quan-anh-hoi.html"
+  },
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "title": "Không tìm thấy video — Dấu Chân Lịch Sử",
+    "h1": "Tiêu đề video",
+    "grade11": null,
+    "page": "video-phat.html"
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "title": "Dấu Chân Lịch Sử — Hành Trình Bốn Ngàn Năm",
+    "h1": "DẤU CHÂN\nLỊCH SỬ",
+    "grade11": null,
+    "page": "index.html"
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "title": "Đại Việt Hùng Ca - Báo Danh Nhập Ngũ",
+    "h1": "ĐẠI VIỆT HÙNG CA",
+    "grade11": null,
+    "page": "dang-nhap.html"
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "title": "Dấu Chân Lịch Sử — Sảnh Chính",
+    "h1": "Chọn Hành Trình Của Bạn",
+    "grade11": null,
+    "page": "trang-chinh.html"
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "title": "Tàng Thư Các - Kho Tàng Tri Thức Lịch Sử",
+    "h1": "TÀNG THƯ CÁC - KHO TÀNG TRI THỨC LỊCH SỬ",
+    "grade11": null,
+    "page": "tang-thu-cac.html?mon=toan",
+    "subjectTop": 594.703125,
+    "markedTitleKept": true,
+    "doneLessons": 1,
+    "scienceProgress": "Toán học · Đã học: 1 / 40 bài\n3%",
+    "savedProgress": "Toán học · Đã học: 1 / 40 bài\n3%"
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "title": "Thao Trường Khảo Thí Lịch Sử 12 - Chuẩn Bộ GD&ĐT 2025",
+    "h1": "⚔️ THAO TRƯỜNG KHẢO THÍ",
+    "grade11": true,
+    "page": "thao-truong.html?grade=11"
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "title": "Quần Anh Hội — Diễn Đàn Đàm Luận Lịch Sử Đại Việt",
+    "h1": "QUẦN ANH HỘI",
+    "grade11": null,
+    "page": "quan-anh-hoi.html"
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "title": "Không tìm thấy video — Dấu Chân Lịch Sử",
+    "h1": "Tiêu đề video",
+    "grade11": null,
+    "page": "video-phat.html"
+  }
+]

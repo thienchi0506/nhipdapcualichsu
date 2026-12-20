@@ -42,13 +42,12 @@
   const THEME_STORAGE_KEY = 'dcls_theme_v2';
   const MODULE_TIMEOUT_MS = 8000;
 
-  // Danh sách 9 phân hệ cốt lõi theo đúng thứ tự phụ thuộc kiến trúc (kèm NASA 3D Engine)
+  // Danh sách 8 phân hệ cốt lõi theo đúng thứ tự phụ thuộc kiến trúc
   const CORE_MODULE_SEQUENCE = Object.freeze([
     { file: 'icons-dongson.js', priority: 'auto', group: 'foundation' },
     { file: 'overlays.js', priority: 'auto', group: 'foundation' },
     { file: 'app-shell.js', priority: 'auto', group: 'shell' },
     { file: 'motion.js', priority: 'auto', group: 'shell' },
-    { file: 'nasa-3d-engine.js', priority: 'auto', group: 'nasa3d' },
     { file: 'su-quan-copilot.js', priority: 'auto', group: 'copilot' },
     { file: 'performance-cwv.js', priority: 'low', group: 'quality' },
     { file: 'a11y-wcag.js', priority: 'auto', group: 'quality' },

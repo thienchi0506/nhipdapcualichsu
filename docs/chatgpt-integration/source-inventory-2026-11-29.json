@@ -1,0 +1,2414 @@
+{
+  "reviewDate": "2026-11-29",
+  "method": "Full-byte read and SHA-256 inventory of current code/configuration files; not a complete semantic review. Excludes .git, node_modules, virtual environments, backups, binary media and this report directory.",
+  "fileCount": 401,
+  "totalBytes": 275374494,
+  "files": [
+    {
+      "path": "agent1_constitution_guardian_check.py",
+      "bytes": 2466,
+      "lines": 72,
+      "sha256": "a2d8022e5a5f907df50f20e7292ac5acabe2dbf6cc1c6bbf70551e16b0bed3f9"
+    },
+    {
+      "path": "audit_templates.py",
+      "bytes": 1806,
+      "lines": 45,
+      "sha256": "0829eff35614e6eb8ae5fba3923804ad3cf350308e4dddaceac5c8933b3a32ea"
+    },
+    {
+      "path": "certificate-generator.css",
+      "bytes": 18061,
+      "lines": 563,
+      "sha256": "7bb9c5f107ef8d26126b8d7abfe9ae554259016a53cc65f989de948af77f186f"
+    },
+    {
+      "path": "certificate-generator.js",
+      "bytes": 17359,
+      "lines": 460,
+      "sha256": "2b5885b89bb2c5e2dc83cea5de7a0521966c8c35f2e0f9e41b3f54696a71acbb"
+    },
+    {
+      "path": "check_before_cov.py",
+      "bytes": 395,
+      "lines": 12,
+      "sha256": "2a201d05708c260483954f7c28318b6d40e03d0e636c9e02548a6bf33bedcac3"
+    },
+    {
+      "path": "check_between_f1_cov.py",
+      "bytes": 444,
+      "lines": 13,
+      "sha256": "771389ffd121b966af195786916ed84f47d6ec2039cd3b68877b0883e35e9b94"
+    },
+    {
+      "path": "check_fire_insertion.py",
+      "bytes": 850,
+      "lines": 23,
+      "sha256": "19124d0cec4bacc3c3dea88d5d16cb00939d1cbb3386ba405e2ea0ecfd2148fe"
+    },
+    {
+      "path": "check_front_comm.py",
+      "bytes": 384,
+      "lines": 13,
+      "sha256": "1934c963ad51c226626c6b5eaecf114357f80eb58d9d10af6fbaf3f44c2c4e74"
+    },
+    {
+      "path": "check_front_target.py",
+      "bytes": 267,
+      "lines": 10,
+      "sha256": "e4979d4b06e667d06a571ce7b8cbcfa900847372ce40917160f2da54842e47ee"
+    },
+    {
+      "path": "check_nhu_nguyet_hooks.py",
+      "bytes": 457,
+      "lines": 13,
+      "sha256": "e39a5efeeca4d8925cb08eca1ca23d13ad6a895de9e1056ac498a4a4188bce4d"
+    },
+    {
+      "path": "check_surroundings_fire.py",
+      "bytes": 589,
+      "lines": 16,
+      "sha256": "16402e7c658d70e7bde325adf569028b2da86eef59c4f2cda74d91063cf4bc8d"
+    },
+    {
+      "path": "check_targets_fire.py",
+      "bytes": 589,
+      "lines": 12,
+      "sha256": "1fda67eb71d78e1562c6e5a8e6a3321d038147c494099f1d284d8c57d87f4168"
+    },
+    {
+      "path": "check_trang_chinh_targets.py",
+      "bytes": 478,
+      "lines": 16,
+      "sha256": "2c72c113b6a556f5b974344770177b227600f503686e3b7f7697f3d93b121df8"
+    },
+    {
+      "path": "cloudinary-config.js",
+      "bytes": 318,
+      "lines": 8,
+      "sha256": "b531929da941ce47cd1fa741b0b4b00b9a99a12568e3d2ac735c1d8bc8269a87"
+    },
+    {
+      "path": "dang-nhap.html",
+      "bytes": 67044,
+      "lines": 1730,
+      "sha256": "66ff4fce32c91f26f3985594dd8ab6e85674a79cf6d448e138eabc72f066efb8"
+    },
+    {
+      "path": "deep_audit.py",
+      "bytes": 4351,
+      "lines": 110,
+      "sha256": "a43b92e26bf99b86cced35d8fc0e995f57ddbe75ccc3c8a1156c878c34031897"
+    },
+    {
+      "path": "find_cov_hdr.py",
+      "bytes": 458,
+      "lines": 13,
+      "sha256": "0613fb04142f7bd9b87c9e3eeaf15e61851198df5c732e990feb34cd3430c743"
+    },
+    {
+      "path": "firebase-config.js",
+      "bytes": 938,
+      "lines": 24,
+      "sha256": "8ed26e18a860043a282f964f34d5479d09d70f3684eaea47e1c68bd5ad2ab4fd"
+    },
+    {
+      "path": "firestore.rules",
+      "bytes": 10331,
+      "lines": 192,
+      "sha256": "e302fc10962037769a9bc457a036cc171b921f6fe5e612ab41b72dbbc0548f18"
+    },
+    {
+      "path": "game-runtime.css",
+      "bytes": 26974,
+      "lines": 789,
+      "sha256": "1d31d1f1b6ce07c16181f20f37d2e337a9e29a6bbdf40bf21cfde8ea25dbc92c"
+    },
+    {
+      "path": "game-runtime.js",
+      "bytes": 13600,
+      "lines": 222,
+      "sha256": "f28ca1cd322d9c59c4c254d0f1f7266614604f4b08cf26f7f8cd84be28150e9a"
+    },
+    {
+      "path": "game-upgrades-2d.js",
+      "bytes": 4787,
+      "lines": 80,
+      "sha256": "b596cf3e4547191df96a579f3e395bdd97d28e6fe48f47b6606f6a2c86686b29"
+    },
+    {
+      "path": "game-upgrades-3d.js",
+      "bytes": 20299,
+      "lines": 309,
+      "sha256": "c4adf3e17ca698bf34f803dc96b0099b49394ccc395545892baed6ac3d8260eb"
+    },
+    {
+      "path": "gen_models_data.py",
+      "bytes": 2469,
+      "lines": 68,
+      "sha256": "dc29754d9ca742eaeb331a683eb9be56ad13db49deb29e5f341bcf6668cac02c"
+    },
+    {
+      "path": "grade10-exams.js",
+      "bytes": 3155507,
+      "lines": 29194,
+      "sha256": "2484b5f103fb3f7e95263b7a95bba44251125fe3bb2a3f1f1033f241af7e48ae"
+    },
+    {
+      "path": "grade11-exams.js",
+      "bytes": 3329099,
+      "lines": 30180,
+      "sha256": "e31849d9b4654887de319117ead005f0f7392adb7aecf6ace65181c75a5f6e85"
+    },
+    {
+      "path": "index.html",
+      "bytes": 363462,
+      "lines": 2193,
+      "sha256": "2b9f60dbee711f7ad7adeee0ae7f1fea05cc2c5688c2b1413190738645b93bca"
+    },
+    {
+      "path": "inspect_campaign.py",
+      "bytes": 212,
+      "lines": 10,
+      "sha256": "6aa6438e4ff8e58e50515e628b28111f50b051fde66996e4a89531ca87503f13"
+    },
+    {
+      "path": "inspect_canvas.py",
+      "bytes": 187,
+      "lines": 9,
+      "sha256": "c364cbf3cc91fbeb4df3d1b505af7ae3508d3cd9dac1fd3590cf4abc826b92f6"
+    },
+    {
+      "path": "inspect_canvas_shockwave.py",
+      "bytes": 186,
+      "lines": 9,
+      "sha256": "915d645649fa5e0eba438754e65ee65f0cf9dd6a3d88d466bac7208f2c4d974f"
+    },
+    {
+      "path": "inspect_khoitao.py",
+      "bytes": 446,
+      "lines": 15,
+      "sha256": "997663776b662c9d1539b5d7e7ca658a4d471b8c8ba48c253798a6be770f5c19"
+    },
+    {
+      "path": "kho-de-tong-hop.js",
+      "bytes": 58441099,
+      "lines": 260671,
+      "sha256": "51b78214278fb2ef77eff5bc46653563ecd569c4862e0f329bba31af417e0996"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2874,
+      "lines": 102,
+      "sha256": "fed3a371cdfaee05c3f21848166ba0cb086be5042ca6fda01feb9c80655dc217"
+    },
+    {
+      "path": "mobile-exam-nav.css",
+      "bytes": 16841,
+      "lines": 430,
+      "sha256": "200a7f79ddff2241b4af12368fd74a4c784543a5c20c136a8898fc753c126104"
+    },
+    {
+      "path": "mobile-exam-nav.js",
+      "bytes": 10969,
+      "lines": 294,
+      "sha256": "21bc4455e6025db7d30812a033a886fcd21b1c2af6367092aef017fc473dcf38"
+    },
+    {
+      "path": "museum-notes-data.json",
+      "bytes": 27596,
+      "lines": 2,
+      "sha256": "1d3a8fa6afcea7a1a0f5fe11e6de24c592e14562d266207a7a3a828ec51cf9cb"
+    },
+    {
+      "path": "museum-notes.css",
+      "bytes": 19201,
+      "lines": 562,
+      "sha256": "b83298706ba3f0cde9fd3ae7a8721e8d6a17badf47dd9031d2fedbad93d4a249"
+    },
+    {
+      "path": "museum-notes.js",
+      "bytes": 9655,
+      "lines": 210,
+      "sha256": "e87b415a87b68b6f77b0621a9299909241796f653faaffde2d01e7676fcf93af"
+    },
+    {
+      "path": "pwa-client.js",
+      "bytes": 73950,
+      "lines": 1881,
+      "sha256": "ec5e3b68abb5a561cddf23a37e3b2ca21049446c664da922c6ccc3152c49ddca"
+    },
+    {
+      "path": "quan-anh-hoi-admin-config.js",
+      "bytes": 283,
+      "lines": 4,
+      "sha256": "58e7dabd07c3f087a819b3d155da6d5a7c0e95f31e9c8ce59ffd03066fffa8d2"
+    },
+    {
+      "path": "quan-anh-hoi.html",
+      "bytes": 329238,
+      "lines": 7318,
+      "sha256": "1c5e1e35baeec4477f4a227946326d93259f29cb4e1acaba7300f4f034ca0636"
+    },
+    {
+      "path": "sa-ban-3d.html",
+      "bytes": 637526,
+      "lines": 12760,
+      "sha256": "465db93fa812ee64937ab5e6542aec99e2c50eda571f0d8e985447091bb236a3"
+    },
+    {
+      "path": "sa-ban-nhu-nguyet.html",
+      "bytes": 198586,
+      "lines": 4154,
+      "sha256": "462aa7d9be61af13bdbd4b054a2266ac553310c4a8fd934a917f96b3d4956272"
+    },
+    {
+      "path": "sa-ban.html",
+      "bytes": 611557,
+      "lines": 13485,
+      "sha256": "60f2a9c40d567bc0dd68ee0f68eb8e37e5e8e28c602e9af869085e3b5d430c7a"
+    },
+    {
+      "path": "sanh-game.html",
+      "bytes": 141396,
+      "lines": 3066,
+      "sha256": "1f9b321b0379b2202fc72e267a9e6e1438cc01ef2f52af9734604e2c0ac2cab5"
+    },
+    {
+      "path": "sgk-multimedia-bundle.js",
+      "bytes": 45997042,
+      "lines": 6,
+      "sha256": "3ee2ce470b67a294f0e434caac4294d9b9d9ae9ee07be5c36f51ceb8ff4d7b71"
+    },
+    {
+      "path": "site-account.js",
+      "bytes": 50603,
+      "lines": 1168,
+      "sha256": "f661807d0cad3c2ed5fe7c7c41020dd7323d67da98aa2b55241ed3a3d98c4706"
+    },
+    {
+      "path": "site-music.js",
+      "bytes": 66859,
+      "lines": 1643,
+      "sha256": "10a87381aee7e727526f571bae7e9c9e59716d6ddd4b61596d6bab0e74dbe2c4"
+    },
+    {
+      "path": "storage.rules",
+      "bytes": 472,
+      "lines": 15,
+      "sha256": "eb96fa68f841ce20a3e95eb35b572bea0c35d4d339311fd38f76267fcd1791c1"
+    },
+    {
+      "path": "su-quan-ao.css",
+      "bytes": 53120,
+      "lines": 1832,
+      "sha256": "378c9f54b7694fd4199e9826eaf440347b0386545f2ad85a1823a9d911c51554"
+    },
+    {
+      "path": "su-quan-ao.js",
+      "bytes": 175414,
+      "lines": 2933,
+      "sha256": "d74c170cf6e8762a2e349e68c7dd262715b4175656a56dd77320eee8c64736d1"
+    },
+    {
+      "path": "sw.js",
+      "bytes": 12864,
+      "lines": 387,
+      "sha256": "135eedf91dd2e296dac15a1d0181ad448e65d23e737e8769ff54a4b741a302ee"
+    },
+    {
+      "path": "tang-thu-cac.html",
+      "bytes": 388610,
+      "lines": 4016,
+      "sha256": "8512dc04849b2e042aca772cdb8740448fbf11e149e58728a84e4103d929377a"
+    },
+    {
+      "path": "test_fire_motifs.py",
+      "bytes": 976,
+      "lines": 34,
+      "sha256": "bb5cb95f2ca390a6a36b760b96a0e1ab424a77da2c9e2e3c8c27de2fdbabcb27"
+    },
+    {
+      "path": "test_prompt12_17.py",
+      "bytes": 3877,
+      "lines": 64,
+      "sha256": "707889def4461c139ec54cf15cbb8de96a7d868a341023686de1a49722602ff3"
+    },
+    {
+      "path": "test_script_0.js",
+      "bytes": 177,
+      "lines": 6,
+      "sha256": "4135dafe08c83650a6d02db932438304a8d59866f09f12562f52abaab6f3454d"
+    },
+    {
+      "path": "thao-truong.html",
+      "bytes": 15931870,
+      "lines": 143000,
+      "sha256": "50dad72ac6266edfc6202cad70d8cf907cd58ff20c80094c6f2af4a7b146aa1b"
+    },
+    {
+      "path": "theme-controller.js",
+      "bytes": 21181,
+      "lines": 529,
+      "sha256": "c13fc65349bbc4214db4ca935933b366c81811dd42fa0da7d8f67f20fde08896"
+    },
+    {
+      "path": "theme-truc-thu.css",
+      "bytes": 60183,
+      "lines": 1736,
+      "sha256": "7cfdd47485ccc524b979f57e38c8dbd149522f9043113233dfb4db9c04586540"
+    },
+    {
+      "path": "tran-do-nhap-vai.html",
+      "bytes": 224235,
+      "lines": 4948,
+      "sha256": "b8a1d4aa85a5173b7679348be3020d764f5fbed5e297b26543987de9fbc2f99e"
+    },
+    {
+      "path": "trang-chinh.html",
+      "bytes": 1711147,
+      "lines": 15872,
+      "sha256": "b0cb9c97e4b152219b00d21e09b5a731f7654dcc0ea9384c1fcc7af06ddb5c64"
+    },
+    {
+      "path": "video-phat.html",
+      "bytes": 84167,
+      "lines": 1727,
+      "sha256": "746ae15e6337ea7cdce11528f68bb47996baf06b386c69429f20f21479595ab6"
+    },
+    {
+      "path": "artifacts/game-upgrade/after-initial.json",
+      "bytes": 4013,
+      "lines": 167,
+      "sha256": "8cb9330b99ec34ea005eaf197dd4884ff151ec9b40f288f9693a6a93f0bf886d"
+    },
+    {
+      "path": "artifacts/game-upgrade/baseline.json",
+      "bytes": 14054,
+      "lines": 280,
+      "sha256": "ab7711e606fb857c121da55709f44c5100f1a260a49a8db54d23d229bd2c74e2"
+    },
+    {
+      "path": "artifacts/game-upgrade/diagnose.json",
+      "bytes": 4760,
+      "lines": 171,
+      "sha256": "d57e9bd85c7ae3a3bc680256e6e22023c3d3a688b44950f4bda072ed8350d506"
+    },
+    {
+      "path": "artifacts/game-upgrade/regression.json",
+      "bytes": 31498,
+      "lines": 782,
+      "sha256": "94c5be1c59cb9e6b2267fbd6275d5f293f73c7e4c9519b696d594ad4a2063f04"
+    },
+    {
+      "path": "artifacts/game-upgrade/render-fixed.json",
+      "bytes": 22689,
+      "lines": 450,
+      "sha256": "5e15a2c78f9a4662b6a54c83d3a892cbbeeb4ed2fa927e5157e591132da3382e"
+    },
+    {
+      "path": "docs/game-bach-dang-938/gameplay-defaults.json",
+      "bytes": 4691,
+      "lines": 112,
+      "sha256": "1eb5eb647538057be7f48c72b8d5f9932beb0718bf83ac5ceed8f5de329f2f66"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/audit_capture.py",
+      "bytes": 14949,
+      "lines": 265,
+      "sha256": "89ed3d25f67c27d4532306cce139fcc941c3dea1524c43e7aa591ae8b6931471"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/audit_flows.py",
+      "bytes": 16769,
+      "lines": 243,
+      "sha256": "55932160023a70a991a1c8aef21d4df1842088dd31d547ef850137f98e511c3a"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/architecture-2026-11-01/design-validation.json",
+      "bytes": 3860,
+      "lines": 142,
+      "sha256": "62792b8f75ca55b462e03f3e824bb12204922c212ba8420b4310332d86b41a94"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/architecture-2026-11-01/tracked-hashes-after.json",
+      "bytes": 24344,
+      "lines": 238,
+      "sha256": "9b1bebe6274b3a185efea8ec19757db0cada795cb095821c8649ee5d5760e1d6"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/architecture-2026-11-01/tracked-hashes-before.json",
+      "bytes": 24344,
+      "lines": 238,
+      "sha256": "9b1bebe6274b3a185efea8ec19757db0cada795cb095821c8649ee5d5760e1d6"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/architecture-2026-11-01/validate_design.py",
+      "bytes": 5856,
+      "lines": 100,
+      "sha256": "c4b573ced5ee7acd030f8857a02d297fdccbd2ba82e6fd50bf404a419ce0e29a"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/army-2026-11-02/army-benchmark.json",
+      "bytes": 6543,
+      "lines": 246,
+      "sha256": "6556fb377416df6c268b355a8d625016542482b102c4b33544af34cdae95e2a6"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/army-2026-11-02/army-core.json",
+      "bytes": 4818,
+      "lines": 186,
+      "sha256": "e68ac4435329de973a10240441873ecaa5770d68cdad2ba9ce14db4c49aae654"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/army-2026-11-02/army-scene.json",
+      "bytes": 157,
+      "lines": 11,
+      "sha256": "11a198f1fe34977640209ba136ca8afe5d976aa249bd9f5791960960677e8730"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/army-2026-11-02/army-ui.json",
+      "bytes": 2519,
+      "lines": 100,
+      "sha256": "2ca627bb4e566efcc38387e9d98e60947df859b722ab37e4fcc36d00697de22e"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/army-2026-11-02/benchmark.py",
+      "bytes": 1254,
+      "lines": 24,
+      "sha256": "7b5fbd094206b4714fdd0140999e0de20e5c4f4a1cb40b43075cbe121a07a927"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/army-2026-11-02/browser-checks.json",
+      "bytes": 26521,
+      "lines": 1103,
+      "sha256": "c8b2d3c57cfecb3aff4f0a4baa2d2e61c7ce130779a30794875976d2ef4417d5"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/army-2026-11-02/character-checks.json",
+      "bytes": 19615,
+      "lines": 722,
+      "sha256": "a531a59b3a02ae078d2ec19720223a2fe052ce7d98c7cee0793bafab39931d9d"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/army-2026-11-02/check_army_core.py",
+      "bytes": 827,
+      "lines": 18,
+      "sha256": "bf011f912c5255463ed9ce9fa5f14e1b340ea9ab9ef82978d7d35bc373ecb6fd"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/army-2026-11-02/check_army_scene.py",
+      "bytes": 690,
+      "lines": 17,
+      "sha256": "d3a1dd45e40febb02b5701b0c1be784bed24e339bd90f5b90bc113069f1475b1"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/army-2026-11-02/check_army_ui.py",
+      "bytes": 6855,
+      "lines": 75,
+      "sha256": "75c23e29442276784aeb70276dae9806a17986e41e50093f28edb78200fbbb8b"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/army-2026-11-02/check_combat.py",
+      "bytes": 10178,
+      "lines": 138,
+      "sha256": "6c46ff92045dc743abacb46ef9c422c9c71b51ba73ba2511825f6dd77c9189c8"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/army-2026-11-02/check_edges.py",
+      "bytes": 11306,
+      "lines": 171,
+      "sha256": "3d7260521a2fbabab00df30cd909af292d7cdc569baf678df5a0d04351d09970"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/army-2026-11-02/check_shell_regression.py",
+      "bytes": 10677,
+      "lines": 167,
+      "sha256": "db5a518e03ac795b07b0abca566580dfb3387151913a820688c8c08e347fa51a"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/army-2026-11-02/check_source.py",
+      "bytes": 4285,
+      "lines": 51,
+      "sha256": "f3bc077f9f18fa6f65153a149e88b0f1fb9e0de6f967e201790855ce7c7b639e"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/army-2026-11-02/combat-ui-checks.json",
+      "bytes": 41681,
+      "lines": 1491,
+      "sha256": "d44f251e357cf14358ca92a4ba5f5c8e43a13ab035586b4f7ab4a582a1c168b7"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/army-2026-11-02/edge-checks.json",
+      "bytes": 6000,
+      "lines": 250,
+      "sha256": "0109a085de8a753997844e8f260fa26aa1c2ad834657d8a9fd0bfa9bd5c15fb7"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/army-2026-11-02/source-integrity.json",
+      "bytes": 5804,
+      "lines": 141,
+      "sha256": "a6420c80653bc7abf99f4dec1a102c5095c39f9248e89e8bacc489dc1f9d57ec"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/audit-2026-11-01/additional-source-checks.json",
+      "bytes": 963,
+      "lines": 52,
+      "sha256": "a24c7060e4ed4f4218d655875fa7684a2fe8d2e6c6dad77557efb861191ab51a"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/audit-2026-11-01/audit-summary.json",
+      "bytes": 1672,
+      "lines": 66,
+      "sha256": "02e4af9fc6d06a4d305914f5b1392fb366a763b559981c98e36ed0d4a8aebf41"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/audit-2026-11-01/browser-flows-2d-roundtrip.json",
+      "bytes": 42310,
+      "lines": 1308,
+      "sha256": "7838d6884378b3ce308cd6a17fb8b3795f4e06c65674fee2071233aee4e6b3ff"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/audit-2026-11-01/browser-flows-3d.json",
+      "bytes": 33889,
+      "lines": 1057,
+      "sha256": "e968bef2202ece9b48a95cd63f4ff749b92d76a9796fcf29cbf1c89d16368ebd"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/audit-2026-11-01/browser-flows-exam-flow.json",
+      "bytes": 20910,
+      "lines": 631,
+      "sha256": "e22924828f028152f31cd047815a14a4bfebca830fa93be59895b71a08e22cd7"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/audit-2026-11-01/browser-flows-landing-navigation.json",
+      "bytes": 1105710,
+      "lines": 771,
+      "sha256": "15287f1e1bde1ab9ee8ea13e3446390dbd1a59166c1d9bc54447d7f1ebe3dfeb"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/audit-2026-11-01/browser-flows-library-flow.json",
+      "bytes": 15566,
+      "lines": 483,
+      "sha256": "dc787ca5a4165faf2d42c11f78f3df33d569ab5679335e7b26af04aa877a8add"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/audit-2026-11-01/browser-flows-music-flow.json",
+      "bytes": 40557,
+      "lines": 1259,
+      "sha256": "1384bd3b03e1e95fe606a6df3f440da14820170f51951a9a592363b08b3675ca"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/audit-2026-11-01/browser-flows.json",
+      "bytes": 110005,
+      "lines": 3239,
+      "sha256": "a5480db83babd109bfd1a38154cd33e4ac35ea55e96d53f1a51bb290c3ec6324"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/audit-2026-11-01/browser-pages-targeted.json",
+      "bytes": 15272,
+      "lines": 430,
+      "sha256": "bcc736c9d85bb9ca86b51860aa8c8f14159cf235e48e7e1d58e54adbb787fea5"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/audit-2026-11-01/browser-pages.json",
+      "bytes": 798657,
+      "lines": 7278,
+      "sha256": "8efc1b95479cdaf09eaa9a6a77ea18ea527d6b7540701be76fc07227af92c376"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/audit-2026-11-01/legacy-game-checks.json",
+      "bytes": 28027,
+      "lines": 736,
+      "sha256": "aea5f5fa9fbcce20cc7711ab4e0c8a2462e6eae20b29e02245f148fcaaf92b86"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/audit-2026-11-01/legacy-game-process.json",
+      "bytes": 279,
+      "lines": 13,
+      "sha256": "990f55431973b50faf7e740afab398206b1e43f4a90256e651937b2d051075a5"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/audit-2026-11-01/release-observations.json",
+      "bytes": 4889,
+      "lines": 132,
+      "sha256": "cd7694c40066236bd9eac4d67149844db076e1b765d8b930548c4288f5612f56"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/audit-2026-11-01/release-workflow-jobs.json",
+      "bytes": 2375,
+      "lines": 99,
+      "sha256": "60f2aa320cb4451710819ebffa7b27389545930dfcc57ea0ea064ba226303955"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/audit-2026-11-01/runtime-hashes-after.json",
+      "bytes": 4734,
+      "lines": 51,
+      "sha256": "6bf4b8935df1d3820f523ae85d4f784f08ad197fb23f523344c96ff357cf53a5"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/audit-2026-11-01/runtime-hashes-before.json",
+      "bytes": 4734,
+      "lines": 51,
+      "sha256": "6bf4b8935df1d3820f523ae85d4f784f08ad197fb23f523344c96ff357cf53a5"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/audit-2026-11-01/runtime-integrity.json",
+      "bytes": 138,
+      "lines": 6,
+      "sha256": "bba429afe4c1d173cce9c5a428d65230fddcc3dbfdef9168dfe119caa3cc0447"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/audit-2026-11-01/source-inventory.json",
+      "bytes": 89201,
+      "lines": 3882,
+      "sha256": "75c13fa3f75756aa249899c8390ed995446568f80f5047a9aa7f3bfd992515a4"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/combat-2026-11-02/browser-checks.json",
+      "bytes": 26473,
+      "lines": 1101,
+      "sha256": "f2ffeb20bda08cc06f10bb7ac6bac02b74d02f828b580007657b6adacb358f81"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/combat-2026-11-02/character-checks.json",
+      "bytes": 19615,
+      "lines": 722,
+      "sha256": "a531a59b3a02ae078d2ec19720223a2fe052ce7d98c7cee0793bafab39931d9d"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/combat-2026-11-02/check_combat.py",
+      "bytes": 10178,
+      "lines": 138,
+      "sha256": "6c46ff92045dc743abacb46ef9c422c9c71b51ba73ba2511825f6dd77c9189c8"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/combat-2026-11-02/check_edges.py",
+      "bytes": 11306,
+      "lines": 171,
+      "sha256": "3d7260521a2fbabab00df30cd909af292d7cdc569baf678df5a0d04351d09970"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/combat-2026-11-02/check_physics.py",
+      "bytes": 918,
+      "lines": 20,
+      "sha256": "e04bdc050d4a4916026544d784814fdfb6a897d3e238c71b95958a942d3bb687"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/combat-2026-11-02/check_shell_regression.py",
+      "bytes": 10677,
+      "lines": 167,
+      "sha256": "db5a518e03ac795b07b0abca566580dfb3387151913a820688c8c08e347fa51a"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/combat-2026-11-02/check_source.py",
+      "bytes": 5211,
+      "lines": 65,
+      "sha256": "156b945a0922e3533a15a66ae25b8f6302e8155253fccaeff26abce70d0d0f5e"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/combat-2026-11-02/combat-ui-checks.json",
+      "bytes": 40903,
+      "lines": 1470,
+      "sha256": "64775fb8e3f2455f81f7f5f1568d39de02ebda2e155d5bf3df69ded6f911f819"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/combat-2026-11-02/edge-checks.json",
+      "bytes": 6000,
+      "lines": 250,
+      "sha256": "0109a085de8a753997844e8f260fa26aa1c2ad834657d8a9fd0bfa9bd5c15fb7"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/combat-2026-11-02/hashes-after.json",
+      "bytes": 26730,
+      "lines": 259,
+      "sha256": "ce7cf1055914a1db567801e98a7873b992191d6d3ce54ad40fff36815a11d918"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/combat-2026-11-02/hashes-before.json",
+      "bytes": 26730,
+      "lines": 259,
+      "sha256": "933bd03bf69665734ea7db544e6459b18b5189d4f10485b691b9ddd8bde0bcf4"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/combat-2026-11-02/initial-smoke.json",
+      "bytes": 10134,
+      "lines": 383,
+      "sha256": "1d9011aeeb192c26ded735bd1ec4c235fc1498814713416998039ccd2517edef"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/combat-2026-11-02/physics-checks.json",
+      "bytes": 35191,
+      "lines": 1326,
+      "sha256": "6b05afd1b72c0a9fe51585a6af6e81af3bd241bd16a9bf8df9d20dca48cd17a1"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/combat-2026-11-02/source-integrity.json",
+      "bytes": 5992,
+      "lines": 153,
+      "sha256": "713cad9048a6fb9c88384a8a9cd59b0509cb3a82d263c9cff882ec0994125599"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/after-final.json",
+      "bytes": 175011,
+      "lines": 6728,
+      "sha256": "dc2275d210b78dc02ede552e3332336751bba513178c19cc13ced6b24fadd7db"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/after.json",
+      "bytes": 175132,
+      "lines": 6728,
+      "sha256": "e785d67310b0f4764c49c67d302d1686c234919fed254967ef4b88f1c673b865"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/before.json",
+      "bytes": 173689,
+      "lines": 6680,
+      "sha256": "e93e725afa2ffafd0a016c0136e3d2d1c824d5f5607a7723f0dc2d4cca151683"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/camera-final.json",
+      "bytes": 331573,
+      "lines": 10557,
+      "sha256": "31bb5cfddc57d7a87be5d7dd3e7773c3d4a1908f29e1bedf6086e06bf918b9f8"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/casualties-validation.json",
+      "bytes": 195,
+      "lines": 11,
+      "sha256": "5cc0fb8cc3de37e7a251cf7d624a898984596d703471d6aedfc2542917f18167"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/combat-observations.json",
+      "bytes": 427177,
+      "lines": 13583,
+      "sha256": "6b2e7b73bc4bb78dadd0fd3aa7cf0d2118ecf833ad9e5050bae3d2e8b3842a8b"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/edges-validation.json",
+      "bytes": 39309,
+      "lines": 1473,
+      "sha256": "d1fb5803b6ad42352cc71bb944d951154892943b69452cdae5e7e15b86b3552a"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/equivalence-after-final.json",
+      "bytes": 5344,
+      "lines": 188,
+      "sha256": "3796c2d15d3bd93de792b24639d06889feeb9457a796ed5dbd42a490a60d101f"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/equivalence-after.json",
+      "bytes": 5344,
+      "lines": 188,
+      "sha256": "3796c2d15d3bd93de792b24639d06889feeb9457a796ed5dbd42a490a60d101f"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/equivalence-before.json",
+      "bytes": 5344,
+      "lines": 188,
+      "sha256": "3796c2d15d3bd93de792b24639d06889feeb9457a796ed5dbd42a490a60d101f"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/equivalence.py",
+      "bytes": 1732,
+      "lines": 23,
+      "sha256": "c8689bc0c96253a464473e037256d0a7b48fbc18a233839b9d1c8fc08b022bb9"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/final.json",
+      "bytes": 175099,
+      "lines": 6728,
+      "sha256": "c5c7e80d6333f415c367a7cbfde5cae0aa8fbe1a4692e600a7e4926927b5b8cb"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/library-followup.json",
+      "bytes": 90,
+      "lines": 7,
+      "sha256": "f34f5338a55a65277e8e275349394293bce1b5059a72bdd795966ee4892b8e3e"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/map-pause-validation.json",
+      "bytes": 1068,
+      "lines": 63,
+      "sha256": "5bafa0ae6fd6404f85c9fc5e4f5c96158c65ac465113caa0b39c52b1a7bcfe94"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/measure.py",
+      "bytes": 3167,
+      "lines": 38,
+      "sha256": "fcad66f30e40da32e0dea7feb9dd22a57b3460ca8f19a6bcab39bbc1ab8d7737"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/paired-loads.json",
+      "bytes": 865,
+      "lines": 57,
+      "sha256": "24b926b4908bcb7a047bdef48ca1b7b7a45a63249d091cdd63329515e6a59f43"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/paired-stress.json",
+      "bytes": 235119,
+      "lines": 8789,
+      "sha256": "dd30839144c3ac89b14841b84b838d1f7e46df82566eb5ef71ecbd2b48338391"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/paired_load.py",
+      "bytes": 2853,
+      "lines": 38,
+      "sha256": "fbe51d2714e3ac644a0769bed14bc8eb79c8bca07c34552cbd8382bbf76e0fc8"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/paired_stress.py",
+      "bytes": 3669,
+      "lines": 43,
+      "sha256": "907a274bcde281e118d4fc492a062864570203fb49d464a4e62e7645876f4dd5"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/protected-files.json",
+      "bytes": 48,
+      "lines": 5,
+      "sha256": "36e8893555ee6c568be48ce8cf848110c7c0d9239e514fd2b9211517aaa98eec"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/routes-observations.json",
+      "bytes": 56241,
+      "lines": 1513,
+      "sha256": "a28d71557ea319d2171512d7bbd23f8ec729753bdec616d61cb0acc4febdd9f7"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/runtime-hashes-final.json",
+      "bytes": 4750,
+      "lines": 44,
+      "sha256": "a2379c5aa1d2fa5223f23e851527544bec2cc7bfcf406e4b950ab9d118ceb732"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/summary.json",
+      "bytes": 741,
+      "lines": 30,
+      "sha256": "a6cea076c45813d94a89b4ff5b5fbbf0864c6642e56a71cb550585a93037ff8f"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/validate.py",
+      "bytes": 3616,
+      "lines": 39,
+      "sha256": "523a75e623bec9cc9c00c6f42d94ce8f592117ea665dfcf569257611a116a9e6"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/validate_camera.py",
+      "bytes": 2461,
+      "lines": 44,
+      "sha256": "2328b68f4f657b99bad8f2faee9a9cb27c958d4007e3438cfa7cf0356c718cee"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/validate_casualties.py",
+      "bytes": 1243,
+      "lines": 16,
+      "sha256": "400708d03ae52a3e0bdf4b8b7335bbf10e93aac236df662a361a863d40486b32"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/validate_combat.py",
+      "bytes": 2592,
+      "lines": 46,
+      "sha256": "559df5719a48851af09966b74c11c09f32307149f081cfad2666e4a4d29c1def"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/validate_edges.py",
+      "bytes": 2189,
+      "lines": 28,
+      "sha256": "bd16d8fd5e7e1afa7c8408368c30edd272e3f9dc896ff5d57bc234848d155708"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/validate_library.py",
+      "bytes": 1638,
+      "lines": 22,
+      "sha256": "a183d6f1252e1a68ceb076b3dcc134e25f1543b7cc1ea2f21a27613832492f1a"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/validate_map_pause.py",
+      "bytes": 1394,
+      "lines": 19,
+      "sha256": "3c1c2c3d5dff890c1e918ca974859ad7f46e65c1f293a1999517982b453455a0"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/validate_routes.py",
+      "bytes": 6971,
+      "lines": 102,
+      "sha256": "e021a2232a139106d272013f2e503db0b178ba927af7389bcc92d5d63fad3850"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/perf-2026-11-03/validation.json",
+      "bytes": 299875,
+      "lines": 9916,
+      "sha256": "9b63665bafc1d53b73f88fb3b9d133d641d15ed8b099cb45e316144f85700c44"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/auth-emulator.json",
+      "bytes": 862,
+      "lines": 35,
+      "sha256": "875be268b071afa018e4f5832cdd206dc2464702890642cd0da57e7381f276d3"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/boundaries-followup.json",
+      "bytes": 5990,
+      "lines": 235,
+      "sha256": "ad6c5c32ea4e92b85f658addd777805e08a833e1c0c524f10cfafd568c8a52b8"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/boundaries.json",
+      "bytes": 4379,
+      "lines": 44,
+      "sha256": "9c5d503bb28cf21dcae034a334d7d1d6e11a430c8db213b4d1872c0a06ab7ebd"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/browser-emulator.json",
+      "bytes": 1950,
+      "lines": 73,
+      "sha256": "76bc3b374de49771c387d41b61edf48efed8ad19faa181da2ef77839e772531b"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/check_save_emulator.py",
+      "bytes": 3011,
+      "lines": 28,
+      "sha256": "ac9a9867b7aff92bcc1bf3f897f4708bc34c4c2505ff52df541997b76d391265"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/combat-observations.json",
+      "bytes": 415794,
+      "lines": 13251,
+      "sha256": "130e9690bf983dcb6553dc3cf4bdc9ad3e5d282cc71afbfedbadb05fea2fd4af"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/current-rules-gap.json",
+      "bytes": 208,
+      "lines": 6,
+      "sha256": "a3a3e8a0f17bea11202bf6a12b4ce5c5c42aa092327cb6e8c687c97a5c214d36"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/current-validation.json",
+      "bytes": 89756,
+      "lines": 2890,
+      "sha256": "7c8801a9d48f1ddd8c476f26250211a2caa651e3e1c46db52da901343d999e95"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/cycles-current.json",
+      "bytes": 24047,
+      "lines": 1017,
+      "sha256": "a4f49ea39eab9af318b3606046742f81e1217236dabf83b5983beb226396cdc1"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/edges-validation.json",
+      "bytes": 39309,
+      "lines": 1473,
+      "sha256": "d1fb5803b6ad42352cc71bb944d951154892943b69452cdae5e7e15b86b3552a"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/emulator-environment.json",
+      "bytes": 253,
+      "lines": 7,
+      "sha256": "0791c36d70489242780acf70a32598223ca81bc75b58c5b742f5734d287643a0"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/finalize_evidence.py",
+      "bytes": 1585,
+      "lines": 21,
+      "sha256": "0c787d746d3253bafeba7e947903bb795ab3a9232b890df99ea89aad4bc915b8"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/integrity.json",
+      "bytes": 255,
+      "lines": 10,
+      "sha256": "fa42661378b544282a4551f37287467040556196ec33fb68b42193757e24b645"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/legacy-mechanics.json",
+      "bytes": 8041,
+      "lines": 357,
+      "sha256": "d316a88a51d7c22a7de4b7274fe34ff5656c10398acf20592fb29f5a41337a3c"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/legacy-switch.json",
+      "bytes": 846,
+      "lines": 41,
+      "sha256": "4b9579e68270f0241a7a469f893625180523d9d8372686a25dd6b78c1acd802a"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/performance-current.json",
+      "bytes": 136884,
+      "lines": 5098,
+      "sha256": "338d3f1237ee9ffdc642ab7a50722a6093f77dbd63442d2ef94332f10de70113"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/requirements-probes.js",
+      "bytes": 4374,
+      "lines": 49,
+      "sha256": "de95ae1935c7b7d056b83511b63f761da39a3dabbf4ae98b807f40e3540d6585"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/routes-observations.json",
+      "bytes": 58605,
+      "lines": 1573,
+      "sha256": "e0b5b00dd0e04c733c466fdfd9f2a4cfc4dc01311064207e2ccf03729938909c"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/rules-emulator.json",
+      "bytes": 967,
+      "lines": 27,
+      "sha256": "f6c6d5a62c4f1e5725ac77f9e32b7f64be3cad57acc78648208c99a4e97a9b77"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/rules-test.cjs",
+      "bytes": 6574,
+      "lines": 60,
+      "sha256": "7fa554aee220c61bb217835bb5a0fe2167760451e3bfa05fababbda610a43a31"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/run_remaining.py",
+      "bytes": 363,
+      "lines": 8,
+      "sha256": "147a4961d935605b873847aa8c9e123a87a0fb1a6bc79697c6b60943a79e5810"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/serve.py",
+      "bytes": 1163,
+      "lines": 29,
+      "sha256": "5ce37d3f1429ba429bc45cfd53d57657bcd3d232a197bf8e232699563366b8db"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/source-audit.json",
+      "bytes": 12007,
+      "lines": 260,
+      "sha256": "af3941ceaff6734f1ba50ec1dd06d91baad6ba9e43396aa8069db29600b64490"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/static_audit.py",
+      "bytes": 2483,
+      "lines": 19,
+      "sha256": "7dddb258a3039b343b11044d60ac2a62dd2804a5665f8a44d0d392d2621472d5"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/verify_boundaries.py",
+      "bytes": 6069,
+      "lines": 75,
+      "sha256": "8bd967674fbc7850e5267ca1a36b0eddfe8fc49101b5beec0ad800e84a11e828"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/verify_combat.py",
+      "bytes": 2592,
+      "lines": 46,
+      "sha256": "559df5719a48851af09966b74c11c09f32307149f081cfad2666e4a4d29c1def"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/verify_current.py",
+      "bytes": 5239,
+      "lines": 63,
+      "sha256": "84ea1b941ab586cda90fa77bc9dd993640fa1e779fc8e43acccfc9ead02958b3"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/verify_cycles.py",
+      "bytes": 2452,
+      "lines": 25,
+      "sha256": "8a6ad40c5ea33ec07334e11e49b2dfe3c3b1d7b8e0853d5e8278fdade0bbfc3c"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/verify_edges.py",
+      "bytes": 2189,
+      "lines": 28,
+      "sha256": "bd16d8fd5e7e1afa7c8408368c30edd272e3f9dc896ff5d57bc234848d155708"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/verify_emulators.py",
+      "bytes": 4353,
+      "lines": 50,
+      "sha256": "bdbc0d26a572115d0b6e2e84bb8637b7e643520233c43027d2d6352acec7162b"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/verify_legacy_mechanics.py",
+      "bytes": 1604,
+      "lines": 25,
+      "sha256": "7be51d0e34402abc8cf0d72ea5b5dfcd8090f2a7200a19c1d4c9713562be2aac"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/verify_legacy_switch.py",
+      "bytes": 1900,
+      "lines": 25,
+      "sha256": "05d3f1e92f5711c965443c643f6e29a779f84c13b843b1c5696b2647ec46a7dd"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/verify_performance.py",
+      "bytes": 1189,
+      "lines": 17,
+      "sha256": "88d1ae33d21cf19ee5db67f9b834f1d2bdb168ab43dcd7582f257413d89b81c0"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/release-2026-11-03/verify_routes.py",
+      "bytes": 6971,
+      "lines": 102,
+      "sha256": "e021a2232a139106d272013f2e503db0b178ba927af7389bcc92d5d63fad3850"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/river-2026-11-02/browser-checks.json",
+      "bytes": 18545,
+      "lines": 782,
+      "sha256": "b0b825a95f3bebdb24c2ec2458f8cce6a9cab2fda9552bc19b935c2f98582783"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/river-2026-11-02/check_edges.py",
+      "bytes": 11306,
+      "lines": 171,
+      "sha256": "3d7260521a2fbabab00df30cd909af292d7cdc569baf678df5a0d04351d09970"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/river-2026-11-02/check_physics.py",
+      "bytes": 918,
+      "lines": 20,
+      "sha256": "e04bdc050d4a4916026544d784814fdfb6a897d3e238c71b95958a942d3bb687"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/river-2026-11-02/check_river.py",
+      "bytes": 8529,
+      "lines": 152,
+      "sha256": "283ff575e418ee150e2b6184731f270ac8e6df3d34cd136a926d2b241ee733d1"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/river-2026-11-02/check_shell_regression.py",
+      "bytes": 10677,
+      "lines": 167,
+      "sha256": "db5a518e03ac795b07b0abca566580dfb3387151913a820688c8c08e347fa51a"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/river-2026-11-02/check_source.py",
+      "bytes": 4795,
+      "lines": 63,
+      "sha256": "70b5daefcb93885d28159b4f81f6e4b77f382bc61ac1e46f021ad99f1121a500"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/river-2026-11-02/edge-checks.json",
+      "bytes": 5048,
+      "lines": 202,
+      "sha256": "0f8c8057d817a572ff5ebb7072c745c225acaa9baf071471f9a7b0b91dfa584b"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/river-2026-11-02/final-smoke.json",
+      "bytes": 826,
+      "lines": 34,
+      "sha256": "ba0111737c8f56ac8391a07c3d955a4e7796d1758fb52eee6ba9c0298ffed63d"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/river-2026-11-02/hashes-after.json",
+      "bytes": 25992,
+      "lines": 253,
+      "sha256": "223d9b99fda83497d88d5ee43583880d04f76a09a0fe3996b0e56fb79d6bb6da"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/river-2026-11-02/hashes-before.json",
+      "bytes": 26054,
+      "lines": 253,
+      "sha256": "52f2d8d2bdb477f787fb9993e7b19bcab1b000a616a8d3450d7331db43e1218f"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/river-2026-11-02/initial-shell-regression.json",
+      "bytes": 22364,
+      "lines": 957,
+      "sha256": "621223ef32a9659c701bee640f0a39df7ad6d9793c41bf155900b755161de4cd"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/river-2026-11-02/physics-checks.json",
+      "bytes": 35191,
+      "lines": 1326,
+      "sha256": "6b05afd1b72c0a9fe51585a6af6e81af3bd241bd16a9bf8df9d20dca48cd17a1"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/river-2026-11-02/river-ui-checks.json",
+      "bytes": 13250,
+      "lines": 478,
+      "sha256": "c471f1ed3a3d856b6695751e36dee033943e8380611d966a917e18e3a35eb527"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/river-2026-11-02/source-integrity.json",
+      "bytes": 5211,
+      "lines": 135,
+      "sha256": "155fd9a83f3067efb0dcb3e7282bccbfa8318d3116fd6c68659785fabf6fc8ba"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/save-2026-11-02/auth-emulator.json",
+      "bytes": 862,
+      "lines": 35,
+      "sha256": "875be268b071afa018e4f5832cdd206dc2464702890642cd0da57e7381f276d3"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/save-2026-11-02/browser-checks.json",
+      "bytes": 26574,
+      "lines": 1105,
+      "sha256": "8fb255c23ad0aca437045f25770b899bea6be885c4a43003b81b3c57c32e4f80"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/save-2026-11-02/browser-emulator.json",
+      "bytes": 1950,
+      "lines": 73,
+      "sha256": "76bc3b374de49771c387d41b61edf48efed8ad19faa181da2ef77839e772531b"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/save-2026-11-02/check_device_ui.py",
+      "bytes": 6734,
+      "lines": 75,
+      "sha256": "9bfb7d4ba7ff40f5c95dd1d1e73ccdabcaa7cbf3cb5a4faeb009aad86789c55a"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/save-2026-11-02/check_related_core.py",
+      "bytes": 1036,
+      "lines": 19,
+      "sha256": "9654b5736733330bf1d0c886554977b7a33d26653b80a19d89801b3e0f933c4b"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/save-2026-11-02/check_retry_ui.py",
+      "bytes": 7102,
+      "lines": 74,
+      "sha256": "7210a692ed70700310b01aedc179949e0835bf7b288080bf2255f38acdb6bca5"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/save-2026-11-02/check_save_core.py",
+      "bytes": 1513,
+      "lines": 22,
+      "sha256": "e1168fda78f6ebabc30523c9cca50b3b09640da6dcb3dcdd86c3e5893260a7b3"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/save-2026-11-02/check_save_emulator.py",
+      "bytes": 2984,
+      "lines": 28,
+      "sha256": "d4d6dc704587a66b668ab29c3512f1de732c2c09f3674176306bfd4803f5b036"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/save-2026-11-02/check_shell_regression.py",
+      "bytes": 10677,
+      "lines": 167,
+      "sha256": "db5a518e03ac795b07b0abca566580dfb3387151913a820688c8c08e347fa51a"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/save-2026-11-02/device-ui.json",
+      "bytes": 1595,
+      "lines": 59,
+      "sha256": "f9e6b86533c63d1b2a864cd0cbe5c518bf78db64cdb53f99a2e5485c6be8d23c"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/save-2026-11-02/protected-baseline.json",
+      "bytes": 1683,
+      "lines": 51,
+      "sha256": "72ec80be3ab5023bbd2be022ac56f5efd235eba14231c5b4f2b9d0d4db8157bb"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/save-2026-11-02/protected-integrity.json",
+      "bytes": 4230,
+      "lines": 79,
+      "sha256": "35c33a22e20068de399b14766801ce4f5707caebf0fe223f603727f5e5cba026"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/save-2026-11-02/related-core.json",
+      "bytes": 64160,
+      "lines": 2236,
+      "sha256": "fb3cd9bb939901ad1c7cdc64c6c3a35f5c782d041d9c4982caee3ab4e8ca63de"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/save-2026-11-02/retry-ui.json",
+      "bytes": 1891,
+      "lines": 71,
+      "sha256": "0e953dcd501872c986f97949980f69d2d2afcb7febb2aa766dd81e21a1e9c525"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/save-2026-11-02/rules-emulator.json",
+      "bytes": 967,
+      "lines": 27,
+      "sha256": "f6c6d5a62c4f1e5725ac77f9e32b7f64be3cad57acc78648208c99a4e97a9b77"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/save-2026-11-02/rules-test.cjs",
+      "bytes": 5431,
+      "lines": 48,
+      "sha256": "42a6f3072cf7d71a755f22485bc7951c0080a90942571e4fca37792fad6105e3"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/save-2026-11-02/save-core.json",
+      "bytes": 9624,
+      "lines": 334,
+      "sha256": "8622c6f056a8b3cec8d63c02f5bc88abd9d3cc310fe9928c4e7555dbd19bc70a"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/save-2026-11-02/temp-tools.json",
+      "bytes": 343,
+      "lines": 5,
+      "sha256": "345f6c35bdb74c97bc5ff65f47595e0762d23fcc5e1bee416e11a7f1ebc16dff"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/shell-2026-11-02/browser-checks.json",
+      "bytes": 18545,
+      "lines": 782,
+      "sha256": "b0b825a95f3bebdb24c2ec2458f8cce6a9cab2fda9552bc19b935c2f98582783"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/shell-2026-11-02/check_edges.py",
+      "bytes": 11136,
+      "lines": 171,
+      "sha256": "cb53224cac4168019ed0703b26fa8e1ea45051a1f29a40fd7fcd5ab8a145dd32"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/shell-2026-11-02/check_shell.py",
+      "bytes": 10677,
+      "lines": 167,
+      "sha256": "db5a518e03ac795b07b0abca566580dfb3387151913a820688c8c08e347fa51a"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/shell-2026-11-02/check_source.py",
+      "bytes": 4911,
+      "lines": 67,
+      "sha256": "52a7186aa3a664cc7d175341d3bf69c284abc4612f98dc55966bc6a5b9f4e355"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/shell-2026-11-02/check_visual.py",
+      "bytes": 3128,
+      "lines": 58,
+      "sha256": "6f95226edbbcb76c260ffe6828d2cfecdf38b7a1af45f93e948394d830f03069"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/shell-2026-11-02/edge-checks.json",
+      "bytes": 4977,
+      "lines": 200,
+      "sha256": "cce7fe6325ff5001bc0f9f6054b5d8a703e5d3655f568d116c559f8bc75093cc"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/shell-2026-11-02/legacy-regression.json",
+      "bytes": 28027,
+      "lines": 736,
+      "sha256": "cf4025ac62719e6a576546de74736a6444ba9dc2ae25f14ea56a3d7dcf567d96"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/shell-2026-11-02/source-checks.json",
+      "bytes": 3800,
+      "lines": 110,
+      "sha256": "c129aae89cd55a9750fa1626ac46f7f38a4219a2da50faa87892139769fe2ff4"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/shell-2026-11-02/source-integrity.json",
+      "bytes": 688,
+      "lines": 38,
+      "sha256": "183f089012c1da51c6e47609de2e02bfb4e12702922bf0013846810ef9e39934"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/shell-2026-11-02/tracked-hashes-after.json",
+      "bytes": 24344,
+      "lines": 238,
+      "sha256": "8f120fe5e4d2100c9c2fd2f92647c8b0a3b6eabafff42bfa6f849123cfc433af"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/shell-2026-11-02/tracked-hashes-before.json",
+      "bytes": 24344,
+      "lines": 238,
+      "sha256": "9b1bebe6274b3a185efea8ec19757db0cada795cb095821c8649ee5d5760e1d6"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/shell-2026-11-02/visual-checks.json",
+      "bytes": 2138,
+      "lines": 100,
+      "sha256": "a9312b1991c0182fe47605a6f31a317ea362a0782937df04a5cfdb3bb4d51021"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/ux-2026-11-02/combat-observations.json",
+      "bytes": 399487,
+      "lines": 12770,
+      "sha256": "c31ed4320b3833a48edfc95d78e22e0fb536658693c2115d9f8252b614d94b35"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/ux-2026-11-02/edge-observations.json",
+      "bytes": 1176918,
+      "lines": 37292,
+      "sha256": "2b441cfd57f8318af8c0905f4389158c835768c5815f4bc05ebc0e8743b6047a"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/ux-2026-11-02/layout-harness-attempt1.json",
+      "bytes": 516898,
+      "lines": 16160,
+      "sha256": "6d7740e5012286f60ffe2f2f43b445c4f8d88d87f0a29c1356a15d5df2bb414a"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/ux-2026-11-02/layout-observations.json",
+      "bytes": 1340728,
+      "lines": 42400,
+      "sha256": "2fb24f98f6554707c4c85af3d5e6595083826be2a797d2aca4b517866e679288"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/ux-2026-11-02/play-observations.json",
+      "bytes": 904141,
+      "lines": 28207,
+      "sha256": "f1300b8231d9e5b2d7f243815f893bd2f8ab427c8fb682581bfd00f92666ad00"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/ux-2026-11-02/review_combat.py",
+      "bytes": 2260,
+      "lines": 40,
+      "sha256": "8c77c83dc11ad2824beabc165c8a9c67bd8c5b4a4d75846c501b63f4bca4335f"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/ux-2026-11-02/review_common.py",
+      "bytes": 4429,
+      "lines": 106,
+      "sha256": "0e0140526068cc587f390118dbb19483858b1f2ac27e92acad111bea220f3ba0"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/ux-2026-11-02/review_edges.py",
+      "bytes": 4532,
+      "lines": 73,
+      "sha256": "e26f001705c986c1bf10de50bc3a7ab27b3d615556b8823e5782464cfa2f3b1c"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/ux-2026-11-02/review_layout.py",
+      "bytes": 2767,
+      "lines": 52,
+      "sha256": "b1397ea4557389c39d450fc72734464a3e0383d4d9edad5bab68dc002defcc76"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/ux-2026-11-02/review_play.py",
+      "bytes": 6814,
+      "lines": 120,
+      "sha256": "8340835ec5db4796b54c23654717826bcb1f22775a810f5adb3215281bce7e97"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/ux-2026-11-02/review_routes.py",
+      "bytes": 6583,
+      "lines": 96,
+      "sha256": "473e4ef3c0a15967b52d4bac70d4588ff9ba4be044b03f3eea7c2ded391b0d16"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/ux-2026-11-02/routes-observations.json",
+      "bytes": 47083,
+      "lines": 1332,
+      "sha256": "03016359f2963a767b2f0d322dd5b88694a8ab557e1f9d825691604c96e17dd0"
+    },
+    {
+      "path": "docs/game-bach-dang-938/evidence/ux-2026-11-02/runtime-hashes-before.json",
+      "bytes": 14531,
+      "lines": 140,
+      "sha256": "3954fd00360417f989ae1ad5e46aa403dadbc27c346e6672fe8247066a737621"
+    },
+    {
+      "path": "game-bach-dang-938/index.html",
+      "bytes": 19781,
+      "lines": 115,
+      "sha256": "08928101325efd8b17befa153f6634c48512fb7df52178103334d42113f024b4"
+    },
+    {
+      "path": "game-bach-dang-938/data/character-config.json",
+      "bytes": 1582,
+      "lines": 21,
+      "sha256": "59d498a6abda7aecb43ea9eb354a80a7a10c1f503935149baf21c97bfeecf5cc"
+    },
+    {
+      "path": "game-bach-dang-938/data/river-config.json",
+      "bytes": 4000,
+      "lines": 44,
+      "sha256": "e05e496ba21e5fe565f7f94e987dda80c3d0d4568878f1330dd57b0276f36182"
+    },
+    {
+      "path": "game-bach-dang-938/data/shell-scene.json",
+      "bytes": 915,
+      "lines": 16,
+      "sha256": "742045b9b4075c45161aeb96ce9e0563a8d66f8448868b4373c3f8b62a1b75e9"
+    },
+    {
+      "path": "game-bach-dang-938/src/app/bootstrap.js",
+      "bytes": 36427,
+      "lines": 361,
+      "sha256": "15712865093ec3868dcfcd43d90a9762b73e0b3174e2310f50d6f7b3d17c674e"
+    },
+    {
+      "path": "game-bach-dang-938/src/app/diagnostics.js",
+      "bytes": 615,
+      "lines": 16,
+      "sha256": "ab94c3ced23868230840106fdcbc1715abbd18841d16371d166b644a0e4d1e46"
+    },
+    {
+      "path": "game-bach-dang-938/src/app/input.js",
+      "bytes": 4347,
+      "lines": 71,
+      "sha256": "92e1bd46caf3ddd63a7d0289c1fbd95abe08f723dd01b76a0dc71471a9b3b28d"
+    },
+    {
+      "path": "game-bach-dang-938/src/app/loader.js",
+      "bytes": 1959,
+      "lines": 29,
+      "sha256": "03b91af3b7c0463fe811292873295de8bcf82cc8e31714a602c1a53293fe9b17"
+    },
+    {
+      "path": "game-bach-dang-938/src/app/preferences.js",
+      "bytes": 715,
+      "lines": 18,
+      "sha256": "58cc806c04fce036824cbdd4d3d4a705b5c456ddf9690e5fae26f62ab5893d11"
+    },
+    {
+      "path": "game-bach-dang-938/src/app/session.js",
+      "bytes": 9453,
+      "lines": 116,
+      "sha256": "c1a73ed1ada45fc51f2ab74f6d72f7832404a1e9bb76bc7bf6c73ea191b97827"
+    },
+    {
+      "path": "game-bach-dang-938/src/core/clock.js",
+      "bytes": 763,
+      "lines": 19,
+      "sha256": "6685ba1b819a267afa0535a83bf562816981088cb678d418dd78896f105c4224"
+    },
+    {
+      "path": "game-bach-dang-938/src/presentation/audio.js",
+      "bytes": 8823,
+      "lines": 245,
+      "sha256": "069beeefab98204f240c9a29b765dd112f0e2141f1da4f7fc140c3f996986a62"
+    },
+    {
+      "path": "game-bach-dang-938/src/presentation/scene.js",
+      "bytes": 28558,
+      "lines": 382,
+      "sha256": "8ed3f514614737e779024c002ee27db9b2662e73382a44065f2ede64da3a485d"
+    },
+    {
+      "path": "game-bach-dang-938/src/save/attempt-resolution.js",
+      "bytes": 1721,
+      "lines": 27,
+      "sha256": "ac9fa5bab42cbc71ae2d1798de31ac9d55d9c664f7a3ae90fc54e7ddee44d3d3"
+    },
+    {
+      "path": "game-bach-dang-938/src/save/controller.js",
+      "bytes": 5003,
+      "lines": 58,
+      "sha256": "9b7f695c6b9bdc0694acc58b844faea48a9ddf917de1d908910c16618001da6d"
+    },
+    {
+      "path": "game-bach-dang-938/src/save/firebase-bridge.js",
+      "bytes": 6572,
+      "lines": 90,
+      "sha256": "342420b4d29d85b4b12d0c3304c833984f1155009f0b4e4055590c874a58d4f8"
+    },
+    {
+      "path": "game-bach-dang-938/src/save/game-state.js",
+      "bytes": 3762,
+      "lines": 52,
+      "sha256": "8cf79b1e0815fb15a370f1f2439fbece02e9c5753c0b5b4893b1431dda162eeb"
+    },
+    {
+      "path": "game-bach-dang-938/src/save/prepare-session.js",
+      "bytes": 2734,
+      "lines": 40,
+      "sha256": "b3b5fd2fca2c0c00b128b6e8a6d3e58517be46757dee05d8f2be8d8979f57f42"
+    },
+    {
+      "path": "game-bach-dang-938/src/save/repository.js",
+      "bytes": 17312,
+      "lines": 202,
+      "sha256": "d3b0d7d044845956cb0422af3f195e37f964c914e0ca5baa0f37a8d3d31f0931"
+    },
+    {
+      "path": "game-bach-dang-938/src/save/retry.js",
+      "bytes": 7284,
+      "lines": 77,
+      "sha256": "680e345e90f19e505db0811c06516f84dae90c352f64b97db4b326a2828fc4e5"
+    },
+    {
+      "path": "game-bach-dang-938/src/sim/actor-space.js",
+      "bytes": 4188,
+      "lines": 62,
+      "sha256": "32ac41548604318adc97f9718056f06ca30f08ddd374a7ecffc28063f9e99adc"
+    },
+    {
+      "path": "game-bach-dang-938/src/sim/army-config.js",
+      "bytes": 894,
+      "lines": 15,
+      "sha256": "7d89e02cc5594304d6232eec2a4f844ee6cb78326804aedb836b9bfaec96e310"
+    },
+    {
+      "path": "game-bach-dang-938/src/sim/army.js",
+      "bytes": 29863,
+      "lines": 405,
+      "sha256": "99cbff7a14475d43510e83cc1825208134c89b7b21614202d1862095a56af8c1"
+    },
+    {
+      "path": "game-bach-dang-938/src/sim/collision.js",
+      "bytes": 2283,
+      "lines": 52,
+      "sha256": "17886b45bec34bf4078914a0678776ee6e23a8a5ad5c99f60c33e08db224f046"
+    },
+    {
+      "path": "game-bach-dang-938/src/sim/encounter.js",
+      "bytes": 38067,
+      "lines": 516,
+      "sha256": "c18c224f286a61cc2a7e9c534e22a9c86d50364a743599869d76c60fad6953c2"
+    },
+    {
+      "path": "game-bach-dang-938/src/sim/narrative.js",
+      "bytes": 4365,
+      "lines": 79,
+      "sha256": "fb7cd8f786eff2ca0fe0d54e2c3f1378f67f8b203d77c725f07e0e48c049044f"
+    },
+    {
+      "path": "game-bach-dang-938/src/sim/river.js",
+      "bytes": 5391,
+      "lines": 89,
+      "sha256": "4781c7c8eeb6567691194da4d8a78de17a49a6b182a5d0e2ffb4989884ca1740"
+    },
+    {
+      "path": "game-bach-dang-938/src/sim/vessel.js",
+      "bytes": 19940,
+      "lines": 261,
+      "sha256": "f4fb45d737808096c94999afa8df53b760511fd68022d6a871fe95d3d149ff62"
+    },
+    {
+      "path": "game-bach-dang-938/styles/game.css",
+      "bytes": 28859,
+      "lines": 393,
+      "sha256": "21efca72c07910e4ae97cf3b420d5f60d8c3ffa965a5d4bee2be548fc815671b"
+    },
+    {
+      "path": "game-bach-dang-938/tests/army-scene-tests.js",
+      "bytes": 1672,
+      "lines": 25,
+      "sha256": "2f1be439c10dd6d90cc3fe40ef3a23dcf612a64878eb750387ac94b19264e67c"
+    },
+    {
+      "path": "game-bach-dang-938/tests/army-tests.js",
+      "bytes": 14969,
+      "lines": 124,
+      "sha256": "c3add3b9f4b0ce71b99e5cedfe79b8c8e53c0218bcd99db5bc977544b5411856"
+    },
+    {
+      "path": "game-bach-dang-938/tests/character-tests.js",
+      "bytes": 13213,
+      "lines": 101,
+      "sha256": "e8a0c1780be2700adb40f8b312585a98385e3b8a72569474b3114d5deccf308d"
+    },
+    {
+      "path": "game-bach-dang-938/tests/index.html",
+      "bytes": 953,
+      "lines": 2,
+      "sha256": "a0ebfa3e257dcefc45c091fdfe4c193e99cebb3f7935fa3bfecb97b5e25ecc34"
+    },
+    {
+      "path": "game-bach-dang-938/tests/performance.html",
+      "bytes": 3860,
+      "lines": 28,
+      "sha256": "db8c85507d92178475d3e9c5f445620776ac8f367f632ea8fde2c03c8fb17dca"
+    },
+    {
+      "path": "game-bach-dang-938/tests/retry-tests.js",
+      "bytes": 7431,
+      "lines": 72,
+      "sha256": "6a71ee4d46521633c6ca5e0fe81d0142c579c9f36107ca2068267b3a64d261dc"
+    },
+    {
+      "path": "game-bach-dang-938/tests/river-tests.js",
+      "bytes": 12692,
+      "lines": 145,
+      "sha256": "06024bf71c6b389312cc94bb93d5efa02d79d921676c848ee5f73723c380e1e8"
+    },
+    {
+      "path": "game-bach-dang-938/tests/save-auth-emulator-tests.js",
+      "bytes": 3937,
+      "lines": 38,
+      "sha256": "04524f0d5b4328be968ef773fa3559ba95f0a71a57e6ca9d0439ee25fe152080"
+    },
+    {
+      "path": "game-bach-dang-938/tests/save-emulator-tests.js",
+      "bytes": 12625,
+      "lines": 103,
+      "sha256": "88a04533d29df4fd3f91835a7b7d33902ef4a33f69fb3729c071f523c35aca1f"
+    },
+    {
+      "path": "game-bach-dang-938/tests/save-tabs-tests.js",
+      "bytes": 1816,
+      "lines": 23,
+      "sha256": "39b32f09c275e7233e0bc9801d51be6ff650e90b92bc363275afd897d4632dde"
+    },
+    {
+      "path": "game-bach-dang-938/tests/save-tests.js",
+      "bytes": 19210,
+      "lines": 134,
+      "sha256": "9299712ef03edc29a163bd8a4c0864d0dbc2dcce50a459bd028689f540c79cba"
+    },
+    {
+      "path": "game-bach-dang-938/tests/session-save-tests.js",
+      "bytes": 6295,
+      "lines": 52,
+      "sha256": "6a7316043ce3ec00be576d7e52d538f3a77c5bc485bbfa01ab3e41190f572737"
+    },
+    {
+      "path": "game-bach-dang-938/vendor/three-r128/manifest.json",
+      "bytes": 585,
+      "lines": 20,
+      "sha256": "8d434a7f6e80264c8c8681ec984f1d41d3149b03bdde4045bef3ba964006e579"
+    },
+    {
+      "path": "game-bach-dang-938/vendor/three-r128/three.module.js",
+      "bytes": 1140878,
+      "lines": 49156,
+      "sha256": "af527c374b56b8688737a42d7fcea7cb8aaeb57a4e3c6da98b4dffd55bcc3514"
+    },
+    {
+      "path": "models/model_coc_bach_dang_data.js",
+      "bytes": 101855959,
+      "lines": 31,
+      "sha256": "54c97c7419a42dbe9742e87f6448dfb641a2adf5ba5ec7f80c35f31043cf8df4"
+    },
+    {
+      "path": "models/model_trong_dong_data.js",
+      "bytes": 22040529,
+      "lines": 31,
+      "sha256": "6e63d528a61ca3cd365f452abe10bb041fbfcbdad6a2398f352b27275f7c0a1c"
+    },
+    {
+      "path": "serverless/su-quan-proxy.js",
+      "bytes": 17314,
+      "lines": 336,
+      "sha256": "e01bb247267b55e003d667f65e78e0911e624bd837c9185f8c279940473abf09"
+    },
+    {
+      "path": "tests/check_thao_truong_submission.py",
+      "bytes": 5699,
+      "lines": 129,
+      "sha256": "5dd64c0260a3a0f608c879db6e73776dc15871f829607e2fe8042c43e0de2daf"
+    },
+    {
+      "path": "tests/e2e_tiers_1_4.py",
+      "bytes": 4811,
+      "lines": 145,
+      "sha256": "fc56c4c5e4b382532050c2608f714d4b65b17a8225c310ffdfd64eb02f87da0e"
+    },
+    {
+      "path": "tests/preview-su-quan.cjs",
+      "bytes": 3762,
+      "lines": 58,
+      "sha256": "d4e9a7f7ce12985edab5c7242ea408d253bf4d1f3370e9895fda8a88d3504593"
+    },
+    {
+      "path": "tests/su-quan-models.test.cjs",
+      "bytes": 21596,
+      "lines": 395,
+      "sha256": "6c0187c3de259e63b39618bd08a668a5bd0125d656a8262ceca4b76ccef07365"
+    },
+    {
+      "path": "tests/test_antigravity_su_quan_api_server.py",
+      "bytes": 13956,
+      "lines": 334,
+      "sha256": "05cadc46daf66124051d5c587a83b55b819ad144a31258a118557991a460cc74"
+    },
+    {
+      "path": "tests/verify_poems_and_112_exams_e2e.py",
+      "bytes": 29051,
+      "lines": 507,
+      "sha256": "cc15a57626455d02dec60537fa1d43affd12387d7a4858ef1411411753a083c2"
+    },
+    {
+      "path": "tests/e2e_suite/__init__.py",
+      "bytes": 84,
+      "lines": 2,
+      "sha256": "8c79ed1d6cc68fe988f9148f3f2a4cee9e46e91713f89ef22b24f4f8106b5da0"
+    },
+    {
+      "path": "tests/e2e_suite/harness.py",
+      "bytes": 30691,
+      "lines": 761,
+      "sha256": "99983f993949b478d36c0349e283edf4926b4b2a79a1881a1da26ed36e87627a"
+    },
+    {
+      "path": "tests/e2e_suite/reporting.py",
+      "bytes": 6533,
+      "lines": 176,
+      "sha256": "19b04f6184384b1d22d1eb450476006b1bf087da266a7846acad0dde1006f10b"
+    },
+    {
+      "path": "tests/e2e_suite/tier1_features.py",
+      "bytes": 67063,
+      "lines": 1109,
+      "sha256": "ea463b85a8220ccd8375c3d61e5ba2d47d829f0eddc46290cba424d7d398bb96"
+    },
+    {
+      "path": "tests/e2e_suite/tier2_boundaries.py",
+      "bytes": 50116,
+      "lines": 850,
+      "sha256": "53dd6bae2f28eade558b29adb07735b3f35ec01955ee461e42ff57ce7e111421"
+    },
+    {
+      "path": "tests/e2e_suite/tier3_pairwise.py",
+      "bytes": 14533,
+      "lines": 252,
+      "sha256": "a9eb6da9bf5b1486af5482e0b3b6706b76595951bd91f2c312eb67826ee082a1"
+    },
+    {
+      "path": "tests/e2e_suite/tier4_scenarios.py",
+      "bytes": 20079,
+      "lines": 333,
+      "sha256": "94edccf1f8d72a373127d99831234d6acd4bad333825d4d1f7886f6ba2e27008"
+    },
+    {
+      "path": "tools/antigravity_su_quan_api_server.py",
+      "bytes": 34085,
+      "lines": 804,
+      "sha256": "71af16c7149fefd686c85baa55b8eb989a938345c874c01270e3de6a955b6c38"
+    },
+    {
+      "path": "tools/build_112_solved_exams.py",
+      "bytes": 109632,
+      "lines": 1517,
+      "sha256": "01e3e26d7565f5ca279ab4254fb29bbc5e14ef913ce5fc43254cbac458862ecb"
+    },
+    {
+      "path": "tools/build_thi_ca_120.py",
+      "bytes": 47158,
+      "lines": 974,
+      "sha256": "4f5b61df7a1b841fda9c40e332b807ff6ec1b7c4219390dd4d43467a2e9bc377"
+    },
+    {
+      "path": "tools/enterprise_ui_audit.py",
+      "bytes": 72249,
+      "lines": 1883,
+      "sha256": "168417a55961e42ab57e6a36ef6e47d97eaf5f0df05e98b2c0f7019eafa481f5"
+    },
+    {
+      "path": "tools/game_browser_check.py",
+      "bytes": 7027,
+      "lines": 127,
+      "sha256": "98e0a5580d0caf69d514d90d243fd701b81687867fd3eabdda4305e9d0faf5a8"
+    },
+    {
+      "path": "tools/game_regression_checks.js",
+      "bytes": 6043,
+      "lines": 99,
+      "sha256": "94158612c301c549216e222e14325b3f50f3d37d4c47ff5ee1f4a58be2ae93e6"
+    },
+    {
+      "path": "tools/poems_part1.py",
+      "bytes": 111977,
+      "lines": 1136,
+      "sha256": "f225e57ad911a30979f1d11b33df7fa9430a3997d2905beb464a11e8fc811cc7"
+    },
+    {
+      "path": "tools/poems_part2.py",
+      "bytes": 119139,
+      "lines": 1318,
+      "sha256": "47709e8481bf6e3cacaa43980f587f245503c14dd911657bea90bc12a79210c0"
+    },
+    {
+      "path": "tools/sync_kho_tai_lieu_to_web.py",
+      "bytes": 33670,
+      "lines": 758,
+      "sha256": "9acddc89b0fc5f277ff41bbbce756c03244eeb05182c6bd63f5f0f1f151d07b4"
+    },
+    {
+      "path": "tools/sync_sgk_to_tang_thu_cac.py",
+      "bytes": 49801,
+      "lines": 972,
+      "sha256": "bb41b68bc691997feb22cc4f6dfa622ee50cfe0498d8ffa0fdccd28a9922e002"
+    },
+    {
+      "path": "ui-pages/dang-nhap-auth.css",
+      "bytes": 43730,
+      "lines": 1328,
+      "sha256": "3874673cbc664384c96653b5bf571623014c22c579d72abec15b45c8a3d0f3f8"
+    },
+    {
+      "path": "ui-pages/dang-nhap-auth.js",
+      "bytes": 36877,
+      "lines": 776,
+      "sha256": "90eea1fad3b3600df4b18179704be89b85e775152252e9b05de7a09b79a099d8"
+    },
+    {
+      "path": "ui-pages/flashcard-cinema.css",
+      "bytes": 55908,
+      "lines": 1652,
+      "sha256": "d83f0c917f5a30733effcd436c6575c255884796edea9ffb5156b48788477617"
+    },
+    {
+      "path": "ui-pages/index-portal.css",
+      "bytes": 51566,
+      "lines": 1609,
+      "sha256": "f09964d63c1a9cd04a802de8827502551cb88d21f1d552c34fb9bfbd0100477e"
+    },
+    {
+      "path": "ui-pages/index-portal.js",
+      "bytes": 52374,
+      "lines": 1268,
+      "sha256": "7c4538e15dea39ecb33e41dcc82fb340b3329a4749765e0391881f6ba89a0da6"
+    },
+    {
+      "path": "ui-pages/quan-anh-hoi-facebook.css",
+      "bytes": 48782,
+      "lines": 1916,
+      "sha256": "b0641b30505e9b3fd2229ed396259231637decffed3b67fce094e37f7110eeee"
+    },
+    {
+      "path": "ui-pages/quan-anh-hoi-facebook.js",
+      "bytes": 65064,
+      "lines": 1312,
+      "sha256": "b954775e6b1d5525c3cb0473c3b3efff112f95358db0e70e50149ff8f2509bf2"
+    },
+    {
+      "path": "ui-pages/quan-anh-hoi-feed.css",
+      "bytes": 85218,
+      "lines": 2365,
+      "sha256": "74372caf331cc04ae245c27f02706f38e6a9ca458002c2adfc331e99bd641b95"
+    },
+    {
+      "path": "ui-pages/quan-anh-hoi-layout.css",
+      "bytes": 44896,
+      "lines": 1271,
+      "sha256": "c4f42ca10a70038b20c17a39336ec66690a79b012493c5a5581f1bf719a974ef"
+    },
+    {
+      "path": "ui-pages/quan-anh-hoi-mobile.js",
+      "bytes": 39250,
+      "lines": 1052,
+      "sha256": "bfd291343759bf34d09b4d2aa066462ccee09c38d642a692f4383b4106fcf35c"
+    },
+    {
+      "path": "ui-pages/quan-anh-hoi-sidebars-admin.css",
+      "bytes": 61720,
+      "lines": 1803,
+      "sha256": "0de801d794613d07bc75ec6d64c2a3e399295d9c66bb8ab8a8142b36af64058f"
+    },
+    {
+      "path": "ui-pages/quan-anh-hoi-theme.js",
+      "bytes": 23882,
+      "lines": 618,
+      "sha256": "c87d27e9bfbc256af0c411acd070e7444054ab23fbf877a801b7ff9c8fe44183"
+    },
+    {
+      "path": "ui-pages/tang-thu-cac-lobby.css",
+      "bytes": 49564,
+      "lines": 1583,
+      "sha256": "39bc53ad0876c7e9e88c0b46f893b3f827d83aa11760ab0207b110cdc735956a"
+    },
+    {
+      "path": "ui-pages/tang-thu-cac-lobby.js",
+      "bytes": 45924,
+      "lines": 1160,
+      "sha256": "44ef7e7773376378f7b64dcefc3dac1bb4b7ef341026e2446320a376696efe1c"
+    },
+    {
+      "path": "ui-pages/tang-thu-cac-reader.css",
+      "bytes": 40765,
+      "lines": 1262,
+      "sha256": "aaf61bcc150a9480f01974c34b7a0c08e5d76578fc38e798e4611ce50ec47c66"
+    },
+    {
+      "path": "ui-pages/tang-thu-cac-reader.js",
+      "bytes": 37431,
+      "lines": 1009,
+      "sha256": "41377f6e94bc2ceaa0fec082a99a8f1f64cb66aa2a886e8b1a78bfaaa1af2496"
+    },
+    {
+      "path": "ui-pages/tang-thu-cac-sgk-multimedia.css",
+      "bytes": 11714,
+      "lines": 555,
+      "sha256": "72fef2b6e9eb40f617a5bd8d1263a163dc26b2930f28df8db0babe5c1ac459af"
+    },
+    {
+      "path": "ui-pages/tang-thu-cac-sgk-multimedia.js",
+      "bytes": 37413,
+      "lines": 763,
+      "sha256": "ab8b0796443da6fdc1934c2145488e28afee593926c1c3f68b5914d107cbd9f5"
+    },
+    {
+      "path": "ui-pages/thao-truong-analytics.css",
+      "bytes": 63415,
+      "lines": 1964,
+      "sha256": "d07d99b8870be5caef53f45856a80d869775bdd1dbba6425e2ddae1ecabc7784"
+    },
+    {
+      "path": "ui-pages/thao-truong-analytics.js",
+      "bytes": 38197,
+      "lines": 984,
+      "sha256": "92525f664aba065f357f2c39afde150f032573678512dcd04442a8124d8377cf"
+    },
+    {
+      "path": "ui-pages/thao-truong-bangvang.css",
+      "bytes": 44159,
+      "lines": 1522,
+      "sha256": "d43394364c9096a6ba6c05a8c9a97de5ddf0e98ebd03a30bc21d6049a1e9b0d8"
+    },
+    {
+      "path": "ui-pages/thao-truong-bangvang.js",
+      "bytes": 35712,
+      "lines": 969,
+      "sha256": "c212d07f2ed113bcf1055050ccfa5ddc5f388231d2dd501acd35ea3723f92ecc"
+    },
+    {
+      "path": "ui-pages/thao-truong-battle.css",
+      "bytes": 57552,
+      "lines": 1801,
+      "sha256": "3190391753ffdfbd80c852cdad31f60a74e1d4e41fe65e0e19c0533270f9b321"
+    },
+    {
+      "path": "ui-pages/thao-truong-battle.js",
+      "bytes": 39996,
+      "lines": 1046,
+      "sha256": "62eeb4740a32c73f0e62f727aeb49c47911ee11eb09fbdec78e026f54f8e3286"
+    },
+    {
+      "path": "ui-pages/thao-truong-catalog.css",
+      "bytes": 72605,
+      "lines": 1887,
+      "sha256": "4d82722d9247275c1a48d919b437c4fa1c56e8f598af66655242cf0680bd7e26"
+    },
+    {
+      "path": "ui-pages/thao-truong-catalog.js",
+      "bytes": 31607,
+      "lines": 839,
+      "sha256": "e2d553f44097dadd689e80aeb93f6196764fb5accc4c3aa8fdf323b4977cac39"
+    },
+    {
+      "path": "ui-pages/thao-truong-exam.css",
+      "bytes": 58206,
+      "lines": 1673,
+      "sha256": "005ec24f46529720eedbb263c8d4cbbfea63558ba430d666912176217fc88a98"
+    },
+    {
+      "path": "ui-pages/thao-truong-exam.js",
+      "bytes": 33085,
+      "lines": 836,
+      "sha256": "7e37e59a8bb80a67923d3a533e601b9ebd0e14ae8d332aa4ffddbf911da57690"
+    },
+    {
+      "path": "ui-pages/thao-truong-results.css",
+      "bytes": 60019,
+      "lines": 1900,
+      "sha256": "67ca96499475241e514f249fb20ba5f9204d2b9af6cf89c343c1db574b658a5f"
+    },
+    {
+      "path": "ui-pages/thao-truong-results.js",
+      "bytes": 47746,
+      "lines": 1199,
+      "sha256": "6fb7f481fac98506f7fc4d7359a3e7cb3565adf5f92a63d6ff076c158c721086"
+    },
+    {
+      "path": "ui-pages/thao-truong-sidebar.css",
+      "bytes": 40890,
+      "lines": 1051,
+      "sha256": "28446bf40404f477cf3b06e4608e688e22db5a7932b75a33c4148ff75895e3b7"
+    },
+    {
+      "path": "ui-pages/trang-chinh-bento.css",
+      "bytes": 28786,
+      "lines": 825,
+      "sha256": "42f4f964253ef0232009c4f574d5fd56a164bf33a6f6744c7d74fa484690b703"
+    },
+    {
+      "path": "ui-pages/trang-chinh-bento.js",
+      "bytes": 16954,
+      "lines": 501,
+      "sha256": "567766561dca35e2b21d83ebc5a69aac4b1620c0c460434720071a13edcdea88"
+    },
+    {
+      "path": "ui-pages/trang-chinh-ditich.css",
+      "bytes": 55727,
+      "lines": 1594,
+      "sha256": "d1bb2d68d85ed13793b2f70dabf252d80eed5d89d477ea75573878229bb107f3"
+    },
+    {
+      "path": "ui-pages/trang-chinh-ditich.js",
+      "bytes": 46752,
+      "lines": 1253,
+      "sha256": "3f87526725e1d2ee475a6ec8bd2b379bd715094ceac59f6cbf56a72c8596aa7f"
+    },
+    {
+      "path": "ui-pages/trang-chinh-footer-feedback.css",
+      "bytes": 58966,
+      "lines": 2031,
+      "sha256": "516a46ee9a64cabb86758e6fccfceb7a02d6d8f9a146278d276e17e55782a9dc"
+    },
+    {
+      "path": "ui-pages/trang-chinh-footer-feedback.js",
+      "bytes": 53190,
+      "lines": 1232,
+      "sha256": "fca48eb7f00c5936d7b3a0f63a1686c519ec34e6f7730a9369062de489ad4a34"
+    },
+    {
+      "path": "ui-pages/trang-chinh-hero-nav.css",
+      "bytes": 64331,
+      "lines": 1676,
+      "sha256": "8be806b91b62da571a583e97adcc88c429e281ac984a4b498ad75bdfbdeec6b4"
+    },
+    {
+      "path": "ui-pages/trang-chinh-hero-nav.js",
+      "bytes": 42688,
+      "lines": 1168,
+      "sha256": "bb090927a3824b871212f701162fe859f85ecd705ca6acdec0134d71c5e91092"
+    },
+    {
+      "path": "ui-pages/trang-chinh-museum3d.css",
+      "bytes": 53375,
+      "lines": 1434,
+      "sha256": "6df77b9d7faa7e9002df64755626130cb6a05a6c08c9e09e759476b3f762912b"
+    },
+    {
+      "path": "ui-pages/trang-chinh-museum3d.js",
+      "bytes": 51211,
+      "lines": 1213,
+      "sha256": "78d4fc03e4d083f3350896e31579a29a07dd7138f492dc8d2fc66f2781451053"
+    },
+    {
+      "path": "ui-pages/trang-chinh-timeline.css",
+      "bytes": 69044,
+      "lines": 2311,
+      "sha256": "abd707ff624dc7508fddb50bc7a464b85c53265f2d4f766900d5c04191d4cc10"
+    },
+    {
+      "path": "ui-pages/trang-chinh-timeline.js",
+      "bytes": 48831,
+      "lines": 1197,
+      "sha256": "74719ee85c13a4ec2e11dee764e95369bf96afbec0b3d1b1535d692664ac24d9"
+    },
+    {
+      "path": "ui-pages/trang-chinh-tulieu.css",
+      "bytes": 61096,
+      "lines": 1742,
+      "sha256": "101927e0c9e951ea6348de1387e59b139caeb2c1b0ec37e7e4f6387aebcf6897"
+    },
+    {
+      "path": "ui-pages/trang-chinh-tulieu.js",
+      "bytes": 41267,
+      "lines": 1139,
+      "sha256": "9700dd58a4071aece831b847946a124ddfb621ad0d0ec9dada2d2eb5b3726456"
+    },
+    {
+      "path": "ui-pages/trang-chinh-tusach-modals.css",
+      "bytes": 50257,
+      "lines": 1303,
+      "sha256": "9cb0f9f4167d20278eb6bb2a603cb382a43d18b3032a8035dd6b3dc1cd8fcc4d"
+    },
+    {
+      "path": "ui-pages/video-phat-cinema.js",
+      "bytes": 72398,
+      "lines": 1425,
+      "sha256": "28566af37ff91877bf13a87f82fe3fc3ad88ff319c27eaa6959e880b3e7f7389"
+    },
+    {
+      "path": "ui-system/a11y-wcag.css",
+      "bytes": 22484,
+      "lines": 706,
+      "sha256": "e2abcc8121c4a280d3b8470b242676dd2539533ff221af423200c4758220e1a7"
+    },
+    {
+      "path": "ui-system/a11y-wcag.js",
+      "bytes": 33073,
+      "lines": 926,
+      "sha256": "82e12f2ea58e51e47ddb42377fa8c5b27a7a970ac4f38dd217203d03cbde9464"
+    },
+    {
+      "path": "ui-system/anh-hung-dan-toc-100.css",
+      "bytes": 20692,
+      "lines": 798,
+      "sha256": "d20fb2d64db09f4b56f4aeacabe0baefe060ec33e10f062a1e46ff9f3d4ec9e3"
+    },
+    {
+      "path": "ui-system/anh-hung-dan-toc-100.js",
+      "bytes": 1782247,
+      "lines": 10844,
+      "sha256": "3f549debe1bb7d988c07414bbf8aceddb4acd4dbd4d5a79e6c94639fa5d5551e"
+    },
+    {
+      "path": "ui-system/app-shell.css",
+      "bytes": 28825,
+      "lines": 1053,
+      "sha256": "83d5b4181738cf7403cf9d8ee16c9e62a00716c594804dfc3c265d0db524dfbc"
+    },
+    {
+      "path": "ui-system/app-shell.js",
+      "bytes": 65659,
+      "lines": 1791,
+      "sha256": "5bd49cc0aa9e74d3f4f6b4243fb442a98aa0fb45b2c03ce8952bd68443a4ffdd"
+    },
+    {
+      "path": "ui-system/audio-pill.css",
+      "bytes": 29152,
+      "lines": 846,
+      "sha256": "daed50503a0110129a19aba066f212b87b7361d7130f79ab99a30c3d0ca3211a"
+    },
+    {
+      "path": "ui-system/audit-report.json",
+      "bytes": 33812,
+      "lines": 1099,
+      "sha256": "4268b3661a0479e45b0833d102c5696ee835521e637709c2e4239573c9d4f3ce"
+    },
+    {
+      "path": "ui-system/components.css",
+      "bytes": 72464,
+      "lines": 2225,
+      "sha256": "b1e9b15c656297144db67350019451af5d57c0f9f3d52c7a2bbef4019ce7317f"
+    },
+    {
+      "path": "ui-system/enterprise-core.css",
+      "bytes": 6138,
+      "lines": 136,
+      "sha256": "47afaeab7e1299a5ca21fa8cb965d9ba4df3aa428702793638496ccfa9d7b28b"
+    },
+    {
+      "path": "ui-system/enterprise-core.js",
+      "bytes": 19205,
+      "lines": 508,
+      "sha256": "288a7c80895e2fb4e571e430f946d17e989102c93086c4a72f9da3074dd60b49"
+    },
+    {
+      "path": "ui-system/icons-dongson.js",
+      "bytes": 37852,
+      "lines": 962,
+      "sha256": "4296601bd28e7e272b197573237e5d55b403b65ebc48f766c1dad665c2a07f6b"
+    },
+    {
+      "path": "ui-system/kho-de-chuyen-sau-112.css",
+      "bytes": 5874,
+      "lines": 253,
+      "sha256": "f6de44fb5b56e85486275ae49aced17c8ea690e2e04ff9e6e67af09a31801abc"
+    },
+    {
+      "path": "ui-system/kho-de-chuyen-sau-112.js",
+      "bytes": 263695,
+      "lines": 6124,
+      "sha256": "3c24568475d0dd61988b062e361523dc22e2bf0faefa28ea44c2b7ab9a9f2294"
+    },
+    {
+      "path": "ui-system/kho-de-sync-status.json",
+      "bytes": 1908,
+      "lines": 71,
+      "sha256": "5c3995d3bcd6222450279ef291ddcbcf550110f01efee3e1615b9764c51f301f"
+    },
+    {
+      "path": "ui-system/layout-grid.css",
+      "bytes": 21223,
+      "lines": 742,
+      "sha256": "dc4b29b57c90157e1266e5d8c695235eacd509330d3dad8144d8eda7394d9222"
+    },
+    {
+      "path": "ui-system/motion.css",
+      "bytes": 13592,
+      "lines": 415,
+      "sha256": "e9658f4af038004be8373f6a71faa008ce339b8bef777e280d062ffdba02b12b"
+    },
+    {
+      "path": "ui-system/motion.js",
+      "bytes": 19151,
+      "lines": 568,
+      "sha256": "7c8b5f94fc00f1c8e9460e0ebb54c7836ba72ff23fb2af0375c39fa1b918dfbc"
+    },
+    {
+      "path": "ui-system/museum-3d-treasury.css",
+      "bytes": 15305,
+      "lines": 684,
+      "sha256": "303d52d7af95347d24872b5588d547af99ea8f669a4688773cbfcab2ed1e54f0"
+    },
+    {
+      "path": "ui-system/museum-3d-treasury.js",
+      "bytes": 152617,
+      "lines": 2104,
+      "sha256": "5acde334c3c0217a59776afcd1cae35e056a44b27155c233a56ee0250f52596c"
+    },
+    {
+      "path": "ui-system/nasa-3d-engine.js",
+      "bytes": 63347,
+      "lines": 1417,
+      "sha256": "1df0f2d6821ff790a100d2fae5bfe18c587120916352d65ae1bd3c6f62df4593"
+    },
+    {
+      "path": "ui-system/nasa-3d-stage.css",
+      "bytes": 14641,
+      "lines": 580,
+      "sha256": "8f278fb1123b8b81fdd7b1d612d2aeae443a353b88f7ab7f6a2fdd0d1d8f8073"
+    },
+    {
+      "path": "ui-system/nasa-observatory-skin.css",
+      "bytes": 9774,
+      "lines": 228,
+      "sha256": "5d59649bfe0547ab4912858213ad5b074c28000017a68478858f7afff1912757"
+    },
+    {
+      "path": "ui-system/overlays.css",
+      "bytes": 37686,
+      "lines": 1223,
+      "sha256": "da3927bc07ec74c12dc5c429edb3bc5bac8cf19851cd84ffb1ee15487f90a8b8"
+    },
+    {
+      "path": "ui-system/overlays.js",
+      "bytes": 54459,
+      "lines": 1528,
+      "sha256": "dd1c1a5fed5f0a5982497e9f52c4ff7955054b18ebb142b93d2e1135148a7ea4"
+    },
+    {
+      "path": "ui-system/performance-cwv.css",
+      "bytes": 14355,
+      "lines": 430,
+      "sha256": "fb501c69b8c1417e11e1357eeee3520060b1fd5487a80e8281c1ef9449a00138"
+    },
+    {
+      "path": "ui-system/performance-cwv.js",
+      "bytes": 32922,
+      "lines": 881,
+      "sha256": "a3f034a90446e96c15183f1822e6b138006382a128da702e540bd7bf585d6c24"
+    },
+    {
+      "path": "ui-system/saban-aaa-engine.js",
+      "bytes": 92300,
+      "lines": 2159,
+      "sha256": "a426cace358b150352c215caca7585764d17ac1f49137d6c1070dc4240f7b2d1"
+    },
+    {
+      "path": "ui-system/saban-aaa-hud.css",
+      "bytes": 18450,
+      "lines": 781,
+      "sha256": "69f087cb004107320a312f86258573d53306e235b0ba47f88cba92b56de14c75"
+    },
+    {
+      "path": "ui-system/seo-brand-meta.js",
+      "bytes": 50742,
+      "lines": 1239,
+      "sha256": "bfffe75153975a02ad1b4dbe17d064664cec244c4f41b682b0d14a03a347023b"
+    },
+    {
+      "path": "ui-system/sgk-sync-status.json",
+      "bytes": 1281,
+      "lines": 49,
+      "sha256": "b656bad18c303f2990c4bec9c48a9a74ea142f16fda56baf23dba08bf0c73a63"
+    },
+    {
+      "path": "ui-system/su-quan-copilot.js",
+      "bytes": 43990,
+      "lines": 1130,
+      "sha256": "aa945493a7a04733023805c6f0229df1ce5ad007ec7614e0ccf3ccdf58dc238e"
+    },
+    {
+      "path": "ui-system/surfaces.css",
+      "bytes": 41111,
+      "lines": 1065,
+      "sha256": "456838c3844d5aa3e14c4b112d455d1fd5642ed7ed9f990b43ef5e578cbc4965"
+    },
+    {
+      "path": "ui-system/thi-ca-lich-su-120.css",
+      "bytes": 15558,
+      "lines": 760,
+      "sha256": "085f50bd7d26c9c80d969591d89415e6f455939f0ba664157eec9bec9e2c33c6"
+    },
+    {
+      "path": "ui-system/thi-ca-lich-su-120.js",
+      "bytes": 260435,
+      "lines": 3237,
+      "sha256": "82c026d80869491ea77bb5933e4b2f76b05980c4c8d2e95f08ff2c873f4edccd"
+    },
+    {
+      "path": "ui-system/tokens.css",
+      "bytes": 22637,
+      "lines": 586,
+      "sha256": "c785308219c21cfe6d2599e7bc022b8bbe907c11cf4e5e590b437b6d7e4ece04"
+    },
+    {
+      "path": "ui-system/traceability-manifest.json",
+      "bytes": 216548,
+      "lines": 2558,
+      "sha256": "5b5671bb43f0889278d6ad854a523c3078793b3cb2731e355d2eaf8375f33837"
+    },
+    {
+      "path": "ui-system/typography.css",
+      "bytes": 22646,
+      "lines": 647,
+      "sha256": "b5da620f4f9d930d41b244694a9db92ee51a576e496864ac1b2a34b689edaf39"
+    }
+  ]
+}

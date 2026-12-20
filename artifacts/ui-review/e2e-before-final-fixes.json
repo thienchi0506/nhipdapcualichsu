@@ -1,0 +1,1343 @@
+{
+  "started_at": "2026-11-30T21:54:22.819999+00:00",
+  "finished_at": "2026-11-30T22:08:18.654570+00:00",
+  "wip_milestones": [],
+  "total": 63,
+  "pass": 61,
+  "fail": 2,
+  "pending_milestone": 0,
+  "exit_code": 1,
+  "by_tier": [
+    {
+      "key": "T1",
+      "total": 26,
+      "pass": 25,
+      "fail": 1,
+      "pending": 0,
+      "duration_ms": 338405.2
+    },
+    {
+      "key": "T2",
+      "total": 26,
+      "pass": 26,
+      "fail": 0,
+      "pending": 0,
+      "duration_ms": 295881.8
+    },
+    {
+      "key": "T3",
+      "total": 6,
+      "pass": 6,
+      "fail": 0,
+      "pending": 0,
+      "duration_ms": 115114.9
+    },
+    {
+      "key": "T4",
+      "total": 5,
+      "pass": 4,
+      "fail": 1,
+      "pending": 0,
+      "duration_ms": 78644.1
+    }
+  ],
+  "by_feature": [
+    {
+      "key": "F1",
+      "total": 13,
+      "pass": 12,
+      "fail": 1,
+      "pending": 0,
+      "duration_ms": 309436.0
+    },
+    {
+      "key": "F2",
+      "total": 12,
+      "pass": 12,
+      "fail": 0,
+      "pending": 0,
+      "duration_ms": 101047.0
+    },
+    {
+      "key": "F3",
+      "total": 15,
+      "pass": 15,
+      "fail": 0,
+      "pending": 0,
+      "duration_ms": 255878.1
+    },
+    {
+      "key": "F4",
+      "total": 13,
+      "pass": 12,
+      "fail": 1,
+      "pending": 0,
+      "duration_ms": 144901.2
+    },
+    {
+      "key": "F5",
+      "total": 10,
+      "pass": 10,
+      "fail": 0,
+      "pending": 0,
+      "duration_ms": 16783.6
+    }
+  ],
+  "by_milestone": [
+    {
+      "key": "baseline",
+      "total": 48,
+      "pass": 48,
+      "fail": 0,
+      "pending": 0,
+      "duration_ms": 699591.4
+    },
+    {
+      "key": "M1",
+      "total": 3,
+      "pass": 3,
+      "fail": 0,
+      "pending": 0,
+      "duration_ms": 6286.4
+    },
+    {
+      "key": "M2",
+      "total": 1,
+      "pass": 1,
+      "fail": 0,
+      "pending": 0,
+      "duration_ms": 7.8
+    },
+    {
+      "key": "M3",
+      "total": 3,
+      "pass": 3,
+      "fail": 0,
+      "pending": 0,
+      "duration_ms": 17076.0
+    },
+    {
+      "key": "M4",
+      "total": 8,
+      "pass": 6,
+      "fail": 2,
+      "pending": 0,
+      "duration_ms": 105084.4
+    }
+  ],
+  "checks": [
+    {
+      "id": "T1-F1-01",
+      "tier": "T1",
+      "feature": "F1",
+      "milestone_dep": "baseline",
+      "title": "Cold boot all 7 audited HTML pages cleanly offline",
+      "status": "PASS",
+      "duration_ms": 85288.44,
+      "details": {
+        "index.html": {
+          "bodyLen": 2035,
+          "checkedImgs": 0,
+          "blockedExternal": 5
+        },
+        "dang-nhap.html": {
+          "bodyLen": 2334,
+          "checkedImgs": 0,
+          "blockedExternal": 11
+        },
+        "trang-chinh.html": {
+          "bodyLen": 7604,
+          "checkedImgs": 8,
+          "blockedExternal": 21
+        },
+        "tang-thu-cac.html": {
+          "bodyLen": 4246,
+          "checkedImgs": 6,
+          "blockedExternal": 23
+        },
+        "thao-truong.html": {
+          "bodyLen": 6643,
+          "checkedImgs": 0,
+          "blockedExternal": 25
+        },
+        "quan-anh-hoi.html": {
+          "bodyLen": 6416,
+          "checkedImgs": 10,
+          "blockedExternal": 30
+        },
+        "video-phat.html": {
+          "bodyLen": 23699,
+          "checkedImgs": 0,
+          "blockedExternal": 70
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F1-02",
+      "tier": "T1",
+      "feature": "F1",
+      "milestone_dep": "baseline",
+      "title": "Portal index.html #btn-start navigates to trang-chinh.html",
+      "status": "PASS",
+      "duration_ms": 17929.68,
+      "details": {
+        "href": "http://127.0.0.1:51529/trang-chinh.html",
+        "hasTimeline": true,
+        "hasAntiqueModal": true,
+        "hasWelcome": true
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F1-03",
+      "tier": "T1",
+      "feature": "F1",
+      "milestone_dep": "baseline",
+      "title": "Auth page dang-nhap.html tabs and password toggle",
+      "status": "PASS",
+      "duration_ms": 9561.08,
+      "details": {
+        "reg_active": true,
+        "toggled": [
+          "password",
+          "text",
+          "password"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F1-04",
+      "tier": "T1",
+      "feature": "F1",
+      "milestone_dep": "baseline",
+      "title": "Community quan-anh-hoi.html offline guest feed & local media",
+      "status": "PASS",
+      "duration_ms": 5613.0,
+      "details": {
+        "hasLoginLink": true,
+        "hasComposerCollapsed": true,
+        "storedPosts": 0,
+        "cards": 10,
+        "extImgs": 0
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F1-05",
+      "tier": "T1",
+      "feature": "F1",
+      "milestone_dep": "M4",
+      "title": "Ctrl+K Command Palette exposes Toán học, Vật lí, Anh văn",
+      "status": "FAIL",
+      "duration_ms": 15998.89,
+      "details": {
+        "traceback_tail": "AssertionError: [trang-chinh.html] Uncaught pageerror(s): ['Transition was aborted because of invalid state. ViewTransition opt-in disabled']"
+      },
+      "error": "AssertionError: [trang-chinh.html] Uncaught pageerror(s): ['Transition was aborted because of invalid state. ViewTransition opt-in disabled']"
+    },
+    {
+      "id": "T1-F2-01",
+      "tier": "T1",
+      "feature": "F2",
+      "milestone_dep": "baseline",
+      "title": "Poetry bundle (>100 poems) schema & 100% local images on disk",
+      "status": "PASS",
+      "duration_ms": 25.71,
+      "details": {
+        "poem_count": 134,
+        "era_count": 9,
+        "unique_images": 79
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F2-02",
+      "tier": "T1",
+      "feature": "F2",
+      "milestone_dep": "M2",
+      "title": "M2 thin-era poetry expansion across 4 thinnest eras",
+      "status": "PASS",
+      "duration_ms": 7.81,
+      "details": {
+        "total": 134,
+        "era_counts": {
+          "ngo-dinh-le-ly": 16,
+          "dong-a-tran": 18,
+          "lam-son-le": 16,
+          "tay-son-nom": 16,
+          "nguyen-can-vuong": 16,
+          "cach-mang-bac-ho": 18,
+          "khang-chien-phap": 16,
+          "khang-chien-my-bien-dao": 18
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F2-03",
+      "tier": "T1",
+      "feature": "F2",
+      "milestone_dep": "baseline",
+      "title": "Thi Viện modal era/genre filters & diacritic-free search",
+      "status": "PASS",
+      "duration_ms": 7103.48,
+      "details": {
+        "isOpen": true,
+        "total": 134,
+        "eraCount": 18,
+        "hienDaiCount": 31,
+        "hasAnachronism": false,
+        "searchMatched": 1
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F2-04",
+      "tier": "T1",
+      "feature": "F2",
+      "milestone_dep": "baseline",
+      "title": "Poem reader ?thica=tc-001 deep-link, image load & Escape nav",
+      "status": "PASS",
+      "duration_ms": 7974.64,
+      "details": {
+        "isOpen": true,
+        "title": "Nam Quốc Sơn Hà (Bài Thơ Thần) (南國山河)",
+        "hanCols": 2,
+        "imgWidth": 947,
+        "nextTitle": "Quốc Tộ (Vận Nước) (國祚)",
+        "prevTitle": "Nam Quốc Sơn Hà (Bài Thơ Thần) (南國山河)",
+        "backToGrid": true,
+        "closed": true
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F2-05",
+      "tier": "T1",
+      "feature": "F2",
+      "milestone_dep": "baseline",
+      "title": "Sử Quán Ảo live poem lookup & Tàng Thư Các #search poem results",
+      "status": "PASS",
+      "duration_ms": 14029.15,
+      "details": {
+        "rag": {
+          "hasPoemCard": true,
+          "hasTitle": true,
+          "hasDeepLink": true
+        },
+        "ttc_search": {
+          "hasBox": true,
+          "matches": 1
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F3-01",
+      "tier": "T1",
+      "feature": "F3",
+      "milestone_dep": "baseline",
+      "title": "Exam bank >100 solved exams (>=231) & synced random lobby",
+      "status": "PASS",
+      "duration_ms": 8398.01,
+      "details": {
+        "total": 243,
+        "curated": 112,
+        "synced": 44,
+        "initProg": "Đã làm 0 / 71 đề (Không lặp lại đề cũ)",
+        "afterProg": "Đã làm 0 / 71 đề (Không lặp lại đề cũ)"
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F3-02",
+      "tier": "T1",
+      "feature": "F3",
+      "milestone_dep": "baseline",
+      "title": "Catalog grade/topic/search filters & exam launch",
+      "status": "PASS",
+      "duration_ms": 11142.43,
+      "details": {
+        "bai09_count": 4,
+        "search_count": 61,
+        "examId": "de-cs-thpt-01",
+        "title": "Đề Thi Thử THPT 2025 Số 01 — Sở GD&ĐT Hà Nội — Lần 1",
+        "p1Cards": 24,
+        "p2Cards": 4
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F3-03",
+      "tier": "T1",
+      "feature": "F3",
+      "milestone_dep": "baseline",
+      "title": "ABCD + T/F 4-statement submission & exact GDPT 2025 scoring",
+      "status": "PASS",
+      "duration_ms": 24365.78,
+      "details": {
+        "perfect": {
+          "score": "10.00",
+          "p1": "Phần I (Trắc nghiệm): 24/24 câu đúng · 6.00/6.00đ",
+          "p2": "Phần II (Đúng/Sai): 16/16 ý chính xác · 4.00/4.00đ"
+        },
+        "partial": {
+          "score": "0.47",
+          "p1": "Phần I (Trắc nghiệm): 1/22 câu đúng · 0.27/6.00đ",
+          "p2": "Phần II (Đúng/Sai): 1/8 ý chính xác · 0.20/4.00đ"
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F3-04",
+      "tier": "T1",
+      "feature": "F3",
+      "milestone_dep": "baseline",
+      "title": "R4 4-layer solution, option explanations & citations rendered in DOM",
+      "status": "PASS",
+      "duration_ms": 20639.37,
+      "details": {
+        "explainBoxes": 44,
+        "optExps": 24,
+        "visSummaries": 24,
+        "citations": 24,
+        "stmtFeedbacks": 4,
+        "ttcWidgets": 5
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F3-05",
+      "tier": "T1",
+      "feature": "F3",
+      "milestone_dep": "baseline",
+      "title": "Word .doc & PDF export across full_solution / exam_key / exam_only",
+      "status": "PASS",
+      "duration_ms": 16364.13,
+      "details": {
+        "printCount": 3,
+        "out": {
+          "full_solution": {
+            "wordBytes": 209779,
+            "overlayVisible": true,
+            "hasQuestions": true,
+            "hasKeyTable": true,
+            "hasDeepCitations": true
+          },
+          "exam_key": {
+            "wordBytes": 71886,
+            "overlayVisible": true,
+            "hasQuestions": true,
+            "hasKeyTable": true,
+            "hasDeepCitations": false
+          },
+          "exam_only": {
+            "wordBytes": 62997,
+            "overlayVisible": true,
+            "hasQuestions": true,
+            "hasKeyTable": false,
+            "hasDeepCitations": false
+          }
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F3-06",
+      "tier": "T1",
+      "feature": "F3",
+      "milestone_dep": "M3",
+      "title": "M3 thin-topic expansion & 100% runtime R4 backfill",
+      "status": "PASS",
+      "duration_ms": 15787.02,
+      "details": {
+        "cat_counts": {
+          "bai-02": 2,
+          "bai-04": 2,
+          "bai-05": 2,
+          "bai-06": 2,
+          "bai-10-11": 2
+        },
+        "totalExams": 243,
+        "p1Gaps": 0,
+        "p2Gaps": 0
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F4-01",
+      "tier": "T1",
+      "feature": "F4",
+      "milestone_dep": "baseline",
+      "title": "Tàng Thư Các lobby tabs, filters & mark-done persistence",
+      "status": "PASS",
+      "duration_ms": 35377.61,
+      "details": {
+        "before": "Đã lĩnh hội: 0 / 43 bài\n0%",
+        "after": "Đã lĩnh hội: 1 / 43 bài\n2%",
+        "done_cards": 1
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F4-02",
+      "tier": "T1",
+      "feature": "F4",
+      "milestone_dep": "baseline",
+      "title": "History SGK 5-tab hub, 3-book flipbook & quotes search",
+      "status": "PASS",
+      "duration_ms": 16844.93,
+      "details": {
+        "tabs": [
+          "sgk-visual",
+          "sgk-video",
+          "sgk-content",
+          "sgk-expansion",
+          "sgk-practice"
+        ],
+        "flipbook": [
+          "Trang 1 / 59",
+          "Trang 2 / 59",
+          2052
+        ],
+        "quotes": [
+          120,
+          1
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F4-03",
+      "tier": "T1",
+      "feature": "F4",
+      "milestone_dep": "M1",
+      "title": "M1 sgk-multimedia-bundle.js 130 lessons, 8 books & all media on disk",
+      "status": "PASS",
+      "duration_ms": 1108.46,
+      "details": {
+        "books": [
+          "su10",
+          "su11",
+          "su12",
+          "toan11_t1",
+          "toan12_t1",
+          "vatli10",
+          "vatli11",
+          "vatli12"
+        ],
+        "groups": {
+          "lich_su": 43,
+          "toan": 40,
+          "vat_li": 47
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F4-04",
+      "tier": "T1",
+      "feature": "F4",
+      "milestone_dep": "M4",
+      "title": "M4 multi-subject UI (Toán/Vật lí/Anh văn), 8-book flipbook, figures & MP4",
+      "status": "PASS",
+      "duration_ms": 8607.75,
+      "details": {
+        "toan_lessons": 24,
+        "fig_imgs": 28,
+        "media": {
+          "video": {
+            "found": true,
+            "src": "media/videos/toan11_t1_bai_01.mp4",
+            "readyState": 4,
+            "hasError": false
+          },
+          "audio": {
+            "found": true,
+            "src": "media/audio/toan11_t1_bai_01.mp3",
+            "readyState": 4,
+            "hasError": false
+          }
+        },
+        "fbk_opts": 8,
+        "anh_lessons": 0
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F4-05",
+      "tier": "T1",
+      "feature": "F4",
+      "milestone_dep": "M4",
+      "title": "M4 offline local KaTeX rendering without raw $...$ leaks",
+      "status": "PASS",
+      "duration_ms": 8423.29,
+      "details": {
+        "katexNodes": 879,
+        "katexErrs": 0,
+        "rawDollarLeaks": []
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F5-01",
+      "tier": "T1",
+      "feature": "F5",
+      "milestone_dep": "baseline",
+      "title": "agent1_constitution_guardian_check.py exits 0",
+      "status": "PASS",
+      "duration_ms": 418.67,
+      "details": {
+        "returncode": 0,
+        "output_tail": "[Constitution Guardian] KET QUA: 100% Noi dung lich su duoc bao toan nguyen ven!"
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F5-02",
+      "tier": "T1",
+      "feature": "F5",
+      "milestone_dep": "baseline",
+      "title": "tools/enterprise_ui_audit.py --no-write passes (0 err, 0 warn)",
+      "status": "PASS",
+      "duration_ms": 2517.85,
+      "details": {
+        "overall_status": "PASS",
+        "errors": 0,
+        "warnings": 0
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F5-03",
+      "tier": "T1",
+      "feature": "F5",
+      "milestone_dep": "baseline",
+      "title": "Baseline AGENTS.md R4 schema on 112-exam & 44-synced bundles",
+      "status": "PASS",
+      "duration_ms": 676.71,
+      "details": {
+        "blueprints": 112,
+        "kho_de_exams": 44,
+        "p1": 3453,
+        "p2": 671
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F5-04",
+      "tier": "T1",
+      "feature": "F5",
+      "milestone_dep": "M3",
+      "title": "M3 R4 backfill & KaTeX balance across G10/G11/inline G12",
+      "status": "PASS",
+      "duration_ms": 347.11,
+      "details": {
+        "checked_p1": 3308,
+        "checked_p2": 642,
+        "r4_issues": 0,
+        "katex_issues": 0
+      },
+      "error": null
+    },
+    {
+      "id": "T1-F5-05",
+      "tier": "T1",
+      "feature": "F5",
+      "milestone_dep": "M1",
+      "title": "M1 AST temp-snapshot DB & strict read-only kho tài liệu contract",
+      "status": "PASS",
+      "duration_ms": 3854.23,
+      "details": {
+        "scripts_checked": 3,
+        "kho_files_observed": 3665,
+        "stray_locks": 0
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F1-01",
+      "tier": "T2",
+      "feature": "F1",
+      "milestone_dep": "baseline",
+      "title": "Zero horizontal overflow at 1365x900 & 390x844 across all 7 pages",
+      "status": "PASS",
+      "duration_ms": 68096.31,
+      "details": {
+        "desktop_1365": {
+          "index.html": {
+            "scrollWidth": 1365,
+            "innerWidth": 1365,
+            "overflow": false
+          },
+          "dang-nhap.html": {
+            "scrollWidth": 1365,
+            "innerWidth": 1365,
+            "overflow": false
+          },
+          "trang-chinh.html": {
+            "scrollWidth": 1365,
+            "innerWidth": 1365,
+            "overflow": false
+          },
+          "tang-thu-cac.html": {
+            "scrollWidth": 1365,
+            "innerWidth": 1365,
+            "overflow": false
+          },
+          "thao-truong.html": {
+            "scrollWidth": 1365,
+            "innerWidth": 1365,
+            "overflow": false
+          },
+          "quan-anh-hoi.html": {
+            "scrollWidth": 1365,
+            "innerWidth": 1365,
+            "overflow": false
+          },
+          "video-phat.html": {
+            "scrollWidth": 1365,
+            "innerWidth": 1365,
+            "overflow": false
+          }
+        },
+        "mobile_390": {
+          "index.html": {
+            "scrollWidth": 390,
+            "innerWidth": 390,
+            "overflow": false
+          },
+          "dang-nhap.html": {
+            "scrollWidth": 390,
+            "innerWidth": 390,
+            "overflow": false
+          },
+          "trang-chinh.html": {
+            "scrollWidth": 390,
+            "innerWidth": 390,
+            "overflow": false
+          },
+          "tang-thu-cac.html": {
+            "scrollWidth": 390,
+            "innerWidth": 390,
+            "overflow": false
+          },
+          "thao-truong.html": {
+            "scrollWidth": 390,
+            "innerWidth": 390,
+            "overflow": false
+          },
+          "quan-anh-hoi.html": {
+            "scrollWidth": 390,
+            "innerWidth": 390,
+            "overflow": false
+          },
+          "video-phat.html": {
+            "scrollWidth": 390,
+            "innerWidth": 390,
+            "overflow": false
+          }
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F1-02",
+      "tier": "T2",
+      "feature": "F1",
+      "milestone_dep": "baseline",
+      "title": "video-phat.html missing/invalid ?id shows #error-card with 0 iframes",
+      "status": "PASS",
+      "duration_ms": 7765.04,
+      "details": {
+        "video-phat.html": {
+          "errHidden": false,
+          "playerHidden": true,
+          "errText": "Không có mã video nào được chỉ định trong đường dẫn. Vui lòng chọn một video trong danh sách bên dưới hoặc quay lại thư viện video.",
+          "iframeCount": 0
+        },
+        "video-phat.html?id=INVALID_VIDEO_999": {
+          "errHidden": false,
+          "playerHidden": true,
+          "errText": "Mã video \"INVALID_VIDEO_999\" không tồn tại hoặc không nằm trong danh mục video tư liệu được phép phát.",
+          "iframeCount": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F1-03",
+      "tier": "T2",
+      "feature": "F1",
+      "milestone_dep": "baseline",
+      "title": "quan-anh-hoi.html stale localStorage upgrade & cross-page theme persistence",
+      "status": "PASS",
+      "duration_ms": 14175.0,
+      "details": {
+        "qah": {
+          "storedCount": 11,
+          "custom": true,
+          "upgradedLocal": true,
+          "preservedLikes": true,
+          "extCount": 0,
+          "cards": 11
+        },
+        "theme_after": {
+          "attr": "dark",
+          "ls": "dark"
+        },
+        "persisted_theme": {
+          "attr": "dark",
+          "ls": "dark"
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F1-04",
+      "tier": "T2",
+      "feature": "F1",
+      "milestone_dep": "baseline",
+      "title": "Ctrl+K Command Palette category filter, empty query & Escape close",
+      "status": "PASS",
+      "duration_ms": 7787.41,
+      "details": {
+        "era_items": 6,
+        "zero_items": 0,
+        "count_text": "0 kết quả"
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F1-05",
+      "tier": "T2",
+      "feature": "F1",
+      "milestone_dep": "baseline",
+      "title": "Offline https://* block resilience on Firebase/YouTube pages",
+      "status": "PASS",
+      "duration_ms": 13410.03,
+      "details": {
+        "dang-nhap.html": 6,
+        "quan-anh-hoi.html": 11,
+        "video-phat.html?id=HBmWbe1tFbk": 51
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F2-01",
+      "tier": "T2",
+      "feature": "F2",
+      "milestone_dep": "baseline",
+      "title": "Thi Viện empty search renders reset button & clears cleanly",
+      "status": "PASS",
+      "duration_ms": 7631.38,
+      "details": {
+        "total": 134,
+        "emptyCount": 0,
+        "hasReset": true,
+        "afterReset": 134,
+        "afterClear": 134
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F2-02",
+      "tier": "T2",
+      "feature": "F2",
+      "milestone_dep": "baseline",
+      "title": "Poem reader font-size clamping bounds (0.90rem .. 1.55rem)",
+      "status": "PASS",
+      "duration_ms": 8363.54,
+      "details": {
+        "minFont": "0.90rem",
+        "maxFont": "1.55rem"
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F2-03",
+      "tier": "T2",
+      "feature": "F2",
+      "milestone_dep": "baseline",
+      "title": "Invalid deep-link ?thica=invalid_poem_999 degrades gracefully",
+      "status": "PASS",
+      "duration_ms": 8045.48,
+      "details": {
+        "hasReader": false,
+        "bodyLen": 69573
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F2-04",
+      "tier": "T2",
+      "feature": "F2",
+      "milestone_dep": "baseline",
+      "title": "Sử Quán Ảo battle query guard prevents false poem hijacking",
+      "status": "PASS",
+      "duration_ms": 8677.92,
+      "details": {
+        "matchedPoem": true,
+        "battleNotHijacked": true
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F2-05",
+      "tier": "T2",
+      "feature": "F2",
+      "milestone_dep": "baseline",
+      "title": "Tàng Thư Các #search 1-char vs >=2-char poem threshold & SVG fallback",
+      "status": "PASS",
+      "duration_ms": 6993.76,
+      "details": {
+        "oneCharMatches": 0,
+        "threeCharMatches": 8,
+        "fallbackDataSvg": true
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F3-01",
+      "tier": "T2",
+      "feature": "F3",
+      "milestone_dep": "baseline",
+      "title": "0.00 empty submit, double-submit idempotency & retake state reset",
+      "status": "PASS",
+      "duration_ms": 15752.3,
+      "details": {
+        "score_zero": "0.00",
+        "idempotent_peace": true,
+        "isSubmitted": false,
+        "allNullP1": true,
+        "resultDisplay": "none"
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F3-02",
+      "tier": "T2",
+      "feature": "F3",
+      "milestone_dep": "baseline",
+      "title": "GDPT 2025 Part II [0, 0.1, 0.25, 0.5, 1.0] scale boundaries",
+      "status": "PASS",
+      "duration_ms": 36059.71,
+      "details": {
+        "isolated": {
+          "0": 0.0,
+          "1": 0.1,
+          "2": 0.25,
+          "3": 0.5,
+          "4": 1.0
+        },
+        "score_0_1_2_3": 0.85,
+        "score_0_1_2_4": 1.35
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F3-03",
+      "tier": "T2",
+      "feature": "F3",
+      "milestone_dep": "baseline",
+      "title": "Timer expiry (timerSeconds=1) auto-submits cleanly",
+      "status": "PASS",
+      "duration_ms": 13459.16,
+      "details": {
+        "auto_submit_score": "0.00"
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F3-04",
+      "tier": "T2",
+      "feature": "F3",
+      "milestone_dep": "baseline",
+      "title": "Catalog empty search reset & G12 HSG grade isolation",
+      "status": "PASS",
+      "duration_ms": 15843.19,
+      "details": {
+        "total_before": 243,
+        "g12_hsg_count": 16,
+        "hsg_modal_specs": "Gộp từ 16 đề · 330 câu TN Phần I · 54 đoạn Đúng/Sai (216 ý) Phần II · 14 câu Tự luận"
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F3-05",
+      "tier": "T2",
+      "feature": "F3",
+      "milestone_dep": "baseline",
+      "title": "Upstream 3-option / 2-statement boundary index safety",
+      "status": "PASS",
+      "duration_ms": 1039.36,
+      "details": {
+        "upstream_3opt_count": 10,
+        "upstream_short_tf": [
+          "ex_667c7987b0_q0034(len=2)"
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F3-06",
+      "tier": "T2",
+      "feature": "F3",
+      "milestone_dep": "M4",
+      "title": "M4 thao-truong.html?grade=11 & ?grade=99 query routing boundary",
+      "status": "PASS",
+      "duration_ms": 19574.83,
+      "details": {
+        "g11_state": {
+          "gradeCard11Active": true,
+          "gradeSelVal": "11"
+        },
+        "g99_fallback": true
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F4-01",
+      "tier": "T2",
+      "feature": "F4",
+      "milestone_dep": "baseline",
+      "title": "tang-thu-cac.html?grade=99&lesson=unknown safe fallback",
+      "status": "PASS",
+      "duration_ms": 4937.33,
+      "details": {
+        "activeGradeTab": "10",
+        "modalOpen": false,
+        "topicsCount": 7
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F4-02",
+      "tier": "T2",
+      "feature": "F4",
+      "milestone_dep": "baseline",
+      "title": "Flipbook page wrap-around (1 <-> N) & quotes empty search",
+      "status": "PASS",
+      "duration_ms": 6369.69,
+      "details": {
+        "p1": "Trang 1 / 59",
+        "p_last": "Trang 59 / 59",
+        "empty_quotes": 0
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F4-03",
+      "tier": "T2",
+      "feature": "F4",
+      "milestone_dep": "baseline",
+      "title": "HTTP 206 Partial Content byte-range MP3/MP4 & 416 boundary",
+      "status": "PASS",
+      "duration_ms": 93.82,
+      "details": {
+        "media/audio/su10_bai_01.mp3": {
+          "status": 206,
+          "content_range": "bytes 0-1023/436608"
+        },
+        "media/videos/su10_bai_01.mp4": {
+          "status": 206,
+          "content_range": "bytes 0-1023/1436360"
+        },
+        "range_416": 416
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F4-04",
+      "tier": "T2",
+      "feature": "F4",
+      "milestone_dep": "M4",
+      "title": "M4 Toán 10 non-fabrication & Vật lí -mau coverage note disclosure",
+      "status": "PASS",
+      "duration_ms": 6298.81,
+      "details": {
+        "toan10_count": 0,
+        "vatli_disclosure_present": true
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F4-05",
+      "tier": "T2",
+      "feature": "F4",
+      "milestone_dep": "M4",
+      "title": "M4 KaTeX escaped \\$ & balanced delimiter check across 130 lessons",
+      "status": "PASS",
+      "duration_ms": 16538.64,
+      "details": {
+        "checked_lessons": 130,
+        "imbalanced": 0,
+        "pages": {
+          "tang-thu-cac.html": {
+            "hasKatex": true,
+            "katexCount": 1,
+            "katexErrCount": 0,
+            "literalCurrencyKept": true
+          },
+          "thao-truong.html": {
+            "hasKatex": true,
+            "katexCount": 1,
+            "katexErrCount": 0,
+            "literalCurrencyKept": true
+          }
+        }
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F5-01",
+      "tier": "T2",
+      "feature": "F5",
+      "milestone_dep": "baseline",
+      "title": "Runtime kho tài liệu strict read-only invariance (0 locks, 0 diffs)",
+      "status": "PASS",
+      "duration_ms": 1296.58,
+      "details": {
+        "files_verified": 3665,
+        "stray_locks": 0,
+        "diff_clean": true
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F5-02",
+      "tier": "T2",
+      "feature": "F5",
+      "milestone_dep": "baseline",
+      "title": "tools/enterprise_ui_audit.py --strict --no-write passes (0 err/warn)",
+      "status": "PASS",
+      "duration_ms": 2042.95,
+      "details": {
+        "strict_status": "PASS",
+        "css_files": null
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F5-03",
+      "tier": "T2",
+      "feature": "F5",
+      "milestone_dep": "baseline",
+      "title": "Case-sensitive on-disk asset parity for poems & SGK media",
+      "status": "PASS",
+      "duration_ms": 3363.89,
+      "details": {
+        "poems_checked": 134,
+        "sgk_lessons_checked": 130
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F5-04",
+      "tier": "T2",
+      "feature": "F5",
+      "milestone_dep": "M1",
+      "title": "M1 sgk-multimedia-bundle.js vs index_lessons.json full field parity",
+      "status": "PASS",
+      "duration_ms": 1323.72,
+      "details": {
+        "parity_lessons": 130,
+        "delivered_books": [
+          "su10",
+          "su11",
+          "su12",
+          "toan11_t1",
+          "toan12_t1",
+          "vatli10",
+          "vatli11",
+          "vatli12"
+        ],
+        "other_source_lessons": 16,
+        "mismatches": 0
+      },
+      "error": null
+    },
+    {
+      "id": "T2-F5-05",
+      "tier": "T2",
+      "feature": "F5",
+      "milestone_dep": "M3",
+      "title": "M3 intra-exam stem deduplication & anti-placeholder citation check",
+      "status": "PASS",
+      "duration_ms": 941.92,
+      "details": {
+        "issues": 0
+      },
+      "error": null
+    },
+    {
+      "id": "T3-01",
+      "tier": "T3",
+      "feature": "F1",
+      "milestone_dep": "M4",
+      "title": "Pairwise F1xF4: Ctrl+K -> Tàng Thư Các Toán -> KaTeX + Figures + 8-book Flipbook",
+      "status": "PASS",
+      "duration_ms": 23795.54,
+      "details": {
+        "katex_count": 879,
+        "fig_count": 28
+      },
+      "error": null
+    },
+    {
+      "id": "T3-02",
+      "tier": "T3",
+      "feature": "F2",
+      "milestone_dep": "baseline",
+      "title": "Pairwise F1xF2: trang-chinh Thi Viện -> Reader -> Sử Quán Ảo RAG cross-link",
+      "status": "PASS",
+      "duration_ms": 13642.04,
+      "details": {
+        "poem_title": "Từ Ấy (Từ Ấy Trong Tôi Bừng Nắng Hạ)",
+        "link": "./trang-chinh.html?thica=tc-079",
+        "len": 1786
+      },
+      "error": null
+    },
+    {
+      "id": "T3-03",
+      "tier": "T3",
+      "feature": "F4",
+      "milestone_dep": "baseline",
+      "title": "Pairwise F2xF3xF4: Tàng Thư Các poem search + lesson hub -> thao-truong.html",
+      "status": "PASS",
+      "duration_ms": 17641.59,
+      "details": {
+        "poem_hits": 1,
+        "practice_href": "thao-truong.html?grade=10"
+      },
+      "error": null
+    },
+    {
+      "id": "T3-04",
+      "tier": "T3",
+      "feature": "F3",
+      "milestone_dep": "baseline",
+      "title": "Pairwise F3xF4: Thao Trường R4 .tang-thu-cac-widget -> deep-linked lesson modal",
+      "status": "PASS",
+      "duration_ms": 19183.4,
+      "details": {
+        "widget_href": "tang-thu-cac.html?grade=12&lesson=Li%C3%AAn%20h%E1%BB%A3p%20qu%E1%BB%91c",
+        "expected_lesson": "Liên hợp quốc",
+        "modalOpen": true,
+        "modalTitle": "Liên hợp quốc",
+        "hasHub": true
+      },
+      "error": null
+    },
+    {
+      "id": "T3-05",
+      "tier": "T3",
+      "feature": "F1",
+      "milestone_dep": "baseline",
+      "title": "Pairwise F1xF3: quan-anh-hoi theme toggle persists to thao-truong PDF export",
+      "status": "PASS",
+      "duration_ms": 19036.87,
+      "details": {
+        "theme": "dark",
+        "themeTT": "dark",
+        "pdfOk": true,
+        "printCount": 1
+      },
+      "error": null
+    },
+    {
+      "id": "T3-06",
+      "tier": "T3",
+      "feature": "F3",
+      "milestone_dep": "baseline",
+      "title": "Pairwise F1xF3: Exam submission populates Mistakes & Analytics tabs across reload",
+      "status": "PASS",
+      "duration_ms": 21815.45,
+      "details": {
+        "mistakes": 39,
+        "attempts": 2
+      },
+      "error": null
+    },
+    {
+      "id": "T4-01",
+      "tier": "T4",
+      "feature": "F2",
+      "milestone_dep": "baseline",
+      "title": "Scenario 1: Onboarding portal -> main hall -> Thi Viện -> Sử Quán Ảo",
+      "status": "PASS",
+      "duration_ms": 18552.12,
+      "details": {
+        "cards_in_era": 16,
+        "poemHit": true,
+        "battleHit": true
+      },
+      "error": null
+    },
+    {
+      "id": "T4-02",
+      "tier": "T4",
+      "feature": "F4",
+      "milestone_dep": "baseline",
+      "title": "Scenario 2: Full History SGK study session, 5-tab hub, flipbook, quotes & mark-done",
+      "status": "PASS",
+      "duration_ms": 16812.67,
+      "details": {
+        "progress": "Đã lĩnh hội: 1 / 43 bài\n2%",
+        "quotes_filtered": 5
+      },
+      "error": null
+    },
+    {
+      "id": "T4-03",
+      "tier": "T4",
+      "feature": "F4",
+      "milestone_dep": "M4",
+      "title": "Scenario 3: M4 STEM Toán/Vật lí KaTeX + MP4/MP3 + honest Anh văn session",
+      "status": "FAIL",
+      "duration_ms": 5846.61,
+      "details": {
+        "traceback_tail": "AssertionError: trang-chinh.html missing M4 subject navigation entries: {'hasToan': False, 'hasLy': True}"
+      },
+      "error": "AssertionError: trang-chinh.html missing M4 subject navigation entries: {'hasToan': False, 'hasLy': True}"
+    },
+    {
+      "id": "T4-04",
+      "tier": "T4",
+      "feature": "F3",
+      "milestone_dep": "baseline",
+      "title": "Scenario 4: GDPT 2025 exam practice, 4-layer R4 review, PDF/Word export & retake",
+      "status": "PASS",
+      "duration_ms": 16453.96,
+      "details": {
+        "score": 9.75,
+        "optExps": 24,
+        "citations": 24,
+        "widgets": 1,
+        "hasSheet": true,
+        "bytes": 209779,
+        "prints": 1
+      },
+      "error": null
+    },
+    {
+      "id": "T4-05",
+      "tier": "T4",
+      "feature": "F1",
+      "milestone_dep": "baseline",
+      "title": "Scenario 5: Mobile 390x844 touch community, Ctrl+K nav, poem reader & video-phat",
+      "status": "PASS",
+      "duration_ms": 20978.76,
+      "details": {
+        "mobile_overflows": 0,
+        "video_valid": true,
+        "video_invalid_card": true
+      },
+      "error": null
+    }
+  ]
+}

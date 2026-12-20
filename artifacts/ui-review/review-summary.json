@@ -1,0 +1,40 @@
+{
+  "completed_at": "2026-12-01T05:34:46.253206+07:00",
+  "commit": "c5c5852af69db86b000993411e72d88b17cf1d8a",
+  "site": "https://thienchi0506.github.io/nhipdapcualichsu/",
+  "deployment": "PASS",
+  "validation": {
+    "constitution_guardian": "PASS",
+    "enterprise_ui_audit": "PASS",
+    "e2e_tiers_1_4": {
+      "pass": 63,
+      "total": 63,
+      "fail": 0,
+      "wip_exemptions": []
+    },
+    "poetry_and_112_exam_regression": "PASS",
+    "live_browser": "PASS"
+  },
+  "delivered_scope": {
+    "books": 8,
+    "history_lessons": 43,
+    "math_lessons": 40,
+    "physics_lessons": 47,
+    "english_lessons": 0,
+    "english_status": "awaiting OCR in the delivered bundle"
+  },
+  "test_contract_updates": [
+    "Compare source parity for all lessons of the eight delivered books; report other source books separately.",
+    "Detect repeated MCQs using normalized stems plus sorted answer options; retain citation checks.",
+    "Support the already-expanded 134-poem and 243-exam libraries in regression checks."
+  ],
+  "complete_duplicate_questions_removed": 5,
+  "read_only_source_check": "T2-F5-01 PASS: 0 changed files, 0 locks",
+  "evidence": {
+    "full_e2e": "full-e2e-report.json",
+    "ui_audit": "enterprise-ui-audit.json",
+    "guardian": "constitution-guardian.txt",
+    "deployment": "deployment-report.json",
+    "live_browser": "live-browser-report.json"
+  }
+}

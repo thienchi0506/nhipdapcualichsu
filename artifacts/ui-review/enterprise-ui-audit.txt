@@ -1,0 +1,98 @@
+[AUDIT START] op=enterprise_ui_audit total=54 processed=0 succeeded=0 failed=0 skipped=0
+[AUDIT PROGRESS] processed=2/54 succeeded=2 failed=0 skipped=0 elapsed_ms=265.0 current=dang-nhap.html
+[AUDIT PROGRESS] processed=4/54 succeeded=4 failed=0 skipped=0 elapsed_ms=625.0 current=tang-thu-cac.html
+[AUDIT PROGRESS] processed=5/54 succeeded=5 failed=0 skipped=0 elapsed_ms=1359.0 current=thao-truong.html
+[AUDIT PROGRESS] processed=7/54 succeeded=7 failed=0 skipped=0 elapsed_ms=1671.0 current=video-phat.html
+[AUDIT PROGRESS] processed=10/54 succeeded=10 failed=0 skipped=0 elapsed_ms=1765.0 current=ui-system/app-shell.css
+[AUDIT PROGRESS] processed=16/54 succeeded=16 failed=0 skipped=0 elapsed_ms=2015.0 current=ui-system/motion.css
+[AUDIT PROGRESS] processed=20/54 succeeded=20 failed=0 skipped=0 elapsed_ms=2125.0 current=ui-system/overlays.css
+[AUDIT PROGRESS] processed=29/54 succeeded=29 failed=0 skipped=0 elapsed_ms=2390.0 current=ui-pages/dang-nhap-auth.css
+[AUDIT PROGRESS] processed=30/54 succeeded=30 failed=0 skipped=0 elapsed_ms=2437.0 current=ui-pages/flashcard-cinema.css
+[AUDIT PROGRESS] processed=34/54 succeeded=34 failed=0 skipped=0 elapsed_ms=2687.0 current=ui-pages/quan-anh-hoi-layout.css
+[AUDIT PROGRESS] processed=40/54 succeeded=40 failed=0 skipped=0 elapsed_ms=2953.0 current=ui-pages/thao-truong-analytics.css
+[AUDIT PROGRESS] processed=45/54 succeeded=45 failed=0 skipped=0 elapsed_ms=3218.0 current=ui-pages/thao-truong-results.css
+[AUDIT PROGRESS] processed=50/54 succeeded=50 failed=0 skipped=0 elapsed_ms=3484.0 current=ui-pages/trang-chinh-hero-nav.css
+[AUDIT PROGRESS] processed=54/54 succeeded=54 failed=0 skipped=0 elapsed_ms=3750.0 current=ui-pages/trang-chinh-tusach-modals.css
+============================================================================================================
+DẤU CHÂN LỊCH SỬ — ENTERPRISE UI AUDIT REPORT [A50 · Mục Chính 5 · LEAD-05 · T1030-T1050]
+Thời điểm: 2026-12-01T05:10:44+07:00 | Thư mục gốc: C:/Users/THIEN CHI/Documents/GitHub/nhipdapcualichsu | Thời gian quét: 3750.00 ms
+============================================================================================================
+
+1. BẢNG KIỂM ĐỊNH 13 TRANG HTML (LOCAL ASSETS 404 & ENTERPRISE HEAD CONTRACT)
+------------------------------------------------------------------------------------------------------------
+ # | Trang HTML                     | Local OK/Tổng |  404 | color-scheme |  core.css  |  core.js   | Kết quả
+------------------------------------------------------------------------------------------------------------
+01 | index.html                     |         18/18 |    0 |      OK      |     OK     |     OK     |  PASS  
+02 | dang-nhap.html                 |         17/17 |    0 |      OK      |     OK     |     OK     |  PASS  
+03 | trang-chinh.html               |         40/40 |    0 |      OK      |     OK     |     OK     |  PASS  
+04 | tang-thu-cac.html              |         30/30 |    0 |      OK      |     OK     |     OK     |  PASS  
+05 | thao-truong.html               |         42/42 |    0 |      OK      |     OK     |     OK     |  PASS  
+06 | quan-anh-hoi.html              |         21/21 |    0 |      OK      |     OK     |     OK     |  PASS  
+07 | video-phat.html                |         15/15 |    0 |      OK      |     OK     |     OK     |  PASS  
+------------------------------------------------------------------------------------------------------------
+Tổng hợp HTML: 7/7 trang PASS | Local assets: 183/183 OK (404: 0, ngoại tuyến bỏ qua: 27) | color-scheme: 7/13 | core.css: 7/13 | core.js: 7/13
+
+2. BẢNG KIỂM ĐỊNH TỆP CSS MỚI (`ui-system/` & `ui-pages/` — CÂN BẰNG `{}` & CẤM `transition: all`)
+------------------------------------------------------------------------------------------------------------
+ # | Tệp CSS                                      |   Dòng | Ngoặc {} (Mở/Đóng) | transition:all | Warn | Kết quả
+------------------------------------------------------------------------------------------------------------
+01 | ui-system/a11y-wcag.css                      |    706 |           44/44 OK |              0 |    0 |  PASS  
+02 | ui-system/anh-hung-dan-toc-100.css           |    798 |         106/106 OK |              0 |    0 |  PASS  
+03 | ui-system/app-shell.css                      |   1053 |         120/120 OK |              0 |    0 |  PASS  
+04 | ui-system/audio-pill.css                     |    846 |         116/116 OK |              0 |    0 |  PASS  
+05 | ui-system/components.css                     |   2225 |         282/282 OK |              0 |    0 |  PASS  
+06 | ui-system/enterprise-core.css                |    136 |           15/15 OK |              0 |    0 |  PASS  
+07 | ui-system/kho-de-chuyen-sau-112.css          |    253 |           34/34 OK |              0 |    0 |  PASS  
+08 | ui-system/layout-grid.css                    |    742 |         118/118 OK |              0 |    0 |  PASS  
+09 | ui-system/motion.css                         |    415 |           76/76 OK |              0 |    0 |  PASS  
+10 | ui-system/museum-3d-treasury.css             |    684 |           89/89 OK |              0 |    0 |  PASS  
+11 | ui-system/nasa-3d-stage.css                  |    580 |           62/62 OK |              0 |    0 |  PASS  
+12 | ui-system/nasa-observatory-skin.css          |    228 |           15/15 OK |              0 |    0 |  PASS  
+13 | ui-system/overlays.css                       |   1223 |         140/140 OK |              0 |    0 |  PASS  
+14 | ui-system/performance-cwv.css                |    430 |           49/49 OK |              0 |    0 |  PASS  
+15 | ui-system/saban-aaa-hud.css                  |    781 |           99/99 OK |              0 |    0 |  PASS  
+16 | ui-system/surfaces.css                       |   1065 |         115/115 OK |              0 |    0 |  PASS  
+17 | ui-system/thi-ca-lich-su-120.css             |    760 |           89/89 OK |              0 |    0 |  PASS  
+18 | ui-system/tokens.css                         |    586 |             5/5 OK |              0 |    0 |  PASS  
+19 | ui-system/typography.css                     |    647 |           59/59 OK |              0 |    0 |  PASS  
+20 | ui-system/vendor/katex/katex.min.css         |      2 |         250/250 OK |              0 |    0 |  PASS  
+21 | ui-system/youthful-refresh.css               |    426 |           65/65 OK |              0 |    0 |  PASS  
+22 | ui-pages/dang-nhap-auth.css                  |   1328 |         143/143 OK |              0 |    0 |  PASS  
+23 | ui-pages/flashcard-cinema.css                |   1652 |         179/179 OK |              0 |    0 |  PASS  
+24 | ui-pages/index-portal.css                    |   1609 |         191/191 OK |              0 |    0 |  PASS  
+25 | ui-pages/quan-anh-hoi-facebook.css           |   1916 |         220/220 OK |              0 |    0 |  PASS  
+26 | ui-pages/quan-anh-hoi-feed.css               |   2365 |         220/220 OK |              0 |    0 |  PASS  
+27 | ui-pages/quan-anh-hoi-layout.css             |   1271 |         111/111 OK |              0 |    0 |  PASS  
+28 | ui-pages/quan-anh-hoi-sidebars-admin.css     |   1803 |         183/183 OK |              0 |    0 |  PASS  
+29 | ui-pages/tang-thu-cac-lobby.css              |   1581 |         134/134 OK |              0 |    0 |  PASS  
+30 | ui-pages/tang-thu-cac-reader.css             |   1262 |         128/128 OK |              0 |    0 |  PASS  
+31 | ui-pages/tang-thu-cac-sgk-multimedia.css     |    603 |           78/78 OK |              0 |    0 |  PASS  
+32 | ui-pages/tang-thu-cac-subjects.css           |    272 |           59/59 OK |              0 |    0 |  PASS  
+33 | ui-pages/thao-truong-analytics.css           |   1964 |         231/231 OK |              0 |    0 |  PASS  
+34 | ui-pages/thao-truong-bangvang.css            |   1522 |         179/179 OK |              0 |    0 |  PASS  
+35 | ui-pages/thao-truong-battle.css              |   1801 |         202/202 OK |              0 |    0 |  PASS  
+36 | ui-pages/thao-truong-catalog.css             |   1887 |         244/244 OK |              0 |    0 |  PASS  
+37 | ui-pages/thao-truong-exam.css                |   1673 |         179/179 OK |              0 |    0 |  PASS  
+38 | ui-pages/thao-truong-results.css             |   1900 |         204/204 OK |              0 |    0 |  PASS  
+39 | ui-pages/thao-truong-sidebar.css             |   1051 |           83/83 OK |              0 |    0 |  PASS  
+40 | ui-pages/trang-chinh-bento.css               |    825 |           74/74 OK |              0 |    0 |  PASS  
+41 | ui-pages/trang-chinh-ditich.css              |   1594 |         181/181 OK |              0 |    0 |  PASS  
+42 | ui-pages/trang-chinh-footer-feedback.css     |   2031 |         218/218 OK |              0 |    0 |  PASS  
+43 | ui-pages/trang-chinh-hero-nav.css            |   1676 |         212/212 OK |              0 |    0 |  PASS  
+44 | ui-pages/trang-chinh-museum3d.css            |   1434 |         133/133 OK |              0 |    0 |  PASS  
+45 | ui-pages/trang-chinh-timeline.css            |   2311 |         252/252 OK |              0 |    0 |  PASS  
+46 | ui-pages/trang-chinh-tulieu.css              |   1742 |         163/163 OK |              0 |    0 |  PASS  
+47 | ui-pages/trang-chinh-tusach-modals.css       |   1303 |         156/156 OK |              0 |    0 |  PASS  
+------------------------------------------------------------------------------------------------------------
+Tổng hợp CSS : 47/47 tệp PASS | Lệch ngoặc {}: 0 tệp | Vi phạm transition:all: 0 lỗi
+
+3. DANH SÁCH TRUY VẾT LỖI TỨC THỜI (INSTANT FAULT TRACE)
+------------------------------------------------------------------------------------------------------------
+  [0 LỖI] Toàn bộ 13 trang HTML và toàn bộ tệp CSS đạt chuẩn kiểm định Enterprise 100%.
+
+============================================================================================================
+CỔNG KIỂM ĐỊNH: [Mục 1 - Local Assets 0x404: PASS] | [Mục 2 - CSS Braces & No transition:all: PASS] | [Mục 3 - Enterprise Head 13 trang: PASS]
+BÁO CÁO JSON  : C:/Users/THIEN CHI/Documents/GitHub/nhipdapcualichsu/ui-system/audit-report.json
+KẾT LUẬN CHUNG: PASS (Tổng lỗi: 0 | Cảnh báo: 0)
+============================================================================================================
+[AUDIT SUMMARY] outcome=completed overall_status=PASS processed=54 succeeded=54 failed=0 skipped=0 unprocessed=0 total=54 elapsed_ms=3765.0 exit_code=0

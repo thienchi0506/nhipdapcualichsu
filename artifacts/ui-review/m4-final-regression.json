@@ -1,0 +1,130 @@
+{
+  "started_at": "2026-11-30T22:08:48.839959+00:00",
+  "finished_at": "2026-11-30T22:09:47.706081+00:00",
+  "wip_milestones": [],
+  "total": 2,
+  "pass": 2,
+  "fail": 0,
+  "pending_milestone": 0,
+  "exit_code": 0,
+  "by_tier": [
+    {
+      "key": "T1",
+      "total": 1,
+      "pass": 1,
+      "fail": 0,
+      "pending": 0,
+      "duration_ms": 21954.1
+    },
+    {
+      "key": "T4",
+      "total": 1,
+      "pass": 1,
+      "fail": 0,
+      "pending": 0,
+      "duration_ms": 33280.2
+    }
+  ],
+  "by_feature": [
+    {
+      "key": "F1",
+      "total": 1,
+      "pass": 1,
+      "fail": 0,
+      "pending": 0,
+      "duration_ms": 21954.1
+    },
+    {
+      "key": "F4",
+      "total": 1,
+      "pass": 1,
+      "fail": 0,
+      "pending": 0,
+      "duration_ms": 33280.2
+    }
+  ],
+  "by_milestone": [
+    {
+      "key": "M4",
+      "total": 2,
+      "pass": 2,
+      "fail": 0,
+      "pending": 0,
+      "duration_ms": 55234.3
+    }
+  ],
+  "checks": [
+    {
+      "id": "T1-F1-05",
+      "tier": "T1",
+      "feature": "F1",
+      "milestone_dep": "M4",
+      "title": "Ctrl+K Command Palette exposes Toán học, Vật lí, Anh văn",
+      "status": "PASS",
+      "duration_ms": 21954.09,
+      "details": {
+        "matched": {
+          "toan": [
+            {
+              "id": "page-tang-thu-cac-toan",
+              "flatIdx": "0",
+              "title": "Toán học · Tàng Thư Các",
+              "subtitle": "Mở kho bài Toán 11–12 và sách giáo khoa Toán màu"
+            }
+          ],
+          "vat_li": [
+            {
+              "id": "page-tang-thu-cac-vat-li",
+              "flatIdx": "0",
+              "title": "Vật lí · Tàng Thư Các",
+              "subtitle": "Mở kho bài Vật lí 10–12 và sách giáo khoa Vật lí màu"
+            }
+          ],
+          "anh_van": [
+            {
+              "id": "page-tang-thu-cac-anh12",
+              "flatIdx": "0",
+              "title": "Tiếng Anh 12 · Tàng Thư Các",
+              "subtitle": "Mục học liệu đang chờ OCR · chưa có bài học để hiển thị"
+            }
+          ]
+        },
+        "navigated_to": "http://127.0.0.1:64206/tang-thu-cac.html?mon=toan"
+      },
+      "error": null
+    },
+    {
+      "id": "T4-03",
+      "tier": "T4",
+      "feature": "F4",
+      "milestone_dep": "M4",
+      "title": "Scenario 3: M4 STEM Toán/Vật lí KaTeX + MP4/MP3 + honest Anh văn session",
+      "status": "PASS",
+      "duration_ms": 33280.22,
+      "details": {
+        "home_nav": {
+          "hasToan": true,
+          "hasLy": true
+        },
+        "toan_cnt": 24,
+        "ly_cnt": 17,
+        "fig_cnt": 28,
+        "katex_nodes": 879,
+        "tt_has_katex": true,
+        "video": {
+          "found": true,
+          "src": "media/videos/vatli10_bai_01.mp4",
+          "readyState": 4,
+          "hasError": false
+        },
+        "audio": {
+          "found": true,
+          "src": "media/audio/vatli10_bai_01.mp3",
+          "readyState": 4,
+          "hasError": false
+        }
+      },
+      "error": null
+    }
+  ]
+}

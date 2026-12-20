@@ -1,0 +1,43 @@
+{
+  "commit": "c5c5852af69db86b000993411e72d88b17cf1d8a",
+  "deployment_url": "https://github.com/thienchi0506/nhipdapcualichsu/actions/runs/46527657909",
+  "conclusion": "success",
+  "assets": [
+    {
+      "path": "ui-system/youthful-refresh.css",
+      "status": 200,
+      "matches_commit": true,
+      "bytes": 13224
+    },
+    {
+      "path": "ui-pages/tang-thu-cac-subjects.js",
+      "status": 200,
+      "matches_commit": true,
+      "bytes": 19463
+    },
+    {
+      "path": "ui-system/vendor/katex/katex.min.js",
+      "status": 200,
+      "matches_commit": true,
+      "bytes": 273081
+    },
+    {
+      "path": "ui-system/vendor/katex/fonts/KaTeX_Main-Regular.woff2",
+      "status": 200,
+      "matches_commit": true,
+      "bytes": 26272
+    },
+    {
+      "path": "trang-chinh.html",
+      "status": 200,
+      "matches_commit": true,
+      "bytes": 1711576
+    },
+    {
+      "path": "tang-thu-cac.html",
+      "status": 200,
+      "matches_commit": true,
+      "bytes": 385503
+    }
+  ]
+}
